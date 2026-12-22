@@ -1,0 +1,160 @@
+{
+  "code": "B-02",
+  "title": "Meteorology (Meteorologi)",
+  "nameId": "Meteorologi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 2-3",
+  "credits": "2-3 SKS",
+  "descriptionId": "Meteorologi mempelajari keadaan fisik dan perilaku dinamis atmosfer serta fenomena cuaca yang dihasilkannya. Mata kuliah ini berangkat dari komposisi dan struktur vertikal atmosfer, lalu membahas radiasi surya, neraca energi, suhu, kelembapan, kondensasi, dan perkembangan awan hingga mekanisme presipitasi, sistem tekanan, dan medan angin. Selanjutnya dianalisis massa udara, front, dan siklon lintang sedang sebelum difokuskan pada cuaca tropis: ITCZ, gelombang timur, siklon tropis, badai guntur, dan sirkulasi monsun di benua maritim Indonesia. Unit praktik mencakup observasi permukaan, sounding radiosonde, interpretasi radar dan satelit, pengkodean sinoptik, serta metode prakiraan, dan ditutup dengan peran BMKG dalam layanan meteorologi penerbangan, maritim, dan peringatan dini Indonesia.",
+  "deepIntroduction": "Meteorologi adalah ilmu yang paling dekat dengan keseharian masyarakat karena cuaca menyentuh transportasi, pertanian, kesehatan, dan keselamatan jiwa setiap hari. Sebagai bidang keilmuan, meteorologi membangun penjelasan atas fenomena atmosfer dari hukum fisika dasar, sehingga mahasiswa dilatih berpikir kuantitatif tentang energi, kelembapan, dan gerak udara. Bidang ini menjadi fondasi bagi klimatologi, hidrologi, dan studi kebencanaan, karena tanpa memahami mekanisme cuaca sulit menjelaskan musim, banjir, kekeringan, maupun peringatan dini cuaca ekstrem. Perkembangan observasi satelit, radar, dan model numerik juga menjadikan meteorologi contoh nyata bagaimana sains modern mengintegrasikan pengukuran, teori, dan komputasi.\n\nBagi Indonesia, meteorologi memiliki bobot strategis tersendiri karena kepulauan ini terletak di benua maritim, kawasan konveksi teraktif di dunia, dan persimpangan sirkulasi monsun Asia-Australia. Aktivitas badai guntur, gelombang timur, angin darat-laut, hingga kejadian siklon tropis langka seperti Seroja 2021 menuntut kemampuan pemantauan dan prakiraan yang andal. BMKG sebagai lembaga meteorologi nasional menyelenggarakan jaringan observasi, layanan penerbangan dan maritim, serta peringatan dini yang menyelamatkan jiwa dan properti. Mata kuliah ini menyiapkan mahasiswa memahami proses atmosfer tropis, membaca data observasi, dan mengaitkan ilmu meteorologi dengan kebutuhan nyata masyarakat Indonesia.",
+  "objectivesId": [
+    "Mendeskripsikan komposisi dan struktur atmosfer serta proses yang mengendalikan cuaca.",
+    "Menjelaskan radiasi surya, neraca energi, dan faktor pengendali suhu.",
+    "Menganalisis kelembapan, kondensasi, genera awan, dan mekanisme presipitasi.",
+    "Menafsirkan sistem tekanan, angin, massa udara, front, dan sistem cuaca tropis.",
+    "Mendemonstrasikan teknik observasi permukaan, pengkodean sinoptik, dan prakiraan dasar sebagaimana digunakan BMKG."
+  ],
+  "prerequisitesId": [
+    "Ilmu Bumi Dasar",
+    "Pengantar Geografi Fisik",
+    "Fisika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Lapse Rate Lingkungan", "en": "Environmental lapse rate", "def": "Laju penurunan suhu udara nyata terhadap ketinggian di atmosfer, rata-rata sekitar 6,5 derajat Celsius per kilometer, yang dibandingkan dengan lapse rate adiabatik untuk menilai kestabilan."},
+    {"term": "Pendinginan Adiabatik", "en": "Adiabatic cooling", "def": "Penurunan suhu paket udara yang naik karena ekspansi tanpa pertukaran panas dengan lingkungan, sekitar 1 derajat Celsius per 100 meter untuk paket kering."},
+    {"term": "Titik Embun", "en": "Dew point", "def": "Suhu yang harus dicapai udara agar mulai jenuh dan terjadi kondensasi; selisih antara suhu dan titik embun menyatakan kekeringan udara."},
+    {"term": "Albedo", "en": "Albedo", "def": "Perbandingan radiasi yang dipantulkan terhadap radiasi yang diterima suatu permukaan; salju dan awan ber-albedo tinggi, lautan dan hutan ber-albedo rendah."},
+    {"term": "Angin Geostrofik", "en": "Geostrophic wind", "def": "Angin pada skala besar yang bergerak sejajar isobar ketika gaya Coriolis menyeimbangkan gaya gradien tekanan, lazim di atas lapisan gesekan."},
+    {"term": "Efek Coriolis", "en": "Coriolis effect", "def": "Gaya semu akibat rotasi Bumi yang membelokkan gerak udara ke kanan arah gerak di belahan utara dan ke kiri di belahan selatan."},
+    {"term": "Massa Udara", "en": "Air mass", "def": "Badan udara luas dengan sifat suhu dan kelembapan seragam yang diperoleh dari wilayah sumbernya, misalnya maritim tropis yang basah hangat."},
+    {"term": "Front", "en": "Front", "def": "Bidang pertemuan dua massa udara dengan perbedaan sifat tajam yang menghasilkan naikan udara, awan, dan presipitasi terorganisasi."},
+    {"term": "Siklon Tropis", "en": "Tropical cyclone", "def": "Sistem badai berputar intens di atas laut hangat tropis dengan mata, dinding mata, dan band hujan spiral, membawa angin kencang dan hujan lebat."},
+    {"term": "Radiosonde", "en": "Radiosonde", "def": "Instrumen yang dibawa balon untuk mengukur profil suhu, kelembapan, dan tekanan atmosfer hingga stratosfer bawah sebagai data observasi atasan."},
+    {"term": "Nowcasting", "en": "Nowcasting", "def": "Prakiraan cuaca rentang sangat pendek, umumnya 0 sampai 6 jam ke depan, yang mengandalkan ekstrapolasi data radar dan satelit beresolusi tinggi."}
+  ],
+  "theoriesId": [
+    "Teori keseimbangan geostrofik: menghubungkan arah angin di atas lapisan gesekan dengan pola isobar melalui keseimbangan gaya Coriolis dan gradien tekanan.",
+    "Model siklon Norwegia: menjelaskan siklus hidup siklon lintang sedang melalui perkembangan front dingin, front hangat, dan oklusi.",
+    "Proses Bergeron-Findeisen: menerangkan pembentukan hujan pada awan dingin lewat pertumbuhan kristal es yang mengambil uap dari tetes air superdingin.",
+    "Konsep massa udara dan front: memandang cuaca lintang sedang sebagai hasil interaksi antarmassa udara dengan sifat berbeda.",
+    "Teori kekacauan dan prakiraan ansambel: atmosfer bersifat kaotik sehingga prakiraan modern menggunakan banyak anggota model untuk menaksir ketidakpastian."
+  ],
+  "applicationsId": [
+    "Layanan cuaca penerbangan dan maritim",
+    "Anjuran agrometeorologi bagi petani",
+    "Peringatan dini siklon tropis dan banjir",
+    "Pemantauan kualitas udara perkotaan dan kabut asap",
+    "Penilaian potensi energi angin dan surya"
+  ],
+  "indonesiaExamples": [
+    {"title": "Angin darat-laut dan konveksi sore hari di pantai utara Jawa", "location": "Jakarta, Semarang, dan pantai utara Jawa", "detail": "Pemanasan darat pada siang hari menarik angin laut yang basah masuk ke daratan, memicu konveksi dan hujan sore di kota-kota pantai utara Jawa. Pada malam hari arahnya berbalik menjadi angin darat yang membawa pengaruh ke lepas pantai, mencontohkan sirkulasi lokal berskala harian yang penting bagi prakiraan kota."},
+    {"title": "Squall line Sumatra di Selat Malaka", "location": "Pantai timur Sumatra dan Selat Malaka", "detail": "Pada malam hari, garis badai yang terorganisasi membentang dari pantai timur Sumatra melintasi Selat Malaka, terkenal luas sebagai Sumatra squall. Fenomena ini membawa hujan deras dan angin kencang mendadak dan menjadi salah satu sistem mesoskala tropis yang paling banyak diteliti di dunia."},
+    {"title": "Siklon tropis Seroja 2021", "location": "Nusa Tenggara Timur, terutama Kupang dan Flores", "detail": "Siklon tropis Seroja pada April 2021 adalah contoh langka siklon tropis yang berdampak besar di wilayah selatan Indonesia, membawa hujan ekstrem, angin, dan gelombang tinggi ke Nusa Tenggara Timur. Kasus ini menegaskan pentingnya kesiapsiagaan wilayah yang jarang dilanda siklon tropis dan peran peringatan dini BMKG."},
+    {"title": "Layanan meteorologi penerbangan dan maritim BMKG", "location": "Stasiun-stasiun BMKG di seluruh Indonesia", "detail": "BMKG mengoperasikan jaringan stasiun sinoptik, radar cuaca, dan stasiun radiosonde di kepulauan Indonesia untuk mendukung keselamatan penerbangan dan pelayaran. Layanan peringatan dini gelombang tinggi dan cuaca ekstrem menjadi contoh nyata penerapan meteorologi bagi keselamatan publik."}
+  ],
+  "internationalExample": "Badai Haiyan (Yolanda) yang melanda Filipina pada November 2013 merupakan salah satu siklon tropis terkuat yang pernah mendarat di dunia, menunjukkan hubungan antara laut hangat, intensitas siklon tropis, dan kerentanan pesisir. Kasus ini mendorong penguatan sistem peringatan dini dan kesiapsiagaan siklon tropis di kawasan Asia Tenggara.",
+  "topics": [
+    {"topic_id": "B02-T1", "titleId": "Komposisi dan Struktur Atmosfer", "introId": "Topik ini mengenalkan bahan penyusun atmosfer dan pembagian lapisannya berdasarkan profil suhu, sebagai dasar memahami seluruh proses cuaca.",
+      "subtopics": [
+        {"id": "B02-T1-S1", "titleId": "Gas permanen, uap air, dan aerosol", "explanationId": "Atmosfer tersusun atas nitrogen dan oksigen sebagai gas permanen, disertai uap air yang jumlahnya bervariasi serta aerosol yang menjadi inti kondensasi. Meskipun persentasenya kecil, uap air dan aerosol mengendalikan awan, hujan, dan proses radiasi sehingga sangat menentukan cuaca.", "misconception": null},
+        {"id": "B02-T1-S2", "titleId": "Troposfer, stratosfer, mesosfer, termosfer, dan eksosfer", "explanationId": "Atmosfer berlapis menurut tren suhu dengan ketinggian: troposfer sebagai ruang terjadinya cuaca, stratosfer yang memuat lapisan ozon, lalu mesosfer, termosfer, dan eksosfer. Batas antarlapisan disebut pause dan menandai pembalikan tren suhu.", "misconception": null},
+        {"id": "B02-T1-S3", "titleId": "Lapisan ozon dan perlindungan stratosferik", "explanationId": "Ozon stratosferik menyerap radiasi ultraviolet berbahaya sehingga melindungi kehidupan di permukaan Bumi. Penipisan ozon akibat bahan penghancur ozon mendorong Protokol Montreal yang terbukti memulihkan lapisan ozon secara bertahap.", "misconception": "Mencampuradukkan penipisan ozon dengan pemanasan global, padahal mekanisme, gas penyebab, dan lapisannya berbeda."},
+        {"id": "B02-T1-S4", "titleId": "Lapse rate lingkungan dan kestabilan atmosfer", "explanationId": "Lapse rate lingkungan menggambarkan penurunan suhu nyata dengan ketinggian dan dibandingkan dengan lapse rate adiabatik untuk menilai kestabilan udara. Udara stabil menekan konveksi, sedangkan udara tidak stabil mendorong perkembangan kumulonimbus dan badai.", "misconception": null},
+        {"id": "B02-T1-S5", "titleId": "Profil vertikal dari radiosonde", "explanationId": "Radiosonde yang diluncurkan balon mengukur suhu, kelembapan, dan tekanan hingga stratosfer bawah, menghasilkan sounding untuk analisis kestabilan dan prakiraan. Jaringan radiosonde BMKG menyediakan data atasan yang penting bagi prakiraan di wilayah kepulauan.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T2", "titleId": "Radiasi Surya dan Neraca Energi", "introId": "Topik ini menjelaskan aliran energi dari matahari ke permukaan bumi dan distribusinya yang menggerakkan seluruh sistem cuaca.",
+      "subtopics": [
+        {"id": "B02-T2-S1", "titleId": "Insolasi dan konstanta surya", "explanationId": "Insolasi adalah radiasi matahari yang diterima permukaan, nilainya bervariasi menurut sudut datang matahari dan durasi siang. Konstanta surya menyatakan energi yang diterima di puncak atmosfer dan menjadi acuan perhitungan neraca energi global.", "misconception": null},
+        {"id": "B02-T2-S2", "titleId": "Albedo, hamburan, dan absorpsi", "explanationId": "Sebagian radiasi surya dipantulkan kembali ke angkasa sesuai albedo permukaan, sebagian dihamburkan oleh molekul udara, dan sebagian diserap atmosfer atau permukaan. Salju dan es yang ber-albedo tinggi mendinginkan bumi, sedangkan lautan dan hutan menyerap lebih banyak energi.", "misconception": null},
+        {"id": "B02-T2-S3", "titleId": "Efek rumah kaca dan radiasi neto", "explanationId": "Gas rumah kaca menyerap radiasi gelombang panjang dari permukaan lalu memancarkannya kembali, menaikkan suhu rata-rata bumi sekitar 33 derajat Celsius dibandingkan kondisi tanpa atmosfer. Surplus radiasi neto di lintang rendah dan defisit di lintang tinggi memicu transport panas oleh angin dan arus laut.", "misconception": "Menganggap efek rumah kaca selalu merugikan, padahal tanpa efek tersebut suhu rata-rata bumi jauh di bawah titik beku."},
+        {"id": "B02-T2-S4", "titleId": "Neraca energi global dan transport panas", "explanationId": "Neraca energi global menyeimbangkan surplus energi di daerah tropis dengan defisit di daerah kutub melalui transport angin dan arus laut. Transport panas inilah yang menggerakkan sirkulasi umum atmosfer dan membentuk pola iklintas iklim.", "misconception": null},
+        {"id": "B02-T2-S5", "titleId": "Instrumen pengukuran radiasi", "explanationId": "Pyrheliometer, pyranometer, dan net radiometer digunakan mengukur radiasi langsung, radiasi global, dan radiasi neto di stasiun observasi. Data radiasi mendukung studi klimatologi, perencanaan pertanian, dan penilaian potensi energi surya.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T3", "titleId": "Suhu dan Faktor Pengendalinya", "introId": "Topik ini membahas variasi suhu di ruang dan waktu serta faktor-faktor geografis yang mengendalikannya, dengan penekanan rezim khatulistiwa Indonesia.",
+      "subtopics": [
+        {"id": "B02-T3-S1", "titleId": "Kontrol lintang dan ketinggian", "explanationId": "Suhu menurun dari ekuator ke kutub akibat sudut datang matahari yang miring, dan turun dengan ketinggian sekitar 6,5 derajat Celsius per kilometer. Di Indonesia, perbedaan suhu antardaerah lebih ditentukan ketinggian daripada lintang karena seluruh wilayah berada di zona tropis.", "misconception": null},
+        {"id": "B02-T3-S2", "titleId": "Kontinentalitas dan pengaruh maritim", "explanationId": "Wilayah pedalaman benua memiliki amplitudo termal besar karena permukaan darat memanaskan dan mendingin cepat, sedangkan daerah pantai dan pulau lebih stabil karena kapasitas panas laut tinggi. Indonesia sebagai wilayah maritim mengalami amplitudo harian dan tahunan yang kecil.", "misconception": null},
+        {"id": "B02-T3-S3", "titleId": "Siklus suhu harian dan tahunan", "explanationId": "Suhu harian mencapai maksimum pada sore hari setelah pukul 14.00 ketika radiasi masuk masih melampaui radiasi keluar, dan minimum sekitar waktu fajar. Siklus tahunan mengikuti geometri matahari dengan puncak berbeda pada tiap belahan bumi.", "misconception": null},
+        {"id": "B02-T3-S4", "titleId": "Rezim suhu khatulistiwa Indonesia", "explanationId": "Stasiun-stasiun di Indonesia menunjukkan suhu rata-rata tahunan yang nyaris konstan dengan variasi harian yang lebih besar daripada variasi antarbulan. Pola ini khas iklim khatulistiwa dan kontras dengan rezim suhu lintang sedang yang bermusim kuat.", "misconception": null},
+        {"id": "B02-T3-S5", "titleId": "Analisis isoterm", "explanationId": "Isoterm menghubungkan titik-titik bersuhu sama dan dianalisis dengan memperhatikan deviasi akibat daratan, laut, arus, dan ketinggian. Peta isoterm di wilayah Indonesia tampak rapat mengikuti garis pantai karena pengaruh maritim yang kuat.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T4", "titleId": "Kelembapan, Kondensasi, dan Awan", "introId": "Topik ini menjelaskan ukuran kelembapan udara, proses kondensasi, dan klasifikasi awan sebagai dasar memahami pembentukan presipitasi.",
+      "subtopics": [
+        {"id": "B02-T4-S1", "titleId": "Tekanan uap, kelembapan relatif, dan titik embun", "explanationId": "Tekanan uap air menyatakan kontribusi uap terhadap tekanan total udara, kelembapan relatif membandingkannya dengan tekanan uap jenuh, dan titik embun adalah suhu saat udara mulai jenuh. Ketiganya dipakai memprediksi embun, kabut, dan pembentukan awan.", "misconception": null},
+        {"id": "B02-T4-S2", "titleId": "Pembentukan kabut, embun, dan bunga es", "explanationId": "Kondensasi terjadi ketika udara mendingin hingga mencapai titik embun, menghasilkan kabut di lembah pada malam yang jernih, embun pada permukaan yang mendingin, dan bunga es ketika suhu turun di bawah titik beku. Di dataran tinggi Jawa, kabut radiasi malam hari umum terjadi pada musim kemarau.", "misconception": null},
+        {"id": "B02-T4-S3", "titleId": "Sepuluh genera awan dan klasifikasinya", "explanationId": "Klasifikasi internasional membagi awan menjadi sepuluh genera, dari cirrus di tingkat tinggi hingga cumulonimbus yang menjulang, menurut ketinggian dasar dan bentuk perkembangannya. Kemampuan mengenali genera awan menjadi dasar observasi lapangan dan interpretasi citra satelit.", "misconception": null},
+        {"id": "B02-T4-S4", "titleId": "Proses adiabatik dan kestabilan atmosfer", "explanationId": "Paket udara yang naik mengembang dan mendingin secara adiabatik dengan laju kering sekitar 1 derajat Celsius per 100 meter dan laju basah yang lebih kecil setelah kondensasi. Perbandingannya dengan lapse rate lingkungan menentukan kestabilan dan potensi konveksi.", "misconception": null},
+        {"id": "B02-T4-S5", "titleId": "Observasi awan di daerah tropis", "explanationId": "Konveksi tropis yang kuat menghasilkan kumulus pada siang hari dan kumulonimbus yang berkembang pesat pada sore hari, sementara lapisan stratus muncul pada malam yang lembap. Observasi awan rutin di stasiun BMKG memanfaatkan pola ini untuk mendeteksi potensi cuaca lokal ekstrem.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T5", "titleId": "Pembentukan dan Tipe Presipitasi", "introId": "Topik ini menjelaskan mekanisme tumbuhnya tetes hujan dan tipe presipitasi menurut gaya naikan udara, dengan penekanan konveksi tropis.",
+      "subtopics": [
+        {"id": "B02-T5-S1", "titleId": "Proses tumbukan-penggabungan (collision-coalescence)", "explanationId": "Pada awan tropis hangat, tetes besar jatuh lebih cepat dan menumbuk serta menggabungkan tetes kecil hingga tumbuh menjadi tetes hujan. Mekanisme ini dominan di Indonesia sehingga hujan konvektif lebat dapat terjadi tanpa melibatkan proses es.", "misconception": null},
+        {"id": "B02-T5-S2", "titleId": "Proses kristal es Bergeron", "explanationId": "Pada awan dingin lintang sedang, uap air terdeposisi pada kristal es karena tekanan uap jenuh di atas es lebih rendah, sehingga kristal tumbuh dengan mengambil uap dari tetes air superdingin. Proses Bergeron menjadi dasar pembentukan hujan pada awan campuran.", "misconception": null},
+        {"id": "B02-T5-S3", "titleId": "Presipitasi konvektif, frontal, dan orografik", "explanationId": "Hujan konvektif muncul dari pemanasan lokal dan bersifat lebat singkat, hujan frontal menyertai bidang pertemuan antarmassa udara, dan hujan orografik terjadi saat udara terpaksa naik di pegunungan. Di Indonesia, lereng angin datang Pegunungan Bukit Barisan jauh lebih basah daripada sisi bayang hujannya.", "misconception": null},
+        {"id": "B02-T5-S4", "titleId": "Pengukuran hujan dan estimasi areal", "explanationId": "Ombrometer dan penakar hujan mencatat hujan titik dengan akurat, sementara radar cuaca memetakan distribusi spasialnya secara terus-menerus. Rata-rata hujan areal DAS dihitung dengan poligon Thiessen atau isohyet untuk kebutuhan hidrologi dan prakiraan.", "misconception": null},
+        {"id": "B02-T5-S5", "titleId": "Konveksi dalam di benua maritim", "explanationId": "Benua maritim Indonesia memicu konveksi dalam yang terorganisasi dalam sistem hujan mesoskala, sering menguat pada malam hari di atas laut lepas pantai. Fenomena ini menjadi fokus penelitian meteorologi tropis dunia dan kunci prediksi hujan lokal Indonesia.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T6", "titleId": "Sistem Tekanan dan Angin", "introId": "Topik ini membahas gaya-gaya penggerak angin dan pola sirkulasi berskala lokal hingga regional, termasuk pembalikan monsun.",
+      "subtopics": [
+        {"id": "B02-T6-S1", "titleId": "Gaya gradien tekanan dan gaya Coriolis", "explanationId": "Angin bertiup dari tekanan tinggi ke tekanan rendah dengan kekuatan ditentukan gradien tekanan, sementara gaya Coriolis membelokkan gerakannya ke kanan di belahan utara dan ke kiri di belahan selatan. Kedua gaya ini menjadi dasar pemahaman gerak udara berskala besar.", "misconception": "Menganggap gaya Coriolis sebagai penyebab gerak angin, padahal ia hanya membelokkan arah gerak yang sudah ada."},
+        {"id": "B02-T6-S2", "titleId": "Angin geostrofik dan angin gradien", "explanationId": "Ketika gaya Coriolis menyeimbangkan gaya gradien tekanan, angin bergerak sejajar isobar sebagai angin geostrofik, dan dengan kelengkungan aliran ia menjadi angin gradien. Aproksimasi ini bermanfaat membaca peta sinoptik tingkat atas.", "misconception": null},
+        {"id": "B02-T6-S3", "titleId": "Angin darat-laut dan angin gunung katabatik", "explanationId": "Pemanasan dan pendinginan yang berbeda antara darat dan laut menghasilkan angin laut pada siang hari serta angin darat pada malam hari, sementara pendinginan lereng menggerakkan angin turun katabatik ke lembah. Sirkulasi lokal ini sering memicu hujan sore di kota-kota pantai Indonesia.", "misconception": null},
+        {"id": "B02-T6-S4", "titleId": "Pembalikan arah angin monsun", "explanationId": "Perbedaan pemanasan benua Asia dan Australia membalik arah angin antara musim monsun barat pada Desember hingga Februari dan monsun timur pada Juni hingga Agustus di Indonesia. Pembalikan ini mengendalikan pembagian musim hujan dan kemarau kepulauan.", "misconception": null},
+        {"id": "B02-T6-S5", "titleId": "Observasi angin dan anemometri", "explanationId": "Anemometer cup dan anemometer sonik mengukur kelajuan angin, sedangkan penunjuk arah angin menentukan orientasinya, dengan profil angin atas diamati menggunakan balon pilot. Data angin mendukung prakiraan cuaca, keselamatan aviasi-maritim, dan penilaian potensi energi angin.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T7", "titleId": "Massa Udara, Front, dan Sistem Tropis", "introId": "Topik ini membahas pembentukan massa udara, dinamika front di lintang sedang, dan sistem cuaca tropis yang paling relevan bagi Indonesia.",
+      "subtopics": [
+        {"id": "B02-T7-S1", "titleId": "Wilayah sumber dan sifat massa udara", "explanationId": "Massa udara memperoleh sifat dari wilayah sumbernya, misalnya massa maritim tropis yang basah dan hangat serta massa kontinental kutub yang dingin dan kering. Interaksi antarmassa udara menjadi pemicu utama cuaca signifikan di lintang sedang.", "misconception": null},
+        {"id": "B02-T7-S2", "titleId": "Front dingin, hangat, dan teroklusi", "explanationId": "Front adalah bidang pertemuan dua massa udara dengan perbedaan sifat yang tajam; front dingin membawa hujan badai yang cepat, sedangkan front hangat menghasilkan hujan lapisan yang panjang. Oklusi terjadi ketika front dingin melampaui front hangat dalam siklus hidup siklon.", "misconception": null},
+        {"id": "B02-T7-S3", "titleId": "Siklon gelombang lintang sedang", "explanationId": "Model siklon Norwegia menggambarkan perkembangan siklon gelombang dari front yang diam, menguat, teroklusi, hingga meluruh. Sistem ini mengendalikan cuaca lintang sedang, dan sisa pengaruhnya dapat terasa di Indonesia melalui gelombang dingin dari Siberia pada bulan Desember hingga Februari.", "misconception": null},
+        {"id": "B02-T7-S4", "titleId": "Gelombang timur dan struktur siklon tropis", "explanationId": "Gelombang timur adalah gangguan tekanan rendah yang bergerak dari timur ke barat dan dapat memicu hujan lebat di wilayah Indonesia. Siklon tropis berkembang dengan mata, dinding mata, dan band hujan spiral, membutuhkan perairan hangat sekitar di atas 26 derajat Celsius serta rotasi yang cukup kuat.", "misconception": null},
+        {"id": "B02-T7-S5", "titleId": "Badai guntur dan garis squall", "explanationId": "Badai guntur berkembang melalui tahap kumulusan, matang, dan meluruh dengan arus naik dan turun yang kuat, serta dapat terorganisasi menjadi garis squall yang bergerak cepat membawa hujan deras dan angin kencang. Indonesia termasuk wilayah dengan aktivitas badai guntur tertinggi di dunia.", "misconception": null}
+      ]},
+    {"topic_id": "B02-T8", "titleId": "Observasi, Prakiraan, dan Peran BMKG", "introId": "Topik ini menjelaskan alur dari pengamatan atmosfer hingga penerbitan prakiraan dan peringatan dini oleh BMKG.",
+      "subtopics": [
+        {"id": "B02-T8-S1", "titleId": "Stasiun sinoptik permukaan dan kode SYNOP", "explanationId": "Stasiun sinoptik mencatat tekanan, suhu, kelembapan, angin, dan cuaca pada waktu-waktu baku dunia, lalu mengenkodenya dalam pesan SYNOP untuk pertukaran data global. Ketepatan pengkodean menentukan kualitas analisis peta cuaca internasional.", "misconception": null},
+        {"id": "B02-T8-S2", "titleId": "Jaringan radiosonde dan observasi atas", "explanationId": "Peluncuran radiosonde secara berkala di stasiun tertentu memetakan struktur atmosfer atas untuk analisis kestabilan dan adveksi. Data ini menjadi masukan utama model numerik prakiraan cuaca.", "misconception": null},
+        {"id": "B02-T8-S3", "titleId": "Radar cuaca dan citra satelit", "explanationId": "Radar Doppler mendeteksi reflektivitas tetes hujan untuk memantau posisi dan intensitas sel badai, sedangkan satelit geostasioner mengamati pola awan luas tanpa henti. Gabungan keduanya menjadi mata utama pemantauan cuaca di wilayah Indonesia yang luas dan berpulau.", "misconception": null},
+        {"id": "B02-T8-S4", "titleId": "Metode prakiraan: numerik, statistik, nowcasting", "explanationId": "Prakiraan numerik mengandalkan model dinamika atmosfer, prakiraan statistik memakai hubungan historis antara prediktor dan target, dan nowcasting memprediksi rentang beberapa jam ke depan dari ekstrapolasi radar dan satelit. Kombinasi metode memberikan hasil terbaik untuk rentang waktu yang berbeda.", "misconception": null},
+        {"id": "B02-T8-S5", "titleId": "Layanan dan peringatan dini BMKG", "explanationId": "BMKG menyelenggarakan layanan meteorologi penerbangan, maritim, dan pertanian serta menerbitkan peringatan dini badai, gelombang tinggi, dan cuaca ekstrem bagi masyarakat. Keberadaan BMKG menjadikan Indonesia bagian dari sistem observasi dan peringatan dunia di bawah payung WMO.", "misconception": null}
+      ]}
+  ],
+  "practicalExercises": [
+    {"title": "Pengamatan permukaan dan pengkodean SYNOP", "task": "Mahasiswa melakukan pengamatan elemen cuaca permukaan pada waktu baku, mengukur suhu, tekanan, angin, dan awan, lalu mengkodekan hasilnya ke format SYNOP dan menafsirkan kode teman sebaya."},
+    {"title": "Analisis sounding Skew-T log-P", "task": "Menggunakan data radiosonde BMKG, mahasiswa menggambar dan menganalisis diagram Skew-T log-P, menghitung indeks kestabilan, serta menilai potensi konveksi dan pembentukan badai."},
+    {"title": "Interpretasi citra satelit dan radar", "task": "Mahasiswa menafsirkan citra satelit inframerah dan visibel serta produk radar cuaca untuk mengidentifikasi sistem hujan, memprediksi arah geraknya, dan menyusun prakiraan nowcasting singkat."},
+    {"title": "Klasifikasi awan dari foto lapangan", "task": "Mahasiswa memotret awan selama satu pekan, mengidentifikasi genera awan menurut klasifikasi internasional, dan mengaitkan jenis awan dengan keadaan cuaca yang menyertainya."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan lapse rate lingkungan, adiabatik kering, dan adiabatik basah serta hubungannya dengan kestabilan atmosfer.", "type": "konsep"},
+    {"q": "Jika suhu permukaan sekitar 31 derajat Celsius dan titik embun 25 derajat Celsius, perkirakan ketinggian dasar awan konvektif dengan anggaran selisih suhu-titik embun menurut sekitar 2 derajat Celsius per kilometer dan jelaskan langkah perhitungannya.", "type": "numerik"},
+    {"q": "Analisislah mengapa Indonesia memiliki intensitas badai guntur yang sangat tinggi namun kejadian siklon tropisnya relatif jarang, dan apa implikasinya bagi prakiraan cuaca nasional.", "type": "esai"},
+    {"q": "Uraikan mekanisme proses tumbukan-penggabungan dan proses kristal es Bergeron dalam pembentukan hujan beserta kondisi awan masing-masing.", "type": "konsep"},
+    {"q": "Evaluasi peran BMKG dalam sistem peringatan dini cuaca ekstrem Indonesia dan usulkan penguatan yang paling strategis.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Mengira kelembapan relatif tinggi pasti langsung menghasilkan hujan tanpa mempertimbangkan naikan udara.",
+    "Mencampuradukkan efek rumah kaca dengan penipisan lapisan ozon.",
+    "Menganggap angin berskala besar mengalir tepat melintang isobar dari tekanan tinggi ke rendah tanpa memperhitungkan gaya Coriolis.",
+    "Menganggap semua awan gelap pasti menghasilkan hujan deras tepat di lokasi pengamat.",
+    "Keliru menentukan arah putaran angin di sekitar pusat tekanan rendah di belahan selatan, yang seharusnya searah jarum jam."
+  ],
+  "conceptualSummary": "Meteorologi menjelaskan keadaan atmosfer dan fenomena cuaca melalui hukum radiasi, termodinamika, dan dinamika fluida. Komposisi dan struktur atmosfer menentukan cara energi matahari diserap dan didistribusikan, sementara proses kelembapan dan kondensasi menghasilkan awan serta presipitasi melalui mekanisme konveksi, front, dan orografi. Sistem tekanan dan angin, dari sirkulasi lokal darat-laut hingga pembalikan monsun Asia-Australia, mengatur pola cuaca regional Indonesia. Kemampuan observasi sinoptik, interpretasi radar dan satelit, serta prakiraan numerik menjadikan meteorologi ilmu terapan yang langsung menyelamatkan jiwa melalui layanan BMKG. Pada akhirnya, memahami cuaca tropis benua maritim adalah kunci menghadapi ekstrem hujan, badai, dan bahaya hidrometeorologis di Indonesia.",
+  "textbooks": [
+    "Ahrens, C. D. (2019). Meteorology Today. Cengage Learning.",
+    "Barry, R. G. and Chorley, R. J. (2016). Atmosphere, Weather and Climate. Routledge.",
+    "Lutgens, F. K. and Tarbuck, E. J. (2019). The Atmosphere: An Introduction to Meteorology. Pearson.",
+    "Wallace, J. M. and Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey. Academic Press."
+  ],
+  "software": ["GrADS", "MetPy", "Python", "R", "Google Earth"],
+  "competenciesId": [
+    "Membaca dan mengkodekan pengamatan sinoptik dengan benar",
+    "Menganalisis sounding dan menafsirkan kestabilan atmosfer",
+    "Mengidentifikasi sistem cuaca dari data satelit dan radar",
+    "Menyusun prakiraan sederhana dan peringatan cuaca",
+    "Menghubungkan proses cuaca tropis dengan kondisi Indonesia"
+  ],
+  "finalCompetency": "Mahasiswa mampu menjelaskan proses atmosfer secara fisik, mengolah data observasi sinoptik, dan menyiapkan prakiraan serta peringatan cuaca yang relevan bagi kebutuhan Indonesia."
+}

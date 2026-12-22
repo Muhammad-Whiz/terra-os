@@ -1,0 +1,172 @@
+{
+  "code": "C-01",
+  "title": "Population Geography",
+  "nameId": "Geografi Penduduk",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Penduduk mengkaji distribusi spasial, komposisi, pertumbuhan, dan pergerakan penduduk serta kaitannya dengan lingkungan dan pembangunan. Mata kuliah ini menganalisis pola penduduk Indonesia dan dunia menggunakan data sensus, registrasi, dan survei seperti Sensus Penduduk BPS, SUPAS, dan Susenas. Mahasiswa memetakan kepadatan dan distribusi penduduk dengan kontras antara konsentrasi di Pulau Jawa dan wilayah luar Jawa. Dinamika penduduk ditafsirkan melalui komponen fertilitas, mortalitas, dan migrasi. Mahasiswa menyusun piramida penduduk, menghitung rasio ketergantungan, mengevaluasi proyeksi, serta memahami daya dukung, penduduk optimum, dan transisi demografi. Aplikasi di Indonesia mencakup program KB, transmigrasi, penuaan penduduk, urbanisasi, dan kaitan penduduk-pembangunan-lingkungan sebagai bekal karier perencanaan wilayah dan analisis kependudukan.",
+  "deepIntroduction": "Penduduk adalah subjek sekaligus objek sentral dalam geografi manusia karena setiap fenomena spasial, dari penggunaan lahan hingga kebutuhan infrastruktur, pada akhirnya berakar pada jumlah, sebaran, dan karakteristik manusia yang menempati ruang. Perspektif geografi penduduk berbeda dari demografi murni karena selalu menanyakan dimensi spasial: di mana penduduk tinggal, mengapa terkonsentrasi di tempat tertentu, dan bagaimana pergerakan antarwilayah mengubah lanskap. Di Indonesia, pertanyaan ini sangat relevan karena kontras yang tajam antara Pulau Jawa yang menampung lebih dari separuh penduduk nasional dengan wilayah luar Jawa yang luas namun jarang penduduknya. Data Sensus Penduduk BPS, SUPAS, dan Susenas menjadi perangkat utama untuk membaca pola tersebut secara objektif.\nMata kuliah ini membangun kemampuan analitis yang berlapis: mahasiswa belajar membaca sumber data kependudukan, menghitung indikator dasar seperti kepadatan, laju pertumbuhan, dan rasio ketergantungan, lalu menafsirkannya dengan teori transisi demografi, model Malthusian, dan kerangka bonus demografi. Pemahaman tersebut dihubungkan dengan kebijakan nyata di Indonesia, mulai dari program keluarga berencana yang berjalan sejak awal 1970-an, transmigrasi, hingga proyeksi penduduk yang dipakai Bappeda dalam perencanaan fasilitas umum. Pada akhirnya, mahasiswa diharapkan mampu menghubungkan dinamika penduduk dengan isu lingkungan dan pembangunan, misalnya daya dukung wilayah, urbanisasi, dan penuaan penduduk, sehingga analisis kependudukan tidak berhenti pada angka tetapi bermakna bagi perencanaan ruang.",
+  "objectivesId": [
+    "Menjelaskan ruang lingkup geografi penduduk dan sumber data kependudukan resmi",
+    "Memetakan dan menafsirkan distribusi serta kepadatan penduduk Indonesia dan dunia",
+    "Menerapkan teori transisi demografi pada pertumbuhan penduduk Indonesia dan global",
+    "Menyusun dan menafsirkan piramida umur-jenis kelamin serta rasio ketergantungan",
+    "Mengevaluasi kebijakan penduduk termasuk program KB dan transmigrasi di Indonesia",
+    "Menilai interaksi penduduk-lingkungan-pembangunan dan konsep daya dukung"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Kepadatan penduduk", "en": "Population density", "def": "Rasio jumlah penduduk terhadap luas wilayah, biasanya dinyatakan dalam jiwa per kilometer persegi, yang menunjukkan intensitas hunian wilayah secara kasar."},
+    {"term": "Kepadatan fisiologis", "en": "Physiological density", "def": "Jumlah penduduk per satuan lahan pertanian produktif, memberi gambaran tekanan penduduk terhadap lahan yang benar-benar menghasilkan pangan."},
+    {"term": "Transisi demografi", "en": "Demographic transition", "def": "Proses perubahan historis dari kondisi kelahiran dan kematian tinggi menuju keduanya rendah, disertai perubahan laju pertumbuhan dan struktur umur penduduk."},
+    {"term": "Piramida penduduk", "en": "Population pyramid", "def": "Grafik batang berbentuk piramida yang menggambarkan komposisi penduduk menurut kelompok umur dan jenis kelamin untuk membaca sejarah demografi suatu wilayah."},
+    {"term": "Rasio ketergantungan", "en": "Dependency ratio", "def": "Perbandingan penduduk usia muda dan lanjut usia terhadap penduduk usia produktif yang menunjukkan beban tanggungan ekonomi penduduk usia kerja."},
+    {"term": "Daya dukung lingkungan", "en": "Carrying capacity", "def": "Kemampuan maksimum suatu wilayah dalam mendukung kehidupan penduduk berdasarkan ketersediaan lahan, air, pangan, dan sumber daya lain tanpa degradasi."},
+    {"term": "Penduduk optimum", "en": "Optimum population", "def": "Jumlah penduduk yang ideal bagi suatu wilayah sehingga output ekonomi per kapita atau kesejahteraan mencapai tingkat tertinggi dengan sumber daya yang ada."},
+    {"term": "Proyeksi penduduk", "en": "Population projection", "def": "Perhitungan kondisi penduduk masa depan berdasarkan asumsi fertilitas, mortalitas, dan migrasi yang digunakan sebagai masukan perencanaan."},
+    {"term": "Bonus demografi", "en": "Demographic dividend", "def": "Peluang pertumbuhan ekonomi yang muncul ketika proporsi penduduk usia produktif jauh melebihi penduduk tidak produktif, dengan syarat kualitas sumber daya manusia memadai."},
+    {"term": "Pencacahan sensus", "en": "Census enumeration", "def": "Proses pengumpulan data seluruh penduduk suatu negara pada periode tertentu dengan cakupan penuh dan acuan waktu tunggal."}
+  ],
+  "theoriesId": [
+    "Teori Transisi Demografi (Notestein)",
+    "Model Malthusian dan Neo-Malthusian",
+    "Teori Transisi Mobilitas Zelinsky",
+    "Kerangka Bonus Demografi",
+    "Hipotesis Intensifikasi Boserup"
+  ],
+  "applicationsId": [
+    "Penyusunan profil penduduk provinsi untuk perencanaan Bappeda",
+    "Pemetaan kepadatan dan distribusi penduduk dari data sensus",
+    "Peramalan kebutuhan fasilitas sekolah dan pusat kesehatan",
+    "Evaluasi kinerja regional program KB keluarga berencana"
+  ],
+  "indonesiaExamples": [
+    {"title": "Sensus Penduduk 2020 (SP2020)", "location": "Seluruh Indonesia, BPS", "detail": "SP2020 mencatat penduduk Indonesia sebanyak sekitar 270,2 juta jiwa dengan laju pertumbuhan rata-rata 1,25 persen per tahun selama periode 2010-2020. SP2020 menjadi sensus pertama yang menggabungkan pencacahan online, data administrasi, dan pencacahan lapangan long form."},
+    {"title": "Konsentrasi penduduk di Pulau Jawa", "location": "Jawa vs luar Jawa", "detail": "Menurut SP2020, lebih dari separuh penduduk Indonesia, sekitar 56 persen, tinggal di Pulau Jawa yang luasnya hanya sekitar tujuh persen wilayah nasional. Kontras ini mendasari kebijakan pengembangan wilayah luar Jawa dan pembicaraan pemindahan ibu kota negara."},
+    {"title": "Program Keluarga Berencana (KB)", "location": "Nasional, koordinasi BKKBN sejak awal 1970-an", "detail": "Program KB nasional yang dikoordinasikan BKKBN berkontribusi menurunkan angka fertilitas total dari sekitar lima anak per wanita pada awal 1970-an menjadi sekitar dua anak pada era 2010-2020, menandai keberhasilan transisi fertilitas Indonesia."},
+    {"title": "Transmigrasi Jawa ke luar Jawa", "location": "Antara lain Lampung, Sumatera Selatan, Kalimantan, Papua", "detail": "Program transmigrasi yang berakar dari era kolonial dan diperbesar pada masa Repelita memindahkan penduduk dari Jawa yang padat ke pulau-pulau lain. Lampung merupakan contoh klasik di mana penduduk transmigran mengubah lanskap agraris dan komposisi penduduk provinsi tersebut."}
+  ],
+  "internationalExample": "Sebaran penduduk dunia terkonsentrasi pada empat kluster utama, yaitu Asia Timur, Asia Selatan, Eropa, dan Amerika Utara bagian timur, sementara wilayah seperti Sahara, Australia bagian dalam, dan Siberia termasuk non-ecumene karena batas iklim dan tanah. Kontras India dan Jepang dalam tahap transisi demografi sering dipakai untuk membandingkan implikasi struktur umur yang berbeda.",
+  "topics": [
+    {
+      "topic_id": "C01-T1",
+      "titleId": "Ruang Lingkup dan Sumber Data",
+      "introId": "Topik ini memperkenalkan ruang lingkup geografi penduduk dan sistem data kependudukan yang menjadi fondasi seluruh analisis, mulai dari sensus nasional, registrasi vital, survei sampel, hingga dataset internasional beserta isu kualitas datanya.",
+      "subtopics": [
+        {"id": "C01-T1-S1", "titleId": "Sistem sensus BPS: Sensus Penduduk", "explanationId": "BPS melaksanakan Sensus Penduduk setiap sepuluh tahun sejak 1961, dengan SP2020 sebagai sensus pertama yang mengombinasikan pencacahan online, data administrasi, dan pencacahan lapangan. Sensus memberikan gambaran jumlah, sebaran, dan karakteristik penduduk hingga tingkat desa sehingga menjadi acuan utama perencanaan. Mahasiswa belajar membaca desain pencacahan, satuan wilayah, serta batasan cakupan sensus.", "misconception": "Sering disalahpahami bahwa sensus bebas kesalahan; kenyataannya undercount dan kesalahan cakupan tetap mungkin terjadi sehingga hasil sensus juga perlu dievaluasi."},
+        {"id": "C01-T1-S2", "titleId": "Registrasi vital dan catatan sipil", "explanationId": "Registrasi vital mencakup pencatatan peristiwa kelahiran, kematian, perkawinan, dan perceraian melalui layanan catatan sipil dan Dinas Kependudukan dan Pencatatan Sipil. Data ini bersifat kontinu sehingga berguna untuk pemantauan tahunan, tetapi kelengkapannya bervariasi antardaerah. Selisih antara peristiwa vital dan pencatatannya menjadi indikator penting kualitas sistem administrasi kependudukan.", "misconception": "Registrasi vital sering dianggap sama lengkapnya dengan sensus; padahal banyak peristiwa lahir mati di daerah terpencil yang belum tercatat sehingga tingkat kelengkapan harus selalu diuji."},
+        {"id": "C01-T1-S3", "titleId": "Survei sampel: SUPAS dan Susenas", "explanationId": "SUPAS atau Survei Penduduk Antar Sensus mengisi celah informasi di antara dua sensus, sedangkan Susenas mengumpulkan data kesejahteraan sosial secara tahunan. Keduanya berbasis sampel sehingga hasilnya dinyatakan dengan tingkat kesalahan sampling. Selain itu SDKI atau survei demografi dan kesehatan menyediakan indikator fertilitas dan mortalitas yang detail.", "misconception": "Angka survei sampel sering dipakai seolah-olah merupakan hitungan sensus penuh; mahasiswa harus ingat bahwa hasil survei mengandung ketidakpastian sampling yang harus dilaporkan."},
+        {"id": "C01-T1-S4", "titleId": "Dataset demografi PBB dan internasional", "explanationId": "PBB melalui World Population Prospects menyediakan estimasi dan proyeksi penduduk untuk semua negara dengan metodologi yang seragam. Dataset seperti UN Demographic Yearbook dan database sensus dunia memungkinkan perbandingan internasional. Sumber ini berguna ketika data nasional tidak lengkap atau ketika penelitian membutuhkan kerangka waktu yang sebanding antarnegara.", "misconception": null},
+        {"id": "C01-T1-S5", "titleId": "Kualitas data, undercount dan koreksi", "explanationId": "Kualitas data kependudukan diuji melalui evaluasi cakupan dan isi, misalnya dengan post enumeration survey, analisis rasio jenis kelamin menurut umur, dan deteksi misreporting umur. Koreksi seperti smoothing distribusi umur dan estimasi tidak langsung dipakai saat data cacat. Kemampuan menilai kualitas data membedakan analisis kependudukan yang kredibel dari yang menyesatkan.", "misconception": "Umur berakhiran angka bulat 0 atau 5 sering dikepang (age heaping) dan bila tidak dikoreksi akan mendistorsi piramida penduduk."}
+      ]
+    },
+    {
+      "topic_id": "C01-T2",
+      "titleId": "Distribusi dan Kepadatan",
+      "introId": "Topik ini membahas pola sebaran penduduk di dunia dan Indonesia, konsep dan pengukuran kepadatan dalam beberapa varian, teknik pemetaan choropleth, serta faktor fisik dan sosial yang menjelaskan pola distribusi.",
+      "subtopics": [
+        {"id": "C01-T2-S1", "titleId": "Kluster penduduk dunia dan ecumene", "explanationId": "Penduduk dunia tidak tersebar merata melainkan terkonsentrasi pada kluster besar di Asia Timur, Asia Selatan, dan Eropa. Istilah ecumene menyebut wilayah bumi yang layak dihuni secara permanen, sedangkan non-ecumene mencakup gurun ekstrem, tundra, dan dataran tinggi kasar. Pola ini mencerminkan batas lingkungan serta sejarah pertanian dan peradaban.", "misconception": "Wilayah luas sering diasosiasikan dengan penduduk banyak; kenyataannya negara terluas justru sering berpenduduk jarang karena batas iklim dan relief."},
+        {"id": "C01-T2-S2", "titleId": "Konsentrasi Jawa versus luar Jawa", "explanationId": "Pulau Jawa menampung lebih dari separuh penduduk Indonesia dengan kepadatan yang jauh di atas rata-rata nasional, sementara wilayah seperti Papua dan Maluku sangat jarang penduduknya. Konsentrasi ini berakar pada kesuburan tanah vulkanik, sejarah sawah, dan pengembangan infrastruktur kolonial hingga kini. Ketimpangan sebaran ini menjadi alasan utama kebijakan transmigrasi dan pembangunan wilayah, termasuk rencana pemindahan ibu kota negara.", "misconception": null},
+        {"id": "C01-T2-S3", "titleId": "Kepadatan kasar, fisiologis dan agraris", "explanationId": "Kepadatan kasar membagi total penduduk dengan seluruh luas wilayah, kepadatan fisiologis membaginya dengan lahan pertanian produktif, dan kepadatan agraris menghubungkan penduduk petani dengan lahan yang diusahakan. Tiga ukuran ini menghasilkan pesan yang berbeda tentang tekanan penduduk terhadap lahan. Negara seperti Mesir terlihat jarang secara kasar namun sangat padat secara fisiologis karena penduduknya menumpuk di sepanjang Nil.", "misconception": "Kepadatan kasar sering dipakai tunggal untuk mengklaim tekanan penduduk, padahal tanpa melihat basis lahan produktif kesimpulannya bisa menyesatkan."},
+        {"id": "C01-T2-S4", "titleId": "Pemetaan choropleth kepadatan Indonesia", "explanationId": "Peta choropleth mewarnai satuan wilayah administratif sesuai nilai kepadatan dalam kelas-kelas tertentu. Pemilihan klasifikasi seperti kuantil atau natural break sangat memengaruhi kesan visual pola kepadatan. Praktiknya mahasiswa menggambar peta kepadatan penduduk provinsi atau kabupaten Indonesia dari data SP2020 menggunakan QGIS atau perangkat digital lain.", "misconception": null},
+        {"id": "C01-T2-S5", "titleId": "Faktor penjelas distribusi: iklim, relief, tanah", "explanationId": "Distribusi penduduk dijelaskan oleh faktor fisik seperti iklim, relief, kesuburan tanah, dan ketersediaan air, serta faktor sosial seperti kesempatan kerja, sejarah kolonisasi, dan kebijakan pemerintah. Tanah vulkanik subur dan pola sawah menjelaskan konsentrasi penduduk Jawa dan Bali. Pada saat yang sama faktor ekonomi modern membuat kota-kota besar menarik penduduk jauh melampaui daya tarik lingkungan fisiknya.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C01-T3",
+      "titleId": "Pertumbuhan Penduduk Dunia dan Indonesia",
+      "introId": "Topik ini menelusuri sejarah pertumbuhan penduduk global dan Indonesia, konsep waktu penggandaan dan momentum pertumbuhan, serta diferensial laju pertumbuhan antarprovinsi sebagai dasar pemahaman dinamika demografi.",
+      "subtopics": [
+        {"id": "C01-T3-S1", "titleId": "Tonggak pertumbuhan global dan laju", "explanationId": "Penduduk dunia mencapai satu miliar sekitar awal abad ke-19, tiga miliar pada 1960, dan lebih dari delapan miliar pada era 2020-an. Laju pertumbuhan global puncaknya terjadi pada akhir 1960-an lalu menurun perlahan, meski jumlah tambahan penduduk absolut masih besar. Mengetahui tonggak ini membantu mahasiswa menempatkan pengalaman Indonesia dalam konteks demografi dunia.", "misconception": null},
+        {"id": "C01-T3-S2", "titleId": "Sensus Indonesia sejak 1930", "explanationId": "Sensus penduduk di wilayah Indonesia dimulai dari sensus kolonial 1930, kemudian dilanjutkan secara berkala sejak 1961, 1971, 1980, 1990, 2000, 2010, dan SP2020. Rangkaian ini memungkinkan rekonstruksi tren pertumbuhan jangka panjang lebih dari sembilan dekade. Perubahan metodologi antarsensus harus dipahami agar perbandingan antarperiode tetap sah.", "misconception": null},
+        {"id": "C01-T3-S3", "titleId": "Waktu penggandaan dan momentum pertumbuhan", "explanationId": "Waktu penggandaan adalah perkiraan masa yang diperlukan penduduk berlipat ganda pada laju pertumbuhan tertentu, kira-kira 70 dibagi laju pertumbuhan dalam persen. Momentum pertumbuhan menjelaskan mengapa penduduk tetap tumbuh meski fertilitas sudah turun, karena struktur umur yang masih muda menghasilkan kelahiran banyak. Kedua konsep ini menunjukkan bahwa kebijakan penduduk bekerja dengan jeda waktu yang panjang.", "misconception": "Banyak yang mengira penurunan fertilitas langsung menghentikan pertumbuhan penduduk; kenyataannya momentum demografi membuat pertumbuhan berlanjut puluhan tahun setelahnya."},
+        {"id": "C01-T3-S4", "titleId": "Diferensial pertumbuhan antarprovinsi", "explanationId": "Laju pertumbuhan penduduk sangat berbeda antarprovinsi Indonesia karena selisih fertilitas, mortalitas, dan terutama migrasi. Provinsi seperti Papua dan Kepulauan Riau tumbuh jauh lebih cepat daripada Jawa Tengah yang fertilitasnya rendah dan out-migration tinggi. Diferensial ini menggeser komposisi politik, anggaran, dan kebutuhan layanan antarwilayah.", "misconception": null},
+        {"id": "C01-T3-S5", "titleId": "Tren historis penduduk Indonesia", "explanationId": "Penduduk kepulauan Indonesia tumbuh dari sekitar 60 juta pada sensus 1930 menjadi sekitar 270 juta pada SP2020. Laju pertumbuhan memuncak pada era 1970-an sekitar dua persen per tahun lalu menurun seiring keberhasilan program KB dan transisi demografi. Nitisastro dan studi-studi sejarah kependudukan menjadi rujukan klasik untuk membaca tren ini.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C01-T4",
+      "titleId": "Transisi Demografi dan Komponen Penduduk",
+      "introId": "Topik ini menguraikan teori transisi demografi klasik dan perdebatan transisi kedua, lalu membahas penurunan fertilitas dan mortalitas di Indonesia serta migrasi sebagai komponen demografi ketiga.",
+      "subtopics": [
+        {"id": "C01-T4-S1", "titleId": "Tahapan transisi demografi klasik", "explanationId": "Transisi demografi klasik menggambarkan pergeseran dari kondisi kelahiran dan kematian tinggi dengan pertumbuhan lambat, menuju fase kematian menurun dengan pertumbuhan cepat, dan akhirnya kelahiran-kematian rendah dengan pertumbuhan mendekati nol. Setiap tahap dicirikan struktur umur dan kebijakan yang berbeda. Model ini menjadi kerangka dasar menafsirkan pengalaman Indonesia yang kini berada di tahap lanjut.", "misconception": "Model transisi sering dianggap otomatis dan linier; dalam praktik kebijakan, ekonomi, dan budaya sangat menentukan kecepatan transisi tiap negara."},
+        {"id": "C01-T4-S2", "titleId": "Debat transisi demografi kedua", "explanationId": "Tesis transisi demografi kedua mencatat bahwa di negara maju fertilitas turun di bawah tingkat penggantian disertai perubahan pola keluarga seperti perkawinan tertunda dan perceraian. Debatnya menyentuh apakah pola serupa akan muncul di negara berkembang termasuk Indonesia yang fertilitasnya mendekati tingkat penggantian. Topik ini melatih sikap kritis terhadap generalisasi teori.", "misconception": null},
+        {"id": "C01-T4-S3", "titleId": "Penurunan fertilitas di Indonesia", "explanationId": "Fertilitas Indonesia turun tajam dari rata-rata sekitar lima anak per wanita pada 1970-an menjadi sekitar dua anak pada era 2010-an, dipengaruhi program KB, pendidikan wanita, dan urbanisasi. Penurunan tidak merata karena provinsi seperti Papua masih jauh lebih tinggi daripada Jawa dan Sumatera. Diferensial ini memengaruhi jendela bonus demografi dan kebutuhan layanan reproduksi kesehatan di tiap wilayah.", "misconception": null},
+        {"id": "C01-T4-S4", "titleId": "Transisi mortalitas dan perubahan epidemiologis", "explanationId": "Mortalitas Indonesia menurun signifikan sejak pertengahan abad ke-20, tercermin pada naiknya harapan hidup dari sekitar empat puluh tahun menjadi lebih dari tujuh puluh tahun. Pola penyakit bergeser dari penyakit menular dan kekurangan gizi ke penyakit tidak menular seperti jantung dan diabetes. Transisi epidemiologis ini mengubah kebutuhan sistem kesehatan dan struktur penyebab kematian.", "misconception": null},
+        {"id": "C01-T4-S5", "titleId": "Migrasi sebagai komponen demografi ketiga", "explanationId": "Selain fertilitas dan mortalitas, migrasi mengubah jumlah dan komposisi penduduk suatu wilayah, terutama pada tingkat subnasional. Urbanisasi di Indonesia didorong kuat oleh migrasi desa-kota yang membuat kota-kota besar tumbuh lebih cepat daripada pertumbuhan alaminya. Karakteristik migran yang terpilih, umumnya muda dan terdidik, membuat dampak migrasi pada struktur umur daerah asal dan tujuan berbeda arah.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C01-T5",
+      "titleId": "Struktur Penduduk",
+      "introId": "Topik ini fokus pada komposisi penduduk menurut umur dan jenis kelamin, pengukuran rasio ketergantungan, indeks penuaan, jendela bonus demografi Indonesia, serta kontras struktur penduduk perkotaan dan pedesaan.",
+      "subtopics": [
+        {"id": "C01-T5-S1", "titleId": "Piramida umur-jenis kelamin dan pembacaan kohort", "explanationId": "Piramida penduduk menggambarkan persentase tiap kelompok umur menurut jenis kelamin sehingga sejarah demografi dapat dibaca dari bentuknya. Bentuk dasar piramida menandakan fertilitas tinggi, bentuk silinder menandakan transisi lanjut, dan bentuk kerucut terbalik menandakan penuaan. Lekukan atau tonjolan tertentu merefleksikan kohort yang mengalami kelaparan, baby boom, atau gelombang migrasi.", "misconception": "Bentuk piramida sering ditafsir tanpa memeriksa kualitas data umur; age heaping bisa membuat lekukan palsu pada grafik."},
+        {"id": "C01-T5-S2", "titleId": "Rasio ketergantungan anak, lanjut usia dan total", "explanationId": "Rasio ketergantungan menghitung perbandingan penduduk usia muda dan usia lanjut terhadap penduduk usia produktif, baik dipisah per kelompok maupun digabung sebagai rasio total. Indikator ini menunjukkan beban ekonomi yang harus ditanggung penduduk usia kerja. Penurunan rasio ketergantungan anak menjadi dasar munculnya bonus demografi di Indonesia.", "misconception": null},
+        {"id": "C01-T5-S3", "titleId": "Rasio jenis kelamin dan indeks penuaan", "explanationId": "Rasio jenis kelamin membandingkan jumlah penduduk laki-laki dan perempuan, biasanya per seratus, dan berubah sepanjang umur karena migrasi dan mortalitas diferensial. Indeks penuaan mengukur perbandingan penduduk lanjut usia terhadap penduduk muda untuk memantau proses ageing. Indonesia sudah memasuki tahap penuaan penduduk dengan proporsi lansia yang terus meningkat, menuntut kesiapan sistem jaminan sosial.", "misconception": null},
+        {"id": "C01-T5-S4", "titleId": "Jendela bonus demografi Indonesia", "explanationId": "Indonesia diproyeksikan menikmati periode bonus demografi sekitar tahun 2020 hingga 2035 ketika penduduk usia produktif mendominasi struktur umur. Peluang ini hanya terwujud bila kualitas penduduk produktif tinggi melalui pendidikan, kesehatan, dan penciptaan lapangan kerja. Jika gagal, situasi dapat berubah menjadi beban demografi berupa pengangguran massal.", "misconception": null},
+        {"id": "C01-T5-S5", "titleId": "Kontras struktur perkotaan-pedesaan", "explanationId": "Wilayah perkotaan umumnya didominasi penduduk usia kerja karena seleksi migrasi yang menarik orang muda, sedangkan desa sering mengalami kehilangan generasi muda sehingga proporsi lansia dan anak menonjol. Kontras ini terlihat jelas ketika membandingkan piramida penduduk Jakarta dengan piramida desa di Jawa Tengah. Implikasinya berbeda: kota butuh fasilitas kerja dan hunian, desa butuh layanan lansia dan pendidikan dasar.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C01-T6",
+      "titleId": "Daya Dukung, Kebijakan dan Pembangunan",
+      "introId": "Topik penutup menghubungkan analisis kependudukan dengan kebijakan: konsep daya dukung dan penduduk optimum, debat pangan-penduduk, sejarah program KB, penggunaan proyeksi dalam perencanaan, serta kaitan penduduk-lingkungan dan keberlanjutan.",
+      "subtopics": [
+        {"id": "C01-T6-S1", "titleId": "Konsep daya dukung dan penduduk optimum", "explanationId": "Daya dukung mengukur kemampuan wilayah menopang penduduk berdasarkan lahan, air, dan sumber daya lain, sedangkan penduduk optimum menunjukkan jumlah penduduk yang memaksimalkan kesejahteraan. Keduanya bersifat dinamis karena teknologi dan pola konsumsi berubah. Penerapannya di Indonesia muncul dalam kajian daya dukung lingkungan untuk perencanaan ruang Provinsi dan Kabupaten.", "misconception": "Daya dukung sering dipandang angka tetap; padahal kapasitas bisa ditingkatkan teknologi atau justru menurun karena degradasi lingkungan."},
+        {"id": "C01-T6-S2", "titleId": "Debat pangan-penduduk Malthusian dan Neo-Malthusian", "explanationId": "Malthus menyatakan penduduk tumbuh geometris sementara pangan tumbuh aritmetis sehingga terjadi check berupa kelaparan dan kemiskinan. Neo-Malthusian modern menghidupkan kekhawatiran tersebut dalam isu lingkungan dan perubahan iklim, sementara Boserup membantah dengan argumen bahwa tekanan penduduk mendorong intensifikasi pertanian. Debat ini mengajarkan mahasiswa menimbang bukti empiris dari dua sisi.", "misconception": null},
+        {"id": "C01-T6-S3", "titleId": "Sejarah program KB keluarga berencana", "explanationId": "Program keluarga berencana nasional Indonesia dirintis sejak awal 1970-an melalui lembaga yang kini bernama BKKBN, dengan slogan dua anak cukup dan jaringan pelayanan hingga desa. Program ini menjadi salah satu kontributor utama penurunan fertilitas Indonesia yang diakui internasional. Era desentralisasi dan perubahan sosial menuntut penyesuaian strategi KB, termasuk penanganan unmet need di provinsi dengan fertilitas tinggi.", "misconception": null},
+        {"id": "C01-T6-S4", "titleId": "Penggunaan proyeksi penduduk dalam perencanaan", "explanationId": "Proyeksi penduduk menjadi dasar perencanaan kebutuhan sekolah, pusat kesehatan, rumah, air, dan energi di tingkat nasional hingga kabupaten. BPS dan Bappenas menyusun proyeksi komponen dengan skenario fertilitas, mortalitas, dan migrasi. Kualitas keputusan perencanaan bergantung pada ketepatan asumsi sehingga pemahaman sensitivitas proyeksi sangat penting.", "misconception": "Proyeksi sering dipandang ramalan pasti; kenyataannya adalah skenario berbasis asumsi yang wajib diuji sensitivitasnya."},
+        {"id": "C01-T6-S5", "titleId": "Kaitan penduduk-lingkungan dan keberlanjutan", "explanationId": "Pertumbuhan dan sebaran penduduk memengaruhi tekanan terhadap hutan, air, dan lahan, sebagaimana terlihat pada deforestasi akibat ekspansi permukiman dan pertanian. Pada saat yang sama perubahan lingkungan memengaruhi kesehatan dan pergerakan penduduk, misalnya bencana yang memicu perpindahan. Kerangka penduduk-pembangunan-lingkungan membantu menganalisis interaksi dua arah ini secara berkelanjutan.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Menyusun piramida penduduk provinsi", "task": "Unduh data penduduk menurut kelompok umur dan jenis kelamin dari publikasi SP2020 BPS untuk satu provinsi pilihan, lalu buat piramida penduduk di Excel dan tulis interpretasi bentuknya serta implikasi bagi layanan pendidikan dan kesehatan."},
+    {"title": "Peta choropleth kepadatan penduduk", "task": "Hitung kepadatan kasar setiap kabupaten/kota di satu provinsi dari data luas dan jumlah penduduk, kemudian buat peta choropleth di QGIS dengan tiga alternatif klasifikasi dan bandingkan bagaimana pilihan kelas mengubah kesan pola sebaran."},
+    {"title": "Proyeksi penduduk metode komponen", "task": "Lakukan proyeksi penduduk kabupaten lima tahun ke depan dengan metode komponen sederhana menggunakan asumsi laju pertumbuhan dan migrasi, lalu uji sensitivitas hasil terhadap perubahan asumsi."},
+    {"title": "Survei struktur penduduk desa", "task": "Lakukan survei kecil di satu desa atau kelurahan untuk mencatat komposisi umur dan jenis kelamin sampel rumah tangga, bandingkan polanya dengan data desa di BPS, dan jelaskan dampak migrasi yang tampak dari struktur tersebut."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan kepadatan kasar, kepadatan fisiologis, dan kepadatan agraris beserta contoh situasi ketika masing-masing paling informatif.", "type": "konsep"},
+    {"q": "Hitung laju pertumbuhan penduduk suatu kabupaten yang penduduknya meningkat dari 500.000 menjadi 580.000 jiwa dalam sepuluh tahun, lalu tentukan perkiraan waktu penggandaannya.", "type": "numerik"},
+    {"q": "Analisislah bagaimana transisi demografi Indonesia memengaruhi peluang dan risiko bonus demografi periode 2020-2035 dengan mengaitkan teori dan bukti data.", "type": "esai"},
+    {"q": "Evaluasilah efektivitas program keluarga berencana Indonesia dalam menurunkan fertilitas dan identifikasi tantangan penerapannya di provinsi dengan fertilitas tinggi.", "type": "esai"},
+    {"q": "Apa yang dimaksud dengan undercount dalam sensus dan mengapa evaluasi kualitas data penting sebelum analisis kependudukan digunakan untuk perencanaan?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Menggunakan kepadatan kasar sebagai satu-satunya ukuran tekanan penduduk tanpa memperhatikan basis lahan produktif.",
+    "Menganggap hasil survei sampel seperti Susenas atau SUPAS setara akurasi sensus tanpa memperhitungkan kesalahan sampling.",
+    "Menafsirkan bentuk piramida penduduk tanpa memeriksa adanya age heaping atau kesalahan pelaporan umur.",
+    "Mengira penurunan fertilitas langsung menghentikan pertumbuhan penduduk dan mengabaikan momentum demografi.",
+    "Memperlakukan proyeksi penduduk sebagai ramalan pasti dan tidak menguji sensitivitas asumsi yang mendasarinya."
+  ],
+  "conceptualSummary": "Geografi Penduduk membaca manusia sebagai variabel spasial: jumlah, sebaran, komposisi, dan pergerakan penduduk membentuk dan dibentuk oleh ruang. Sumber data resmi seperti Sensus Penduduk BPS, SUPAS, dan Susenas menyediakan fondasi pengukuran, namun kualitas data selalu harus dievaluasi. Transisi demografi menjelaskan perubahan fertilitas dan mortalitas Indonesia dari pertumbuhan cepat era 1970-an menuju fertilitas rendah dan penuaan penduduk kini. Konsep kepadatan, rasio ketergantungan, momentum pertumbuhan, dan bonus demografi menjadi alat membaca struktur penduduk secara kritis. Pada akhirnya analisis kependudukan bermuara pada kebijakan: KB, transmigrasi, dan proyeksi perencanaan yang menuntut pemahaman daya dukung serta keberlanjutan lingkungan.",
+  "textbooks": [
+    "Weeks, J. R. (2015). Population: An Introduction to Concepts and Issues. Cengage Learning.",
+    "Haupt, A. and Kane, T. T. (2004). Population Handbook. Population Reference Bureau.",
+    "Newell, C. (1986). Methods and Models in Demography. Guilford Press.",
+    "Nitisastro, W. (1970). Population Trends in Indonesia. Cornell University Press.",
+    "Fouberg, E., Murphy, A. and de Blij, H. (2015). Human Geography: People, Place, and Culture. Wiley."
+  ],
+  "software": [
+    "Excel",
+    "QGIS",
+    "R (demography packages)",
+    "Spectrum/DemProj"
+  ],
+  "competenciesId": [
+    "Menafsirkan statistik kependudukan resmi",
+    "Menyusun peta dan piramida penduduk",
+    "Menjelaskan kebijakan penduduk dalam konteks Indonesia",
+    "Mengevaluasi proyeksi untuk perencanaan",
+    "Mengomunikasikan laporan analisis kependudukan"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis distribusi, struktur, dan dinamika penduduk Indonesia berbasis data resmi dan menerjemahkannya menjadi masukan kebijakan penduduk dan perencanaan wilayah."
+}

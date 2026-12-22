@@ -1,0 +1,155 @@
+{
+ "code": "D-05",
+ "division": "Geology and Earth Sciences",
+ "title": "Plate Tectonics and Geodynamics (Tektonik Lempeng dan Geodinamika)",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 5-6",
+ "credits": "3 SKS",
+ "description": "Plate Tectonics and Geodynamics develops the kinematic and dynamic theory that unifies earth science. The course reviews lithosphere-asthenosphere rheology, isostasy, plate kinematics on a sphere, and the three boundary classes - divergent, convergent, and transform - with their characteristic structures, magmatism, and seismicity. It treats subduction zones in detail, along with hotspots and mantle plumes, and the Wilson cycle from continental rifting through ocean opening, closure, and orogeny. Historical evidence from Wegener's continental drift to seafloor spreading and the Vine-Matthews hypothesis is reinterpreted in modern plate terms. The framework is then applied to Indonesia: the Sunda Shelf microcontinent, the Banda arc-continent collision, the Molucca Sea collision complex, the Sulawesi triple junction region, and the Neogene tectonic evolution of the archipelago.",
+ "objectives": [
+  "Explain lithosphere-asthenosphere rheology and isostasy",
+  "Compute relative plate motions with Euler poles",
+  "Characterize divergent, convergent, and transform boundaries",
+  "Evaluate hotspot and Wilson cycle evidence",
+  "Analyze Indonesian tectonic systems and their evolution"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Structural Geology",
+  "Physics (mechanics)"
+ ],
+ "topics": [
+  {
+   "title": "Lithosphere and Rheology",
+   "subtopics": [
+    "Lithosphere versus asthenosphere",
+    "Isostasy: Airy and Pratt models",
+    "Flexural rigidity of plates",
+    "Heat flow and geotherms",
+    "Mantle convection debate"
+   ]
+  },
+  {
+   "title": "Plate Kinematics",
+   "subtopics": [
+    "Euler poles and rotations on a sphere",
+    "Relative plate motion vectors",
+    "GPS geodesy and plate velocities",
+    "Plate reconstruction methods",
+    "Paleomagnetism as kinematic evidence"
+   ]
+  },
+  {
+   "title": "Divergent and Transform Boundaries",
+   "subtopics": [
+    "Continental rifting and passive margins",
+    "Mid-ocean ridges and seafloor spreading",
+    "Transform faults and fracture zones",
+    "Oceanic plateaus",
+    "Rift and sag basin development"
+   ]
+  },
+  {
+   "title": "Convergent Boundaries and Subduction",
+   "subtopics": [
+    "Benioff zones and slab geometry",
+    "Arc magmatism and accretionary wedges",
+    "Back-arc basins",
+    "Obduction and ophiolites",
+    "Continent-continent collision"
+   ]
+  },
+  {
+   "title": "Hotspots and the Wilson Cycle",
+   "subtopics": [
+    "Mantle plume hypothesis",
+    "Hotspot tracks and aseismic ridges",
+    "Stages of the Wilson cycle",
+    "Supercontinent cycles",
+    "Large igneous provinces"
+   ]
+  },
+  {
+   "title": "Historical Development of the Theory",
+   "subtopics": [
+    "Wegener's continental drift",
+    "Seafloor spreading: Hess, Vine-Matthews",
+    "Plate paradigm consolidation in the 1960s",
+    "Mobilism versus fixism",
+    "Modern refinements: microplates, diffuse deformation"
+   ]
+  },
+  {
+   "title": "Indonesian Tectonics",
+   "subtopics": [
+    "Sunda Shelf and the Sundaland block",
+    "Banda arc-continent collision",
+    "Molucca Sea collision complex",
+    "Sulawesi triple junction region",
+    "Neogene evolution and palinspastic reconstructions"
+   ]
+  }
+ ],
+ "concepts": [
+  "Lithosphere",
+  "Asthenosphere",
+  "Subduction",
+  "Wilson cycle",
+  "Euler pole",
+  "Hotspot",
+  "Accretionary wedge",
+  "Back-arc basin",
+  "Triple junction",
+  "Sunda Shelf",
+  "Banda arc"
+ ],
+ "theories": [
+  "Plate tectonics theory",
+  "Wilson cycle",
+  "Mantle plume hypothesis",
+  "Isostasy models (Airy, Pratt, flexure)",
+  "Vine-Matthews seafloor spreading hypothesis"
+ ],
+ "applications": [
+  "Seismic and tsunami source analysis",
+  "Mineral exploration targeting by tectonic setting",
+  "Geothermal field siting",
+  "Basin evolution studies for hydrocarbons"
+ ],
+ "labs": [
+  "Plate motion vector calculations",
+  "Paleomagnetic pole reconstruction exercise",
+  "Magnetic anomaly profile interpretation",
+  "Tectonic map analysis of Southeast Asia"
+ ],
+ "fieldwork": [
+  "Field visit to tectonically active terrain",
+  "Fault scarp and terrace offset observation"
+ ],
+ "software": [
+  "GPlates",
+  "Stereonet (Allmendinger)",
+  "GPS velocity processing tools (introductory)",
+  "QGIS",
+  "Google Earth Pro"
+ ],
+ "textbooks": [
+  "Turcotte, D. L., & Schubert, G. (2014). Geodynamics (3rd ed.). Cambridge University Press.",
+  "Kearey, P., Klepeis, K. A., & Vine, F. J. (2009). Global Tectonics (3rd ed.). Wiley-Blackwell.",
+  "Cox, A., & Hart, R. B. (1986). Plate Tectonics: How It Works. Blackwell Scientific Publications.",
+  "Frisch, W., Meschede, M., & Blakey, R. C. (2011). Plate Tectonics: Continental Drift and Mountain Building. Springer.",
+  "Condie, K. C. (2011). Earth as an Evolving Planetary System (2nd ed.). Elsevier."
+ ],
+ "competencies": [
+  "Explain plate boundary processes",
+  "Compute relative plate motions",
+  "Interpret paleomagnetic and geodetic evidence",
+  "Reconstruct past plate configurations",
+  "Analyze Indonesian tectonic systems"
+ ],
+ "advanced": [
+  "Numerical geodynamic modeling",
+  "Seismic tomography of the mantle",
+  "Southeast Asian tectonic reconstructions"
+ ]
+}

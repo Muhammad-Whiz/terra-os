@@ -1,0 +1,153 @@
+{
+ "code": "A-03",
+ "division": "Foundations of Geography",
+ "title": "Principles, Concepts, and Approaches in Geography (Prinsip, Konsep, dan Pendekatan Geografi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1-2",
+ "credits": "2 SKS",
+ "description": "This course systematizes the principles, core concepts, and analytic approaches that give geography its methodological identity. It reviews the classical Indonesian didactic triad - prinsip penyebaran (distribution), prinsip korrelasi (interrelation), and prinsip deskripsi (description) - alongside the international canon of spatial concepts. Students learn to operationalize location, distance, direction, region, scale, space, place, landscape, movement, accessibility, and interaction as analytic variables, and to select among spatial analysis, ecological, regional complex (kompleks kewilayahan), and dynamic physical and dynamic social approaches. The course trains explicit formulation of geographic questions - what, where, why, and so what - and demonstrates through Indonesian case studies of urbanization, plantation agriculture, and coastal disaster risk how each approach frames evidence, explanation, and prescription differently.",
+ "objectives": [
+  "Apply the distribution, correlation, and description principles to cases",
+  "Operationalize core geographic concepts in analysis",
+  "Select appropriate approaches for specific geographic problems",
+  "Formulate explicit geographic questions and hypotheses",
+  "Synthesize explanations that integrate several approaches"
+ ],
+ "prerequisites": [
+  "Introduction to Geography"
+ ],
+ "topics": [
+  {
+   "title": "Geographic Principles (Prinsip Geografi)",
+   "subtopics": [
+    "Prinsip penyebaran: distribution of phenomena",
+    "Prinsip korrelasi: interrelation among phenomena",
+    "Prinsip deskripsi: description before explanation",
+    "The Indonesian didactic corpus in textbooks",
+    "From principles to geographic questions"
+   ]
+  },
+  {
+   "title": "Core Concepts I: Location and Distance",
+   "subtopics": [
+    "Absolute versus relative location",
+    "Distance: metric, cost, cognitive",
+    "Direction and orientation",
+    "Accessibility and connectivity",
+    "Site and situation"
+   ]
+  },
+  {
+   "title": "Core Concepts II: Space and Region",
+   "subtopics": [
+    "Space: absolute, relative, relational",
+    "Place and sense of place",
+    "Region: formal, functional, perceptual",
+    "Scale: local to global",
+    "Landscape as integrative object"
+   ]
+  },
+  {
+   "title": "Core Concepts III: Interaction and Movement",
+   "subtopics": [
+    "Movement and flows",
+    "Spatial interaction and gravity ideas",
+    "Distance decay",
+    "Diffusion of innovations",
+    "Networks and connectivity"
+   ]
+  },
+  {
+   "title": "Approaches in Geographic Analysis",
+   "subtopics": [
+    "Spatial analysis approach",
+    "Ecological approach (man-environment)",
+    "Regional complex (kompleks kewilayahan) approach",
+    "Dynamic physical approach",
+    "Dynamic social approach"
+   ]
+  },
+  {
+   "title": "Choosing and Combining Approaches",
+   "subtopics": [
+    "Framing what-where-why questions",
+    "Matching approach to research problem",
+    "Case: urban growth in Indonesian cities",
+    "Case: plantation and paddy land-use change",
+    "Case: disaster risk in coastal zones"
+   ]
+  },
+  {
+   "title": "Geographic Explanation and Synthesis",
+   "subtopics": [
+    "Description, analysis, interpretation, prescription",
+    "Modeling and generalization",
+    "Levels of analysis from individual to global",
+    "Writing geographic arguments",
+    "Ethics and values in geographic research"
+   ]
+  }
+ ],
+ "concepts": [
+  "Distribution",
+  "Correlation",
+  "Location",
+  "Distance decay",
+  "Region",
+  "Scale",
+  "Space and place",
+  "Landscape",
+  "Accessibility",
+  "Spatial interaction",
+  "Kompleks kewilayahan"
+ ],
+ "theories": [
+  "Tobler's First Law of Geography",
+  "Central place theory (Christaller)",
+  "Von Thunen's agricultural location model",
+  "Determinism versus possibilism",
+  "Systems and ecological frameworks"
+ ],
+ "applications": [
+  "Local government spatial profiling",
+  "School geography lesson design",
+  "Regional development problem analysis",
+  "Environmental and hazard assessment frameworks"
+ ],
+ "labs": [
+  "Applying the three principles to one Indonesian case",
+  "Concept mapping of geographic core concepts",
+  "Comparative case analysis by approach",
+  "Structured geographic question formulation"
+ ],
+ "fieldwork": [
+  "Village-level observation using the monographic frame",
+  "Market or transit-hub interaction survey"
+ ],
+ "software": [
+  "QGIS",
+  "Google Earth Pro",
+  "Microsoft Excel",
+  "Concept-mapping tools (e.g., XMind)",
+  "ArcGIS Online"
+ ],
+ "textbooks": [
+  "Getis, A., Getis, J., & Fellmann, J. D. (2018). Introduction to Geography (15th ed.). McGraw-Hill Education.",
+  "Abler, R., Adams, J. S., & Gould, P. (1972). Spatial Organization: The Geographer's View of the World. Prentice Hall.",
+  "Johnston, R. J., Gregory, D., Pratt, G., & Watts, M. (Eds.). (2000). The Dictionary of Human Geography (4th ed.). Blackwell.",
+  "Sumaatmadja, S. (1981). Studi Geografi: Suatu Pendekatan dan Analisis Keruangan. Penerbit ITB.",
+  "Haggett, P. (1965). Locational Analysis in Human Geography. Edward Arnold."
+ ],
+ "competencies": [
+  "Apply distribution, correlation, and description principles",
+  "Operationalize core geographic concepts",
+  "Select appropriate analytic approaches",
+  "Formulate rigorous geographic questions",
+  "Synthesize multi-approach explanations"
+ ],
+ "advanced": [
+  "Spatial econometrics and regional science",
+  "Landscape and political ecology",
+  "Geographic ontology and GIScience theory"
+ ]
+}

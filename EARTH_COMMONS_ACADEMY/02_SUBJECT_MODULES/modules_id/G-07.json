@@ -1,0 +1,411 @@
+{
+  "code": "G-07",
+  "title": "Image Classification and Accuracy Assessment (Klasifikasi Citra)",
+  "nameId": "Klasifikasi Citra dan Penilaian Akurasi",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Klasifikasi mengubah citra menjadi peta tematik penutupan lahan, dan mata kuliah ini membahas rantai lengkap dari data pelatihan hingga akurasi yang dapat dipertahankan. Metode terbimbing seperti maximum likelihood, minimum distance, dan support vector machine dikontraskan dengan klaster tak terbimbing ISODATA dan K-means, kemudian diperluas ke pembelajaran mesin berupa decision tree, random forest, dan pengantar jaringan saraf. Analisis citra berbasis objek (OBIA) memperkenalkan segmentasi dan fitur kontekstual untuk mosaik pemilik kecil Indonesia yang kompleks. Pemrosesan pasca klasifikasi mencakup filter mayoritas, rekoding, dan desain hierarki kelas yang selaras dengan skema nasional. Penilaian akurasi menjadi pusat mata kuliah: desain sampel, matriks konfusi, akurasi keseluruhan, akurasi producer dan user, serta kappa. Studi kasus mengikuti pemetaan penutupan lahan nasional KLHK dan praktik integrasi BIG.",
+  "deepIntroduction": "Klasifikasi adalah jembatan antara data spektral dan keputusan kebijakan: peta penutupan lahan menjadi dasar alokasi ruang, pelaporan karbon, dan pengendalian deforestasi. Mata kuliah ini memulai dari desain: skema kelas dan hierarki mengikuti standar nasional seperti kelas penutupan lahan KLHK, keputusan satuan analisis antara piksel dan objek, serta pemilihan ruang fitur dan pita. Mahasiswa kemudian menguasai klasifikasi terbimbing dari asumsi Gauss maximum likelihood, metrik jarak minimum distance dan Mahalanobis, hingga support vector machine yang memisahkan kelas dengan margin maksimal. Sisi tak terbimbing dilatih melalui K-means dan ISODATA dengan pelabelan klaster dan penyempurnaan.\n\nBagian modern menghadirkan pembelajaran mesin: decision tree yang terbaca, random forest dengan kepentingan variabel, pengantar jaringan saraf dan CNN, serta disiplin anti-overfitting melalui validasi silang. Untuk mosaik pemilik kecil Indonesia, OBIA menyediakan segmentasi dengan parameter skala, fitur spektral, spasial, dan kontekstual, serta pilihan antara rule set dan terbimbing. Seluruh rantai ditutup dengan disiplin yang sering diabaikan: penilaian akurasi. Mahasiswa merancang sampel verifikasi stratified random, menyusun matriks konfusi, menghitung akurasi keseluruhan, producer, user, dan kappa, lalu menafsirkan kesalahan kelas secara jujur mengikuti praktik pemetaan nasional KLHK dan integrasi data BIG.",
+  "objectivesId": [
+    "Mengumpulkan dan mengevaluasi lokus pelatihan dengan diagnostik separabilitas",
+    "Menerapkan klasifikasi terbimbing: maximum likelihood, minimum distance, SVM",
+    "Menjalankan ISODATA dan K-means tak terbimbing serta melabeli klaster",
+    "Menggunakan decision tree, random forest, dan pengantar jaringan saraf",
+    "Melakukan segmentasi dan klasifikasi berbasis objek (OBIA)",
+    "Merancang sampling dan melaporkan akurasi dengan matriks konfusi"
+  ],
+  "prerequisitesId": [
+    "Pengolahan Citra Digital",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Lokus pelatihan",
+      "en": "Training site",
+      "def": "Area yang diketahui kelasnya untuk melatih klasifikator terbimbing; mutu dan keberagamannya menentukan mutu klasifikasi akhir."
+    },
+    {
+      "term": "Separabilitas",
+      "en": "Separability",
+      "def": "Ukuran keterpisahan antara pasangan kelas di ruang fitur; nilai rendah menandakan kelas sulit dibedakan sehingga fitur harus diubah atau kelas digabung."
+    },
+    {
+      "term": "Klasifikator maximum likelihood",
+      "en": "Maximum likelihood classifier",
+      "def": "Klasifikator statistik yang mengasumsikan distribusi Gauss tiap kelas dan menetapkan piksel ke kelas dengan probabilitas terbesar."
+    },
+    {
+      "term": "ISODATA",
+      "en": "ISODATA",
+      "def": "Algoritma klasterisasi tak terbimbing yang beriterasi membagi dan menggabungkan klaster hingga konvergen, lalu klaster dilabeli menjadi kelas."
+    },
+    {
+      "term": "Random forest",
+      "en": "Random forest",
+      "def": "Ensemble pohon keputusan yang memilih fitur dan sampel secara acak; kekuatannya pada robust terhadap overfitting dan kemampuan mengukur kepentingan variabel."
+    },
+    {
+      "term": "Segmentasi",
+      "en": "Segmentation",
+      "def": "Proses membagi citra menjadi objek homogen berdasarkan spektral, ukuran, dan kehalusan; parameter skala menentukan rata-rata ukuran objek."
+    },
+    {
+      "term": "Analisis citra berbasis objek",
+      "en": "Object-based image analysis (OBIA)",
+      "def": "Pendekatan klasifikasi pada level objek alih-alih piksel, memanfaatkan fitur bentuk dan konteks yang unggul pada lanskap mosaik seperti pemilik kecil Indonesia."
+    },
+    {
+      "term": "Matriks konfusi",
+      "en": "Confusion matrix",
+      "def": "Tabel perbandingan kelas referensi dan kelas hasil klasifikasi yang menjadi sumber seluruh statistik akurasi dan pola kesalahan antar kelas."
+    },
+    {
+      "term": "Akurasi keseluruhan",
+      "en": "Overall accuracy",
+      "def": "Proporsi sampel yang diklasifikasi benar terhadap total sampel verifikasi; satu angka ringkas yang menutupi distribusi kesalahan antar kelas."
+    },
+    {
+      "term": "Akurasi producer",
+      "en": "Producer accuracy",
+      "def": "Proporsi piksel kelas tertentu yang diklasifikasi benar dilihat dari kelas referensi, menggambarkan seberapa baik suatu kelas dipetakan."
+    },
+    {
+      "term": "Akurasi user",
+      "en": "User accuracy",
+      "def": "Proporsi piksel yang diklasifikasi ke kelas tertentu yang benar-benar milik kelas itu, menggambarkan keandalan peta bagi pengguna kelas tersebut."
+    },
+    {
+      "term": "Koefisien kappa",
+      "en": "Kappa coefficient",
+      "def": "Statistik kesepakatan yang mengoreksi kebetulan pada matriks konfusi; dipakai luas untuk membandingkan mutu peta antar waktu dan antar metode."
+    }
+  ],
+  "theoriesId": [
+    "Teori keputusan Bayesian yang mendasari maximum likelihood",
+    "Teori pembelajaran statistik klasifikator",
+    "Teori analisis klaster",
+    "Teori sampling untuk estimasi akurasi",
+    "Teori klasifikasi fuzzy dan piksel campuran"
+  ],
+  "applicationsId": [
+    "Pemetaan penutupan lahan nasional oleh KLHK",
+    "Pemetaan padi dan perkebunan untuk perencanaan provinsi",
+    "Kelas perubahan hutan mendukung MRV REDD+",
+    "Inventarisasi penggunaan lahan perkotaan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Peta penutupan lahan nasional KLHK",
+      "location": "Seluruh Indonesia",
+      "detail": "KLHK menerbitkan peta penutupan lahan tahunan dengan skema hierarki kelas baku yang diperbarui dari kombinasi citra satelit dan interpretasi. Rantai klasifikasi, editing manual, dan penilaian akurasi menjadi referensi kelas praktik pemetaan nasional yang selalu disertai pertimbangan piksel campuran."
+    },
+    {
+      "title": "Pemetaan sawah dengan Sentinel-1/2 untuk statistik pangan",
+      "location": "Pulau Jawa dan Kalimantan",
+      "detail": "Program pemetaan sawah nasional memanfaatkan radar Sentinel-1 yang tahan awan bersama Sentinel-2 untuk mendeteksi fenologi padi. Random forest pada deret waktu berhasil memisahkan sawah irigasi dari lahan kering pada mosaik kecil pemilik yang kompleks."
+    },
+    {
+      "title": "Klasifikasi perkebunan sawit dengan OBIA",
+      "location": "Riau dan Kalimantan Barat",
+      "detail": "Perkebunan sawit menampilkan pola grid dan kanopi berumur berbeda yang sulit di klasifikasi piksel tunggal. Segmentasi OBIA memanfaatkan bentuk petak dan tekstur kanopi untuk memisahkan sawit swakelola dan korporasi beserta tahapan umurnya."
+    },
+    {
+      "title": "Pemetaan mangrove klas terdetail",
+      "location": "Segara Anakan, Cilacap dan delta Mahakam",
+      "detail": "Klasifikasi mangrove memisahkan mangrove asli, rehabilitasi, dan tambak menggunakan kombinasi NIR-SWIR dan objek segmentasi. Hasilnya menjadi dasar inventarisasi mangrove nasional dan perencanaan rehabilitasi pesisir."
+    }
+  ],
+  "internationalExample": "Pemetaan hutan global seperti Global Forest Watch yang dibangun dari arsip Landsat menggunakan random forest dan deret waktu pada skala planet dengan verifikasi berbasis sampel interpretasi visual, menjadi contoh internasional integrasi machine learning, arsip panjang, dan penilaian akurasi yang ketat.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Desain klasifikasi",
+      "introId": "Keputusan desain di awal menentukan mutu dan kompatibilitas peta dengan kebutuhan nasional.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Skema kelas dan hierarki",
+          "explanationId": "Skema kelas menyusun kategori dari umum ke detail dengan definisi operasional yang terverifikasi. Hierarki memungkinkan pelaporan berbeda level bagi kebijakan dan riset.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Skema nasional: kelas penutupan lahan KLHK",
+          "explanationId": "Skema penutupan lahan KLHK mengatur kelas hutan, semak, pertanian, perkebunan, dan terbangun dengan definisi baku. Keselarasan skema membuat peta lokal dapat dibandingkan dan digabungkan secara nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Satuan keputusan piksel versus objek",
+          "explanationId": "Klasifikasi piksel memutuskan per piksel sedangkan OBIA memutuskan per objek hasil segmentasi. Pilihan bergantung skala objek target dan heterogenitas lanskap.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Ruang fitur dan seleksi pita",
+          "explanationId": "Ruang fitur terdiri atas pita reflektan, indeks, tekstur, dan data tambahan. Seleksi fitur menurunkan dimensi dan meningkatkan separabilitas kelas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Klasifikasi terbimbing",
+      "introId": "Klasifikasi terbimbing mengandalkan pengetahuan lapangan yang diterjemahkan menjadi model.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Pengumpulan lokus pelatihan dan separabilitas",
+          "explanationId": "Lokus pelatihan dikumpulkan dari lapangan, citra resolusi tinggi, atau interpretasi, lalu diuji separabilitasnya. Kelas dengan separabilitas rendah memerlukan fitur tambahan atau definisi ulang.",
+          "misconception": "Jumlah titik pelatihan besar tidak menjamin mutu bila distribusinya tidak mewakili variasi alami tiap kelas."
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Maximum likelihood dan asumsi Gaussian",
+          "explanationId": "Maximum likelihood memodelkan tiap kelas sebagai distribusi Gaussian dan memilih probabilitas terbesar. Asumsi ini bagus untuk kelas unimodal namun lemah pada kelas campuran.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Minimum distance dan metrik Mahalanobis",
+          "explanationId": "Klasifikator jarak menetapkan piksel ke centroid terdekat dengan metrik Euclidean atau Mahalanobis yang memperhitungkan variansi. Metode ini cepat namun kurang menangani kelas saling tumpang.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Support vector machine dan margin",
+          "explanationId": "SVM mencari hyperplane pemisah dengan margin maksimal dan mendukung kernel non-linear. Keunggulannya muncul pada data dimensi tinggi dengan sampel terbatas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Klasifikasi tak terbimbing",
+      "introId": "Klasterisasi mengungkap struktur data tanpa pengetahuan awal, lalu klaster diberi makna.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Klasterisasi K-means",
+          "explanationId": "K-means beriterasi memindahkan centroid untuk meminimalkan jarak dalam klaster. Jumlah klaster ditentukan awal dan hasilnya bergantung inisialisasi.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "ISODATA iteratif pemecahan dan penggabungan",
+          "explanationId": "ISODATA menambah fleksibilitas dengan memecah klaster heterogen dan menggabungkan klaster dekat selama iterasi. Hasilnya lebih adaptif terhadap struktur data.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Pelabelan dan penyempurnaan klaster",
+          "explanationId": "Klaster hasil belum bermakna hingga dilabeli dengan bantuan citra, foto, dan lapangan. Kelas yang bercampur pada satu klaster memerlukan klasterisasi ulang atau fitur baru.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Kapan pendekatan tak terbimbing cocok",
+          "explanationId": "Pendekatan tak terbimbing berguna saat pengetahuan lapangan terbatas, eksplorasi awal, atau wilayah baru. Untuk peta kebijakan, hasil akhirnya biasanya diperbaiki dengan langkah terbimbing.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Klasifikator pembelajaran mesin",
+      "introId": "Pembelajaran mesin memperluas kemampuan klasifikasi pada data kompleks dan multi-sumber.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Decision tree dan induksi aturan",
+          "explanationId": "Decision tree membangun pemeriksaan bertingkat yang mudah dibaca dan diterjemahkan menjadi rule set. Transparansi menjadi keunggulannya untuk audit kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Ensemble random forest dan kepentingan variabel",
+          "explanationId": "Random forest menggabungkan banyak pohon acak dan memberi ukuran kepentingan variabel. Ukuran ini membantu memilih fitur dan memahami penggerak klasifikasi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Jaringan saraf dan pengantar CNN",
+          "explanationId": "Jaringan saraf menangkap pola non-linear kompleks dan CNN memanfaatkan konteks spasial citra. Kebutuhan data pelatihan besar menjadi pertimbangan utama.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Overfitting dan validasi silang",
+          "explanationId": "Model yang terlalu menyesuaikan data pelatihan gagal generalisasi, diukur dengan validasi silang dan sampel terpisah. Disiplin pemisahan data menjadi etika pemodelan.",
+          "misconception": "Melaporkan akurasi dari data pelatihan adalah overfitting yang paling sering terjadi; selalu pisahkan data verifikasi sejak awal."
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Analisis citra berbasis objek (OBIA)",
+      "introId": "OBIA meniru cara manusia membaca pola dan sangat cocok untuk lanskap mosaik Indonesia.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Algoritma segmentasi dan parameter skala",
+          "explanationId": "Segmentasi menggabungkan piksel berbasis heterogenitas dengan parameter skala, bentuk, dan kehalusan. Kalibrasi parameter dilakukan percobaan terhadap objek target.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Fitur spektral, spasial, dan kontekstual",
+          "explanationId": "Objek menyimpan rata-rata spektral, bentuk, ukuran, tekstur, dan relasi tetangga. Fitur kontekstual seperti kedekatan sungai meningkatkan diskriminasi kelas.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Rule set versus OBIA terbimbing",
+          "explanationId": "Rule set berbasis aturan eksplisit mudah dialihkan namun sulit diumumkan, OBIA terbimbing memakai sampel seperti klasifikasi piksel. Kombinasi keduanya lazim pada proyek nyata.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Keunggulan OBIA pada mosaik pemilik kecil",
+          "explanationId": "Mosaik sawah, kebun, dan pekarangan pemilik kecil menghasilkan piksel campuran yang merusak klasifikasi piksel. Objek segmentasi mampu mengikuti batas petak nyata.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Pemrosesan pasca klasifikasi",
+      "introId": "Peta mentah dari klasifikator perlu dirapikan menjadi produk yang layak terbit.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Filter mayoritas dan modal",
+          "explanationId": "Filter mayoritas menggantikan piksel soliter dengan kelas dominan tetangga sehingga peta lebih bersih. Ukuran kernel menentukan intensitas perapihan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Operasi recode, sieve, dan clump",
+          "explanationId": "Recode mengubah kode kelas, sieve menghapus poligon kecil di bawah ambang, dan clump menggabungkan piksel terputus. Operasi ini mengurangi noise tematik.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Editing manual dan pembersihan topologi",
+          "explanationId": "Interpreter mengoreksi area bermasalah berdasarkan pengetahuan lokal dan citra terbaru. Pembersihan topologi memastikan vektor akhir konsisten untuk integrasi ke peta dasar.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Format penyampaian produk",
+          "explanationId": "Produk dikirim dalam raster tematik dan vektor atribut lengkap dengan metadata serta catatan akurasi. Format yang benar memudahkan penggunaan lintas lembaga.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Penilaian akurasi",
+      "introId": "Akurasi adalah bukti kelayakan peta, bukan pelengkap administratif.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Desain sampel: verifikasi stratified random",
+          "explanationId": "Sampel verifikasi dirancang acak berstrata berdasarkan kelas atau area sehingga estimasi akurasi tidak bias. Ukuran sampel mengikuti perhitungan ketelitian target.",
+          "misconception": "Sampling verifikasi yang dipilih purposif di area mudah diakses menimbulkan bias luas yang menyesatkan pelaporan akurasi."
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Konstruksi matriks konfusi",
+          "explanationId": "Matriks konfusi menyandingkan kelas referensi dan kelas peta per sampel. Pola kesalahan antar kelas terbaca langsung dari sel off-diagonal.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Akurasi keseluruhan, producer, user, kappa",
+          "explanationId": "Empat ukuran utama melengkapi satu sama lain: keseluruhan menyeluruh, producer untuk mutu pemetaan kelas, user untuk keandalan penggunaan, kappa mengoreksi kebetulan. Pelaporan lengkap mencantumkan semuanya.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Standar pelaporan dan interpretasi kesalahan",
+          "explanationId": "Standar pelaporan mencantumkan desain sampel, definisi kelas, dan interval kepercayaan. Interpretasi kesalahan mengarahkan perbaikan fitur, data, atau skema kelas pada iterasi berikutnya.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membandingkan peta maximum likelihood dan SVM",
+      "task": "Latih klasifikasi maximum likelihood dan SVM pada scene yang sama dengan data pelatihan identik, bandingkan peta hasil secara visual dan statistik, lalu jelaskan sumber perbedaannya."
+    },
+    {
+      "title": "Menyetel random forest dan membaca kepentingan variabel",
+      "task": "Bangun random forest di Earth Engine atau R, optimasi jumlah pohon dan kedalaman, lalu interpretasi kepentingan variabel untuk menjelaskan fitur mana yang paling menentukan kelas."
+    },
+    {
+      "title": "Segmentasi mosaik sawit dengan OBIA",
+      "task": "Segmentasi area perkebunan sawit dengan kalibrasi parameter skala, klasifikasi rule set sederhana, dan bandingkan hasilnya dengan klasifikasi piksel pada area sama."
+    },
+    {
+      "title": "Membangun matriks konfusi dengan sampel stratified",
+      "task": "Rancang 200 sampel verifikasi stratified random, kumpulkan referensi dari citra resolusi tinggi, susun matriks konfusi, dan laporkan akurasi keseluruhan, producer, user, serta kappa."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan asumsi dasar klasifikator maximum likelihood dan kondisi data yang membuat asumsi tersebut gagal.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan makna akurasi producer dan akurasi user serta implikasinya bagi pengguna peta?",
+      "type": "konsep"
+    },
+    {
+      "q": "Dari matriks konfusi dua kelas berikut: kelas hutan, 90 sampel benar dan 10 salah menjadi kebun; kelas kebun, 85 benar dan 15 salah menjadi hutan. Hitung akurasi keseluruhan.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi keunggulan dan keterbatasan OBIA dibanding klasifikasi piksel untuk lanskap pemilik kecil Indonesia, dengan contoh sawit dan sawah.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang protokol penilaian akurasi untuk peta penutupan lahan provinsi yang selaras dengan skema nasional, mencakup desain sampel hingga pelaporan.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menggunakan data pelatihan yang sama untuk verifikasi sehingga akurasi melambung tak realistis.",
+    "Mengabaikan uji separabilitas dan melatih klasifikator dengan kelas yang tumpang tindih di ruang fitur.",
+    "Mengklasifikasi citra yang belum dikoreksi atmosfer dan belum dimasker awan.",
+    "Menyusun sampel verifikasi purposif tanpa desain statistik sehingga akurasi bias.",
+    "Melaporkan akurasi keseluruhan saja tanpa akurasi per kelas padahal kelas minoritas buruk."
+  ],
+  "conceptualSummary": "Klasifikasi citra mengubah nilai spektral menjadi peta tematik melalui keputusan desain, pemilihan algoritma, dan disiplin evaluasi. Klasifikator statistik, klasterisasi, pembelajaran mesin, dan OBIA menyediakan spektrum alat yang dipilih sesuai karakter lanskap dan data. Untuk lanskap pemilik kecil Indonesia, OBIA dan deret waktu menjadi kunci menangani piksel campuran. Pemrosesan pasca klasifikasi menjadikan peta layak terbit sementara penilaian akurasi berbasis sampel menjamin kredibilitasnya. Lulusan yang benar selalu menyandingkan peta dengan angka akurasi yang dapat dipertanggungjawabkan.",
+  "textbooks": [
+    "Congalton, R. G., & Green, K. (2019). Assessing the Accuracy of Remotely Sensed Data: Principles and Practices (3rd ed.). CRC Press.",
+    "Richards, J. A. (2013). Remote Sensing Digital Image Analysis (5th ed.). Springer.",
+    "Jensen, J. R. (2015). Introductory Digital Image Processing: A Remote Sensing Perspective (4th ed.). Pearson.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Blaschke, T., Lang, S., & Hay, G. (Eds.). (2008). Object-Based Image Analysis. Springer."
+  ],
+  "software": [
+    "Google Earth Engine",
+    "QGIS (SCP plugin)",
+    "R (randomForest)",
+    "ENVI",
+    "eCognition"
+  ],
+  "competenciesId": [
+    "Memilih klasifikator yang dibenarkan oleh data dan lanskap",
+    "Membangun dataset pelatihan dan verifikasi yang ketat",
+    "Menghasilkan statistik akurasi dengan sampling yang dapat dipertahankan",
+    "Menerapkan OBIA pada lanskap pemilik kecil yang kompleks",
+    "Menyelaraskan produk dengan standar klasifikasi nasional"
+  ],
+  "finalCompetency": "Mahasiswa mampu memproduksi peta tematik dari citra satelit dengan metode klasifikasi yang tepat dan penilaian akurasi yang kredibel."
+}

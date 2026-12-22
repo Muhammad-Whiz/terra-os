@@ -1,0 +1,144 @@
+{
+ "code": "D-06",
+ "division": "Geology and Earth Sciences",
+ "title": "Stratigraphy (Stratigrafi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 4-5",
+ "credits": "3 SKS",
+ "description": "Stratigraphy provides the principles and methods for organizing layered rocks in space and time. The course presents stratigraphic fundamentals - superposition, original horizontality, lateral continuity, faunal succession - and the three formal branches: lithostratigraphy (group, formation, member, bed), biostratigraphy (index fossils and biozones), and chronostratigraphy (GSSP-defined stages and the geologic time scale). Students learn to recognize and interpret unconformities, apply facies analysis and Walther's Law to reconstruct depositional environments, and construct stratigraphic columns and correlation panels. The course surveys the stratigraphic architecture of Indonesian sedimentary basins - from Paleozoic sequences of Sumatra and Borneo to Tertiary coal measures and carbonate buildups of the Sunda and Banda basins - and introduces the national stratigraphic code of the IAGI used in official formation nomenclature.",
+ "objectives": [
+  "Apply fundamental stratigraphic principles",
+  "Define and correlate lithostratigraphic units",
+  "Use biostratigraphy for age control",
+  "Interpret unconformities and sequence architecture",
+  "Construct stratigraphic columns and correlation panels"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Petrology"
+ ],
+ "topics": [
+  {
+   "title": "Stratigraphic Principles",
+   "subtopics": [
+    "Superposition and original horizontality",
+    "Lateral continuity",
+    "Faunal succession",
+    "Cross-cutting relations and inclusions",
+    "Facies concept and Walther's Law"
+   ]
+  },
+  {
+   "title": "Lithostratigraphy",
+   "subtopics": [
+    "Hierarchy: group, formation, member, bed",
+    "Type sections and boundary criteria",
+    "Formation definition practice",
+    "Lithofacies mapping",
+    "Indonesian formation nomenclature"
+   ]
+  },
+  {
+   "title": "Biostratigraphy",
+   "subtopics": [
+    "Index fossils and biozones",
+    "Foraminifera and nannofossil zonation",
+    "Palynology in tropical basins",
+    "Biozone types",
+    "Limits of biostratigraphic correlation"
+   ]
+  },
+  {
+   "title": "Chronostratigraphy and Time",
+   "subtopics": [
+    "GSSP concept and the time scale",
+    "Stages, series, and systems",
+    "Magnetostratigraphy",
+    "Chemostratigraphy and cyclostratigraphy",
+    "Radiometric calibration"
+   ]
+  },
+  {
+   "title": "Unconformities and Sequences",
+   "subtopics": [
+    "Unconformity types and recognition",
+    "Sequence stratigraphy basics",
+    "Systems tracts",
+    "Flooding and exposure surfaces",
+    "Base-level controls"
+   ]
+  },
+  {
+   "title": "Indonesian Stratigraphic Record",
+   "subtopics": [
+    "Paleozoic sequences of Sumatra and Borneo",
+    "Mesozoic terranes of eastern Indonesia",
+    "Tertiary basins: Sunda, Central Sumatra, East Java",
+    "Coal measures and carbonate buildups",
+    "Quaternary volcanic and coastal units",
+    "IAGI national stratigraphic code"
+   ]
+  }
+ ],
+ "concepts": [
+  "Lithostratigraphy",
+  "Biostratigraphy",
+  "Chronostratigraphy",
+  "Formation",
+  "Unconformity",
+  "Facies",
+  "Biozone",
+  "GSSP",
+  "Systems tract",
+  "Type section"
+ ],
+ "theories": [
+  "Principle of faunal succession",
+  "Walther's Law of facies",
+  "Sequence stratigraphy (Vail model)",
+  "Geologic time scale framework",
+  "Gradualism-catastrophism synthesis"
+ ],
+ "applications": [
+  "Hydrocarbon exploration and reservoir correlation",
+  "Coal seam correlation",
+  "Groundwater aquifer mapping",
+  "Definition of mapping units in geological surveys"
+ ],
+ "labs": [
+  "Stratigraphic column construction from logs",
+  "Fossil-based correlation exercise",
+  "Unconformity identification on maps",
+  "Facies analysis from core photographs"
+ ],
+ "fieldwork": [
+  "Measured stratigraphic section in the field",
+  "Outcrop logging and sampling for microfossils"
+ ],
+ "software": [
+  "SedLog (log drawing)",
+  "Strater (Golden Software)",
+  "QGIS",
+  "Microsoft Excel",
+  "Micropaleontological image databases"
+ ],
+ "textbooks": [
+  "Boggs, S. (2012). Principles of Sedimentology and Stratigraphy (5th ed.). Pearson.",
+  "Nichols, G. (2009). Sedimentology and Stratigraphy (2nd ed.). Wiley-Blackwell.",
+  "Prothero, D. R., & Schwab, F. (2014). Sedimentary Geology: An Introduction to Sedimentary Rocks and Stratigraphy (3rd ed.). W. H. Freeman.",
+  "Miall, A. D. (2016). Stratigraphy: A Modern Synthesis. Springer.",
+  "Salvador, A. (Ed.). (1994). International Stratigraphic Guide (2nd ed.). Geological Society of America."
+ ],
+ "competencies": [
+  "Apply stratigraphic principles to successions",
+  "Define and map lithostratigraphic units",
+  "Correlate sections with biostratigraphy",
+  "Interpret unconformities and sequences",
+  "Construct columns and correlation panels"
+ ],
+ "advanced": [
+  "Advanced sequence stratigraphy",
+  "Magnetostratigraphy and cyclostratigraphy",
+  "Southeast Asian basin stratigraphy research"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "code": "D-09",
+ "title": "Volcanology (Vulkanologi)",
+ "nameId": "Vulkanologi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 6-7",
+ "credits": "3 SKS",
+ "descriptionId": "Vulkanologi mengkaji pembentukan magma, dinamika letusan, produk vulkanik, dan mitigasi bahaya. Mata kuliah ini menjelaskan mekanisme pencairan berupa decompression, flux melting, dan transfer panas beserta evolusi magma, lalu menganalisis gaya letusan dari aktivitas efusif Hawaii hingga letusan eksplosif Strombolian, Vulcanian, dan Plinian yang dikuantifikasi melalui Volcanic Explosivity Index. Produk vulkanik seperti lava, tefra, arus kepadatan piroklastik, dan lahar serta bentang alam dari gunung perisai hingga stratovolcano dan kaldera dibahas secara sistematis. Teknik pemantauan menggabungkan seismisitas, deformasi, geokimia gas, dan penginderaan jauh menjadi penilaian multiparameter. Fokus Indonesia mencakup tektonik Cincin Api Pasifik dan letusan penting Merapi 2010, Krakatau 1883 dan 2018, Samalas 1257, Tambora 1815, serta supervulkan Toba, dengan praktik mitigasi berbasis jaringan observatorium PVMBG, peta bahaya, teknik sabo dam, dan kesiapsiagaan berbasis komunitas.",
+ "deepIntroduction": "Indonesia menghadapi salah satu tantangan vulkanik terbesar di dunia: lebih dari seratus gunung api aktif membentang di busur Sunda-Banda, dihuni oleh jutaan orang di lereng dan dataran sekitarnya. Vulkanologi menyediakan bahasa untuk memahami tantangan itu, dimulai dari pembentukan magma di mantel dan kerak, evolusi kimianya di ruang magma, naiknya magma, sampai dinamika letusan yang menentukan jenis bahaya. Mahasiswa belajar menguantifikasi letusan melalui Volcanic Explosivity Index, mengklasifikasi produk dan bentang alam, serta membaca rekaman deposit sebagai arsip letusan masa lalu. Bagian pemantauan memperkenalkan teknologi observatorium modern: seismometer, pengukuran deformasi, geokimia gas, dan satelit, yang semuanya digabung menjadi penilaian multiparameter.\n\nKeunikan kuliah ini adalah pengaitan teori dengan sejarah letusan Indonesia yang luar biasa kaya: Merapi 2010 dengan arus piroklastik dan lahar; Krakatau 1883 dan runtuhnya flank Anak Krakatau 2018 yang memicu tsunami; letusan Samalas 1257 di Lombok yang menandai abad ke-13 secara global; Tambora 1815 yang menjadi letusan terbesar era historis dan menyebabkan tahun tanpa musim panas; hingga supervulkan Toba yang membentuk kaldera raksasa di Sumatra. Praktik mitigasi juga dibahas serius: peta bahaya dan zonasi, level status PVMBG, sabo dam untuk kendali lahar, kesiapsiagaan komunitas, serta manajemen risiko penerbangan dan pariwisata. Mahasiswa diharapkan keluar dari kuliah ini dengan kemampuan menafsirkan data pemantauan dan mengomunikasikan risiko kepada masyarakat.",
+ "objectivesId": [
+  "Menjelaskan mekanisme pembentukan magma dan dinamika letusan.",
+  "Mengklasifikasi gaya letusan menggunakan Volcanic Explosivity Index (VEI).",
+  "Mengidentifikasi produk vulkanik dan bentang alam dari rekaman lapangan.",
+  "Menafsirkan aliran data pemantauan untuk penilaian aktivitas vulkanik.",
+  "Menilai bahaya vulkanik dan menerapkan kerangka mitigasi PVMBG di Indonesia."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Petrologi (D-03)",
+  "Tektonik Lempeng dan Geodinamika (D-05)"
+ ],
+ "conceptsId": [
+  {"term": "VEI", "en": "Volcanic Explosivity Index", "def": "Skala 0-8 untuk mengukur besaran letusan berdasarkan volume tefra dan tinggi kolom, acuan baku perbandingan letusan global."},
+  {"term": "Arus piroklastik", "en": "pyroclastic flow", "def": "Arus kepadatan campuran gas dan piroklastik panas yang merambat cepat menuruni lereng, bahaya letusan yang paling mematikan."},
+  {"term": "Lahar", "en": "lahar", "def": "Aliran lumpur vulkanik yang terbentuk saat material vulkanik bercampur air, dapat terjadi bertahun-tahun setelah letusan."},
+  {"term": "Tefra", "en": "tephra", "def": "Seluruh produk piroklastik yang terlempar udara dari abu hingga bom vulkanik; endapannya diendapkan sebagai fall deposit."},
+  {"term": "Kaldera", "en": "caldera", "def": "Cekungan besar akibat runtuhnya atap ruang magma setelah letusan masif, contoh terbesarnya Toba di Sumatra."},
+  {"term": "Stratovolcano", "en": "stratovolcano", "def": "Gunung api berlapis lava dan piroklastik dengan profil curam yang khas busur subduksi, seperti Merapi dan Semeru."},
+  {"term": "Flux melting", "en": "flux melting", "def": "Pencairan mantel yang dipicu masuknya air dan volatil dari lempeng yang menunjam, mekanisme utama vulkanisme busur Indonesia."},
+  {"term": "Letusan Vulcanian", "en": "Vulcanian eruption", "def": "Letusan eksplosif sedang dengan kolom pendek dan proyektil batu, ciri fase awal banyak gunung api Indonesia."},
+  {"term": "Sabo dam", "en": "sabo dam", "def": "Bendungan kontrol sedimen di jalur lahar untuk menahan material dan memperlambat aliran, teknik mitigasi khas Merapi."},
+  {"term": "Level status", "en": "alert level", "def": "Tingkat status aktivitas gunung api PVMBG dari Normal hingga Awas yang menuntun keputusan perlindungan masyarakat."},
+  {"term": "PVMBG", "en": "Pusat Vulkanologi dan Mitigasi Bencana Geologi", "def": "Institusi nasional yang memantau gunung api Indonesia melalui jaringan observatorium dan menerbitkan peta bahaya serta laporan status."}
+ ],
+ "theoriesId": [
+  "Volcanic Explosivity Index (Newhall & Self, 1982): mengukur besaran letusan dari volume tefra dan tinggi kolom sehingga letusan lintas zaman dan lintas negara dapat dibandingkan.",
+  "Model dinamika arus piroklastik: menjelaskan arus kepadatan sebagai aliran gravitasi dua fase dengan perambatan, pengendapan, dan bahaya jarak jauh yang menentukan zonasi.",
+  "Teori evolusi ruang magma: kristalisasi fraksional, pengayaan volatil, dan mixing magma mengendalikan komposisi serta energi letusan.",
+  "Kerangka manajemen krisis vulkanik: menyusun siklus mitigasi dari pemantauan, penilaian, keputusan status, evakuasi, hingga pemulihan pasca-letusan."
+ ],
+ "applicationsId": [
+  "Zonasi bahaya vulkanik untuk tata ruang dan perencanaan permukiman.",
+  "Dukungan advisori abu penerbangan (VAAC) untuk keselamatan penerbangan.",
+  "Eksplorasi panas bumi pada sistem vulkanik aktif.",
+  "Mitigasi teknik lahar melalui sabo dam dan kanal."
+ ],
+ "indonesiaExamples": [
+  {"title": "Letusan Merapi 2010", "location": "Merapi, Yogyakarta dan Jawa Tengah", "detail": "Letusan Merapi 2010 menghasilkan arus piroklastik besar yang merayap melebihi jarak letusan sebelumnya dan menimbulkan ratusan korban jiwa, disertai lahar besar pada musim hujan berikutnya. Peningkatan pemantauan intensif dan evakuasi massal oleh tim observatorium menyelamatkan puluhan ribu jiwa, menjadi studi krisis vulkanik terpenting di Indonesia."},
+  {"title": "Krakatau 1883 dan runtuh Anak Krakatau 2018", "location": "Selat Sunda", "detail": "Letusan Krakatau 1883 menghancurkan pulau, menyebarkan abu ke seluruh dunia, dan memicu tsunami besar yang menewaskan puluhan ribu orang. Runtuhnya flank Anak Krakatau pada 2018 memicu kembali tsunami di Selat Sunda, mengingatkan bahwa bahaya vulkanik dapat hadir tanpa letusan eksplosif besar."},
+  {"title": "Samalas 1257 dan Tambora 1815", "location": "Rinjani-Samalas, Lombok dan Tambora, Sumbawa", "detail": "Letusan Samalas 1257 di kaldera Rinjani kini diidentifikasi sebagai sumber anomali sulfat global abad ke-13, salah satu letusan Holosen terbesar. Tambora 1815 dengan VEI 7 menjadi letusan terbesar era historis, menyebabkan iklim global mendingin dan tahun tanpa musim panas 1816."},
+  {"title": "Supervulkan Toba", "location": "Toba, Sumatra Utara", "detail": "Letusan masif Toba sekitar 74 ribu tahun lalu menghasilkan deposit tuf Toba yang menutupi area sangat luas dan membentuk kaldera raksasa yang kini menjadi Danau Toba. Kasus ini menjadi pintu masuk konsep supervulkan, rekaman tefra jarak jauh, dan dampak letusan masif terhadap lingkungan serta manusia."}
+ ],
+ "internationalExample": "Letusan Mount St Helens 1980 di Washington, Amerika Serikat, menunjukkan kekuatan runtuh flank dan letusan lateral yang menghasilkan arus piroklastik jarak jauh, memperluas pemahaman bahaya vulkanik di luar kolom vertikal. Kombinasi pemantauan deformasi, seismisitas, dan peta bahaya menjadikan Mount St Helens studi klasik krisis vulkanik modern yang banyak dipakai sebagai pembanding Merapi.",
+ "topics": [
+  {"topic_id": "D-09-T01", "titleId": "Pembentukan dan Evolusi Magma", "introId": "Topik pembuka menjelaskan dari mana magma berasal dan bagaimana komposisinya berkembang. Mahasiswa memahami tiga mekanisme pencairan dan naiknya magma.",
+   "subtopics": [
+    {"id": "D-09-T01-S01", "titleId": "Pencairan decompression, flux, dan transfer panas", "explanationId": "Mantel mencair lewat tiga jalan: decompression saat menaik di rift dan hotspot, flux melting oleh air dari lempeng subduksi, dan transfer panas dari magma ke kerak. Ketiganya menentukan lokasi dan tipe vulkanisme global.", "misconception": "Kesalahan umum adalah membayangkan magma berasal dari lelehan seluruh bumi bagian dalam, padahal pencairan selalu parsial dan lokal pada lapisan tertentu dengan kondisi tekanan-suhu-volatil khusus."},
+    {"id": "D-09-T01-S02", "titleId": "Flux melting di zona subduksi", "explanationId": "Air dan volatil yang dilepas slab menurunkan titik lebur mantel wedge, menghasilkan magma kaya volatil khas busur seperti Sunda-Banda. Komposisi busur yang lebih silisik dan kaya gas menjelaskan letusan eksplosif di Indonesia.", "misconception": null},
+    {"id": "D-09-T01-S03", "titleId": "Kristalisasi fraksional dan evolusi magma", "explanationId": "Pengendapan mineral bertahap mengubah komposisi sisa cairan menjadi lebih silisik, diiringi proses assimilation dan magma mixing. Evolusi ini menjelaskan variasi dari basalt ke rhyolit dalam satu gunung api.", "misconception": null},
+    {"id": "D-09-T01-S04", "titleId": "Kandungan volatil dan eksolusi gas", "explanationId": "Air, CO2, dan sulfur terlarut keluar dari magma saat tekanan turun, membentuk gelembung yang mendorong fragmentasi. Rasio keluarnya gas menentukan apakah magma efusif atau eksplosif.", "misconception": null},
+    {"id": "D-09-T01-S05", "titleId": "Ascent dan penyimpanan magma", "explanationId": "Magma naik melalui dike dan menumpuk di ruang magma dangkal; tekanan ruang dan jalur ascent menentukan letusan. Penyimpanan dapat bertahun hingga ribuan tahun sebelum terletus.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T02", "titleId": "Gaya Letusan dan VEI", "introId": "Topik ini mengklasifikasi letusan dari efusif hingga eksplosif dan menyajikan VEI sebagai alat pengukuran. Mahasiswa mengaitkan gaya letusan dengan komposisi dan volatil.",
+   "subtopics": [
+    {"id": "D-09-T02-S01", "titleId": "Letusan efusif Hawaii", "explanationId": "Magma basaltik kaya besi dan miskin volatil mengalir tenang membentuk lava pahoehoe dan aa, ciri gunung perisai. Letusan efusif tetap berbahaya bagi properti namun jarang menewaskan.", "misconception": null},
+    {"id": "D-09-T02-S02", "titleId": "Aktivitas Strombolian dan Vulcanian", "explanationId": "Strombolian meledakkan gelembung gas secara periodik, sedangkan Vulcanian meledakkan sumbat kolom dengan proyektil batu dan awan asap. Keduanya lazim pada fase awal banyak gunung api Indonesia seperti Anak Krakatau.", "misconception": null},
+    {"id": "D-09-T02-S03", "titleId": "Letusan Plinian dan ultra-Plinian", "explanationId": "Letusan Plinian menembakkan kolom puluhan kilometer dan menyebarkan tefra jarak jauh, menghasilkan arus piroklastik kolaps. Tambora 1815 dan Samalas 1257 adalah contoh skala ini di Indonesia.", "misconception": null},
+    {"id": "D-09-T02-S04", "titleId": "Volcanic Explosivity Index (VEI)", "explanationId": "VEI mengukur letusan dari volume tefra, tinggi kolom, dan durasi, skala logaritmik dari 0 hingga 8. VEI memungkinkan perbandingan Merapi 2010 (VEI 4) dengan Tambora 1815 (VEI 7).", "misconception": null},
+    {"id": "D-09-T02-S05", "titleId": "Peristiwa freatik dan freatomagmatik", "explanationId": "Interaksi magma dengan air luar menghasilkan letusan freatik tanpa magma baru atau freatomagmatik dengan fragmentasi magma, khas di maars dan kawah dangkal. Bahaya freatik sering muncul mendadak tanpa peringatan magma.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T03", "titleId": "Produk Vulkanik", "introId": "Topik ini mengkaji material yang dikeluarkan gunung api dan depositnya. Mahasiswa belajar mengenali produk di lapangan dan bahayanya.",
+   "subtopics": [
+    {"id": "D-09-T03-S01", "titleId": "Lava flow dan lava dome", "explanationId": "Lava basaltik mengalir jauh dengan viskositas rendah, sedangkan lava silisik membentuk dome yang bisa runtuh menjadi arus piroklastik. Lava dome Merapi adalah sumber bahaya utama letusan efusif-explosifnya.", "misconception": null},
+    {"id": "D-09-T03-S02", "titleId": "Tephra fall dan sebarannya", "explanationId": "Tefra terendapkan mengikuti arah angin dengan penurunan ketebalan, merusak atap, pertanian, dan mesin pesawat. Peta sebaran abu menjadi dasar advisori penerbangan dan perencanaan tanggap darurat.", "misconception": null},
+    {"id": "D-09-T03-S03", "titleId": "Arus kepadatan piroklastik", "explanationId": "Pyroclastic density current meliputi aliran piroklastik padat dan surge yang lebih cepat, merambat menuruni lereng hingga puluhan kilometer. Bahaya ini paling mematikan, seperti pada Merapi 2010 dan Pompeii 79.", "misconception": null},
+    {"id": "D-09-T03-S04", "titleId": "Lahar dan banjir vulkanik", "explanationId": "Lahar terbentuk saat material vulkanik bertemu air hujan, danau kawah, atau es, dan dapat bergerak puluhan kilometer ke hilir jauh setelah letusan. Lahar Merapi dan Semeru menjadi bahaya berulang di musim hujan.", "misconception": null},
+    {"id": "D-09-T03-S05", "titleId": "Gas vulkanik dan aerosol", "explanationId": "Gas seperti SO2, CO2, dan H2S dapat berbahaya lokal dan memengaruhi iklim global melalui aerosol sulfat. Monitoring gas menjadi indikator penting naiknya magma.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T04", "titleId": "Tipe Gunung Api dan Bentang Alam", "introId": "Topik ini menyusun bentang alam vulkanik dari gunung perisai hingga kaldera. Mahasiswa belajar mengaitkan bentang dengan gaya letusan dan komposisi.",
+   "subtopics": [
+    {"id": "D-09-T04-S01", "titleId": "Gunung perisai (shield volcano)", "explanationId": "Gunung perisai terbentuk dari lava basaltik yang mengalir jauh sehingga profilnya landai, seperti Mauna Loa di Hawaii. Vulkanisme lembengan dan hotspot cenderung memproduksi tipe ini.", "misconception": null},
+    {"id": "D-09-T04-S02", "titleId": "Stratovolcano", "explanationId": "Stratovolcano tersusun bergantian lava dan piroklastik sehingga curam dan tinggi, dominan di busur subduksi seperti Merapi, Semeru, dan Agung. Kerentanannya pada letusan eksplosif menjadikannya fokus mitigasi Indonesia.", "misconception": null},
+    {"id": "D-09-T04-S03", "titleId": "Kaldera dan struktur runtuh", "explanationId": "Kaldera terbentuk saat atap ruang magma runtuh setelah letusan masif, membentuk cekungan kilometer hingga puluhan kilometer. Danau Toba dan Krakatau adalah contoh kaldera yang bahayanya berbeda skala.", "misconception": null},
+    {"id": "D-09-T04-S04", "titleId": "Maar dan tuff ring", "explanationId": "Maar adalah kawah lebar dangkal dari letusan freatomagmatik di akifer, dikelilingi tuff ring. Bentang ini umum di ladang vulkanik monogenetik seperti di Jawa Timur.", "misconception": null},
+    {"id": "D-09-T04-S05", "titleId": "Ladang vulkanik monogenetik", "explanationId": "Ladang monogenetik berisi puluhan kerucut kecil yang masing-masing terletus sekali di lokasi berbeda. Perencanaan bahaya di ladang ini memerlukan pendekatan probabilistik yang berbeda dari gunung tunggal.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T05", "titleId": "Teknik Pemantauan", "introId": "Topik ini memperkenalkan alat observatorium gunung api. Mahasiswa belajar membaca sinyal seismik, deformasi, gas, dan satelit secara integratif.",
+   "subtopics": [
+    {"id": "D-09-T05-S01", "titleId": "Seismisitas vulkanik dan tremor", "explanationId": "Patahan hidraulik, pecah batu, dan gerak magma menghasilkan kelompok seismisitas serta tremor bermakna. Peningkatan laju seismisitas adalah indikator utama naiknya aktivitas seperti pada Merapi 2010.", "misconception": null},
+    {"id": "D-09-T05-S02", "titleId": "Deformasi: tilt, EDM, GNSS, dan InSAR", "explanationId": "Penggembungan ruang magma mendorong tanah, terukur lewat tiltmeter, EDM, GNSS, dan InSAR satelit. Deformasi sering mendahului letusan berbulan-bulan dan menjadi dasar evakuasi.", "misconception": null},
+    {"id": "D-09-T05-S03", "titleId": "Geokimia gas: SO2 dan CO2", "explanationId": "Kenaikan SO2 dan CO2 menandai magma baru mendekati permukaan, diukur dari udara, tanah, dan air. Rasio gas membantu membedakan magma baru dari degasing sistem lama.", "misconception": null},
+    {"id": "D-09-T05-S04", "titleId": "Penginderaan jauh termal dan satelit", "explanationId": "Satelit mengukur anomali termal, awan abu, dan SO2 secara luas, mendukung deteksi letusan jauh dan advisori penerbangan. Data satelit menjadi mata observatorium ketika akses lapangan terbatas.", "misconception": null},
+    {"id": "D-09-T05-S05", "titleId": "Integrasi multiparameter", "explanationId": "Penilaian status gunung api menggabungkan seismisitas, deformasi, gas, termal, dan pengamatan visual dalam kerangka multiparameter. Integrasi ini menjadi praktik baku PVMBG dan observatorium dunia.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T06", "titleId": "Vulkanisme Indonesia", "introId": "Topik inti regional membahas Cincin Api Pasifik dan letusan landmark Indonesia. Mahasiswa belajar dari sejarah letusan terbesar dunia yang berada di Indonesia.",
+   "subtopics": [
+    {"id": "D-09-T06-S01", "titleId": "Cincin Api Pasifik dan busur Sunda-Banda", "explanationId": "Subduksi di busur Sunda-Banda menghasilkan rangkaian gunung api aktif dari Sumatra hingga Banda, bagian dari Cincin Api Pasifik. Distribusi ini menjelaskan konsentrasi penduduk di sekitar gunung api aktif di Indonesia.", "misconception": null},
+    {"id": "D-09-T06-S02", "titleId": "Merapi: letusan 2010 dan lahar", "explanationId": "Letusan Merapi 2010 dengan arus piroklastik besar dan lahar berikutnya menjadi kasus pemantauan dan evakuasi yang berhasil menyelamatkan banyak nyawa. Bahaya lahar pasca-letusan tetap berlangsung bertahun-tahun dan dikelola dengan sabo dam.", "misconception": null},
+    {"id": "D-09-T06-S03", "titleId": "Krakatau 1883 dan runtuh flank Anak Krakatau 2018", "explanationId": "Krakatau 1883 memperlihatkan letusan besar, runtuh kaldera, dan tsunami; Anak Krakatau 2018 memperlihatkan runtuh flank tanpa peringatan letusan besar. Kedua peristiwa mengajarkan bahaya tsunami vulkanik di selat.", "misconception": null},
+    {"id": "D-09-T06-S04", "titleId": "Samalas 1257 dan Tambora 1815", "explanationId": "Samalas 1257 dan Tambora 1815 adalah dua letusan Holosen-historis terbesar yang berasal dari Indonesia, dengan dampak iklim global terdokumentasi dari rekaman sulfat pada inti es (ice core) dan kronik sejarah. Keduanya menjadi acuan skala VEI tinggi dalam kuliah.", "misconception": null},
+    {"id": "D-09-T06-S05", "titleId": "Supervulkan Toba", "explanationId": "Letusan Toba sekitar 74 ribu tahun lalu menjadi letusan terbesar Kuarter, membentuk kaldera Danau Toba dan menyebarkan tuf jarak jauh. Studi Toba menghubungkan vulkanologi masif dengan arkeologi dan paleoekologi.", "misconception": null}
+   ]},
+  {"topic_id": "D-09-T07", "titleId": "Mitigasi Bahaya dan PVMBG", "introId": "Topik penutup menguraikan praktik mitigasi vulkanik Indonesia. Mahasiswa memahami alur dari peta bahaya hingga kesiapsiagaan komunitas.",
+   "subtopics": [
+    {"id": "D-09-T07-S01", "titleId": "Peta bahaya vulkanik dan zonasi", "explanationId": "Peta bahaya PVMBG membagi wilayah berdasarkan jarak dan tipe bahaya (KRB I-III) menjadi dasar tata ruang dan evakuasi. Pemahaman batas zonasi penting agar perencanaan tidak salah tempat.", "misconception": null},
+    {"id": "D-09-T07-S02", "titleId": "Observatorium PVMBG dan level status", "explanationId": "Observatorium gunung api PVMBG memantau 24 jam dan menetapkan level status dari Normal hingga Awas yang memicu respons berbeda. Kuliah membahas kriteria kenaikan status dan komunikasinya ke masyarakat.", "misconception": null},
+    {"id": "D-09-T07-S03", "titleId": "Sabo dam dan kendali lahar", "explanationId": "Sistem sabo dam di sungai-sungai hilir Merapi menahan sedimen lahar dan memperlambat aliran ke hilir, dikombinasikan dengan kanal dan peringatan. Teknik ini adalah contoh mitigasi teknik yang bekerja bersama mitigasi nonstruktural.", "misconception": null},
+    {"id": "D-09-T07-S04", "titleId": "Kesiapsiagaan berbasis komunitas", "explanationId": "Program kesiapsiagaan melibatkan masyarakat lereng dalam latihan evakuasi, sistem peringatan lokal, dan wisata bencana yang terencana. Pengalaman Merapi menunjukkan pengetahuan lokal dan sistem formal dapat saling menguatkan.", "misconception": null},
+    {"id": "D-09-T07-S05", "titleId": "Manajemen risiko penerbangan dan pariwisata", "explanationId": "Awan abu mengancam mesin pesawat sehingga VAAC menerbitkan advisori yang mengubah rute penerbangan, sementara pariwisata vulkanik menuntut pembatasan zona akses. Kuliah menimbang keseimbangan ekonomi dan keselamatan pada gunung api populer seperti Bromo dan Rinjani.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Analisis ukuran butir tefra", "task": "Dari sampel tefra fall yang disediakan, lakukan pemisahan ukuran dengan saringan, buat histogram dan peta penurunan ukuran butir terhadap jarak, lalu estimasikan jarak sumber letusan dan arah anginnya."},
+  {"title": "Pemetaan morfologi dari DEM", "task": "Gunakan DEM Merapi atau Semeru di QGIS untuk mengukur tinggi, gradien lereng, dan volume kaldera atau dome, lalu klasifikasikan bentang alam vulkaniknya beserta bukti geomorfometri."},
+  {"title": "Pemodelan kolom letusan sederhana", "task": "Hitung tinggi kolom maksimum dari laju aliran massa yang diberikan dengan relasi empiris, tentukan VEI, dan bandingkan dengan letusan historis Indonesia dalam satu tabel."},
+  {"title": "Observasi sinyal tremor", "task": "Dengan SWARM atau data seismik latihan, identifikasi jenis seismisitas vulkanik (vulkanik B, multiphase, tremor), hitung laju kejadian per hari, dan tulis interpretasi naik-turunnya aktivitas."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan tiga mekanisme pencairan magma dan kaitkan masing-masing dengan setting tektonik, termasuk mengapa busur Indonesia kaya letusan eksplosif.", "type": "esai"},
+  {"q": "Sebutkan perbedaan letusan Strombolian, Vulcanian, dan Plinian dari sisi dinamika kolom dan produknya.", "type": "konsep"},
+  {"q": "Sebuah letusan menyebarkan 0,5 km kubik tefra dengan kolom 12 km. Tentukan perkiraan VEI dan bandingkan dengan Merapi 2010 serta Tambora 1815.", "type": "numerik"},
+  {"q": "Analisis rangkaian bahaya Merapi 2010 dari letusan hingga lahar tahun berikutnya, dan nilai peran pemantauan multiparameter serta sabo dam dalam mitigasinya.", "type": "esai"},
+  {"q": "Bagaimana runtuh flank Anak Krakatau 2018 mengubah cara Indonesia menilai bahaya tsunami vulkanik, dan indikator pemantauan apa yang relevan?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Menganggap magma berasal dari lelehan seluruh bagian dalam bumi, padahal pencairan selalu parsial pada lapisan tertentu.",
+  "Mengira letusan freatik selalu didahului tanda magma naik, padahal interaksi magma-air bisa meledak mendadak tanpa indikasi kuat.",
+  "Menyamakan lahar dengan banjir biasa, padahal lahar mengandung material vulkanik pekat dengan kepadatan dan daya rusak jauh lebih besar.",
+  "Membaca VEI sebagai skala linier, padahal setiap naik satu level berarti volume dan dampak yang jauh lebih besar.",
+  "Menganggap status gunung api aman setelah letusan berhenti, padahal lahar, gas, dan runtuh dome tetap berbahaya bertahun-tahun."
+ ],
+ "conceptualSummary": "Vulkanologi menyambungkan pembentukan magma, evolusi kimia, dinamika letusan, dan produknya menjadi satu kerangka yang dapat diukur dan diprediksi. VEI menguantifikasi letusan, klasifikasi produk dan bentang alam membaca rekaman lapangan, dan pemantauan multiparameter mengubah sinyal seismik, deformasi, gas, dan satelit menjadi keputusan mitigasi. Sejarah letusan Indonesia, dari Samalas 1257, Tambora 1815, Krakatau, Merapi 2010, hingga Toba, menyediakan kasus nyata yang memperkaya teori global. Mitigasi berbasis PVMBG mengintegrasikan peta bahaya, level status, sabo dam, dan kesiapsiagaan komunitas sebagai sistem utuh. Pada akhirnya, vulkanologi Indonesia adalah ilmu yang bekerja di tengah masyarakat, bukan hanya di laboratorium.",
+ "textbooks": [
+  "Schmincke, H.-U. (2004). Volcanism. Springer.",
+  "Sigurdsson, H., Houghton, B., McNutt, S., Rymer, H., & Stix, J. (Eds.). (2015). The Encyclopedia of Volcanoes (2nd ed.). Academic Press.",
+  "Parfitt, E. A., & Wilson, L. (2008). Fundamentals of Physical Volcanology. Wiley-Blackwell.",
+  "Francis, P., & Oppenheimer, C. (2004). Volcanoes (2nd ed.). Oxford University Press.",
+  "Cas, R. A. F., & Wright, J. V. (1987). Volcanic Successions: Modern and Ancient. Unwin Hyman."
+ ],
+ "software": [
+  "Satellite InSAR processors",
+  "Python or MATLAB signal analysis",
+  "QGIS",
+  "SWARM (seismic display)",
+  "Google Earth Pro"
+ ],
+ "competenciesId": [
+  "Menjelaskan pembentukan magma dan gaya letusan secara kuantitatif.",
+  "Mengklasifikasi produk vulkanik dan bentang alam dari rekaman lapangan dan DEM.",
+  "Menafsirkan aliran data pemantauan multiparameter untuk penilaian status.",
+  "Menilai bahaya vulkanik pada setting Indonesia dan mengaitkannya dengan tata ruang.",
+  "Menerapkan kerangka mitigasi PVMBG, dari peta bahaya hingga kesiapsiagaan komunitas."
+ ],
+ "finalCompetency": "Mahasiswa mampu menganalisis sistem vulkanik secara menyeluruh, dari generasi magma hingga bahaya dan mitigasi, serta menerapkan kerangka PVMBG untuk pengelolaan risiko gunung api di Indonesia."
+}

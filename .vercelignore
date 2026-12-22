@@ -1,0 +1,11 @@
+.env
+.env.local
+dev.log
+server.log
+db/
+upload/
+geo-research/deliverables/Original_Syllabus_Documents
+geo-research/build
+EARTH_COMMONS_ACADEMY/14_BACKUPS_AND_VERSION_HISTORY
+tool-results
+bun.lockb

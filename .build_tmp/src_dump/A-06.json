@@ -1,0 +1,145 @@
+{
+ "code": "A-06",
+ "division": "Foundations of Geography",
+ "title": "Geography and Interdisciplinary Studies (Geografi dan Studi Interdisipliner)",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 4-6",
+ "credits": "2 SKS",
+ "description": "Geography and Interdisciplinary Studies positions geography as a bridging science that integrates physical, social, and technical knowledge around questions of space, place, and environment. The course maps the discipline's interfaces with geology and earth sciences, biology and ecology, economics and regional science, sociology, urban and regional planning, geomatics engineering, and public health. Students study the human-environment tradition from determinism and possibilism through cultural and political ecology to contemporary sustainability science and coupled human-earth system frameworks, and learn design strategies for interdisciplinary research: problem framing, concept integration, boundary objects, mixed methods, and team-based workflows. Indonesian applications include integrated watershed management, transboundary haze, disaster risk governance, and the health geography of vector-borne disease, illustrating how geographers synthesize knowledge across disciplinary boundaries for policy.",
+ "objectives": [
+  "Explain geography's interfaces with natural, social, and technical sciences",
+  "Trace the human-environment tradition from determinism to sustainability science",
+  "Design interdisciplinary research questions and mixed-method workflows",
+  "Analyze Indonesian environmental cases requiring cross-disciplinary synthesis",
+  "Communicate effectively across disciplinary audiences"
+ ],
+ "prerequisites": [
+  "Introduction to Geography",
+  "Physical geography fundamentals",
+  "Human geography fundamentals"
+ ],
+ "topics": [
+  {
+   "title": "Geography as a Bridging Science",
+   "subtopics": [
+    "Integration across natural, social, technical domains",
+    "Chorology and synthesis traditions",
+    "Boundary crossing as method",
+    "Disciplinarity, interdisciplinarity, transdisciplinarity",
+    "Risks and rewards of integration"
+   ]
+  },
+  {
+   "title": "Links with Natural Sciences",
+   "subtopics": [
+    "Geology: hazards, resources, landforms",
+    "Biology: biogeography and ecosystems",
+    "Climatology and atmospheric science",
+    "Soil science and land evaluation",
+    "Hydrology and water resources"
+   ]
+  },
+  {
+   "title": "Links with Social Sciences",
+   "subtopics": [
+    "Economics: location theory and regional science",
+    "Sociology: spatial behavior and segregation",
+    "Demography and population geography",
+    "Political science: territory and governance",
+    "Anthropology: culture and place"
+   ]
+  },
+  {
+   "title": "Links with Engineering and Health",
+   "subtopics": [
+    "Geomatics and surveying engineering",
+    "Urban and regional planning",
+    "Medical geography and public health",
+    "Epidemiology of vector-borne disease",
+    "Disaster engineering and risk reduction"
+   ]
+  },
+  {
+   "title": "Human-Environment Tradition",
+   "subtopics": [
+    "From determinism to possibilism",
+    "Cultural ecology",
+    "Political ecology",
+    "Resilience and vulnerability frameworks",
+    "Earth system and Anthropocene debates"
+   ]
+  },
+  {
+   "title": "Interdisciplinary Research Design",
+   "subtopics": [
+    "Problem framing across disciplines",
+    "Concept integration and boundary objects",
+    "Mixed-methods strategies",
+    "Team science workflows",
+    "Indonesian cases: watersheds, haze, coastal risk",
+    "Sustainability science orientation"
+   ]
+  }
+ ],
+ "concepts": [
+  "Interdisciplinarity",
+  "Boundary object",
+  "Human-environment interaction",
+  "Vulnerability and resilience",
+  "Sustainability science",
+  "Land change science",
+  "Medical geography",
+  "Geomatics",
+  "Political ecology",
+  "Anthropocene"
+ ],
+ "theories": [
+  "Coupled human-environment systems framework",
+  "Social-ecological systems framework (Ostrom)",
+  "Political ecology",
+  "Sustainability science (Kates and colleagues)",
+  "Land change science"
+ ],
+ "applications": [
+  "Integrated watershed management studies",
+  "Transboundary haze analysis",
+  "Disaster risk governance research",
+  "Health mapping of malaria and dengue",
+  "AMDAL multi-disciplinary assessment teams"
+ ],
+ "labs": [
+  "Interdisciplinary concept-mapping exercise",
+  "Mixed-methods design workshop",
+  "Joint analysis of watershed case data",
+  "Policy brief drafting"
+ ],
+ "fieldwork": [
+  "Multi-stakeholder site visit (watershed or coastal)",
+  "Interviews across sectoral agencies"
+ ],
+ "software": [
+  "QGIS",
+  "R (statistical analysis)",
+  "NVivo (qualitative coding)",
+  "Mendeley/Zotero reference managers"
+ ],
+ "textbooks": [
+  "Turner, B. L., Clark, W. C., Kates, R. W., Richards, J. F., Mathews, J. T., & Meyer, W. B. (Eds.). (1990). The Earth as Transformed by Human Action. Cambridge University Press.",
+  "Goudie, A. S. (2018). Human Impact on the Natural Environment (8th ed.). Wiley-Blackwell.",
+  "Moran, E. F. (2016). People and Nature: An Introduction to Human Ecological Relations (2nd ed.). Wiley-Blackwell.",
+  "Castree, N. (2014). Making Sense of Nature. Routledge.",
+  "Braun, B., & Castree, N. (Eds.). (1998). Remaking Reality: Nature at the Millennium. Routledge."
+ ],
+ "competencies": [
+  "Explain geography's interfaces with cognate disciplines",
+  "Design interdisciplinary research questions",
+  "Apply human-environment frameworks",
+  "Integrate mixed methods in case studies",
+  "Communicate across disciplinary audiences"
+ ],
+ "advanced": [
+  "Sustainability transitions research",
+  "Earth system governance",
+  "Health geography and spatial epidemiology"
+ ]
+}

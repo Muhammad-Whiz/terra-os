@@ -1,0 +1,452 @@
+{
+ "code": "K-13",
+ "title": "Karstology and Karst Geomorphology (Karstologi dan Geomorfologi Karst)",
+ "nameId": "Karstologi dan Geomorfologi Karst",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah khusus tentang sistem karst yang menarik dari kawasan karst Indonesia yang istimewa dan tradisi riset karstologi UGM. Mahasiswa menguasai kimia pelarutan karbonat dan kesetimbangan karbonat; morfologi epikarst, dolin, uvala, polje, karst cockpit dan menara, gua, mata air, dan puncak karst; serta hidrologi karst termasuk analisis hidrograf mata air, uji tracer, dan neraca air akuifer karst. Genesis gua, speleotem, dan klasifikasi karst menyediakan kerangka evolusi. Modul intensif lapangan mengunjungi Gunung Sewu UNESCO Global Geopark dan Maros-Pangkep; modul bahaya membahas lubang sinkhole dan subsiden; modul pengelolaan menangani sumberdaya air karst, pengembangan geopark, dan wisata di Gunung Kidul, Sangkulirang-Mangkalihat, Rote, dan Misool. Kerja lapangan dan laboratorium mingguan membangun kompetensi speleologi profesional.",
+ "deepIntroduction": "Karst adalah sistem yang lahir dari pelarutan batuan karbonat oleh air yang mengandung CO2, menghasilkan lanskap dengan ganda sebaran: bentuk permukaan (dolin, polje, karst cone dan menara) dan bentuk bawah tanah (gua, sungai bawah tanah, mata air) yang saling terhubung. Kedalaman prosesnya menuntut penguasaan kimia karbonat: laju pelarutan ditentukan kesetimbangan kalsit, ketersediaan CO2 tanah, dan waktu kontak air-batuan. Berbeda dari akuifer sedimen berbutir, akuifer karst memiliki pori ganda (dual porosity): aliran conduit cepat di saluran terlarut dan aliran diffuse lambat di celah matriks, yang menghasilkan hidrograf mata air khas dengan naik-turun cepat dan rekurensi panjang. Pemahaman yang menyeluruh tentang proses kimia, bentuk, dan hidrologi inilah yang menjadi dasar penilaian sumberdaya dan bahaya karst.\n\nIndonesia adalah negara karst tropis yang luar biasa: Gunung Sewu di Yogyakarta dan Jawa Tengah timur adalah UNESCO Global Geopark dengan karst kerucut-kerucut (cone) klasik yang menjadi laboratorium tradisi riset karstologi UGM; Maros-Pangkep di Sulawesi Selatan menyimpan karst menara dan lukisan dinding gua berumur puluhan ribu tahun; Sangkulirang-Mangkalihat di Kalimantan Timur dan Misool di Papua Raja Ampat menjadi contoh karst murni tropis yang jarang; dan karst pulau kecil seperti Rote menyediakan laboratorium air tanah berdaya dukung terbatas. Karstologi Indonesia berkembang kuat di lingkungan Universitas Gadjah Mada yang mewarisi tradisi Balai Pergunungan Sewu dan mendorong pengelolaan karst berbasis komunitas dan geopark. Mata kuliah ini memadukan kuliah proses, laboratorium kimia air dan hidrograf, serta sekolah lapangan di Gunung Sewu dan Maros-Pangkep agar mahasiswa menjadi karstolog profesional yang siap kerja pada riset, geopark, pengembangan air tanah, dan perlindungan karst.",
+ "objectivesId": [
+  "Menjelaskan kimia pelarutan karbonat dan laju proses karst",
+  "Mengidentifikasi dan memetakan bentuk karst dan fitur hidrologis",
+  "Menganalisis hidrograf mata air dan menafsirkan uji tracer",
+  "Mengklasifikasi kawasan karst dan menilai lanskap karst Indonesia",
+  "Menilai bahaya lubang sinkhole, subsiden, dan banjir karst",
+  "Mengevaluasi pengembangan geopark dan pengelolaan sumberdaya karst"
+ ],
+ "prerequisitesId": [
+  "Geomorfologi",
+  "Dasar hidrogeologi",
+  "Metode lapangan"
+ ],
+ "conceptsId": [
+  {
+   "term": "Kesetimbangan karbonat",
+   "en": "carbonate equilibrium",
+   "def": "Kondisi kimia di mana kecepatan pelarutan dan pengendapan kalsit seimbang, ditentukan pH, CO2 terlarut, dan aktivitas ion kalsium-karbonat. Kesetimbangan ini mengendalikan laju pelarutan batuan karbonat."
+  },
+  {
+   "term": "Epikarst",
+   "en": "epikarst",
+   "def": "Zona pelapukan intensif di permukaan atas batuan karbonat dengan pori tinggi yang menyimpan dan mengarahkan infiltrasi ke sistem bawah tanah. Ia menjadi reservoir kecil sekaligus filter awal masukan akuifer."
+  },
+  {
+   "term": "Dolin",
+   "en": "doline (sinkhole)",
+   "def": "Depresi tertutup khas karst yang terbentuk oleh pelarutan permukaan atau runtuhnya ruang bawah tanah. Dolin menjadi pintu masuk utama infiltrasi dan sering menjadi titik bahaya pemukiman."
+  },
+  {
+   "term": "Polje",
+   "en": "polje",
+   "def": "Depresi karst datar luas dengan batas tepian karbonat dan drainase melalui ponor yang bisa terendam musiman. Banjir polje merupakan bahaya hidrologi khas karst."
+  },
+  {
+   "term": "Karst cockpit",
+   "en": "cockpit karst",
+   "def": "Lanskap kerucut terlarut yang dibentuk dolin besar berdinding curam pada hujan tropis intensif, khas Gunung Sewu. Pola cockpit menandai kerapatan jaringan drainase subpermukaan."
+  },
+  {
+   "term": "Karst menara",
+   "en": "tower karst",
+   "def": "Lanskap dengan menara-menara karbonat yang tegak dan terpisah di dataran aluvial, terbentuk dari evolusi karst kerucut dengan penurunan muka air tanah, khas Maros-Pangkep. Bentuknya mengungkap sejarah tektonik dan iklim."
+  },
+  {
+   "term": "Hidrograf mata air",
+   "en": "spring hydrograph",
+   "def": "Kurva debit mata air terhadap waktu yang memisahkan komponen aliran conduit cepat dan diffuse lambat melalui analisis rekurensi. Bentuk hidrograf menjadi diagnostik struktur akuifer karst."
+  },
+  {
+   "term": "Uji tracer",
+   "en": "tracer test",
+   "def": "Eksperimen penyuntikan pewarna fluoresen (misalnya fluorescein) di titik infiltrasi untuk memverifikasi koneksi aliran bawah tanah dan mengukur kecepatan, dispersi, serta waktu transit. Ia alat emas pemetaan jaringan conduit karst."
+  },
+  {
+   "term": "Speleotem",
+   "en": "speleothem",
+   "def": "Endapan kalsit gua seperti stalaktit, stalagmit, dan flowstone yang tumbuh berlapis sehingga menyimpan arsip isotop dan paleoiklim. Pemahaman kondisi pembentukannya penting untuk tafsir paleoklimatologi."
+  },
+  {
+   "term": "Lubang sinkhole",
+   "en": "sinkhole",
+   "def": "Runtuhan permukaan yang mendadak ke ruang bawah tanah, baik dolin kolapsus maupun lubang antropogenik, yang menjadi bahaya bagi permukiman dan infrastruktur. Zonasi bahayanya memerlukan pemetaan struktur bawah permukaan."
+  },
+  {
+   "term": "Geopark",
+   "en": "geopark",
+   "def": "Kawasan yang mengelola warisan geologi dengan pendekatan konservasi, pendidikan, dan pembangunan berkelanjutan masyarakat sesuai kerangka UNESCO. Gunung Sewu adalah geopark global UNESCO pertama Indonesia."
+  },
+  {
+   "term": "Aliran konduit dan difus",
+   "en": "conduit versus diffuse flow",
+   "def": "Dua komponen aliran akuifer karst: konduit adalah saluran terlarut berkecepatan tinggi dan respon cepat, difus adalah aliran celah matriks lambat dengan penyimpanan besar. Proporsi keduanya menentukan kerentanan polusi dan strategi pengembangan air."
+  }
+ ],
+ "theoriesId": [
+  "Teori kesetimbangan geochemical karbonat: laju pelarutan kalsit dikendalikan produk kelarutan, CO2, dan lapisan batas difusi di permukaan mineral, menjadi fondasi penentuan laju karstifikasi.",
+  "Konsep pori ganda (dual porosity) conduit dan diffuse flow: akuifer karst menyimpan air dalam matriks berpori kecil dan mengalirkannya lewat saluran besar, menjelaskan hidrograf, kerentanan polusi, dan pengembangan air.",
+  "Model evolusi karst multi-tahap: lanskap karst berkembang melalui tahap awal, muda, matang, dan tua yang dihubungkan penurunan muka air tanah dan tektonik, menjadi kerangka kronologis bentuk dan gua.",
+  "Sistem rechargen autogenik versus allogenik: karst yang direcharge dari hujan di atasnya (autogenik) berbeda karakter dengan karst yang menerima aliran sungai dari luar area karbonat (allogenik) yang menambah agresivitas pelarutan.",
+  "Teori geopark dan geoconservasi: pengelolaan warisan geologi yang mengintegrasikan konservasi, pendidikan, dan pembangunan masyarakat menjadi kerangka keberlanjutan karst yang terbukti di Gunung Sewu."
+ ],
+ "applicationsId": [
+  "Pengembangan air tanah untuk desa-desa Gunung Kidul",
+  "Zonasi bahaya sinkhole dalam perencanaan permukiman",
+  "Pengelolaan geopark dan wisata karst",
+  "Regulasi penambangan dan konservasi karst"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Sistem hidrokarst Gunung Sewu dan Bribin-Pereng",
+   "location": "Gunungkidul (DI Yogyakarta), Wonogiri (Jawa Tengah), dan Pacitan (Jawa Timur)",
+   "detail": "Gunung Sewu adalah karst kerucut tropis yang ditetapkan UNESCO Global Geopark sejak 2015, dengan sistem aliran bawah tanah besar yang diteliti tradisi riset UGM sejak era Bribin. Tracer test dan studi hidrograf memetakan jaringan aliran dari dolin di Gunungkidul menuju mata air pantai selatan seperti Bribin, Pereng, dan Seropan yang dipompa untuk menyuplai air desa. Ini menjadi contoh nyata integrasi riset karstologi dengan penyediaan air masyarakat kering."
+  },
+  {
+   "title": "Karst menara Maros-Pangkep dan seni gua tertua",
+   "location": "Maros dan Pangkep, Sulawesi Selatan",
+   "detail": "Karst menara Maros-Pangkep memuat lukisan dinding gua berumur puluhan ribu tahun, termasuk lukisan babi di Leang Tedongnge yang ditetapkan berumur sekitar 45 ribu tahun dan lukisan tangan berumur sekitar 40 ribu tahun yang diukur dengan metode U-series pada pertumbuhan mineral, menjadikannya kandidat warisan dunia. Konservasi seni gua dan ekosistem menara menuntut pengelolaan kelembapan, aliran karbonat, dan wisata yang terukur. Studi ini mengaitkan geologi, speleologi, dan arkeologi dalam satu lanskap."
+  },
+  {
+   "title": "Karst Sangkulirang-Mangkalihat dan Misool",
+   "location": "Kalimantan Timur dan Raja Ampat, Papua Barat Daya",
+   "detail": "Sangkulirang-Mangkalihat di Kalimantan Timur menyimpan karst menara murni dengan gua dan seni dinding gua berumur ribuan tahun, sedangkan Misool di Raja Ampat menyajikan karst menara laut tropis yang jarang di dunia. Keduanya kandidat warisan dunia yang menuntut penilaian morfometri DEM, pemetaan gua, dan strategi pengelolaan sebelum pembukaan infrastruktur besar. Contoh ini menampilkan keragaman karst Indonesia timur yang belum sepenuhnya terdokumentasi."
+  },
+  {
+   "title": "Sistem karst pulau kecil Rote dan kekeringan",
+   "location": "Rote Ndao, Nusa Tenggara Timur",
+   "detail": "Rote adalah contoh karst pulau kecil dengan akuifer berdaya dukung terbatas, musim kering panjang, dan kerentanan intrusi laut yang memaksa pengembangan air berbasis pemetaan konduktor, pemantauan hidrograf, dan manajemen permintaan. Studi ini menunjukkan bahwa pengembangan air pulau karst tidak dapat disalin dari skema pulau besar dan menuntut pemantauan kualitas salinitas. Kekeringan berulang menjadikan kartografi vulabilitas air penting bagi perencanaan desa."
+  }
+ ],
+ "internationalExample": "Sistem gua Mammoth Cave National Park di Kentucky, Amerika Serikat, adalah jaringan gua terpanjang di dunia yang menjadi laboratorium klasik karst: riset Palmer dan White mendokumentasikan tahapan genesis gua freatik, relasi hidrograf dengan rezim musiman, dan konservasi biospeleologi. Mammoth Cave menjadi model internasional tata kelola karst yang menggabungkan riset, konservasi, dan pariwisata terkendali yang dapat dipelajari untuk pengelolaan geopark Gunung Sewu.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Proses dan kimia karst",
+   "introId": "Topik ini menguasai dasar kimia pelarutan karbonat, indeks saturasi kalsit, peran CO2 tanah, laju denudasi tropis, serta kendali litologi dan struktur atas karstifikasi.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Reaksi pelarutan karbonat dan kesetimbangan",
+     "explanationId": "Pelarutan kalsit berlangsung melalui reaksi bertahap yang melibatkan CO2 terlarut, karbonik asid, bikarbonat, dan ion kalsium, dengan laju yang dikendalikan reaksi permukaan dan difusi lapisan batas. Kesetimbangan bergeser dengan suhu, CO2, dan aktivitas ion sehingga air dapat mengkarstifikasi lalu mengendap di tempat lain. Penguasaan sistem CaCO3-CO2-H2O menjadi prasyarat semua analisis kimia air karst berikutnya.",
+     "misconception": "Mahasiswa menganggap pelarutan kalsit reaksi satu langkah sederhana, padahal sistemnya bertahap dan dipengaruhi kinetika permukaan yang membuat air di berbagai jalur memiliki kemampuan pelarutan berbeda."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Indeks saturasi kalsit dan kimia air",
+     "explanationId": "Indeks saturasi kalsit (SI) menyatakan seberapa jauh air jauh dari kesetimbangan: SI negatif menandakan kemampuan pelarutan aktif, SI positif menandakan pengendapan, dan SI nol adalah kesetimbangan. Praktik lapangan menampilkan titrasi alkalinitas, pH, kalsium, konduktivitas, dan suhu untuk menghitung SI dengan PHREEQC. Profil SI di sepanjang aliran bawah tanah menjadi diagnostik waktu kontak air-batuan dan struktur akuifer.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Sumber CO2 tanah dan agresivitas recharge",
+     "explanationId": "CO2 tanah yang berasal dari respirasi akar dan dekomposisi bahan organik adalah agen utama agresivitas recharge karst; tanah hutan tropis dengan CO2 tinggi menghasilkan laju pelarutan yang jauh lebih besar daripada tanah gersang. Perubahan penggunaan lahan mengubah CO2 tanah dan karenanya laju karstifikasi serta kualitas recharge. Pemahaman ini menjelaskan mengapa karst tropis lebih intensif daripada karst iklim dingin pada litologi yang sama.",
+     "misconception": "Kesalahan umum adalah mengasumsikan agresivitas air hujan langsung mengendalikan pelarutan, padahal CO2 tanah yang menaikkan agresivitas recharge jauh lebih dominan daripada CO2 atmosfer."
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Laju denudasi karst tropis",
+     "explanationId": "Denudasi karst diestimasi dari pengukuran hardness dan debit mata air (solute load) atau pengukuran surface lowering dengan segmen batu uji, menghasilkan penurunan permukaan milimeter hingga beberapa milimeter per tahun di karst tropis. Laju ini bervariasi dengan curah hujan, CO2 tanah, dan morfologi, menjadikan tropis lebih agresif daripada zona sedang. Estimasi denudasi menjadi dasar penilaian laju evolusi lanskap dan keberlanjutan eksploitasi sumberdaya karst.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Kendali litologi dan struktur atas karstifikasi",
+     "explanationId": "Kemurnian kalsit, kandungan kotoran, tekstur, dan fasies batuan menentukan kemampuan karstifikasi, sementara struktur (kekar, patahan, lapisan berimbang) mengarahkan jaringan aliran bawah tanah dan pola gua. Pemetaan struktur geologi pada DEM dan observasi lapangan menjadi dasar hipotesis jaringan aliran sebelum uji tracer. Praktiknya mengintegrasikan peta geologi, analisis orientasi kekar, dan observasi aliran di lapangan.",
+     "misconception": "Mahasiswa memperlakukan semua batu karbonat setara karstifikasi, padahal perbedaan litologi dan struktur menghasilkan karst yang sangat berbeda pada iklim yang sama."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Bentuk-bentuk karst",
+   "introId": "Topik ini memetakan morfologi karst permukaan dari epikarst dan residual regolith, dolin, cockpit dan cone Gunung Sewu, tower karst dan polje, hingga karren dan pinnacles.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Epikarst dan penutup regolith residual",
+     "explanationId": "Epikarst adalah zona atas batuan karbonat yang terpelarut intensif, dengan pori tinggi dan permeabilitas yang menurun ke bawah, menjadi reservoir infiltrasi kecil dan filter pertama recharge. Regolith residual tropis dapat menutup epikarst secara berbeda-beda, mengendalikan lokasi infiltrasi terkonsentrasi di lubang dan kelurusan. Pemetaan epikarst dilakukan melalui observasi kelurusan dolin, potongan lapangan, dan analisis resistivitas.",
+     "misconception": "Mahasiswa menganggap epikarst sebagai layer uniform, padahal struktur heterogen karena mengikuti kelurusan dan kontur pelarutan lokal yang menentukan titik infiltrasi."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Dolin, uvala, dan struktur kolapsus",
+     "explanationId": "Dolin adalah depresi tertutup dasar bentuk gelanggang atau mangkuk yang dapat berasal dari pelarutan lokal (solution doline) atau runtuhnya ruang bawah tanah (collapse doline), sementara uvala adalah gabungan beberapa dolin yang terpadu. Morfometri dolin (diameter, kedalaman, kerapatan) dihitung dari DEM resolusi tinggi untuk menilai intensitas karstifikasi dan bahaya runtuh. Dolin juga menjadi pintu masuk polutan ke akuifer sehingga zonasi perlindungan mencakup buffer di sekitarnya.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Karst cockpit dan cone Gunung Sewu",
+     "explanationId": "Karst cone dan cockpit Gunung Sewu terdiri dari kerucut-kerucut terlarut dengan dolin dan kelurahan antar kerucut, terbentuk pada iklim tropis basah dengan peningkatan hujan dan penurunan muka air tanah sejak era kuartener. Morfometri cone memungkinkan pembandingan dengan karst tropis dunia dan menyimpulkan evolusi lanskap multi-tahap. Peta kerapatan cone dan dolin menjadi dasar kartografi karst yang mendukung penetapan UNESCO Global Geopark Gunung Sewu 2015.",
+     "misconception": "Kesalahan umum adalah menyebut semua karst kerucut sebagai karst cockpit tanpa pembedaan morfometri, padahal cockpit mengandung depresi besar antar kerucut dan cone lebih sederhana bentuknya."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Karst menara dan polje",
+     "explanationId": "Karst menara seperti di Maros-Pangkep terbentuk dari evolusi karst kerucut dengan muka air tanah turun dan dataran aluvial berkembang, menyisakan menara yang tegak dengan tepian berbentuk. Polje adalah depresi datar luas yang dibatasi tepian karbonat dengan drainase ponor yang terendam musiman, khas karst Eropa dan juga dijumpai pada karst Indonesia dalam skala kecil. Pemahaman morfostruktur menara menjelaskan sejarah tektonik dan iklim yang memengaruhi kepuncakan.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Pinnacle dan karren field",
+     "explanationId": "Karren adalah bentuk pelarutan mikro-meso seperti rillenkarren, lapies, dan pinnacles yang terbentuk pada permukaan karbonat terekspos dengan hujan langsung dan lapisan air tipis. Pinnacles maros menyajikan contoh spektakuler dan menjadi indikator aliran pelarutan lokal intensif di bagian atas menara. Analisis karren membantu menafsirkan kondisi permukaan batu, pengendapan, dan sejarah eksposur pada archeological sites di karst Indonesia.",
+     "misconception": "Mahasiswa menganggap karren hanya bentuk dekoratif tanpa makna proses, padahal orientasi dan morfologi karren menyimpan informasi aliran dan sejarah pelarutan permukaan."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Hidrologi karst",
+   "introId": "Topik ini menguasai analisis hidrograf mata air dan rekurensi, uji tracer fluoresen, penyimpanan akuifer dengan aliran conduit dan diffuse, neraca air, serta pengembangan air tanah Gunung Kidul.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Analisis hidrograf mata air dan kurva rekurensi",
+     "explanationId": "Hidrograf mata air karst mencatat debit kontinu yang memisahkan respons cepat conduit dan lambat diffuse; analisis rekurensi (Maillet) menyaring waktu retensi masing-masing komponen. Bentuk hidrograf yang spikes tajam menandakan dominasi conduit dan kerentanan polusi cepat, sedangkan rekurensi panjang menandakan penyimpanan matriks besar. Praktik menuntut data limnimetro kontinu dan koreksi kualitas serta interpretasi yang menyadari tambahan (qbase) antar musiman.",
+     "misconception": "Mahasiswa menganggap hidrograf mata air karst dapat ditafsirkan seperti sungai biasa tanpa memisahkan komponen aliran, sehingga estimasi cadangan air berlebihan dan kesimpulan kerentanan polusi salah."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Uji tracer fluoresen dan konektivitas konduit",
+     "explanationId": "Uji tracer menggunakan pewarna fluoresen seperti fluorescein atau Rhodamine yang disuntik ke titik infiltrasi dan dideteksi di mata air dengan fluorometer atau charcoal detector, menghasilkan kurva konsentrasi-waktu yang memverifikasi koneksi, kecepatan aliran, dan dispersi. Perancangan uji memperhitungkan dosis aman, titik sampling, dan kemungkinan jaringan bercabang. Di Gunungkidul, tracer menjadi dasar pemetaan jaringan aliran dari dolin ke mata air pantai dan keputusan zona perlindungan.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Penyimpanan akuifer karst: diffuse versus conduit",
+     "explanationId": "Akuifer karst memiliki pori ganda: sistem conduit berkapasitas rendah tetapi mengalir cepat, sedangkan matriks dan sistem celah menyimpan besar namun mengalir lambat. Proporsi kontribusi keduanya menentukan respons mata air terhadap hujan, kerentanan polusi, dan strategi pengembangan air. Analisis kombinasi hidrograf, kimia air (mineralisasi yang berbeda antar komponen), dan tracer menyediakan cara empiris menaksir proporsi masing-masing.",
+     "misconception": "Kesalahan umum adalah menghitung cadangan air karst dari kecepatan aliran conduit yang cepat, padahal penyimpanan yang menyokong mata air musim kering adalah komponen lambat."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Neraca air DAS karst",
+     "explanationId": "Neraca air karst menetapkan masukan (curah hujan di atas dan di luar area karbonat untuk recharge allogenik), keluaran (mata air, evaporasi, aliran permukaan yang lolos), dan perubahan penyimpanan, dengan peta batas DAS yang memerlukan verifikasi geologi dan tracer karena tidak selalu sama dengan batas topografi. Praktiknya memakai data hujan berstasiun, debit mata air kontinu, dan evapotranspirasi klimatologi. Neraca menjadi dasar pengembangan air yang berkelanjutan.",
+     "misconception": "Mahasiswa menetapkan batas DAS karst dari kontur topografi saja, padahal batas hidrogeologis karst bisa berbeda jauh karena aliran bawah tanah menembus pembatas permukaan."
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Pengembangan air tanah Gunung Kidul",
+     "explanationId": "Pengembangan air tanah Gunung Kidul mengalami evolusi dari pompa Bribin klasik yang mengangkat air mata air pantai menuju dataran atas ke strategi perluasan Seropan dan Pereng serta pengembangan metode pompa gravitasi dan energi terbarukan. Pengembangan menghadapi tantangan musiman (debit turun pada musim kering), energi pompa, dan kesetaraan akses antar desa. Studi ini menjadi model pengembangan air karst tropis yang diinspirasi riset jangka panjang UGM.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Gua dan speleotem",
+   "introId": "Topik ini membahas tahapan genesis gua dan evolusi passage freatik, pembentukan speleotem sebagai arsip paleoiklim, sedimen gua dan konteks arkeologi, konservasi seni gua Maros-Pangkep, serta manajemen gua dan dasar biospeleologi.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Tahapan genesis gua dan evolusi passage freatik",
+     "explanationId": "Genesis gua dimulai dari jalur awal pelarutan pada massa batuan, berlanjut ke fase freatik yang memperbesar passage di bawah muka air tanah, lalu fase vadose setelah muka air turun menghasilkan gua kering dengan stalaktit dan stalagmit. Analisis morfologi passage (cross-section, arah, sisa lapisan) menafsirkan tahap dan sejarah muka air tanah. Gua multilevel seperti yang dijumpai di karst Indonesia memperlihatkan evolusi beberapa fase berbeda tingkat.",
+     "misconception": "Mahasiswa mengasumsikan gua selalu terbentuk dari atas ke bawah, padahal banyak passage terbentuk freatik di bawah muka air tanah dan baru terbuka setelah muka air turun."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Pembentukan speleotem dan arsip paleoklimat",
+     "explanationId": "Speleotem seperti stalagmit tumbuh dari pengendapan kalsit saat air CO2-tinggi dari epikarst mencapai gua terbuka dan degas CO2, dengan lapisan tahunan yang menyimpan isotop dan trace element. Analisis isotop stalagmit menghasilkan rekonstruksi curah hujan dan suhu ribuan tahun yang sangat relevan untuk paleoiklim tropis Indonesia. Praktiknya menuntut pemahaman kondisi tumbuh dan kesetimbangan isotop agar tafsir tidak salah.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Sedimen gua dan konteks arkeologi",
+     "explanationId": "Sedimen gua memuat catatan arkeologi (alat, tulang, tanda kegiatan) yang tersimpan dalam lapisan fluvial dan koluvial, dengan kronologi ditetapkan radiokarbon dan U-series pada stalaktit yang menempel. Stratigrafi sedimen gua menjadi dasar interpretasi aktivitas manusia dan lingkungan pada lanskap karst tropis. Pemahaman ini penting ketika pengelolaan gua mempertimbangkan penggalian arkeologi atau konservasi.",
+     "misconception": "Kesalahan umum adalah mengganggu stratigrafi sedimen gua saat membuka jalur wisata tanpa dokumentasi, sehingga konteks arkeologi yang tak tergantikan hilang."
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Konservasi seni gua Maros-Pangkep",
+     "explanationId": "Seni gua Maros-Pangkep berumur puluhan ribu tahun dan rentan terhadap garam, kelembapan fluktuatif, penambangan batu, dan perusakan manusia, sehingga konservasi menuntut pemantauan mikroiklim gua, pengendalian pengunjung, dan pengelolaan karbonat permukaan. Kolaborasi arkeologi, speleologi, dan masyarakat menjadi model konservasi yang menghormati nilai budaya lokal. Kasus ini menampilkan tantangan konservasi warisan pada karst yang aktif digunakan masyarakat.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Manajemen gua dan dasar biospeleologi",
+     "explanationId": "Manajemen gua menangani kelembapan, kestabilan suhu, aliran udara, dan kehadiran spesies troglobitik seperti kelelawar dan ketam gua yang tergantung kondisi gua asli. Wisata gua menuntut protokol cahaya dan jalur yang meminimalkan gangguan pada biospeleologi dan speleotem. Penilaian gua menjadi bagian dari perancangan wisata karst yang berkelanjutan.",
+     "misconception": "Mahasiswa menganggap penambahan cahaya dan jalur beton meningkatkan kenyamanan wisata tanpa efek, padahal perubahan mikroiklim dan cahaya mengubah ekosistem troglobitik dan pertumbuhan lichen pada speleotem."
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Klasifikasi karst dan kawasan karst Indonesia",
+   "introId": "Topik ini mengklasifikasikan karst berdasarkan litologi, iklim, dan struktur, menginventarisasi kawasan karst Indonesia, serta membahas Gunung Sewu UNESCO Global Geopark, Sangkulirang-Mangkalihat dan Misool, serta karst pulau kecil Rote.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Klasifikasi berdasarkan litologi, iklim, dan struktur",
+     "explanationId": "Klasifikasi karst dapat dibuat berdasarkan litologi (kalsit, dolomit, gipsum), iklim (tropis, sedang, arid), dan struktur (karst tabular, karst terlipat, karst patahan), yang menghasilkan tipe lanskap dan akuifer berbeda. Karst tropis seperti Indonesia dicirikan kerak penutup regolith tebal, karstifikasi intensif, dan bentuk kerucut atau menara. Klasifikasi menjadi kerangka pilihan strategi pengembangan air dan pengelolaan bahaya yang sesuai tipe karst.",
+     "misconception": "Mahasiswa menganggap semua karst bersifat serupa dan menerapkan strategi pengelolaan satu skema, padahal tipe karst yang berbeda menuntut pendekatan air dan bahaya berbeda."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Inventarisasi kawasan karst Indonesia",
+     "explanationId": "Indonesia memiliki lebih dari seratus kawasan karst yang tersebar di Jawa, Sumatra, Sulawesi, Kalimantan, Papua, dan NTT dengan total luas jutaan hektar, sebagian terinventarisasi oleh Kementerian dan riset akademik. Inventarisasi memetakan tipe karst, ketinggian, sebaran gua, hidrokarst, dan nilai geologi-biologi untuk menetapkan prioritas perlindungan. Gunung Sewu, Maros-Pangkep, Sangkulirang-Mangkalihat, dan Misool menjadi contoh kawasan yang terdokumentasi paling kuat.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Gunung Sewu UNESCO Global Geopark",
+     "explanationId": "Gunung Sewu ditetapkan UNESCO Global Geopark pada 2015 sebagai geopark pertama Indonesia, mengelola karst cone terluas dengan nilai geologi, biologi, dan budaya serta strategi pendidikan, konservasi, dan pembangunan masyarakat. Manajemen geopark menyatukan riset karst, wisata alam, dan ekonomi lokal melalui program pendidikan dan permakultur. Studi geopark menjadi kasus nyata penerapan teori geoconservasi pada karst tropis.",
+     "misconception": "Kesalahan umum adalah menganggap penetapan UNESCO otomatis menghasilkan pengelolaan baik, padahal keberlanjutan geopark bergantung kelembagaan, pendanaan, dan keterlibatan masyarakat yang harus terus dipelihara."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Karst Sangkulirang-Mangkalihat dan Misool",
+     "explanationId": "Sangkulirang-Mangkalihat menyimpan karst menara murni tropis dengan gua dan seni gua arca, sedangkan Misool di Raja Ampat menyajikan karst menara maritim yang dijadikan kandidat warisan dunia berbasis penilaian ilmiah. Kedua kawasan ini menampilkan karst tropis timur Indonesia yang belum sepenuhnya terdokumentasi dan menghadapi tekanan pembangunan industri. Pengelolaannya menuntut penilaian ilmiah sebelum keputusan infrastruktur besar.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Sistem karst pulau kecil Rote",
+     "explanationId": "Karst pulau kecil seperti Rote memiliki akuifer terbatas, tidak ada pengembangan recharge eksternal, dan kerentanan intrusi laut yang menjadikan pengembangan air sangat sensitif terhadap pompa berlebihan. Strateginya mencakup pemetaan resistivitas, pemantauan hidrograf dan salinitas, manajemen permintaan, dan konservasi vegetasi recharge. Kasus ini menjadi model pengembangan air pulau karst yang perlu diterapkan di banyak pulau kecil Indonesia timur.",
+     "misconception": "Kesalahan umum adalah menerapkan strategi pengembangan air karst pulau besar pada pulau kecil tanpa mempertimbangkan keterbatasan akuifer dan intrusi laut yang menjadikan pompa berlebihan merusak sumber air permanen."
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Bahaya dan sumberdaya karst",
+   "introId": "Topik ini menilai bahaya karst: formasi sinkhole dan subsiden, banjir polje dan kapasitas ponor, pemetaan kerentanan air tanah, dampak penambangan dan degradasi karst, serta penyediaan air desa karst.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Formasi sinkhole dan bahaya subsiden",
+     "explanationId": "Sinkhole dapat terbentuk dari kolapsus ruang bawah tanah, kejatuhan material epikarst, atau perubahan aliran akibat pompa dan konstruksi, dan berkembang cepat pada area permukiman yang membuka permukaan. Zonasi bahaya sinkhole memerlukan pemetaan struktur bawah permukaan (geolistrik, seismic refraction), inventarisasi dolin historis, dan analisis kelurusan. Kasus rumah yang runtuh di dolin atau jalan yang runtuh di karst Indonesia menuntut zonasi yang mematuhi RDTR dan prosedur perencanaan.",
+     "misconception": "Mahasiswa menganggap sinkhole hanya muncul di dolin yang sudah diketahui, padahal sinkhole antropogenik sering terjadi di lokasi yang tidak terdeteksi sebelum konstruksi karena perubahan aliran atau beban."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Banjir polje dan kapasitas ponor",
+     "explanationId": "Polje terendam saat hujan melebihi kapasitas ponor dan saluran bawah tanahnya, menciptakan banjir karst yang naik cepat dan memerlukan analisis hidrograf ponor untuk perencanaan. Penutupan ponor oleh sedimen atau pembangunan menurunkan kapasitas drainase dan memperparah banjir, sehingga pengelolaan mempertahankan kapasitas drainase natural. Pemetaan tinggi banjir polje menjadi dasar zonasi permukiman dan pertanian di karst dataran.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Pemetaan kerentanan air tanah karst",
+     "explanationId": "Kerentanan air tanah karst dinilai dengan metode seperti PI, COP, dan KARSTLOK yang memperhitungkan proteksi tanah, konsentrasi aliran, dan jalur infiltrasi cepat, menghasilkan peta zona perlindungan untuk perizinan pompa dan pengelolaan limbah. Karst lebih rentan daripada akuifer biasa karena polutan dapat mencapai mata air dalam hitungan jam melalui conduit. Peta kerentanan menjadi dasar kebijakan zona perlindungan mata air dan pengendalian penggunaan lahan.",
+     "misconception": "Kesalahan umum adalah menerapkan metode kerentanan akuifer granular (misalnya DRASTIC) pada karst tanpa penyesuaian, sehingga zona proteksi mengabaikan jalur conduit yang sebenarnya paling rentan."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Dampak penambangan dan degradasi karst",
+     "explanationId": "Penambangan batu karbonat untuk semen dan kapur menghilangkan epikarst dan bentuk karst, merusak akifer, dan mengubah aliran bawah tanah secara permanen sehingga karst yang dihancurkan tidak dapat direstitusi sebagaimana semula. Regulasi penambangan di karst memerlukan penilaian geologi-biologi (misalnya kajian karstologi yang diakui) dan zonasi yang memisahkan area penambangan dengan area perlindungan. Praktik pengembangan geopark menuntut kontrol penambangan yang disiplin.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Penyediaan air desa karst",
+     "explanationId": "Penyediaan air desa karst mengandalkan mata air pantai dan spring bawah tanah yang dipompa atau gravity fed, alternatif tangki infiltrasi dan kolam recharge, serta manajemen permintaan musiman. Perancangan sistem harus menyertakan pemantauan hidrograf mata air, analisis kualitas, dan zonasi proteksi untuk menjaga keberlanjutan. Pengalaman Gunung Kidul menunjukkan bahwa pengembangan air karst memerlukan riset jangka panjang yang diintegrasikan ke program penyediaan air masyarakat.",
+     "misconception": "Mahasiswa merancang sistem pompa hanya berdasarkan debit puncak musim basah, padahal debit mata air karst turun tajam pada musim kering sehingga sistem harus dirancang pada debit andalan."
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Geopark, wisata, dan tradisi UGM",
+   "introId": "Topik penutup membahas pengembangan geopark dan manfaat komunitas, daya dukung wisata karst, program interpretasi dan geoedukasi, kontribusi riset karstologi UGM, serta kebijakan dan regulasi perlindungan karst.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Pengembangan geopark dan manfaat komunitas",
+     "explanationId": "Pengembangan geopark mengintegrasikan konservasi geologi, pendidikan, dan pembangunan ekonomi lokal melalui produk geoturisme, bumi jamu, dan pertanian geopark yang menghubungkan komunitas dengan warisan karst. Keberhasilan geopark dinilai dari manfaat ekonomi masyarakat, partisipasi lokal, dan konservasi yang benar-benar berlangsung, bukan hanya status keanggotaan. Gunung Sewu menampilkan pengembangan geopark berbasis masyarakat yang menjadi referensi nasional.",
+     "misconception": "Mahasiswa menganggap geopark semata strategi wisata, padahal inti geopark adalah konservasi dan pendidikan dengan manfaat ekonomi sebagai hasil sampingan yang mendukung keberlanjutan konservasi."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Daya dukung wisata karst",
+     "explanationId": "Daya dukung wisata karst dinilai dari kelembapan gua, risiko mengganggu biospeleologi dan speleotem, kapasitas jalur dan parkir, serta toleransi masyarakat lokal, dengan pendekatan yang membatasi pengunjung pada waktu sensitif. Pengukuran yang disiplin memerlukan data kunjungan, pemantauan mikroiklim gua, dan kondisi fasilitas. Tanpa pengendalian, wisata massal merusak gua dan speleotem yang tidak dapat dipulihkan.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Program interpretasi dan geoedukasi",
+     "explanationId": "Interpretasi geopark merancang narasi warisan geologi yang dipahami masyarakat dan wisatawan melalui papan interpretasi, guide lokal terlatih, museum, dan program sekolah yang menjadikan karst dipahami sebagai aset bukan lahan kosong. Program geoedukasi yang berkelanjutan menaikkan kesadaran konservasi dan menghasilkan guide lokal yang profesional. Evaluasi program menilai pemahaman dan perubahan perilaku, bukan hanya jumlah kunjungan.",
+     "misconception": "Kesalahan umum adalah membuat papan interpretasi dengan bahasa teknis tanpa narasi masyarakat, sehingga tidak efektif menyampaikan nilai geologi kepada wisatawan dan penduduk."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Kontribusi riset karstologi UGM",
+     "explanationId": "Tradisi riset karstologi UGM berakar dari riset Balai Karst dan pengembangan riset Bribin, tracer, geolistrik, dan pengembangan air yang berlanjut puluhan tahun menjadi dasar manajemen karst Gunung Kidul. Kontribusi ini mencakup riset proses, pengembangan metode tracer dan hidrokarst Indonesia, serta pendampingan geopark dan kebijakan perlindungan karst. Mahasiswa dilatih membaca literatur tradisi ini dan membangun riset yang menghubungkan proses dengan kebutuhan masyarakat.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Kebijakan dan regulasi perlindungan karst",
+     "explanationId": "Perlindungan karst di Indonesia berpijak pada Perpres 36/2018 tentang Pengelolaan Kawasan Karst yang membagi zona kategori A, B, dan C untuk konservasi, penggunaan kondisional, dan penambangan, serta instrumen RTRW dan RDTR kabupaten. Implementasi membutuhkan data ilmiah, kelembagaan yang berfungsi, dan penegakan yang menjaga zona A dari penambangan. Evaluasi kebijakan menilai kesenjangan antara kategori dan praktik di lapangan.",
+     "misconception": "Mahasiswa menganggap penetapan zona pada dokumen kebijakan otomatis melindungi karst, padahal efektivitasnya bergantung penegakan, keterlibatan masyarakat, dan ketersediaan data ilmiah yang diakui pengambil keputusan."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Titrasi kimia air dan perhitungan indeks saturasi",
+   "task": "Kumpulkan sampel air dari dua mata air karst berbeda (pantai dan dolin), titrasi alkalinitas dan pH di lapangan, ukur kalsium dan konduktivitas di lab, lalu hitung SI kalsit dengan PHREEQC dan jelaskan perbedaan proses pelarutan kedua mata air."
+  },
+  {
+   "title": "Analisis rekurensi hidrograf mata air",
+   "task": "Gunakan data debit kontinu satu mata air karst (data publik atau pengukuran tinggi-limnimetro), ekstraksi kurva rekurensi dengan metode Maillet, pisahkan komponen conduit dan diffuse, lalu estimsikan cadangan dinamis dan jelaskan implikasinya untuk pengembangan air musim kering."
+  },
+  {
+   "title": "Interpretasi data uji tracer",
+   "task": "Analisiskan kurva konsentrasi-waktu hasil uji tracer fluorescein (dataset latihan), hitung kecepatan rata-rata aliran, waktu transit, dan dispersi, buat sketsa jaringan aliran yang terverifikasi, dan tentukan zona perlindungan mata air berdasarkan hasil tracer."
+  },
+  {
+   "title": "Sekolah lapangan Gunung Sewu: dolin, mata air, dan gua",
+   "task": "Di kawasan sekolah lapangan Gunung Sewu, ukur morfometri dolin dan cockpit dari DEM resolusi tinggi dan verifikasi lapangan, petakan mata air dan sistem recharge, lakukan pemetaan gua dasar dengan instrumen compass-tape, dan susun laporan kartografi karst yang terintegrasi dengan hipotesis jaringan aliran."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan sistem kesetimbangan CaCO3-CO2-H2O dan mengapa CO2 tanah lebih menentukan agresivitas recharge daripada CO2 atmosfer.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan aliran conduit dan diffuse pada akuifer karst, dan bagaimana proporsi keduanya menentukan kerentanan polusi serta strategi pengembangan air?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu mata air karst mempunyai komponen rekurensi cepat dengan koefisien drainase 0,35 per hari dan komponen lambat 0,006 per hari. Jelaskan makna hidrogeologis kedua koefisien dan implikasinya bagi cadangan dinamis.",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang program uji tracer untuk memverifikasi koneksi satu dolin besar di Gunung Kidul ke mata air pantai, mencakup pemilihan tracer, dosis aman, titik sampling, dan interpretasi kurva yang diharapkan.",
+   "type": "esai"
+  },
+  {
+   "q": "Mengapa metode kerentanan akuifer granular seperti DRASTIC tidak cocok untuk karst tanpa penyesuaian, dan prinsip apa yang harus ada pada metode karst seperti COP atau PI?",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Menetapkan batas DAS karst hanya dari kontur topografi tanpa verifikasi geologi dan tracer, padahal aliran bawah tanah menembus pembatas permukaan.",
+  "Menafsirkan hidrograf mata air karst tanpa memisahkan komponen conduit dan diffuse sehingga estimasi cadangan air dan kerentanan polusi salah.",
+  "Menganggap sinkhole hanya muncul di dolin yang sudah diketahui, mengabaikan risiko sinkhole antropogenik pada lokasi konstruksi baru.",
+  "Menerapkan metode kerentanan akuifer granular pada karst tanpa penyesuaian sehingga zona perlindungan tidak mencakup jalur conduit paling rentan.",
+  "Merancang sistem pompa mata air berdasarkan debit puncak musim basah, padahal sistem harus dirancang pada debit andalan musim kering."
+ ],
+ "conceptualSummary": "Karstologi menyatukan kimia pelarutan karbonat, morfologi permukaan dan bawah tanah, serta hidrologi pori ganda menjadi pemahaman yang utuh tentang sistem karst. Analisis SI kalsit, hidrograf, dan tracer menyediakan instrumen empiris untuk memetakan jaringan aliran dan menilai cadangan air yang andal. Bentuk karst seperti dolin, cone, dan menara menyimpan sejarah evolusi lanskap yang dipahami melalui morfometri dan tahapan genesis gua. Bahaya karst (sinkhole, banjir polje, kerentanan polusi) dan sumberdayanya menuntut zonasi yang mematuhi metode khusus karst dan regulasi seperti Perpres 36/2018. Pengalaman geopark Gunung Sewu, pengembangan air Gunung Kidul, dan konservasi seni gua Maros-Pangkep menampilkan integrasi riset karstologi Indonesia dengan kebutuhan masyarakat dan perlindungan warisan geologi.",
+ "textbooks": [
+  "Ford, D., & Williams, P. (2007). Karst Hydrogeology and Geomorphology. Wiley.",
+  "White, W. B. (1988). Geomorphology and Hydrology of Karst Terrains. Oxford University Press.",
+  "Palmer, A. N. (2007). Cave Geology. Cave Books.",
+  "Gunn, J. (Ed.). (2004). Encyclopedia of Caves and Karst Science. Fitzroy Dearborn."
+ ],
+ "software": [
+  "QGIS",
+  "SAGA GIS",
+  "PHREEQC",
+  "Python"
+ ],
+ "competenciesId": [
+  "Menganalisis kimia air karst di lapangan",
+  "Menafsirkan dataset mata air dan tracer",
+  "Memetakan fitur karst dan bahayanya",
+  "Berkontribusi pada program interpretasi geopark",
+  "Memberi nasihat pengembangan air tanah karst"
+ ],
+ "finalCompetency": "Mahasiswa mampu melakukan analisis karstologi profesional yang menyatukan kimia, morfologi, hidrologi, penilaian bahaya, dan pengelolaan sumberdaya untuk menjawab kebutuhan riset, geopark, dan air masyarakat Indonesia."
+}

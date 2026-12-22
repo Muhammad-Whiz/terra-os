@@ -1,0 +1,412 @@
+{
+  "code": "G-08",
+  "title": "Multispectral Analysis and Spectral Indices (Analisis Multispektral dan Indeks Spektral)",
+  "nameId": "Analisis Multispektral dan Indeks Spektral",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini mengembangkan penggunaan kuantitatif pengukuran multispektral dan hiperspektral. Mahasiswa menguasai konstruksi indeks dari rasio pita sederhana hingga indeks ternormalisasi vegetasi, air, terbakar, dan kelembapan (NDVI, EVI, SAVI, NDWI, MNDWI, NBR, LSWI), kemudian menghubungkan indeks dengan retrieval biofisik LAI, klorofil, dan biomassa. Fenologi deret waktu, aplikasi termal berupa suhu permukaan lahan dan pulau panas perkotaan, serta proksi kualitas air berupa kekeruhan dan klorofil-a memperluas perangkat. Analisis hiperspektral, pustaka spektral, PCA, dan kompresi MNF diperkenalkan untuk analisis mineral dan tanah. Aplikasi Indonesia menjangkar kuliah: pemantauan padi, klasifikasi umur sawit, kesehatan terumbu karang, dan kelembapan gambut untuk peringatan kebakaran.",
+  "deepIntroduction": "Indeks spektral adalah rumus paling produktif dalam sejarah penginderaan jauh: sederhana, cepat, dan berlandaskan fisika. Kontras antara pita merah dan NIR pada vegetasi sehat, antara pita tampak dan SWIR pada air serta kelembapan, atau antara NIR dan SWIR pada bekas terbakar, diringkas menjadi satu nilai per piksel yang mudah dipetakan dan ditumpuk menjadi deret waktu. Mata kuliah ini membangun kemampuan dari dasar: logika rasio pita, normalisasi selisih, dan stabilisasi topografi, lalu menyelami keluarga indeks utama beserta keterbatasannya seperti saturasi NDVI di kanopi padat dan bias latar tanah pada NDVI di lahan kering.\n\nKemampuan diperluas ke retrieval biofisik dari LAI dan klorofil hingga estimasi biomassa, membedakan pendekatan empiris-statistik dan inversi transfer radiasi. Fenologi deret waktu memanfaatkan arsip Sentinel untuk mendeteksi padi dua musim di Jawa dan pola rotasi perkebunan. Aplikasi termal menghasilkan suhu permukaan lahan untuk pulau panas Jakarta dan Surabaya serta anomali vulkanik, sementara proksi kualitas air memantau kekeruhan dan klorofil-a di pesisir dan danau. Kuliah ditutup dengan pengantar imaging spectrometry, pustaka spektral, PCA, dan MNF untuk analisis mineral dan tanah, semuanya diancorkan pada kasus Indonesia nyata dari padi, sawit, terumbu karang, hingga kelembapan gambut penanda risiko kebakaran.",
+  "objectivesId": [
+    "Menurunkan dan menafsirkan rasio pita serta indeks ternormalisasi",
+    "Memilih indeks vegetasi, air, terbakar, dan kelembapan sesuai tujuan",
+    "Menurunkan variabel biofisik: LAI, klorofil, biomassa",
+    "Menganalisis fenologi dari deret waktu indeks padat",
+    "Menerapkan metode spektral termal dan kualitas air",
+    "Memperkenalkan analisis hiperspektral dengan PCA, MNF, dan pustaka spektral"
+  ],
+  "prerequisitesId": [
+    "Radiasi Elektromagnetik",
+    "Pengolahan Citra Digital",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Rasio pita",
+      "en": "Band ratio",
+      "def": "Pembagian nilai dua pita untuk menekan efek iluminasi dan menonjolkan sifat relatif permukaan; merupakan bentuk indeks spektral tertua."
+    },
+    {
+      "term": "Indeks selisih ternormalisasi",
+      "en": "Normalized difference index",
+      "def": "Rumus selisih dua pita dibagi jumlahnya yang menghasilkan nilai antara -1 dan 1 sehingga stabil terhadap variasi iluminasi dan mudah dibandingkan antar tanggal."
+    },
+    {
+      "term": "NDVI",
+      "en": "NDVI",
+      "def": "Indeks vegetasi utama dari NIR dan merah yang menandai kelimpahan dan kesehatan vegetasi, tetapi saturasi pada kanopi padat dan sensitif terhadap latar tanah."
+    },
+    {
+      "term": "EVI",
+      "en": "EVI",
+      "def": "Indeks vegetasi yang menambah koefisien latar biru dan SWIR untuk menurunkan saturasi NDVI dan memperbaiki respons pada kanopi padat tropis."
+    },
+    {
+      "term": "SAVI",
+      "en": "SAVI",
+      "def": "Indeks vegetasi dengan faktor koreksi latar tanah yang lebih baik digunakan pada vegetasi jarang dan lahan kering."
+    },
+    {
+      "term": "NDWI dan MNDWI",
+      "en": "NDWI/MNDWI",
+      "def": "Indeks air berbasis NIR atau SWIR yang mengidentifikasi perairan terbuka; MNDWI dengan SWIR lebih mampu menekan built-up sehingga unggul di kawasan perkotaan dan tambak."
+    },
+    {
+      "term": "NBR",
+      "en": "NBR",
+      "def": "Indeks kebakaran dari NIR dan SWIR yang menurun tajam setelah terbakar; selisih NBR prapaska dan paska menjadi ukuran keparahan terbakar (dNBR)."
+    },
+    {
+      "term": "LSWI",
+      "en": "LSWI",
+      "def": "Indeks kelembapan dari NIR dan SWIR yang sensitif terhadap air tumbuhan dan tanah, dipakai untuk mendeteksi fase sawah banjir dan kelembapan gambut."
+    },
+    {
+      "term": "Suhu permukaan lahan",
+      "en": "Land surface temperature",
+      "def": "Suhu radian permukaan yang disimpulkan dari pita termal setelah koreksi emisivitas, menjadi variabel kunci studi pulau panas dan anomali vulkanik."
+    },
+    {
+      "term": "Proksi klorofil-a",
+      "en": "Chlorophyll-a proxy",
+      "def": "Indikator kandungan klorofil perairan yang diperkirakan dari rasio pita tampak dan NIR untuk memantau eutrofikasi dan bloming alga."
+    },
+    {
+      "term": "Imaging spectrometry",
+      "en": "Imaging spectrometry",
+      "def": "Teknik merekam spektrum nyaris kontinu per piksel dengan puluhan hingga ratusan pita sempit untuk identifikasi material secara diagnostik."
+    },
+    {
+      "term": "PCA dan MNF",
+      "en": "PCA/MNF",
+      "def": "Transformasi komponen utama dan transformasi noise minimum yang memadatkan informasi banyak pita menjadi komponen tak berkorelasi untuk analisis dan kompresi."
+    }
+  ],
+  "theoriesId": [
+    "Teori pantulan vegetasi dan fisika tepian merah",
+    "Inversi transfer radiasi untuk variabel biofisik",
+    "Model musiman fenologis",
+    "Pemodelan retrieval empiris-statistik",
+    "Teori reduksi dimensi (PCA, MNF)"
+  ],
+  "applicationsId": [
+    "Pemantauan areal padi untuk statistik pangan nasional",
+    "Klasifikasi umur perkebunan sawit untuk penguasa usaha",
+    "Penilaian kesehatan terumbu karang dan perairan dangkal",
+    "Pemetaan kelembapan gambut untuk peringatan kebakaran"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Fenologi NDVI sawah dua musim di Jawa",
+      "location": "Dataran padi Jawa (misalnya Jawa Tengah dan Jawa Timur)",
+      "detail": "Kurva NDVI bulanan dari Sentinel-2 menampilkan dua siklus tanam pada sawah irigasi Jawa: naik saat kanopi menutup, turun saat panen dan lahan gundul. Pola ini menjadi dasar pemetaan musim tanam dan pemberitahuan antisipasi gagal panen bersama lembaga statistik dan pertanian."
+    },
+    {
+      "title": "dNBR bekas kebakaran karhutla 2019",
+      "location": "Kalimantan Tengah dan Sumatra Selatan",
+      "detail": "Selisih NBR antara citra prapaska dan paska kebakaran 2019 menghasilkan peta keparahan terbakar yang memandu prioritas rehabilitasi gambut. NBR SWIR relatif tahan terhadap asap sehingga lebih andal daripada pita tampak pada musim karhutla."
+    },
+    {
+      "title": "Pulau panas perkotaan Jakarta dan Surabaya",
+      "location": "Jakarta dan Surabaya",
+      "detail": "Retrieval suhu permukaan lahan dari Landsat menampilkan anomali panas pada kawasan padat beratap aspal dan industri serta suhu lebih rendah di ruang terbuka hijau dan perairan. Analisis ini mendukung kebijakan ruang terbuka dan mitigasi pulau panas perkotaan."
+    },
+    {
+      "title": "Proksi kualitas air terumbu dan perairan dangkal",
+      "location": "Wakatobi, Sulawesi Tenggara",
+      "detail": "Rasio pita tampak dan reflektansi perairan dangkal digunakan untuk memantau kekeruhan dan kondisi terumbu di kawasan Wakatobi sebagai bagian pengelolaan taman nasional laut. Validasi dengan sampling klorofil-a dan kekeruhan lapangan menentukan keandalan algoritma lokal."
+    }
+  ],
+  "internationalExample": "Deret NDVI global dari sensor MODIS dan satelit jaringan Copernicus memandu sistem pemantauan vegetasi dunia seperti layanan Copernicus Global Land dan berbagai indeks kekeringan internasional, menunjukkan bagaimana indeks spektral sederhana dioperasikan lintas negara untuk pertanian, kekeringan, dan ketahanan pangan.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Logika konstruksi indeks",
+      "introId": "Memahami mengapa indeks bekerja mencegah penggunaannya di luar batas validnya.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Rasio pita dan normalisasi kemiringan",
+          "explanationId": "Rasio antara pita yang naik dan turun mengikuti sifat target menekan efek iluminasi umum. Normalisasi kemiringan menjadikan indeks stabil terhadap perbedaan sudut matahari dan topografi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Matematika selisih ternormalisasi",
+          "explanationId": "Rumus selisih dibagi jumlah menghasilkan rentang -1 hingga 1 yang mudah diinterpretasi. Simetri ini membuat perbandingan antar sensor dan tanggal lebih adil.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Stabilisasi topografi dan iluminasi",
+          "explanationId": "Lereng menerima irradiansi berbeda sehingga indeks terbias; rasio dan pilihan pita yang tepat meredam efek ini. Pada citra pegunungan Indonesia koreksi topografi tetap disarankan.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Jebakan pemilihan indeks",
+          "explanationId": "Setiap indeks diasumsikan pada penutupan tertentu sehingga memakainya di luar konteks menyesatkan, misalnya NDVI pada vegetasi jarang yang terbias latar tanah. Pemilihan harus menyertakan validasi lokal.",
+          "misconception": "Menganggap satu indeks cocok untuk semua tujuan adalah jebakan paling umum; selalu uji ambang pada kondisi lokal."
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Indeks vegetasi dan kelembapan",
+      "introId": "Keluarga indeks vegetasi dan kelembapan menjadi perangkat kerja harian analisis lahan.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "NDVI dan batas saturasi",
+          "explanationId": "NDVI naik cepat dengan kerapatan kanopi namun saturasi pada LAI tinggi sehingga membedakan hutan padat sangat sulit. Kesadaran saturasi menuntun ke EVI atau pendekatan lain.",
+          "misconception": "Nilai NDVI tinggi sering dianggap berarti hutan sehat tanpa memeriksa saturasi; pada kanopi tropis padat NDVI bisa identik antara hutan dan sawit dewasa."
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "EVI dan SAVI untuk kanopi dan latar tanah",
+          "explanationId": "EVI memperbaiki saturasi dengan koefisien latar dan SWIR sedangkan SAVI menambah faktor latar tanah untuk vegetasi jarang. Pemilihan bergantung kerapatan kanopi dan lanskap.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "NDWI dan MNDWI untuk pemetaan air",
+          "explanationId": "NDWI dari NIR dan SWIR mengidentifikasi air terbuka, MNDWI dari SWIR lebih kuat menekan built-up. Ambang dikalibrasi karena perairan keruh mengubah nilai.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "NBR dan LSWI untuk kebakaran dan kelembapan",
+          "explanationId": "NBR menjatuhkan nilai setelah terbakar dan dNBR mengukur keparahan, LSWI menandai kelembapan kanopi dan tanah. Kombinasi keduanya mendeteksi fase sawah banjir dan risiko kebakaran gambut.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Retrieval biofisik",
+      "introId": "Indeks dapat dikonversi menjadi variabel biofisik yang dipakai model dan kebijakan.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Relasi LAI dan fAPAR",
+          "explanationId": "Indeks vegetasi berkorelasi dengan LAI dan fraksi radiasi terserap kanopi, dua variabel kunci model produktivitas. Relasi ini lokal dan memerlukan kalibrasi lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Proksi klorofil dan nitrogen",
+          "explanationId": "Pita tepian merah dan rasio NIR-merah menjadi proksi klorofil dan nitrogen daun untuk diagnosis nutrisi. Satelit dengan pita red edge seperti Sentinel-2 memperkaya kemampuan ini.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Pendekatan estimasi biomassa",
+          "explanationId": "Biomassa diperkirakan dari kombinasi indeks, ketinggian, dan data lapangan melalui regresi. Ketidakpastian naik pada kanopi padat dan perlu dilaporkan jujur.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Empiris-statistik versus inversi transfer radiasi",
+          "explanationId": "Pendekatan empiris cepat namun terikat lokasi, inversi model transfer radiasi lebih fisik namun menuntut parameter. Pilihan bergantung tujuan, data, dan sumber daya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Fenologi dari deret waktu",
+      "introId": "Arsip deret waktu mengubah indeks menjadi jendela dinamika pertanian dan vegetasi.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Trajektori indeks musiman",
+          "explanationId": "Kurva indeks tahunan menampilkan pola musim hujan dan kemarau serta siklus tanam. Bentuk trajektori menjadi sidik jari jenis penutupan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Deteksi padi dua musim di Jawa",
+          "explanationId": "Dua puncak NDVI dan kombinasi LSWI yang tinggi saat fase banjir memisahkan sawah irigasi dua musim dari lahan kering. Teknik ini menjadi dasar pemetaan sawah nasional dari radar dan optik.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Tanda rotasi perkebunan",
+          "explanationId": "Rotasi tanam dan replanting sawit atau tebu tampak sebagai penurunan indeks mendadak lalu pemulihan bertahap. Pola ini membantu pemantauan umur tanaman dan kepatuhan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Metode smoothing dan pengisian gap",
+          "explanationId": "Deret mentah berawan perlu difilter dan diisi gap menggunakan harmonik atau median waktu. Pengolahan yang benar mencegah artefak palsu pada fenologi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Aplikasi termal",
+      "introId": "Pita termal menghasilkan variabel yang tidak tersedia dari pita pantulan.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Retrieval suhu permukaan lahan",
+          "explanationId": "Suhu permukaan lahan dihitung dari radiansi termal dengan koreksi atmosfer dan emisivitas. Produknya menjadi input model klimatologi perkotaan dan hidrologi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pulau panas di Jakarta dan Surabaya",
+          "explanationId": "LST malam dan siang menampilkan anomali panas kawasan padat dan industri di Jakarta serta Surabaya. Ruang hijau dan perairan menjadi penyejuk yang terbaca dari citra.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Deteksi anomali termal vulkanik",
+          "explanationId": "Anomali suhu pada kawah dan dome lava terdeteksi dari pita termal MODIS, VIIRS, dan Landsat untuk mendukung pemantauan gunung api. Konteksnya melengkapi pengamatan seismik dan visual.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Perilaku LST harian dan musiman",
+          "explanationId": "LST berfluktuasi harian mengikuti insolasi dan bervariasi musiman mengikuti curah hujan. Pemilihan tanggal akuisisi menentukan kelayakan perbandingan antar tahun.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Proksi kualitas air",
+      "introId": "Warna perairan menyimpan informasi kekeruhan, sedimen, dan klorofil.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Algoritma kekeruhan dan sedimen tersuspensi",
+          "explanationId": "Pantulan merah dan pita pantai berkorelasi dengan kekeruhan dan sedimen tersuspensi. Algoritma dikalibrasi lokal karena sifat optik perairan bervariasi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Klorofil-a dan indikator eutrofikasi",
+          "explanationId": "Rasio pita hijau-merah dan NIR menjadi proksi klorofil-a untuk memantau bloming alga dan eutrofikasi. Penurunan mutu berlaku di air keruh pesisir.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Aplikasi pesisir dan danau",
+          "explanationId": "Teluk, muara, dan danau pemantauan rutin memanfaatkan citra Sentinel-2 dan Landsat untuk tren mutu air. Resolusi 10-30 m memadai untuk perairan besar dan muara.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Validasi dengan sampling in-situ",
+          "explanationId": "Retrieval air wajib divalidasi dengan pengukuran kekeruhan dan klorofil lapangan sejajar akuisisi. Tanpa validasi, nilai proksi tidak dapat diandalkan untuk kebijakan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Analisis hiperspektral",
+      "introId": "Spektroskopi pencitraan membawa analisis ke identifikasi material yang diagnostik.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Prinsip imaging spectrometry",
+          "explanationId": "Spektrometer pencitraan merekam puluhan hingga ratusan pita sempit sehingga bentuk spektrum asli tersimpan. Pita absorpsi diagnostik dapat dibaca langsung.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pustaka spektral dan pencocokan",
+          "explanationId": "Pustaka spektral lapangan dan laboratorium menjadi referensi pencocokan spektrum piksel. Teknik matching mengukur kemiripan bentuk bukan sekadar nilai rata-rata.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Reduksi dimensi PCA dan MNF",
+          "explanationId": "PCA dan MNF memadatkan ratusan pita menjadi komponen informatif dengan noise terpisah. Kompresi menjaga kemampuan analisis pada data hiperspektral besar.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Indeks diagnostik tanah dan mineral",
+          "explanationId": "Pita SWIR menampung absorpsi mineral seperti karbonat dan oksida besi serta sifat tanah. Indeks diagnostik membantu eksplorasi dan inventarisasi tanah.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menghitung dan membandingkan enam indeks",
+      "task": "Hitung NDVI, EVI, SAVI, NDWI, MNDWI, dan NBR pada satu lanskap campuran, bandingkan peta nilainya, dan jelaskan pita mana yang paling membedakan tiap pasangan penutupan."
+    },
+    {
+      "title": "Kurva fenologi NDVI dari deret Sentinel-2",
+      "task": "Bangun kurva NDVI bulanan dua tahun untuk poligon sawah dan hutan, terapkan smoothing sederhana, lalu identifikasi puncak tanam dan hubungkan dengan kalender lokal."
+    },
+    {
+      "title": "Retrieval LST dan peta pulau panas",
+      "task": "Hitung LST dari pita termal Landsat dengan koreksi emisivitas sederhana untuk satu kota, buat peta anomali panas, dan diskusikan hubungannya dengan tata guna lahan."
+    },
+    {
+      "title": "PCA dan MNF pada subset PRISMA",
+      "task": "Jalankan PCA dan MNF pada subset citra hiperspektral PRISMA, evaluasi komponen awal, dan catat fitur yang menonjol pada tiap komponen untuk analisis material."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan dasar fisika NDVI dan dua keterbatasan utamanya beserta solusi indeks alternatif.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa MNDWI lebih baik daripada NDWI untuk memetakan air di kawasan perkotaan dan tambak?",
+      "type": "konsep"
+    },
+    {
+      "q": "Nilai pantulan merah 0.12 dan NIR 0.48 pada satu piksel; hitung NDVI-nya dan interpretasi hasilnya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan alur analisis fenologi dari deret NDVI untuk mendeteksi padi dua musim di Jawa, termasuk penanganan gap awan.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi peran kelembapan gambut dari LSWI dalam sistem peringatan dini kebakaran gambut Indonesia.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menggunakan ambang indeks dari literatur negara lain tanpa kalibrasi pada kondisi lokal Indonesia.",
+    "Menafsirkan NDVI tinggi sebagai hutan primer tanpa menyadari saturasi pada kanopi padat dan sawit dewasa.",
+    "Menghitung indeks dari citra yang belum dikoreksi atmosfer sehingga nilai antar tanggal tidak setara.",
+    "Mengabaikan validasi lapangan pada retrieval kualitas air dan biofisik.",
+    "Menggunakan MNDWI pada citra tanpa pita SWIR sehingga hasil salah secara sistematis."
+  ],
+  "conceptualSummary": "Indeks spektral memadatkan interaksi fisik antara cahaya dan permukaan menjadi angka yang dapat dipetakan dan ditumpuk menjadi deret waktu. Keluarga vegetasi, air, kelembapan, dan kebakaran menyediakan perangkat luas yang efektif bila dipilih dengan memahami asumsi dan keterbatasannya. Retrieval biofisik, fenologi, aplikasi termal, dan proksi kualitas air memperluas indeks menjadi variabel kebijakan. Analisis hiperspektral dengan PCA dan MNF membuka identifikasi material yang diagnostik. Pada kasus Indonesia, indeks menjelaskan fenologi padi, bekas karhutla, pulau panas kota, kesehatan perairan, hingga kelembapan gambut penanda risiko kebakaran.",
+  "textbooks": [
+    "Jones, H. G., & Vaughan, R. A. (2010). Remote Sensing of Vegetation: Principles, Techniques, and Applications. Oxford University Press.",
+    "Thenkabail, P. S. (Ed.). (2016). Remote Sensing Handbook (Three-Volume Set). CRC Press.",
+    "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing (2nd ed.). CRC Press.",
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson.",
+    "Richards, J. A. (2013). Remote Sensing Digital Image Analysis (5th ed.). Springer."
+  ],
+  "software": [
+    "Google Earth Engine",
+    "QGIS",
+    "SNAP",
+    "R/Python",
+    "ENVI"
+  ],
+  "competenciesId": [
+    "Menghitung dan menafsirkan indeks spektral utama",
+    "Menghubungkan indeks dengan variabel biofisik beserta asumsinya",
+    "Mengeluarkan metrik fenologis dari deret waktu",
+    "Memvalidasi retrieval spektral dengan data lapangan",
+    "Menerapkan reduksi dimensi pada data hiperspektral"
+  ],
+  "finalCompetency": "Mahasiswa mampu memilih, menghitung, dan memvalidasi indeks spektral untuk menjawab pertanyaan lingkungan dan pertanian Indonesia secara kuantitatif."
+}

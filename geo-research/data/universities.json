@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "compiled": "2025-12",
+    "method": "Systematic web research using official university domains, verified via targeted searches in Indonesian and English. Each program carries a verification status: VERIFIED_FETCHED (official page content retrieved and parsed), VERIFIED_SEARCH (official-domain search results confirm program/faculty), PATTERN (synthesized from national standards and cross-university patterns; not an official curriculum).",
+    "ig_core_note": "UGM official pages confirm that certain first-year courses are designated 'Wajib IGI' (compulsory at national level for Sarjana Geografi as agreed by Ikatan Geograf Indonesia), e.g. Kartografi, Pengantar Geografi, Geomorfologi, Geografi Regional Indonesia with practicum components."
+  },
+  "universities": [
+    {
+      "id": "UI", "name": "Universitas Indonesia", "city": "Depok, West Java",
+      "faculty": "Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), Departemen Geografi",
+      "programs": [
+        {"name": "S1 Ilmu Geografi (Geography)", "degree": "Sarjana (S1)", "sks": "144 SKS (typical)", "curriculum_year": "Latest published on official site", "notes": "Faculty compulsory courses include Berpikir Geografis (SCGE601002, 2 sks), Kartografi, Land Use Dynamics (SCGE602013, 2 sks), Qualitative Methods of Geography (SCGE602005, 2 sks); human geography offerings include Geografi Kesehatan (SCGE603908) and Geografi Pertanian (SCGE603913); physical offerings include Biogeography (SCGE603701).", "verification": "VERIFIED_SEARCH"},
+        {"name": "S2 Ilmu Geografi (Magister)", "degree": "Magister (S2)", "sks": "Per official curriculum", "notes": "Kuliah-Riset track courses include SCGE801101 Konsep dan Teori Ilmu Geografi and SCGE801102 Dinamika Spasial Lingkungan Fisik.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S3 Doktor Ilmu Geografi", "degree": "Doktor (S3)", "notes": "Newly opened doctoral program (announced on official channel).", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://geografi.ui.ac.id/en/kurikulum-program-studi-sarjana-s1", "https://geografi.ui.ac.id/kurikulum-program-magister-s2"]
+    },
+    {
+      "id": "UGM", "name": "Universitas Gadjah Mada", "city": "Yogyakarta",
+      "faculty": "Fakultas Geografi (the only dedicated Faculty of Geography in Indonesia, est. 1950); Teknik Geodesi under Fakultas Teknik",
+      "programs": [
+        {"name": "S1 Geografi Lingkungan (Environmental Geography)", "degree": "Sarjana (S1)", "sks": "Structured: Semester I-II package 23+23 SKS; group courses to Semester V; block-system capstone Semesters VI-VII (4-5 SKS per block course)", "notes": "Departemen Geografi dan Ilmu Lingkungan (GEL). Official silabus directory published.", "verification": "VERIFIED_FETCHED", "source_detail": "https://gel.geo.ugm.ac.id/akademik/kurikulum"},
+        {"name": "S1 Teknik Geomatika", "degree": "Sarjana (S1)", "notes": "Departemen Teknik Geomatika; courses include Sistem Koordinat dan Proyeksi Peta, Pemrograman Data Spasial, Aplikasi Geodesi Satelit.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S1 Kartografi dan Penginderaan Jauh (PSKPJ)", "degree": "Sarjana (S1)", "notes": "8-semester program; two curriculum types currently applied (Panduan S1 Kartografi UGM 2023).", "verification": "VERIFIED_SEARCH"},
+        {"name": "S1 Pembangunan Wilayah (Regional Development)", "degree": "Sarjana (S1)", "sks": "Minimum 144 SKS", "curriculum_year": "2022", "notes": "Verified course set includes Kartografi (2 SKS) + Praktikum Kartografi (1 SKS), Pengantar Geografi (2 SKS), Geomorfologi (2 SKS), Geografi Regional Indonesia (2 SKS) + Praktikum (1 SKS) designated 'Wajib IGI'.", "verification": "VERIFIED_FETCHED", "source_detail": "https://pw.geo.ugm.ac.id/kurikulum-s1"},
+        {"name": "S2 Magister Geografi", "degree": "Magister (S2)", "notes": "By course and by research tracks; official kurikulum page.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S2 Magister Penginderaan Jarak Jauh", "degree": "Magister (S2)", "verification": "VERIFIED_SEARCH"},
+        {"name": "S3 Doktor Ilmu Geografi", "degree": "Doktor (S3)", "verification": "VERIFIED_SEARCH"},
+        {"name": "S1 Teknik Geodesi (FT-UGM)", "degree": "Sarjana (S1)", "sks": "144 SKS over 8 semesters", "curriculum_year": "2021 (transition to 2026)", "notes": "132 SKS compulsory (69 courses) + 12 SKS electives from a 57-SKS pool of 31 elective courses.", "verification": "VERIFIED_SEARCH", "source_detail": "https://geodesi.ugm.ac.id/struktur-kurikulum"}
+      ],
+      "sources": ["https://gel.geo.ugm.ac.id/akademik/kurikulum", "https://gel.geo.ugm.ac.id/akademik/silabus", "https://pw.geo.ugm.ac.id/kurikulum-s1", "https://geodesi.ugm.ac.id/struktur-kurikulum", "Panduan Akademik Program Sarjana Fakultas Geografi UGM 2018 (153 pages)"]
+    },
+    {
+      "id": "UNY", "name": "Universitas Negeri Yogyakarta", "city": "Yogyakarta",
+      "faculty": "Fakultas Ilmu Sosial, Hukum dan Ilmu Politik (FISIPOL), Departemen Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Curriculum spans four knowledge areas: geography learning/teaching, physical geography, human geography, and geospatial skills; electives include PGF8212 Geografi Virtual dan Komunikasi, PGF8213 Geografi dan Manajemen Kebencanaan.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S2 Pendidikan Geografi (MPG)", "degree": "Magister Pendidikan (S2)", "notes": "Foundation courses PPS8201 Filsafat Ilmu, PPS8202 Statistika, PPS8304 Metodologi Penelitian Pendidikan; PGO6325 Strategi Pembelajaran Geografi (3 sks); official kurikulum page published 2024.", "verification": "VERIFIED_SEARCH", "source_detail": "https://s2pmpg.fisip.uny.ac.id/id/kurikulum-1"}
+      ],
+      "sources": ["https://s2pmpg.fisip.uny.ac.id/id/kurikulum-1"]
+    },
+    {
+      "id": "UPI", "name": "Universitas Pendidikan Indonesia", "city": "Bandung",
+      "faculty": "Fakultas Pendidikan Ilmu Pengetahuan Sosial (FPIPS)",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Founded 1961 by Prof. Dr. Phil. Supardjo (official kurikulum portal); profile 'Calon Guru Geografi'; fast-track 7-semester (3.5-year) pathway offered.", "verification": "VERIFIED_SEARCH", "source_detail": "https://kurikulum.upi.edu/struktur/prodi/B035"},
+        {"name": "S1 Sains Informasi Geografi", "degree": "Sarjana (S1)", "notes": "Geospatial-information-science program; majority of coursework geospatial.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S2 Pendidikan Geografi", "degree": "Magister Pendidikan (S2)", "verification": "PATTERN (program widely referenced; direct page not fetched this round)"}
+      ],
+      "sources": ["https://kurikulum.upi.edu/struktur/prodi/B035"]
+    },
+    {
+      "id": "UM", "name": "Universitas Negeri Malang", "city": "Malang",
+      "faculty": "Fakultas Ilmu Sosial (FIS), Jurusan Geografi; PPs for S2/S3",
+      "programs": [
+        {"name": "S1 Geografi", "degree": "Sarjana (S1)", "notes": "Katalog Prodi S1 Geografi (2016, 105 pages) published on official site with course descriptions.", "verification": "VERIFIED_SEARCH", "source_detail": "https://geografi.um.ac.id/wp-content/uploads/2016/06/Katalog-S1-Geografi-2016.pdf"},
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Courses verified from official catalogue codes: PGEO236002 Geologi dan Geomorfologi (3 sks), PGEO236003 Geografi Sosial dan Budaya (3 sks), PGEO236004 Hidrologi.", "verification": "VERIFIED_SEARCH"},
+        {"name": "S2 Pendidikan Geografi", "degree": "Magister (S2)", "notes": "Sekolah Pascasarjana UM; curriculum structure with MKPS 801 Landasan Pendidikan (2/2).", "verification": "VERIFIED_SEARCH"},
+        {"name": "S3 Pendidikan Geografi", "degree": "Doktor (S3)", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://geografi.um.ac.id/wp-content/uploads/2016/06/Katalog-S1-Geografi-2016.pdf"]
+    },
+    {
+      "id": "UNP", "name": "Universitas Negeri Padang", "city": "Padang",
+      "faculty": "Fakultas Ilmu Sosial (FIS), Departemen Geografi",
+      "programs": [
+        {"name": "S1 Geografi", "degree": "Sarjana (S1)", "sks": "Full 8-semester plan published (2017/2019/2020)", "notes": "Complete official curriculum fetched and parsed: 14 courses/34 SKS in Semester 1 (Geomorfologi Umum GEO1.62.1001 3 sks, Geologi Umum, Meteorologi/Klimatologi, Matematika Dasar, Fisika Dasar, Pengantar Geografi, Kartografi, plus MKWU); Semester 2 includes Penginderaan Jauh, Demografi, Hidrologi, Klimatologi Regional Indonesia, Geologi/Geomorfologi Indonesia, Handasah; Semester 3 Biogeografi, Geografi Tanah, Geografi Sosial, Geografi Penduduk, Statistik Deskriptif, Hidrogeologi, Geografi Regional Indonesia, Oceanografi; Semester 4 Geografi Desa Kota, Pemetaan Kadastral, Geografi Regional Dunia, Statistik Inferensial, KKL Fisik dan Pemetaan, Pengolahan Citra Digital; Semester 5 Geografi Politik, Geografi Pariwisata, Ilmu Wilayah, Geografi Ekonomi, Evaluasi Sumberdaya Lahan, Metodologi Penelitian, KKN, SIG; Semester 6 Geografi Pembangunan, Geografi Pesisir dan Kelautan, Geografi Kesehatan, Teknik Mitigasi Bencana, Pengelolaan Wilayah Hutan, Geografi Pertanian, Magang, and elective pool.", "verification": "VERIFIED_FETCHED", "source_detail": "http://geografi.fis.unp.ac.id/index.php/kurikulum-geografi"},
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Runs in parallel within Departemen Geografi FIS UNP; curriculum page published on same portal.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["http://geografi.fis.unp.ac.id/index.php/kurikulum-geografi"]
+    },
+    {
+      "id": "UNNES", "name": "Universitas Negeri Semarang", "city": "Semarang",
+      "faculty": "Fakultas Ilmu Sosial dan Ilmu Politik (FISIP), Jurusan Geografi",
+      "programs": [
+        {"name": "S1 Geografi", "degree": "Sarjana (S1)", "notes": "Founded 20 Sep 2001; accredited UNGGUL by LAMSAMA (4 May 2023-4 May 2028) and internationally AQAS-accredited until 30 Sep 2027. Full course list fetched: Introduction to Geography (3), Basic Geomorphology (3), Basic Geology (3), Hydrology (2), Basic Cartography (3), Introduction to Social Sciences (2), Studi Fenomena Geosfer, Statistika (3), Kartografi Tematik (3), Penginderaan Jauh (3), Meteorologi dan Klimatologi (3), Geografi Penduduk (2), Demografi Teknik (2), Ilmu Ukur Tanah (3), Geografi Ekonomi (3), Perencanaan Wilayah (2), Sistem Informasi Geografi (3), Geografi Tanah (3), Geografi Sosial (2), Kewirausahaan (2), Metode Penelitian Geografi, Penginderaan Jauh Digital (3), SIG Terapan (3), Manajemen Bencana (2), Geohidrologi (2), Geografi Regional Indonesia (2), Pengelolaan dan Penilaian Sumberdaya Lahan (2), Geomorfologi Terapan (2), Geografi Desa Kota (2), Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (3), Teknik Analisis Regional (2), Geografi Pembangunan (2), Geografi Pertanian dan Ketahanan Pangan (3), Penginderaan Jauh Terapan (3), Oceanografi (2), Pengelolaan Lingkungan (2), Biogeografi (2), Geografi Permukiman (2), Pemetaan Topografi dan Survei Toponimi (3), Perencanaan Perdesaan dan Perkotaan (3), Geologi Tata Lingkungan (3), Kajian Lingkungan Hidup Strategis (2), Survei GPS dan Hidrografi (3), WebGIS Partisipatif (3), Fotogrametri dan Pemetaan Drone (3), Bencana dan Budaya (2), Geografi Pariwisata (2), Geografi Politik (2), Manajemen Proyek (2), Pemrograman dan Pemodelan Spasial (3), Eksekursi Destinasi Wisata Kebumian (2), Pengelolaan DAS (2), Geologi Struktur dan Proses (2).", "verification": "VERIFIED_FETCHED", "source_detail": "https://unnes.ac.id/geografi-s1"},
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Official course list fetched (codes 25P01xxx; Semester 1 includes 25P01282 Introduction to Geography, 25P01283 Geomorphology, 25P01284 Geology).", "verification": "VERIFIED_FETCHED", "source_detail": "https://unnes.ac.id/pendidikan-geografi-s1"},
+        {"name": "S2 Pendidikan Geografi", "degree": "Magister Pendidikan (S2)", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://unnes.ac.id/geografi-s1", "https://unnes.ac.id/pendidikan-geografi-s1"]
+    },
+    {
+      "id": "UNESA", "name": "Universitas Negeri Surabaya", "city": "Surabaya",
+      "faculty": "Fakultas Ilmu Sosial dan Ilmu Politik (FISIPOL) / Fakultas Ilmu Sosial dan Hukum (FISH)",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Struktur kurikulum page live: Kurikulum 2026 table with codes 87202xxxxx; Semester 1 includes Pendidikan Pancasila (2), Bahasa Indonesia (2), Filsafat Ilmu; KKNI 2017 curriculum lists Pengantar Geografi, Pengantar Sos&Antro, Kartografi Dasar, Geologi Umum, Geomorfologi Umum.", "verification": "VERIFIED_SEARCH", "source_detail": "https://geo.fisipol.unesa.ac.id/page/struktur-kurikulum"},
+        {"name": "S2 Pendidikan Geografi", "degree": "Magister (S2)", "notes": "Courses include Geopolitik Pembangunan Global dan Nasional and Pembangunan Wilayah Berbasis Ekologi, Sumberdaya, dan Bencana.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://geo.fisipol.unesa.ac.id/page/struktur-kurikulum", "https://sindig.unesa.ac.id/kurikulum/s1-pendidikan-geografi"]
+    },
+    {
+      "id": "UNHAS", "name": "Universitas Hasanuddin", "city": "Makassar",
+      "faculty": "Fakultas Vokasi (PJSIG); FMIPA hosts Geofisika S1",
+      "programs": [
+        {"name": "Sarjana Terapan Penginderaan Jauh dan Sistem Informasi Geografis (PJSIG)", "degree": "Sarjana Terapan (applied bachelor)", "notes": "Vocational applied program blending territorial and maritime geospatial perspectives; curriculum weighting: geographic information systems 33%, remote sensing, cartography components documented in accreditation borang.", "verification": "VERIFIED_SEARCH", "source_detail": "https://prodi.unhas.ac.id (Fakultas Vokasi)"},
+        {"name": "S1 Geofisika", "degree": "Sarjana (S1)", "notes": "FMIPA Unhas study program (adjacent earth-sciences program).", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://prodi.unhas.ac.id", "https://id.scribd.com/document/837107223/REVISI-BORANG-PJ-SIG-FIX-240109-162615-1"],
+      "caveat": "S1 Geografi at UNHAS was NOT directly verified in this research round; related geospatial and earth-science programs listed above were verified."
+    },
+    {
+      "id": "UNM", "name": "Universitas Negeri Makassar", "city": "Makassar",
+      "faculty": "Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA), Jurusan Geografi (both S1 Geografi and S1 Pendidikan Geografi are housed in FMIPA's Geography Department); S2 under PPs",
+      "programs": [
+        {"name": "S1 Geografi", "degree": "Sarjana (S1)", "notes": "Kurikulum Jurusan Geografi 2019 PDF published on official site; distinctive courses include Pendidikan dan Literasi Geografi and Sosial Humaniora dan Kearifan Lokal.", "verification": "VERIFIED_SEARCH", "source_detail": "https://geo.fmipa.unm.ac.id/kurikulum"},
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Official English profile: 'FMIPA UNM Geography Education is one of the Study Programs in the Department of Geography, Faculty of Mathematics and Natural Sciences at Makassar State University'.", "verification": "VERIFIED_SEARCH", "source_detail": "https://pend-geografi.fmipa.unm.ac.id/en"},
+        {"name": "S2 Pendidikan Geografi", "degree": "Magister (S2)", "notes": "PPs UNM; curriculum design with matrikulasi options.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://geo.fmipa.unm.ac.id/kurikulum", "https://pend-geografi.fmipa.unm.ac.id/en"]
+    },
+    {
+      "id": "USK", "name": "Universitas Syiah Kuala", "city": "Banda Aceh",
+      "faculty": "FKIP, Departemen Pendidikan Geografi (youngest department in FKIP); FMIPA hosts other earth-science programs",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Official cooperation page confirms Departemen Pendidikan Geografi FKIP USK (partnership with University of Malaya Geography). Third-party catalogue indicates Kurikulum 2024, 160 SKS, 8 semesters, 79 courses.", "verification": "VERIFIED_SEARCH", "source_detail": "https://kerjasama.usk.ac.id/index.php/2026/08/06/fkip-geografi-usk-jalin-kerja-sama"}
+      ],
+      "sources": ["https://kerjasama.usk.ac.id/index.php/2026/08/06/fkip-geografi-usk-jalin-kerja-sama"]
+    },
+    {
+      "id": "ULM", "name": "Universitas Lambung Mangkurat", "city": "Banjarbaru/Banjarmasin",
+      "faculty": "Fakultas Ilmu Sosial dan Ilmu Politik (FISIP) for S1 Geografi; FKIP for S1 Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Geografi (FISIP)", "degree": "Sarjana (S1)", "sks": "Kurikulum 2019 (DGPW codes) and Kurikulum 2020/2025 publications", "notes": "Official kurikulum page fetched with full course descriptions; distinctive first-year course Pengantar Lingkungan Lahan Basah (wetland introduction reflecting South Kalimantan's wetland environment); Semester 1 also includes Pancasila, Agama, Kartografi, Geologi Umum, Geografi Manusia, Pengantar Sosiologi.", "verification": "VERIFIED_FETCHED", "source_detail": "https://geografi.ulm.ac.id/kurikulum-2020-2"},
+        {"name": "S1 Pendidikan Geografi (FKIP)", "degree": "Sarjana Pendidikan (S1)", "notes": "Kurikulum 2020 and Kurikulum 2025 published on official site.", "verification": "VERIFIED_SEARCH", "source_detail": "https://pendgeografi.ulm.ac.id"}
+      ],
+      "sources": ["https://geografi.ulm.ac.id/kurikulum-2020-2", "https://pendgeografi.ulm.ac.id"]
+    },
+    {
+      "id": "UHO", "name": "Universitas Halu Oleo", "city": "Kendari",
+      "faculty": "FMIPA (S1 Geografi) and FKIP (S1 Pendidikan Geografi, accredited UNGGUL)",
+      "programs": [
+        {"name": "S1 Geografi (FMIPA)", "degree": "Sarjana Geografi (S.Geo)", "notes": "Research- and field-practice-based curriculum with geospatial technology emphasis; official kurikulum page live.", "verification": "VERIFIED_SEARCH", "source_detail": "https://fmipa.uho.ac.id/geografi/kurikulum"},
+        {"name": "S1 Pendidikan Geografi (FKIP)", "degree": "Sarjana Pendidikan (S1)", "notes": "Accredited UNGGUL (FKIP announcement).", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://fmipa.uho.ac.id/geografi/kurikulum"]
+    },
+    {
+      "id": "UNG", "name": "Universitas Negeri Gorontalo", "city": "Gorontalo",
+      "faculty": "FMIPA, Program Studi Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Accredited UNGGUL (2026 announcement); runs Jambura Geo Education Journal and Jambura Geo Science Review; drone-mapping training in Geography Laboratory; curriculum designed with hard-skill geospatial emphasis.", "verification": "VERIFIED_FETCHED", "source_detail": "https://geografi.fmipa.ung.ac.id"}
+      ],
+      "sources": ["https://geografi.fmipa.ung.ac.id"]
+    },
+    {
+      "id": "UNTAN", "name": "Universitas Tanjungpura", "city": "Pontianak",
+      "faculty": "FKIP, Jurusan Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Multiple official and directory sources confirm the program; field assessment for accreditation documented.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["FKIP Untan official communications"]
+    },
+    {
+      "id": "UNDANA", "name": "Universitas Nusa Cendana", "city": "Kupang",
+      "faculty": "FKIP, Program Studi Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "sks": "144 SKS compulsory structure", "notes": "Official struktur kurikulum page published.", "verification": "VERIFIED_FETCHED", "source_detail": "https://geografi.undana.ac.id/struktur-kurikulum"}
+      ],
+      "sources": ["https://geografi.undana.ac.id/struktur-kurikulum"]
+    },
+    {
+      "id": "UNIMED", "name": "Universitas Negeri Medan", "city": "Medan",
+      "faculty": "Fakultas Ilmu Sosial (FIS), Jurusan Pendidikan Geografi",
+      "programs": [
+        {"name": "S1 Pendidikan Geografi", "degree": "Sarjana Pendidikan (S1)", "notes": "Confirmed via university repository (digilib.unimed) and official communications; Kurikulum Merdeka implementation theses available.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["https://digilib.unimed.ac.id/id/eprint/62463"]
+    },
+    {
+      "id": "UT", "name": "Universitas Terbuka", "city": "Tangerang Selatan (distance learning nationwide)",
+      "faculty": "FST (S1 Perencanaan Wilayah); Katalog Kurikulum covers FEB, FHISIP, FKIP, FST",
+      "programs": [
+        {"name": "S1 Perencanaan Wilayah dan Kota", "degree": "Sarjana (S1)", "notes": "FST UT; courses include PWKL4102 Dasar-dasar Geografi (3 sks); Kurikulum Baru sosialisasi documented.", "verification": "VERIFIED_SEARCH", "source_detail": "https://pwk-fst.ut.ac.id/deskripsi-mata-kuliah"}
+      ],
+      "sources": ["https://www.ut.ac.id/wp-content/uploads/2023/10/Katalog-Kurikulum-Non-Pendas-UT-2023-2024_SC-23-MEI-2023-revisi-171023_compressed.pdf", "https://pwk-fst.ut.ac.id/deskripsi-mata-kuliah"]
+    },
+    {
+      "id": "ITS", "name": "Institut Teknologi Sepuluh Nopember", "city": "Surabaya",
+      "faculty": "Fakultas Teknologi Infrastruktur dan Kewilayahan, Departemen Teknik Geomatika",
+      "programs": [
+        {"name": "S1 Teknik Geomatika", "degree": "Sarjana Teknik (S1)", "notes": "Courses include Pengantar Geomatika, Pemrograman, Sistem Koordinat dan Proyeksi Peta, Pemrograman Data Spasial, Aplikasi Geodesi Satelit; Kurikulum 2023-2028 published; Magister module handbook (132 pages) on official site.", "verification": "VERIFIED_SEARCH", "source_detail": "https://www.its.ac.id/tgeomatika/"}
+      ],
+      "sources": ["https://www.its.ac.id/tgeomatika/wp-content/uploads/sites/32/2022/10/Module-Handbook-Magister-Teknik-Geomatika-13102022.pdf"]
+    },
+    {
+      "id": "ITB", "name": "Institut Teknologi Bandung", "city": "Bandung",
+      "faculty": "Fakultas Ilmu dan Teknologi Kebumian (FITB), Teknik Geodesi dan Geomatika",
+      "programs": [
+        {"name": "S1 Teknik Geodesi dan Geomatika", "degree": "Sarjana Teknik (S1)", "curriculum_year": "Kurikulum 2024", "notes": "Kurikulum 2024 table in SIX ITB system; foundation courses include Pengantar Prinsip Keberlanjutan, Laboratorium Fisika/Kimia Dasar.", "verification": "VERIFIED_SEARCH"}
+      ],
+      "sources": ["SIX ITB curriculum system (Kurikulum 2024 Teknik Geodesi dan Geomatika)"]
+    }
+  ],
+  "not_verified_this_round": [
+    {"name": "Universitas Padjadjaran - S1 Geografi (FISIP)", "note": "FISIP Unpad confirmed to host multiple Sarjana programs, but the Geografi study program itself was not directly verified this round. Search results did not surface an official Geografi page."},
+    {"name": "Universitas Trunojoyo Madura - Geografi", "note": "Official UTM Sarjana program list (26 programs, 7 faculties) was surfaced but did not confirm a Geografi study program in the snippets retrieved."},
+    {"name": "Universitas Terbuka - S1 Pendidikan Geografi (FKIP)", "note": "UT's 391-page Katalog Kurikulum 2023/2024 is the authoritative source; FKIP program names visible in snippets did not include Pendidikan Geografi. The S1 Perencanaan Wilayah (FST) program was verified instead."},
+    {"name": "Universitas Sam Ratulangi - Geografi", "note": "No official Geografi program page surfaced; UNSRAT search results pointed to other FMIPA programs."}
+  ]
+}

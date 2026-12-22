@@ -1,0 +1,361 @@
+{
+  "code": "H-05",
+  "title": "Sustainability and Sustainable Development (Pembangunan Berkelanjutan)",
+  "nameId": "Pembangunan Berkelanjutan",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "2 SKS",
+  "descriptionId": "Mata kuliah ini menelusuri gagasan pembangunan berkelanjutan dari laporan Brundtland dan KTT Rio hingga kerangka SDGs, lalu melengkapi mahasiswa dengan kemampuan mengoperasionalkannya. Model tiga pilar dan interlinkage antartujuan SDGs dianalisis bersama perdebatan keberlanjutan kuat versus lemah serta pertanyaan substitusi modal alam. Kerangka batas planet (planetary boundaries) dan ekonomi donat (doughnut economics) disajikan sebagai kerangka kontemporer. Mahasiswa bekerja dengan indikator dan metode penilaian keberlanjutan, mengkaji kota berkelanjutan, konsumsi, dan transisi ekonomi sirkular, serta mengukur keberlanjutan pada skala lokal. Agenda Indonesia mendapat perlakuan khusus: pelaporan SDGs Desa, kerangka pertumbuhan hijau, pembangunan rendah karbon dalam RPJMN, dan skema sertifikasi seperti ISPO. Mata kuliah ditutup dengan penerjemahan keberlanjutan ke dalam praktik perencanaan beserta persoalan pengukurannya.",
+  "deepIntroduction": "Pembangunan berkelanjutan adalah kompromi generatif antara ambisi kesejahteraan dan kesadaran akan batas biofisik planet. Definisi klasik laporan Brundtland 1987 menautkan kebutuhan generasi kini dengan hak generasi mendatang, lalu keputusan-keputusan konferensi dari Stockholm 1972, Rio 1992, hingga Agenda 2030 menata cara gagasan itu dioperasionalkan menjadi goals, targets, dan indikator. Namun konsep ini tidak netral: perdebatan keberlanjutan kuat versus lemah menanyakan apakah modal alam dapat diganti oleh modal buatan, dan kerangka batas planet serta ekonomi donat memperkenalkan standar keamanan biofisik dengan fondasi sosial. Sebagai disiplin yang menghubungkan ruang dengan proses, geografi punya peran sentral karena keberlanjutan selalu terlokalisasi di wilayah, desa, kota, dan ekosistem tertentu.\n\nDi Indonesia kerangka global diterjemahkan melalui arsitektur perencanaan yang khas: Indeks Desa Membangun dan platform SDGs Desa membawa agenda ke level kampung, kerangka pertumbuhan hijau Bappenas menyatukan pertumbuhan ekonomi dengan kualitas lingkungan, dan Pembangunan Rendah Karbon Indonesia menjadi bagian RPJMN 2020-2024. Instrumen ekonomi seperti sertifikasi ISPO untuk sawit juga dipakai untuk menekan konflik antara produksi dan kelestarian. Mahasiswa dilatih membaca kerangka-kerangka ini secara kritis: indikator apa yang diukur, data apa yang tersedia di kabupaten, apakah komposit menyembunyikan trade-off, dan bagaimana masyarakat desa berpartisipasi dalam mendefinisikan keberlanjutan versi mereka. Kemampuan mengonstruksi indikator yang dapat dipertanggungjawabkan menjadi keterampilan inti yang dibawa pulang dari mata kuliah ini.",
+  "objectivesId": [
+    "Menelusuri evolusi gagasan dari Brundtland hingga SDGs",
+    "Menganalisis interlinkage SDGs dan trade-off antarpilar",
+    "Membandingkan posisi keberlanjutan kuat dan lemah",
+    "Menerapkan kerangka batas planet dan ekonomi donat",
+    "Menyusun indikator keberlanjutan untuk penilaian lokal",
+    "Mengevaluasi agenda keberlanjutan Indonesia dalam praktik"
+  ],
+  "prerequisitesId": [
+    "Sistem Lingkungan (H-01)",
+    "Manajemen Lingkungan (H-02)"
+  ],
+  "conceptsId": [
+    {"term": "Pembangunan berkelanjutan", "en": "Sustainable development", "def": "Pembangunan yang memenuhi kebutuhan masa kini tanpa mengorbankan kemampuan generasi mendatang memenuhi kebutuhannya."},
+    {"term": "Tiga pilar", "en": "Three pillars", "def": "Kerangka yang menyeimbangkan dimensi ekonomi, sosial, dan lingkungan sebagai tiga pilar keberlanjutan yang saling terkait."},
+    {"term": "SDGs", "en": "Sustainable Development Goals", "def": "Tujuh belas tujuan pembangunan berkelanjutan Agenda 2030 PBB dengan targets dan indikator yang menautkan isu sosial-ekologis."},
+    {"term": "Keberlanjutan kuat", "en": "Strong sustainability", "def": "Posisi yang menganggap modal alam tidak dapat digantikan oleh modal buatan sehingga stok tertentu harus dijaga utuh."},
+    {"term": "Keberlanjutan lemah", "en": "Weak sustainability", "def": "Posisi yang membolehkan substitusi antara modal alam dan modal buatan asalkan total kekayaan tidak menurun."},
+    {"term": "Modal alam", "en": "Natural capital", "def": "Stok aset ekosistem dan sumber daya alam yang menyediakan aliran jasa berharga bagi ekonomi dan kesejahteraan."},
+    {"term": "Batas planet", "en": "Planetary boundaries", "def": "Sembilan batas proses sistem Bumi yang menandai ruang operasi aman bagi umat manusia sebagaimana diusulkan oleh komunitas sains Stockholm Resilience Centre."},
+    {"term": "Ekonomi donat", "en": "Doughnut economics", "def": "Kerangka Raworth yang memadukan fondasi sosial dan langit-langit ekologis menjadi ruang aman dan adil bagi umat manusia."},
+    {"term": "Ekonomi sirkular", "en": "Circular economy", "def": "Model ekonomi yang meminimalkan limbah dengan perancangan produk, penggunaan ulang, perbaikan, dan daur ulang material dalam loop."},
+    {"term": "SDGs Desa", "en": "Village SDGs", "def": "Lokalisasi SDGs di Indonesia ke level desa yang dilaporkan melalui indikator desa dan terintegrasi dengan Indeks Desa Membangun."},
+    {"term": "Pertumbuhan hijau", "en": "Green growth", "def": "Kerangka pertumbuhan ekonomi yang mengurangi jejak lingkungan dan kemiskinan dengan investasi efisiensi sumber daya dan infrastruktur hijau."},
+    {"term": "Pembangunan rendah karbon", "en": "Low carbon development", "def": "Strategi pembangunan yang memangkas intensitas emisi melalui transisi energi, kehutanan, dan penggunaan lahan secara terpadu."}
+  ],
+  "theoriesId": [
+    "Teori pembangunan berkelanjutan beserta kritiknya: konsep yang mendominasi wacana global juga diserang sebagai kosmetik atau kontradiksi, sehingga perlu dibaca sejarah dan politiknya.",
+    "Teori substitusi modal: perdebatan keberlanjutan kuat versus lemah ditentukan oleh asumsi tentang kemampuan modal buatan menggantikan fungsi modal alam.",
+    "Kerangka batas planet: sembilan proses sistem Bumi menetapkan ruang operasi aman yang menuntut alokasi ruang antar negara dan sektor.",
+    "Teori indikator dan indeks komposit: pengukuran keberlanjutan menuntut pilihan normalisasi, bobot, dan agregasi yang transparan karena hasilnya membentuk keputusan.",
+    "Teori transisi sosio-teknis: perubahan menuju keberlanjutan berlangsung sebagai transisi multi-level yang melibatkan rezim, niche, dan lanskap sosial-ekonomi."
+  ],
+  "applicationsId": [
+    "Profil keberlanjutan desa dan kabupaten",
+    "Penilaian keberlanjutan perkotaan untuk kota",
+    "Dukungan lokalisasi SDGs bagi pemerintah daerah",
+    "Pelaporan keberlanjutan perkebunan dan korporasi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Indeks Desa Membangun dan SDGs Desa",
+      "location": "Seluruh desa di Indonesia (program Kemendesa PDTT)",
+      "detail": "Indeks Desa Membangun (IDM) menggabungkan Indeks Ketahanan Sosial, Indeks Ketahanan Ekonomi, dan Indeks Ketahanan Ekologi untuk mengklasifikasikan desa dari sangat tertinggal hingga mandiri. Kemendesa menghubungkan indikator desa dengan tujuh belas SDGs melalui platform SDGs Desa sehingga pelaporan agenda global berlangsung di tingkat kampung. Kasus ini memperlihatkan bagaimana keberlanjutan diturunkan menjadi data administratif yang memengaruhi prioritas anggaran."
+    },
+    {
+      "title": "Kerangka pertumbuhan hijau Bappenas",
+      "location": "Perencanaan nasional dan provinsi",
+      "detail": "Bappenas mengembangkan kerangka pertumbuhan hijau yang memadukan lima prinsip: pertumbuhan ekonomi berkelanjutan, pengurangan kemiskinan dan kemaritiman, pengelolaan sumber daya dan pangan, kesehatan dan manajemen polusi, serta energi. Kerangka ini diterjemahkan ke dalam dokumen perencanaan nasional dan daerah serta didampingi indikator pertumbuhan hijau yang dipantau berkala. Praktik ini menunjukkan cara gagasan global dipolitisasi menjadi arah anggaran."
+    },
+    {
+      "title": "Pembangunan Rendah Karbon Indonesia dalam RPJMN",
+      "location": "RPJMN 2020-2024 (Bappenas bersama mitra pembangunan)",
+      "detail": "Inisiatif Pembangunan Rendah Karbon Indonesia (LCDI) dirilis Bappenas bersama UNDP untuk mengintegrasikan agenda rendah karbon dan kelestarian sumber daya ke dalam perencanaan jangka menengah. Pemodelan LCDI menilai kompromi antara pertumbuhan ekonomi dengan emisi serta degradasi lingkungan pada sektor energi dan penggunaan lahan. Posisinya di RPJMN menegaskan bahwa agenda iklim masuk ke perencanaan pembangunan utama, bukan proyek sampingan."
+    },
+    {
+      "title": "Sertifikasi ISPO pada perkebunan sawit",
+      "location": "Kawasan perkebunan sawit di Sumatera dan Kalimantan",
+      "detail": "ISPO (Indonesian Sustainable Palm Oil) adalah sertifikasi sawit yang mewajibkan patuh hukum, pengelolaan lingkungan, dan tanggung jawab sosial sebagaimana diatur peraturan pemerintah dan diawasi komisi ISPO. Skema ini dipakai sebagai instrumen pengelolaan keberlanjutan perkebunan terbesar Indonesia, meski isu keberhasilannya masih diperdebatkan pada kasus konflik lahan dan kepatuhan. Kasus ini cocok untuk menguji kekuatan dan kelemahan sertifikasi sebagai instrumen keberlanjutan."
+    }
+  ],
+  "internationalExample": "Laporan Komisi Brundtland Our Common Future (1987) menetapkan definisi pembangunan berkelanjutan sebagai pembangunan yang memenuhi kebutuhan generasi kini tanpa mengorbankan kemampuan generasi mendatang memenuhi kebutuhannya sendiri. Definisi ini menjadi pijakan KTT Rio 1992 dan seluruh arsitektur Agenda 2030 yang memuat 17 tujuan SDGs.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Evolusi gagasan",
+      "introId": "Gagasan keberlanjutan berkembang melalui konferensi dan laporan yang menandai pergeseran kesadaran global terhadap batas lingkungan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Stockholm 1972 menuju Brundtland 1987",
+          "explanationId": "Konferensi Stockholm 1972 memasukkan lingkungan hidup ke agenda internasional, kemudian laporan Our Common Future 1987 merumuskan definisi pembangunan berkelanjutan yang memadukan kebutuhan generasi kini dan mendatang. Periode ini menandai pergeseran dari pandangan lingkungan sebagai hambatan menjadi bagian perencanaan pembangunan. Mahasiswa perlu mengenal evolusi ini agar tidak menafsirkan konsep secara ahistoris.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Rio 1992 dan Agenda 21",
+          "explanationId": "KTT Bumi Rio 1992 menghasilkan Agenda 21, deklarasi prinsip, dan tiga konvensi utama tentang iklim, keanekaragaman hayati, serta gurun. Agenda 21 memperkenalkan komitmen lokal (Local Agenda 21) yang mendorong perencanaan keberlanjutan di tingkat kota dan daerah. Warisan Rio membentuk struktur tata kelola keberlanjutan hingga kini.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Arsitektur SDGs 2015",
+          "explanationId": "Agenda 2030 PBB mengesahkan 17 tujuan SDGs dengan 169 targets dan indikator yang saling terhubung, menggantikan MDGs yang lebih sempit. Arsitektur SDGs bersifat universal dan berlaku untuk semua negara termasuk yang maju. Karakteristiknya menuntut pemahaman interlinkage alih-alih penanganan per tujuan secara terpisah.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Kritik terhadap pembangunan berkelanjutan",
+          "explanationId": "Kritik menyatakan istilah keberlanjutan terlalu lentur sehingga mudah dipakai greenwashing, dan bahwa pertumbuhan ekonomi terus menerus bertentangan dengan batas biofisik. Aliran tertentu menolak konsep sebagai penghalus kapitalisme sementara yang lain memperbaikinya dengan kerangka de-growth atau ekonomi post-growth. Membaca kritik ini melatih posisi akademik yang berpihak secara terinformasi.",
+          "misconception": "Kesalahan umum adalah memperlakukan keberlanjutan sebagai label netral tanpa politik; pilihan definisi selalu menguntungkan aktor tertentu."
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Pilar dan interlinkage",
+      "introId": "Struktur pilar dan keterkaitan antartujuan menentukan apakah keberlanjutan diperlakukan sebagai kompromi atau integrasi.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Pilar ekonomi, sosial, lingkungan",
+          "explanationId": "Model tiga pilar memandang ekonomi, sosial, dan lingkungan sebagai dimensi paralel yang harus diseimbangkan, dengan variasi gambar seperti venn overlap atau nested. Kritik mengatakan model ini menyembunyikan hierarki nyata di mana lingkungan menopang dua pilar lainnya. Geografi menilai ketiga pilar pada wilayah nyata di mana trade-off paling terlihat.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Targets dan indikator SDGs",
+          "explanationId": "Tiap tujuan SDGs diturunkan menjadi targets yang terukur melalui indikator yang dipantau oleh lembaga statistik nasional. Di Indonesia targets diintegrasikan ke perencanaan nasional dan daerah dengan koordinasi kelembagaan khusus. Memahami struktur targets membantu mahasiswa menilai kualitas data dan kesenjangan pelaporan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Pemetaan sinergi dan trade-off",
+          "explanationId": "Interlinkage antartujuan bisa sinergis seperti SDG pendidikan yang mendukung SDG kesehatan, atau bertabrakan seperti produksi energi melawan ekosistem. Matriks interlinkage digunakan untuk memetakan relasi dan memprioritaskan kebijakan yang memunculkan sinergi ganda. Latihan pemetaan ini melatih berpikir sistemik atas keberlanjutan.",
+          "misconception": "Banyak analisis awal menganggap semua tujuan bergerak sinergis; pemetaan interlinkage justru menyingkap trade-off yang harus dikelola."
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Lokalisasi SDGs",
+          "explanationId": "Lokalisasi SDGs menerjemahkan targets global ke konteks daerah melalui perencanaan lokal, data administratif, dan partisipasi masyarakat. Di Indonesia lokalisasi terjadi pada RPJMD, RKPD, dan SDGs Desa dengan dukungan forum multi-pemangku kepentingan. Keberhasilan lokalisasi bergantung pada kapasitas data dan koordinasi lintas dinas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Keberlanjutan kuat versus lemah",
+      "introId": "Perdebatan teoretis ini menentukan apakah ekonomi boleh mengorbankan ekosistem dengan membayar kompensasi.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Modal alam dan kemampuan substitusi",
+          "explanationId": "Teori modal memecah kekayaan menjadi modal buatan, manusia, sosial, dan alam dengan pertanyaan kunci apakah satu jenis dapat menggantikan yang lain. Keberlanjutan lemah menerima substitusi dengan syarat total modal tidak menurun, sedangkan kuat menolak substitusi fungsi ekologis penting. Posisi ini menentukan apakah nilai tukar antara hutan dan proyek infrastruktur dapat dihitung.",
+          "misconception": "Kesalahan umum adalah menganggap dua posisi ini sama saja; perbedaannya menentukan keputusan seperti apakah kerusakan ekosistem boleh dikompensasi secara finansial."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Modal alam kritis",
+          "explanationId": "Modal alam kritis adalah komponen ekosistem yang fungsinnya tidak dapat diganti dengan teknologi, seperti siklus hidrologi, stabilitas iklim, atau keanekaragaman genetik. Kerusakan modal kritis menimbulkan risiko tak terbalikkan sehingga kebijakan harus menempatkan batas tegas sebelum pertimbangan ekonomi. Konsep ini menjadi fondasi argumen keberlanjutan kuat.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Kritik terhadap keberlanjutan lemah",
+          "explanationId": "Kritik menyatakan keberlanjutan lemah mengabaikan kompleksitas dan keirreplaceable-nya fungsi ekosistem serta mengandalkan penilaian moneter yang rapuh terhadap ketidakpastian. Bukti pada komoditas seperti perikanan menunjukkan substitusi teknologi tidak selalu menahan degradasi. Kritik ini menggeser kebijakan dari optimasi nilai menuju manajemen batas.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Implikasi kebijakan",
+          "explanationId": "Pilihan posisi memengaruhi kebijakan: keberlanjutan lemah melahirkan instrumen harga dan kompensasi, sementara kuat menuntut zonasi proteksi, ambang ambang ekologis, dan penghentian kegiatan pada modal kritis. Di Indonesia perdebatan ini muncul pada konversi hutan, restorasi gambut, dan offset karbon. Mahasiswa dilatih mengidentifikasi posisi implisit di balik kebijakan nyata.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Batas planet dan ekonomi donat",
+      "introId": "Kerangka kontemporer ini menetapkan ruang operasi aman bagi manusia dengan langit-langit ekologis dan fondasi sosial.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Kerangka sembilan batas",
+          "explanationId": "Kerangka batas planet menetapkan sembilan proses kritis: perubahan iklim, integritas biosfer, perubahan penggunaan lahan, air tawar, siklus biogeokimia, asidifikasi samudra, ozon, aerosol, dan entitas baru. Menyeberangi batas menaikkan risiko pergeseran keadaan sistem Bumi yang tidak linear. Aplikasi pada skala nasional dan kawasan masih diteliti aktif termasuk penyusunan batas Indonesia.",
+          "misconception": "Kesalahan umum adalah membaca batas planet sebagai garis kehabisan sumber daya; kerangkanya mengukur keamanan proses sistem Bumi bukan cadangan komoditas."
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Fondasi sosial ekonomi donat",
+          "explanationId": "Ekonomi donat Raworth meletakkan fondasi sosial yang terinspirasi SDGs di dalam cincin batas ekologis, menciptakan metafora donat dengan lubang kemiskinan di dalam dan langit-langit planet di luar. Model ini menggeser target dari pertumbuhan PDB menjadi pertumbuhan yang distributif dan regeneratif. Kerangka ini menjadi bahasa perencanaan kota dan perusahaan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Konsep ruang aman dan adil",
+          "explanationId": "Ruang aman dan adil adalah area di antara fondasi sosial dan batas ekologis tempat kesejahteraan manusia berlangsung tanpa melampaui kapasitas planet. Konsep ini menyatukan agenda kemiskinan dengan agenda iklim dalam satu pembingkaian. Untuk geografer, pertanyaannya adalah di mana wilayah yang melanggar langit-langit atau belum mencapai fondasi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Aplikasi skala nasional",
+          "explanationId": "Penelitian terkini menurunkan kerangka planet ke skala negara dan kota dengan menghitung kontribusi emisi, penggunaan lahan, dan jejak material masing-masing wilayah. Kota seperti Amsterdam mengadopsi ekonomi donat sebagai kerangka perencanaan sirkularnya. Penerapan nasional menuntut data jejak konsumsi dan alokasi batas yang adil antar negara.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Indikator dan penilaian",
+      "introId": "Mengukur keberlanjutan menuntut pilihan indikator, agregasi, dan pemahaman keterbatasan data yang jujur.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Indeks komposit dan dashboard",
+          "explanationId": "Indeks komposit menggabungkan banyak indikator menjadi satu angka seperti indeks keberlanjutan nasional, sementara dashboard menyajikan indikator terpisah agar trade-off tetap terlihat. Komposit memudahkan komunikasi namun menyembunyikan detail; dashboard mempertahankan nuansa namun menyulitkan perbandingan. Pilihan format harus menyebut tujuan pengguna dan audiensnya.",
+          "misconception": "Kesalahan umum adalah memperlakukan angka komposit sebagai kebenaran objektif padahal bobot dan normalisasi berupa pilihan subjektif yang bisa diuji."
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Sistem indikator komunitas",
+          "explanationId": "Sistem indikator komunitas melibatkan warga mendefinisikan ukuran keberlanjutan versi mereka, dari keamanan air hingga kualitas ruang publik. Pendekatan ini menumbuhkan kepemilikan data dan legitimasi kebijakan lokal. Di Indonesia semangat ini sejalan dengan SDGs Desa yang menuntut partisipasi desa dalam penilaian.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Ketersediaan data di kabupaten Indonesia",
+          "explanationId": "Data SDGs di tingkat kabupaten sering tertunda karena survei nasional tidak mampu menyelami semua kabupaten, sehingga banyak indikator diestimasi atau diinterpolasi. Alternatifnya adalah memakai data administratif desa, data satelit, dan statistik hutan yang ditopang BPS dan mitra pembangunan. Mahasiswa harus membaca metadata dan kesenjangan data sebelum menyimpulkan peringkat wilayah.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Masalah validitas pengukuran",
+          "explanationId": "Indikator berpotensi mengukur hal yang mudah tersedia alih-alih hal yang penting sehingga kebijakan terarah salah, dan Goodhart's law memperingatkan indikator yang menjadi target kehilangan makna. Validitas menuntut keterkaitan indikator dengan konsep yang diukur serta triangulasi data. Penilaian keberlanjutan yang baik menyebut asumsi dan batasannya secara jelas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Ekonomi sirkular dan konsumsi",
+      "introId": "Transisi menuju keberlanjutan bergeser dari produksi semata menuju perancangan konsumsi dan aliran material.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Prinsip ekonomi sirkular",
+          "explanationId": "Ekonomi sirkular memandang limbah sebagai kegagalan perancangan dan mengusulkan loop produk melalui perbaikan, penggunaan ulang, daur ulang, dan biologi loop untuk material organik. Prinsipnya berjenjang dari merancang tanpa limbah hingga menjaga produk tetap digunakan selama mungkin. Penerapannya membutuhkan kebijakan, model bisnis, dan infrastruktur pemulihan material.",
+          "misconception": "Sering disalahpahami bahwa daur ulang otomatis menjadikan produk berkelanjutan; hierarki loop mengutamakan mencegah limbah sejak perancangan daripada mengandalkan daur ulang."
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Konsumsi dan produksi berkelanjutan",
+          "explanationId": "SDG konsumsi dan produksi berkelanjutan menyasar rantai pasok dari ekstraksi hingga pembuangan dengan prinsip tanggung jawab produsen dan label lingkungan. Di Indonesia agenda ini tercermin dalam kebijakan pengurangan sampah dengan 3R dan tanggung jawab produksi yang diatur peraturan pengelolaan sampah. Geografer menilai konsumsi dari pola spasial permintaan dan jejaknya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Rantai pengurangan sampah dan penggunaan ulang",
+          "explanationId": "Pengurangan sampah menuntut intervensi pada sumber (pengurangan dan penggunaan ulang) sebelum daur ulang dan pemrosesan akhir. Sistem Indonesia menuntut bank sampah, komunitas pemulihan material, dan kelembagaan persampahan daerah yang terkoordinasi. Kasus kota-kota dengan bencana sampah plastik di sungai menunjukkan urgensinya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Aplikasi bisnis dan kota",
+          "explanationId": "Bisnis menerapkan sirkularitas lewat model produk sebagai layanan, perancangan modular, dan rantai pasok material bekas, sementara kota menerapkannya pada metabolisme urban, panas sisa, dan logistik. Amsterdam menjadi contoh kota yang memakai donat sirkular sebagai kerangka strategi. Penerapan di kota Indonesia menuntut integrasi persampahan, air, dan energi secara terkoordinasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Agenda Indonesia",
+      "introId": "Agenda keberlanjutan di Indonesia beroperasi melalui dokumen perencanaan, data desa, dan instrumen pasar yang khas.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Indikator SDGs Desa",
+          "explanationId": "SDGs Desa menetapkan 18 indikator yang menghubungkan tujuan global dengan realitas desa, dilaporkan melalui data desa dan terintegrasi dengan Indeks Desa Membangun. Indikator ini memengaruhi alokasi dana desa dan prioritas program pemberdayaan. Nilai pentingnya adalah memadukan data administratif dengan partisipasi desa agar keberlanjutan bukan sekadar klaim.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Kerangka pertumbuhan hijau Bappenas",
+          "explanationId": "Kerangka pertumbuhan hijau Bappenas mengintegrasikan pertumbuhan ekonomi dengan kualitas lingkungan melalui lima prinsip dan indikator pertumbuhan hijau yang dipantau di perencanaan nasional dan daerah. Kerangka ini memandu proyek infrastruktur hijau, energi, dan kawasan ekonomi khusus. Mahasiswa belajar membaca bagaimana agenda internasional diindigenisasi ke bahasa perencanaan nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Pembangunan rendah karbon dalam RPJMN",
+          "explanationId": "Pembangunan rendah karbon Indonesia masuk ke RPJMN 2020-2024 sebagai arah pembangunan yang menghubungkan targets iklim dengan pertumbuhan ekonomi. Pemodelan LCDI menilai kompromi sektor energi dan penggunaan lahan sehingga kebijakan dapat diuji dampaknya sebelum ditetapkan. Posisi ini menandai pergeseran agenda iklim dari proyek lingkungan menjadi perencanaan ekonomi utama.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "ISPO dan skema sertifikasi",
+          "explanationId": "ISPO menjadi instrumen keberlanjutan mandatory bagi perusahaan sawit di Indonesia dengan kriteria patuh hukum, lingkungan, dan sosial yang dinilai komisi ISPO. Skema ini dihadapkan pada standar global seperti RSPO dan tuntutan pasar Eropa sehingga mengalami penyempurnaan berkelanjutan. Menguji jarak antara kriteria sertifikasi dan praktik lapangan menjadi latihan kritis yang kaya.",
+          "misconception": "Kesalahan umum adalah menganggap sertifikasi sama dengan keberlanjutan terverifikasi; sertifikasi adalah instrumen yang efektivitasnya bergantung pada audit, sanksi, dan integritas proses."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Matriks interlinkage SDGs",
+      "task": "Pilih lima tujuan SDGs yang relevan untuk kabupaten pesisir, susun matriks interlinkage yang menandai sinergi, netral, atau trade-off antar tujuan, lalu tulis rekomendasi kebijakan yang memanfaatkan sinergi terkuat."
+    },
+    {
+      "title": "Menilai kabupaten dengan indikator keberlanjutan",
+      "task": "Kumpulkan data SDGs kabupaten dari sumber resmi, pilih delapan indikator yang mewakili pilar ekonomi, sosial, dan lingkungan, normalisasikan, hitung skor komposit dengan bobot yang diberi justifikasi, lalu bandingkan dengan dashboard indikator terpisah."
+    },
+    {
+      "title": "Donat kota dalam satu halaman",
+      "task": "Susun snapshot ekonomi donat untuk satu kota Indonesia: pilih enam indikator fondasi sosial dan empat indikator ekologis, letakkan pada diagram donat, dan tulis narasi ruang aman dan adil serta wilayah yang melanggar batas."
+    },
+    {
+      "title": "Membandingkan kriteria ISPO dengan praktik lapangan",
+      "task": "Tinjau kriteria ISPO terbaru dari dokumen komisi ISPO, pilih satu kawasan perkebunan dari literatur, dan tulis analisis jarak antara kriteria sertifikasi dengan praktik yang dilaporkan penelitian terdahulu."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan evolusi konsep pembangunan berkelanjutan dari laporan Brundtland hingga Agenda 2030 dan sebutkan pergeseran paradigma utamanya.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan pokok antara keberlanjutan kuat dan lemah serta bagaimana perbedaannya memengaruhi kebijakan konversi hutan?",
+      "type": "konsep"
+    },
+    {
+      "q": "Diberikan tiga sub-indeks bernormalisasi 0-1: ekonomi 0,7 (bobot 0,4), sosial 0,5 (bobot 0,35), lingkungan 0,8 (bobot 0,25). Hitung indeks komposit dan klasifikasikan wilayah bila ambang maju adalah 0,65, lalu jelaskan trade-off yang tersembunyi di balik angka tersebut.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi efektivitas SDGs Desa dan Indeks Desa Membangun sebagai instrumen lokalisasi keberlanjutan: apa kekuatan datanya dan di mana risiko indikator menjadi target administratif semata?",
+      "type": "esai"
+    },
+    {
+      "q": "Bandingkan kerangka batas planet dan ekonomi donat sebagai pembingkai kebijakan keberlanjutan Indonesia, termasuk kelebihan dan keterbatasan masing-masing saat diterapkan pada skala wilayah.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap keberlanjutan setara dengan perlindungan lingkungan semata sehingga mengabaikan pilar ekonomi dan sosial.",
+    "Menyamakan indeks komposit dengan penilaian objektif tanpa menyebut bobot, normalisasi, dan asumsi yang menyertainya.",
+    "Mengira daur ulang cukup menjadikan produk berkelanjutan tanpa mempertimbangkan hierarki pengurangan dan perancangan produk.",
+    "Menilai kemajuan SDGs dari satu indikator atau satu tahun data tanpa melihat tren dan kesenjangan data wilayah.",
+    "Memperlakukan sertifikasi seperti ISPO sebagai jaminan mutu keberlanjutan tanpa menguji integritas audit dan kepatuhan lapangan."
+  ],
+  "conceptualSummary": "Pembangunan berkelanjutan berkembang dari dialog konferensi global menjadi arsitektur kebijakan yang menuntut pengukuran dan pengoperasian di wilayah nyata. Perdebatan inti antara keberlanjutan kuat dan lemah menentukan apakah modal alam boleh dikompensasi atau harus dijaga dengan batas tegas, sebagaimana dirumuskan ulang oleh kerangka batas planet dan ekonomi donat. Indikator menjadi jembatan antara gagasan dan keputusan, namun kualitasnya bergantung pada data, transparansi bobot, dan kesadaran bahwa angka membentuk perilaku. Di Indonesia agenda ini hidup melalui SDGs Desa, pertumbuhan hijau, pembangunan rendah karbon, dan sertifikasi ISPO yang masing-masing membawa potensi sekaligus risiko administrasi. Keterampilan inti mahasiswa adalah membaca kerangka ini secara kritis lalu mengonstruksi penilaian keberlanjutan yang jujur pada skala lokal.",
+  "textbooks": [
+    "Baker, S. (2016). Sustainable Development (2nd ed.). Routledge.",
+    "Bell, S., & Morse, S. (2008). Sustainability Indicators: Measuring the Immeasurable? (2nd ed.). Earthscan.",
+    "Raworth, K. (2017). Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist. Random House.",
+    "Dresner, S. (2008). The Principles of Sustainability (2nd ed.). Earthscan.",
+    "Connelly, J., Smith, G., Benson, D., & Saunders, C. (2012). Politics and the Environment: Theory and Issues (2nd ed.). Routledge."
+  ],
+  "software": [
+    "Excel/R",
+    "QGIS",
+    "Dashboard tools"
+  ],
+  "competenciesId": [
+    "Menjelaskan sejarah konsep dan debat keberlanjutan secara berimbang",
+    "Menerapkan kerangka batas planet dan ekonomi donat secara kritis",
+    "Menyusun indikator keberlanjutan yang dapat dipertanggungjawabkan",
+    "Melokalisasi SDGs pada level desa, kabupaten, dan kota Indonesia",
+    "Mengevaluasi program keberlanjutan Indonesia berbasis bukti"
+  ],
+  "finalCompetency": "Mahasiswa mampu menerjemahkan kerangka keberlanjutan global menjadi indikator, penilaian, dan rekomendasi kebijakan yang dapat dipertanggungjawabkan pada konteks Indonesia."
+}

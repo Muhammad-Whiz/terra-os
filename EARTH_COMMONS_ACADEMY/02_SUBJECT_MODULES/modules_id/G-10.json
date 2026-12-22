@@ -1,0 +1,410 @@
+{
+  "code": "G-10",
+  "title": "Radar Remote Sensing (Penginderaan Jauh Radar dan SAR)",
+  "nameId": "Penginderaan Jauh Radar dan SAR",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "Postgraduate/advanced",
+  "semester": "Typically Semester 6-7",
+  "credits": "3 SKS",
+  "descriptionId": "Kemampuan radar yang bekerja dalam segala cuaca siang-malam menjadikannya penentu bagi Indonesia tropis berawan, dan mata kuliah ini mengembangkan penginderaan mikro gelombang dari geometri hingga aplikasi. Mahasiswa mempelajari geometri radar side-looking berupa slant range versus ground range serta resolusi range dan azimuth, dan artefak khas berupa layover, foreshortening, dan shadow. Pencitraan SAR, speckle, dan perilaku polarisasi mendahului interferometri: InSAR untuk pembuatan DEM dan DInSAR untuk pengukuran deformasi termasuk pendekatan deret waktu. Aplikasi menekankan prioritas Indonesia: pemetaan banjir menembus awan monsun, biomassa hutan dengan ALOS PALSAR, struktur sawit, pemantauan longsor dan subsiden Jakarta, serta deformasi gunung api Merapi dan Sinabung. Sejarah sensor mencakup ERS, ALOS PALSAR, Sentinel-1, dan TanDEM-X.",
+  "deepIntroduction": "Radar melihat dunia dengan logika yang berbeda dari kamera: sensor aktif mengirim pulsa mikro gelombang, mengukur waktu dan fase kembaliannya, lalu menyusun citra dari geometri sapuan miring. Mahasiswa memahami resolusi range dari kompresi pulsa dan resolusi azimuth dari prinsip aperture sintetis, dua konsep yang menjelaskan mengapa SAR dapat menghasilkan citra resolusi meter dari orbit ratusan kilometer. Artefak geometri seperti layover di puncak vulkanik, foreshortening di lereng, dan shadow di sisi belakang relief tidak boleh dianggap cacat semata; mereka adalah informasi yang harus dibaca dengan benar. Polarisasi HH, VV, HV, VH serta hamburan permukaan, volume, dan dihedral menghubungkan karakteristik fisik permukaan dengan sinyal yang direkam.\n\nInterferometri membawa radar ke dimensi milimeter: perbedaan fase antar akuisisi menghasilkan DEM dari InSAR dan pergeseran permukaan dari DInSAR, diperluas oleh deret waktu persistent scatterer untuk memantau subsiden kota dan deformasi gunung api. Bagi Indonesia, nilai radar terasa langsung: Sentinel-1 memetakan luapan banjir Jabodetabek saat awan monsun tebal, ALOS PALSAR L-band mengukur struktur dan biomassa hutan gambut, dan studi DInSAR mengungkap subsiden pantai utara Jakarta serta deformasi Merapi dan Sinabung. Kuliah mengakhiri perjalanan sensor dari warisan ERS dan Envisat, kapabilitas hutan ALOS PALSAR, operasional Sentinel-1, hingga misi DEM global TanDEM-X, mempersiapkan mahasiswa memilih misi radar yang tepat untuk kebutuhan operasional.",
+  "objectivesId": [
+    "Menjelaskan geometri pencitraan mikro gelombang aktif dan jenis resolusi",
+    "Menafsirkan artefak layover, foreshortening, shadow, dan speckle",
+    "Menganalisis polarisasi dan perilaku hamburan penutup utama",
+    "Menerapkan InSAR dan DInSAR untuk masalah DEM dan deformasi",
+    "Memetakan banjir dan biomassa dengan radar pada setting Indonesia",
+    "Memilih misi radar yang sesuai kebutuhan operasional"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Radiasi Elektromagnetik",
+    "Pengolahan Citra Digital"
+  ],
+  "conceptsId": [
+    {
+      "term": "Radar side-looking",
+      "en": "Side-looking radar",
+      "def": "Konfigurasi radar yang mengarahkan berkas menyamping terhadap jalur terbang sehingga jarak dan posisi objek dapat dihitung dari waktu kembali pulsa."
+    },
+    {
+      "term": "Slant range",
+      "en": "Slant range",
+      "def": "Jarak sepanjang berkas dari radar ke objek; karena geometri miring, jarak ini berbeda dari jarak horizontal di permukaan sehingga citra mentah mengalami kompresi."
+    },
+    {
+      "term": "Resolusi range",
+      "en": "Range resolution",
+      "def": "Kemampuan memisahkan dua objek sepanjang arah berkas yang ditentukan panjang pulsa dan dijahit tinggi dengan kompresi pulsa."
+    },
+    {
+      "term": "Resolusi azimuth",
+      "en": "Azimuth resolution",
+      "def": "Kemampuan memisahkan objek sepanjang arah terbang yang pada SAR ditingkatkan secara sintetis dengan memanfaatkan pergerakan satelit sebagai aperture panjang."
+    },
+    {
+      "term": "Layover",
+      "en": "Layover",
+      "def": "Distorsi yang membuat puncak relief tampak lebih dekat ke radar daripada kakinya sehingga posisinya terbalik pada citra, khas di lereng curam vulkanik."
+    },
+    {
+      "term": "Foreshortening",
+      "en": "Foreshortening",
+      "def": "Pemendekan tampak lereng yang menghadap radar karena selisih jarak slant lebih kecil daripada jarak nyata di permukaan."
+    },
+    {
+      "term": "Shadow radar",
+      "en": "Radar shadow",
+      "def": "Area di belakang relief yang tidak terjangkau berkas sehingga nilainya hampir nol; memperluas dengan sudut datang yang besar dan relief tinggi."
+    },
+    {
+      "term": "Speckle",
+      "en": "Speckle",
+      "def": "Noise multiplikatif khas citra kohiren yang muncul dari interferensi konstruktif dan destruktif backscatter dalam satu resolusi sel, diredam dengan filtering statistik."
+    },
+    {
+      "term": "Polarisasi",
+      "en": "Polarisation",
+      "def": "Orientasi gelombang yang dikirim dan diterima seperti HH, VV, HV, VH; kombinasi polarisasi mengungkap struktur permukaan dan kanopi berbeda."
+    },
+    {
+      "term": "Koherensi interferometrik",
+      "en": "Interferometric coherence",
+      "def": "Ukuran kemiripan fase antar dua akuisisi yang menentukan kualitas interferogram; koherensi rendah mengindikasikan perubahan permukaan atau dekorelasi."
+    },
+    {
+      "term": "DInSAR",
+      "en": "DInSAR",
+      "def": "Interferometri diferensial yang mengurangi komponen topografi sehingga sisa fase berupa pergeseran permukaan antara dua akuisisi, dipakai untuk gempa, vulkanik, dan subsiden."
+    },
+    {
+      "term": "Persistent scatterers",
+      "en": "Persistent scatterers",
+      "def": "Piksel reflektor stabil sepanjang deret waktu seperti bangunan yang menjadi titik pengukuran deformasi presisi milimeter dalam deret waktu InSAR."
+    }
+  ],
+  "theoriesId": [
+    "Persamaan radar dan teori backscatter",
+    "Prinsip aperture sintetis dan pemrosesannya",
+    "Model hamburan (permukaan, volume, dihedral)",
+    "Teori fase interferometrik dan dekorelasi"
+  ],
+  "applicationsId": [
+    "Pemetaan luapan banjir pada musim monsun",
+    "Pemantauan subsiden untuk perencanaan pesisir Jakarta",
+    "Masukan deformasi vulkanik untuk peringatan bahaya",
+    "Penilaian biomassa hutan dan struktur perkebunan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Pemetaan banjir Jabodetabek dengan Sentinel-1",
+      "location": "Jakarta, Bekasi, dan Tangerang",
+      "detail": "Banjir besar awal 2020 di Jabodetabek terjadi bersama cuaca sangat berawan sehingga citra optik tidak tersedia. Sentinel-1 memetakan luapan air melalui thresholding backscatter karena permukaan air tenang tampak gelap pada radar, memungkinkan pemetaan cepat saat keadaan darurat."
+    },
+    {
+      "title": "Subsiden pantai utara Jakarta dengan DInSAR",
+      "location": "Jakarta Utara",
+      "detail": "Deret waktu InSAR dan persistent scatterer menampilkan gradien subsiden di pantai utara Jakarta yang dipicu ekstraksi air tanah dan beban bangunan. Hasil radar menjadi masukan utama perencanaan pesisir dan mitigasi rob bersama data pengukuran darat."
+    },
+    {
+      "title": "Deformasi Gunung Merapi dan Sinabung",
+      "location": "Merapi (Jawa Tengah-Yogyakarta) dan Sinabung (Sumatra Utara)",
+      "detail": "DInSAR dan deret waktu radar merekam perubahan bentuk flank dan kawah sebelum dan sesudah erupsi Merapi maupun dome Sinabung. Informasi deformasi melengkapi data seismik dan tilt pada pemantauan gunung api aktif Indonesia."
+    },
+    {
+      "title": "Biomassa hutan gambut dengan ALOS PALSAR",
+      "location": "Kalimantan dan Sumatra",
+      "detail": "L-band ALOS PALSAR menembus kanopi dan sensitif terhadap batang serta struktur hutan gambut sehingga banyak digunakan memetakan biomassa dan status hutan di Kalimantan dan Sumatra. Data mosaik tahunan L-band menjadi referensi ekologi hutan tropis berawan."
+    }
+  ],
+  "internationalExample": "Misi TanDEM-X Jerman menghasilkan model elevasi global presisi tinggi dari interferometri dua satelit yang bekerja berdekatan, menjadi contoh internasional terbaik kekuatan fase radar untuk pemetaan permukaan Bumi sekaligus referensi DEM bagi banyak negara termasuk untuk validasi DEMNAS Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Prinsip penginderaan mikro gelombang",
+      "introId": "Dasar gelombang aktif membedakan radar dari seluruh sistem pasif.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Ranging aktif versus sinyal pantulan",
+          "explanationId": "Radar mengukur waktu tempuh pulsa yang dipantulkan objek sehingga informasi jarak langsung tersedia, berbeda dari sistem pasif yang hanya merekam pantulan matahari. Sifat ini memberi radar geometri yang dapat dihitung ketat.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Pemilihan band: C, L, P",
+          "explanationId": "Panjang gelombang menentukan penetrasi dan respons: C-band cocok permukaan dan pertanian, L-band menembus kanopi untuk hutan, P-band terjauh untuk biomassa tebal. Pilihan band mengikuti objek dan kondisi atmosfer.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Geometri side-looking dan sapuan",
+          "explanationId": "Radar mengamati menyamping dengan sudut datang tertentu sehingga sapuan berada di sisi jalur terbang. Geometri ini menghasilkan artefak khas yang tidak ada pada citra nadir.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Slant range versus ground range",
+          "explanationId": "Citra mentah SAR disusun pada jarak slant sehingga terjadi kompresi dekat; proyeksi ground range mengoreksinya sebagian. Pemahaman ini wajib sebelum mengukur jarak pada citra radar.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Resolusi dan pencitraan SAR",
+      "introId": "Aperture sintetis menjadikan SAR salah satu keajaiban teknik penginderaan jauh.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Resolusi range dan kompresi pulsa",
+          "explanationId": "Resolusi range ditentukan panjang pulsa dan ditingkatkan dengan teknik kompresi chirp. Teknik ini memungkinkan resolusi meter meski pulsa fisiknya panjang.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Resolusi azimuth dan aperture sintetis",
+          "explanationId": "Gerakan satelit membuat antena berperilaku seperti aperture panjang sintetis sehingga resolusi azimuth jauh melampaui fisika antena nyata. Pemrosesan fase menyusun citra dari sinyal ini.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Speckle dan filtering statistik",
+          "explanationId": "Speckle muncul dari kohiren sinyal dan diredam filter Lee, Frost, atau multitemporal. Trade-off antara penghalusan dan kehilangan detail harus diimbangi sesuai tujuan.",
+          "misconception": "Menggunakan citra SAR tanpa despeckling membuat thresholding dan klasifikasi tidak stabil; filtering adalah langkah wajib untuk analisis."
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Kalibrasi radiometrik dan geometrik",
+          "explanationId": "Citra SAR dikalibrasi menjadi sigma naught atau gamma naught dan diortorektifikasi dengan DEM. Kalibrasi menjadikan nilai dapat dibandingkan antar akuisisi dan sensor.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Artefak geometri",
+      "introId": "Artefak radar adalah sinyal geometri yang harus dibaca, bukan sekadar cacat.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Layover pada flank vulkanik curam",
+          "explanationId": "Puncak yang lebih dekat ke radar tampil sebelum kaki sehingga urutan relief terbalik; contoh nyata muncul pada flank curam Merapi. Interpretasi harus membaca arah datang berkas.",
+          "misconception": "Layover sering dianggap gangguan yang bisa dihapus; pada kenyataannya ia konsekuensi geometri yang hanya dikurangi dengan pilihan sudut datang."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Foreshortening pada lereng",
+          "explanationId": "Lereng menghadap radar tampak lebih pendek dari aslinya karena kompresi slant. Intensitasnya sering lebih terang akibat penumpukan backscatter.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Shadow radar di belakang relief",
+          "explanationId": "Area yang tertutup relief tidak menerima pulsa sehingga tampak gelap total. Wilayah shadow harus dikeluarkan dari analisis kuantitatif.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Sudut datang dan pengelolaan distorsi",
+          "explanationId": "Sudut datang yang dipilih menentukan tingkat layover, foreshortening, dan shadow. Merencanakan akuisisi dengan sudut sesuai topografi adalah langkah mitigasi utama.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Polarisasi dan hamburan",
+      "introId": "Interaksi gelombang dengan struktur permukaan dapat dibaca melalui polarisasi.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Kombinasi HH, VV, HV, VH",
+          "explanationId": "Polarisasi sama (HH, VV) menonjolkan hamburan permukaan, polarisasi silang (HV, VH) menonjolkan volume seperti kanopi. Kombinasi memperkaya klasifikasi penutupan lahan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Hamburan permukaan versus volume",
+          "explanationId": "Permukaan halus memantulkan spekulair, permukaan kasar menyebarkan, kanopi menghasilkan hamburan volume ganda. Model ini menjelaskan kenapa air tenang gelap dan hutan terang.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Backscatter air, hutan, perkotaan",
+          "explanationId": "Air tenang memantulkan jauh dari radar sehingga gelap, hutan mengembalikan banyak energi dari kanopi dan batang, perkotaan menampilkan dihedral kuat. Ketiganya membentuk basis pemetaan cepat.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Pemodelan dekomposisi hamburan",
+          "explanationId": "Dekomposisi seperti Pauli dan Freeman-Durden memisahkan kontribusi permukaan, volume, dan dihedral per piksel. Hasilnya memperbaiki klasifikasi polarimetri.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Interferometri",
+      "introId": "Fase radar menjadi alat pengukuran ketinggian dan deformasi presisi tinggi.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Perbedaan fase dan koherensi",
+          "explanationId": "Selisih fase antar akuisisi menyimpan informasi geometri dan pergerakan, koherensi menilai keandalannya. Piksel berubah total kehilangan koherensi dan tidak dapat diukur.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pembuatan DEM dengan InSAR",
+          "explanationId": "Interferogram dari pasangan akuisisi bersama baseline menghasilkan elevasi permukaan. Misi TanDEM-X membawa pendekatan ini ke peta global.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Pengukuran deformasi dengan DInSAR",
+          "explanationId": "DInSAR mengurangi komponen topografi sehingga sisa fase berupa pergeseran milimeter hingga sentimeter. Satu interferogram menangkap peristiwa seperti gempa atau erupsi.",
+          "misconception": "Sisa fase DInSar bukan semata deformasi; atmosfer dan error orbit ikut menyumbang sehingga perlu koreksi sebelum ditafsir."
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Deret waktu persistent scatterer",
+          "explanationId": "Deret puluhan akuisisi pada reflektor stabil menghasilkan kecepatan deformasi presisi tinggi. Pendekatan PSInSAR dan SBAS menjadi standar pemantauan kota dan vulkanik.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Aplikasi Indonesia",
+      "introId": "Kasus nasional menunjukkan keunggulan radar pada kondisi tropis yang sulit.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Pemetaan banjir monsun dengan Sentinel-1",
+          "explanationId": "Banjir Jabodetabek dan pesisir Jawa dipetakan dari Sentinel-1 saat optik tertutup awan. Gabungan citra radar, DEM, dan data administrasi menghasilkan peta luapan operasional.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Subsiden dan penenggelaman pesisir Jakarta",
+          "explanationId": "Deret InSAR mengungkap laju subsiden tidak merata di Jakarta Utara yang memperparah rob. Integrasi dengan model air tanah memperbaiki atribusi penyebabnya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Deformasi vulkanik Merapi dan Sinabung",
+          "explanationId": "Perubahan bentuk dome dan flank direkam DInSAR sebagai sinyal dini dan pascaerupsi. Data radar melengkapi pemantauan darat lembaga vulkanologi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Pemantauan longsor dan infrastruktur",
+          "explanationId": "Pergerakan lereng longsoran dan infrastruktur strategis dipantau dari deret radar presisi. Sinyal pergerakan awal mendukung mitigasi sebelum kegagalan total.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Sistem satelit radar",
+      "introId": "Generasi sensor radar membentuk arsip yang kini mencapai tiga dekade.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Warisan ERS dan Envisat",
+          "explanationId": "ERS dan Envisat membuka arsip radar C-band Eropa sejak era 1990-an dan 2000-an. Arsip lama ini bernilai untuk studi deformasi dan perubahan jangka panjang.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Kapabilitas hutan ALOS PALSAR L-band",
+          "explanationId": "ALOS PALSAR menyediakan L-band yang menembus kanopi tropis dan kuat untuk biomassa hutan. Mosaik tahunannya menjadi referensi ekologi hutan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Sentinel-1 SAR operasional",
+          "explanationId": "Sentinel-1 memberi radar C-band operasional dua satelit dengan data terbuka dan revisita pendek. Program ini menormalisasi penggunaan radar di seluruh dunia termasuk Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Misi DEM global TanDEM-X",
+          "explanationId": "TanDEM-X mengukur elevasi global dengan interferometri dua satelit sekaligus. Produknya menjadi referensi DEM dunia bagi banyak aplikasi pemetaan.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Despeckling dan perbandingan backscatter penutupan",
+      "task": "Terapkan filter Lee dan multitemporal pada citra Sentinel-1, bandingkan nilai backscatter air, hutan, urban, dan sawah, lalu buat tabel ambang yang muncul."
+    },
+    {
+      "title": "Pemetaan banjir dari thresholding Sentinel-1",
+      "task": "Ambil akuisisi Sentinel-1 pada tanggal banjir dan tanggal kering, kalibrasi ke sigma naught, terapkan threshold, dan susun peta luapan untuk satu wilayah pesisir."
+    },
+    {
+      "title": "Interpretasi layover dan shadow pada vulkanik",
+      "task": "Pada citra radar area vulkanik, identifikasi pola layover, foreshortening, dan shadow, kaitkan dengan arah datang berkas dan DEM, lalu gambar anotasi pada laporan."
+    },
+    {
+      "title": "Koherensi dan pembacaan interferogram",
+      "task": "Hitung koherensi dan buka interferogram satu pasangan Sentinel-1, evaluasi area koherensi tinggi dan rendah, lalu tafsirkan pola warna fringes yang muncul."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan geometri slant range dan ground range serta dampaknya terhadap citra SAR mentah.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa permukaan air tenang tampak gelap pada citra radar dan bagaimana sifat ini dimanfaatkan untuk pemetaan banjir?",
+      "type": "konsep"
+    },
+    {
+      "q": "Setiap satelit Sentinel-1 mengamati satu lokasi setiap 12 hari; hitung periode revisita gabungan dua satelit dan perkiraan jumlah akuisisi per tahun untuk lokasi tersebut.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi kontribusi DInSAR dan deret waktu persistent scatterer bagi pemantauan subsiden pesisir utara Jakarta.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang strategi pemantauan biomassa hutan gambut yang memadukan L-band ALOS PALSAR dan Sentinel-1 dengan mempertimbangkan penetrasi kanopi dan frekuensi akuisisi.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Membaca nilai jarak atau luas langsung dari citra slant range tanpa proyeksi ground range dan orthorektifikasi.",
+    "Menganalisis citra SAR tanpa despeckling sehingga ambang dan klasifikasi tidak stabil.",
+    "Mengabaikan artefak layover dan shadow di wilayah vulkanik sehingga interpretasi salah.",
+    "Menafsirkan fringes DInSAR sebagai deformasi tanpa mengoreksi atmosfer dan error orbit.",
+    "Menganggap satu polarisasi cukup untuk semua tujuan tanpa memahami respons hamburan permukaan dan volume."
+  ],
+  "conceptualSummary": "Radar menyediakan pengamatan aktif yang menembus awan dan bekerja siang-malam, keunggulan yang menentukan bagi Indonesia tropis berawan. Geometri side-looking menghasilkan resolusi range dan azimuth melalui kompresi pulsa dan aperture sintetis, sekaligus artefak layover, foreshortening, dan shadow yang harus dibaca dengan benar. Polarisasi dan model hamburan menghubungkan struktur permukaan dengan sinyal, sedangkan interferometri membuka presisi milimeter untuk DEM dan deformasi. Aplikasi Indonesia mencakup banjir monsun, subsiden Jakarta, deformasi Merapi dan Sinabung, serta biomassa hutan gambut dengan L-band. Kompetensi intinya adalah memilih misi dan polarisasi radar yang tepat untuk kondisi operasional nyata.",
+  "textbooks": [
+    "Woodhouse, I. H. (2006). Introduction to Microwave Remote Sensing. Taylor & Francis.",
+    "Hanssen, R. F. (2001). Radar Interferometry: Data Interpretation and Error Analysis. Springer.",
+    "Henderson, F. M., & Lewis, A. J. (Eds.). (1998). Principles and Applications of Imaging Radar (Manual of Remote Sensing, Vol. 2). Wiley.",
+    "Oliver, C., & Quegan, S. (2004). Understanding Synthetic Aperture Radar Images. SciTech Publishing.",
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson."
+  ],
+  "software": [
+    "SNAP",
+    "ISCE",
+    "QGIS",
+    "Python"
+  ],
+  "competenciesId": [
+    "Menjelaskan geometri pencitraan SAR dan artefaknya",
+    "Memproses citra polarisasi tunggal dan ganda",
+    "Melakukan analisis InSAR dan DInSAR dasar",
+    "Menerapkan radar pada masalah banjir, deformasi, dan biomassa",
+    "Memilih misi radar yang sesuai kondisi tropis"
+  ],
+  "finalCompetency": "Mahasiswa mampu memproses dan menafsirkan citra radar serta menerapkan interferometri untuk masalah pemantauan yang tidak dapat diselesaikan oleh sensor optik."
+}

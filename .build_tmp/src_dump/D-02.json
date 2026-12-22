@@ -1,0 +1,143 @@
+{
+ "code": "D-02",
+ "division": "Geology and Earth Sciences",
+ "title": "Mineralogy (Mineralogi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 2-3",
+ "credits": "2-3 SKS",
+ "description": "Mineralogy examines the composition, crystal structure, and physical properties of minerals as the building blocks of rocks and ores. The course covers crystallography - lattices, the seven crystal systems, Miller indices - and mineral chemistry, emphasizing ionic substitution, solid solution, and the silicate groups from nesosilicates to tectosilicates. Students master hand-specimen identification using hardness, cleavage, fracture, luster, streak, habit, and specific gravity, and extend this to optical and instrumental identification with the polarizing microscope, X-ray diffraction, and microanalysis. The course surveys rock-forming minerals, accessory minerals, and economically significant ore minerals, then situates them in Indonesia's mineral endowment: the nickel laterites of Sulawesi and Halmahera, Bangka-Belitung tin placers, Bintan bauxite, epithermal gold, and the porphyry copper-gold systems of Grasberg and Batu Hijau.",
+ "objectives": [
+  "Explain crystal structures and mineral chemistry",
+  "Classify silicate groups by structure",
+  "Identify minerals from physical and optical properties",
+  "Distinguish rock-forming and ore minerals",
+  "Assess Indonesian mineral resources and their settings"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "General chemistry"
+ ],
+ "topics": [
+  {
+   "title": "Crystallography",
+   "subtopics": [
+    "Crystal lattices and unit cells",
+    "Seven crystal systems and thirty-two classes",
+    "Miller indices and crystal forms",
+    "Symmetry elements",
+    "Polymorphism and pseudomorphism"
+   ]
+  },
+  {
+   "title": "Mineral Chemistry",
+   "subtopics": [
+    "Ionic substitution and solid solution",
+    "Coordination and charge balance",
+    "Reading mineral formulas",
+    "Major rock-forming element behavior",
+    "Stability relations (introduction)"
+   ]
+  },
+  {
+   "title": "Silicate Mineral Groups",
+   "subtopics": [
+    "Nesosilicates: olivine, garnet",
+    "Sorosilicates and cyclosilicates",
+    "Inosilicates: pyroxene and amphibole",
+    "Phyllosilicates: micas and clay minerals",
+    "Tectosilicates: quartz, feldspars, feldspathoids"
+   ]
+  },
+  {
+   "title": "Physical Properties and Identification",
+   "subtopics": [
+    "Mohs hardness and scratch tests",
+    "Cleavage, fracture, parting",
+    "Luster, streak, color",
+    "Habit and twinning",
+    "Specific gravity and magnetism"
+   ]
+  },
+  {
+   "title": "Analytical Identification Methods",
+   "subtopics": [
+    "Polarizing microscope basics",
+    "X-ray diffraction (XRD)",
+    "Electron microscopy and microprobe",
+    "Spectroscopic techniques",
+    "Systematic hand-specimen workflow"
+   ]
+  },
+  {
+   "title": "Rock-Forming and Ore Minerals; Indonesian Resources",
+   "subtopics": [
+    "Framework silicates of common rocks",
+    "Accessory minerals",
+    "Ore minerals: sulfides, oxides, hydroxides",
+    "Nickel laterites of Sulawesi and Halmahera",
+    "Bangka-Belitung tin and Bintan bauxite",
+    "Porphyry Cu-Au systems: Grasberg, Batu Hijau"
+   ]
+  }
+ ],
+ "concepts": [
+  "Crystal structure",
+  "Solid solution",
+  "Silicate tetrahedron",
+  "Mohs hardness",
+  "Cleavage",
+  "Luster",
+  "Polymorph",
+  "Ore mineral",
+  "Laterite",
+  "Porphyry deposit"
+ ],
+ "theories": [
+  "Bowen's reaction series (mineral stability)",
+  "Crystal field theory of color and magnetism",
+  "Solid solution and phase rule relations",
+  "Goldschmidt's geochemical classification"
+ ],
+ "applications": [
+  "Mineral exploration and ore characterization",
+  "Industrial mineral evaluation",
+  "Construction and ceramic material testing",
+  "Museum curation and geoheritage"
+ ],
+ "labs": [
+  "Hand-specimen identification of twenty common minerals",
+  "Cleavage and hardness measurement drills",
+  "Optical thin section observation (introductory)",
+  "XRD pattern interpretation demonstration"
+ ],
+ "fieldwork": [
+  "Outcrop mineral collection exercise",
+  "Visit to a mining area or geological museum"
+ ],
+ "software": [
+  "Mindat.org database",
+  "XRD interpretation software",
+  "CrystalMaker",
+  "ImageJ (grain measurement)",
+  "Microsoft Excel"
+ ],
+ "textbooks": [
+  "Klein, C., & Dutrow, B. (2007). Manual of Mineral Science (23rd ed.). Wiley.",
+  "Klein, C., & Philpotts, A. (2013). Earth Materials: Introduction to Mineralogy and Petrology. Cambridge University Press.",
+  "Nesse, W. D. (2000). Introduction to Mineralogy. Oxford University Press.",
+  "Deer, W. A., Howie, R. A., & Zussman, J. (2013). An Introduction to the Rock-Forming Minerals (3rd ed.). Mineralogical Society of Great Britain and Ireland.",
+  "Wenk, H.-R., & Bulakh, A. (2016). Minerals: Their Constitution and Origin (2nd ed.). Cambridge University Press."
+ ],
+ "competencies": [
+  "Identify common minerals by properties",
+  "Classify silicate structures",
+  "Interpret basic XRD data",
+  "Relate minerals to rock types and ores",
+  "Assess Indonesian mineral endowments"
+ ],
+ "advanced": [
+  "Crystallography and structure refinement",
+  "Ore deposit geochemistry",
+  "Clay mineralogy and soil science"
+ ]
+}

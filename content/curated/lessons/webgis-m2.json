@@ -1,0 +1,198 @@
+{
+  "moduleId": "webgis-m2",
+  "lessons": [
+    {
+      "id": "webgis-m2-l1",
+      "title": "MapLibre GL JS dan Style Spec",
+      "minutes": 30,
+      "objectives": [
+        "Menjelaskan arsitektur MapLibre GL JS dan peran WebGL dalam rendering peta.",
+        "Menguraikan struktur style spec: version, sources, layers, sprite, dan glyphs.",
+        "Menambahkan source raster, vector, dan geojson beserta layer masing-masing.",
+        "Mengatur paint dan layout properties serta ekspresi dasar untuk simbologi adaptif.",
+        "Memasang peta MapLibre pertama dalam halaman HTML yang berfungsi."
+      ],
+      "prerequisites": [
+        "Menyelesaikan webgis-m1 (arsitektur peta web, tile, CORS)",
+        "Pemahaman dasar HTML, CSS, dan JavaScript"
+      ],
+      "keyConcepts": [
+        {
+          "term": "MapLibre GL JS",
+          "definition": "Pustaka JavaScript open source untuk peta interaktif berbasis WebGL; kelanjutan komunitas dari Mapbox GL JS v1 dengan dokumentasi di maplibre.org."
+        },
+        {
+          "term": "Style spec",
+          "definition": "Dokumen JSON yang mendefinisikan seluruh tampilan peta: sumber data, layers, urutan, sprite, dan glyphs."
+        },
+        {
+          "term": "Source",
+          "definition": "Deklarasi sumber data pada style: raster tiles, vector tiles, geojson, image, atau video."
+        },
+        {
+          "term": "Layer",
+          "definition": "Aturan rendering satu jenis simbologi dari satu source; tipe background, fill, line, circle, symbol, raster."
+        },
+        {
+          "term": "Paint properties",
+          "definition": "Properti gaya yang menentukan tampilan (warna, lebar garis, opasitas) dan dapat diubah saat runtime."
+        },
+        {
+          "term": "Layout properties",
+          "definition": "Properti yang menentukan penempatan dan visibilitas (visibility, text-field, symbol-placement) yang dihitung sebelum paint."
+        },
+        {
+          "term": "Ekspresi (expression)",
+          "definition": "Bahasa gaya MapLibre (get, interpolate, match, step) yang membuat simbologi bergantung pada atribut data dan level zoom."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "MapLibre GL JS dan Mesin WebGL-nya",
+          "level": 1,
+          "contentMd": "MapLibre GL JS adalah pustaka peta interaktif open source berbasis WebGL, kelanjutan komunitas dari Mapbox GL JS v1 setelah lisensinya berubah; kini ia pustaka independen dengan dokumentasi di maplibre.org. Perbedaan mendasar dari pustaka tile-kanvas: seluruh peta dirender GPU per frame dari style dan data, sehingga zoom mulus (tanpa loncat antar level), kemiringan (pitch), rotasi, dan animasi kamera terasa halus seperti aplikasi grafis, bukan seperti pergantian gambar.\n\nKonsekuensi kerja: Anda tidak mengatur simbologi lewat dialog; Anda menulis style (JSON atau objek JavaScript) yang mendeklarasikan sources dan layers. Peta adalah hasil interpretasi mesin terhadap dokumen itu, sehingga mengubah gaya berarti mengubah dokumen gaya, bukan menggambar ulang tile.\n\nStruktur minimal aplikasi: satu elemen div sebagai wadah, pustaka maplibre-gl beserta CSS-nya, objek Map dengan style, dan event yang Anda butuhkan. Semua contoh pelajaran ini mengikuti pola itu, sehingga latihan bisa dikerjakan hanya dengan editor teks dan peramban.\n\nKapan memilih MapLibre: data vektor banyak, butuh gaya dinamis, kamera animatif, atau konsistensi dengan alur vector tiles dari webgis-m1. Untuk peta statis sederhana berbasis tile raster, pustaka ringan juga sah; MapLibre unggul saat interaksi dan gaya menjadi inti aplikasi, dan itulah yang dilatih modul ini."
+        },
+        {
+          "id": "s2",
+          "heading": "Anatomi Style Spec",
+          "level": 2,
+          "contentMd": "Style spec adalah kontrak antara Anda dan mesin render. Dokumen style berisi: version (versi spec, saat ini 8), name, sources (kamus sumber data), layers (array berurutan; urutan array adalah urutan gambar, yang teratas ditulis terakhir), sprite (ikon), glyphs (font PBF untuk teks), dan pengaturan lain yang jarang disentuh.\n\nContoh kerangka:\n\n```json\n{\n  \"version\": 8,\n  \"sources\": { \"kec\": { \"type\": \"geojson\", \"data\": \"kecamatan.geojson\" } },\n  \"layers\": [\n    { \"id\": \"bg\", \"type\": \"background\", \"paint\": { \"background-color\": \"#f6f4ef\" } },\n    { \"id\": \"kec-fill\", \"type\": \"fill\", \"source\": \"kec\", \"paint\": { \"fill-color\": \"#9ecae1\", \"fill-opacity\": 0.6 } },\n    { \"id\": \"kec-line\", \"type\": \"line\", \"source\": \"kec\", \"paint\": { \"line-color\": \"#3182bd\" } }\n  ]\n}\n```\n\nDua disiplin dari pelajaran sebelumnya berlaku: sources tidak merender apa pun tanpa layers (data dideklarasikan, gaya dinyatakan), dan urutan layers mengendalikan hierarki visual: basemap di bawah, data di atas, label paling atas.\n\nId harus unik dan bermakna (kec-fill, kec-line) karena setFilter, setPaintProperty, dan debugging semuanya menyebut id ini. Sel id yang duplikat membuat perilaku tak terduga dan sulit dilacak; beri konvensi penamaan sejak awal (prefix sumber, lalu tipe: kec-fill, kec-line, kec-label) sebagaimana konvensi penamaan berkas di gisf-m6-l1."
+        },
+        {
+          "id": "s3",
+          "heading": "Sources: Raster, Vector, dan GeoJSON",
+          "level": 3,
+          "contentMd": "Tiga source yang paling sering dipakai. Source raster menyajikan tile gambar:\n\n```json\n\"osm\": {\n  \"type\": \"raster\",\n  \"tiles\": [\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\"],\n  \"tileSize\": 256,\n  \"attribution\": \"© OpenStreetMap contributors\"\n}\n```\n\nia dirender lewat layer tipe raster. Source vector menyajikan tile vektor:\n\n```json\n\"rbi\": { \"type\": \"vector\", \"tiles\": [\"https://contoh/tiles/{z}/{x}/{y}.pbf\"], \"minzoom\": 0, \"maxzoom\": 14 }\n```\n\nlayers yang memakainya menyebut source-layer (nama lapisan di dalam tile) yang berbeda dari source itu sendiri; kebingungan source versus source-layer adalah galat pemula nomor satu pada tile vector.\n\nSource geojson memuat data langsung:\n\n```json\n\"desa\": { \"type\": \"geojson\", \"data\": \"data/desa_pangkas.geojson\" }\n```\n\ndata dapat berupa URL (dengan syarat CORS dari webgis-m1-l2) atau objek GeoJSON inline; data dapat diperbarui saat runtime lewat setData untuk peta yang hidup.\n\nUntuk latihan tanpa kunci API, style demotiles MapLibre (demotiles.maplibre.org) dapat dimuat sebagai style awal. Untuk proyek Indonesia, kombinasi yang lazim: raster tiles publik atau basemap vector penyedia sebagai latar, plus source geojson lokal untuk data proyek; dan attribution selalu diisi sesuai lisensi masing-masing sumber."
+        },
+        {
+          "id": "s4",
+          "heading": "Layer: Tipe, Paint, Layout, dan Ekspresi",
+          "level": 4,
+          "contentMd": "Layer adalah pasangan source dan aturan gaya. Tipe utama: background (warna dasar), fill (poligon), line (garis), circle (titik sederhana), symbol (ikon dan teks), raster (tile raster), dan heatmap. Setiap layer punya paint properties (warna, opasitas, lebar: fill-color, line-width, circle-radius) dan layout properties (visibilitas dan penempatan: visibility, text-field, symbol-placement).\n\nContoh label:\n\n```json\n{\n  \"id\": \"kec-label\", \"type\": \"symbol\", \"source\": \"kec\",\n  \"layout\": { \"symbol-placement\": \"point\", \"text-field\": [\"get\", \"nama_kec\"], \"text-size\": 12 },\n  \"paint\": { \"text-color\": \"#263238\", \"text-halo-color\": \"#ffffff\", \"text-halo-width\": 1 }\n}\n```\n\ntext-field memakai ekspresi data-driven [\"get\", \"field\"]: label diambil dari atribut, bukan diketik; text-halo menjaga label terbaca di atas basemap ramai, disiplin tipografi dari carto-m1.\n\nInterpolasi berdasarkan zoom membuat simbologi beradaptasi:\n\n```json\n\"line-width\": [\"interpolate\", [\"linear\"], [\"zoom\"], 8, 1, 14, 3]\n```\n\nberarti lebar 1 piksel di zoom 8 dan 3 di zoom 14. Untuk choropleth, match memetakan kelas ke warna dan step membagi nilai kontinu ke ambang. Ekspresi ini adalah bahasa inti MapLibre; kuasai get, interpolate, match, dan step terlebih dahulu sebelum ekspresi lain, dan uji setiap ekspresi dengan satu fitur yang nilai atributnya sudah diketahui."
+        },
+        {
+          "id": "s5",
+          "heading": "Memasang Peta Pertama: HTML Lengkap",
+          "level": 5,
+          "contentMd": "Kode minimal yang berfungsi (satu berkas HTML):\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\" />\n  <title>Peta Pertama</title>\n  <link href=\"https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css\" rel=\"stylesheet\" />\n  <script src=\"https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js\"></script>\n  <style> body { margin: 0; } #map { width: 100vw; height: 100vh; } </style>\n</head>\n<body>\n  <div id=\"map\"></div>\n  <script>\n    const map = new maplibregl.Map({\n      container: 'map',\n      style: 'https://demotiles.maplibre.org/style.json',\n      center: [106.8, -6.2],\n      zoom: 9\n    });\n    map.on('load', () => { console.log('peta siap'); });\n  </script>\n</body>\n</html>\n```\n\nTiga titik gagal yang paling sering: wadah div tanpa tinggi (peta tidak tampak; CSS wajib memberi tinggi eksplisit), skrip atau CSS pustaka tidak termuat (periksa tab Network), dan style tidak termuat karena CORS (webgis-m1-l2).\n\nEvent load adalah titik aman untuk menambahkan source dan layer baru; menambah layer sebelum style selesai memuat menimbulkan galat. Kembangkan bertahap: peta kosong jalan, tambah source, tambah layer, tambah interaksi; setiap langkah disimpan sebagai berkas terpisah sehingga mundur ke versi yang jalan itu mudah.\n\nCatatan pustaka: angka versi pada URL CDN sebaiknya dikunci (bukan latest) dan dicatat di README proyek, karena kelakuan pustaka bisa berubah antar versi; prinsip reproduksibilitas dari gisf-m5-l1 berlaku juga untuk halaman web."
+        },
+        {
+          "id": "s6",
+          "heading": "Data Indonesia di MapLibre: Pola Kerja",
+          "level": 6,
+          "contentMd": "Alur proyek tipikal: data diolah di QGIS atau Python (gisf, gprog), dipangkas dan disederhanakan (webgis-m1-l2), disimpan sebagai GeoJSON per zoom kota atau diubah tile, lalu ditaruh di hosting statis atau server. Di klien, source geojson menunjuk URL data; untuk data besar, pecah per wilayah dan muat sesuai viewport.\n\nStudi kasus kecil: peta kepadatan kecamatan satu kota. Style menambah source kec (geojson), layer fill dengan fill-color dari ekspresi match atau step atas kolom kepadatan (choropleth dari gisf-m9 diterjemahkan ke bahasa MapLibre), layer line tipis untuk batas, dan layer symbol untuk nama kecamatan dengan halo putih.\n\nAtribusi wajib dinyatakan pada source (attribution): sumber data BIG atau OSM ditulis jelas; itu bagian lisensi, bukan hiasan, dan wajib tampil tanpa harus digulir.\n\nDebugging gaya: buka Console untuk galat ekspresi (ekspresi salah tipe biasanya mematikan layer tanpa suara), gunakan map.getStyle() di console untuk menginspeksi style hidup, dan matikan layer satu per satu (setLayoutProperty visibility none) bila peta berat. Kebiasaan ini mengubah gaya rumit dari tebakan menjadi eksperimen terkendali.\n\nTake-away: MapLibre memindahkan keputusan kartografi dari menu klik ke dokumen gaya yang bisa dibaca, dibandingkan, dan diuji ulang; dokumen itulah yang akan Anda kembangkan dengan interaksi pada pelajaran berikutnya."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Style Spec Choropleth Pertama",
+        "prompt": "Buat satu berkas HTML dengan MapLibre yang: (a) memuat peta dasar demotiles MapLibre; (b) setelah load, menambahkan source geojson berisi batas kecamatan (URL data/kecamatan_pangkas.geojson) dan layer fill berwarna menurut kolom kelas (kelas A hingga D) dengan ekspresi match; (c) menambahkan layer line tipis untuk batas dan layer symbol label nama kecamatan dengan halo; (d) menulis ekspresi interpolate line-width menurut zoom (1 piksel di zoom 8, 2 di zoom 12). Sebutkan tiga penyebab umum peta kosong dan cara memeriksanya.",
+        "hints": [
+          "Tambahkan layer di dalam map.on('load', ...) agar style sudah siap saat layer didaftarkan.",
+          "Struktur match: input dulu ([\"get\", \"kelas\"]), lalu pasangan nilai dan warna berurutan, diakhiri warna fallback."
+        ],
+        "solution": "Kerangka jawaban:\n\n```javascript\nmap.on('load', () => {\n  map.addSource('kec', { type: 'geojson', data: 'data/kecamatan_pangkas.geojson' });\n  map.addLayer({\n    id: 'kec-fill', type: 'fill', source: 'kec',\n    paint: {\n      'fill-color': ['match', ['get', 'kelas'],\n        'A', '#67000d', 'B', '#a63603', 'C', '#f4a582', 'D', '#fddbc7', '#eeeeee'],\n      'fill-opacity': 0.7\n    }\n  });\n  map.addLayer({ id: 'kec-line', type: 'line', source: 'kec',\n    paint: { 'line-color': '#333333',\n      'line-width': ['interpolate', ['linear'], ['zoom'], 8, 1, 12, 2] } });\n  map.addLayer({ id: 'kec-label', type: 'symbol', source: 'kec',\n    layout: { 'text-field': ['get', 'nama_kec'], 'text-size': 12 },\n    paint: { 'text-halo-color': '#ffffff', 'text-halo-width': 1 } });\n});\n```\n\nTiga penyebab peta kosong dan pemeriksaannya: (1) wadah tanpa tinggi: periksa CSS #map { height }; (2) data gagal dimuat: lihat tab Network untuk status URL geojson dan galat CORS di Console; (3) nama kolom atau source-layer salah: periksa atribut dengan membuka berkas geojson atau map.getSource('kec'), dan pastikan layer menyebut source (serta source-layer untuk tile vector) yang benar. Urutan layer juga dicek: label harus didaftarkan setelah fill dan line agar berada di atas."
+      },
+      "references": [
+        "MapLibre Project. MapLibre GL JS Documentation dan style spec: maplibre.org.",
+        "OpenStreetMap Foundation. OSM tile server usage policy: openstreetmap.org.",
+        "Mozilla Developer Network. JavaScript dan WebGL documentation: developer.mozilla.org.",
+        "Kraak, M. J., & Ormeling, F. (2020). Cartography: Visualization of Geospatial Data (4th ed.). CRC Press."
+      ]
+    },
+    {
+      "id": "webgis-m2-l2",
+      "title": "Interaksi: Popup, flyTo, dan Tata Letak Aplikasi",
+      "minutes": 30,
+      "objectives": [
+        "Menangkap klik pada layer dan menampilkan popup dengan atribut fitur.",
+        "Menganimasikan kamera dengan flyTo dan fitBounds untuk navigasi terpandu.",
+        "Memperbarui data source saat runtime dengan setData dan mengendalikan layer dengan setFilter.",
+        "Menyusun tata letak aplikasi peta dengan HTML/CSS: panel, legenda, dan kontrol.",
+        "Menerapkan checklist kualitas interaksi dan aksesibilitas sebelum publikasi."
+      ],
+      "prerequisites": [
+        "Menyelesaikan webgis-m2-l1 (style spec, sources, layers)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Event peta",
+          "definition": "Peristiwa yang didengarkan peta (click, mousemove, load) beserta event per-layer lewat parameter id layer."
+        },
+        {
+          "term": "Popup",
+          "definition": "Komponen MapLibre untuk kartu informasi kecil pada koordinat; isinya dapat HTML yang dibangun dari atribut fitur."
+        },
+        {
+          "term": "flyTo dan fitBounds",
+          "definition": "Animasi kamera ke titik atau ke bounding box; navigasi terpandu antar wilayah pada aplikasi peta."
+        },
+        {
+          "term": "setData",
+          "definition": "Metode source geojson untuk mengganti data saat runtime tanpa memuat ulang peta."
+        },
+        {
+          "term": "setFilter",
+          "definition": "Perubahan kriteria subset fitur pada layer saat runtime; alat panel kategori dan sorotan wilayah."
+        },
+        {
+          "term": "Tata letak (layout)",
+          "definition": "Struktur halaman dengan HTML/CSS: wadah peta penuh dan panel yang diposisikan di atasnya."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Event Klik dan Popup dengan Atribut Fitur",
+          "level": 1,
+          "contentMd": "Interaksi inti peta tematik: klik fitur, muncul informasinya. MapLibre menyediakan event per-layer yang otomatis menyaring fitur milik layer itu:\n\n```javascript\nmap.on('click', 'kec-fill', (e) => {\n  const f = e.features[0];\n  new maplibregl.Popup({ offset: 12 })\n    .setLngLat(e.lngLat)\n    .setHTML('<strong>' + f.properties.nama_kec + '</strong><br/>Jiwa: ' + f.properties.jiwa)\n    .addTo(map);\n});\n```\n\nEvent per-layer (mengirim id layer sebagai argumen kedua) lebih tepat daripada menangkap semua klik lalu menyaring manual: klik basemap tidak memicu popup, dan urutan layer tetap dihormati.\n\nKebiasaan profesional: sisipkan atribut dengan pemformatan ringan (angka ribuan gaya id-ID, satuan yang jelas) dan tangani atribut kosong (bila jiwa null, tampilkan tidak ada data), karena data nyata selalu punya lubang; nilai kosong yang tidak ditangani muncul sebagai undefined dan merusak kepercayaan pengguna. Popup berlebihan (semua kolom) sama buruknya dengan popup kosong: tampilkan kolom yang menjawab pertanyaan pengguna, dan sisanya disediakan lewat unduhan data.\n\nKursor juga bagian umpan balik:\n\n```javascript\nmap.on('mouseenter', 'kec-fill', () => map.getCanvas().style.cursor = 'pointer');\nmap.on('mouseleave', 'kec-fill', () => map.getCanvas().style.cursor = '');\n```\n\nPerubahan kursor memberi tanda bahwa fitur bisa diklik; umpan balik kecil seperti ini yang memisahkan aplikasi yang dijaga dari aplikasi yang sekadar jalan."
+        },
+        {
+          "id": "s2",
+          "heading": "flyTo dan fitBounds: Kamera sebagai Narasi",
+          "level": 2,
+          "contentMd": "Kamera MapLibre bisa dianimasikan; itu bukan hiasan, melainkan cara memandu perhatian. flyTo bergerak mulus ke titik:\n\n```javascript\nmap.flyTo({ center: [106.8456, -6.2088], zoom: 13, speed: 0.8, essential: true });\n```\n\nfitBounds menyuaikan tampilan agar seluruh bounding box masuk:\n\n```javascript\nmap.fitBounds([[106.68, -6.40], [107.02, -6.05]], { padding: 40 });\n```\n\nfitBounds dihitung dari geometri: ambil bbox fitur (dari data source atau dihitung dari GeoJSON) dan panggil setelah klik item daftar. Pola aplikasi yang lazim: sidebar berisi daftar wilayah; klik nama kota memanggil fitBounds ke wilayah itu dan menyorot layer terkait dengan setFilter.\n\nOpsi essential: true menjaga animasi tetap berjalan dengan menghormati preferensi pengguna yang menandai gerak redup (prefers-reduced-motion); itu bagian aksesibilitas, bukan detail kosmetik. Kecepatan (speed) dan kurva diatur agar perpindahan panjang tidak mabuk kamera.\n\nBatas rasa: animasi panjang pada peta data berat bisa memicu render besar; animasikan ke zoom yang datanya sudah dimuat, dan hindari flyTo berkali-kali tanpa henti karena antrean animasi menumpuk. Kamera yang tenang dan bertujuan jelas terasa profesional; kamera yang liar terasa rusak, apa pun datanya."
+        },
+        {
+          "id": "s3",
+          "heading": "Data Hidup: setData dan setFilter",
+          "level": 3,
+          "contentMd": "Peta interaktif berarti data dan filter berubah saat runtime. Source geojson dapat diganti tanpa memuat ulang peta:\n\n```javascript\nconst src = map.getSource('kec');\nsrc.setData(geojsonBaru);\n```\n\nContoh pemakaiannya: pilih tahun dalam dropdown, ambil GeoJSON tahun itu dengan fetch, lalu setData; layer dan label tidak perlu dibangun ulang. Untuk performa, data per tahun sudah dipangkas dan di-cache di server.\n\nFilter layer diubah dengan setFilter:\n\n```javascript\nmap.setFilter('kec-fill', ['>=', 'kepadatan', 10000]);\nmap.setLayoutProperty('kec-line', 'visibility', 'none');\n```\n\nsetFilter menerima ekspresi yang sama dengan style spec; gunakan untuk panel kategori (tampilkan hanya kelas A) atau pencarian. setLayoutProperty visibility menyembunyikan dan menampilkan layer untuk panel kontrol; gunakan juga untuk menyembunyikan lapisan bantuan saat tidak dibutuhkan.\n\nKesalahan lazim: setFilter dengan nama kolom salah membuat layer kosong tanpa galat keras; uji filter dengan satu fitur yang diketahui, dan periksa map.getFilter('kec-fill') di console. Logika antarmuka sederhana (tab kelas, tombol tahun, toggle layer) cukup dengan JavaScript murni; kerangka kerja besar tidak diperlukan pada tahap ini, dan menundanya justru menjaga berkas tetap dapat diaudit rekan tim."
+        },
+        {
+          "id": "s4",
+          "heading": "Tata Letak: Peta Penuh dengan Panel HTML/CSS",
+          "level": 4,
+          "contentMd": "Aplikasi peta profesional disusun dengan CSS biasa: wadah peta memenuhi layar, panel ditempatkan di atasnya.\n\n```css\nbody { margin: 0; font-family: system-ui, sans-serif; }\n#map { position: absolute; inset: 0; }\n.panel { position: absolute; top: 12px; left: 12px; background: #fff;\n         padding: 12px 16px; border-radius: 8px;\n         box-shadow: 0 2px 8px rgba(0,0,0,.25); max-width: 280px; z-index: 10; }\n.judul { font-size: 16px; font-weight: 600; margin-bottom: 6px; }\n.legenda-item { display: flex; align-items: center; gap: 8px; font-size: 13px; }\n.kotak { width: 14px; height: 14px; border-radius: 3px; }\n```\n\n```html\n<div class=\"panel\">\n  <div class=\"judul\">Kepadatan Kecamatan</div>\n  <div class=\"legenda-item\"><span class=\"kotak\" style=\"background:#67000d\"></span> Sangat padat</div>\n</div>\n```\n\nPanel ditempatkan dengan position absolute di atas peta; MapLibre tidak melarang HTML apa pun di atas kanvas. Kontrol bawaan (NavigationControl, ScaleControl, GeolocateControl) ditambah lewat addControl dan diletakkan sesuai posisi yang diinginkan.\n\nDisiplin kartografi berpindah ke CSS: hierarki visual (judul paling menonjol, legenda jelas), kontras cukup, dan basemap tenang. Tata letak responsif: panel menyusut atau bisa ditutup di layar kecil (media query), karena banyak pengguna membuka peta dari ponsel; ukuran ketik yang layak dan target sentuh yang cukup besar bagian dari mutu peta.\n\nPrinsip umum: peta adalah panggung utama; panel adalah penjelasnya. Panel yang menutupi separuh layar pada ponsel berarti panggungnya kalah; uji di perangkat kecil sebelum dipuasikan."
+        },
+        {
+          "id": "s5",
+          "heading": "Menyatukan Aplikasi: Peta Risiko Banjir Kelurahan",
+          "level": 5,
+          "contentMd": "Contoh utuh pola aplikasi: peta risiko banjir satu kota dengan sidebar daftar kelurahan.\n\nAlur data: GeoJSON kelurahan (kelas risiko dan jumlah jiwa per kelurahan) dipangkas dan disederhanakan; hosting statis; style memuat source kel dan layers fill (warna menurut kelas risiko dengan match), line, dan label.\n\nInteraksi: klik kelurahan menampilkan popup (nama, kelas risiko, jiwa, catatan); klik item sidebar memanggil fitBounds bbox kelurahan dan menyorotnya lewat layer line-highlight yang filternya diubah setFilter; dropdown tahun mengganti data dengan setData; tombol kelas menggunakan setFilter.\n\nDetail yang menaikkan kelas aplikasi: status muat (teks kecil memuat data yang hilang setelah load); tangani galat fetch dengan pesan, bukan keheningan; atribusi dan sumber data di footer panel; zoom minimum dan maksimum dibatasi sesuai data (maxBounds mencegah pengguna tersesat ke lautan tile).\n\nUji akhir mengikuti checklist webgis-m1-l6: performa di jaringan lambat, CORS di domain produksi, perilaku tanpa basemap, dan keterbacaan di ponsel. Aplikasi kecil yang lengkap seperti ini adalah produk akhir yang wajar untuk proyek semester; kecanggihan ekstra hanya ditambah bila kebutuhan nyata menuntutnya, dan setiap tambahan tetap melalui daftar periksa yang sama."
+        },
+        {
+          "id": "s6",
+          "heading": "Kualitas Interaksi dan Sikap Pengembangan",
+          "level": 6,
+          "contentMd": "Interaksi dinilai dari tiga hal: respons (umpan balik langsung untuk setiap tindakan: kursor berubah, popup muncul tanpa jeda kasar), kejujuran (popup menampilkan data yang benar dengan satuan dan catatan null), dan batasan yang ditandai (zoom di luar data, area tanpa data, jaringan mati).\n\nChecklist kualitas interaksi: semua event bekerja pada layer yang tepat; popup tertutup dengan cara yang jelas; tidak ada popup menumpuk; navigasi keyboard tidak terjebak di panel; kontras warna lolos uji dasar; atribusi tampil tanpa harus digulir.\n\nSikap pengembangan yang diusung modul ini: mulai dari peta kosong yang jalan; tambah satu fitur, uji, simpan; baca Console setiap galat tanpa panik; gunakan tab Network untuk memisahkan masalah data dari masalah kode; dan catat keputusan (versi pustaka, sumber style, struktur folder) di README agar rekan melanjutkan tanpa menebak.\n\nTake-away penutup jalur: MapLibre memindahkan keputusan kartografi dari menu klik ke dokumen gaya yang bisa dibaca, dibandingkan, dan diuji ulang. Keterampilan itu menopang WebGIS lanjutan (server tile sendiri, aplikasi multi-lapis, data besar di atas PostGIS dan GeoServer) yang menjadi kelanjutan alur di Terra OS: dari data yang dikelola, dianalisis, lalu disajikan dengan interaksi yang bisa dipertanggungjawabkan."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Menambahkan Interaksi pada Peta Choropleth",
+        "prompt": "Lanjutkan peta choropleth kecamatan dari pelajaran l1. Tugas: (a) tambahkan popup saat klik layer fill yang menampilkan nama kecamatan, jiwa, dan kepadatan dengan format rapi dan penanganan nilai kosong; (b) tambahkan daftar lima kota di panel sidebar; saat diklik, peta flyTo ke kota dan layer highlight (line tebal) menyala hanya untuk kecamatan kota itu dengan setFilter; (c) tulis CSS minimal panel (position absolute, latar putih, sudut membulat) dan sebutkan kenapa z-index penting; (d) sebutkan dua pemeriksaan aksesibilitas dan dua pemeriksaan performa sebelum publikasi.",
+        "hints": [
+          "Event per-layer: map.on('click', 'kec-fill', ...) hanya memicu fitur layer itu; e.features berisi properti.",
+          "Untuk highlight, buat layer line tambahan dengan filter dinamis yang diubah lewat setFilter."
+        ],
+        "solution": "Kerangka jawaban:\n\n```javascript\n(a)\nmap.on('click', 'kec-fill', (e) => {\n  const p = e.features[0].properties;\n  const jiwa = (p.jiwa === null || p.jiwa === undefined) ? 'tidak ada data' : p.jiwa.toLocaleString('id-ID');\n  const dens = p.kepadatan ? p.kepadatan.toLocaleString('id-ID') + ' jiwa/km2' : 'tidak ada data';\n  new maplibregl.Popup({ offset: 12 }).setLngLat(e.lngLat)\n    .setHTML('<strong>' + p.nama_kec + '</strong><br/>Jiwa: ' + jiwa +\n             '<br/>Kepadatan: ' + dens)\n    .addTo(map);\n});\nmap.on('mouseenter', 'kec-fill', () => map.getCanvas().style.cursor = 'pointer');\nmap.on('mouseleave', 'kec-fill', () => map.getCanvas().style.cursor = '');\n```\n\n(b) Sidebar berisi daftar dengan data kota (nama, center, filter) di atribut data-*; JS:\n\n```javascript\ndocument.querySelectorAll('#kota-list li').forEach(el => {\n  el.addEventListener('click', () => {\n    map.flyTo({ center: JSON.parse(el.dataset.center), zoom: 11, essential: true });\n    map.setFilter('kec-hilite', ['==', 'nama_kota', el.dataset.kota]);\n  });\n});\n```\n\nLayer highlight dideklarasikan dengan filter awal ['==', 'nama_kota', ''] agar kosong sebelum ada klik. (c) CSS: .panel { position: absolute; top: 12px; left: 12px; background: #ffffff; padding: 12px 16px; border-radius: 8px; z-index: 10; } ; z-index penting agar panel berada di atas kanvas peta yang memenuhi layar; tanpa itu elemen bisa tertutup peta atau kontrol. (d) Aksesibilitas: kontras teks panel dan label cukup (uji warna), dan animasi kamera memakai essential: true sehingga menghormati preferensi gerak pengguna, beserta navigasi keyboard yang tidak terjebak panel. Performa: ukuran geojson sudah dipangkas dan cache aktif (periksa tab Network), serta setFilter dan setData tidak memicu pemuatan ulang data besar (data per tahun dipisah berkas dan di-cache server)."
+      },
+      "references": [
+        "MapLibre Project. MapLibre GL JS API Documentation: maplibre.org.",
+        "Mozilla Developer Network. Fetch API dan aksesibilitas web: developer.mozilla.org.",
+        "Kraak, M. J., & Ormeling, F. (2020). Cartography: Visualization of Geospatial Data (4th ed.). CRC Press.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "code": "F-04",
+  "title": "Spatial Analysis (Analisis Spasial)",
+  "nameId": "Analisis Spasial",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Analisis spasial adalah tempat SIG membuktikan nilainya. Berawal dari kueri spasial dan pengukuran, mahasiswa menguasai analisis buffer dan kedekatan, kemudian operasi tumpang susun vektor (intersect, union, difference, clip) serta tumpang susun raster melalui map algebra dengan reklasifikasi. Interpolasi diperkenalkan melalui IDW, splines, dan logika dasar kriging beserta semivariogram. Analisis kepadatan dengan estimasi kernel, dasar analisis jaringan dan rute, serta fundamental analisis terrain (kemiringan, aspek, hillshade) memperluas perangkat analisis. Mata kuliah menyatukan seluruh teknik dalam alur kerja analisis kesesuaian lokasi dan pengantar analisis keputusan multikriteria (weighted overlay, AHP) serta statistik spasial (Moran's I, nearest neighbor). Setiap teknik dipraktikkan pada data Indonesia, dari stasiun curah hujan, zona banjir, hingga fasilitas kesehatan.",
+  "deepIntroduction": "Data spasial menjadi bernilai ketika diolah untuk menjawab pertanyaan: di mana rawan, seberapa dekat, seberapa padat, dan mana yang paling sesuai. Mata kuliah ini membangun perangkat analisis secara bertahap dan terstruktur, dimulai dari kueri dan pengukuran yang akurat sebagai dasar etika teknis, dilanjutkan dengan buffer dan kedekatan untuk analisis penetrasi layanan, operasi tumpang susun vektor untuk penyilangan kebijakan seperti penggunaan lahan di zona bahaya, dan map algebra untuk kombinasi grid berskala besar. Interpolasi menutup celah antara titik sampel dan permukaan kontinu, dengan pemahaman eksplisit tentang asumsi setiap metode: IDW yang sederhana namun tergantung parameter, spline yang halus namun bisa berlebihan, dan kriging yang memodelkan struktur ruang melalui semivariogram.\n\nKekhasan mata kuliah ini adalah integrasi pada akhir semester: mahasiswa menyusun alur analisis kesesuaian lokasi multi langkah dengan pembobotan multikriteria termasuk AHP, lalu menguji hasil dengan statistik spasial dasar seperti Moran's I untuk memahami pola. Semua praktik memakai data Indonesia yang nyata: interpolasi curah hujan dari jaringan stasiun BMKG, penyilangan peta rawan banjir dengan permukiman, zona jangkauan puskesmas dari data fasilitas kesehatan, dan peta kerapatan kecelakaan dari data titik lokasi. Mahasiswa dilatih mendokumentasikan setiap keputusan analisis sehingga hasil dapat direproduksi dan dipertahankan, keterampilan yang menentukan kredibilitas seorang analis di lembaga pemerintah maupun industri.",
+  "objectivesId": [
+    "Menjalankan kueri spasial dan pengukuran yang akurat",
+    "Menerapkan buffer, tumpang susun vektor, dan map algebra raster",
+    "Menginterpolasi permukaan dengan IDW, spline, dan kriging dasar",
+    "Melakukan analisis kepadatan, terrain, dan jaringan dasar",
+    "Merancang dan mendokumentasikan analisis kesesuaian lokasi yang lengkap",
+    "Menerapkan statistik spasial dasar untuk memahami pola"
+  ],
+  "prerequisitesId": [
+    "Model Data Spasial (Spatial Data Models)",
+    "Pengantar SIG (Introduction to GIS)"
+  ],
+  "conceptsId": [
+    {"term": "Analisis tumpang susun", "en": "overlay analysis", "def": "Operasi menyilangkan lapisan spasial untuk menghasilkan geometri dan atribut baru, menjadi teknik inti penilaian kesesuaian dan konflik ruang."},
+    {"term": "Map algebra", "en": "map algebra", "def": "Kerangka perhitungan pada raster di mana sel-sel yang sejajar dioperasikan secara aritmetika, logika, atau fungsional untuk menghasilkan grid baru."},
+    {"term": "Reklasifikasi", "en": "reclassification", "def": "Pengubahan nilai sel menjadi kelas baru sesuai aturan kebijakan, misalnya nilai kemiringan menjadi kelas kesesuaian."},
+    {"term": "Inverse distance weighting", "en": "inverse distance weighting (IDW)", "def": "Metode interpolasi deterministik yang menaksir nilai titik tak diketahui sebagai rerata tertimbang jarak terhadap titik sampel terdekat."},
+    {"term": "Kriging", "en": "kriging", "def": "Metode interpolasi geostatistik yang memodelkan struktur spasial melalui semivariogram dan menghasilkan estimasi beserta taksiran ketidakpastiannya."},
+    {"term": "Kepadatan kernel", "en": "kernel density", "def": "Teknik mengestimasi intensitas titik per wilayah dengan jendela halus, menghasilkan peta kepadatan kontinu dari data titik."},
+    {"term": "Moran's I", "en": "Moran's I", "def": "Ukuran autokorelasi spasial global yang menyatakan apakah nilai yang berdekatan cenderung serupa (berkumpul) atau menyebar acak."},
+    {"term": "Weighted overlay", "en": "weighted overlay", "def": "Teknik menyusun keputusan spasial dengan mereklasifikasi setiap kriteria lalu menggabungkannya dengan bobot yang mencerminkan prioritas."},
+    {"term": "Buffer", "en": "buffer", "def": "Zona jarak tertentu di sekitar fitur yang menjadi dasar analisis kedekatan dan penetapan kawasan tertentu."},
+    {"term": "Masalah unit area yang dapat diubah", "en": "modifiable areal unit problem (MAUP)", "def": "Bias analisis yang muncul karena hasil bergantung pada batas dan ukuran unit agregasi yang dipilih peneliti."}
+  ],
+  "theoriesId": [
+    "Hukum pertama geografi Tobler: segala hal saling berkaitan, namun yang berdekatan lebih terkait, menjadi asumsi dasar interpolasi dan autokorelasi spasial.",
+    "Teori autokorelasi spasial: pola nilai di ruang dapat diuji secara statistik untuk membedakan kekumpulan yang nyata dari kebetulan.",
+    "Masalah unit area yang dapat diubah (MAUP): hasil analisis agregasi berubah mengikuti pilihan batas wilayah sehingga harus dinyatakan secara terbuka.",
+    "Kontras interpolasi deterministik dan geostatistik: metode deterministik menaksir tanpa model ketidakpastian, sedangkan geostatistik memodelkan struktur ruang dan memberi taksiran galat."
+  ],
+  "applicationsId": [
+    "Penyaringan permukiman rawan banjir melalui silang zona bahaya dan penggunaan lahan",
+    "Analisis jangkauan layanan fasilitas kesehatan untuk perencanaan puskesmas",
+    "Pemetaan kesesuaian lahan pertanian dengan pembobotan multikriteria",
+    "Pemetaan kepadatan kecelakaan lalu lintas untuk prioritas penanganan",
+    "Pemilihan lokasi ritel dan logistik dengan analisis kedekatan pasar"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Penyaringan permukiman di zona rawan banjir",
+      "location": "Wilayah DAS besar seperti Jakarta dan sekitarnya",
+      "detail": "Peta kawasan rawan banjir yang disusun kementerian pekerjaan umum dan badan penanggulangan bencana dapat disilangkan dengan poligon permukiman menggunakan operasi intersect untuk menghitung luas permukiman di zona bahaya. Hasilnya memandu prioritas mitigasi dan kesiapsiagaan daerah. Latihan kelas meniru alur ini dengan data resmi yang tersedia."
+    },
+    {
+      "title": "Zona jangkauan puskesmas dari data fasilitas kesehatan",
+      "location": "Kabupaten/kota, dengan data fasilitas Kemenkes dan dinas kesehatan daerah",
+      "detail": "Buffer berjarak tetap di sekitar titik puskesmas menghasilkan zona layanan yang dapat dibandingkan dengan persebaran penduduk untuk menemukan wilayah belum terlayani. Perbedaan kedekatan Euclidean dan kedekatan jaringan jalan dibahas langsung pada kasus ini. Analisis semacam ini lazim dipakai perencana layanan kesehatan daerah."
+    },
+    {
+      "title": "Interpolasi curah hujan dari jaringan stasiun BMKG",
+      "location": "Stasiun pengamatan BMKG di berbagai wilayah",
+      "detail": "Data curah hujan titik dari stasiun BMKG diinterpolasi dengan IDW dan kriging dasar untuk menghasilkan permukaan hujan wilayah. Mahasiswa membandingkan hasil kedua metode dan menilai ketidakpastian pada daerah yang jarang stasiunnya. Kasus ini menghubungkan teori interpolasi dengan data iklim nasional yang nyata."
+    },
+    {
+      "title": "Kepadatan titik kecelakaan lalu lintas",
+      "location": "Jalan nasional dan ruas kota dengan data lokasi kecelakaan Polri",
+      "detail": "Titik lokasi kecelakaan yang tercatat kepolisian dianalisis dengan estimasi kernel untuk menghasilkan peta kerapatan dan mengidentifikasi segmen rawan. Hasilnya menjadi masukan prioritas perbaikan jalan dan pengaturan lalu lintas. Latihan ini menunjukkan hubungan analisis kepadatan dengan keputusan kebijakan."
+    }
+  ],
+  "internationalExample": "Peta kolera John Snow di London tahun 1854 adalah contoh klasik analisis spasial yang mengubah cara pandang kesehatan publik: dengan memetakan lokasi kasus dan mengaitkannya dengan pompa air, Snow mengidentifikasi sumber wabah tanpa mengetahui mikrobiologi penyebabnya. Kasus ini menjadi rujukan universal bahwa pola spasial yang dianalisis dengan benar dapat menjawab pertanyaan kausal.",
+  "topics": [
+    {
+      "topic_id": "spatial-query-and-measurement",
+      "titleId": "Kueri Spasial dan Pengukuran",
+      "introId": "Analisis yang sah dimulai dari kueri yang tepat dan pengukuran yang terverifikasi.",
+      "subtopics": [
+        {
+          "id": "attribute-and-spatial-queries",
+          "titleId": "Kueri atribut dan kueri spasial",
+          "explanationId": "Kueri atribut menyaring baris berdasar nilai, sedangkan kueri spasial menyaring berdasarkan hubungan lokasi seperti dalam, menyentuh, dan berdekatan. Keduanya dapat digabung bertingkat untuk pertanyaan kompleks. Latihan memakai data wilayah administrasi dan fasilitas nyata.",
+          "misconception": "Umum dianggap kueri spasial selesai pada seleksi visual padahal hasil seleksi harus diverifikasi sistem koordinat dan mutu geometrinya."
+        },
+        {
+          "id": "distance-perimeter-and-area-measurement",
+          "titleId": "Pengukuran jarak, keliling, dan luas",
+          "explanationId": "Pengukuran bergantung pada proyeksi: proyeksi yang mempertahankan luas berbeda dengan yang mempertahankan jarak. Mahasiswa mengukur objek yang sama pada proyeksi berbeda dan menilai selisihnya. Disiplin ini mencegah angka keliru pada laporan kebijakan.",
+          "misconception": "Kesalahan klasik mengukur luas pada proyeksi Web Mercator sehingga luas wilayah tinggi melampaui nilai sebenarnya."
+        },
+        {
+          "id": "centroid-and-shape-indices",
+          "titleId": "Centroid dan indeks bentuk",
+          "explanationId": "Centroid adalah titik representatif poligon yang berguna untuk jarak antar wilayah, sedangkan indeks bentuk mengukur kerampingan atau kekompakan wilayah. Keduanya menjadi masukan analisis layanan dan perbandingan unit administrasi. Perlu diingat centroid bisa jatuh di luar poligon berbentuk ganjil.",
+          "misconception": null
+        },
+        {
+          "id": "measurement-error-sources",
+          "titleId": "Sumber galat pengukuran",
+          "explanationId": "Galat berasal dari mutu geometri sumber, proyeksi, generalisasi, dan presisi digitisasi. Pengukuran harus disertai estimasi ketelitian agar pemakai memahami rentang kepercayaan. Praktik yang baik menguji ulang pengukuran pada sampel wilayah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "buffering-and-proximity",
+      "titleId": "Buffer dan Kedekatan",
+      "introId": "Analisis kedekatan adalah teknik paling banyak dipakai pada layanan publik dan kebijakan zona.",
+      "subtopics": [
+        {
+          "id": "fixed-and-variable-width-buffers",
+          "titleId": "Buffer lebar tetap dan lebar variabel",
+          "explanationId": "Buffer lebar tetap cocok untuk aturan seragam seperti sempadan 100 meter, sedangkan buffer lebar variabel mengikuti atribut, misalnya radius layanan sesuai kelas puskesmas. Pilihan jenis buffer harus ditautkan pada dasar kebijakan. Keduanya dibuat dengan perhatian pada unit proyeksi.",
+          "misconception": "Umum membuat buffer pada proyeksi derajat sehingga radius menjadi tidak konsisten antar lokasi."
+        },
+        {
+          "id": "multi-ring-buffers",
+          "titleId": "Buffer multi cincin",
+          "explanationId": "Buffer multi cincin menghasilkan zona bergradasi, misalnya jangkauan 1, 3, dan 5 kilometer di sekitar fasilitas. Hasilnya memungkinkan analisis penurunan intensitas terhadap jarak. Teknik ini populer pada analisis jangkauan layanan kesehatan dan pendidikan.",
+          "misconception": null
+        },
+        {
+          "id": "euclidean-versus-network-proximity",
+          "titleId": "Kedekatan Euclidean versus jaringan",
+          "explanationId": "Kedekatan Euclidean adalah jarak garis lurus yang mudah dihitung namun mengabaikan rintangan, sedangkan kedekatan jaringan mengikuti jalan yang nyata. Untuk layanan yang dijangkau dengan kendaraan, jaringan lebih menggambarkan realitas. Perbedaan ini dibahas dengan kasus jangkauan puskesmas.",
+          "misconception": "Sering dianggap garis lurus mewakili waktu tempuh, padahal sungai dan pola jalan dapat menggandakan jarak tempuh nyata."
+        },
+        {
+          "id": "service-zone-design",
+          "titleId": "Desain zona layanan",
+          "explanationId": "Zona layanan dirancang dari kombinasi buffer, jaringan, dan kepadatan penduduk untuk menetapkan wilayah tanggung jawab fasilitas. Desain yang baik menghitung sisi yang belum terlayani dan tumpang tindih antar fasilitas. Hasilnya menjadi masukan perencanaan lokasi baru.",
+          "misconception": null
+        },
+        {
+          "id": "buffer-based-selection-workflows",
+          "titleId": "Alur kerja seleksi berbasis buffer",
+          "explanationId": "Seleksi lokasi sering dirumuskan sebagai rangkaian buffer dan intersect: dalam jarak layanan, di luar zona larangan, dan di dalam wilayah prioritas. Mahasiswa menyusun alur ini secara eksplisit dengan parameter yang tercatat. Kebiasaan merangkai langkah membuat analisis dapat diaudit.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "vector-overlay",
+      "titleId": "Tumpang Susun Vektor",
+      "introId": "Operasi tumpang susun vektor menyatukan geometri dan atribut dua lapisan menjadi informasi keputusan.",
+      "subtopics": [
+        {
+          "id": "intersect-union-difference-clip",
+          "titleId": "Intersect, union, difference, dan clip",
+          "explanationId": "Intersect menyimpan irisan geometri kedua lapisan, union menyimpan seluruh wilayah kedua lapisan, difference mengambil sisa lapisan pertama setelah dikurangi kedua, dan clip memotong lapisan dengan batas lapisan lain. Pemilihan operasi mengikuti pertanyaan analisis. Setiap operasi mengubah jumlah poligon dan atribut secara khas.",
+          "misconception": "Umum memakai union padahal yang dimaksud clip, sehingga hasil membawa wilayah di luar area kajian dan luas total melampaui batas."
+        },
+        {
+          "id": "identity-and-attribute-transfer",
+          "titleId": "Identity dan pemindahan atribut",
+          "explanationId": "Operasi identity mempertahankan seluruh fitur lapisan dasar sambil menempelkan atribut lapisan penimpa pada bagian yang bersinggungan. Pemindahan atribut menjadi dasar agregasi seperti menghitung populasi per zona banjir. Mahasiswa berlatih memverifikasi pemetaan atribut pada sampel.",
+          "misconception": null
+        },
+        {
+          "id": "sliver-polygons-and-data-cleaning",
+          "titleId": "Poligon sliver dan pembersihan data",
+          "explanationId": "Tumpang susun dua lapisan dengan batas yang hampir sama tapi tak persis menghasilkan poligon tipis palsu (sliver). Pembersihan dilakukan dengan toleransi snap dan penyaringan luas minimum yang terdokumentasi. Mengabaikan sliver merusak penghitungan luas dan statistik.",
+          "misconception": "Kesalahan umum menganggap semua poligon kecil adalah objek nyata padahal banyak di antaranya artefak batas ganda."
+        },
+        {
+          "id": "planning-multi-step-overlay-workflows",
+          "titleId": "Merencanakan alur tumpang susun multi langkah",
+          "explanationId": "Analisis kompleks dirumuskan sebagai urutan operasi dengan urutan yang mempengaruhi hasil, misalnya clip dulu baru reklasifikasi. Alur dirancang pada kertas atau model builder sebelum dieksekusi. Setiap langkah disertai catatan parameter untuk reproduksi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "raster-overlay-and-map-algebra",
+      "titleId": "Tumpang Susun Raster dan Map Algebra",
+      "introId": "Map algebra memungkinkan kombinasi puluhan kriteria grid dengan operasi sel demi sel yang cepat.",
+      "subtopics": [
+        {
+          "id": "local-focal-and-zonal-operations",
+          "titleId": "Operasi local, focal, dan zonal",
+          "explanationId": "Operasi local menghitung per sel, focal menghitung dengan tetangga dalam jendela seperti penyaringan halus, dan zonal meringkas nilai per wilayah seperti rerata elevasi per kecamatan. Ketiganya membentuk gramatika map algebra modern. Pemahaman jendela dan zona mencegah salah tafsir hasil.",
+          "misconception": null
+        },
+        {
+          "id": "reclassification",
+          "titleId": "Reklasifikasi",
+          "explanationId": "Reklasifikasi menerjemahkan nilai kontinu menjadi kelas keputusan, misalnya kemiringan menjadi kelas kesesuaian dengan ambang yang disetujui. Pemilihan ambang harus berdasar pedoman teknis, bukan selera. Hasil reklasifikasi menjadi bahan weighted overlay.",
+          "misconception": "Umum menetapkan ambang kelas tanpa dasar pedoman sehingga hasil kesesuaian tidak dapat dipertanggungjawabkan."
+        },
+        {
+          "id": "arithmetic-and-boolean-algebra",
+          "titleId": "Algebra aritmetika dan boolean",
+          "explanationId": "Operasi aritmetika menggabungkan grid seperti penjumlahan skor, sedangkan operasi boolean menyaring dengan logika DAN, ATAU, BUKAN untuk syarat mutlak. Kombinasi keduanya memodelkan aturan kebijakan seperti syarat wajib dan preferensi. Latihan memakai kasus kawasan sempadan sungai.",
+          "misconception": null
+        },
+        {
+          "id": "weighted-raster-overlays",
+          "titleId": "Weighted overlay raster",
+          "explanationId": "Weighted overlay mereklasifikasi setiap kriteria ke skala bersama lalu menggabungkannya dengan bobot. Bobot menyatakan prioritas kebijakan dan harus diputuskan bersama pemangku kepentingan. Sensitivitas hasil terhadap bobot diuji dengan menjalankan skenario alternatif.",
+          "misconception": "Sering dianggap bobot bisa dipilih sewenang-wenang padahal bobot adalah keputusan kebijakan yang harus terdokumentasi dan diuji sensitivitasnya."
+        },
+        {
+          "id": "cell-size-and-resampling-effects",
+          "titleId": "Ukuran sel dan efek resampling",
+          "explanationId": "Mencampur grid dengan ukuran sel berbeda memaksa resampling yang mengubah nilai, dan metode resampling seperti nearest, bilinear, dan cubic berdampak berbeda. Data kategorial wajib nearest agar kelas tidak tercampur. Kesadaran ini mencegah bias senyap pada hasil overlay.",
+          "misconception": "Kesalahan umum memakai resampling bilinear pada raster kategorial sehingga kelas hutan menjadi nilai pecahan tak bermakna."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatial-interpolation",
+      "titleId": "Interpolasi Spasial",
+      "introId": "Interpolasi mengubah titik sampel menjadi permukaan kontinu dengan asumsi yang harus dipahami.",
+      "subtopics": [
+        {
+          "id": "sampling-design-basics",
+          "titleId": "Dasar desain sampel",
+          "explanationId": "Mutu permukaan interpolasi ditentukan sejak desain sampel: kepadatan, penyebaran, dan lokasi titik pengukuran. Sampel yang berkelompok menghasilkan permukaan menipu pada wilayah kosong. Prinsip desain dibahas sebelum praktik interpolasi.",
+          "misconception": "Umum menganggap interpolasi dapat menyelamatkan data sampel yang buruk padahal mutu permukaan tak pernah melampaui mutu sampelnya."
+        },
+        {
+          "id": "idw-behavior-and-parameters",
+          "titleId": "Perilaku dan parameter IDW",
+          "explanationId": "IDW menaksir nilai dengan bobot berbalik jarak, dan parameter kekuatan pangkat serta jumlah tetangga mengubah hasil secara nyata. Pangkat besar membuat permukaan berlubang di sekitar titik, pangkat kecil meratakan nilai. Uji parameter adalah bagian wajib praktikum.",
+          "misconception": "Kesalahan umum menganggap IDW tidak bergantung parameter padahal pilihan pangkat mengubah pola permukaan secara dramatis."
+        },
+        {
+          "id": "spline-surfaces",
+          "titleId": "Permukaan spline",
+          "explanationId": "Spline membangun permukaan halus yang melewati titik sampel dengan menekankan kelembutan, cocok untuk fenomena bergradasi lembut seperti permukaan air. Pada data bergelombang tajam spline dapat menimbulkan nilai berlebih yang tidak fisik. Pemilihan metode harus menimbang sifat fenomena.",
+          "misconception": null
+        },
+        {
+          "id": "kriging-and-semivariogram-basics",
+          "titleId": "Dasar kriging dan semivariogram",
+          "explanationId": "Kriging memodelkan struktur ruang melalui semivariogram yang menyatakan bagaimana keserupaan menurun terhadap jarak, lalu menghasilkan estimasi optimal beserta galatnya. Keunggulan ini memungkinkan peta ketidakpastian, bukan hanya peta nilai. Dasar logikanya dipelajari tanpa terjun ke matematika penuh.",
+          "misconception": "Umum mengira kriging selalu lebih akurat dari IDW padahal keunggulan bergantung pada kecocokan model semivariogram dengan fenomena."
+        },
+        {
+          "id": "validating-interpolated-surfaces",
+          "titleId": "Validasi permukaan interpolasi",
+          "explanationId": "Validasi dilakukan dengan memisahkan titik uji atau validasi silang, lalu menghitung galat seperti RMSE dan bias. Permukaan tanpa validasi tidak layak dipakai untuk keputusan. Mahasiswa menutup setiap praktik interpolasi dengan laporan galat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "density-and-pattern-analysis",
+      "titleId": "Analisis Kepadatan dan Pola",
+      "introId": "Analisis titik memperlihatkan pola yang tak terlihat pada daftar kasus: kumpulan, garis, dan lengkung.",
+      "subtopics": [
+        {
+          "id": "kernel-density-estimation",
+          "titleId": "Estimasi kepadatan kernel",
+          "explanationId": "Estimasi kernel menghitung intensitas titik dengan jendela halus sehingga menghasilkan permukaan kepadatan kontinu. Metode ini lazim untuk kasus kecelakaan, kebakaran, dan kasus penyakit. Hasil dinyatakan dengan unit yang benar seperti jumlah kasus per kilometer persegi.",
+          "misconception": "Umum membaca warna panas pada peta kernel sebagai jumlah kasus padahal itu intensitas per satuan luas yang bergantung bandwidth."
+        },
+        {
+          "id": "bandwidth-selection",
+          "titleId": "Pemilihan bandwidth",
+          "explanationId": "Bandwidth mengendalikan tingkat halus kasar peta: kecil menonjolkan kluster lokal, besar meratakan kecenderungan regional. Pemilihan harus diuji dengan bandwidth ganda untuk melihat pola pada skala berbeda. Keputusan bandwidth didokumentasikan pada laporan.",
+          "misconception": null
+        },
+        {
+          "id": "quadrat-and-nearest-neighbor-introduction",
+          "titleId": "Pengantar kuadrat dan nearest neighbor",
+          "explanationId": "Uji kuadrat membandingkan jumlah titik per sel dengan pola acak, sedangkan indeks nearest neighbor membandingkan jarak rerata antar titik dengan jarak acak. Keduanya memberi uji statistik sederhana atas pola. Pemahaman ini mengubah klaim pola dari kesan menjadi pengukuran.",
+          "misconception": null
+        },
+        {
+          "id": "hotspot-identification-introduction",
+          "titleId": "Pengantar identifikasi hotspot",
+          "explanationId": "Identifikasi hotspot menyatukan kepadatan dan uji statistik untuk menyatakan wilayah yang berkumpul secara signifikan. Hasilnya dipakai untuk prioritas patroli, perbaikan jalan, dan survei lapangan. Mahasiswa belajar menyatakan hotspot dengan tingkat kepercayaan yang eksplisit.",
+          "misconception": "Sering dianggap segala wilayah dengan kasus banyak otomatis hotspot padahal harus diuji terhadap pola acak dan populasi dasar."
+        }
+      ]
+    },
+    {
+      "topic_id": "suitability-mcda-and-statistics-intro",
+      "titleId": "Kesesuaian, MCDA, dan Pengantar Statistik",
+      "introId": "Topik penutup menyatukan teknik menjadi alur analisis keputusan yang terstruktur dan teruji.",
+      "subtopics": [
+        {
+          "id": "weighted-overlay-suitability-workflow",
+          "titleId": "Alur kerja kesesuaian weighted overlay",
+          "explanationId": "Alur kesesuaian lengkap mencakup penetapan kriteria, reklasifikasi ke skala bersama, penetapan bobot, penggabungan, klasifikasi hasil, dan validasi lapangan. Mahasiswa menjalankan alur penuh untuk kasus lahan pertanian atau lokasi layanan. Setiap tahap didokumentasikan agar dapat direproduksi.",
+          "misconception": "Umum berhenti pada peta skor tanpa validasi dan klasifikasi, sehingga hasil sulit dipakai pengambil keputusan."
+        },
+        {
+          "id": "ahp-weighting-introduction",
+          "titleId": "Pengantar pembobotan AHP",
+          "explanationId": "Analytic Hierarchy Process menyusun bobot dari perbandingan berpasangan kriteria dan menguji konsistensi penilaian. Metode ini mengubah kesepakatan pakar menjadi bobot yang dapat dihitung dan diaudit. Latihan menggunakan kriteria nyata seperti akses jalan, kemiringan, dan lahan tersedia.",
+          "misconception": null
+        },
+        {
+          "id": "morans-i-intuition",
+          "titleId": "Intuisi Moran's I",
+          "explanationId": "Moran's I menyatakan apakah nilai wilayah berdekatan cenderung serupa; nilai positif kuat menandakan kluster, mendekati nol menandakan acak. Uji ini dipakai untuk memverifikasi pola pada data statistik wilayah seperti tingkat kemiskinan. Intuisinya ditanamkan dengan contoh data kecamatan.",
+          "misconception": null
+        },
+        {
+          "id": "analysis-design-data-method-validation",
+          "titleId": "Desain analisis: data, metode, validasi",
+          "explanationId": "Analisis yang kredibel dirancang dari pertanyaan, kesesuaian data, pilihan metode dengan dasar, hingga rencana validasi. Desain dituliskan sebelum eksekusi agar bias tidak masuk di tengah jalan. Templat desain analisis menjadi produk tugas akhir mata kuliah.",
+          "misconception": null
+        },
+        {
+          "id": "documenting-analytical-decisions",
+          "titleId": "Mendokumentasikan keputusan analisis",
+          "explanationId": "Dokumentasi mencakup sumber data dan tanggal, parameter setiap operasi, dasar bobot, dan hasil validasi. Dokumen ini memungkinkan pengulangan hasil dan penilaian oleh pihak lain. Kebiasaan ini membedakan analis profesional dari operator perangkat lunak.",
+          "misconception": "Umum mengabaikan dokumentasi karena waktu, padahal tanpa dokumentasi hasil analisis tidak dapat dipertahankan saat diuji."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Buffer multi cincin fasilitas kesehatan",
+      "task": "Dari data titik fasilitas kesehatan yang diberikan, buat buffer cincin 1, 3, dan 5 km, overlay dengan poligon wilayah dan data penduduk, lalu hitung estimasi penduduk per cincin. Laporkan wilayah yang berada di luar jangkauan semua fasilitas beserta hipotesis penyebabnya."
+    },
+    {
+      "title": "Tumpang susun vektor: penggunaan lahan versus zona banjir",
+      "task": "Silangkan poligon penggunaan lahan dengan peta kawasan rawan banjir menggunakan intersect, bersihkan poligon sliver dengan toleransi yang terdokumentasi, lalu sajikan tabel luas per kombinasi kelas. Jelaskan implikasi kebijakan dari tiga kombinasi teratas."
+    },
+    {
+      "title": "Interpolasi curah hujan: IDW versus kriging",
+      "task": "Dari data curah hujan titik stasiun, buat permukaan IDW (uji minimal dua pangkat) dan kriging dasar di SAGA GIS atau QGIS, validasi keduanya dengan validasi silang pada titik uji, bandingkan RMSE, dan tulis rekomendasi metode beserta alasannya."
+    },
+    {
+      "title": "Kepadatan kernel titik kecelakaan",
+      "task": "Dari data titik kecelakaan yang diberikan, buat peta kepadatan kernel dengan dua bandwidth berbeda, bandingkan pola yang muncul, jalankan indeks nearest neighbor untuk menguji pola, dan susun daftar tiga segmen prioritas dengan alasan statistiknya."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan operasi intersect, union, difference, dan clip beserta satu kasus penggunaan masing-masing.", "type": "konsep"},
+    {"q": "Uraikan alur kerja analisis kesesuaian lokasi dengan weighted overlay dari penetapan kriteria hingga validasi hasil.", "type": "esai"},
+    {"q": "Mengapa hukum pertama geografi Tobler menjadi dasar interpolasi, dan apa risikonya bila asumsi itu tidak terpenuhi?", "type": "konsep"},
+    {"q": "Sebuah puskesmas menetapkan zona layanan radius 3 km pada peta proyeksi yang benar. Berapa luas zona tersebut dalam km persegi (gunakan pi sekitar 3,14)?", "type": "numerik"},
+    {"q": "Apa itu MAUP (modifiable areal unit problem) dan bagaimana seorang analis menyatakannya secara terbuka dalam laporan?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Mengukur jarak dan luas pada proyeksi yang tidak mempertahankan properti yang diukur.",
+    "Membuat buffer pada proyeksi derajat sehingga radius menyusut atau menggelembung antar lokasi.",
+    "Memakai operasi overlay yang salah seperti union padahal yang dibutuhkan clip.",
+    "Menaikkan kelas kategorial dengan resampling bilinear sehingga kelas tercampur tak bermakna.",
+    "Menyajikan hasil interpolasi dan kesesuaian tanpa validasi maupun dokumentasi parameter."
+  ],
+  "conceptualSummary": "Analisis spasial mengubah data menjadi keputusan melalui rangkaian teknik yang saling menyambung: kueri dan pengukuran menetapkan fakta dasar, buffer dan tumpang susun memodelkan hubungan ruang, map algebra menaungi kombinasi kriteria berskala besar, interpolasi mengisi celah antar sampel, dan analisis kepadatan serta autokorelasi menguji pola. Puncaknya adalah alur kesesuaian multikriteria yang menggabungkan semuanya dengan bobot kebijakan dan validasi lapangan. Setiap teknik membawa asumsi yang harus dinyatakan, dari hukum Tobler hingga MAUP, dan setiap hasil wajib tervalidasi serta terdokumentasi. Praktik pada data Indonesia, dari curah hujan BMKG hingga zona banjir dan puskesmas, menanamkan kebiasaan analis yang kredibel. Mahasiswa yang menyelesaikan mata kuliah ini mampu merancang analisis yang dapat dipertanggungjawabkan, bukan sekadar menjalankan tombol perangkat lunak.",
+  "textbooks": [
+    "O'Sullivan, D., & Unwin, D. J. (2010). Geographic Information Analysis (2nd ed.). Wiley.",
+    "De Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis: A Comprehensive Guide (6th ed.). Winchelsea Press.",
+    "Mitchell, A. (2005). The Esri Guide to GIS Analysis, Volume 1. Esri Press.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "Heywood, I., Cornelius, S., & Carver, S. (2011). An Introduction to Geographical Information Systems (4th ed.). Pearson."
+  ],
+  "software": [
+    "QGIS",
+    "SAGA GIS",
+    "GRASS GIS",
+    "ArcGIS Spatial Analyst",
+    "GeoDa"
+  ],
+  "competenciesId": [
+    "Melakukan seluruh analisis vektor dan raster standar",
+    "Menginterpolasi dan memvalidasi permukaan kontinu",
+    "Merancang alur kerja analisis multi langkah",
+    "Menerapkan statistik spasial dasar dengan benar",
+    "Mendokumentasikan dan mereproduksi analisis"
+  ],
+  "finalCompetency": "Mahasiswa mampu merancang dan menjalankan alur analisis spasial lengkap dari kueri hingga kesesuaian multikriteria dengan hasil yang tervalidasi dan terdokumentasi."
+}

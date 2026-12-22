@@ -1,0 +1,477 @@
+{
+  "code": "C-15",
+  "title": "Tourism Geography",
+  "nameId": "Geografi Pariwisata",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 6-7",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Pariwisata (Tourism Geography) menganalisis pariwisata sebagai sistem spasial permintaan, penawaran, dan destinasi. Mata kuliah ini membahas sumber daya dan tipologi pariwisata, motivasi dan arus wisatawan, pengembangan destinasi dan morfologi resor, serta dampak ekonomi, sosial-budaya, dan lingkungan dengan daya dukung sebagai alat analisis inti. Prinsip pariwisata berkelanjutan dan ekowisata, respons overtourism, dan pariwisata berbasis komunitas termasuk desa wisata Indonesia juga dikaji. Geografi pariwisata Indonesia menonjolkan Bali, Borobudur, Komodo dan Labuan Bajo, Raja Ampat, serta pariwisata bahari, ditambah kebijakan destinasi prioritas nasional. Mahasiswa berlatih inventarisasi sumber daya, penilaian dampak, dan perencanaan destinasi, menghubungkan analisis pariwisata dengan strategi pembangunan regional dan mata pencaharian komunitas di kepulauan Indonesia.",
+  "deepIntroduction": "Pariwisata adalah fenomena spasial penuh: ia bergerak mengikuti permintaan dari pusat asal ke destinasi tujuan, membentuk lanskap resor, menggeser harga lahan, dan mengubah mata pencaharian penduduk lokal. Analisisnya menuntut pembacaan sistem tiga komponen, yaitu demand (wisatawan dan motivasinya), supply (atraksi, fasilitas, dan aksesibilitas), serta destination yang menyatukan keduanya dalam satu ruang terkelola. Konsep seperti siklus kehidupan destinasi Butler menjelaskan mengapa destinasi tumbuh, jenuh, lalu menurun kecuali direjuvenasi, sedangkan daya dukung fisik, ekologis, dan sosial menjadi batas yang menentukan keberlanjutan. Dampaknya bersifat tiga lapis: ekonomi melalui devisa, tenaga kerja, dan multiplier yang dapat bocor ke luar daerah (leakage), sosial-budaya melalui komoditisasi dan demonstration effect, serta lingkungan melalui tekanan pada karang, hutan, dan kualitas air.\n\nIndonesia menawarkan laboratorium pariwisata yang unik sebagai negara kepulauan. Bali menjadi destinasi dewasa dengan morfologi resor yang kompleks dari Kuta hingga Nusa Dua dan kini diperluas ke pulau-pulau satelitnya. Borobudur mewakili wisata warisan budaya yang menghadapi tekanan jumlah kunjungan, sementara Labuan Bajo dan Raja Ampat mewakili perluasan ke wisata bahari yang menuntut pengelolaan ekosistem karang sangat sensitif. Kebijakan nasional mendorong destinasi prioritas seperti Mandalika dengan kawasan ekonomi khusus dan sirkuit internasionalnya, di sisi lain desa wisata seperti Nglanggeran menunjukkan jalur pariwisata berbasis komunitas. Mata kuliah ini melatih inventarisasi dan evaluasi sumber daya, analisis musiman dan arus, penilaian daya dukung, hingga perancangan rencana desa wisata, agar mahasiswa mampu menghubungkan pariwisata dengan pembangunan regional yang adil.",
+  "objectivesId": [
+    "Menjelaskan pariwisata sebagai sistem spasial",
+    "Melakukan inventarisasi dan evaluasi sumber daya pariwisata",
+    "Menganalisis pengembangan destinasi dan dampak pariwisata",
+    "Menerapkan konsep daya dukung dan keberlanjutan",
+    "Merencanakan pariwisata berbasis komunitas di Indonesia"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Geografi Ekonomi"
+  ],
+  "conceptsId": [
+    {
+      "term": "Sistem pariwisata",
+      "en": "Tourism system",
+      "def": "Susunan interaksi antara permintaan wisatawan, penawaran produk, dan destinasi yang terhubung oleh pemasaran serta transportasi."
+    },
+    {
+      "term": "Siklus kehidupan destinasi",
+      "en": "Destination life cycle",
+      "def": "Model Butler yang menggambarkan evolusi destinasi dari eksplorasi, keterlibatan, pengembangan, konsolidasi, jenuh, hingga stagnasi atau penurunan."
+    },
+    {
+      "term": "Daya dukung",
+      "en": "Carrying capacity",
+      "def": "Batas maksimal kunjungan yang dapat ditampung destinasi tanpa merusak lingkungan, pengalaman wisata, atau kehidupan masyarakat lokal."
+    },
+    {
+      "term": "Ekowisata",
+      "en": "Ecotourism",
+      "def": "Wisata alam bertanggung jawab yang mengutamakan konservasi, pendidikan lingkungan, dan manfaat bagi masyarakat lokal."
+    },
+    {
+      "term": "Leakage",
+      "en": "Leakage",
+      "def": "Bocornya pendapatan pariwisata keluar dari ekonomi lokal karena belanja makanan, jasa, dan investasi diserap pihak luar daerah atau luar negeri."
+    },
+    {
+      "term": "Efek pengganda",
+      "en": "Multiplier effect",
+      "def": "Penjalaran belanja wisata dalam ekonomi lokal melalui gaji, belanja ulang, dan investasi yang meningkatkan pendapatan total lebih besar dari belanja awal."
+    },
+    {
+      "term": "Pariwisata berbasis komunitas",
+      "en": "Community-based tourism (CBT)",
+      "def": "Model pariwisata yang dikelola dan dimanfaatkan komunitas lokal sehingga kendali, manfaat, dan keputusan berada di tangan warga."
+    },
+    {
+      "term": "Desa wisata",
+      "en": "Desa wisata",
+      "def": "Desa yang mengembangkan daya tarik alam, budaya, dan aktivitas harian warga sebagai produk wisata dengan pengelolaan lembaga desa."
+    },
+    {
+      "term": "Overtourism",
+      "en": "Overtourism",
+      "def": "Kelebihan kunjungan yang melampaui daya dukung sehingga menimbulkan kerusakan lingkungan, kualitas pengalaman menurun, dan gesekan dengan warga."
+    },
+    {
+      "term": "Citra destinasi",
+      "en": "Destination image",
+      "def": "Persepsi dan penilaian orang atas suatu destinasi yang dibentuk promosi, media, dan pengalaman, dan menjadi penentu keputusan berkunjung."
+    }
+  ],
+  "theoriesId": [
+    "Tourism Area Life Cycle Butler: destinasi berkembang melalui tahapan dengan karakter pengelolaan dan dampak yang berbeda pada tiap tahap.",
+    "Kerangka motivasi dorong-tarik (push-pull): keputusan wisata digerakkan dorongan internal seperti relaks dan pencarian pengalaman serta daya tarik destinasi seperti pantai dan budaya.",
+    "Model Irridex Doxey: sikap warga terhadap wisatawan bergeser dari senang, apatis, jengah, hingga permusuhan seiring meningkatnya jumlah kunjungan.",
+    "Model inti-pinggiran pariwisata Lundgren: arus wisata mengalir dari kawasan inti pengirim penduduk kaya ke kawasan pinggiran destinasi yang rentan terdepindai.",
+    "Paradigma pariwisata berkelanjutan: pariwisata harus memenuhi kebutuhan wisata dan industri sekarang tanpa merusak kesempatan generasi mendatang."
+  ],
+  "applicationsId": [
+    "Studi daya dukung destinasi untuk penetapan kuota kunjungan",
+    "Penyusunan rencana pengembangan desa wisata",
+    "Masukan zonasi destinasi ke dalam dokumen RTRW",
+    "Pemantauan dampak pengunjung secara berkala"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Bali sebagai destinasi dewasa lintas tahap TALC",
+      "location": "Provinsi Bali, terutama Kuta, Sanur, Nusa Dua, dan Canggu",
+      "detail": "Bali mengembangkan pariwisata massal sejak era 1970-an dengan morfologi resor yang berlapis: Sanur dan Kuta tumbuh organik, Nusa Dua dirancang terencana sebagai enclave resor, sementara Canggu dan Uluwatu berkembang oleh pasar baru. Tahapannya kini dinilai banyak ahli sudah jauh pada konsolidasi hingga jenuh, dengan persoalan air tanah, kemacetan, dan daya dukung budaya. Kasus ini contoh klasik penerapan model Butler di Indonesia."
+    },
+    {
+      "title": "Borobudur dan pengelolaan wisata warisan dunia",
+      "location": "Borobudur, Kabupaten Magelang, Jawa Tengah",
+      "detail": "Candi Borobudur sebagai situs warisan dunia UNESCO menghadapi tekanan kunjungan besar terhadap struktur batu candi, sehingga pemerintah membatasi pendakian ke bagian atas dengan kuota dan mengarahkan pengalaman ke museum dan kawasan sekitarnya pada 2023. Kebijakan ini contoh nyata penegakan daya dukung fisik pada objek warisan. Kasus ini juga memperlihatkan ketegangan antara pendapatan dan konservasi."
+    },
+    {
+      "title": "Komodo, Labuan Bajo, dan Raja Ampat sebagai wisata bahari",
+      "location": "Taman Nasional Komodo, NTT dan Raja Ampat, Papua Barat Daya",
+      "detail": "Taman Nasional Komodo dengan monitor komodonya dan Labuan Bajo sebagai gerbangnya berkembang pesat, sementara Raja Ampat dikenal luas sebagai pusat keanekaragaman karang dunia dengan sistem pemungutan biaya konservasi oleh masyarakat adat. Pengelolaan keduanya menuntut kuota, zonasi diving, dan pengendalian kapal agar ekosistem karang tidak rusak. Kasus ini contoh wisata bahari dengan karakter daya dukung yang sangat ketat."
+    },
+    {
+      "title": "Mandalika dan desa wisata Nglanggeran",
+      "location": "Kuta Mandalika, Lombok Tengah, NTB dan Nglanggeran, Gunungkidul, DI Yogyakarta",
+      "detail": "Kawasan Mandalika ditetapkan sebagai kawasan ekonomi khusus pariwisata dengan sirkuit internasional yang menggelar balap MotoGP sejak 2022, contoh pembangunan destinasi terencana berbasis investasi besar. Sebaliknya, desa wisata Nglanggeran mengembangkan wisata alam gunung api purba dan kebun buah dengan pengelolaan kelompok warga, memenangkan pengakuan desa wisata terbaik nasional. Dua model ini memperlihatkan spektrum dari enclave korporat hingga CBT."
+    }
+  ],
+  "internationalExample": "Venice di Italia menjadi kasus overtourism internasional yang paling banyak dikutip: kota historis ini menghadapi banjir wisatawan harian yang menggeser warga keluar dan merusak lingkungan laguna, sehingga kota membatasi kapal pesiar besar dan memperkenalkan biaya masuk bagi wisatawan harian mulai 2024. Respons ini contoh kebijakan pengendalian arus berbasis daya dukung kota bersejarah.",
+  "topics": [
+    {
+      "topic_id": "C15-T1",
+      "titleId": "Pariwisata sebagai Fenomena Geografis",
+      "introId": "Topik pembuka menempatkan pariwisata dalam sistem spasial: permintaan, penawaran, dan destinasi, dibedakan dari rekreasi, dengan tipologi wisatawan dan pola arus serta musiman.",
+      "subtopics": [
+        {
+          "id": "C15-T1-S1",
+          "titleId": "Sistem pariwisata: permintaan, penawaran, destinasi",
+          "explanationId": "Sistem pariwisata menyatukan demand berupa wisatawan dengan motivasi dan daya belinya, supply berupa atraksi, akomodasi, dan transportasi, serta destinasi sebagai wadah spasial yang menyediakan pengalaman. Komponen dihubungkan pemasaran destinasi dan jaringan distribusi. Analisis geografis menilai keseimbangan ketiganya pada ruang nyata.",
+          "misconception": "Menganggap pariwisata hanya persoalan penawaran objek wisata, padahal tanpa permintaan yang sesuai dan aksesibilitas, atraksi terbaik pun tidak berjalan."
+        },
+        {
+          "id": "C15-T1-S2",
+          "titleId": "Perbedaan liburan, rekreasi, dan pariwisata",
+          "explanationId": "Rekreasi adalah aktivitas santai dalam waktu senggang yang bisa terjadi di tempat tinggal, sementara pariwisata menuntut perpindahan keluar lingkungan biasa dan menginap minimal satu malam menurut definisi statistik UNWTO. Batas ini penting untuk data: pendayaguna objek di kota oleh warga lokal bukan turis. Mahasiswa dilatih menata istilah ini dalam instrumen survei.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T1-S3",
+          "titleId": "Tipe dan motivasi wisatawan",
+          "explanationId": "Tipe wisatawan berkisar dari mass tourists terorganisasi hingga drifter mandiri, dengan motivasi dorong seperti pelarian dan tarik seperti daya tarik destinasi. Pemetaan tipe memengaruhi desain produk, misalnya backpacker, keluarga, dan korporat menuntut fasilitas berbeda. Tipe juga menentukan besaran dampak pada masyarakat tuan rumah.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T1-S4",
+          "titleId": "Arus pariwisata dan musiman (seasonality)",
+          "explanationId": "Arus wisata mengikuti geografi pasar asal, aksesibilitas, dan musim cuaca, menghasilkan puncak dan lembah kunjungan yang diukur dengan statistik musiman. Musiman menciptakan masalah pemasokan tenaga kerja dan pendapatan tidak stabil. Strategi menanganinya meliputi diversifikasi produk dan penetapan harga sejak awal.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T1-S5",
+          "titleId": "Statistik pariwisata Indonesia",
+          "explanationId": "Data pariwisata Indonesia tersedia dari Statistik Wisatawan Nusantara dan arsip kunjungan wisatawan mancanegara, dengan varian definisi dan metode yang berubah antarwaktu. Angka kunjungan perlu dibaca hati-hati terutama setelah pandemi yang mengubah basis perjalanan. Keterampilan membandingkan sumber data resmi menjadi dasar semua analisis kuantitatif.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T2",
+      "titleId": "Sumber Daya Pariwisata",
+      "introId": "Topik ini menginventarisasi sumber daya pariwisata: alam bahari, vulkanik, dan hutan; budaya warisan dan living culture; atraksi buatan; metode evaluasi; serta tipologi atraksi.",
+      "subtopics": [
+        {
+          "id": "C15-T2-S1",
+          "titleId": "Sumber daya alam: bahari, vulkanik, hutan",
+          "explanationId": "Indonesia menyimpan daya tarik bahari seperti karang Raja Ampat, vulkanik seperti Bromo dan Ijen, serta hutan hujan dan satwa endemik. Kualitas ekosistem menjadi aset sekaligus kerentanan karena kerusakan langsung mengurangi daya tarik. Inventarisasi sumber daya alam mencatat lokasi, kondisi, aksesibilitas, dan status perlindungan.",
+          "misconception": "Menganggap sumber daya alam tak terbatas dan gratis, padahal ekosistem seperti karang bisa rusak permanen bila kunjungan melewati daya dukungnya."
+        },
+        {
+          "id": "C15-T2-S2",
+          "titleId": "Sumber daya budaya: warisan dan budaya hidup",
+          "explanationId": "Atraksi budaya mencakup warisan benda seperti Borobudur dan kota tua serta budaya hidup seperti ritual, seni pertunjukan, dan kuliner yang tetap dipraktikkan warga. Nilai budaya hidup sangat mudah terkomoditisasi bila panggung dipaksakan untuk turis. Pengelolaan yang baik menempatkan komunitas sebagai pemilik narasi.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T2-S3",
+          "titleId": "Atraksi buatan dan fasilitas",
+          "explanationId": "Atraksi buatan seperti taman tema, museum, dan sirkuit ditambah fasilitas akomodasi serta transportasi menentukan kapasitas dan kualitas kunjungan. Di Indonesia contohnya sirkuit Mandalika dan taman tema di kota besar yang dirancang menarik pasar tertentu. Fasilitas yang lemah membatasi pertumbuhan destinasi meski atraksi alam unggul.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T2-S4",
+          "titleId": "Metode inventarisasi dan evaluasi sumber daya",
+          "explanationId": "Inventarisasi mencatat atraksi pada formulir terstruktur dengan lokasi, aksesibilitas, kondisi, dan kepemilikan, lalu dievaluasi dengan skor nilai pariwisata dan kerentanan. Teknik sering memakai overlay GIS untuk menilai kelayakan pengembangan. Hasilnya menjadi input zonasi dan perencanaan destinasi.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T2-S5",
+          "titleId": "Tipologi atraksi",
+          "explanationId": "Atraksi dikelompokkan menurut sifat alami atau buatan, skala lokasional, dan pasar yang dilayani, dari ikon nasional hingga atraksi komunitas kecil. Tipologi membantu menyusun produk wisata yang koheren, misalnya rute warisan atau jalur vulkanik. Tanpa tipologi yang jelas, pengembangan destinasi cenderung mencampur pasar yang berbeda.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T3",
+      "titleId": "Destinasi dan Resor",
+      "introId": "Topik ini membahas siklus kehidupan destinasi Butler, morfologi resor, citra dan branding, destinasi emerging seperti Labuan Bajo dan Mandalika, serta Bali sebagai destinasi dewasa.",
+      "subtopics": [
+        {
+          "id": "C15-T3-S1",
+          "titleId": "Siklus kehidupan destinasi (Butler)",
+          "explanationId": "Model Butler menggambarkan evolusi destinasi dari eksplorasi, keterlibatan, pengembangan, konsolidasi, stagnasi, hingga rejuvenasi atau decline, dengan pengelolaan yang harus berubah tiap tahap. Pemahaman tahap membantu mengantisipasi persoalan seperti kontrol lahan investor pada fase pengembangan. Penerapan praktikum menilai tahap Bali dengan indikator kunjungan dan struktur pasar.",
+          "misconception": "Menganggap semua destinasi pasti tumbuh terus, padahal tanpa rejuvenasi produk destinasi bisa menurun seperti banyak resor tua di dunia."
+        },
+        {
+          "id": "C15-T3-S2",
+          "titleId": "Perkembangan resor dan morfologinya",
+          "explanationId": "Morfologi resor memetakan pola ruang hotel, pasar, permukiman warga, dan infrastruktur yang berkembang mengikuti fase pertumbuhan. Pola bisa organik seperti Kuta, terencana enclave seperti Nusa Dua, atau campuran. Analisis morfologi menyingkap relasi kuasa lahan antara warga, investor, dan pemerintah.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T3-S3",
+          "titleId": "Citra destinasi dan branding",
+          "explanationId": "Citra destinasi dibentuk promosi resmi, media, film, dan cerita pengunjung, lalu dikelola melalui branding seperti Wonderful Indonesia. Ketimpangan antara citra yang dijanjikan dan kenyataan menghasilkan disonansi yang menurunkan kepuasan. Analisis citra memanfaatkan survei persepsi dan analisis konten media sosial.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T3-S4",
+          "titleId": "Destinasi emerging: Labuan Bajo dan Mandalika",
+          "explanationId": "Labuan Bajo dan Mandalika diangkat sebagai destinasi prioritas dengan investasi pelabuhan, bandara, dan kawasan ekonomi khusus, mempercepat pertumbuhan dalam waktu singkat. Kecepatan ini menimbulkan persoalan tata lahan, harga lahan, dan kesiapan masyarakat lokal. Studi keduanya menuntut pembacaan proyek infrastruktur dan dampak spasialnya.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T3-S5",
+          "titleId": "Bali sebagai destinasi dewasa",
+          "explanationId": "Bali menunjukkan karakter destinasi matang: pasar luas dan beragam, musiman tajam, tekanan lingkungan air dan sampah, serta persoalan daya dukung budaya dan lahan. Respon kebijakan mencakup diversifikasi destinasi di luar selatan, pembatasan perilaku, dan penguatan budaya lokal. Bali menjadi studi kasus wajib untuk menerapkan model Butler dan dampak agregat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T4",
+      "titleId": "Dampak Pariwisata",
+      "introId": "Topik ini menilai dampak pariwisata: ekonomi leakage dan multiplier, dampak sosial budaya, kerusakan lingkungan, persoalan distribusi dan dependensi, serta metode penilaian dampak.",
+      "subtopics": [
+        {
+          "id": "C15-T4-S1",
+          "titleId": "Dampak ekonomi: leakage dan multiplier",
+          "explanationId": "Pariwisata menghasilkan devisa dan tenaga kerja, namun nilai ekonomi riil bergantung pada multiplier lokal dan tingkat leakage: hotel berbintang besar sering mengimpor pangan dan kepemilikan modal dari luar. Kebijakan menurunkan leakage berupa pemasok lokal, bisnis milik warga, dan rantai pasok daerah. Analisisnya memakai input-output atau survei belanja sederhana.",
+          "misconception": "Menilai keberhasilan pariwisata hanya dari jumlah kunjungan, padahal pendapatan yang benar-benar tinggal di daerah lebih menentukan."
+        },
+        {
+          "id": "C15-T4-S2",
+          "titleId": "Dampak sosial budaya dan demonstration effect",
+          "explanationId": "Wisata membawa perubahan gaya hidup, komoditisasi budaya, dan demonstration effect ketika warga meniru konsumsi wisatawan yang tidak sesuai ekonomi lokal. Dampak positifnya berupa kebanggaan identitas dan pembiayaan seni tradisi bila dikelola cerdas. Kuncinya adalah komunitas yang memegang kendali narasi dan manfaat.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T4-S3",
+          "titleId": "Dampak lingkungan dan degradasi",
+          "explanationId": "Kunjungan berlebih menekan ekosistem karang, hutan, dan air tanah, serta menambah sampah dan emisi transportasi. Kerusakan lingkungan menurunkan daya tarik destinasi sehingga menimbulkan lingkar degradasi-kejatuhan pendapatan. Pengelolaan memakai zonasi, kuota, dan standar operasi ramah lingkungan.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T4-S4",
+          "titleId": "Distribusi dan dependensi",
+          "explanationId": "Manfaat pariwisata sering terkonsentrasi pada pemilik lahan dan modal kota sementara pekerja lokal berada di lapisan upah rendah, dan destinasi tunggal bisa menjadi tergantung pada satu pasar wisata. Dependensi membuat ekonomi lokal rentan terhadap krisis seperti pandemi yang melumpuhkan Bali pada 2020. Diversifikasi ekonomi dan penguatan usaha lokal adalah jawabannya.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T4-S5",
+          "titleId": "Metode penilaian dampak",
+          "explanationId": "Penilaian dampak memakai survei wisatawan dan rumah tangga, metode input-output, indicator monitoring lingkungan, serta analisis citra media. Triangulasi data kuantitatif dan kualitatif mencegah bias satu sumber. Praktikum melatih menyusun instrumen survei sederhana pada destinasi nyata.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T5",
+      "titleId": "Daya Dukung dan Keberlanjutan",
+      "introId": "Topik ini menelaah daya dukung fisik, ekologis, dan sosial; limit of acceptable change; prinsip pariwisata berkelanjutan; ekowisata dan sertifikasi; serta overtourism dan responsnya.",
+      "subtopics": [
+        {
+          "id": "C15-T5-S1",
+          "titleId": "Daya dukung fisik, ekologis, dan sosial",
+          "explanationId": "Daya dukung fisik menghitung kapasitas ruang dan fasilitas, ekologis menetapkan batas tekanan pada ekosistem, dan sosial menilai ambang kesediaan komunitas tuan rumah. Ketiganya dihitung berbeda dan yang terendah menentukan batas operasional destinasi. Penerapan nyata terlihat pada kuota pendakian gunung dan pembatasan kunjungan candi Borobudur.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T5-S2",
+          "titleId": "Limits of acceptable change",
+          "explanationId": "Pendekatan LAC menetapkan kondisi indikator yang masih dapat diterima, seperti kualitas air, kepadatan pengunjung, dan keberadaan spesies, lalu mengelola tindakan bila indikator mendekati batas. Pendekatan ini lebih operasional daripada mengejar angka pengunjung tunggal. LAC dipakai luas pada taman nasional dan destinasi alam.",
+          "misconception": "Menyamakan daya dukung dengan satu angka pengunjung maksimum, padahal ia dinamis dan dikelola lewat indikator kondisi."
+        },
+        {
+          "id": "C15-T5-S3",
+          "titleId": "Prinsip pariwisata berkelanjutan",
+          "explanationId": "Pariwisata berkelanjutan menuntut keseimbangan manfaat ekonomi, kelestarian ekologi, dan keadilan sosial lintas generasi, dengan indikator seperti emisi, sampah, dan distribusi manfaat. Implementasi di daerah menuntut integrasi ke RTRW dan regulasi kelembagaan. Prinsip ini menjadi tolok ukur menilai semua rencana destinasi.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T5-S4",
+          "titleId": "Ekowisata dan sertifikasi",
+          "explanationId": "Ekowisata menuntut konservasi nyata, interpretasi lingkungan, dan manfaat komunitas, bukan sekadar label hijau pada produk wisata massal. Sertifikasi dan akreditasi membantu membedakan kinerja nyata dari greenwashing. Contoh Indonesia banyak dijalankan taman nasional dan desa wisata dengan pendampingan konservasi.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T5-S5",
+          "titleId": "Overtourism dan responsnya",
+          "explanationId": "Overtourism memuncak pada destinasi populer ketika kunjungan melampaui daya dukung, memicu protes warga dan degradasi, seperti fenomena kota bersejarah Eropa dan titik-titik ikon di Indonesia. Responsnya berupa kuota, tiket dinamis, dekonsentrasi ke destinasi alternatif, dan pengembangan wisatawan baru. Kebijakan yang efektif memadukan pengendalian arus dengan penguatan destinasi sekunder.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T6",
+      "titleId": "Geografi Pariwisata Indonesia",
+      "introId": "Topik ini memetakan geografi pariwisata Indonesia: Bali dan Borobudur sebagai unggulan, wisata bahari Komodo, Labuan Bajo, dan Raja Ampat, kebijakan destinasi prioritas, diving, serta pasar domestik.",
+      "subtopics": [
+        {
+          "id": "C15-T6-S1",
+          "titleId": "Bali dan Borobudur sebagai unggulan",
+          "explanationId": "Bali dan Borobudur lama menjadi dua ikon pariwisata nasional dengan karakter berbeda: Bali wisata resor dan budaya hidup, Borobudur wisata warisan arkeologi yang ketat daya dukungnya. Keduanya menjadi mesin citra Indonesia di pasar internasional namun juga laboratorium masalah dewasa seperti kemacetan dan kuota. Perbandingan keduanya memperlihatkan dua jalur pengelolaan destinasi utama.",
+          "misconception": "Mengira Bali mewakili seluruh pariwisata Indonesia, padahal potensi bahari dan komunitas di kawasan lain sangat besar dan tumbuh cepat."
+        },
+        {
+          "id": "C15-T6-S2",
+          "titleId": "Wisata bahari Komodo, Labuan Bajo, Raja Ampat",
+          "explanationId": "Kawasan Komodo dan Raja Ampat menawarkan karang, satwa endemik, dan pengalaman cruise kecil yang sangat sensitif terhadap tekanan kunjungan. Pengelolaan memakai biaya konservasi, kuota kapal, dan zonasi aktivitas diving dengan keterlibatan masyarakat adat. Keberhasilannya bergantung pada tata kelola lintas provinsi dan pengawasan ekosistem.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T6-S3",
+          "titleId": "Kebijakan destinasi prioritas nasional",
+          "explanationId": "Pemerintah menetapkan sejumlah destinasi prioritas seperti Danau Toba, Mandalika, Labuan Bajo, Borobudur, dan Likupang dengan kebijakan kawasan ekonomi khusus dan percepatan infrastruktur. Pendekatan ini menerapkan logika growth pole pada sektor pariwisata. Evaluasinya menilai keseimbangan investasi besar dengan pemberdayaan ekonomi lokal sekitar.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T6-S4",
+          "titleId": "Wisata bahari dan diving",
+          "explanationId": "Wisata bahari mencakup diving, snorkeling, sailing, dan surfing yang tersebar dari Aceh hingga Papua dengan standar keselamatan dan keramahan lingkungan. Aktivitas ini menuntut pelatihan penyelam lokal serta praktik menyelam yang tidak merusak karang. Nilai ekonominya tinggi per pengunjung sehingga cocok untuk strategi nilai alih-alih volume.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T6-S5",
+          "titleId": "Pasar wisata domestik",
+          "explanationId": "Wisatawan nusantara menjadi tulang punggung permintaan Indonesia dengan volume jauh lebih besar dari wisatawan asing dan pola musim liburan sekolah yang tegas. Pasar domestik lebih toleran harga dan mendorong objek wisata kota serta desa wisata. Strategi pengelolaan destinasi harus merencanakan dua pasar ini bersamaan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T7",
+      "titleId": "Pariwisata Berbasis Komunitas dan Special Interest",
+      "introId": "Topik ini mengkaji model CBT, pengembangan desa wisata, special interest kuliner-wellness-adventure, homestay dan usaha lokal, serta debat pro-poor tourism.",
+      "subtopics": [
+        {
+          "id": "C15-T7-S1",
+          "titleId": "Model pariwisata berbasis komunitas (CBT)",
+          "explanationId": "CBT menempatkan komunitas sebagai pengelola utama dengan lembaga, pemasukan bersama, dan pembagian tugas jelas, dari homestay, pemandu, hingga kuliner. Kegagalan umumnya muncul dari lembaga yang tidak jelas dan penguasaan kelompok kecil. Prasyaratnya adalah kapasitas manajemen dan dukungan pendampingan awal.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T7-S2",
+          "titleId": "Pengembangan desa wisata",
+          "explanationId": "Desa wisata mengemas kehidupan desa seperti kebun, kerajinan, dan budaya menjadi paket wisata dengan pengelolaan lembaga desa, contoh nyata seperti Nglanggeran di Gunungkidul yang mendapat pengakuan nasional. Tahapan pengembangannya menelusuri potensi, lembaga, produk, dan pemasaran. Evaluasi desa wisata menilai distribusi manfaat antarwarga, bukan hanya jumlah pengunjung.",
+          "misconception": "Mengira desa wisata otomatis mengangkat semua warga, padahal tanpa tata kelola yang adil manfaat bisa terkonsentrasi pada sedikit orang."
+        },
+        {
+          "id": "C15-T7-S3",
+          "titleId": "Special interest: kuliner, wellness, adventure",
+          "explanationId": "Pasar special interest mencari pengalaman spesifik seperti wisata kuliner, yoga dan wellness, serta adventure hiking dan diving, dengan daya beli per pengunjung tinggi. Produk spesial menuntut kualitas penyelenggaraan dan narasi otentik. Pengembangannya cocok untuk destinasi yang tidak mampu bersaing pada volume massal.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T7-S4",
+          "titleId": "Homestay dan usaha lokal",
+          "explanationId": "Homestay menahan pendapatan penginapan di rumah warga sementara usaha lokal seperti pemandu, kuliner, dan kerajinan memperluas rantai manfaat. Kualitas homestay menentukan kepuasan pengunjung sehingga standar dan pelatihan perlu dijaga. Praktik baik menghubungkan homestay dengan platform reservasi tanpa menyerahkan kontrol harga sepenuhnya.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T7-S5",
+          "titleId": "Debat pro-poor tourism",
+          "explanationId": "Pro-poor tourism berupaya mengarahkan manfaat pariwisata pada penduduk miskin melalui pemasukan langsung, lapangan kerja, dan partisipasi rantai nilai. Kritiknya menyatakan pariwisata kerap memperburuk ketimpangan bila struktur kepemilikan tidak berubah. Debat ini melatih mahasiswa menilai klaim pemberdayaan dengan bukti distribusi nyata.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C15-T8",
+      "titleId": "Perencanaan dan Kebijakan",
+      "introId": "Topik penutup membahas proses perencanaan pariwisata dan zonasi, RTRW dan masterplan destinasi, destination management organization, analisis spasial pariwisata, serta pariwisata dan pembangunan regional.",
+      "subtopics": [
+        {
+          "id": "C15-T8-S1",
+          "titleId": "Proses perencanaan pariwisata dan zonasi",
+          "explanationId": "Perencanaan destinasi berjalan dari analisis sumber daya dan pasar, penetapan zonasi zona inti, penyangga, dan pemanfaatan, hingga desain produk dan kelembagaan. Zonasi menjaga kelestarian zona sensitif sekaligus mengalokasikan ruang pengembangan komersial. Dokumen perencanaan harus diselaraskan dengan RTRW agar berlaku kelembagaan.",
+          "misconception": "Menganggap perencanaan pariwisata hanya menyusun daftar atraksi, padahal intinya adalah alokasi ruang, kelembagaan, dan pengendalian dampak."
+        },
+        {
+          "id": "C15-T8-S2",
+          "titleId": "RTRW dan masterplan destinasi",
+          "explanationId": "RTRW kabupaten dan kota menetapkan fungsi ruang wisata, sementara masterplan destinasi merinci pola ruang, infrastruktur, dan tahapan investasi, contohnya masterplan kawasan prioritas nasional. Sinkronisasi keduanya mencegah konversi lahan liar dan konflik penggunaan ruang. Analis pariwisata berkontribusi menyusun peta zonasi untuk dokumen ini.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T8-S3",
+          "titleId": "Destination management organizations",
+          "explanationId": "DMO adalah lembaga pengelola destinasi yang menyatukan pemerintah, pelaku usaha, dan komunitas dalam strategi pemasaran, pemantauan kualitas, dan data kunjungan. Keberadaan DMO membantu destinasi bergerak satu arah dibanding promosi serampangan tiap pelaku. Modelnya diadaptasi Indonesia dalam bentuk pengelolaan destinasi wisata dan lembaga destinasi daerah.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T8-S4",
+          "titleId": "Analisis spasial pariwisata",
+          "explanationId": "Analisis spasial pariwisata memakai GIS untuk peta atraksi, overlay kesesuaian ekowisata, analisis aksesibilitas, dan pemodelan distribusi kunjungan. Hasilnya menginformasikan penempatan fasilitas, jalur wisata, dan prioritas konservasi. Praktikum menerapkan overlay kesesuaian pada kawasan wisata nyata.",
+          "misconception": null
+        },
+        {
+          "id": "C15-T8-S5",
+          "titleId": "Pariwisata dan pembangunan regional",
+          "explanationId": "Pariwisata dapat menjadi penggerak pembangunan regional melalui infrastruktur, lapangan kerja, dan pendapatan asli daerah, namun juga bisa memperdalam ketimpangan bila manfaat bocor keluar. Kebijakan ideal mengaitkan rencana pariwisata dengan penguatan usaha lokal dan jaringan wilayah. Kasus Indonesia memperlihatkan perbedaan hasil antara enclave investasi besar dan CBT desa.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pemetaan sumber daya dan atraksi wisata",
+      "task": "Pilih satu kecamatan, inventarisasikan minimal 15 atraksi wisata dengan formulir lokasi, kondisi, aksesibilitas, dan kepemilikan, digitalkan di QGIS, lalu susun peta atraksi beserta klasifikasi tipologinya."
+    },
+    {
+      "title": "Menghitung statistik musiman pariwisata",
+      "task": "Ambil data kunjungan bulanan satu destinasi selama satu tahun penuh, hitung indeks musiman dan rasio puncak terhadap lembah, gambar grafiknya, dan usulkan dua strategi mengurangi efek musiman."
+    },
+    {
+      "title": "Penilaian tahap TALC Bali",
+      "task": "Kumpulkan data kunjungan, jumlah akomodasi, dan struktur pasar Bali selama beberapa dekade yang tersedia publik, tetapkan tahap TALC saat ini dengan argumen indikator, dan tuliskan implikasi kebijakan dari tahapan tersebut."
+    },
+    {
+      "title": "Overlay kesesuaian ekowisata",
+      "task": "Pilih satu kawasan alam, tetapkan kriteria kesesuaian ekowisata seperti kemiringan, penutupan lahan, dan jarak ke jalan, lakukan analisis overlay berbobot di QGIS, dan sajikan peta zona layak pengembangan dengan argumen kriteria."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan tiga komponen sistem pariwisata (demand, supply, destination) dan bagaimana geografi menganalisis interaksinya dalam ruang.",
+      "type": "konsep"
+    },
+    {
+      "q": "Terapkan model Tourism Area Life Cycle Butler pada satu destinasi Indonesia pilihan, tunjukkan bukti indikator tahapannya, dan usulkan strategi sesuai tahap itu.",
+      "type": "esai"
+    },
+    {
+      "q": "Suatu destinasi mencatat kunjungan puncak 12.000 orang pada bulan ramai dan 3.000 orang pada bulan sepi. Hitunglah rasio puncak terhadap lembah kunjungannya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Analisis konsep leakage dan multiplier dalam ekonomi pariwisata Bali, serta usulkan dua kebijakan menurunkan leakage yang realistis.",
+      "type": "esai"
+    },
+    {
+      "q": "Apakah yang dimaksud daya dukung sosial dalam pariwisata, dan mengapa angka kunjungan maksimum saja tidak cukup sebagai batas pengelolaan destinasi?",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Menilai keberhasilan destinasi hanya dari jumlah kunjungan tanpa menghitung distribusi manfaat, leakage, dan dampak lingkungan.",
+    "Menganggap daya dukung sebagai satu angka pengunjung tetap, padahal ia dinamis dan harus dikelola lewat indikator kondisi.",
+    "Membuat peta atraksi tanpa standar inventarisasi sehingga data tidak dapat dibandingkan atau dipakai untuk zonasi.",
+    "Mencampur definisi wisatawan dengan pengunjung harian dan warga lokal ketika menghitung statistik kunjungan.",
+    "Menganggap desa wisata otomatis adil dan memberdayakan, padahal tata kelola lembaga dan distribusi manfaat harus dievaluasi secara nyata."
+  ],
+  "conceptualSummary": "Geografi pariwisata membaca pariwisata sebagai sistem spasial yang menghubungkan permintaan wisatawan, penawaran sumber daya, dan destinasi yang terkelola, dengan alat analisis dari siklus kehidupan destinasi Butler hingga model Irridex dan daya dukung. Dampaknya harus dinilai tiga lapis pada ekonomi (multiplier versus leakage), sosial budaya (komoditisasi dan demonstration effect), dan lingkungan (tekanan pada karang, hutan, dan air). Konteks Indonesia menonjolkan kontras antara destinasi dewasa seperti Bali, warisan seperti Borobudur, wisata bahari Komodo dan Raja Ampat, destinasi emerging seperti Mandalika dan Labuan Bajo, serta jalur komunitas lewat desa wisata. Kebijakan destinasi prioritas menerapkan logika growth pole sementara CBT menawarkan jalur distribusi manfaat yang lebih langsung. Keterampilan inti lulusannya adalah inventarisasi sumber daya, penilaian daya dukung, dan perencanaan destinasi yang terhubung ke RTRW dan pembangunan regional.",
+  "textbooks": [
+    "Cooper, C., Fletcher, J., Fyall, A., Gilbert, D. and Wanhill, S. (2013). Tourism: Principles and Practice. Pearson.",
+    "Williams, S. (2009). Tourism Geography: A New Synthesis. Routledge.",
+    "Hall, C. M. and Page, S. (2014). The Geography of Tourism and Recreation. Routledge.",
+    "Fennell, D. (2014). Ecotourism. Routledge."
+  ],
+  "software": [
+    "QGIS",
+    "Google Earth",
+    "Excel",
+    "SPSS"
+  ],
+  "competenciesId": [
+    "Menganalisis sistem dan arus pariwisata secara spasial",
+    "Memetakan dan mengevaluasi sumber daya pariwisata",
+    "Menilai dampak pariwisata secara kuantitatif",
+    "Menerapkan konsep keberlanjutan dan daya dukung",
+    "Merancang rencana CBT dan destinasi berbasis ruang"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis sistem pariwisata Indonesia secara spasial, menilai dampak dan daya dukung destinasi, serta merancang rencana pariwisata berkelanjutan dan berbasis komunitas."
+}

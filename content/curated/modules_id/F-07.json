@@ -1,0 +1,349 @@
+{
+  "code": "F-07",
+  "title": "Terrain Analysis (Analisis Terrain)",
+  "nameId": "Analisis Terrain",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Terrain mengendalikan air, bahaya, penggunaan lahan, dan infrastruktur di seluruh kepulauan Indonesia. Mata kuliah ini dibuka dengan sumber model elevasi digital (SRTM, ASTER GDEM, TanDEM-X, dan DEM Nasional DEMNAS dari BIG), resolusi, akurasi, dan artefak khasnya, dilanjutkan dengan conditioning hidrologis dan penanganan sink. Mahasiswa menghitung dan menafsirkan permukaan turunan berupa kemiringan, aspek, dan kelengkungan, kemudian menerapkan hillshade dan analisis viewshed untuk penerangan serta visibilitas. Analisis DAS dibangun secara ketat: arah aliran (D8 dan D-infinity), akumulasi aliran, penomoran aliran Strahler, dan penentuan batas DAS. Klasifikasi bentuk lahan memperkenalkan TPI dan geomorphons. Aplikasi diambil dari praktik Indonesia: masukan kerentanan longsor, masukan pemodelan banjir, garis pandang untuk penempatan menara, dan visualisasi terrain 3D.",
+  "deepIntroduction": "Permukaan bumi bukan latar belakang peta, melainkan aktor utama: arah aliran air, kestabilan lereng, letak permukiman, dan jalur infrastruktur semuanya ditentukan bentuk terrain. Di Indonesia yang bertopografi vulkanik dan tropis, keterampilan membaca permukaan secara numerik menjadi kebutuhan nyata untuk mitigasi longsor, pemodelan banjir, perencanaan mikrohidro, dan penempatan menara telekomunikasi. Mata kuliah ini menempuh jalur disiplin geomorphometry: mulai dari menilai sumber model elevasi digital, termasuk produk nasional DEMNAS dari BIG dengan resolusi sekitar 8 meter, memahami artefak seperti garis, lubang, dan celah, hingga melaksanakan conditioning hidrologis agar aliran air dapat dimodelkan dengan benar.\n\nBagian inti melatih perhitungan permukaan turunan: kemiringan, aspek, kelengkungan planar dan profil, beserta interpretasi praktisnya dalam konteks bahaya dan penggunaan lahan. Penerangan dan visibilitas diwujudkan melalui hillshade multidireksi, viewshed, dan garis pandang dengan parameter pengamat yang benar. Analisis DAS dibangun dari akar: arah aliran D8 dan D-infinity, akumulasi aliran, penomoran Strahler, dan penentuan batas DAS yang dapat direproduksi. Klasifikasi bentuk lahan dengan TPI dan geomorphons membuka cara melihat lanskap secara terstruktur. Seluruh praktik memakai perangkat SAGA GIS, GRASS GIS, QGIS, dan WhiteboxTools pada data Indonesia nyata, dan setiap hasil divalidasi lapangan dengan titik kendala GPS serta pengukuran klinometer agar mahasiswa memahami hubungan antara model permukaan dan realitas tanah yang diinjak.",
+  "objectivesId": [
+    "Menilai sumber DEM termasuk DEMNAS dan mutu datanya",
+    "Melakukan conditioning DEM untuk analisis hidrologis",
+    "Menghitung dan menafsirkan kemiringan, aspek, serta kelengkungan",
+    "Menentukan batas DAS dengan model aliran D8/D-infinity",
+    "Menerapkan analisis terrain untuk persoalan bahaya dan penempatan fasilitas"
+  ],
+  "prerequisitesId": [
+    "Analisis Spasial (Spatial Analysis)",
+    "Pengantar Penginderaan Jauh (Introduction to Remote Sensing)"
+  ],
+  "conceptsId": [
+    {"term": "DEM, DTM, DSM", "en": "DEM, DTM, DSM", "def": "Model elevasi digital menyatakan permukaan; DTM menekankan permukaan tanah tanpa vegetasi dan bangunan, sedangkan DSM menyertakan permukaan atas objek di atasnya."},
+    {"term": "DEMNAS", "en": "DEMNAS (Indonesian National DEM)", "def": "Model elevasi digital nasional produksi BIG dengan resolusi sekitar 8 meter yang menjadi rujukan elevasi Indonesia dan data geospasial dasar."},
+    {"term": "Penyisian sink", "en": "sink filling", "def": "Pengisian cekungan tanpa aliran keluar pada DEM agar model arah aliran hidrologis dapat dibangun tanpa terjebak di cekungan artifisial."},
+    {"term": "D8 dan D-infinity", "en": "D8 and D-infinity", "def": "Dua pendekatan arah aliran: D8 mengalirkan ke satu dari delapan tetangga, sedangkan D-infinity mengalirkan terproporti ke dua tetangga sesuai gradien."},
+    {"term": "Urutan Strahler", "en": "Strahler order", "def": "Sistem penomoran aliran hierarkis: aliran paling hulu bernomor 1 dan nomor naik setiap kali dua aliran bernomor sama bergabung."},
+    {"term": "Viewshed", "en": "viewshed", "def": "Wilayah yang terlihat dari posisi pengamat tertentu dengan memperhitungkan halangan terrain, dipakai untuk analisis visibilitas dan penempatan menara."},
+    {"term": "Indeks posisi topografi", "en": "topographic position index (TPI)", "def": "Ukuran perbedaan elevasi suatu sel terhadap lingkungan tetangganya yang menjadi dasar klasifikasi bentuk lahan seperti puncak, lereng, dan lembah."},
+    {"term": "Geomorphon", "en": "geomorphon", "def": "Unit bentuk lahan yang diidentifikasi dari pola elevasi delapan arah tetangga, memberi klasifikasi bentuk lahan yang adaptif terhadap skala lokal."},
+    {"term": "Kelengkungan", "en": "curvature", "def": "Ukuran perubahan kemiringan permukaan: kelengkungan profil mempengaruhi percepatan aliran, sedangkan kelengkungan planar mempengaruhi fokus dan penyebaran arus."},
+    {"term": "Hillshade", "en": "hillshade", "def": "Sajian gelap-terang terrain dari arah matahari semu tertentu yang membuat bentuk permukaan mudah terbaca pada peta."}
+  ],
+  "theoriesId": [
+    "Geometri diferensial permukaan terrain: kemiringan, aspek, dan kelengkungan dinyatakan sebagai turunan pertama dan kedua permukaan elevasi.",
+    "Teori perutean aliran D8 versus D-infinity: pembagian aliran satu arah atau terproporti dua arah mempengaruhi jaringan aliran dan batas DAS yang dihasilkan.",
+    "Klasifikasi bentuk lahan morfometrik: bentuk lanskap dapat diklasifikasikan dari ukuran numerik seperti TPI dan pola geomorphon secara objektif dan terulang.",
+    "Konsep konektivitas hidrologis: aliran air menyusun jaringan yang terhubung, dan mutu konektivitas DEM menentukan sahnya analisis DAS."
+  ],
+  "applicationsId": [
+    "Pemetaan lereng rawan longsor di dataran tinggi vulkanik",
+    "Permukaan masukan untuk pemodelan banjir",
+    "Penyaringan lokasi mikrohidro di daerah pedalaman",
+    "Analisis garis pandang untuk penempatan menara telekomunikasi",
+    "Perencanaan blok kebun pada perkebunan lereng"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "DEM Nasional (DEMNAS) produksi BIG",
+      "location": "Nasional, terbitan BIG",
+      "detail": "DEMNAS menyediakan elevasi nasional resolusi sekitar 8 meter yang menjadi rujukan elevasi Indonesia dan masukan utama analisis terrain di banyak lembaga. Mahasiswa berlatih mengunduh subset, memeriksa referensi tinggi, dan menilai artefaknya sebelum dipakai. Produk ini memperlihatkan pentingnya menilai mutu sumber DEM sebelum analisis."
+    },
+    {
+      "title": "Masukan kerentanan gerakan tanah di dataran tinggi vulkanik",
+      "location": "Lereng gunung api di Jawa dan sekitarnya",
+      "detail": "Peta kerentanan gerakan tanah yang disusun lembaga kebencanaan memanfaatkan turunan terrain seperti kemiringan, kelengkungan, dan indeks kejenuhan sebagai masukan. Lereng vulkanik dengan curah hujan tinggi di Indonesia menjadi kasus klasik aplikasi analisis terrain untuk mitigasi. Mahasiswa meniru penyusunan lapisan masukan pada wilayah uji."
+    },
+    {
+      "title": "Permukaan masukan pemodelan banjir DAS besar",
+      "location": "DAS besar seperti DAS Ciliwung",
+      "detail": "Model hidrologi dan hidraulik banjir memerlukan permukaan elevasi yang di-conditioning hidrologis agar arah dan pengumpulan air benar. Pada DAS padat penduduk seperti Ciliwung, mutu DEM dan penanganan sink mempengaruhi peta genangan yang dihasilkan. Kasus ini menghubungkan lab penentuan DAS dengan praktik penanggulangan bencana."
+    },
+    {
+      "title": "Garis pandang untuk penempatan menara telekomunikasi",
+      "location": "Wilayah perbukitan dan pegunungan di berbagai daerah",
+      "detail": "Operator telekomunikasi memakai analisis viewshed dan garis pandang untuk memilih lokasi menara yang menjangkau wilayah layanan tanpa halangan terrain. Analisis yang sama dipakai untuk menara pengamat kebakaran di kawasan hutan. Latihan lab meniru penilaian lokasi menara pada satu wilayah perbukitan uji."
+    }
+  ],
+  "internationalExample": "Misi Space Shuttle Endeavour tahun 2000 yang membawa instrumen SRTM menghasilkan model elevasi global pertama dengan cakupan hampir seluruh daratan bumi pada resolusi sekitar 30 meter yang terbuka untuk publik. SRTM memicu ledakan analisis terrain dunia, termasuk banyak penelitian awal di Indonesia, sebelum digantikan generasi seperti TanDEM-X dan DEM nasional resolusi tinggi.",
+  "topics": [
+    {
+      "topic_id": "dem-sources-and-quality",
+      "titleId": "Sumber DEM dan Mutu",
+      "introId": "Analisis terrain yang sah dimulai dari penilaian kritis atas sumber elevasi yang dipakai.",
+      "subtopics": [
+        {
+          "id": "srtm-and-aster-gdem",
+          "titleId": "SRTM dan ASTER GDEM",
+          "explanationId": "SRTM berasal dari radar antarmuka Shuttle pada 2000 dengan resolusi sekitar 30 meter, sedangkan ASTER GDEM dibangun dari stereopair citra optik. Keduanya terbuka dan historis menjadi rujukan global, dengan kelemahan pada tutupan awan dan area curam. Mahasiswa membandingkan keduanya pada wilayah yang sama untuk merasakan perbedaannya.",
+          "misconception": "Umum memakai DEM global tanpa memeriksa asal dan akurasinya padahal tiap sumber memiliki artefak khas yang mempengaruhi hasil."
+        },
+        {
+          "id": "tandem-x-and-lidar-sources",
+          "titleId": "Sumber TanDEM-X dan LiDAR",
+          "explanationId": "TanDEM-X menghasilkan DEM global radar dari dua satelit radar yang terbang berpasangan, sedangkan LiDAR udara menghasilkan titik presisi tinggi yang dapat memisahkan permukaan tanah dari vegetasi. Mutu dan biaya keduanya berbeda besar, dan pemilihan mengikuti kebutuhan analisis. Pemahaman sumber menjadi dasar menafsirkan elevasi yang dipakai.",
+          "misconception": null
+        },
+        {
+          "id": "demnas-from-big",
+          "titleId": "DEMNAS dari BIG",
+          "explanationId": "DEMNAS adalah model elevasi nasional Indonesia produksi BIG dengan resolusi sekitar 8 meter yang diturunkan dari data radar antariksa dan diterbitkan sebagai data geospasial dasar. Ketersediaan nasional ini mengubah praktik analisis terrain di lembaga daerah karena menjadi acuan bersama. Mahasiswa memakai subset DEMNAS pada sebagian besar lab.",
+          "misconception": null
+        },
+        {
+          "id": "resolution-and-accuracy-assessment",
+          "titleId": "Penilaian resolusi dan akurasi",
+          "explanationId": "Resolusi menentukan detail bentuk yang dapat ditangkap, sedangkan akurasi vertikal menentukan kepercayaan nilai elevasi. Penilaian dilakukan dengan membandingkan DEM terhadap titik kendala lapangan seperti pengukuran GPS geodetik. Mahasiswa menghitung galat rerata dan simpangan pada wilayah uji.",
+          "misconception": "Umum menganggap nilai DEM benar apa adanya padahal galat vertikal bisa lebih besar dari perbedaan yang hendak dianalisis."
+        },
+        {
+          "id": "artifacts-stripes-pits-and-voids",
+          "titleId": "Artefak: garis, lubang, dan celah",
+          "explanationId": "Sumber DEM membawa artefak khas seperti garis jejak pemrosesan, pit artifisial, dan void di area lembap atau curam. Artefak diidentifikasi melalui visualisasi shading dan statistik sebelum dipakai, lalu diberlakukan secara terdokumentasi. Mengabaikan artefak menghasilkan analisis yang tampak rapi namun menipu.",
+          "misconception": "Kesalahan umum menyembunyikan artefak dengan pemulusan besar sehingga bentuk terrain asli ikut terhapus."
+        }
+      ]
+    },
+    {
+      "topic_id": "dem-conditioning",
+      "titleId": "Conditioning DEM",
+      "introId": "Sebelum dipakai hidrologis, DEM harus disiapkan agar aliran air dapat dimodelkan dengan benar.",
+      "subtopics": [
+        {
+          "id": "hydrological-conditioning-rationale",
+          "titleId": "Rasional conditioning hidrologis",
+          "explanationId": "DEM mentah memuat cekungan dan jembatan artifisial yang menghentikan aliran di tempat yang nyatanya mengalir. Conditioning menata permukaan agar jaringan aliran mengikuti realitas hidrologis. Langkah ini wajib sebelum akumulasi aliran dan penentuan DAS.",
+          "misconception": "Umum langsung menghitung arah aliran dari DEM mentah padahal hasilnya penuh jaringan putus akibat pit artifisial."
+        },
+        {
+          "id": "sink-and-depression-filling",
+          "titleId": "Penyisian sink dan cekungan",
+          "explanationId": "Sink diidentifikasi sebagai sel yang seluruh tetangganya lebih tinggi, lalu diisi hingga titik aliran keluar terbentuk. Parameter toleransi ditetapkan agar sink alami seperti kawah dan rawa tidak dihapus salah. Praktik dilakukan dengan perbandingan peta sink sebelum dan sesudah.",
+          "misconception": null
+        },
+        {
+          "id": "breaching-versus-filling-methods",
+          "titleId": "Metode breaching versus filling",
+          "explanationId": "Filling mengisi cekungan hingga tercapai ambang keluar, sedangkan breaching memotong gerbang minimum pada penghalang rendah. Breaching menghasilkan perubahan elevasi yang lebih kecil namun butuh parameter yang hati-hati. Mahasiswa membandingkan hasil kedua metode pada wilayah yang sama.",
+          "misconception": null
+        },
+        {
+          "id": "resampling-effects",
+          "titleId": "Efek resampling",
+          "explanationId": "Menurunkan resolusi DEM menghaluskan lereng dan mengubah posisi batas DAS, sedangkan menaikkan resolusi tanpa informasi baru hanya menambah ilusi presisi. Keputusan resolusi harus terekam dalam dokumentasi analisis. Praktik menghitung kemiringan pada tiga resolusi untuk melihat pergeserannya.",
+          "misconception": "Umum menganggap resampling ke resolusi lebih halus menaikkan mutu padahal yang bertambah hanya ukuran berkas."
+        },
+        {
+          "id": "height-reference-checks",
+          "titleId": "Pemeriksaan referensi tinggi",
+          "explanationId": "Elevasi DEM global merujuk datum geodetik tertentu dan dapat berbeda beberapa meter terhadap referensi nasional. Pemeriksaan referensi tinggi mencakup pembandingan dengan titik geodetik dan catatan datum pada metadata. Langkah kecil ini mencegah galat sistematik pada seluruh analisis.",
+          "misconception": "Kesalahan umum mencampur DEM dengan data tinggi nasional tanpa cek datum sehingga beda elevasi muncul sebagai artefak analisis."
+        }
+      ]
+    },
+    {
+      "topic_id": "derivative-surfaces",
+      "titleId": "Permukaan Turunan",
+      "introId": "Kemiringan, aspek, dan kelengkungan adalah bahasa kerja analisis terrain.",
+      "subtopics": [
+        {
+          "id": "slope-computation",
+          "titleId": "Perhitungan kemiringan",
+          "explanationId": "Kemiringan dihitung dari gradien maksimum permukaan dan dinyatakan dalam derajat atau persen, dengan hasil yang sensitif terhadap resolusi dan unit elevasi. Kesalahan klasik adalah elevasi dalam meter pada grid dalam derajat lintang. Lab menghitung kemiringan DEMNAS pada wilayah lereng vulkanik uji.",
+          "misconception": "Umum menghitung kemiringan pada proyeksi geografis sehingga hasil tidak bermakna; seharusnya pakai proyeksi dengan unit meter konsisten."
+        },
+        {
+          "id": "aspect-and-directional-measures",
+          "titleId": "Aspek dan ukuran arah",
+          "explanationId": "Aspek menyatakan arah hadap lereng dalam derajat azimut dan menentukan penerimaan sinar serta kelembapan. Nilai aspek bersifat sirkular sehingga perhitungan rerata harus memakai trigonometri arah. Aspek dipakai pada analisis tutupan vegetasi dan sisi terkena angin badai.",
+          "misconception": "Umum merata-ratakan nilai aspek secara aritmetika sehingga lereng utara dan selatan tercampur menjadi arah timur yang keliru."
+        },
+        {
+          "id": "plan-and-profile-curvature",
+          "titleId": "Kelengkungan planar dan profil",
+          "explanationId": "Kelengkungan profil menggambarkan perubahan kemiringan sepanjang arah turun yang mempengaruhi percepatan aliran, sedangkan kelengkungan planar menggambarkan lengkung melintang arah yang mempengaruhi fokus arus. Keduanya penting pada analisis bahaya longsor dan aliran. Praktik menafsirkan nilai positif dan negatifnya pada wilayah uji.",
+          "misconception": null
+        },
+        {
+          "id": "interpreting-derivative-surfaces",
+          "titleId": "Menafsirkan permukaan turunan",
+          "explanationId": "Permukaan turunan hanya bermakna bila dikaitkan dengan konteks: kemiringan curam penting bagi longsor, aspek bagi vegetasi, kelengkungan bagi konsentrasi arus. Mahasiswa menulis narasi tafsir yang menghubungkan pola numerik dengan proses lapangan. Keterampilan ini membedakan analisis dari sekadar menghasilkan peta warna.",
+          "misconception": null
+        },
+        {
+          "id": "resolution-sensitivity",
+          "titleId": "Sensitivitas resolusi",
+          "explanationId": "Kemiringan dan kelengkungan berubah besar mengikuti resolusi karena jendela perhitungan menangkap bentuk berbeda. Analisis antar resolusi dilaporkan dengan kehati-hatian, dan klasifikasi ambang harus disesuaikan resolusi. Praktik membandingkan kemiringan 8 m versus 30 m pada wilayah sama.",
+          "misconception": "Umum memindahkan ambang klasifikasi kemiringan antar resolusi tanpa penyesuaian sehingga hasil klasifikasi tidak setara."
+        }
+      ]
+    },
+    {
+      "topic_id": "illumination-and-visibility",
+      "titleId": "Penerangan dan Visibilitas",
+      "introId": "Penyajian shading dan analisis pandangan membuat terrain dapat dibaca dan dipakai untuk keputusan lokasi.",
+      "subtopics": [
+        {
+          "id": "hillshade-and-multi-directional-shading",
+          "titleId": "Hillshade dan shading multidireksi",
+          "explanationId": "Hillshade klasik memakai satu arah matahari semu, sedangkan shading multidireksi menyatukan beberapa arah sehingga sisi gelap tidak hilang informasinya. Kombinasi hillshade dengan lapisan tematik transparan adalah praktik kartografi terrain standar. Mahasiswa memproduksi kedua versi pada DEMNAS wilayah uji.",
+          "misconception": "Umum memakai satu arah matahari yang membuat banyak fitur tersembunyi di sisi gelap tanpa sadar."
+        },
+        {
+          "id": "viewshed-analysis",
+          "titleId": "Analisis viewshed",
+          "explanationId": "Viewshed menghitung sel yang terlihat dari posisi pengamat dengan memperhitungkan halangan terrain dan parameter seperti tinggi pengamat serta jangkauan. Hasilnya dipakai untuk menara, pengamat kebakaran, dan perencanaan panorama. Praktik menilai viewshed menara pada wilayah perbukitan uji.",
+          "misconception": "Umum menganggap hasil viewshed presisi penuh padahal DEM yang lebih halus dari kenyataan bisa menutup atau membuka garis pandang secara keliru."
+        },
+        {
+          "id": "line-of-sight-modeling",
+          "titleId": "Pemodelan garis pandang",
+          "explanationId": "Garis pandang menelusuri profil elevasi antara dua titik dan menandai bagian yang terhalang. Alur ini menjadi dasar penilaian jangkauan komunikasi dan penyiaran sinyal. Mahasiswa menyusun profil pandangan untuk kandidat menara dan menafsirkan segmen terhalangnya.",
+          "misconception": null
+        },
+        {
+          "id": "observer-parameter-settings",
+          "titleId": "Penyetelan parameter pengamat",
+          "explanationId": "Tinggi pengamat, tinggi menara, radius maksimum, dan arah pembatasan mempengaruhi hasil viewshed secara material. Parameter harus mencerminkan realitas seperti tinggi menara rencana. Latihan mengevaluasi sensitivitas hasil terhadap tinggi menara yang berbeda.",
+          "misconception": null
+        },
+        {
+          "id": "terrain-visualization-practice",
+          "titleId": "Praktik visualisasi terrain",
+          "explanationId": "Visualisasi terrain mencakup hillshade, peta kontur, model 3D, dan animasi pandangan yang mendukung komunikasi ke pengguna non-teknis. Pemilihan teknik mengikuti pesan yang ingin disampaikan. Praktik menghasilkan satu peta terrain berhias dan satu tangkian 3D wilayah uji.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "watershed-analysis",
+      "titleId": "Analisis DAS",
+      "introId": "Analisis DAS menyusun jaringan aliran dan batas wilayah tangkapan air secara ketat dan terulang.",
+      "subtopics": [
+        {
+          "id": "flow-direction-d8-and-d-infinity",
+          "titleId": "Arah aliran: D8 dan D-infinity",
+          "explanationId": "D8 mengalirkan setiap sel ke satu tetangga tercuram dari delapan arah, sederhana namun menghasilkan pola garis, sedangkan D-infinity membagi aliran ke dua tetangga sesuai arah gradien sehingga lebih halus. Pilihan metode mempengaruhi jaringan aliran dan luas DAS. Lab menghitung keduanya dan membandingkan hasilnya.",
+          "misconception": "Umum memakai hasil D8 untuk fenomena yang menyebar halus seperti polusi non-titik padahal D-infinity lebih menggambarkan penyebaran."
+        },
+        {
+          "id": "flow-accumulation",
+          "titleId": "Akumulasi aliran",
+          "explanationId": "Akumulasi aliran menghitung jumlah sel hulu yang mengalir ke setiap sel, menghasilkan nilai besar di lembah dan garis sungai. Nilai ambang akumulasi menentukan ekstraksi jaringan aliran. Mahasiswa menguji dua ambang dan melihat perbedaan kepadatan jaringan yang terbentuk.",
+          "misconception": "Umum menganggap nilai akumulasi berarti debit padahal itu hanya penghitung sel hulu tanpa data hujan dan koefisien."
+        },
+        {
+          "id": "stream-ordering-strahler",
+          "titleId": "Penomoran aliran Strahler",
+          "explanationId": "Sistem Strahler memberi nomor 1 pada aliran hulu dan menaikkan nomor hanya saat dua aliran bernomor sama bergabung, menghasilkan hierarki jaringan yang stabil. Urutan aliran menjadi dasar statistik jaringan dan perbandingan antar DAS. Praktik menghitung urutan pada subset DAS uji.",
+          "misconception": null
+        },
+        {
+          "id": "watershed-delineation-workflow",
+          "titleId": "Alur penentuan batas DAS",
+          "explanationId": "Penentuan DAS berjalan dari conditioning, arah aliran, akumulasi, penetapan titik keluar, hingga ekstraksi batas kontribusi hulu. Alur penuh didokumentasikan dengan parameter sehingga batas dapat direproduksi persis. Lab utama mata kuliah menjalankan alur ini pada DAS uji Indonesia.",
+          "misconception": "Umum mengubah parameter di tengah proses tanpa catatan sehingga batas DAS yang dihasilkan tidak dapat diulang orang lain."
+        },
+        {
+          "id": "basin-parameter-extraction",
+          "titleId": "Ekstraksi parameter DAS",
+          "explanationId": "Parameter DAS mencakup luas, keliling, kemiringan rerata, kepadatan jaringan aliran, dan bentuk yang menjadi masukan model hidrologi. Ekstraksi dilakukan otomatis dari raster dan vektor hasil analisis. Mahasiswa melengkapi lembar parameter DAS untuk model banjir sederhana.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "landform-classification-and-applications",
+      "titleId": "Klasifikasi Bentuk Lahan dan Aplikasi",
+      "introId": "Topik penutup menghubungkan geomorphometry dengan aplikasi bahaya dan perencanaan.",
+      "subtopics": [
+        {
+          "id": "tpi-based-landform-classes",
+          "titleId": "Kelas bentuk lahan berbasis TPI",
+          "explanationId": "TPI membandingkan elevasi sel dengan lingkungan tetangganya, dan kombinasi TPI skala lebar serta sempit memisahkan puncak, lereng atas, lereng bawah, dan lembah. Ambang kelas ditetapkan dari distribusi data wilayah kajian, bukan nilai baku. Praktik mengklasifikasi bentuk lahan pada wilayah vulkanik uji.",
+          "misconception": "Umum memakai ambang TPA bawaan perangkat untuk semua wilayah padahal ambang ideal bergantung pada karakter topografi setempat."
+        },
+        {
+          "id": "geomorphons",
+          "titleId": "Geomorphons",
+          "explanationId": "Geomorphon mengidentifikasi bentuk lokal dari pola elevasi delapan arah tetangga pada jarak pencarian tertentu, menghasilkan kelas seperti puncak, punggungan, dan cekungan yang adaptif. Metode ini cepat dan tahan terhadap variasi skala. Praktik membandingkan hasil geomorphon dengan kelas TPI.",
+          "misconception": null
+        },
+        {
+          "id": "landslide-susceptibility-inputs",
+          "titleId": "Masukan kerentanan longsor",
+          "explanationId": "Turunan terrain seperti kemiringan, kelengkungan, dan bentuk lahan menjadi lapisan masukan penting pada pemodelan kerentanan gerakan tanah, bersama litologi dan tutupan lahan. Mahasiswa menyiapkan lapisan-lapisan ini pada wilayah lereng uji sesuai kebutuhan model bahaya. Dokumentasi parameter menjadi wajib agar hasil dapat diaudit.",
+          "misconception": "Umum menganggap kemiringan curam selalu paling rawan padahal konsentrasi air dan material juga menentukan."
+        },
+        {
+          "id": "flood-modeling-inputs",
+          "titleId": "Masukan pemodelan banjir",
+          "explanationId": "Permukaan elevasi ter-conditioning, parameter DAS, dan permukaan kemiringan menjadi masukan model hidrologi-hidraulik banjir. Mutu masukan terrain mengalir langsung ke peta genangan yang dipakai kebijakan. Kasus DAS padat penduduk menunjukkan alur dari DEM hingga peta genangan.",
+          "misconception": null
+        },
+        {
+          "id": "3d-terrain-visualization-and-tower-siting",
+          "titleId": "Visualisasi terrain 3D dan penempatan menara",
+          "explanationId": "Visualisasi 3D menyatukan terrain, viewshed, dan kandidat menara untuk menilai opsi lokasi secara komunikatif. Analisis menara memadukan viewshed, garis pandang, dan akses jalan menuju lokasi. Tugas aplikasi menilai dua kandidat menara dan merekomendasikan satu dengan dasar analisis.",
+          "misconception": "Umum menilai lokasi menara hanya dari ketinggian tanpa melihat halangan terrain di sekitar wilayah layanan."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pemrosesan subset DEMNAS dan pemeriksaan mutu",
+      "task": "Unduh subset DEMNAS untuk wilayah uji yang ditetapkan, periksa referensi tinggi dan metadata, buat hillshade multidireksi untuk mengidentifikasi artefak, bandingkan beberapa nilai elevasi dengan titik kendala yang diberikan, dan tulis lembar penilaian mutu singkat."
+    },
+    {
+      "title": "Peta kemiringan, aspek, dan kelengkungan",
+      "task": "Di SAGA GIS atau GRASS GIS, hitung kemiringan (derajat dan persen), aspek, dan kelengkungan planar serta profil dari DEMNAS subset, klasifikasikan kemiringan sesuai pedoman yang diberikan, lalu tulis interpretasi satu halaman menghubungkan pola dengan potensi bahaya wilayah."
+    },
+    {
+      "title": "Penentuan batas DAS dengan akumulasi aliran",
+      "task": "Jalankan conditioning hidrologis (filling), hitung arah aliran D8 dan akumulasi, tetapkan titik keluar di hilir DAS uji, ekstraksi batas DAS, hitung parameter DAS seperti luas dan kepadatan aliran, dan dokumentasikan seluruh parameter agar batas dapat direproduksi."
+    },
+    {
+      "title": "Analisis viewshed titik pandang dan TPI",
+      "task": "Jalankan viewshed dari satu titik pandang dengan parameter pengamat yang realistis, uji sensitivitas terhadap tinggi pengamat, lalu klasifikasikan bentuk lahan dengan TPI pada wilayah sama dan sajikan kedua hasil dalam satu laporan singkat beserta kesimpulan aplikasi."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan DEM, DTM, dan DSM serta mengapa asal sumber DEM harus dinilai sebelum analisis.", "type": "konsep"},
+    {"q": "Uraikan alur penentuan batas DAS dari conditioning hingga ekstraksi parameter, beserta risiko bila parameter tidak didokumentasikan.", "type": "esai"},
+    {"q": "Apa perbedaan arah aliran D8 dan D-infinity, dan kapan masing-masing lebih tepat dipakai?", "type": "konsep"},
+    {"q": "Dua titik berjarak horizontal 100 m memiliki beda elevasi 12 m. Berapa kemiringannya dalam persen?", "type": "numerik"},
+    {"q": "Bagaimana DEMNAS digunakan sebagai data geospasial dasar dan apa langkah pemeriksaan mutu sebelum dipakai analisis?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Menghitung kemiringan pada proyeksi geografis sehingga hasil tidak bermakna.",
+    "Langsung menghitung arah aliran dari DEM mentah tanpa conditioning hidrologis.",
+    "Merata-ratakan aspek secara aritmetika sehingga arah lereng tercampur keliru.",
+    "Menaikkan resolusi DEM dengan resampling dan menganggap mutu analisis ikut naik.",
+    "Mengubah parameter analisis DAS tanpa dokumentasi sehingga hasil tidak dapat direproduksi."
+  ],
+  "conceptualSummary": "Analisis terrain mengubah permukaan elevasi menjadi informasi keputusan melalui rangkaian yang disiplin: penilaian sumber DEM seperti SRTM hingga DEMNAS, conditioning hidrologis, perhitungan turunan kemiringan, aspek, dan kelengkungan, penyajian penerangan serta visibilitas, hingga penentuan DAS dengan D8 dan D-infinity. Klasifikasi bentuk lahan dengan TPI dan geomorphons memberi bahasa objektif untuk mendeskripsikan lanskap. Setiap langkah membawa sensitivitas parameter dan resolusi yang harus dinyatakan, sementara validasi lapangan dengan titik kendala menjaga hubungan model dengan realitas tanah. Aplikasi Indonesia pada mitigasi longsor lereng vulkanik, pemodelan banjir DAS besar, penempatan menara, dan mikrohidro menunjukkan nilai praktis yang besar. Mahasiswa yang menyelesaikan mata kuliah ini mampu menghasilkan analisis terrain yang sah, terdokumentasi, dan siap dipakai penanganan bahaya serta perencanaan ruang.",
+  "textbooks": [
+    "Wilson, J. P., & Gallant, J. C. (Eds.). (2000). Terrain Analysis: Principles and Applications. Wiley.",
+    "Hengl, T., & Reuter, H. I. (Eds.). (2009). Geomorphometry: Concepts, Software, Applications. Elsevier.",
+    "Florinsky, I. V. (2016). Digital Terrain Analysis in Soil Science and Geology (2nd ed.). Elsevier.",
+    "Neteler, M., & Mitasova, H. (2008). Open Source GIS: A GRASS GIS Approach (3rd ed.). Springer."
+  ],
+  "software": [
+    "SAGA GIS",
+    "GRASS GIS",
+    "QGIS",
+    "WhiteboxTools",
+    "ArcGIS Spatial Analyst"
+  ],
+  "competenciesId": [
+    "Menilai dan melakukan conditioning DEM",
+    "Menghitung turunan terrain dengan benar",
+    "Menentukan batas DAS secara terulang",
+    "Mengklasifikasi bentuk lahan dengan TPI/geomorphons",
+    "Menopang studi bahaya dengan masukan terrain"
+  ],
+  "finalCompetency": "Mahasiswa mampu menghasilkan analisis terrain lengkap yang valid, terdokumentasi, dan siap dipakai untuk mitigasi bahaya serta perencanaan infrastruktur di wilayah Indonesia."
+}

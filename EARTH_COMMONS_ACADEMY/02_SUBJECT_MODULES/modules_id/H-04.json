@@ -1,0 +1,362 @@
+{
+  "code": "H-04",
+  "title": "Climate Change (Perubahan Iklim)",
+  "nameId": "Perubahan Iklim",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini membangun ilmu perubahan iklim dari fondasi fisik, implikasi kawasan, hingga respons kebijakan dengan penekanan pada taruhan Indonesia. Fisika efek rumah kaca dibangun dari gaya pendorong radiatif (radiative forcing), sumber dan penyerap gas rumah kaca, serta siklus karbon. Perubahan teramati pada suhu, curah hujan, dan permukaan laut dihubungkan dengan model iklim dan kerangka skenario IPCC dari RCP menuju SSP. Dampak dianalisis pada pertanian, air, pesisir, kesehatan, dan keanekaragaman hayati dengan pendalaman konteks nusantara: kenaikan muka laut negara kepulauan, pemutihan karang di Segitiga Karang, pergeseran monsun, serta kekeringan dan kebakaran yang terkait El Nino. Mitigasi mencakup transisi energi, REDD+, dan restorasi gambut, sedangkan adaptasi menelusuri rencana nasional dan lokal. Kerangka internasional seperti UNFCCC, Perjanjian Paris, pasar karbon, dan keadilan iklim melengkapi mata kuliah.",
+  "deepIntroduction": "Perubahan iklim adalah masalah geografi secara total: fisika atmosfer menjelaskan mengapa tambahan gas rumah kaca menahan radiasi gelombang panjang, sementara geografi menjelaskan siapa yang hidup di mana sehingga menanggung risiko yang tidak merata. Efek rumah kaca sendiri bukan anomali; tanpanya suhu rata-rata Bumi jauh lebih dingin, namun konsentrasi CO2, CH4, dan N2O yang meningkat cepat sejak era industri menggeser keseimbangan radiasi dan memicu rantai umpan balik seperti uap air dan albedo es. Komunitas sains menyusun buktinya lewat rekonstruksi suhu, pengamatan permukaan laut, dan pemodelan sistem Bumi yang dipertemukan dalam laporan IPCC melalui kerangka skenario RCP lalu SSP. Untuk mahasiswa geografi, kemampuan membaca bukti dan skenario ini adalah prasyarat sebelum menyentuh kebijakan.\n\nKonteks Indonesia membuat materi ini sangat konkret: negara kepulauan dengan garis pantai sangat panjang, kota pesisir yang tenggelam oleh kombinasi rob dan penurunan tanah, Segitiga Karang yang menjadi episentrum pemutihan karang, musim tanam yang berubah mengikuti monsun, serta kekeringan El Nino yang berujung pada musim kebakaran gambut dan kabut asap. Pada saat yang sama Indonesia memegang posisi penting dalam mitigasi karena stok karbon gambut dan hutannya, sehingga agenda transisi energi, REDD+, dan restorasi gambut (termasuk Badan Restorasi Gambut yang dibentuk setelah kebakaran 2015) berkaitan langsung dengan targets NDC. Mahasiswa dituntut menghubungkan tiga lapis: fisika iklim, kerentanan kawasan, dan arsitektur kebijakan global-lokal, termasuk dimensi keadilan iklim antara penyumbang emisi dan korban dampak.",
+  "objectivesId": [
+    "Menjelaskan fisika efek rumah kaca dan konsep gaya pendorong radiatif",
+    "Menguraikan sumber, penyerap gas rumah kaca, dan dinamika siklus karbon",
+    "Menafsirkan perubahan iklim teramati dan skenario model (RCP/SSP)",
+    "Menilai dampak iklim dengan spesifisitas laut dan tropis Indonesia",
+    "Membandingkan instrumen mitigasi: transisi energi, REDD+, dan restorasi gambut",
+    "Mengevaluasi rencana adaptasi serta kerangka kebijakan iklim internasional"
+  ],
+  "prerequisitesId": [
+    "Klimatologi",
+    "Sistem Lingkungan (H-01)"
+  ],
+  "conceptsId": [
+    {"term": "Efek rumah kaca", "en": "Greenhouse effect", "def": "Penahanan radiasi gelombang panjang oleh gas atmosfer sehingga permukaan Bumi lebih hangat daripada kondisi tanpa atmosfer."},
+    {"term": "Gaya pendorong radiatif", "en": "Radiative forcing", "def": "Perubahan aliran energi bersih sistem Bumi (W/m2) akibat faktor seperti CO2, aerosol, atau matahari yang menggeser keseimbangan radiasi."},
+    {"term": "Siklus karbon", "en": "Carbon cycle", "def": "Perpindahan karbon antara atmosfer, samudra, biosfer, dan reservoir geologis yang menentukan waktu tinggal CO2 di atmosfer."},
+    {"term": "Skenario RCP/SSP", "en": "RCP/SSP scenarios", "def": "Kerangka jalur emisi (RCP) dan jalur sosial-ekonomi bersama (SSP) yang dipakai IPCC untuk memodelkan berbagai masa depan iklim."},
+    {"term": "Kenaikan muka laut", "en": "Sea level rise", "def": "Peningkatan rata-rata permukaan laut akibat pemuaian termal air dan pelepasan es darat yang menekan pesisir nusantara."},
+    {"term": "Pemutihan karang", "en": "Coral bleaching", "def": "Lepasnya zooxanthellae dari karang akibat stres suhu laut tinggi sehingga karang memutih dan dapat mati bila berkepanjangan."},
+    {"term": "El Nino", "en": "El Nino-Southern Oscillation (ENSO)", "def": "Anomali samudra-atmosfer Pasifik yang menggeser curah hujan Indonesia, memicu kekeringan saat fase El Nino dan hujan ekstra saat La Nina."},
+    {"term": "REDD+", "en": "Reducing Emissions from Deforestation and Forest Degradation", "def": "Kerangka pengurangan emisi dari deforestasi dan degradasi hutan plus peran konservasi, manajemen hutan lestari, dan peningkatan stok karbon."},
+    {"term": "NDC", "en": "Nationally Determined Contribution", "def": "Komitmen reduksi emisi dan adaptasi yang disampaikan tiap negara di bawah Perjanjian Paris dan diperbarui secara berkala."},
+    {"term": "Pasar karbon", "en": "Carbon market", "def": "Sistem perdagangan kredit karbon yang memungkinkan pengurangan emisi diperdagangkan sebagai insentif ekonomi terukur."},
+    {"term": "Rencana adaptasi", "en": "Adaptation plan", "def": "Dokumen perencanaan penurunan kerentanan, misalnya RAN-API nasional dan RAD daerah, yang menautkan risiko iklim dengan program pembangunan."},
+    {"term": "Keadilan iklim", "en": "Climate justice", "def": "Pandangan bahwa tanggung jawab emisi dan beban dampak iklim terdistribusi tidak adil antarnegara dan antarkelompok sehingga menuntut pemerataan tanggung jawab."}
+  ],
+  "theoriesId": [
+    "Teori perpindahan radiasi dan rumah kaca: interaksi radiasi gelombang pendek dan panjang dengan atmosfer menjelaskan keseimbangan energi serta sensitivitas iklim terhadap konsentrasi gas.",
+    "Teori umpan balik sistem Bumi: umpan balik uap air, albedo es, dan awan memperbesar atau meredam respons awal sehingga sensitivitas iklim bukan linear sederhana.",
+    "Pemodelan penilaian terintegrasi (Integrated Assessment Modelling): menggabungkan model iklim dengan model ekonomi untuk menilai biaya dan jalur mitigasi menuju targets suhu.",
+    "Kerangka mitigasi-adaptasi: pengurangan emisi dan penyesuaian terhadap dampak adalah dua poros respons yang saling melengkapi dan harus direncanakan bersama.",
+    "Teori keadilan iklim: asas tanggung jawab bersama namun berbeda (common but differentiated responsibilities) menjadi dasar pembagian beban antar negara dalam rezim UNFCCC."
+  ],
+  "applicationsId": [
+    "Penilaian risiko iklim regional untuk perencanaan tata ruang",
+    "Perancangan program restorasi gambut dan kebakaran lahan",
+    "Adaptasi pesisir dan infrastruktur tahan iklim",
+    "Penyusunan inventori emisi dan pelaporan NDC"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Banjir rob di pesisir utara Jawa",
+      "location": "Pekalongan, Jawa Tengah, dan Semarang",
+      "detail": "Kota pesisir utara Jawa seperti Pekalongan dan Semarang mengalami banjir rob yang semakin sering karena kombinasi kenaikan muka laut dan penurunan tanah (land subsidence) akibat eksploitasi air tanah. Kawasan pemukiman, tambak, dan infrastruktur pelabuhan terancam oleh genangan yang menetap. Kasus ini menjadi contoh bagaimana variabilitas iklim berpadu dengan faktor antropogenik lokal dalam membentuk risiko pesisir."
+    },
+    {
+      "title": "Pemutihan karang massal di Segitiga Karang",
+      "location": "Taman Nasional Karimunjawa, Jepara, hingga Aceh",
+      "detail": "Peristiwa pemanasan laut ekstrem pada tahun 2010 memicu pemutihan karang massal di kawasan Segitiga Karang termasuk Taman Nasional Karimunjawa dan perairan Aceh yang terdokumentasi oleh peneliti dan lembaga pemantauan. Karang yang putih kehilangan zooxanthellae simbionnya dan mati bila suhu berkepanjangan. Peristiwa ini menegaskan sensitivitas terumbu Indonesia terhadap anomali suhu permukaan laut."
+    },
+    {
+      "title": "El Nino 2015 dan musim kebakaran gambut",
+      "location": "Kalimantan Tengah dan Sumatera",
+      "detail": "Fase El Nino 2015 memperpanjang musim kemarau sehingga lahan gambut yang dikeringkan mudah terbakar dan menghasilkan kabut asap (karhutla) yang melumpuhkan aktivitas di Kalimantan dan Sumatera. Krisis ini mendorong pemerintah membentuk Badan Restorasi Gambut pada 2016 untuk mempercepat pembasahan (rewetting), penanaman kembali, dan pemulihan ekonomi warga. Episode ini memperlihatkan keterkaitan iklim global, pengelolaan lahan, dan kesehatan publik."
+    },
+    {
+      "title": "Restorasi gambut Kalimantan Tengah",
+      "location": "Kabupaten Pulang Pisau dan Kapuas, Kalimantan Tengah",
+      "detail": "Kawasan gambut Kalimantan Tengah menjadi salah satu prioritas restorasi nasional dengan pembangunan infrastruktur pembasahan seperti bendalir, canal blocking, dan sumur bor untuk memulihkan permukaan air tanah gambut. Restorasi memadukan pendekatan 3R: rewetting, revegetation, dan revitalisasi penghidupan masyarakat sekitar. Wilayah ini juga menjadi laboratorium bagi program ketahanan iklim yang dikelola bersama pemerintah daerah dan mitra internasional."
+    }
+  ],
+  "internationalExample": "Perjanjian Paris (COP21, 2015) menyatukan hampir seluruh negara dalam target menjaga kenaikan suhu global jauh di bawah 2 derajat Celsius dengan upaya ke 1,5 derajat melalui NDC yang ditinjau setiap lima tahun. Arsitektur bottom-up ini memaksa tiap negara termasuk Indonesia menetapkan targets emisi sendiri dan memperkuatnya secara berkala.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Fisika efek rumah kaca",
+      "introId": "Pemahaman fisika keseimbangan radiasi menjadi dasar untuk membaca bukti perubahan iklim dan keterbatasan argumen yang sering beredar.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Keseimbangan radiasi gelombang pendek dan panjang",
+          "explanationId": "Bumi menerima radiasi gelombang pendek matahari dan memancarkan kembali radiasi gelombang panjang; suhu keseimbangan ditetapkan oleh selisih keduanya. Gas rumah kaca menyerap dan memancarkan gelombang panjang sehingga menahan energi di dekat permukaan. Analisis neraca radiasi inilah yang membedakan efek rumah kaca dari variasi matahari.",
+          "misconception": "Banyak yang mengira matahari atau jarak orbit menjadi penyebab pemanasan terkini; kenaikan suhu masa kini dijelaskan oleh komposisi atmosfer bukan oleh insolasi."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Gaya pendorong radiatif CO2, CH4, N2O",
+          "explanationId": "Tiap gas rumah kaca memiliki kekuatan serapan dan waktu tinggal berbeda sehingga kontribusinya terhadap gaya pendorong radiatif juga berbeda. CO2 mendominasi karena konsentrasi besarnya sedangkan CH4 sangat kuat per molekul namun berumur pendek. Menghitung forcing membantu membandingkan opsi mitigasi yang efisien.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Umpan balik: uap air, albedo es, awan",
+          "explanationId": "Pemanasan awal menambah uap air yang sendirian adalah gas rumah kaca kuat sehingga umpan balik uap air memperbesar respons. Penyusutan es memperlihatkan permukaan gelap yang menyerap lebih banyak radiasi dan memperkuat pemanasan di kutub. Umpan balik awan kompleks karena tipisnya mendinginkan dan rendahnya menghangatkan, menjadikannya sumber utama ketidakpastian sensitivitas.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Aerosol dan efek permukaan daratan",
+          "explanationId": "Aerosol sulfat memantulkan radiasi dan mengendalikan pembentukan awan sehingga berkontribusi pendinginan parsial, sementara karbon hitam menyerap energi dan menghangatkan. Perubahan permukaan daratan seperti deforestasi mengubah albedo dan evapotranspirasi lokal. Peran aerosol menjelaskan mengapa pembersihan udara dapat memunculkan kembali pemanasan yang sebelumnya tertutup.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Siklus karbon dan emisi",
+      "introId": "Siklus karbon menjelaskan dari mana emisi berasal, ke mana ia berpindah, dan mengapa reservoir tertentu sangat menentukan targets mitigasi.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Sumber dari bahan bakar fosil dan penggunaan lahan",
+          "explanationId": "Pembakaran bahan bakar fosil menjadi sumber CO2 terbesar sementara perubahan penggunaan lahan seperti deforestasi melepas stok karbon hutan dan tanah. Emisi dari sektor energi, industri, dan transportasi berkumpul di atmosfer dengan waktu tinggal lama. Pemetaan sumber ini menjadi dasar inventori emisi nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Penyerap samudra dan biosfer",
+          "explanationId": "Samudra menyerap sebagian besar kelebihan CO2 lewat pelarutan langsung dan biologis namun menimbulkan asidifikasi laut, sementara biosfer darat menyerap melalui pertumbuhan vegetasi. Kedua sink bersifat besar namun sensitif terhadap pemanasan sehingga kapasitasnya bisa melemah. Pemahaman sink membantu menjelaskan mengapa konsentrasi atmosfer tidak naik secepat emisi.",
+          "misconception": "Sering disalahpahami bahwa samudra akan terus menyerap CO2 tanpa batas; kelebihan penyerapan justru menimbulkan asidifikasi dan melemahkan biologi penyerap."
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Oksidasi gambut dan emisi kebakaran",
+          "explanationId": "Lahan gambut menyimpan karbon sangat padat; drainase memaparkan bahan organik pada oksidasi yang melepas CO2 berkelanjutan, sementara kebakaran gambut melepas karbon dalam waktu singkat dengan asap tebal. Kedua jalur menjadikan gambut kunci dalam neraca emisi Indonesia. Restorasi permukaan air gambut menurunkan kedua sumber emisi tersebut.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Profil emisi nasional",
+          "explanationId": "Profil emisi Indonesia didominasi perubahan penggunaan lahan dan kebakaran pada periode tertentu serta sektor energi yang tumbuh cepat, sehingga targets reduksi ditetapkan lintas sektor. Memahami struktur profil memungkinkan mahasiswa menilai opsi NDC dan kelembagaan MRV. Profil ini juga menegaskan pentingnya data spasi temporal dan spasial untuk monitoring.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Perubahan iklim teramati",
+      "introId": "Bukti perubahan iklim dibangun dari catatan pengamatan panjang yang harus dibedakan dari fluktuasi alami.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Catatan suhu global dan regional",
+          "explanationId": "Kombinasi stasiun permukaan, kapal, buoy, dan satelit menghasilkan dataset suhu global yang menunjukkan kenaikan yang tidak merata antarwilayah. Indonesia berada di wilayah tropis laut yang pemanasannya moderat namun dampaknya besar pada ekosistem laut. Menganalisis tren stasiun lokal melatih keterbatasan data dan homogenisasi.",
+          "misconception": "Kesalahan umum adalah menilai tren dari satu tahun atau satu musim; tren iklim dilihat dalam rentang multi-desenia setelah koreksi bias data."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Variabilitas curah hujan dan monsun",
+          "explanationId": "Curah hujan Indonesia dikendalikan monsun, ENSO, dan IOD sehingga tren perubahan harus dibaca bersama fluktuasi ini. Pergeseran onset musim hujan berdampak langsung pada kalender tanam padi. Analisis statistik data hujan stasiun membantu memisahkan sinyal perubahan dari variabilitas alami.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Kenaikan muka laut dan ekstrem",
+          "explanationId": "Kenaikan muka laut global berasal dari pemuaian termal dan pelepasan es darat, dengan pemerataan yang tidak seragam antarwilayah karena dinamika samudra. Frekuensi banjir rob meningkat bahkan tanpa badai karena genangan dasar yang lebih tinggi. Untuk negara kepulauan, ekstrem pasang dan surge bertindak sebagai pengganda kerentanan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Dasar deteksi dan atribusi",
+          "explanationId": "Deteksi menguji apakah pola teramati menyimpang dari variabilitas alami sedangkan atribusi menghitung porsi penyebab antropogenik terhadap peristiwa tertentu. Metode fingerprint membandingkan pola spasial-vertikal pemanasan dengan prediksi model. Ilmu ini menjadi dasar klaim keadilan iklim dan penilaian risiko kejadian ekstrem.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Model dan skenario",
+      "introId": "Model iklim dan kerangka skenario menjadi alat menjelajahi masa depan yang tidak dapat dieksperimenkan langsung.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Struktur GCM dan model sistem Bumi",
+          "explanationId": "GCM menyelesaikan persamaan dinamika atmosfer dan samudra pada grid numerik sementara model sistem Bumi menambahkan siklus karbon, es, dan biogeokimia. Resolusi grid membatasi representasi awan dan topografi sehingga parameterisasi diperlukan. Memahami struktur ini membuat mahasiswa kritis terhadap klaim presisi model.",
+          "misconception": "Banyak yang menganggap model iklim hanyalah prediksi lembam; model adalah alat fisika yang telah teruji terhadap iklim masa lalu dan pengamatan saat ini."
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Evolusi jalur RCP menuju SSP",
+          "explanationId": "RCP menetapkan jalur gaya pendorong radiatif (misalnya 2.6, 4.5, 8.5 W/m2 pada 2100) sementara SSP menambahkan asumsi perkembangan sosial-ekonomi yang menghasilkan kombinasi SSP-RCP. Evolusi ini memperlihatkan bahwa masa depan iklim ditentukan oleh pilihan pembangunan bukan hanya teknologi. Mahasiswa perlu mampu membaca kombinasi skenario dalam laporan dampak.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Proses penilaian IPCC",
+          "explanationId": "IPCC tidak melakukan penelitian sendiri melainkan mensintesiskan literatur melalui tinjauan berlapis pakar dan pemerintah dengan kalimat kepercayaan berjenjang. Struktur laporan WGI-WGIII-WGII memisahkan fisika, mitigasi, dan dampak-adaptasi. Memahami proses ini membantu mahasiswa memakai temuan IPCC secara tepat dan tidak mengutip di luar konteks.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Downscaling untuk wilayah Indonesia",
+          "explanationId": "Resolusi global terlalu kasar untuk pulau dan topografi nusantara sehingga downscaling statistik atau dinamis diperlukan untuk menghasilkan informasi lokal. Kelemahan representasi ENSO dan konvektif tropis pada model global menuntut validasi terhadap data stasiun. Hasil downscaling menjadi dasar studi kerentanan wilayah dan RAD daerah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Dampak dengan fokus Indonesia",
+      "introId": "Dampak iklim di Indonesia membentang dari laut, pertanian pangan, hingga kesehatan publik yang dipicu kebakaran.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Kenaikan muka laut pada negara kepulauan",
+          "explanationId": "Garis pantai panjang dan konsentrasi penduduk di pesisir menjadikan kenaikan muka laut ancaman struktural bagi permukiman, pertambakan, dan infrastruktur pelabuhan. Kombinasi rob dengan penurunan tanah di kota pesisir utara Jawa mempercepat kerugian lahan produktif. Responsnya mencakup proteksi, akomodasi seperti tanggul, dan pengalihan kerentanan pada rencana tata ruang.",
+          "misconception": "Kesalahan umum adalah menyamakan banjir rob sepenuhnya dengan kenaikan laut global; subsiden antropogenik sering menyumbang lebih besar di kota tertentu."
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pemutihan karang di Segitiga Karang",
+          "explanationId": "Perairan Indonesia bagian dari Segitiga Karang, pusat keanekaragaman terumbu dunia, yang episentrum pemutihan saat suhu permukaan laut anomali seperti pada 2010 dan 2016. Karang yang terbakar berulang kehilangan kapasitas pemulihan sehingga jaringan laut menjadi lebih rentan. Pemantauan bleaching menjadi contoh aplikasi penginderaan jauh dan ekologi kelautan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Pergeseran monsun dan risiko padi",
+          "explanationId": "Onset musim hujan yang berubah memengaruhi kalender tanam, jadwal pembukaan sawah, dan risiko gagal panen padi di Jawa. Pola ENSO mempermoderasi hasil hujan sehingga prediksi musiman BMKG menjadi alat penting bagi penjadwalan tanam. Risiko ini menautkan iklim dengan ketahanan pangan dan desain irigasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Kekeringan El Nino dan episode kebakaran-kabut",
+          "explanationId": "El Nino memperpanjang kemarau di sisi barat Pasifik sehingga lahan gambut terkeringkan dan mudah terbakar seperti pada episode 2015. Asap yang dihasilkan menekan kesehatan publik dan aktivitas ekonomi lintas batas regional. Link iklim-kebakaran ini menjadikan prediksi ENSO komponen penting sistem siaga karhutla.",
+          "misconception": "Banyak yang menganggap kebakaran gambut murni bencana alam; pengeringan antropogenik lahan gambut menjadi pengganda utama risikonya."
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Mitigasi",
+      "introId": "Mitigasi mengurangi emisi sumber dan memperkuat penyerap dengan pilihan kebijakan yang berbeda biaya dan kelembagaannya.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Transisi energi dan energi terbarukan",
+          "explanationId": "Dekarbonisasi sektor listrik dan transportasi menjadi tulang punggung mitigasi global dengan menggeser bahan bakar fosil ke surya, angin, dan hidro, sementara efisiensi energi menurunkan permintaan. Di Indonesia potensi surya dan angin tersebar antarpulau sehingga jaringan dan penyimpanan menjadi tantangan kelembagaan dan investasi. Transisi yang adil harus menanggung dampak sosial pada pekerja sektor lama.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "REDD+ dan karbon hutan",
+          "explanationId": "REDD+ memberi insentif pada pengurangan emisi dari deforestasi dan degradasi hutan beserta konservasi dan peningkatan stok karbon. Implementasinya menuntut baseline yang jujur, monitoring, pelaporan, dan verifikasi (MRV) serta pembagian manfaat yang adil bagi masyarakat adat dan lokal. Penginderaan jauh menjadi tulang punggung MRV hutannya.",
+          "misconception": "Sering disalahpahami bahwa REDD+ hanya soal menanam pohon; inti kerangkanya adalah menjaga hutan eksisting agar karbonnya tetap tersimpan."
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Restorasi gambut dan pembasahan",
+          "explanationId": "Restorasi gambut menurunkan emisi dengan mengangkat permukaan air melalui canal blocking dan bendalir, lalu menanam vegetasi asli dan memulihkan penghidupan masyarakat. Pendekatan 3R (rewetting, revegetation, revitalisasi penghidupan) menjadi kerangka kerja Badan Restorasi Gambut yang dibentuk pasca-kebakaran 2015. Pengukuran tinggi air gambut menjadi indikator keberhasilan yang dapat dipantau.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Targets NDC dan pasar karbon",
+          "explanationId": "NDC menetapkan targets reduksi sektoral yang diperbarui secara berjenjang sementara pasar karbon memberi harga pada pengurangan emisi untuk mendorong investasi efisien. Desain pasar menuntut kejujuran baseline, kejelasan kepemilikan kredit, dan integritas MRV agar tidak terjadi pencucian hijau. Kedua instrumen harus selaras dengan kebijakan sektoral dan tata ruang.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Adaptasi dan tata kelola",
+      "introId": "Adaptasi menurunkan kerentanan yang tidak terhindarkan sementara tata kelola global menyediakan arsitektur kerja sama antarnegara.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "RAN-API dan rencana RAD lokal",
+          "explanationId": "RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim) menjadi kerangka adaptasi nasional yang diterjemahkan ke dalam RAD daerah sesuai konteks risiko wilayah. Penyusunannya menuntut penilaian kerentanan berbasis data spasial dan pengintegrasian risiko iklim ke perencanaan pembangunan daerah. Kualitas RAD bergantung pada kapasitas data dan anggaran pemerintah daerah.",
+          "misconception": "Kesalahan umum adalah memperlakukan adaptasi sebagai dokumen terpisah; adaptasi berdaya ketika masuk ke perencanaan pembangunan sektoral seperti infrastruktur dan pertanian."
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Arsitektur UNFCCC dan Perjanjian Paris",
+          "explanationId": "UNFCCC menyediakan payung rezim iklim global dengan asas tanggung jawab bersama namun berbeda, sedangkan Perjanjian Paris menegaskan targets suhu dan mekanisme NDC yang ditinjau lima tahunan. Transparency framework dan global stocktake menjaga akuntabilitas. Mahasiswa harus mampu membaca struktur rezim ini ketika menilai posisi negara.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Kerugian dan kerusakan serta pembiayaan iklim",
+          "explanationId": "Agenda loss and damage menangani kerugian yang tidak tertangani oleh adaptasi, sementara pembiayaan iklim mengalirkan dana mitigasi-adaptasi dari negara maju ke negara berkembang. Arsitektur pembiayaan mencakup dana publik, swasta, dan mekanisme pasar. Isu utamanya adalah kecukupan, aksesibilitas, dan keadilan alokasi dana.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Dimensi keadilan iklim",
+          "explanationId": "Keadilan iklim menyoroti ketimpangan antara penyumbang emisi historis dengan masyarakat yang menanggung dampak paling berat, termasuk masyarakat pesisir dan adat. Penerapannya mencakup pembagian beban mitigasi, akses pembiayaan, dan proses partisipatif kebijakan. Diskusi keadilan juga menuntut geografer memeriksa distribusi spasial risiko dan akses sumber daya.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menghitung skenario gaya pendorong radiatif",
+      "task": "Dengan model energi sederhana, hitung perubahan suhu keseimbangan untuk kelipatan dua CO2 dengan forcing sekitar 3,7 W/m2 dan parameter sensitivitas yang diberikan, lalu bandingkan hasilnya dengan rentang laporan IPCC dan jelaskan peran umpan balik."
+    },
+    {
+      "title": "Analisis tren suhu stasiun Jawa",
+      "task": "Ambil data suhu bulanan satu stasiun BMKG di Jawa selama beberapa dekade, hitung tren linier dengan R atau Python, uji signifikansi, dan tulis interpretasi dengan menyebut keterbatasan data seperti perubahan lokasi stasiun."
+    },
+    {
+      "title": "Pemetaan korelasi El Nino dan kebakaran",
+      "task": "Gunakan Google Earth Engine atau citra MODIS titik panas untuk memetakan distribusi kebakaran pada periode El Nino 2015 versus tahun netral di Kalimantan Tengah, lalu kaitkan dengan pola curah hujan dan penutupan lahan gambut."
+    },
+    {
+      "title": "Menelaah targets sektoral NDC Indonesia",
+      "task": "Baca dokumen NDC Indonesia, rangkum targets reduksi per sektor dan skenario tanpa syarat maupun bersyarat, lalu tulis penilaian kritis tentang konsistensinya dengan profil emisi dan kebijakan sektoral."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan mekanisme efek rumah kaca dari keseimbangan radiasi gelombang pendek dan panjang serta bedakan dengan variasi matahari sebagai penyebab pemanasan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan utama antara kerangka skenario RCP dan SSP dalam pemodelan iklim dan mengapa kombinasi keduanya penting untuk studi dampak?",
+      "type": "konsep"
+    },
+    {
+      "q": "Diketahui gaya pendorong radiatif kelipatan dua CO2 sekitar 3,7 W/m2 dan parameter sensitivitas iklim 0,8 K per W/m2. Hitung perubahan suhu keseimbangan dan jelaskan mengapa hasil nyata dapat berbeda karena umpan balik.",
+      "type": "numerik"
+    },
+    {
+      "q": "Nilai penting stok karbon gambut Indonesia bagi targets mitigasi nasional, dan bagaimana pendekatan restorasi gambut dapat sekaligus menurunkan emisi dan risiko kebakaran? Sertakan contoh riil.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi kecukupan arsitektur Perjanjian Paris dan agenda keadilan iklim bagi negara kepulauan seperti Indonesia yang menanggung kerentanan pesisir besar namun emisi historisnya terbatas.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap efek rumah kaca sama dengan lubang ozon; keduanya fenomena atmosfer berbeda pada ketinggian dan gas yang terlibat.",
+    "Menilai tren iklim dari satu tahun panas atau dingin tanpa rentang multi-desenia dan koreksi data.",
+    "Menyamakan banjir rob di kota pesisir sepenuhnya dengan kenaikan muka laut global tanpa menghitung subsiden lokal.",
+    "Menganggap model iklim sebagai spekulasi atau menganggap keluaran satu model sebagai kepastian tunggal; analisis yang benar membaca ensambel model dengan rentang ketidakpastian.",
+    "Memperlakukan mitigasi dan adaptasi sebagai pilihan biner; kebijakan yang baik menggabungkan keduanya sesuai skenario dan risiko wilayah."
+  ],
+  "conceptualSummary": "Perubahan iklim lahir dari pergeseran keseimbangan radiasi akibat gas rumah kaca yang diperkuat oleh umpan balik sistem Bumi dan dilaporkan lewat proses penilaian IPCC yang teruji. Skenario RCP-SSP menautkan masa depan iklim dengan pilihan pembangunan sehingga model menjadi alat menjelajahi alternatif kebijakan, bukan ramalan tunggal. Indonesia menanggung kerentanan yang sangat spesifik pada laut, gambut, dan pangan monsun, sebagaimana terbukti pada episode pemutihan karang, banjir rob pesisir, dan kebakaran gambut El Nino. Responsnya berlapis: mitigasi melalui transisi energi, REDD+, dan restorasi gambut serta adaptasi melalui RAN-API dan RAD daerah yang terhubung ke rezim UNFCCC dan Perjanjian Paris. Pada akhirnya diskusi keadilan iklim menuntut geografer menghubungkan fisika dengan distribusi tanggung jawab dan risiko yang tidak merata.",
+  "textbooks": [
+    "Houghton, J. (2015). Global Warming: The Complete Briefing (5th ed.). Cambridge University Press.",
+    "Dessler, A. E. (2021). Introduction to Modern Climate Change (3rd ed.). Cambridge University Press.",
+    "Archer, D. (2011). Global Warming: Understanding the Forecast (2nd ed.). Wiley.",
+    "IPCC (2021). Climate Change 2021: The Physical Science Basis. Cambridge University Press.",
+    "Neelin, J. D. (2011). Climate Change and Climate Modeling. Cambridge University Press."
+  ],
+  "software": [
+    "R/Python",
+    "QGIS",
+    "Google Earth Engine",
+    "Scenario tools"
+  ],
+  "competenciesId": [
+    "Menjelaskan fisika iklim dan bukti perubahan dengan akurat",
+    "Menafsirkan skenario model beserta asumsi dan ketidakpastiannya",
+    "Menilai dampak iklim Indonesia dengan data yang dapat diverifikasi",
+    "Membandingkan instrumen mitigasi dan adaptasi beserta kelembagaannya",
+    "Membaca dokumen kebijakan iklim secara kritis dan kontekstual"
+  ],
+  "finalCompetency": "Mahasiswa mampu menghubungkan fisika iklim, skenario model, dan kerentanan kawasan Indonesia menjadi penilaian risiko serta rekomendasi mitigasi-adaptasi yang kontekstual."
+}

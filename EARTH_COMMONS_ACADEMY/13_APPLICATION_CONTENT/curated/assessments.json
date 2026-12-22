@@ -1,0 +1,66 @@
+{
+  "assessments": [
+    {
+      "id": "diag-gisf",
+      "title": "Diagnostik Dasar-dasar GIS",
+      "description": "Menilai pemahaman awal untuk memetakan celah sebelum memulai jalur Dasar-dasar GIS.",
+      "lessonId": null,
+      "subjectCode": null,
+      "questions": [
+        { "id": "d1", "concept": "Berpikir spasial", "question": "Pertanyaan geografis yang PALING tepat untuk fenomena padatnya permukiman di lereng gunung sebelah utara kota adalah:", "choices": ["Berapa harga tanah di lereng utara?", "Mengapa permukiman menumpuk di lereng utara dan bagaimana hubungannya dengan kondisi fisik dan akses kota?", "Siapa pemilik tanah di lereng utara?", "Kapan permukiman dibangun?"], "answer": "B", "explain": "Geografi menanyakan distribusi DAN proses penyebabnya di dalam relasi spasial; jawaban lain hanya satu aspek non-spasial." },
+        { "id": "d2", "concept": "Elemen peta", "question": "Peta tanpa legenda tetapi berisi simbol warna berarti:", "choices": ["Tetap lengkap karena warna jelas", "Kurang elemen komunikasi sehingga pembaca harus menebak makna simbol", "Otomatis menjadi peta tematik", "Hanya bermasalah jika dipublikasikan"], "answer": "B", "explain": "Legenda adalah kunci dekode simbol; tanpa legenda komunikasi kartografis gagal." },
+        { "id": "d3", "concept": "CRS", "question": "Anda mengukur jarak dua titik pada data CRS EPSG:4326 dan mendapat angka 0,05. Satuan yang tepat untuk angka itu adalah:", "choices": ["Meter", "Kilometer", "Derajat", "Hektar"], "answer": "C", "explain": "EPSG:4326 adalah CRS geografis berunit derajat; konversi ke meter memerlukan proyeksi atau perhitungan geodesik." },
+        { "id": "d4", "concept": "Data vektor-raster", "question": "Representasi paling tepat untuk batas administrasi desa adalah:", "choices": ["Raster grid", "Vektor poligon", "Vektor titik", "Raster DEM"], "answer": "B", "explain": "Batas wilayah adalah garis penutup areal, paling tepat sebagai poligon vektor." },
+        { "id": "d5", "concept": "Analisis spasial", "question": "Untuk mengetahui fasilitas dalam radius 2 km dari terminal, alat paling tepat adalah:", "choices": ["Dissolve", "Buffer lalu seleksi/intersect", "Hillshade", "Classify"], "answer": "B", "explain": "Buffer membentuk zona jarak; irisan dengan titik fasilitas memberi daftar dalam radius." }
+      ]
+    },
+    {
+      "id": "as-gisf-m1",
+      "title": "Kuis Modul 1: Berpikir Geografis",
+      "lessonId": "gisf-m1-l2",
+      "subjectCode": null,
+      "questions": [
+        { "id": "q1", "concept": "Inkuiri geografis", "question": "Lima pertanyaan inti geografi mencakup: apa (what), di mana (where), mengapa di sana (why there), lalu bagaimana (so what), dan:", "choices": ["Berapa harganya (how much)", "Bagaimana jika (what if)", "Siapa yang membuat (who)", "Kapan ditemukan (when)"], "answer": "B", "explain": "What if menuntut penalaran alternatif kebijakan/ruang: puncak inkuiri geografis." },
+        { "id": "q2", "concept": "Skala geografis", "question": "Meneliti perubahan tutupan lahan satu DAS lalu mengaitkannya dengan kebijakan nasional adalah contoh:", "choices": ["Mengacaukan skala", "Menautkan skala lokal dan nasional", "Generalisasi berlebihan", "Deskripsi tanpa analisis"], "answer": "B", "explain": "Geografi modern menghubungkan proses lintas skala; DAS (lokal) dijelaskan sebagian oleh kebijakan (nasional)." },
+        { "id": "q3", "concept": "Sistem geografis", "question": "Dalam konsep sistem, curah hujan yang masuk ke DAS disebut:", "choices": ["Keluaran", "Proses", "Masukan", "Umpan balik"], "answer": "C", "explain": "Curah hujan adalah energi/materi masuk; debit sungai adalah keluaran; intersepsi dan infiltrasi adalah proses." },
+        { "id": "q4", "concept": "Relasi manusia-lingkungan", "question": "Contoh paling tepat interaksi manusia-lingkungan adalah:", "choices": ["Perpustakaan menambah koleksi buku", "Tambang pasang memperbaiki jalan", "Permukiman menyusuri sungai dan sekaligus mengubah lahan bantaran", "Komputer memproses data cepat"], "answer": "C", "explain": "Dua arah: manusia memilih lokasi karena lingkungan, lalu mengubah lingkungan (bantaran ditembus, vegetasi hilang)." }
+      ]
+    },
+    {
+      "id": "as-gisf-m2",
+      "title": "Kuis Modul 2: Fondasi Kartografi",
+      "lessonId": "gisf-m2-l3",
+      "subjectCode": null,
+      "questions": [
+        { "id": "q1", "concept": "Skala peta", "question": "Skala 1:50.000 berarti 1 cm di peta setara:", "choices": ["500 m", "5 km", "50 m", "5 m"], "answer": "A", "explain": "1 cm x 50.000 = 50.000 cm = 500 m." },
+        { "id": "q2", "concept": "Simbologi", "question": "Data jumlah penduduk per kota paling tepat disimbolkan dengan:", "choices": ["Warna areal merata", "Simbol titik berukuran berbeda (graduated)", "Garis dengan panah", "Tekstur halus"], "answer": "B", "explain": "Data terkait titik dan kuantitas: simbol graduated memanfaatkan variabel ukuran." },
+        { "id": "q3", "concept": "Hierarki visual", "question": "Hierarki visual pada peta bertujuan agar:", "choices": ["Semua elemen sama penting", "Elemen penting terbaca lebih dahulu", "Peta tampak penuh warna", "Legenda membesar"], "answer": "B", "explain": "Hierarki visual mengelola perhatian pembaca: informasi utama menonjol, konten pendukung mundur." },
+        { "id": "q4", "concept": "Warna kartografi", "question": "Pemetaan kedalaman sebagai urutan dari hijau muda ke biru tua menggunakan skema warna:", "choices": ["Kualitatif", "Berurutan (sequential)", "Divergen", "Acak"], "answer": "B", "explain": "Nilai berurutan tunggal menuntut skema sequential: kecerahan menurun seiring nilai meningkat." }
+      ]
+    },
+    {
+      "id": "as-gisf-m3",
+      "title": "Kuis Modul 3: Sistem Koordinat",
+      "lessonId": "gisf-m3-l2",
+      "subjectCode": null,
+      "questions": [
+        { "id": "q1", "concept": "Datum dan CRS", "question": "EPSG:4326 mendefinisikan koordinat pada datum:", "choices": ["DGN95", "WGS84", "NAD83", "Regional ETRS89"], "answer": "B", "explain": "EPSG:4326 = WGS84 geografis derajat; DGN95 adalah datum nasional Indonesia (EPSG:23830 untuk UTM 48S).", "prereq": { "lessonId": "gisf-m3-l1", "title": "Koordinat Geografis dan Datum" } },
+        { "id": "q2", "concept": "Proyeksi dan distorsi", "question": "Setiap proyeksi peta selalu memiliki distorsi karena:", "choices": ["Komputer kurang akurat", "Permukaan lengkung bumi dipipihkan ke bidang", "Datum belum ditetapkan", "Lintang dan bujur terbalik"], "answer": "B", "explain": "Tidak ada transformasi lengkung-ke-bidang tanpa distorsi; pilih proyeksi yang mendistribusikan distorsi sesuai tujuan." },
+        { "id": "q3", "concept": "UTM Indonesia", "question": "Indonesia membentang di banyak zona UTM, dari 46N hingga:", "choices": ["47S", "54S", "60S", "44S"], "answer": "B", "explain": "Wilayah Indonesia (dari Aceh sampai Papua) mencakup zona UTM 46N sampai 54S." },
+        { "id": "q4", "concept": "Reprojection", "question": "Menjalankan Export > Save Features As dengan CRS UTM akan:", "choices": ["Hanya mengubah tampilan", "Menulis ulang koordinat data ke CRS baru secara permanen", "Menghapus atribut", "Mengubah data menjadi raster"], "answer": "B", "explain": "Export dengan CRS target melakukan transformasi permanen; on-the-fly hanya merender." }
+      ]
+    },
+    {
+      "id": "as-gisf-m8",
+      "title": "Kuis Modul 8: Analisis Spasial",
+      "lessonId": "gisf-m8-l3",
+      "subjectCode": null,
+      "questions": [
+        { "id": "q1", "concept": "Buffer", "question": "Buffer pada layer dalam CRS EPSG:4326 dengan jarak 25 menghasilkan:", "choices": ["Zona 25 meter", "Zona 25 derajat (tak masuk akal)", "Gagal dengan error", "Zona 25 hektar"], "answer": "B", "explain": "Satuan buffer mengikuti CRS layer; 4326 berunit derajat, sehingga 25 = 25 derajat." },
+        { "id": "q2", "concept": "Overlay", "question": "Operasi yang memotong layer tutupan lahan agar hanya menyisakan area di dalam satu kabupaten adalah:", "choices": ["Intersect", "Clip", "Union", "Dissolve"], "answer": "B", "explain": "Clip memotong input dengan poligon overlay dan mempertahankan atribut input." },
+        { "id": "q3", "concept": "Terrain", "question": "Peta hillshade dibuat dengan azimut 315 dan sudut matahari 45 derajat. Alasan konvensi ini:", "choices": ["Agar file kecil", "Agar bayangan tidak menyesatkan interpretasi relief", "Agar warna lebih indah", "Karena DEMNAS mensyaratkannya"], "answer": "B", "explain": "Konvensi kartografi memilih arah cahaya dari barat laut atas agar relief terbaca alami dan tidak terbalik." },
+        { "id": "q4", "concept": "Pemilihan metode", "question": "Untuk estimasi waktu tempuh ambulance, metode paling tepat dibandingkan buffer adalah:", "choices": ["Buffer tetap", "Analisis jaringan jalan", "Hillshade", "Intersect sederhana"], "answer": "B", "explain": "Waktu tempuh mengikuti jalan rute nyata; buffer mengabaikan jaringan dan penghalang." }
+      ]
+    }
+  ]
+}

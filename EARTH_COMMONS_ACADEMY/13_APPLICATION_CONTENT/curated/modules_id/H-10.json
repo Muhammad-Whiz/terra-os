@@ -1,0 +1,363 @@
+{
+  "code": "H-10",
+  "title": "Land Degradation (Degradasi Lahan)",
+  "nameId": "Degradasi Lahan",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini menelaah tipe, pendorong, penilaian, dan rehabilitasi degradasi lahan dengan lanskap Indonesia sebagai kasus. Tipe degradasi mencakup erosi tanah, salinisasi, pemadatan, depletasi hara, polusi, serta konsep desertifikasi pada lahan kering. Pendorongnya meliputi overcultivation, overgrazing, deforestasi, dan urbanisasi yang dianalisis sebagai penyebab proksimat dan underlying. Metode penilaian berkembang dari pendapat ahli menuju indikator penginderaan jauh dan pengukuran lapangan. Konsep Land Degradation Neutrality beserta indikator SDG 15.3.1 diterapkan pada kasus. Kasus Indonesia mencakup erosi lereng vulkanik, gambut terdegradasi dengan subsiden, lahan pascatambang, dan mangrove terdegradasi. Rehabilitasi membahas revegetasi, struktur konservasi tanah termasuk check dam, serta pemantauan berbasis satelit, ditutup dengan respons kebijakan; pembingkaian keberlanjutan menautkan degradasi dengan produktivitas dan penghidupan.",
+  "deepIntroduction": "Lahan adalah fondasi pertanian, kehutanan, dan penghidupan ratusan juta penduduk Indonesia, sehingga degradasi lahan bukan isu ekologis semata melainkan ancaman langsung terhadap produktivitas dan keamanan pangan. Degradasi berbentuk beragam: erosi yang membawa tanah subur ke hilir, salinisasi pesisir, pemadatan tanah akibat beban mesin, depletasi hara akibat panen berulang, pencemaran logam berat pada lahan pertambangan, hingga penurunan gambut yang turun akibat drainase. Penyebabnya juga berlapis: pendorong proksimat seperti pengolahan berlebihan dan penggembalaan berlebih duduk di atas penyebab underlying seperti ketenagaan tanah, kemiskinan, dan kebijakan yang memihak konversi. Membaca degradasi membutuhkan kemampuan geografi untuk menautkan proses fisik dengan struktur sosial-ekonomi yang memproduksinya.\n\nMetode penilaian degradasi berkembang cepat: dari pendapat ahli yang subjektif menuju indikator satelit seperti tren NDVI dan fraksi lahan gundul, pengukuran lapangan lewat petak erosi dan persamaan USLE, hingga pembingkaian internasional Land Degradation Neutrality dengan indikator SDG 15.3.1 yang menggabungkan tutupan lahan, produktivitas, dan karbon organik tanah. Indonesia menyediakan kasus yang kaya: erosi pada lereng vulkanik yang diolah sayuran intensif, gambut Kalimantan Tengah yang tenggelam akibat saluran drainase warisan proyek megah, lahan pascatambang timah di Bangka, dan mangrove pesisir utara Jawa yang konversi menjadi tambak. Rehabilitasi menuntut pilihan yang sesuai: agroforestri, terrasing, check dam untuk gully, pembasahan gambut, hingga penanaman ulang mangrove. Mahasiswa dilatih merancang program rehabilitasi dan pemantauan yang terukur serta menautkannya dengan kebijakan seperti RHL dan pelaporan UNCCD.",
+  "objectivesId": [
+    "Mengklasifikasi tipe degradasi dan indikator diagnostiknya",
+    "Menganalisis pendorong proksimat dan underlying degradasi",
+    "Menerapkan metode penilaian: ahli, penginderaan jauh, lapangan",
+    "Mengoperasikan konsep LDN dan indikator SDG 15.3.1",
+    "Mengevaluasi kasus degradasi Indonesia lintas lanskap",
+    "Merancang program rehabilitasi dan pemantauan yang terukur"
+  ],
+  "prerequisitesId": [
+    "Ilmu Tanah",
+    "Dasar Penginderaan Jauh (G-01)",
+    "Manajemen Lingkungan (H-02)"
+  ],
+  "conceptsId": [
+    {"term": "Erosi tanah", "en": "Soil erosion", "def": "Perpindahan partikel tanah oleh air atau angin yang melepas lapisan subur dan menimbulkan sedimentasi di hilir."},
+    {"term": "Salinisasi", "en": "Salinization", "def": "Akumulasi garam pada tanah akibat intrusi laut, drainase buruk, atau pengairan yang tidak tepat sehingga menurunkan produktivitas."},
+    {"term": "Pemadatan tanah", "en": "Compaction", "def": "Peningkatan kerapatan tanah akibat beban mesin dan ternak yang mengurangi porositas, perakaran, dan infiltrasi."},
+    {"term": "Depletasi hara", "en": "Nutrient depletion", "def": "Penurunan kandungan unsur hara tanah akibat panen berulang tanpa pengembalian hara yang memadai."},
+    {"term": "Desertifikasi", "en": "Desertification", "def": "Degradasi lahan pada daerah kering, semi-kering, dan kering lembap yang dipicu faktor manusia dan variabilitas iklim menurut UNCCD."},
+    {"term": "USLE", "en": "Universal Soil Loss Equation", "def": "Persamaan yang mengestimasi kehilangan tanah tahunan sebagai perkalian faktor erosivitas, erodibilitas, panjang-kemiringan, tanaman, dan praktik konservasi."},
+    {"term": "LDN", "en": "Land Degradation Neutrality", "def": "Kondisi di mana kehilangan lahan produktif seimbang dengan rehabilitasi lahan terdegradasi sehingga jumlah lahan produktif tidak menurun."},
+    {"term": "SDG 15.3.1", "en": "SDG indicator 15.3.1", "def": "Indikator proporsi lahan terdegradasi yang menggabungkan tiga subindikator: tutupan lahan, produktivitas tanah, dan stok karbon organik tanah."},
+    {"term": "Subsiden gambut", "en": "Peat subsidence", "def": "Penurunan permukaan lahan gambut akibat pengeringan yang mempercepat oksidasi bahan organik dan menurunkan muka permukaan."},
+    {"term": "Check dam", "en": "Check dam", "def": "Struktur penghalang pada alur atau gully yang memperlambat aliran, menahan sedimen, dan mengendalikan perluasan erosi gully."},
+    {"term": "Revegetasi", "en": "Revegetation", "def": "Penanaman ulang vegetasi pada lahan terdegradasi untuk melindungi tanah, memulihkan hara, dan mempercepat pemulihan ekologis."},
+    {"term": "Rehabilitasi lahan", "en": "Land rehabilitation", "def": "Serangkaian tindakan mengembalikan fungsi produktif dan ekologis lahan terdegradasi sesuai potensi dan tujuan penggunaan."}
+  ],
+  "theoriesId": [
+    "Teori proses erosi tanah (USLE/RUSLE): kehilangan tanah dijabarkan sebagai fungsi erosivitas hujan, erodibilitas tanah, geometri lereng, tutupan vegetasi, dan praktik konservasi sehingga faktor dapat dikelola satu per satu.",
+    "Teori spiral degradasi dan ambang: degradasi berlangsung berjenjang dan bisa melampaui ambang yang membuat pemulihan mahal atau mustahil, sehingga intervensi dini bernilai tinggi.",
+    "Kerangka akuntansi LDN: keseimbangan antara kehilangan dan rehabilitasi lahan diukur dengan indikator standar sehingga progres dapat dilaporkan dan diaudit.",
+    "Prinsip ekologi restorasi: pemulihan ekosistem menuntut perbaikan proses seperti hidrologi dan siklus hara, bukan sekadar penanaman vegetasi.",
+    "Ekologi politik narasi degradasi: narasi tentang siapa yang menyebabkan degradasi sering mencerminkan kekuasaan dan bisa mengabaikan pengetahuan petani lokal."
+  ],
+  "applicationsId": [
+    "Pemetaan risiko erosi untuk wilayah sungai",
+    "Prioritisasi restorasi lahan gambut",
+    "Perencanaan rehabilitasi lahan pascatambang",
+    "Pelaporan nasional di bawah UNCCD"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Erosi lereng vulkanik pada hortikultura intensif",
+      "location": "Dataran Tinggi Dieng, Wonosobo, Jawa Tengah",
+      "detail": "Pengolahan sayuran intensif seperti kentang pada lereng vulkanik Dieng menempatkan tanah pada kondisi terbuka saat hujan sehingga erosi alur dan gulley berkembang pada lanskap yang diolah tanpa konservasi memadai. Hilangnya lapisan tanah atas menurunkan produktivitas sekaligus menambah beban sedimen pada waduk hilir. Kasus ini menjadi laboratorium klasik penerapan USLE dan struktur konservasi seperti terras dan rorak."
+    },
+    {
+      "title": "Gambut terdegradasi akibat saluran drainase Mega Rice",
+      "location": "Ex-MRAP, Kalimantan Tengah",
+      "detail": "Saluran drainase lebar yang digali pada era Proyek Lahan Gambut Juta Hektar mengeringkan gambut Kalimantan Tengah, memicu subsiden permukaan, kebakaran berulang, dan emisi karbon jangka panjang. Restorasi kini berupaya menutup dan menambal saluran agar permukaan air tanah gambut naik kembali pada wilayah prioritas restorasi. Kasus ini menunjukkan bagaimana keputusan pembangunan lama memproduksi degradasi yang diturunkan antar generasi."
+    },
+    {
+      "title": "Lahan pascatambang timah di Bangka Belitung",
+      "location": "Bangka Belitung",
+      "detail": "Penambangan timah mengintensifkan penggalian permukaan yang menyisakan lahan terdegradasi dengan tanah tercampur, cekungan air keruh, dan vegetasi asli hilang di Bangka Belitung. Rehabilitasi lahan ex-tambang menghadapi tantangan bahan tanah yang terdegradasi berat serta tekanan perluasan penambangan yang terus berjalan. Kasus ini memperlihatkan kebutuhan rencana rehabilitasi yang dijalankan bersamaan dengan kegiatan penambangan."
+    },
+    {
+      "title": "Mangrove terdegradasi dan konversi tambak pesisir utara Jawa",
+      "location": "Demak dan sekitarnya, pesisir utara Jawa",
+      "detail": "Konversi mangrove menjadi tambak pada pesisir utara Jawa menghilangkan peran mangrove dalam meredam gelombang dan menahan intrusi air laut sehingga abrasi dan banjir rob meluas pada wilayah seperti Demak. Program restorasi termasuk pendekatan hybrid engineering yang memadukan bangunan permeabel dengan penanaman mangrove telah diuji pada wilayah ini. Kasus ini menautkan degradasi mangrove dengan risiko pesisir dan penghidupan nelayan-tambak."
+    }
+  ],
+  "internationalExample": "Degradasi lahan pada kawasan Sahel di Afrika menjadi contoh klasik desertifikasi: pengolahan berlebihan, penggembalaan berlebih, dan variabilitas iklim berpadu menurunkan tutupan vegetasi hingga memicu program gerbang hijau (Great Green Wall) sebagai upaya rehabilitasi berkelanjutan lintas negara. Kasus ini menjadi rujukan utama rezim UNCCD.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Tipe degradasi",
+      "introId": "Klasifikasi tipe degradasi menjadi dasar diagnostik dan pemilihan intervensi yang tepat.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Erosi air dan kehilangan sedimen",
+          "explanationId": "Erosi air berlangsung berjenjang dari percikan, alur, hingga gully yang membawa partikel dan hara menuju sungai serta waduk. Kehilangan tanah atas menurunkan kedalaman tanah dan produktivitas sementara sedimen menekan waduk dan mutu air hilir. Diagnostiknya menandai pola alur, warna aliran, dan akar terbuka pada lereng yang diolah.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Salinisasi dan intrusi pesisir",
+          "explanationId": "Salinisasi timbul saat garam menumpuk pada zona perakaran akibat intrusi laut, drainase buruk, atau pengairan dengan air bergaram. Pada pesisir, eksploitasi air tanah dan penurunan permukaan mempercepat intrusi laut yang merusak sawah. Indikator diagnostik mencakup mutu air sumur, sukar tumbuhnya tanaman, dan kerak garam pada musim kemarau.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Pemadatan dan depletasi hara",
+          "explanationId": "Pemadatan tanah akibat beban mesin dan ternak menurunkan porositas sehingga perakaran dan infiltrasi terhambat dan limpasan meningkat. Depletasi hara terjadi ketika panen berulang membawa keluar unsur hara tanpa pengembalian yang memadai melalui pupuk organik atau rotasi. Keduanya bersifat gelap karena tidak terlihat langsung sehingga sering terlambat diintervensi.",
+          "misconception": "Kesalahan umum adalah menilai degradasi hanya dari kondisi visual permukaan; pemadatan dan depletasi hara membutuhkan pengukuran fisik dan kimia tanah agar tidak terlewat."
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Polusi dan konsep desertifikasi lahan kering",
+          "explanationId": "Polusi lahan mencakup logam berat, residu tambang, dan limbah industri yang menurunkan mutu tanah serta keselamatan pangan. Desertifikasi adalah degradasi pada daerah kering dan semi-kering yang dipicu faktor manusia beserta variabilitas iklim sebagaimana didefinisikan UNCCD. Konsep ini memberi pembingkaian kebijakan internasional meski relevansi pada hampir semua kawasan Indonesia berbeda pada konteksnya yang lembap.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Pendorong degradasi",
+      "introId": "Pendorong degradasi berlapis dari praktik langsung hingga struktur sosial-ekonomi yang memproduksinya.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Overcultivation dan overgrazing",
+          "explanationId": "Pengolahan berlebihan tanpa restorasi hara melepas partikel tanah dan menghabiskan kandungan organik, sementara penggembalaan berlebih memampatkan tanah dan menelan benih vegetasi. Dua pendorong ini menjadi tulang punggung narasi desertifikasi global namun pemicunya sering adalah tekanan kemiskinan dan pasar. Analisisnya harus menautkan praktik dengan insentif yang menggerakannya.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Deforestasi dan tekanan konversi",
+          "explanationId": "Deforestasi melepas perlindungan permukaan tanah sehingga erosi berlipat pada lereng dan gambut terpapar oksidasi saat dikeringkan. Tekanan konversi berakar pada permintaan komoditas seperti sawit, kayu, dan tambang beserta kebijakan perizinan yang memengaruhinya. Geografi memetakan di mana deforestasi terjadi dan siapa yang diberi izin alih-alih sekadar menghitung luas.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Urbanisasi dan soil sealing",
+          "explanationId": "Ekspansi kota menutup permukaan tanah dengan beton dan aspal (soil sealing) yang menghentikan fungsi hidrologi serta menghabiskan lahan subur di dataran aluvial. Kebijakan tata ruang sering membiarkan pertumbuhan kota pada lahan sawah tertinggi produktivitasnya. Konsekuensinya mencakup banjir yang meningkat akibat berkurangnya daerah resapan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Penyebab proksimat versus underlying",
+          "explanationId": "Penyebab proksimat adalah praktik langsung yang menyentuh tanah sedangkan penyebab underlying mencakup tenaga penentu seperti tenurial, kemiskinan, kebijakan, dan pasar. Analisis yang hanya menyentuh proksimat menghasilkan program mitigasi yang terulang tanpa mengubah pendorong struktural. Pembingkaian ini menjadi alat diagnosis kebijakan rehabilitasi.",
+          "misconception": "Kesalahan umum adalah menyalahkan praktik petani semata tanpa melihat pendorong underlying seperti ketenagaan tanah dan kebijakan yang mendorong konversi."
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Metode penilaian",
+      "introId": "Penilaian degradasi bergerak dari penilaian ahli menuju indikator satelit dan pengukuran lapangan yang teruji.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Pendekatan pendapat ahli",
+          "explanationId": "Pendekatan pendapat ahli menilai tingkat degradasi berdasarkan pengalaman penilai terhadap kondisi lapangan dan literatur. Kelebihannya adalah cepat dan murah pada daerah tanpa data, namun subjektivitasnya membuat hasil sulit diulang dan dibandingkan. Penggunaannya disarankan untuk penyaringan awal, bukan dasar kebijakan akhir.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Indikator penginderaan jauh: tren NDVI dan fraksi gundul",
+          "explanationId": "Tren NDVI jangka panjang mendeteksi penurunan produktivitas vegetasi sementara fraksi lahan gundul menandai tanah yang terbuka pada musim hujan. Metode ini memungkinkan pemantauan pada skala nasional dengan data arsip seperti Landsat dan MODIS. Tafsirannya harus diuji terhadap kondisi lapangan karena perubahan tanaman dan musim bisa meniru sinyal degradasi.",
+          "misconception": "Kesalahan umum adalah menafsirkan penurunan NDVI selalu sebagai degradasi tanah; rotasi tanaman, kekeringan, dan perubahan tutupan dapat meniru sinyal yang sama."
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Pengukuran lapangan: petak erosi dan faktor USLE",
+          "explanationId": "Petak erosi terstandar mengukur kehilangan tanah aktual sementara persamaan USLE menggabungkan faktor erosivitas, erodibilitas, geometri lereng, tutupan, dan praktik konservasi. Pengukuran lapangan menjadi dasar kalibrasi model dan validasi indikator satelit. Penilaian yang sahih menggabungkan ketiganya: ahli, satelit, dan pengukuran fisik.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Pemetaan degradasi nasional",
+          "explanationId": "Pemetaan degradasi nasional menyusun peta lahan kritis dengan metode standardisasi yang dikelola antara KLHK dan BPLPPTK. Peta ini menjadi dasar penetapan prioritas rehabilitasi dan pelaporan internasional. Mahasiswa perlu membaca metadata dan metode peta sebelum menggunakannya untuk analisis.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Kerangka LDN",
+      "introId": "Land Degradation Neutrality memberi kerangka internasional untuk mengukur keseimbangan kehilangan dan rehabilitasi lahan.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Definisi LDN",
+          "explanationId": "LDN didefinisikan sebagai kondisi di mana jumlah lahan produktif yang terdegradasi seimbang dengan lahan yang direhabilitasi dalam periode tertentu pada tingkat nasional. Tujuannya menjaga jumlah lahan produktif agar tidak menurun sehingga keputusan pembangunan menghitung kompensasinya. Kerangka ini menjadi komitmen targets SDG 15.3 yang diadopsi banyak negara.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Subindikator SDG 15.3.1",
+          "explanationId": "Indikator SDG 15.3.1 menggabungkan tiga subindikator: status tutupan lahan, produktivitas tanah dari satelit, dan karbon organik tanah. Kombinasi tiga subindikator mengurangi bias dari satu sumber data sekaligus menuntut sistem data nasional yang konsisten. Penilaian dilakukan pada skala kerangka analisis yang ditetapkan negara.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Tutupan lahan, produktivitas, karbon organik tanah",
+          "explanationId": "Perubahan tutupan lahan menangkap konversi pada klasifikasi standar, produktivitas menangkap tren NDVI jangka panjang, dan karbon organik tanah menangkap kehilangan bahan organik yang sulit terlihat dari satelit. Masing-masing memiliki keterbatasan sehingga sinyal degradasi ditetapkan bila ditemukan pada subindikator tertentu. Laporan negara menyebut asumsi dan keterbatasan data secara transparan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Baseline dan penetapan targets",
+          "explanationId": "LDN menuntut baseline yang mengukur kondisi awal pada tahun tertentu sebagai dasar mengukur perubahan menuju targets. Penetapan targets menuntut peta prioritas lokasi rehabilitasi serta kelembagaan yang menanggung kompensasi kehilangan. Proses ini menautkan kebijakan lahan dengan anggaran dan rencana rehabilitasi nasional.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Kasus degradasi Indonesia",
+      "introId": "Lanskap Indonesia menyediakan kasus degradasi yang beragam dari lereng vulkanik hingga gambut dan pesisir.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Erosi lereng pertanian vulkanik",
+          "explanationId": "Lereng vulkanik yang subur menjadi sasaran pengolahan sayuran intensif yang menenteng tanah terbuka saat hujan sehingga erosi meningkat pada lanskap seperti Dieng. Kombinasi kemiringan, hujan erosif, dan tanah yang diolah tanpa konservasi mempercepat kehilangan tanah atas. Rehabilitasi menuntut struktur konservasi dan manajemen tanaman yang diterima petani.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Gambut terdegradasi, drainase, subsiden",
+          "explanationId": "Pengeringan gambut melalui saluran drainase mempercepat oksidasi bahan organik yang menurunkan permukaan lahan dan memicu kebakaran berulang seperti pada ex-MRAP Kalimantan Tengah. Subsiden gambut menuntut pemahaman hidrologi gambut sebelum program rehabilitasi dirancang. Pembasahan melalui canal blocking menjadi intervensi pertama sebelum penanaman.",
+          "misconception": "Kesalahan umum adalah memulai rehabilitasi gambut dengan penanaman sebelum pembasahan; tanpa mengangkat permukaan air tanah, tanaman baru dan gambut tetap terdegradasi."
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Rehabilitasi lahan pascatambang",
+          "explanationId": "Lahan pascatambang seperti ex-tambang timah di Bangka Belitung menampilkan tanah terdegradasi berat yang menuntut rekonstruksi profil tanah sebelum revegetasi. Kewajiban reklamasi diatur regulasi pertambangan beserta jaminan finansial. Praktik baik menautkan rehabilitasi dengan pemanfaatan lahan oleh komunitas di sekitar tambang.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Mangrove terdegradasi dan konversi tambak",
+          "explanationId": "Konversi mangrove menjadi tambak pada pesisir utara Jawa menghilangkan peran perlindungan gelombang dan habitat sehingga abrasi meluas seperti di Demak. Rehabilitasi menuntut hidrologi yang dipulihkan terlebih dahulu, bukan sekadar menanam mangrove pada lokasi yang tidak cocok. Pendekatan hybrid engineering memadukan struktur dengan penanaman pada kondisi berat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Pendekatan rehabilitasi",
+      "introId": "Rehabilitasi memilih tindakan yang sesuai proses degradasi dan konteks sosial-ekonomi lokasi.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Opsi revegetasi dan agroforestri",
+          "explanationId": "Revegetasi memilih spesies lokal atau introduksi yang sesuai kondisi tanah dan tujuan penggunaan, sementara agroforestri memadukan pohon dengan tanaman penghidupan agar kelestarian tidak berkonflik dengan kebutuhan petani. Pilihan spesies menentukan keberhasilan jangka panjang serta kesediaan masyarakat menjaga. Rehabilitasi yang baik menautkan tindakan ekologis dengan insentif penghidupan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Struktur konservasi tanah dan terrasing",
+          "explanationId": "Struktur konservasi seperti terras menurunkan panjang dan kemiringan efektif lereng sehingga limpasan melambat dan infiltrasi meningkat. Pilihan bentuk terras mengikuti kemiringan, jenis tanaman, dan beban kerja petani. Keberlanjutan struktur menuntut perawatan yang menjadi tanggung jawab petani bukan hanya proyek sekali jalan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Check dam dan pengendalian gully",
+          "explanationId": "Check dam menghambat aliran pada gully sehingga sedimen tertahan, dasar gully naik, dan vegetasi dapat berkembang kembali. Desainnya menimbang tinggi bangunan, bahan lokal, dan keberlanjutan perawatan. Rangkaian check dam pada satu alur menghasilkan efek kumulatif yang lebih baik dari satu bangunan besar.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Praktik pembasahan gambut",
+          "explanationId": "Pembasahan gambut dilakukan melalui canal blocking, bendalir, dan sumur bor untuk menaikkan permukaan air tanah sebelum penanaman. Intervensi harus mengikuti topografi dan hidrologi gambut agar air tidak langsung lewat pada alur lain. Monitoring tinggi air menjadi indikator keberhasilan yang dapat dipantau berkala.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Pemantauan dan kebijakan",
+      "introId": "Pemantauan yang berkelanjutan menjadi dasar kebijakan rehabilitasi yang diukur dan diperbaiki.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Sistem pemantauan satelit",
+          "explanationId": "Pemantauan satelit memakai arsip Landsat, Sentinel, dan MODIS untuk mendeteksi perubahan tutupan, tren produktivitas, dan kebakaran pada skala nasional. Platform pemantauan berbasis awan memungkinkan pembaruan rutin pada kegiatan rehabilitasi. Integrasi data satelit dengan data lapangan menjaga kredibilitas indikator.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Program rehabilitasi lahan (RHL)",
+          "explanationId": "Program rehabilitasi lahan dan sosial kehutanan (RHL) menjadi program nasional rehabilitasi hutan dan lahan yang dikombinasikan dengan pemberdayaan masyarakat. Pelaksanaannya pada DAS prioritas dan kawasan rawan kebakaran menautkan rehabilitasi dengan mitigasi bencana. Evaluasi program menuntut indikator yang melampaui jumlah bibit tanam.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Tanggung jawab kelembagaan",
+          "explanationId": "Tanggung jawab rehabilitasi terbagi antara KLHK, kelembagaan kehutanan, pemerintah daerah, dan pelaku usaha yang memiliki kewajiban perizinan. Kejelasan pembagian wewenang menjadi kunci agar program tidak terfragmentasi. Keterlibatan masyarakat lokal menjadi faktor keberlanjutan hasil rehabilitasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Respons kebijakan dan insentif",
+          "explanationId": "Respons kebijakan mencakup peraturan reklamasi, insentif untuk pengelolaan lestari, pembayaran jasa ekosistem, dan targets LDN dalam perencanaan nasional. Kebijakan yang berdaya mengubah pendorong underlying seperti tenurial dan kelembagaan alih-alih hanya mengatur tindakan proksimat. Evaluasi kebijakan menuntut data monitoring yang berkelanjutan.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menjalankan USLE pada DAS lereng vulkanik",
+      "task": "Pilih satu sub-DAS pada lanskap vulkanik, kumpulkan data faktor R, K, LS, C, dan P dari literatur serta peta, hitung kehilangan tanah tahunan per kelas penggunaan lahan, lalu tulis prioritas lokasi konservasi berdasarkan hasilnya."
+    },
+    {
+      "title": "Mendeteksi penurunan produktivitas dari deret NDVI",
+      "task": "Gunakan Google Earth Engine atau citra MODIS untuk membentuk tren NDVI tahunan pada satu wilayah selama dua dekade, identifikasi piksel dengan penurunan signifikan, lalu validasi dengan citra resolusi tinggi atau data lapangan."
+    },
+    {
+      "title": "Menilai subsiden gambut dari data elevasi",
+      "task": "Kumpulkan data elevasi gambut dari dua periode atau literatur terkait, hitung laju penurunan permukaan pada zona drainase berbeda, dan tulis implikasinya bagi desain pembasahan serta proyeksi kebakaran."
+    },
+    {
+      "title": "Merancang tata letak check dam pada gully",
+      "task": "Untuk satu gully aktif, rancang tata letak beberapa check dam bertingkat dengan mempertimbangkan topografi, bahan lokal, dan pola aliran, kemudian tulis estimasi dampaknya pada penahanan sedimen."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan tipe degradasi seperti erosi, salinisasi, pemadatan, dan depletasi hara beserta indikator diagnostik masing-masing.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan penyebab proksimat dan underlying dalam degradasi lahan serta mengapa analisis underlying penting bagi desain kebijakan rehabilitasi?",
+      "type": "konsep"
+    },
+    {
+      "q": "Hitung kehilangan tanah tahunan dengan USLE bila R = 2000, K = 0,2, LS = 2,0, C = 0,5, dan P = 0,4, lalu tentukan perubahan hasil bila praktik konservasi mengurangi C menjadi 0,1.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi kerangka LDN dan indikator SDG 15.3.1 sebagai alat kebijakan rehabilitasi lahan Indonesia, termasuk kekuatan dan keterbatasan subindikatornya.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang program rehabilitasi untuk lahan gambut terdegradasi ex-MRAP Kalimantan Tengah yang menautkan hidrologi, vegetasi, dan penghidupan masyarakat, beserta indikator pemantauannya.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menilai degradasi hanya dari kondisi visual permukaan tanpa pengukuran fisik dan kimia tanah.",
+    "Menafsirkan penurunan NDVI selalu sebagai degradasi tanah tanpa menguji rotasi tanaman dan variasi iklim.",
+    "Memulai rehabilitasi gambut dengan penanaman sebelum pembasahan sehingga hasilnya tidak bertahan.",
+    "Menyalahkan praktik petani semata tanpa melihat pendorong underlying seperti tenurial dan kebijakan konversi.",
+    "Mengukur keberhasilan rehabilitasi dari jumlah bibit tanam alih-alih dari pertumbuhan, tutupan, dan pemulihan fungsi tanah."
+  ],
+  "conceptualSummary": "Degradasi lahan adalah proses berlapis yang menautkan proses fisik seperti erosi dan salinisasi dengan pendorong struktural seperti tenurial dan kebijakan konversi. Penilaian yang sahih menggabungkan pendapat ahli, indikator satelit, dan pengukuran lapangan, dengan kerangka LDN dan indikator SDG 15.3.1 sebagai standar internasional yang dapat dilaporkan. Kasus Indonesia memperlihatkan keragaman lanskap: erosi lereng vulkanik Dieng, gambut terdegradasi ex-MRAP, lahan pascatambang timah Bangka, dan mangrove yang konversi menjadi tambak di pesisir utara Jawa. Rehabilitasi yang bertahan harus menangani hidrologi dan pendorong underlying, bukan sekadar menanam vegetasi. Pemantauan satelit dan kebijakan seperti RHL serta targets LDN menjadi tulang punggung pengelolaan yang dapat dievaluasi secara berkala.",
+  "textbooks": [
+    "Morgan, R. P. C. (2005). Soil Erosion and Conservation (3rd ed.). Blackwell Publishing.",
+    "Barrow, C. J. (1991). Land Degradation: Development and Breakdown of Terrestrial Environments. Cambridge University Press.",
+    "Johnson, D. L., & Lewis, L. A. (1995). Land Degradation: Creation and Destruction. Blackwell.",
+    "Hudson, N. (1995). Soil Conservation (3rd ed.). Iowa State University Press.",
+    "Hillel, D. (2008). Soil in the Environment: Crucible of Terrestrial Life. Academic Press."
+  ],
+  "software": [
+    "QGIS",
+    "RUSLE tools",
+    "Google Earth Engine",
+    "R/Excel"
+  ],
+  "competenciesId": [
+    "Mendiagnosis tipe degradasi dari bukti lapangan dan data",
+    "Menerapkan penilaian USLE dan penginderaan jauh",
+    "Menghitung indikator LDN untuk pelaporan",
+    "Merancang tindakan rehabilitasi yang sesuai proses degradasi",
+    "Menautkan pemantauan dengan program kebijakan rehabilitasi"
+  ],
+  "finalCompetency": "Mahasiswa mampu mendiagnosis, menilai, dan merancang rehabilitasi degradasi lahan Indonesia dengan metode yang teruji dan terhubung ke kebijakan."
+}

@@ -1,0 +1,144 @@
+{
+ "code": "D-10",
+ "division": "Geology and Earth Sciences",
+ "title": "Geological Mapping (Pemetaan Geologi)",
+ "level": "S1 undergraduate core (field-intensive)",
+ "semester": "Typically Semester 5-6",
+ "credits": "2-3 SKS",
+ "description": "Geological Mapping trains the craft of observing, recording, and synthesizing geology in the field. The course teaches the elements of geological maps - base maps, lithological and structural symbols, legends, and cross-sections - and field techniques: compass-clinometer use, strike-and-dip measurement, outcrop description and logging, sample selection, and GPS-based traverse mapping. Students learn to distinguish lithological and structural units, construct geological cross-sections from map data using structure contours and the three-point problem, and iterate from field observations to interpretive maps and reports. The course surveys geological survey methods from systematic national programs to resource-scale mapping and reviews Indonesian standards, including the Geological Survey Institute's systematic quadrangle mapping and the 1:25,000 high-resolution geological map program of Badan Geologi, preparing students for field mapping responsibilities in industry and government.",
+ "objectives": [
+  "Produce geological maps at defined scales and standards",
+  "Measure orientations accurately with a compass-clinometer",
+  "Describe and log outcrops systematically",
+  "Construct geological cross-sections from field data",
+  "Interpret maps for exploration and engineering purposes"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Structural Geology",
+  "Stratigraphy"
+ ],
+ "topics": [
+  {
+   "title": "Elements of Geological Maps",
+   "subtopics": [
+    "Base maps and topographic control",
+    "Lithological units and symbols",
+    "Structural symbols and orientations",
+    "Legend, scale, and marginalia",
+    "Color and pattern conventions"
+   ]
+  },
+  {
+   "title": "Field Mapping Techniques",
+   "subtopics": [
+    "Traverse and outcrop-based strategies",
+    "Notebook conventions and sketches",
+    "GPS and smartphone position fixing",
+    "Airphoto and satellite pre-mapping",
+    "Mapping scale selection"
+   ]
+  },
+  {
+   "title": "Compass-Clinometer and Measurements",
+   "subtopics": [
+    "Strike and dip measurement",
+    "Trend and plunge of lines",
+    "Field notation systems",
+    "Azimuth versus quadrant conventions",
+    "Error sources and cross-checking"
+   ]
+  },
+  {
+   "title": "Outcrop Description and Sampling",
+   "subtopics": [
+    "Outcrop logging structure",
+    "Lithology, contacts, and weathering",
+    "Structural data collection",
+    "Sample selection and labeling",
+    "Photography with scale references"
+   ]
+  },
+  {
+   "title": "Cross-Sections and Interpretation",
+   "subtopics": [
+    "Choosing section lines",
+    "Projecting dips and structure contours",
+    "Constructing subsurface geometry",
+    "Three-point problem practice",
+    "Uncertainty and alternative interpretations"
+   ]
+  },
+  {
+   "title": "Survey Methods and Indonesian Standards",
+   "subtopics": [
+    "Systematic geological survey programs",
+    "Geological Survey Institute quadrangle mapping",
+    "1:25,000 high-resolution mapping (Badan Geologi)",
+    "Sheet conventions and publication standards",
+    "Reporting and map compilation"
+   ]
+  }
+ ],
+ "concepts": [
+  "Geological map",
+  "Strike and dip",
+  "Lithological unit",
+  "Outcrop",
+  "Traverse",
+  "Structure contour",
+  "Three-point problem",
+  "Cross-section",
+  "Quadrangle sheet",
+  "Field notebook"
+ ],
+ "theories": [
+  "Superposition applied to mapping",
+  "Structure contour method",
+  "Three-point problem geometry",
+  "Map projection and georeferencing principles",
+  "Uniformitarian reasoning in field interpretation"
+ ],
+ "applications": [
+  "Mineral exploration mapping",
+  "Engineering geology site mapping",
+  "Geothermal field characterization",
+  "Hazard and land-use support mapping"
+ ],
+ "labs": [
+  "Strike-and-dip measurement drills",
+  "Three-point problem exercises",
+  "Cross-section construction from maps",
+  "Outcrop sketching workshop"
+ ],
+ "fieldwork": [
+  "Multi-day supervised geological mapping exercise",
+  "Independent quadrangle-scale mapping project"
+ ],
+ "software": [
+  "QGIS",
+  "ArcGIS Pro",
+  "Stereonet (Allmendinger)",
+  "FieldMove Clino (digital field mapping)",
+  "Google Earth Pro"
+ ],
+ "textbooks": [
+  "Compton, R. R. (1985). Geology in the Field. Wiley.",
+  "Lisle, R. J., Brabham, P., & Barnes, J. W. (2011). Basic Geological Mapping (5th ed.). Wiley.",
+  "McClay, K. R. (1987). The Mapping of Geological Structures. Wiley.",
+  "Maltman, A. (1990). Geological Maps: An Introduction. Chapman & Hall.",
+  "Butler, B. C. M., & Bell, A. M. (1988). Interpretation of Geological Maps. Longman."
+ ],
+ "competencies": [
+  "Operate a compass-clinometer accurately",
+  "Describe and log outcrops systematically",
+  "Produce field geological maps at set scales",
+  "Construct geological cross-sections",
+  "Compile maps to Indonesian survey standards"
+ ],
+ "advanced": [
+  "Digital field mapping workflows",
+  "Structural mapping in complex terrains",
+  "Three-dimensional geological modeling"
+ ]
+}

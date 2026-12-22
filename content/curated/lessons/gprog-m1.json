@@ -1,0 +1,196 @@
+{
+  "moduleId": "gprog-m1",
+  "lessons": [
+    {
+      "id": "gprog-m1-l1",
+      "title": "Ekosistem Python Geospasial dan GeoPandas",
+      "minutes": 30,
+      "objectives": [
+        "Menjelaskan susunan ekosistem Python geospasial dan peran tiap pustaka utama.",
+        "Menyiapkan lingkungan kerja yang terisolasi dan merekam dependensi proyek.",
+        "Membaca lapisan vektor dengan GeoPandas, memeriksa CRS, dan mereproyeksi.",
+        "Melakukan buffer, perhitungan luas, dan spatial join dengan sjoin.",
+        "Menyajikan peta kerja cepat dengan matplotlib."
+      ],
+      "prerequisites": [
+        "Menyelesaikan jalur Dasar-dasar GIS (vektor, CRS, kueri spasial)",
+        "Pemahaman dasar Python: variabel, fungsi, dan import"
+      ],
+      "keyConcepts": [
+        {
+          "term": "GeoPandas",
+          "definition": "Pustaka yang memperluas pandas dengan GeoSeries dan GeoDataFrame sehingga operasi spasial ditulis seperti operasi tabel."
+        },
+        {
+          "term": "Shapely",
+          "definition": "Mesin geometri di balik GeoPandas: objek titik, garis, poligon beserta operasi buffer, irisan, dan union."
+        },
+        {
+          "term": "Fiona dan pyogrio",
+          "definition": "Pembaca dan penulis format berkas berbasis driver GDAL/OGR yang menghubungkan GeoPandas dengan shapefile, GeoPackage, dan GeoJSON."
+        },
+        {
+          "term": "Rasterio",
+          "definition": "Pustaka raster berbasis GDAL yang membuka, membaca band, menulis, dan memproses grid beserta profil metadata."
+        },
+        {
+          "term": "Reproyeksi",
+          "definition": "Mengubah koordinat antar CRS dengan to_crs() (vektor) atau reproject (raster); prasyarat perbandingan antar lapisan."
+        },
+        {
+          "term": "Lingkungan (environment)",
+          "definition": "Ruang kerja Python terisolasi dengan versi pustaka tetap yang direkam agar analisis dapat direproduksi."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Mengapa Python untuk Geospasial",
+          "level": 1,
+          "contentMd": "Antarmuka klik (QGIS) sangat baik untuk eksplorasi, tetapi alur kerja yang berulang (unduh, bersihkan, hitung, petakan, ulangi tiap bulan) cepat menjadi beban. Python mengubah alur itu menjadi skrip: langkah tertulis, dapat dijalankan ulang apa adanya, dapat diuji, dan dapat dijadwalkan. Skrip adalah bentuk paling murni dari reproduksibilitas yang dibangun sejak gisf-m5-l1.\n\nEkosistemnya terkait rapat: GDAL/OGR adalah pustaka C++ yang menjadi mesin baca-tulis format; GEOS menjadi mesin operasi geometri; Shapely menyediakan objek geometri dan operasi topologinya (di GeoPandas kini dijalankan cepat oleh Shapely 2.0); GeoPandas menyusun semuanya dalam tabel seperti pandas; Rasterio membuka raster dengan profil metadata; matplotlib dan folium menyajikan hasil. Anda tidak perlu menguasai semuanya sekaligus: GeoPandas dan Rasterio menutup sebagian besar kebutuhan analisis dasar.\n\nPrinsip pembelajaran: baca pesan galat dengan tenang. Galat paling umum (CRS tidak cocok, geometri invalid, path salah) sudah Anda kenal konsepnya dari modul sebelumnya; Python hanya menyatakannya dengan bahasa berbeda. Kebiasaan terbaik: jalankan potongan kecil, cek keluaran, baru maju; bukan menulis panjang lalu menjalankan semua sekaligus.\n\nKaitan jalur: kemampuan skrip ini yang nanti menghubungkan basis data (gdm-m1), analisis kesesuaian (span-m1), dan peta web (webgis-m1) menjadi satu alur kerja terintegrasi."
+        },
+        {
+          "id": "s2",
+          "heading": "Lingkungan Kerja dan Pemasangan",
+          "level": 2,
+          "contentMd": "Pustaka geospasial berantai ke pustaka sistem (GDAL, GEOS, PROJ), sehingga pemasangan sembarangan sering gagal. Praktik yang disarankan: satu lingkungan terisolasi per proyek, dibuat dengan conda atau venv. Dengan conda:\n\n```bash\nconda create -n geo -c conda-forge python geopandas rasterio matplotlib jupyter\nconda activate geo\n```\n\nKanal conda-forge mengemas biner yang cocok antar pustaka, menghindari konflik versi yang lazim terjadi pada pip di mesin Windows. Kebiasaan profesional: simpan daftar dependensi proyek (environment.yml atau requirements.txt) di folder proyek (gisf-m6-l1), sebutkan versinya, dan buat ulang lingkungan dari daftar itu bila pindah mesin. Analisis tanpa rekaman versi pustaka tidak dapat direproduksi sepenuhnya, karena keluaran bisa berubah antar versi.\n\nPilih editor sesuai tahap: Jupyter Notebook atau JupyterLab untuk eksplorasi bertahap (sel per sel, visual cepat); skrip .py untuk alur yang akan diulang. Keduanya sah; keduanya harus akhirnya disimpan di folder proyek bersama datanya.\n\nTerakhir: jalankan kode dari folder proyek dan pakai path relatif; path absolut dengan nama folder personal akan memecah skrip saat dibagikan ke rekan tim atau dinilai dosen. Folder 01_data_mentah hingga 05_dokumen dari gisf-m6-l1 menjadi kerangka path yang konsisten di dalam skrip."
+        },
+        {
+          "id": "s3",
+          "heading": "GeoPandas: Membaca, Memeriksa, dan Mereproyeksi",
+          "level": 3,
+          "contentMd": "GeoPandas membaca lapisan seperti pandas membaca tabel:\n\n```python\nimport geopandas as gpd\n\ngdf = gpd.read_file('data/02_data_bersih/batas_kecamatan.gpkg')\nprint(gdf.shape, gdf.crs)\nprint(gdf.geom_type.value_counts())\n```\n\nPeriksa tiga hal segera setelah membaca: gdf.shape (jumlah baris), gdf.crs (CRS geometri), dan jenis geometri. Kebiasaan ini menangkap sebagian besar masalah sejak awal, terutama CRS yang tidak terdefinisi atau berkas yang muat tidak lengkap.\n\nReproyeksi satu baris:\n\n```python\ngdf_utm = gdf.to_crs(32748)\n```\n\nPerhatikan perbedaannya: to_crs menghitung ulang koordinat ke CRS baru (setara reproject pada gisf-m3-l4), sedangkan set_crs hanya menempel label tanpa mengubah koordinat dan hampir selalu salah dipakai pemula. Simpan hasil kerja:\n\n```python\ngdf_utm.to_file('data/03_analisis/kecamatan_utm48s.gpkg', driver='GPKG')\n```\n\nGeoPandas membaca puluhan format lewat driver GDAL/OGR: GeoPackage, GeoJSON, shapefile. Ingat disiplin format dari gisf-m6-l1: GeoJSON memaksa WGS84; GeoPackage mempertahankan CRS dan atribut lebih setia, maka jadikan GeoPackage format kerja utama dan shapefile hanya saat penerima menuntutnya."
+        },
+        {
+          "id": "s4",
+          "heading": "Operasi Spasial: Luas, Buffer, dan sjoin",
+          "level": 4,
+          "contentMd": "Dalam CRS meter, operasi kuantitatif bermakna fisik:\n\n```python\ngdf_utm['luas_ha'] = gdf_utm.area / 10000\ngdf_utm['pusat'] = gdf_utm.centroid\nradius = gdf_puskesmas.buffer(3000)  # 3.000 meter\n```\n\nSpatial join meniru alat QGIS dalam kode:\n\n```python\nhasil = gpd.sjoin(kecamatan_utm, puskesmas_utm, how='left', predicate='within')\nn = hasil.groupby('nama_kec').size()\n```\n\nsjoin menempelkan atribut berdasarkan predikat spasial (intersects, within, contains); how='left' menjaga kecamatan tanpa puskesmas, sama seperti LEFT JOIN pada gdm-m1-l2. Setelahnya agregasi pandas (groupby) menghasilkan jumlah puskesmas per kecamatan siap dijoin balik ke poligon.\n\nGeometri kelas Shapely dapat langsung dipakai:\n\n```python\nfrom shapely import from_wkt\np = from_wkt('POINT (107.61 -6.91)')\n```\n\nBuffer pada geometri derajat menghasilkan derajat, bukan meter; kesalahan satuan yang sama dengan gisf-m8-l1 kini muncul dalam satu baris kode. Geometri invalid ditangani sebelum analisis: gdf.geometry = gdf.geometry.make_valid(), lalu cek gdf.geometry.is_valid.all(). Disiplin yang sama (satuan, CRS, validitas) berpindah dari menu klik ke teks kode; karenanya pemeriksaan yang dulu dilakukan mata, kini ditulis eksplisit di skrip."
+        },
+        {
+          "id": "s5",
+          "heading": "Peta Kerja Cepat dengan matplotlib",
+          "level": 5,
+          "contentMd": "GeoPandas terintegrasi matplotlib sehingga peta kerja lahir dua baris:\n\n```python\nax = kecamatan.plot(color='white', edgecolor='0.6', figsize=(8, 8))\npuskesmas.plot(ax=ax, color='crimson', markersize=12)\n```\n\nMenggunakan ax yang sama meletakkan dua lapisan dalam satu sistem koordinat; kecamatan dipetakan dahulu sebagai latar. Parameter penting: column= untuk warna menurut kolom (choropleth), legend=True, scheme='quantiles' (butuh mapclassify), dan cmap dari palet ColorBrewer. Peta kerja bukan peta final; ia untuk mengecek pola: apakah kepadatan tinggi ada di perkotaan, apakah titik jatuh di dalam wilayah, apakah lapisan saling menutup di lokasi yang benar.\n\nCek visual yang wajib sebelum analisis: (1) lapisan menutup di lokasi yang benar (bila tidak, CRS salah: pengingat gisf-m3); (2) pola masuk akal terhadap pengetahuan ruang (pengingat gisf-m9-l5); (3) geometri tidak kosong atau eksentrik.\n\nSimpan gambar:\n\n```python\nplt.savefig('data/04_peta/kerja_kepadatan.png', dpi=150, bbox_inches='tight')\n```\n\nUntuk peta final dengan judul, legenda rapi, dan skala, pindah ke Print Layout QGIS; kode Python paling efisien untuk iterasi analisis, bukan untuk tata letak akhir. Beri judul dan keterangan pada setiap gambar kerja yang disimpan agar enam bulan kemudian Anda tahu gambar itu versi data mana."
+        },
+        {
+          "id": "s6",
+          "heading": "Praktik Baik Skrip Geospasial",
+          "level": 6,
+          "contentMd": "Skrip geospasial yang baik punya anatomi tetap: header komentar (tujuan, penulis, tanggal, sumber data), bagian konstanta (path, CRS target, ambang), bagian muat, proses, simpan. Konstanta di atas membuat perubahan cukup satu tempat; path ditulis relatif terhadap root proyek.\n\nAturan kualitas: (1) periksa CRS setiap lapisan sebelum operasi antar lapisan; (2) tangani nodata dan geometri invalid eksplisit; (3) cetak ringkasan setiap tahap (jumlah baris, luas total) sebagai bukti bahwa tidak ada yang hilang diam-diam; (4) simpan hasil antara di 03_analisis, jangan menimpa data bersih di 02_data_bersih (disiplin gisf-m6-l1).\n\nReproduksibilitas: sematkan tanggal unduhan data di komentar, simpan environment.yml, dan beri versi skrip. Alur kerja yang sudah stabil dapat dijadwalkan (cron atau penjadwal) untuk pemutakhiran berkala; skrip yang dijadwalkan wajib menulis log berjalan (tanggal, parameter, jumlah baris) agar kegagalan terdeteksi tanpa menunggu keluhan.\n\nTerakhir, sikap terhadap cuplikan kode dari internet atau alat bantu AI: jalankan, pahami baris per baris, dan uji keluarannya terhadap pengetahuan ruang Anda; kode yang bekerja pada data orang lain bisa salah senyap pada data Anda. Kompetensi inti tetap spasial: Python hanya mengucapkannya ulang dengan tata bahasa yang dapat diulang mesin, dan pemahaman Anda atas CRS, satuan, dan kualitas data-lah yang menjaga hasil tetap benar."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Skrip Analisis Kepadatan Puskesmas",
+        "prompt": "Tulis satu skrip Python yang: (a) membaca batas_kecamatan.gpkg (WGS84) dan titik_puskesmas.gpkg (WGS84); (b) mereproyeksi keduanya ke EPSG:32748; (c) menghitung luas hektare tiap kecamatan; (d) menghitung jumlah puskesmas per kecamatan dengan sjoin dan groupby (kecamatan tanpa puskesmas tetap muncul dengan 0); (e) membuat peta kerja choropleth jumlah puskesmas dengan legend; (f) menyimpan tabel hasil ke CSV dan peta ke PNG. Tulis pula 3 baris komentar di header skrip dan sebutkan 2 pemeriksaan yang harus dilakukan setelah read_file.",
+        "hints": [
+          "sjoin dengan how='left' menjaga baris kiri; setelahnya groupby().size() lalu fillna(0) saat dijoin balik.",
+          "Luas hektare hanya benar setelah to_crs ke zona UTM yang tepat."
+        ],
+        "solution": "Skrip contoh:\n\n```python\n# Analisis kepadatan puskesmas per kecamatan\n# Data: batas kecamatan RBI (gpkg), puskesmas kompilasi (gpkg); diunduh 20240715\nimport geopandas as gpd\nimport matplotlib.pyplot as plt\n\nkec = gpd.read_file('data/02_data_bersih/batas_kecamatan.gpkg')\npuk = gpd.read_file('data/02_data_bersih/titik_puskesmas.gpkg')\n# pemeriksaan wajib: jumlah baris dan CRS\nprint(kec.shape, kec.crs); print(puk.shape, puk.crs)\n\nkec = kec.to_crs(32748); puk = puk.to_crs(32748)\nkec['luas_ha'] = kec.area / 10000\n\njoin = gpd.sjoin(kec[['nama_kec', 'geometry']], puk, how='left', predicate='within')\nn = join.groupby('nama_kec').size().rename('jumlah_puskesmas')\nkec = kec.merge(n, on='nama_kec', how='left')\nkec['jumlah_puskesmas'] = kec['jumlah_puskesmas'].fillna(0)\n\nax = kec.plot(column='jumlah_puskesmas', legend=True, cmap='OrRd', edgecolor='0.5')\nplt.savefig('data/04_peta/puskesmas_per_kec.png', dpi=150, bbox_inches='tight')\nkec[['nama_kec', 'luas_ha', 'jumlah_puskesmas']].to_csv('data/03_analisis/hasil.csv', index=False)\n```\n\nPemeriksaan setelah read_file: gdf.shape (tidak ada baris hilang saat muat) dan gdf.crs (CRS terdefinisi dan sesuai dokumentasi); jenis geometri juga diperiksa bila formatnya campuran. Catatan: bila beberapa puskesmas tepat di garis batas, predicate='within' bisa melewatkannya; alternatif 'intersects' dengan keputusan yang dinyatakan di komentar skrip."
+      },
+      "references": [
+        "GeoPandas Project. GeoPandas Documentation: geopandas.org.",
+        "Shapely Project. Shapely Documentation: shapely.readthedocs.io.",
+        "Rasterio Project. Rasterio Documentation: rasterio.readthedocs.io.",
+        "GDAL/OGR. GDAL Documentation: gdal.org.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+      ]
+    },
+    {
+      "id": "gprog-m1-l2",
+      "title": "Rasterio: Membuka, Menghitung, dan Menulis Raster",
+      "minutes": 30,
+      "objectives": [
+        "Membuka raster dengan Rasterio dan memahami objek dataset beserta profilenya.",
+        "Membaca band ke array numpy dan menangani nodata dengan mask.",
+        "Menghitung NDVI dari Landsat atau Sentinel-2 dengan matematika titik mengambang yang benar.",
+        "Menulis raster hasil ke berkas dengan profil yang disesuaikan.",
+        "Menerapkan pembacaan jendela (window) dan pemeriksaan hasil pada raster besar."
+      ],
+      "prerequisites": [
+        "Menyelesaikan gprog-m1-l1 (GeoPandas dan lingkungan kerja)",
+        "Memahami data raster, band, dan nodata (gisf-m4-l2)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Dataset rasterio",
+          "definition": "Objek yang membuka berkas raster dan menyediakan profil (CRS, transformasi, ukuran, tipe) beserta band sebagai array numpy."
+        },
+        {
+          "term": "Transformasi afinitas",
+          "definition": "Matriks yang menghubungkan indeks piksel (baris, kolom) dengan koordinat bumi; kunci georeferensi array."
+        },
+        {
+          "term": "Nodata dan mask",
+          "definition": "Nilai khusus yang menandai piksel tanpa data; dibaca eksplisit agar tidak ikut perhitungan."
+        },
+        {
+          "term": "Tipe data float",
+          "definition": "NDVI dan indeks spektral lain memerlukan perhitungan titik mengambang; pembagian bilangan bulat menghancurkan hasil."
+        },
+        {
+          "term": "Resampling",
+          "definition": "Mengubah resolusi grid dengan metode tertentu (nearest untuk kategori, bilinear untuk kontinu) melalui reproject."
+        },
+        {
+          "term": "Window reading",
+          "definition": "Membaca sebagian raster (jendela) agar memori hemat pada berkas besar."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Dataset Rasterio dan Profil",
+          "level": 1,
+          "contentMd": "Rasterio membuka raster sebagai objek dataset yang membungkus GDAL:\n\n```python\nimport rasterio\n\nsrc = rasterio.open('data/01_data_mentah/demnas_kabx.tif')\nprint(src.profile)\n```\n\nProfil berisi kamus penting: driver, width, height, count (jumlah band), dtype, crs, transform, dan nodata. Transformasi afinitas menghubungkan (baris, kolom) array ke koordinat bumi; dua raster hanya dapat digabung bila gridnya serasi, prinsip yang sama dengan span-m1-l5.\n\nsrc.read(1) mengembalikan band 1 sebagai array numpy; src.read() tanpa argumen mengembalikan semua band. Bentuk array (band, baris, kolom) dan operasi numpy berlaku penuh: np.nanmin untuk statistik, np.unique untuk raster kategori, dan histogram untuk mengecek sebaran nilai sebelum analisis.\n\nKebiasaan sehat: cetak profil dan statistik sederhana setiap kali membuka raster baru (rentang nilai, CRS, nodata). Raster yang CRS-nya 4326 tetapi dianggap meter, atau yang nodata-nya 0 padahal 0 adalah nilai sah, adalah dua galat yang paling sering menyelinap ke analisis tanpa terasa.\n\nPerhatikan pula perbedaan membaca mentah dan bermask: src.read(1) menghasilkan array biasa berisi nilai nodata apa adanya, sedangkan src.read(1, masked=True) menghasilkan array bermask numpy yang mengabaikan piksel nodata secara otomatis; pilih salah satu secara sadar dan konsisten sepanjang skrip."
+        },
+        {
+          "id": "s2",
+          "heading": "NDVI: Matematika yang Benar dan Mask Nodata",
+          "level": 2,
+          "contentMd": "NDVI = (NIR - Red) / (NIR + Red) adalah indeks vegetasi paling lazim: nilai mendekati 1 menunjuk vegetasi sehat, mendekati 0 tanah terbuka, dan negatif air. Landsat 8/9 OLI memakai band 5 (NIR) dan band 4 (Red) pada resolusi 30 m; Sentinel-2 MSI memakai band 8 (NIR) dan band 4 (Red) pada 10 m.\n\nDua galat klasik Python. Pertama, membaca band sebagai bilangan bulat lalu membagi; pembagian bulat menghancurkan hasil. Solusinya konversi float dulu:\n\n```python\nred = src.read(4).astype('float32')\nnir = src.read(8).astype('float32')\n```\n\nKedua, pembagian nol pada piksel gelap (nir + red = 0) menghasilkan nan atau galat; tangani dengan where:\n\n```python\nnp.seterr(divide='ignore', invalid='ignore')\nndvi = np.where((nir + red) == 0, np.nan, (nir - red) / (nir + red))\n```\n\nSelain itu, piksel nodata harus dibawa: gunakan src.read(1, masked=True) atau buat mask dari read_masks, lalu pastikan nan tidak ikut statistik (np.nanmean, bukan np.mean).\n\nHasil NDVI diperiksa rentangnya (lazimnya minus 1 sampai 1; nilai di luar itu menandakan reflektan belum dikalibrasi ke surface reflectance atau band salah urutan). Statistik ringkas per kelas tutupan lahan (dipotong dengan poligon) menjadi cara tercepat menguji apakah NDVI berperilaku sesuai pengetahuan ruang sebelum dipakai analisis lebih jauh."
+        },
+        {
+          "id": "s3",
+          "heading": "Menulis Raster Hasil dengan Profil",
+          "level": 3,
+          "contentMd": "Kegagalan proses geospasial paling sering terjadi di tahap keluaran: array dihitung benar tetapi ditulis tanpa georeferensi sehingga tidak bisa diletakkan di peta. Rasterio menulis dengan menyalin profil sumber lalu mengubah yang berbeda:\n\n```python\nprofile = src.profile.copy()\nprofile.update(dtype='float32', count=1, nodata=np.nan, compress='deflate')\nwith rasterio.open('data/03_analisis/ndvi_202407.tif', 'w', **profile) as dst:\n    dst.write(ndvi.astype('float32'), 1)\n```\n\nKunci: **profile membawa crs dan transformasi dari sumber sehingga keluaran menempati posisi bumi yang tepat; tanpa itu, array tidak berpangkal tumpu. dtype dan nodata disesuaikan (float32 untuk NDVI dengan nan sebagai nodata).\n\nUntuk raster kategori hasil klasifikasi, dtype int16 atau int32 dan nodata dipilih di luar kelas sah; nodata 0 pada raster yang 0 adalah kelas sah (misalnya kelas air) adalah konflik yang harus dihindari sejak desain skema kelas.\n\nPengecekan akhir yang wajib: buka kembali keluaran dengan rasterio, bandingkan crs dan transform dengan sumber, hitung persentase piksel nan, dan baca potongan kecil (window) untuk dicek visual dengan matplotlib imshow. Pemeriksaan dua menit ini menangkap galat profil yang kalau lolos akan meracuni seluruh analisis lanjutan, karena raster tanpa georeferensi tidak menolak dibuka; ia hanya membawa salah posisi diam-diam."
+        },
+        {
+          "id": "s4",
+          "heading": "Memproses Raster Besar: Window dan Resampling",
+          "level": 4,
+          "contentMd": "Raster nasional berukuran besar tidak selalu muat di memori laptop. Rasterio menyediakan window: baca hanya area yang dibutuhkan:\n\n```python\nfrom rasterio.windows import Window\n\nw = Window(col_off, row_off, width, height)\narr = src.read(1, window=w)\n```\n\nPerhitungan wilayah dari poligon memakai rasterio.mask.mask:\n\n```python\nfrom rasterio.mask import mask\n\narr, trf = mask(src, [geom], crop=True, filled=True, nodata=np.nan)\n```\n\nFungsi ini memotong raster ke batas poligon dan mengembalikan array plus transformasi baru; inilah alat statistik zona yang paling sering dipakai (rata-rata NDVI per desa, luas kelas tutupan lahan per kecamatan).\n\nResampling antar grid memakai rasterio.warp.reproject dengan Resampling.nearest untuk kategori dan Resampling.bilinear untuk kontinu, disiplin resampling dari gisf-m4-l2; target dapat berupa grid raster lain atau resolusi baru.\n\nKebiasaan hemat: proses per jendela atau per poligon, agregasi hasil dalam tabel, dan simpan raster antara hanya bila diperlukan analisis lanjut. Untuk kebutuhan statistik per wilayah, hasil akhir lazimnya tabel CSV, bukan raster baru. Terakhir, catat profil setiap keluaran di log (tanggal, sumber, parameter) agar alur terbaca kembali tanpa membongkar skrip."
+        },
+        {
+          "id": "s5",
+          "heading": "Integrasi Vektor dan Raster dalam Satu Skrip",
+          "level": 5,
+          "contentMd": "Kekuatan Python terletak pada integrasi: satu skrip memuat poligon (GeoPandas), memotong raster (Rasterio), dan menghasilkan tabel statistik (pandas). Pola kerja contoh: hitung rata-rata NDVI per desa.\n\nLangkahnya: (1) baca poligon desa, reproject ke CRS raster bila beda; (2) untuk tiap desa, potong NDVI dengan rasterio.mask.mask dan hitung np.nanmean; (3) kumpulkan hasil di list, jadikan DataFrame, simpan CSV, dan join balik ke poligon untuk choropleth.\n\n```python\nfor _, row in desa_utm.iterrows():\n    arr, _ = mask(src_ndvi, [row.geometry], crop=True, filled=True, nodata=np.nan)\n    rata = np.nanmean(arr)\n    hasil.append({'nama_desa': row['nama_desa'], 'ndvi_rata': rata})\n```\n\nPola ini menuntut tiga disiplin yang sudah Anda pelajari: CRS serasi sebelum memotong (to_crs), nodata dibawa agar rata-rata tidak bias (nanmean), dan geometri invalid diperbaiki dulu (make_valid) karena masking gagal pada poligon rusak.\n\nUntuk ribuan poligon, proses per poligon cukup cepat; bila lambat, kelompokkan poligon ber-grid atau gunakan pustaka statistik zona siap pakai. Apa pun alatnya, angka akhir diuji: bandingkan rata-rata NDVI desa perkotaan dan hutan dengan pengetahuan ruang (pengingat gisf-m9-l5), karena skrip yang salah urutan band atau salah CRS menghasilkan angka yang tampak sah.\n\nTake-away: skrip yang sama yang menghitung statistik zona juga menjadi dokumentasi metode: parameter tertulis, dapat diuji ulang, dan dapat diadaptasi untuk raster tahun berikutnya tanpa mengulang keputusan dari nol."
+        },
+        {
+          "id": "s6",
+          "heading": "Dari Notebook ke Skrip yang Dipercaya",
+          "level": 6,
+          "contentMd": "Notebook Jupyter adalah laboratorium; produk akhir untuk alur berulang adalah skrip dengan struktur keras: argumen baris perintah (argparse) untuk path dan parameter, fungsi kecil per tahap, dan bagian main yang memanggilnya. Setiap fungsi punya docstring singkat: input, output, dan asumsi.\n\nUji cepat yang menyelamatkan: jalankan skrip pada subset kecil (satu kecamatan, potongan raster) sebelum dijalankan penuh; bandingkan keluaran subset dengan hitungan manual atau QGIS untuk satu wilayah. Skrip yang lolos uji kecil lalu dijalankan penuh dengan log (tanggal, parameter, waktu).\n\nVersioning: simpan skrip di git dengan pesan yang menyebut perubahan logika (bukan sekadar update). Data berat tidak masuk repositori; repositori menyimpan skrip, environment.yml, dan README yang menjelaskan cara menjalankan dari nol, termasuk urutan unduhan data.\n\nSikap akhir modul ini: Python tidak menggantikan pemahaman GIS; ia memperbesarnya. Semua konsep yang telah Anda bangun (CRS, satuan, nodata, resampling, reproduksibilitas) kini bisa diterapkan dalam skala apa pun, dan kesalahan yang dulu ditemukan lewat peta aneh kini ditemukan lewat pemeriksaan yang Anda tulis sendiri. Kombinasi GeoPandas dan Rasterio dalam satu lingkungan terkelola adalah fondasi untuk modul lanjutan: mengotomasi unduhan citra, menghitung deret waktu NDVI, dan menyiapkan data untuk peta web."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: NDVI dan Statistik Zona per Desa",
+        "prompt": "Anda punya citra Sentinel-2 surface reflectance band 4 (Red, 10 m) dan band 8 (NIR, 10 m) dalam satu GeoTIFF multiband ber-CRS UTM, plus poligon desa. Tugas: (a) tulis cuplikan kode membaca kedua band sebagai float32 dan menghitung NDVI dengan penanganan pembagian nol; (b) tulis kode menulis NDVI ke GeoTIFF baru dengan profil yang benar; (c) tulis langkah menghitung rata-rata NDVI per desa dengan rasterio.mask.mask dan sebutkan 3 pemeriksaan kualitas sebelum percaya angkanya; (d) jelaskan kenapa np.mean tanpa penanganan nan berbahaya pada raster ini.",
+        "hints": [
+          "Profil keluaran: salin profil sumber lalu update dtype dan nodata; jangan menulis profil kosong.",
+          "np.nanmean mengabaikan nan; np.mean menjadikan seluruh hasil nan bila ada satu nan."
+        ],
+        "solution": "(a)\n\n```python\nimport numpy as np, rasterio\nwith rasterio.open('s2.tif') as src:\n    red = src.read(4).astype('float32')\n    nir = src.read(8).astype('float32')\n    prof = src.profile.copy()\nnp.seterr(divide='ignore', invalid='ignore')\nndvi = np.where((nir + red) == 0, np.nan, (nir - red) / (nir + red))\n```\n\n(b)\n\n```python\nprof.update(dtype='float32', count=1, nodata=np.nan, compress='deflate')\nwith rasterio.open('ndvi.tif', 'w', **prof) as dst:\n    dst.write(ndvi.astype('float32'), 1)\n```\n\n(c) Langkah: baca poligon desa (geopandas), samakan CRS dengan raster (to_crs bila beda), perbaiki geometri invalid, lalu per desa: arr, t = mask(src_ndvi, [geom], crop=True, filled=True, nodata=np.nan); rata = np.nanmean(arr). Tiga pemeriksaan kualitas: (1) rentang NDVI di dalam minus 1 sampai 1 (bila tidak: band salah urutan atau reflektan belum dikalibrasi); (2) CRS dan transform keluaran sama dengan sumber; (3) pola masuk akal: rata-rata NDVI hutan tinggi dan perkotaan rendah; bila terbalik, hampir pasti band tertukar. (d) np.mean pada array dengan satu nan mengembalikan nan untuk seluruh wilayah; dan bila nan disembunyikan menjadi 0 (misal array dibaca tanpa mask dan nodata 0), rata-rata tertarik turun secara diam. Karena itu baca dengan masked=True atau set nodata nan saat masking, pakai np.nanmean, dan laporkan persentase piksel sah per desa."
+      },
+      "references": [
+        "Rasterio Project. Rasterio Documentation: rasterio.readthedocs.io.",
+        "NumPy Project. NumPy Documentation: numpy.org.",
+        "GeoPandas Project. GeoPandas Documentation: geopandas.org.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+      ]
+    }
+  ]
+}

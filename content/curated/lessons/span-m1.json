@@ -1,0 +1,200 @@
+{
+  "moduleId": "span-m1",
+  "lessons": [
+    {
+      "id": "span-m1-l1",
+      "title": "Kerangka Analisis Kesesuaian dan Pemilihan Kriteria",
+      "minutes": 25,
+      "objectives": [
+        "Menjelaskan posisi analisis kesesuaian multi-kriteria dalam perencanaan ruang beserta contoh penerapannya di Indonesia.",
+        "Membedakan faktor (factor) dan kendala (constraint) beserta konsekuensi tiap kategori.",
+        "Menyusun kriteria yang relevan, terukur, dan tersedia datanya menurut tiga uji kelayakan.",
+        "Menstandarisasi kriteria dari satuan berbeda ke skala banding yang sama melalui reklasifikasi.",
+        "Mengkritik peta kesesuaian dengan menelusuri keputusan kriteria dan standardisasinya."
+      ],
+      "prerequisites": [
+        "Menguasai klasifikasi dan reklasifikasi data raster (gisf-m9-l1)",
+        "Menyelesaikan gisf-m10-l1 (perancangan proyek dan fitness for purpose)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Analisis kesesuaian",
+          "definition": "Prosedur menilai kelayakan lokasi untuk suatu keperluan dengan menggabungkan beberapa kriteria spasial menjadi satu permukaan penilaian yang dapat diaudit."
+        },
+        {
+          "term": "Kriteria",
+          "definition": "Variabel spasial yang dipakai sebagai dasar penilaian; dapat berupa faktor yang berspektrum atau kendala yang bersifat larangan mutlak."
+        },
+        {
+          "term": "Faktor",
+          "definition": "Kriteria kontinu yang meningkatkan atau menurunkan kesesuaian, misalnya kemiringan lereng dan jarak ke jalan."
+        },
+        {
+          "term": "Kendala",
+          "definition": "Area yang dikeluarkan dari penilaian karena larangan resmi atau fisik, misalnya kawasan hutan lindung dan sempadan sungai."
+        },
+        {
+          "term": "Standardisasi",
+          "definition": "Penyamarataan skala seluruh faktor ke rentang nilai banding yang sama (misalnya 0 sampai 100) melalui reklasifikasi atau fungsi ambang."
+        },
+        {
+          "term": "Reklasifikasi",
+          "definition": "Penggantian nilai raster dengan nilai kelas baru menurut aturan ambang; alat dasar standardisasi faktor."
+        },
+        {
+          "term": "Raster boolean",
+          "definition": "Raster bernilai 1 dan 0 (layak dan terlarang) yang dihasilkan dari kendala dan dikalikan ke hasil akhir."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Masalah Kesesuaian dan Perannya dalam Perencanaan",
+          "level": 1,
+          "contentMd": "Pertanyaan di mana seharusnya adalah pertanyaan perencanaan paling lazim: di mana lahan pertanian kering paling layak dikembangkan, di mana tempat pemrosesan akhir sampah layak dibangun, di mana lokasi menara telekomunikasi optimal. Semua pertanyaan itu memadukan lebih dari satu kriteria yang berbeda satuan (kemiringan dalam persen, jarak dalam meter, jenis tanah dalam kelas) menjadi satu penilaian kesesuaian.\n\nAnalisis kesesuaian multi-kriteria adalah kerangka untuk menggabungkan kriteria-kriteria itu secara transparan: kriteria dinyatakan, distandarisasi, diberi bobot, digabungkan, dan diuji kepekaannya. Keunggulan kerangka ini bukan ketepatan yang mistis, melainkan kejujuran yang dapat diaudit: setiap keputusan penilaian tertulis, dapat ditelusuri, dan dapat diuji ulang orang lain.\n\nDua bentuk keluaran lazim: peta kelas kesesuaian (sangat sesuai hingga tidak sesuai) dan peta skor kontinu. Keluaran kelas menuntut keputusan titik putus tambahan yang juga wajib dilaporkan; keluaran kontinu menuntut kehati-hatian dalam membaca beda skor yang kecil, karena beda kecil bisa sekadar artefak data, bukan beda kelayakan nyata.\n\nPengingat metodologis dari gisf-m10-l1 tetap berlaku: definisikan pertanyaan, wilayah studi, unit keputusan (grid piksel atau poligon administrasi), dan produk akhir sebelum menyentuh data. Analisis kesesuaian adalah alat menjawab pertanyaan yang sudah tajam, bukan alat mencari pertanyaan."
+        },
+        {
+          "id": "s2",
+          "heading": "Faktor dan Kendala: Dua Kategori Kriteria",
+          "level": 2,
+          "contentMd": "Kriteria kesesuaian terbagi dua kategori yang diperlakukan berbeda. Faktor adalah kriteria berspektrum: setiap nilai punya derajat kesesuaian, misalnya kemiringan (semakin landai semakin sesuai), jarak ke jalan (semakin dekat semakin murah), dan curah hujan. Faktor distandarisasi lalu dibobot.\n\nKendala adalah larangan mutlak: kawasan hutan lindung, sempadan sungai sesuai regulasi, dan area bahaya erupsi dikeluarkan seluruhnya dari penilaian. Kendala dikodekan raster boolean bernilai 1 (boleh) dan 0 (terlarang), lalu dikalikan ke hasil akhir sehingga area terlarang tetap nol apa pun bobot faktornya.\n\nKesalahan desain yang sering: memperlakukan larangan sebagai faktor berbobot rendah. Akibatnya lokasi terlarang bisa masuk kelas sangat sesuai bila faktor lainnya sangat bagus, melanggar peraturan yang menjadi dasar larangan itu. Kebalikannya juga salah: memperlakukan faktor sebagai kendala membuat analisis kaku dan membuang informasi yang sebenarnya bergradasi.\n\nDaftar kendala wajib menelusuri peraturan yang berlaku (tata ruang, kawasan lindung, sempadan), bukan selera analis. Kerangka kelembagaannya di Indonesia diatur UU RI No. 4 Tahun 2011 beserta regulasi tata ruang terkait, dan sumber peta resminya antara lain portal data BIG serta dokumen rencana tata ruang daerah. Setiap kendala dilengkapi rujukan regulasinya di tabel kriteria, sehingga larangan bisa dipertanggungjawabkan saat peta dipublikasikan."
+        },
+        {
+          "id": "s3",
+          "heading": "Memilih Kriteria yang Layak",
+          "level": 3,
+          "contentMd": "Kriteria yang baik memenuhi tiga uji sekaligus. Uji relevansi: kriteria benar-benar memengaruhi keperluan yang dinilai; untuk pemukiman, jarak ke pusat pelayanan relevan, sedangkan sifat tanah untuk menara mungkin tidak. Uji ketersediaan data: kriteria yang tak tersedia, atau hanya tersedia pada skala yang tidak cocok, jangan dipaksakan; uji fitness for purpose dari gisf-m10-l2 berlaku penuh. Uji daya beda: kriteria harus bervariasi di dalam wilayah studi; kriteria yang seragam di mana pun tidak menambah daya beda peta.\n\nPanjang daftar kriteria adalah trade-off: terlalu sedikit menyederhanakan masalah, terlalu banyak menumpuk kriteria yang berkorelasi (jarak ke jalan dan jarak ke kota sering bergerak bersama) sehingga efek ganda tersembunyi di dalam bobot. Praktik yang baik: mulai dengan 3 sampai 5 kriteria inti, dokumentasikan sumber dan tahun masing-masing, dan nyatakan arah kesesuaiannya (semakin tinggi nilai berarti semakin sesuai, atau sebaliknya).\n\nContoh yang lazim di Indonesia: penilaian lahan pertanian kering memakai kemiringan, jenis tanah, curah hujan, dan jarak ke permukiman; pemilihan lokasi tempat pemrosesan akhir sampah memakai jarak ke sungai, kedalaman muka air tanah, jarak ke permukiman, ditambah kendala kawasan lindung. Pada contoh mana pun, tabel kriteria (nama, sumber, tahun, arah) adalah bagian metodologi yang dikumpulkan bersama peta, bukan catatan pribadi."
+        },
+        {
+          "id": "s4",
+          "heading": "Standardisasi Melalui Reklasifikasi",
+          "level": 4,
+          "contentMd": "Faktor datang dalam satuan berbeda dan arah berbeda; digabung mentah, nilai kemiringan 40 akan menelan kontribusi kriteria lain tanpa makna. Standardisasi menyamaratakan semua faktor ke rentang banding yang sama, lazimnya 0 (tidak sesuai) sampai 100 (paling sesuai).\n\nAlat dasarnya reklasifikasi: ambang dipetakan ke skor. Contoh kemiringan untuk pertanian: 0 sampai 8 persen bernilai 100; 8 sampai 15 bernilai 80; 15 sampai 25 bernilai 50; 25 sampai 40 bernilai 20; di atas 40 bernilai 0. Ambang dan skor berasal dari literatur, regulasi, atau penilaian pakar, dan selalu dinyatakan di laporan; dua set ambang dari dua penulis berbeda dapat mengubah peta secara besar.\n\nDua bentuk standardisasi: per kelas (linear per segmen, seperti contoh di atas) dan fungsi kontinu (misalnya penurunan linear dari maksimum ke nol pada jarak tertentu). Bentuk kelas mudah diaudit karena setiap ambang tertulis; bentuk kontinu menghindari lompatan nilai antar kelas. Keduanya sah asalkan bentuk dan parameternya dinyatakan.\n\nBahaya yang menunggu: standardisasi yang menyamarkan makna. Skor 50 bukan berarti sedang sesuai kecuali tabel ambangnya menyatakan begitu. Peta skor yang cantik dengan tabel standardisasi yang tidak terdokumentasi adalah peta yang tidak dapat direproduksi; ingat disiplin klasifikasi dari gisf-m9-l1: metode dan titik putus wajib dilaporkan, dan standardisasi adalah titik putus pertama dari rantai keputusan analisis kesesuaian."
+        },
+        {
+          "id": "s5",
+          "heading": "Menyiapkan Raster Kriteria: Keserasian Grid",
+          "level": 5,
+          "contentMd": "Semua raster kriteria wajib diserasikan sebelum digabung: resolusi piksel, extent, CRS, dan alignment yang sama. Bila tidak, operasi sel-demi-sel menghasilkan galat atau raster yang selnya tidak berkorespondensi sehingga gabungan menjadi tidak bermakna. CRS perhitungan dipilih proyeksi meter (zona UTM sesuai wilayah) sehingga buffer jarak dan perhitungan luas bermakna fisik; pengingat satuan dari gisf-m8-l1 tetap berlaku penuh.\n\nAlur serasi yang lazim: pilih grid acuan (biasanya raster kriteria terperinci yang layak, misalnya DEMNAS yang telah direklik ke piksel kerja), resample kriteria lain ke grid itu, dan terapkan resample nearest neighbor untuk raster kategori (jenis tanah, tutupan lahan) agar kelas baru tidak diciptakan; disiplin resampling ini berasal dari gisf-m4-l2.\n\nNilai nodata ditangani eksplisit: piksel tanpa data bukan nol; ia harus dibawa sebagai mask sehingga tidak mengaburkan hasil atau dianggap paling tidak sesuai. Kombinasi raster dengan nodata yang tidak dicek adalah sumber peta kosong yang misterius; periksa persentase piksel sah tiap kriteria sebelum menggabung.\n\nDokumentasi teknis disimpan sebagai tabel kriteria: nama, sumber, tanggal unduhan, CRS asal, resolusi hasil, dan aturan reklasifikasi lengkap. Tabel inilah yang membedakan analisis kesesuaian yang dapat direproduksi dari peta warna yang menawan tetapi tak terbela. Struktur folder proyek dari gisf-m6-l1 menjaga raster mentah, raster terproses, dan tabel kriteria tetap terlacak."
+        },
+        {
+          "id": "s6",
+          "heading": "Menyusun Daftar Kriteria: Kasus Pertanian Lahan Kering",
+          "level": 6,
+          "contentMd": "Contoh kerja: menyaring lahan kering yang layak untuk pengembangan tanaman tahunan di satu kabupaten. Pertanyaan: piksel mana yang berskor tinggi pada kriteria agronomi dan akses, di luar kendala regulasi?\n\nKriteria faktor dipilih empat: kemiringan lereng (dari DEMNAS; semakin landai semakin sesuai), curah hujan tahunan (semakin cukup semakin sesuai), jarak ke jalan (semakin dekat semakin murah logistik), dan jenis tanah (kelas kesesuaian dari peta tanah). Kendala: kawasan hutan lindung dan sempadan sungai (terlarang), serta area yang bukan lahan kering menurut tutupan lahan.\n\nSetiap kriteria diproses menurut seksi sebelumnya: DEMNAS dihitung kemiringannya lalu direklasifikasi menurut ambang; curah hujan direklasifikasi berdasarkan ambang agronomi; jalan dibuffer menurut kelas lalu direklasifikasi terbalik (semakin jauh skor turun); tanah dipetakan langsung ke skor kelas. Semua raster diserasikan ke grid acuan dan CRS UTM zona setempat.\n\nKeluaran tahap ini bukan peta akhir, melainkan lima raster standardisasi plus satu raster kendala boolean, beserta tabel dokumentasi yang menyebut sumber dan tanggal masing-masing. Struktur folder proyek dari gisf-m6-l1 menjaga semuanya terlacak. Tahap berikutnya (pelajaran l2) memberi bobot pada kelima raster itu, menggabungkannya dengan weighted sum, mengklasifikasi hasilnya, dan menguji kepekaannya terhadap pergeseran bobot dan ambang."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Menyaring Kriteria dan Menyusun Tabel Standardisasi",
+        "prompt": "Proyek: menyaring lokasi penyimpanan air hujan di satu kecamatan pesisir. Anda diberi DEMNAS, peta tutupan lahan, peta administrasi, dan daftar keluhan krisis air per desa. Tugas: (a) usulkan 3 faktor dan 2 kendala dengan alasan melalui tiga uji (relevansi, ketersediaan data, daya beda); (b) tulis tabel standardisasi (ambang dan skor 0-100) untuk faktor kemiringan; (c) jelaskan kenapa daftar keluhan per desa TIDAK boleh langsung dipakai sebagai faktor raster tanpa pemrosesan; (d) sebutkan dua risiko bila kendala dipakai sebagai faktor berbobot rendah.",
+        "hints": [
+          "Data per desa berada pada unit administrasi, bukan pada piksel; itu masalah unit area yang berbeda dari grid kerja.",
+          "Kendala bernilai mutlak: dikalikan 0 menghapus area apa pun bobotnya."
+        ],
+        "solution": "(a) Contoh jawaban: faktor kemiringan (dari DEMNAS; relevan karena situs penyimpanan butuh landasan stabil; data tersedia; bervariasi), jarak ke permukiman (layanan ke rumah terdekat; data dari poligon permukiman; bervariasi), dan tutupan lahan yang diubah menjadi faktor kelas (kebun, semak, terbuka) atau kendala bila regulasi melarang hutan. Kendala: kawasan lindung dan sempadan sungai sesuai regulasi, serta area yang tidak boleh dikembangkan. Uji tiga sisi wajib disebut per kriteria: relevansi ke tujuan, keberadaan data yang layak, dan variasi di dalam wilayah. (b) Tabel contoh: 0-8 persen skor 100; 8-15 skor 80; 15-25 skor 50; 25-40 skor 20; di atas 40 skor 0, dengan catatan bahwa ambang berasal dari penilaian teknis yang dinyatakan di laporan. (c) Keluhan krisis air berada pada satuan desa (poligon) sementara grid kerja berupa piksel; memasukkannya mentah berarti menyamaratakan nilai seluruh desa ke tiap piksel (masalah unit area) dan menyiratkan presisi palsu; perlu pemrosesan yang dinyatakan (misalnya interpolasi antar pusat desa atau pemodelan) dan hasilnya dilaporkan sebagai keterbatasan. (d) Dua risiko: area terlarang regulasi bisa masuk kelas sangat sesuai bila faktor lain tinggi (melanggar dasar larangan), dan keputusan ambang larangan menjadi tersembunyi di dalam bobot sehingga tidak dapat diaudit oleh pembaca peta."
+      },
+      "references": [
+        "Malczewski, J. (1999). GIS and Multicriteria Decision Analysis. Wiley.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+        "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Troubador.",
+        "Badan Informasi Geospasial. Portal Tanah Air Indonesia: tanahair.indonesia.go.id.",
+        "Undang-Undang Republik Indonesia Nomor 4 Tahun 2011 tentang Informasi Geospasial."
+      ]
+    },
+    {
+      "id": "span-m1-l2",
+      "title": "Pembobotan, Overlay Terbobot, dan Analisis Sensitivitas",
+      "minutes": 30,
+      "objectives": [
+        "Menjelaskan konsep bobot sebagai besaran prioritas antar kriteria beserta sumbernya.",
+        "Menguraikan langkah AHP ringkas: perbandingan berpasangan, bobot prioritas, dan rasio konsistensi.",
+        "Menghitung overlay terbobot (weighted sum) pada raster dan mengklasifikasi hasilnya.",
+        "Melakukan uji sensitivitas bobot dan menyimpulkan hasilnya secara jujur.",
+        "Mengkritik peta kesesuaian dengan menelusuri bobot dan standardisasinya."
+      ],
+      "prerequisites": [
+        "Menyelesaikan span-m1-l1 (kriteria dan standardisasi)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Bobot (weight)",
+          "definition": "Besaran prioritas kriteria relatif terhadap kriteria lain; jumlah bobot seluruh faktor dibuat 1."
+        },
+        {
+          "term": "AHP",
+          "definition": "Analytic Hierarchy Process: metode pembobotan melalui perbandingan berpasangan pada skala 1 sampai 9 dan penurunan bobot prioritas dari matriks perbandingan."
+        },
+        {
+          "term": "Rasio konsistensi",
+          "definition": "Ukuran keajekan penilaian berpasangan; nilai yang besar menandakan penilaian yang saling bertentangan dan perlu ditinjau."
+        },
+        {
+          "term": "Weighted sum",
+          "definition": "Penggabungan raster dengan penjumlahan sel-demi-sel dari hasil kali skor standardisasi dan bobot."
+        },
+        {
+          "term": "Analisis sensitivitas",
+          "definition": "Uji ulang analisis dengan bobot atau ambang yang digeser untuk menilai kestabilan kesimpulan."
+        },
+        {
+          "term": "Peta kesesuaian akhir",
+          "definition": "Raster skor gabungan (atau kelasnya) yang dikeluarkan area kendala dan dilengkapi dokumentasi metode."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Bobot: Prioritas yang Dinyatakan, Bukan Selera Tersembunyi",
+          "level": 1,
+          "contentMd": "Setelah seluruh faktor distandarisasi ke rentang banding, sisa pertanyaan satu: berapa penting tiap faktor relatif terhadap faktor lain? Jawaban itu adalah bobot, dan bobot adalah keputusan manusia yang paling menentukan peta kesesuaian. Dua analis dengan data yang sama dapat menghasilkan dua peta berbeda murni karena bobot.\n\nAturan kebersihan: jumlah bobot seluruh faktor dibuat 1 (atau 100 persen), bobot dinyatakan dengan alasan tertulis (literatur, regulasi, atau penilaian pakar), dan bobot ditulis di legenda atau laporan. Bobot yang tidak dinyatakan membuat pembaca tidak bisa menimbang alternatif, mirip peta choropleth tanpa metode klasifikasi pada gisf-m9-l1.\n\nPerhatikan pula interaksi bobot dengan variasi data: pada weighted sum, bobot dua kali berarti faktor itu berkontribusi dua kali dalam rentang skor yang sama; tetapi kontribusi nyata juga dipengaruhi variasi data. Faktor yang bervariasi kecil di wilayah studi praktis tidak mengubah pola meskipun bobotnya besar. Maka penilaian bobot sebaiknya dilakukan setelah melihat sebaran nilai standardisasi, bukan sebelum data dilihat.\n\nSikap yang dihasilkan: bobot bukan angka misterius dari mesin, melainkan pernyataan prioritas yang dapat ditanya-tanyai. Laporan yang baik menyebut siapa menetapkan bobot, dengan dasar apa, dan bagaimana hasilnya diuji; itulah yang memisahkan analisis kesesuaian dari peta yang tampak objektif semata."
+        },
+        {
+          "id": "s2",
+          "heading": "AHP Ringkas: Perbandingan Berpasangan dan Konsistensi",
+          "level": 2,
+          "contentMd": "Analytic Hierarchy Process yang dikembangkan Saaty menyediakan prosedur terstruktur untuk menurunkan bobot dari penilaian pakar. Langkahnya: susun matriks perbandingan berpasangan antar faktor pada skala 1 sampai 9 (1 sama penting; 3 agak lebih penting; 5 lebih penting; 7 sangat lebih penting; 9 ekstrem; nilai kebalikan untuk arah sebaliknya). Contoh: kemiringan 3 kali lebih penting daripada jarak jalan, maka sel (kemiringan, jarak) diisi 3 dan sel (jarak, kemiringan) diisi 1/3.\n\nBobot prioritas diturunkan dari matriks tersebut; metode ringkasnya adalah normalisasi kolom lalu rata-rata baris, metode lengkapnya eigenvektor. Rasio konsistensi (CR) menguji keajekan penilaian: penilaian yang berkelahi (A lebih penting dari B, B dari C, tetapi C dari A) menghasilkan CR besar dan penilaian wajib ditinjau ulang. Acuan yang lazim dipakai: CR sekitar 0,1 atau kurang dianggap dapat diterima.\n\nDalam praktik proyek mahasiswa, AHP ringkas dikerjakan pada tabel lebar tanpa perlu perangkat khusus. Kekuatannya bukan angka yang ajaib, melainkan paksaan mengungkapkan prioritas secara eksplisit dan mengujinya; kelemahannya adalah hasil bergantung pada pakar yang ditanya. Maka laporan menyebut: siapa pakar yang diminta menilai, kapan, berapa jumlah responden bila lebih dari satu, dan berapa CR hasilnya.\n\nKaitan dengan sensitivitas: karena bobot berasal dari penilaian manusia, hasil peta wajib diuji terhadap pergeseran bobot; itulah topik seksi berikutnya."
+        },
+        {
+          "id": "s3",
+          "heading": "Overlay Terbobot: Perhitungan dan Klasifikasi",
+          "level": 3,
+          "contentMd": "Penggabungan inti analisis kesesuaian adalah weighted sum: untuk setiap piksel, S = w1 x F1 + w2 x F2 + ... + wn x Fn, dengan F skor standardisasi (0 sampai 100) dan w bobot (total 1). Skor S berada pada rentang yang sama dengan faktor sehingga tetap mudah dibaca. Kendala diterapkan terakhir: S dikalikan raster boolean kendala sehingga area terlarang bernilai 0 atau ditandai keluar.\n\nPada QGIS alurnya melalui Raster Calculator dengan ekspresi eksplisit:\n\n```\n( 0.35 * kemiringan_std ) + ( 0.25 * hujan_std ) + ( 0.25 * jalan_std ) + ( 0.15 * tanah_std )\n```\n\nlalu hasilnya dikalikan raster kendala. Ekspresi itu disimpan sebagai teks di log proyek; inilah rumus peta Anda, wajib dilaporkan apa adanya.\n\nHasil skor kontinu lazim diklasifikasi menjadi kelas kesesuaian (misalnya lima kelas dengan natural breaks atau ambang kebijakan). Dua keluaran dianjurkan: peta skor (untuk analisis) dan peta kelas (untuk komunikasi), dengan tabel titik putus yang menyebut metode klasifikasi, sesuai disiplin gisf-m9-l1.\n\nKesalahan yang dihindari: melaporkan peta kelas tanpa skor dan tanpa bobot. Pembaca tidak dapat membedakan wilayah yang sesuai karena semua faktor baik dengan wilayah yang sesuai karena satu faktor dominan; keduanya bisa bernilai 90 namun dengan makna perencanaan yang berbeda jauh. Peta skor dan tabel bobot menyingkap perbedaan itu."
+        },
+        {
+          "id": "s4",
+          "heading": "Analisis Sensitivitas: Menyidik Kestabilan Kesimpulan",
+          "level": 4,
+          "contentMd": "Peta kesesuaian belum menjadi kesimpulan sebelum diuji sensitivitasnya. Pertanyaan sidik: apakah pola peta tetap bila bobot digeser sedikit, bila ambang standardisasi diganti, atau bila satu kriteria dikeluarkan? Bila pola utama (lokasi-lokasi tertinggi) stabil, kesimpulan kuat; bila berubah liar, kesimpulan rapuh dan wajib dilunakkan di laporan.\n\nProsedur praktis: jalankan tiga skenario (bobot dasar; bobot geser, misalnya faktor utama naik dan turun 10 poin yang dibagi merata ke faktor lain; satu kriteria dikeluarkan dan bobotnya dibagikan ulang). Bandingkan peta dan hitung luas kelas sangat sesuai tiap skenario. Laporan menyertakan tabel perbandingan; selisih besar dijelaskan, bukan disembunyikan.\n\nSensitivitas juga menyidik ambang standardisasi: ganti ambang kemiringan dari 8 ke 10 persen dan amati pergeseran hasil. Ambang yang menyentuh banyak piksel tepi (nilai dekat batas) adalah ambang yang paling menentukan hasil, dan hal itu perlu dinyatakan di laporan.\n\nKaitan metodologis: uji sensitivitas adalah bentuk jujur bahwa analisis kesesuaian memakai keputusan manusia (kriteria, ambang, bobot). Laporan yang matang menyebut ketiga lapis keputusan itu dan menunjukkan bahwa hasilnya dapat bertahan terhadap pilihan yang masuk akal. Ketika tidak bertahan, kesimpulan ditulis lebih hati-hati dan produk akhir dilabeli sebagai penyaring awal, bukan keputusan akhir."
+        },
+        {
+          "id": "s5",
+          "heading": "Kasus Lengkap: Skor Akhir Pertanian Lahan Kering",
+          "level": 5,
+          "contentMd": "Lanjut kasus dari pelajaran sebelumnya: lima raster standardisasi (kemiringan, curah hujan, jenis tanah, jarak jalan) dan satu raster kendala boolean sudah siap pada grid acuan.\n\nBobot disusun dengan AHP ringkas oleh dua pakar agronomi lokal: kemiringan 0,35; curah hujan 0,25; jenis tanah 0,20; jarak jalan 0,20; CR hasil 0,05 sehingga dapat diterima. Ekspresi Raster Calculator: (0,35 x kemiringan_std) + (0,25 x hujan_std) + (0,20 x tanah_std) + (0,20 x jalan_std), lalu hasil dikalikan raster kendala. Ekspresi dan bobot disimpan di log proyek.\n\nHasil: skor 0 sampai 100; klasifikasi lima kelas dengan natural breaks; tabel titik putus dan luas per kelas disertakan; peta dilengkapi legenda, catatan sumber (DEMNAS, peta tanah, jalan), dan tanggal. Uji sensitivitas dengan dua skenario bobot geser menunjukkan lokasi inti tetap sementara luas kelas tertinggi berubah (angka ilustrasi untuk melatih pembacaan: 11 persen pada dasar, menjadi 9 dan 13 persen pada skenario); kesimpulan dilaporkan sebagai lokasi inti stabil, luas kelas sensitif terhadap bobot.\n\nKeterbatasan ditulis sejak awal mengikuti disiplin gisf-m10-l2: peta adalah penyaring awal berbasis data terbuka, bukan keputusan akhir; validasi lapangan tetap dibutuhkan; keputusan ambang dan bobot berasal dari penilaian pakar yang terdokumentasi. Dengan struktur itu, peta kesesuaian berhak dipakai sebagai alat musyawarah perencanaan: pola terlihat, keputusannya terbuka, dan siapa pun dapat menimbang alternatifnya."
+        },
+        {
+          "id": "s6",
+          "heading": "Menilai Peta Kesesuaian Orang Lain",
+          "level": 6,
+          "contentMd": "Kompetensi penutup: mengkritik peta kesesuaian dengan daftar periksa. Pertanyaan pertama: apakah kriteria dinyatakan lengkap dengan sumber dan tahun? Kedua: apakah faktor dan kendala dipisah dengan benar, dan kendala mengikuti regulasi? Ketiga: apakah tabel standardisasi (ambang dan skor) ditampilkan? Keempat: apakah bobot dinyatakan beserta cara penentuannya (AHP dengan CR, atau penilaian pakar)? Kelima: apakah uji sensitivitas dilaporkan? Keenam: apakah peta dilengkapi satuan skor, klasifikasi, dan catatan sumber?\n\nPeta yang gagal pada satu pertanyaan itu belum siap menjadi dasar keputusan, sebab kesesuaian adalah hasil rantai keputusan manusia yang setiap sisinya bisa berbeda. Monmonier (1996) mengingatkan bahwa peta menipu paling efektif justru lewat pilihan yang tidak dilaporkan; prinsip itu berlaku penuh pada peta kesesuaian karena pilihan di dalamnya lebih banyak daripada peta biasa.\n\nSikap profesional saat menyusun peta sendiri: tulis dulu daftar periksa di atas, baru ekspor peta. Struktur laporan yang disarankan mengikuti kerangka proyek (gisf-m10-l1): masalah dan pertanyaan, data dan kriteria, standardisasi, bobot dan CR, overlay, klasifikasi, sensitivitas, keterbatasan.\n\nTake-away: peta kesesuaian yang kuat bukan yang tampak paling pasti, melainkan yang memperlihatkan setiap keputusannya sehingga pembaca dapat menimbang sendiri; kepastian yang dipaksakan di peta kesesuaian justru tanda analisis yang belum matang."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Menghitung, Mengklasifikasi, dan Menguji Sensitivitas",
+        "prompt": "Tiga faktor telah distandarisasi (0-100): kemiringan_std, jarak_std, tanah_std; kendala boolean tersedia. Tugas: (a) hitung bobot dari matriks perbandingan berpasangan berikut (kemiringan vs jarak = 3; kemiringan vs tanah = 5; jarak vs tanah = 3) dengan normalisasi kolom lalu rata-rata baris, dan sebutkan bobot masing-masing; (b) tulis ekspresi weighted sum lengkap dengan penerapan kendala; (c) jelaskan langkah uji sensitivitas minimal dua skenario dan cara melaporkan hasilnya; (d) sebutkan tiga hal yang membuat peta kesesuaian tak layak menjadi dasar keputusan.",
+        "hints": [
+          "Normalisasi: bagi tiap sel kolom dengan jumlah kolomnya, lalu rata-ratakan tiap baris; jumlah bobot harus 1.",
+          "Laporkan skenario dengan tabel: luas kelas sangat sesuai per skenario dan catatan lokasi inti."
+        ],
+        "solution": "(a) Matriks: baris kemiringan (1, 3, 5), jarak (1/3, 1, 3), tanah (1/5, 1/3, 1). Jumlah kolom: 1,53; 4,33; 9. Normalisasi kolom: kemiringan (0,654; 0,693; 0,556) rata-rata sekitar 0,63; jarak (0,218; 0,231; 0,333) rata-rata sekitar 0,26; tanah (0,131; 0,077; 0,111) rata-rata sekitar 0,11. Bobot: kemiringan 0,63; jarak 0,26; tanah 0,11 (disesuaikan agar jumlah tepat 1). (b) S = (0,63 x kemiringan_std) + (0,26 x jarak_std) + (0,11 x tanah_std), lalu S x kendala; di Raster Calculator tulis eksplisit dan simpan ekspresinya di log. (c) Skenario 1: geser bobot kemiringan naik dan turun 10 poin yang dibagi merata ke dua faktor lain; Skenario 2: keluarkan tanah_std dan bagikan ulang bobotnya. Bandingkan peta dan luas kelas sangat sesuai tiap skenario, tulis tabel perbandingan, dan nyatakan apakah lokasi inti stabil; bila berubah liar, lunakkan kesimpulan dan labeli produk sebagai penyaring awal. (d) Tiga contoh: kriteria dan sumber tidak dinyatakan; tabel standardisasi dan bobot disembunyikan sehingga tidak dapat direproduksi; tidak ada uji sensitivitas dan kendala regulasi tidak dipisah sehingga area terlarang bisa lolos sebagai sangat sesuai."
+      },
+      "references": [
+        "Saaty, T. L. (1980). The Analytic Hierarchy Process. McGraw-Hill.",
+        "Malczewski, J. (1999). GIS and Multicriteria Decision Analysis. Wiley.",
+        "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Troubador.",
+        "Monmonier, M. (1996). How to Lie with Maps (2nd ed.). University of Chicago Press.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+      ]
+    }
+  ]
+}

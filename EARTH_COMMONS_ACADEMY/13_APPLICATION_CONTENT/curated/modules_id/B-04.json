@@ -1,0 +1,154 @@
+{
+  "code": "B-04",
+  "title": "Hydrology (Hidrologi dan Hidrogeografi)",
+  "nameId": "Hidrologi dan Hidrogeografi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "3 SKS",
+  "descriptionId": "Hidrologi dan hidrogeografi mengkaji air di Bumi, mulai dari kejadian, sirkulasi, distribusi, hingga pengelolaannya, dengan menjembatani geografi fisik dan teknik sumber daya air. Mata kuliah mengikuti siklus hidrologi melalui pengukuran presipitasi, intersepsi, evapotranspirasi, infiltrasi, dan generasi limpasan, lalu membahas rezim sungai, pengukuran debit dengan kurva rating dan current meter, serta analisis hidrograf badai termasuk teknik hidrograf satuan. Unit air tanah mencakup akuifer, muka air tanah, sumur, dan hukum Darcy, sedangkan analisis DAS mengembangkan morfometri drainase seperti rasio bifurkasi dan kepadatan drainase. Aplikasi difokuskan pada kondisi Indonesia: banjir dan kekeringan, pengelolaan serta rehabilitasi DAS, sungai-sungai besar seperti Kapuas, Mahakam, Musi, Bengawan Solo, dan Ciliwung, serta sistem danau Toba, Maninjau, Poso, dan Tempe.",
+  "deepIntroduction": "Air adalah sumber daya yang menghubungkan seluruh proses fisik di permukaan bumi, dan hidrologi menyediakan kerangka kuantitatif untuk memahami pergerakannya dari hujan hingga sungai dan air tanah. Bidang ini menuntut kemampuan mengukur di lapangan sekaligus memodelkan secara matematis, menjadikannya disiplin yang sangat praktis namun kokoh secara teoretis. Bagi geografi fisik, hidrologi menjadi penghubung antara iklim, bentang alam, tanah, dan penggunaan lahan, karena perubahan pada salah satunya langsung mengubah rezim air. Dalam era tekanan antropogenik yang kuat, pemahaman hidrologi menjadi dasar pengelolaan banjir, kekeringan, dan kualitas air yang berkelanjutan.\n\nKonteks Indonesia menarik karena kepulauan ini kaya air dengan curah hujan tahunan yang tinggi, namun distribusinya sangat bervariasi antarmusim dan antarwilayah sehingga banjir dan kekeringan sama-sama terjadi. Sungai besar seperti Kapuas, Mahakam, Musi, Bengawan Solo, dan Ciliwung menopang jutaan penduduk dengan tantangan sedimentasi, banjir perkotaan, dan tekanan pertanian-perkebunan. Danau kaldera dan tektonik seperti Toba, Maninjau, Poso, dan Tempe menambah kompleksitas tata air nasional. Mata kuliah ini membekali mahasiswa dengan teknik pengukuran, analisis hidrograf dan morfometri, serta kemampuan merumuskan solusi pengelolaan DAS yang realistis untuk kondisi Indonesia.",
+  "objectivesId": [
+    "Menjelaskan siklus hidrologi dan menghitung neraca air pada skala DAS.",
+    "Mengukur dan menganalisis presipitasi, evapotranspirasi, infiltrasi, serta limpasan.",
+    "Mengukur debit sungai dengan kurva rating dan menganalisis hidrograf badai.",
+    "Mengkarakterisasi sistem air tanah menggunakan konsep akuifer dan hukum Darcy.",
+    "Menerapkan analisis hidrologi pada masalah banjir, kekeringan, dan pengelolaan DAS di Indonesia."
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi Fisik",
+    "Matematika Dasar",
+    "Dasar-dasar SIG"
+  ],
+  "conceptsId": [
+    {"term": "Siklus Hidrologi", "en": "Hydrological cycle", "def": "Perputaran air berkelanjutan antara atmosfer, permukaan, dan bawah tanah melalui evaporasi, kondensasi, presipitasi, dan aliran dengan waktu tinggal yang berbeda pada tiap simpanan."},
+    {"term": "Neraca Air", "en": "Water balance", "def": "Persamaan bahwa masukan hujan sama dengan evapotranspirasi ditambah limpasan ditambah perubahan simpanan, menjadi kerangka dasar penilaian ketersediaan air DAS."},
+    {"term": "Kapasitas Infiltrasi", "en": "Infiltration capacity", "def": "Laju maksimum air masuk ke tanah; menurun saat hujan berlangsung dan ditentukan tekstur, struktur, kelembapan awal, serta tutupan lahan."},
+    {"term": "Aliran Dasar dan Aliran Badai", "en": "Baseflow and stormflow", "def": "Aliran dasar bersumber dari air tanah yang menjaga sungai pada musim kering, sedangkan aliran badai adalah respons cepat terhadap hujan yang membentuk puncak hidrograf."},
+    {"term": "Kurva Rating", "en": "Rating curve", "def": "Hubungan empiris antara tinggi muka air dan debit pada posisi pengukuran tertentu, dibangun dari pengukuran penampang dan kecepatan aliran."},
+    {"term": "Hidrograf Satuan", "en": "Unit hydrograph", "def": "Hidrograf respons DAS terhadap hujan efektif setinggi 1 mm dalam durasi tertentu, digunakan menyintesis hidrograf badai melalui prinsip superposisi."},
+    {"term": "Akuifer", "en": "Aquifer", "def": "Lapisan bahan geologis yang mampu menyimpan dan mengalirkan air tanah dalam jumlah bermakna, dibedakan menjadi bebas, tertekan, dan artesier."},
+    {"term": "Muka Air Tanah", "en": "Water table", "def": "Batas atas zona jenuh pada akuifer bebas yang berfluktuasi mengikuti hujan, evapotranspirasi, dan pemompaan."},
+    {"term": "Hukum Darcy", "en": "Darcy's law", "def": "Hukum bahwa debit aliran air tanah sebanding dengan gradien hidraulik dikali koefisien permeabilitas dan luas penampang aliran."},
+    {"term": "Kepadatan Drainase", "en": "Drainage density", "def": "Perbandingan panjang total aliran dengan luas DAS; nilai tinggi menandai respons hidrologi cepat dan limpasan permukaan dominan."},
+    {"term": "Rasio Bifurkasi", "en": "Bifurcation ratio", "def": "Rasio jumlah aliran antardua order berturutan dalam jaringan drainase yang mencerminkan struktur hierarki DAS dan kesetimbangan pembagian aliran."},
+    {"term": "Evapotranspirasi", "en": "Evapotranspiration", "def": "Gabungan evaporasi permukaan dan transpirasi tanaman yang menjadi komponen keluaran terbesar neraca air di wilayah tropis basah."}
+  ],
+  "theoriesId": [
+    "Model limpasan permukaan Horton: menjelaskan limpasan yang muncul ketika intensitas hujan melampaui kapasitas infiltrasi tanah.",
+    "Teori hidrograf satuan Sherman: menyatakan respons DAS terhadap hujan efektif yang linear dan dapat disuperposisi sebagai dasar perancangan banjir.",
+    "Hukum aliran air tanah Darcy: merumuskan debit air bawah tanah sebagai fungsi gradien hidraulik dan permeabilitas media.",
+    "Metode nomor kurva SCS: mengestimasi limpasan dari hujan melalui nomor kurva yang menyatakan permeabilitas tanah dan penggunaan lahan.",
+    "Model evapotranspirasi Penman-Monteith: menghitung evapotranspirasi acuan dari neraca energi dan resistansi permukaan sebagai standar FAO."
+  ],
+  "applicationsId": [
+    "Prakiraan banjir dan pengendalian banjir Jakarta",
+    "Penjadwalan irigasi dan dukungan pola tanam",
+    "Rehabilitasi DAS dan pengendalian erosi",
+    "Perencanaan eksploitasi air tanah",
+    "Operasi bendungan dan waduk"
+  ],
+  "indonesiaExamples": [
+    {"title": "Banjir Jakarta dan Sungai Ciliwung", "location": "Jakarta dan hulu Ciliwung, Jawa Barat", "detail": "Banjir Jakarta dipicu hujan lebat di hulu Ciliwung, limpasan perkotaan yang cepat, serta pasang laut di pesisir utara yang menghambat pembuangan. Penanganannya menggabungkan pengaturan ruang hulu, kolam retensi, drainase, dan sistem peringatan dini sehingga menjadi studi kasus manajemen sungai perkotaan yang kompleks."},
+    {"title": "Manajemen DAS Brantas", "location": "Jawa Timur", "detail": "DAS Brantas dikelola terintegrasi melalui badan pengelola sungai dengan serangkaian waduk multipurpose yang mengatur banjir, irigasi, dan pembangkit listrik. Kasus ini menunjukkan pentingnya pengelolaan hulu-hilir termasuk pengendalian sedimentasi bagi keberlanjutan waduk."},
+    {"title": "Danau Toba dan pengelolaan kualitas air", "location": "Sumatra Utara", "detail": "Danau Toba adalah danau kaldera raksasa yang menjadi salah satu danau vulkanik terbesar di dunia dan pusat ekonomi-wisata regional. Tekanan kegiatan akuakultur dan permukiman menuntut pengelolaan kualitas air dan sedimentasi berbasis DAS di sekitarnya."},
+    {"title": "Ambles tanah akibat eksploitasi air tanah di Jakarta", "location": "Pesisir utara Jakarta", "detail": "Eksploitasi air tanah berlebih pada cekungan air tanah Jakarta menurunkan muka air tanah dan berkontribusi pada ambles tanah pesisir utara yang memperparah banjir rob. Kasus ini menjadi contoh nyata penerapan konsep akuifer, kerucut depresi, dan regulasi pemompaan."}
+  ],
+  "internationalExample": "Delta Works di Belanda merupakan program pengendalian banjir pesisir dan muara terbesar dunia yang dibangun setelah bencana banjir Laut Utara 1953, menggabungkan bendungan, barier badai, dan tata ruang berbasis risiko. Kasus ini menjadi rujukan internasional pengelolaan banjir terintegrasi yang relevan bagi pesisir Indonesia.",
+  "topics": [
+    {"topic_id": "B04-T1", "titleId": "Siklus Hidrologi dan Neraca Air", "introId": "Topik ini meletakkan kerangka dasar perputaran air global dan persamaan neraca air yang menjadi fondasi seluruh analisis hidrologi.",
+      "subtopics": [
+        {"id": "B04-T1-S1", "titleId": "Simpanan dan aliran air global", "explanationId": "Air bumi tersimpan di lautan, gletser, air tanah, permukaan, atmosfer, dan biosfer dengan waktu tinggal yang sangat berbeda, dari hari-hari di atmosfer hingga ribuan tahun di laut dalam. Aliran antarsimpanan membentuk siklus hidrologi yang menggerakkan distribusi air tawar.", "misconception": null},
+        {"id": "B04-T1-S2", "titleId": "Persamaan neraca air skala DAS", "explanationId": "Neraca air DAS menyatakan masukan hujan sama dengan evapotranspirasi ditambah limpasan ditambah perubahan simpanan. Persamaan sederhana ini menjadi kerangka menghitung ketersediaan air dan menilai dampak perubahan penggunaan lahan.", "misconception": null},
+        {"id": "B04-T1-S3", "titleId": "Intersepsi dan simpanan permukaan", "explanationId": "Kanopi vegetasi menyekat sebagian hujan sebelum mencapai tanah, dan sebagian besarnya menguap langsung kembali ke atmosfer. Intersepsi yang tinggi pada hutan lebat mengubah proporsi air yang memasuki tanah dan menghaluskan respons limpasan DAS.", "misconception": null},
+        {"id": "B04-T1-S4", "titleId": "Kekayaan dan variabilitas air Indonesia", "explanationId": "Indonesia kaya sumber air dengan hujan tahunan yang tinggi, namun distribusinya bervariasi antarmusim dan antarwilayah sehingga kekeringan tetap terjadi di Jawa bagian timur dan Nusa Tenggara. Kontras basah-kering ini menjadikan manajemen DAS penting bagi ketahanan air nasional.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T2", "titleId": "Pengukuran dan Analisis Presipitasi", "introId": "Topik ini membahas cara mengukur hujan dan menaksir nilainya pada skala DAS, termasuk analisis hujan ekstrem untuk desain.",
+      "subtopics": [
+        {"id": "B04-T2-S1", "titleId": "Penakar hujan dan pengukuran radar", "explanationId": "Ombrometer dan penakar hujan merekam hujan titik dengan akurasi tinggi namun cakupan sempit, sedangkan radar cuaca memetakan hujan spasial secara terus-menerus. Kombinasi keduanya menghasilkan estimasi hujan areal yang lebih andal bagi analisis DAS.", "misconception": null},
+        {"id": "B04-T2-S2", "titleId": "Estimasi areal: poligon Thiessen dan isohyet", "explanationId": "Rata-rata hujan DAS dapat dihitung dengan pembobotan poligon Thiessen, interpolasi isohyet, atau metode aritmetika bila stasiun seragam. Metode isohyet biasanya lebih akurat karena mempertimbangkan kontur hujan spasial.", "misconception": null},
+        {"id": "B04-T2-S3", "titleId": "Analisis konsistensi rekaman: double-mass", "explanationId": "Kurva double-mass membandingkan akumulasi hujan stasiun dengan rata-rata stasiun sekitar untuk mendeteksi lompatan data akibat relokasi alat atau perubahan lingkungan. Penyesuaian data wajib dilakukan sebelum analisis lanjutan agar tren hujan valid.", "misconception": null},
+        {"id": "B04-T2-S4", "titleId": "Hujan ekstrem dan analisis frekuensi", "explanationId": "Analisis frekuensi menggunakan kurva durasi-intensitas-frekuensi dan distribusi seperti Gumbel untuk menaksir hujan rencana pada periode ulang tertentu. Nilai hujan rencana menjadi dasar desain drainase, spillway bendungan, dan jembatan.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T3", "titleId": "Evaporasi dan Evapotranspirasi", "introId": "Topik ini menjelaskan komponen keluaran neraca air yang terbesar di wilayah tropis beserta metode pengukuran dan perhitungannya.",
+      "subtopics": [
+        {"id": "B04-T3-S1", "titleId": "Evaporasi permukaan air terbuka (Penman)", "explanationId": "Evaporasi air terbuka dipengaruhi radiasi, suhu, kelembapan, dan angin, dirumuskan dalam persamaan Penman yang menggabungkan neraca energi dan transfer massa. Lembaga air menggunakan persamaan ini menaksir kehilangan air pada waduk dan kolam.", "misconception": null},
+        {"id": "B04-T3-S2", "titleId": "Evapotranspirasi potensial dan aktual", "explanationId": "Evapotranspirasi potensial menyatakan air yang dapat menguap bila ketersediaan air tak dibatasi, sedangkan aktual dibatasi oleh kelembapan tanah yang tersedia. Selisih keduanya menandai besarnya stres kekeringan yang dialami tanaman.", "misconception": null},
+        {"id": "B04-T3-S3", "titleId": "Evapotranspirasi acuan Penman-Monteith", "explanationId": "Metode FAO Penman-Monteith menghitung evapotranspirasi acuan tanaman rumput standar dari radiasi, suhu, kelembapan, dan angin. Nilai acuan dikalikan koefisien tanaman untuk menentukan kebutuhan air irigasi tiap komoditas.", "misconception": null},
+        {"id": "B04-T3-S4", "titleId": "Lisimeter dan bak penguapan", "explanationId": "Lisimeter menimbang tanah terkontrol untuk mengukur evapotranspirasi langsung, sedangkan bak penguapan memberikan estimasi sederhana di lapangan. Koefisien bak digunakan mengoreksi nilai bak agar mendekati evapotranspirasi sesungguhnya.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T4", "titleId": "Infiltrasi dan Generasi Limpasan", "introId": "Topik ini menjelaskan jalur air hujan di DAS dan faktor-faktor yang menentukan porsi limpasan permukaan versus aliran dalam.",
+      "subtopics": [
+        {"id": "B04-T4-S1", "titleId": "Kapasitas infiltrasi: model Horton dan Green-Ampt", "explanationId": "Kapasitas infiltrasi menurun dari nilai awal yang tinggi ke konstanta akhir seiring jenuhnya tanah, sebagaimana dijelaskan model Horton dan Green-Ampt. Tanah dengan vegetasi dan agregasi baik mempertahankan infiltrasi tinggi sehingga limpasan permukaan kecil.", "misconception": null},
+        {"id": "B04-T4-S2", "titleId": "Limpasan permukaan, aliran lateral, dan aliran dasar", "explanationId": "Air hujan yang melampaui kapasitas infiltrasi menjadi limpasan permukaan yang cepat, sementara air yang meresap bergerak lateral dalam tanah atau mengisi air tanah yang mengalir lambat sebagai aliran dasar. Komposisi ketiganya menentukan bentuk hidrograf sungai.", "misconception": "Menganggap seluruh air hujan pada badai besar mengalir di permukaan, padahal sebagian besar tetap meresap dan mengalir dalam tanah."},
+        {"id": "B04-T4-S3", "titleId": "Wilayah sumber variabel", "explanationId": "Limpasan permukaan hanya aktif pada zona tanah jenuh yang mengembang dan menyusut, biasanya dekat alur sungai dan lembah cekung. Konsep wilayah sumber variabel menjelaskan mengapa hanya sebagian DAS yang berkontribusi pada puncak badai.", "misconception": null},
+        {"id": "B04-T4-S4", "titleId": "Pengaruh penggunaan lahan terhadap limpasan", "explanationId": "Konversi hutan menjadi lahan terbuka atau perkotaan menurunkan infiltrasi dan mempercepat limpasan sehingga puncak banjir membesar dan datang lebih cepat. Praktik konservasi seperti teras, penutup vegetasi, dan infiltrasi perkotaan mengembalikan kemampuan menahan air DAS.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T5", "titleId": "Rezim Sungai dan Pengukuran Aliran", "introId": "Topik ini membahas teknik pengukuran debit sungai dan klasifikasi rezim aliran, dengan contoh rezim sungai Indonesia.",
+      "subtopics": [
+        {"id": "B04-T5-S1", "titleId": "Kurva rating dan hubungan muka-debit", "explanationId": "Kurva rating menghubungkan tinggi muka air dengan debit melalui pengukuran penampang dan kecepatan aliran. Kalibrasi berkala diperlukan karena perubahan morfologi alur dapat menggeser hubungan muka-debit.", "misconception": null},
+        {"id": "B04-T5-S2", "titleId": "Current meter, ADCP, dan pengukuran dilusi", "explanationId": "Current meter mengukur kecepatan pada titik-titik garis vertikal, ADCP menangkap profil kecepatan seluruh penampang dengan akustik, dan metode dilusi cocok untuk aliran deras yang sulit diukur konvensional. Pemilihan metode bergantung ukuran sungai, kedalaman, dan kecepatan.", "misconception": null},
+        {"id": "B04-T5-S3", "titleId": "Kurva durasi aliran dan klasifikasi rezim", "explanationId": "Kurva durasi aliran menampilkan persentase waktu debit tertentu terlampaui dan mencerminkan kontribusi aliran dasar versus limpasan badai. Rezim sungai diklasifikasikan menurut pola musiman debitnya, dari rezim ekuatorial yang stabil hingga monsunal yang berganti tajam.", "misconception": null},
+        {"id": "B04-T5-S4", "titleId": "Rezim sungai Indonesia", "explanationId": "Sungai Indonesia bercirikan rezim yang mengikuti hujan: sungai-sungai Jawa berpuncak debit pada monsun barat dan rendah pada kemarau, sungai Kalimantan dan Sumatra berfluktuasi lebih halus, sedangkan sungai Nusa Tenggara nyaris kering pada kemarau. Pemahaman rezim menentukan desain pengambilan air dan irigasi.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T6", "titleId": "Hidrograf dan Morfometri DAS", "introId": "Topik ini membahas bentuk respons DAS terhadap hujan beserta parameter morfometri yang mengendalikannya.",
+      "subtopics": [
+        {"id": "B04-T6-S1", "titleId": "Komponen hidrograf badai dan pemisahannya", "explanationId": "Hidrograf badai terdiri atas aliran dasar, aliran badai yang membentuk puncak, dan ekor resesi, dengan pemisahan dilakukan metode garis lurus atau filter digital. Bentuk hidrograf mencerminkan karakter DAS: bervegetasi cenderung lebar dan landai, sedangkan DAS terdegradasi menghasilkan puncak tajam dan tinggi.", "misconception": null},
+        {"id": "B04-T6-S2", "titleId": "Teori hidrograf satuan", "explanationId": "Hidrograf satuan menyatakan respons DAS terhadap hujan efektif setinggi 1 mm dalam durasi tertentu, sehingga hidrograf badai berukuran berapa pun dapat disintesis lewat superposisi. Teknik ini menjadi dasar perhitungan banjir rencana pada banyak proyek sumber daya air.", "misconception": null},
+        {"id": "B04-T6-S3", "titleId": "Metode nomor kurva SCS", "explanationId": "Metode SCS mengestimasi limpasan dari hujan melalui nomor kurva yang menyatakan permeabilitas lahan, jenis tanah, dan penggunaan lahan. Pendekatan empiris ini populer karena kebutuhan datanya minim namun hasilnya cukup dapat diandalkan untuk perencanaan awal.", "misconception": null},
+        {"id": "B04-T6-S4", "titleId": "Rasio bifurkasi, kepadatan drainase, dan indeks bentuk", "explanationId": "Rasio bifurkasi menyatakan rasio jumlah aliran antarorder, sedangkan kepadatan drainase membandingkan panjang total aliran dengan luas DAS. Nilai kepadatan tinggi menandai DAS responsif dan cepat banjir, sementara indeks bentuk melengkapi penilaian waktu fokus dan potensi banjir.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T7", "titleId": "Hidrologi Air Tanah", "introId": "Topik ini mengkaji simpanan air bawah tanah beserta hukum pergerakannya dan teknik penilaian lewat sumur dan uji pemompaan.",
+      "subtopics": [
+        {"id": "B04-T7-S1", "titleId": "Akuifer bebas, tertekan, dan artesier", "explanationId": "Akuifer bebas memiliki muka air yang bergerak bebas mengikuti pasokan, sedangkan akuifer tertekan berada di bawah lapisan kedap dengan permukaan piezometrik di atas muka airnya. Akuifer artesier memunculkan air sendiri saat permukaan piezometrik berada di atas permukaan tanah.", "misconception": null},
+        {"id": "B04-T7-S2", "titleId": "Muka air tanah dan permukaan piezometrik", "explanationId": "Muka air tanah menandai batas zona jenuh akuifer bebas dan berfluktuasi mengikuti hujan serta pemompaan. Permukaan piezometrik akuifer tertekan dapat turun tajam akibat eksploitasi berlebih, sebagaimana terjadi pada cekungan air tanah kota besar Indonesia.", "misconception": null},
+        {"id": "B04-T7-S3", "titleId": "Sumur, kerucut depresi, dan uji pemompaan", "explanationId": "Pemompaan sumur menurunkan muka air membentuk kerucut depresi yang radiusnya bergantung transmisivitas dan laju pompa. Uji pemompaan dengan pencatatan penurunan muka air digunakan menaksir koefisien transmisivitas dan storativitas akuifer.", "misconception": null},
+        {"id": "B04-T7-S4", "titleId": "Hukum Darcy dan aliran air tanah", "explanationId": "Hukum Darcy menyatakan debit air tanah sebanding gradien hidraulik dikali koefisien permeabilitas dan luas penampang aliran. Hukum ini menjadi dasar menghitung kecepatan dan arah aliran air tanah serta desain sumur dan sistem penangkapan.", "misconception": null}
+      ]},
+    {"topic_id": "B04-T8", "titleId": "Pengelolaan Air dan Sungai Indonesia", "introId": "Topik ini menerapkan hidrologi pada pengelolaan banjir, kekeringan, dan DAS, dengan studi kasus sungai dan danau Indonesia.",
+      "subtopics": [
+        {"id": "B04-T8-S1", "titleId": "Pengelolaan banjir dan kekeringan", "explanationId": "Pengelolaan banjir menggabungkan solusi teknis seperti tanggul, retensi, dan drainase dengan solusi non-teknis berupa peringatan dini dan penataan ruang, sedangkan kekeringan ditangani konservasi air dan irigasi hemat. Pendekatan integral DAS menjadi kunci karena banjir dan kekeringan berakar pada ketimpangan pengelolaan hulu-hilir.", "misconception": null},
+        {"id": "B04-T8-S2", "titleId": "Pengelolaan dan rehabilitasi DAS", "explanationId": "Rehabilitasi DAS berfokus pada penanaman ulang, konservasi tanah dan air, serta pengaturan penggunaan lahan di hulu untuk menurunkan erosi dan limpasan. Program rehabilitasi DAS di Jawa menunjukkan pentingnya keterlibatan masyarakat agar hasilnya berkelanjutan.", "misconception": null},
+        {"id": "B04-T8-S3", "titleId": "Sungai besar Indonesia: Kapuas, Mahakam, Musi, Bengawan Solo, Ciliwung", "explanationId": "Kapuas di Kalimantan Barat merupakan sungai terpanjang di Indonesia, Mahakam mengalir ke Selat Makassar dengan jaringan danau luas, Musi mengaliri Sumatra Selatan, Bengawan Solo melintasi Jawa Tengah dan Timur, serta Ciliwung mengalir melalui Jakarta. Tiap sungai menghadapi tantangan berbeda, dari sedimentasi dan banjir hingga tekanan perkotaan yang intens.", "misconception": null},
+        {"id": "B04-T8-S4", "titleId": "Danau: Toba, Maninjau, Poso, Tempe", "explanationId": "Danau Toba di Sumatra Utara adalah danau kaldera yang menjadi salah satu danau vulkanik terbesar di dunia, Maninjau adalah danau kaldera di Sumatra Barat, Poso danau tektonik di Sulawesi Tengah, dan Tempe danau dangkal musiman di Sulawesi Selatan. Pengelolaan sedimentasi, kualitas air, dan tekanan ekonomi menjadi tantangan bersama keempatnya.", "misconception": null},
+        {"id": "B04-T8-S5", "titleId": "Sedimentasi dan keberlanjutan waduk", "explanationId": "Erosi di hulu DAS mengangkut sedimen yang mengurangi kapasitas simpan waduk dan mempercepat penuaan bendungan. Pengendalian erosi di hulu serta operasi pembilasan sedimen menjadi strategi menjaga keberlanjutan waduk-waduk Jawa yang menerima pasokan sedimen vulkanik tinggi.", "misconception": null}
+      ]}
+  ],
+  "practicalExercises": [
+    {"title": "Pengukuran debit dengan current meter dan pelampung", "task": "Mahasiswa mengukur penampang dan kecepatan aliran sungai kecil menggunakan current meter dan metode pelampung, menghitung debit tiap segmen, lalu membandingkan ketelitian kedua metode."},
+    {"title": "Pemisahan hidrograf dan derivasi hidrograf satuan", "task": "Dari data hujan dan debit badai yang diberikan, mahasiswa memisahkan aliran dasar, menghitung hujan efektif, dan menyusun hidrograf satuan DAS serta menafsirkan bentuknya."},
+    {"title": "Perhitungan aliran air tanah dengan hukum Darcy", "task": "Mahasiswa menghitung debit dan kecepatan aliran air tanah pada akuifer hipotetis dengan gradien hidraulik dan permeabilitas tertentu, lalu menafsirkan implikasinya terhadap pergerakan pencemar."},
+    {"title": "Morfometri DAS berbasis DEM", "task": "Menggunakan DEM dan SIG, mahasiswa membatasi DAS, menghitung rasio bifurkasi, kepadatan drainase, dan indeks bentuk, kemudian mengaitkan hasilnya dengan potensi respons banjir."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan siklus hidrologi beserta waktu tinggal air pada tiap simpanan utama dan maknanya bagi ketersediaan air tawar.", "type": "konsep"},
+    {"q": "Sebuah sungai berpenampang basah 25 meter persegi dengan kecepatan rata-rata 1,2 meter per detik: hitung debitnya dan jelaskan langkah pengukuran untuk memperoleh kedua besaran tersebut.", "type": "numerik"},
+    {"q": "Analisislah perubahan hidrograf badai yang terjadi setelah hutan hulu DAS dikonversi menjadi perkebunan, dengan mengaitkan infiltrasi dan waktu fokus.", "type": "esai"},
+    {"q": "Uraikan perbedaan akuifer bebas, tertekan, dan artesier beserta cara menafsirkan muka air pada sumur masing-masing.", "type": "konsep"},
+    {"q": "Evaluasi strategi rehabilitasi DAS yang paling efektif menurunkan banjir dan sedimentasi di sungai-sungai Jawa, serta hambatan implementasinya.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap seluruh aliran badai berasal dari limpasan permukaan tanpa mengakui peran aliran lateral dan subpermukaan.",
+    "Membalik arah penggunaan kurva rating sehingga debit dihitung dari tinggi muka air secara terbalik.",
+    "Menggunakan hidrograf satuan tanpa menyesuaikan durasi hujan efektifnya.",
+    "Mencampuradukkan muka air tanah akuifer bebas dengan permukaan piezometrik akuifer tertekan saat menafsirkan sumur.",
+    "Mengabaikan komponen perubahan simpanan dalam neraca air bulanan sehingga hasil keseimbangan menyesatkan."
+  ],
+  "conceptualSummary": "Hidrologi mengikuti perjalanan air dari hujan hingga sungai dan air tanah dengan kerangka neraca yang kuantitatif dan terukur. Proses intersepsi, infiltrasi, evapotranspirasi, dan generasi limpasan menentukan bentuk hidrograf badai, sementara morfometri DAS menjelaskan struktur jaringan yang mengendalikan respons. Pengukuran debit dengan kurva rating dan analisis hidrograf satuan menjadi alat baku perancangan, dan hukum Darcy menjadi fondasi memahami air tanah. Konteks Indonesia menuntut penguasaan kontras antara kekayaan air dan variabilitas musiman yang memicu banjir sekaligus kekeringan. Pada akhirnya, hidrologi memberi dasar ilmiah bagi pengelolaan DAS, waduk, dan air tanah yang berkelanjutan di Indonesia.",
+  "textbooks": [
+    "Ward, R. C. and Robinson, M. (2000). Principles of Hydrology. McGraw-Hill.",
+    "Chow, V. T., Maidment, D. R. and Mays, L. W. (1988). Applied Hydrology. McGraw-Hill.",
+    "Dunne, T. and Leopold, L. B. (1978). Water in Environmental Planning. W. H. Freeman.",
+    "Davie, T. (2008). Fundamentals of Hydrology. Routledge."
+  ],
+  "software": ["HEC-RAS", "HEC-HMS", "SWMM", "ArcGIS with Arc Hydro", "R"],
+  "competenciesId": [
+    "Mengukur debit dan menyusun kurva rating",
+    "Menganalisis hidrograf dan morfometri DAS",
+    "Menaksir perilaku air tanah dengan hukum Darcy",
+    "Menilai risiko banjir dan kekeringan pada skala DAS",
+    "Mengusulkan langkah pengelolaan dan rehabilitasi DAS yang tepat"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengukur, menganalisis, dan memodelkan sistem air permukaan serta air tanah, lalu menerapkannya pada pengelolaan banjir, kekeringan, dan rehabilitasi DAS di Indonesia."
+}

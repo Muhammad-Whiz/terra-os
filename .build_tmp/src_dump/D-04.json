@@ -1,0 +1,145 @@
+{
+ "code": "D-04",
+ "division": "Geology and Earth Sciences",
+ "title": "Structural Geology (Geologi Struktur)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 4-5",
+ "credits": "3 SKS",
+ "description": "Structural Geology analyzes the deformation of rocks and the architecture of the Earth's crust. The course builds from stress and strain concepts through brittle structures - joints, faults, fault rocks - and ductile structures - folds, foliations, lineations, shear zones - to unconformities and their stratigraphic significance. Students learn strike-and-dip notation, field data collection and plotting on stereonets and rose diagrams, structural cross-section construction, and the interpretation of deformation regimes from regional kinematics. Applications draw on the Indonesian structural setting: the great Sumatran Fault and Barisan pull-apart basins, the Meratus ophiolite suture of Kalimantan, strike-slip systems of Sulawesi such as the Palu-Koro and Matano faults, and the thrust nappe structures of the Banda orogen in Seram and Timor, with attention to active fault mapping for hazard assessment.",
+ "objectives": [
+  "Explain stress, strain, and deformation regimes",
+  "Measure and classify faults, folds, and joints",
+  "Record orientations and analyze data on stereonets",
+  "Construct structural cross-sections",
+  "Relate structures to the Indonesian structural setting"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Petrology (basic)",
+  "Mathematics (trigonometry)"
+ ],
+ "topics": [
+  {
+   "title": "Stress and Strain",
+   "subtopics": [
+    "Stress: normal and shear components",
+    "Principal stresses and deviatoric stress",
+    "Strain: dilation and distortion",
+    "Elastic versus plastic behavior",
+    "Brittle-ductile transition and rheology"
+   ]
+  },
+  {
+   "title": "Brittle Structures",
+   "subtopics": [
+    "Joints and joint systems",
+    "Fault geometry and terminology",
+    "Normal, reverse, strike-slip faults",
+    "Fault rocks: gouge, breccia, cataclasite",
+    "Paleostress inversion basics"
+   ]
+  },
+  {
+   "title": "Ductile Structures",
+   "subtopics": [
+    "Fold geometry and classification",
+    "Fold mechanisms: buckling and flow",
+    "Foliations and cleavage",
+    "Lineations and shear-sense indicators",
+    "Mylonites and shear zones"
+   ]
+  },
+  {
+   "title": "Unconformities and Contacts",
+   "subtopics": [
+    "Types: angular, disconformity, nonconformity",
+    "Recognition in field and on maps",
+    "Hiatus and the missing record",
+    "Intrusive contacts",
+    "Structural significance of unconformities"
+   ]
+  },
+  {
+   "title": "Field Measurement and Analysis",
+   "subtopics": [
+    "Strike and dip conventions",
+    "Compass-clinometer technique",
+    "Stereonet plotting of planes and lines",
+    "Rose diagrams of structural data",
+    "Structural cross-section construction"
+   ]
+  },
+  {
+   "title": "Indonesian Structural Setting",
+   "subtopics": [
+    "Sumatran Fault and Barisan pull-apart basins",
+    "Meratus suture and ophiolite belt",
+    "Sulawesi strike-slip systems: Palu-Koro, Matano",
+    "Banda orogen thrusting in Seram and Timor",
+    "Active fault mapping and neotectonics"
+   ]
+  }
+ ],
+ "concepts": [
+  "Stress",
+  "Strain",
+  "Strike and dip",
+  "Fault",
+  "Fold",
+  "Foliation",
+  "Shear zone",
+  "Unconformity",
+  "Stereonet",
+  "Paleostress",
+  "Cataclasite"
+ ],
+ "theories": [
+  "Mohr-Coulomb failure criterion",
+  "Anderson's theory of faulting",
+  "Ramsay's fold classification",
+  "Strain ellipsoid model",
+  "Progressive deformation theory"
+ ],
+ "applications": [
+  "Active fault assessment for hazard zoning",
+  "Structural control of ore deposits",
+  "Slope stability and tunneling studies",
+  "Reservoir fracture characterization"
+ ],
+ "labs": [
+  "Stereonet plotting of field orientations",
+  "Fault and fold classification from data",
+  "Cross-section construction (introduction to balancing)",
+  "Clay and sand deformation simulations"
+ ],
+ "fieldwork": [
+  "Strike-and-dip measurement campaigns at outcrops",
+  "Fault zone description and sketching"
+ ],
+ "software": [
+  "Stereonet (Allmendinger)",
+  "FaultKin",
+  "Stereo32",
+  "QGIS",
+  "Move (introductory)"
+ ],
+ "textbooks": [
+  "Fossen, H. (2016). Structural Geology (2nd ed.). Cambridge University Press.",
+  "Davis, G. H., Reynolds, S. J., & Kluth, C. F. (2011). Structural Geology of Rocks and Regions (3rd ed.). Wiley.",
+  "Twiss, R. J., & Moores, E. M. (2007). Structural Geology (2nd ed.). W. H. Freeman.",
+  "Ramsay, J. G., & Huber, M. I. (1987). The Techniques of Modern Structural Geology, Volume 2: Folds and Fractures. Academic Press.",
+  "Marshak, S., & Mitra, G. (1988). Basic Methods of Structural Geology. Prentice Hall."
+ ],
+ "competencies": [
+  "Measure and record structural orientations",
+  "Classify faults and folds from field data",
+  "Construct structural cross-sections",
+  "Analyze deformation regimes",
+  "Relate structures to Indonesian tectonics"
+ ],
+ "advanced": [
+  "Microstructures and metamorphic deformation",
+  "Geomechanics and numerical modeling",
+  "Balanced cross-sections and restoration"
+ ]
+}

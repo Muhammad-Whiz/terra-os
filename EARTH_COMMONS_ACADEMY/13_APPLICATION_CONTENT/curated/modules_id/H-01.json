@@ -1,0 +1,411 @@
+{
+  "code": "H-01",
+  "title": "Environmental Systems (Sistem Lingkungan)",
+  "nameId": "Sistem Lingkungan",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 2-3",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah geografi lingkungan fondasional yang membingkai lingkungan sebagai sistem komponen biofisik dan manusia yang berinteraksi. Mahasiswa mendefinisikan komponen dan sfera lingkungan, mengkaji ekosistem sebagai unit lingkungan dengan aliran energi dan siklus nutrien, serta memetakan proses biofisik yang menggerakkan dinamika lingkungan. Paradigma interaksi manusia-lingkungan berupa determinisme lingkungan, possibilisme, dan ekologi budaya ditinjau secara kritis bersama pemikiran sistem dengan loop umpan balik dan konsep keseimbangan. Daya dukung lingkungan dan batas lingkungan mendapat perlakuan analitis. Gradien Indonesia menjadi jangkar kuliah: zonasi altitudinal gunung tropis, gradien pesisir-darat, dan transisi biogeografis pada garis Wallace dan Weber. Kuliah ditutup dengan kerangka pemantauan lingkungan termasuk DPSIR dan sistem indikator.",
+  "deepIntroduction": "Lingkungan bukan kumpulan benda terpisah, melainkan sistem yang komponennya saling menentukan. Atmosfer, hidrosfer, litosfer, dan biosfer berinteraksi bersama komponen manusia melalui aliran energi dan siklus materi yang dapat diamati, diukur, dan dimodelkan. Mata kuliah ini melatih mahasiswa membaca lingkungan sebagai sistem: mendefinisikan batas sistem, mengidentifikasi loop umpan balik positif dan negatif, mengenali keseimbangan, keseimbangan dinamis, dan ambang kritis ketika sistem berpindah kondisi. Ekosistem dikaji sebagai unit lingkungan dengan struktur trofik, produktivitas, suksesi, gangguan, dan resiliensi, sehingga mahasiswa memahami mengapa perubahan pada satu komponen merambat ke seluruh jaringan.\n\nKerangka paradigma interaksi manusia-lingkungan memberi lensa historis: determinisme lingkungan yang menentukan nasib manusia oleh alam telah dikritik keras, possibilisme menegaskan pilihan manusia di antara alternatif yang ditawarkan alam, ekologi budaya membaca adaptasi masyarakat, dan ekologi politik membuka dimensi kekuasaan atas sumber daya. Konsep daya dukung dan overshoot dihubungkan dengan debat planetary boundaries. Konteks Indonesia memperkaya diskusi: zonasi altitudinal gunung berapi tropis, gradien penggunaan lahan dari pesisir ke pegunungan, garis Wallace dan Weber yang memisahkan fauna Asia dan Australia, serta dinamika musiman yang digerakkan monsun. Kuliah ditutup dengan kerangka DPSIR dan pemilihan indikator untuk pemantauan lingkungan yang dapat dioperasikan pemerintah daerah.",
+  "objectivesId": [
+    "Mendefinisikan komponen lingkungan dan batas sistem",
+    "Menjelaskan proses ekosistem sebagai unit lingkungan",
+    "Membandingkan paradigma interaksi manusia-lingkungan secara kritis",
+    "Menerapkan pemikiran sistem, umpan balik, dan konsep daya dukung",
+    "Menganalisis gradien lingkungan Indonesia dengan contoh nyata",
+    "Menafsirkan kerangka pemantauan lingkungan dan indikator"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Ekologi Dasar",
+    "Geografi Fisik"
+  ],
+  "conceptsId": [
+    {
+      "term": "Sistem lingkungan",
+      "en": "Environmental system",
+      "def": "Kumpulan komponen biofisik dan manusia yang berinteraksi melalui aliran energi dan materi dalam batas tertentu, dipahami sebagai satu kesatuan fungsional."
+    },
+    {
+      "term": "Ekosistem",
+      "en": "Ecosystem",
+      "def": "Unit lingkungan yang terdiri atas komunitas organisme dan lingkungan abiotiknya yang terhubung aliran energi dan siklus nutrien."
+    },
+    {
+      "term": "Aliran energi",
+      "en": "Energy flow",
+      "def": "Perpindahan energi dari produsen melalui konsumen dan dekomposer yang menurun di tiap tingkat trofik sesuai hukum termodinamika."
+    },
+    {
+      "term": "Siklus nutrien",
+      "en": "Nutrient cycle",
+      "def": "Perputaran unsur hara seperti karbon, nitrogen, dan fosfor antara komponen biotik dan abiotik yang menjaga produktivitas ekosistem."
+    },
+    {
+      "term": "Loop umpan balik",
+      "en": "Feedback loop",
+      "def": "Mekanisme di mana output sistem kembali memengaruhi input; umpan balik positif memperbesar perubahan, negatif menstabilkan sistem."
+    },
+    {
+      "term": "Daya dukung",
+      "en": "Carrying capacity",
+      "def": "Kemampuan lingkungan mendukung populasi atau aktivitas tertentu tanpa degradasi jangka panjang; konsep kunci pengelolaan ruang dan sumber daya."
+    },
+    {
+      "term": "Overshoot",
+      "en": "Overshoot",
+      "def": "Kondisi ketika pemanfaatan melewati daya dukung sehingga stok sumber daya menurun dan lingkungan terdegradasi."
+    },
+    {
+      "term": "Resiliensi",
+      "en": "Resilience",
+      "def": "Kemampuan sistem menyerap gangguan dan tetap mempertahankan fungsi serta struktur dasarnya sebelum berpindah ke kondisi alternatif."
+    },
+    {
+      "term": "Zonasi altitudinal",
+      "en": "Altitudinal zonation",
+      "def": "Pengulutan tipe vegetasi dan zona iklim sepanjang ketinggian gunung yang disebabkan gradien suhu dan kelembapan."
+    },
+    {
+      "term": "Gradien lingkungan",
+      "en": "Environmental gradient",
+      "def": "Perubahan bertahap variabel lingkungan sepanjang ruang seperti ketinggian, jarak dari pantai, atau kelembapan yang membentuk pola vegetasi dan pemanfaatan lahan."
+    },
+    {
+      "term": "DPSIR",
+      "en": "DPSIR",
+      "def": "Kerangka kausal Driving forces, Pressures, State, Impact, Response yang menyusun sebab-akibat isu lingkungan menjadi rantai yang dapat diindikatorkan."
+    },
+    {
+      "term": "Indikator lingkungan",
+      "en": "Environmental indicator",
+      "def": "Ukuran terpilih yang mewakili kondisi atau tekanan lingkungan untuk memantau perubahan dan menilai efektivitas kebijakan."
+    }
+  ],
+  "theoriesId": [
+    "Teori sistem yang diterapkan pada lingkungan",
+    "Teori ekosistem dan aliran energi",
+    "Paradigma determinisme lingkungan dan possibilisme",
+    "Teori resiliensi",
+    "Kerangka DPSIR"
+  ],
+  "applicationsId": [
+    "Studi baseline untuk penilaian lingkungan",
+    "Zonasi pegunungan dan pesisir untuk perencanaan",
+    "Desain pemantauan untuk pemerintah daerah",
+    "Interpretasi lanskap Indonesia"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Zonasi altitudinal Gunung Gede Pangrango",
+      "location": "Gunung Gede Pangrango, Jawa Barat",
+      "detail": "Dari dataran hangat menuju pegunungan atas, vegetasi berubah dari kebun dan hutan dataran rendah, hutan pegunungan bawah, hutan pegunungan atas berlumut, hingga subalpin di puncak. Zonasi ini memperlihatkan gradien suhu dan kelembapan yang menjadi contoh klasik sistem gradien tropis dan dasar zonasi konservasi taman nasional."
+    },
+    {
+      "title": "Garis Wallace dan transisi biogeografi",
+      "location": "Selat Lombok hingga Sulawesi dan Maluku",
+      "detail": "Garis Wallace memisahkan fauna Asia dari fauna Australia di wilayah Wallacea yang kaya endemik, sementara garis Weber membagi dominasi fauna Australia. Transisi ini menunjukkan bagaimana sejarah geologi dan geografi membentuk pola keanekaragaman hayati yang kini menjadi dasar prioritas konservasi."
+    },
+    {
+      "title": "Gradien pesisir-darat pantai utara Jawa",
+      "location": "Pantai utara Jawa (Pekalongan hingga Subang)",
+      "detail": "Dari tambak dan mangrove di garis pantai, sawah irigasi di dataran rendah, hingga perkebunan dan hutan di pegunungan, penggunaan lahan berubah bertahap mengikuti salinitas, drainase, dan akses. Gradien ini menjadi laboratorium memahami relasi sistem alam dengan keputusan manusia."
+    },
+    {
+      "title": "Dinamika musiman yang digerakkan monsun",
+      "location": "Nusantara (timur-selatan Indonesia)",
+      "detail": "Monsun barat membawa musim hujan pada akhir tahun sementara musim timur membawa kemarau yang berkaitan dengan kebakaran dan gagal panen di beberapa wilayah. Pemahaman sistem iklim-monsoon menjelaskan ritme pertanian, kebakaran, dan perencanaan air nasional."
+    }
+  ],
+  "internationalExample": "Eksperimen ekosistem jangka panjang di Hubbard Brook, Amerika Serikat, memotong hutan eksperimental untuk mengukur aliran nutrien dan memperlihatkan peran hutan dalam siklus air serta kehilangan hara, menjadi studi klasik global yang membuktikan pendekatan sistem pada lingkungan.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Lingkungan dan komponennya",
+      "introId": "Definisi yang tepat tentang komponen dan batas adalah titik awal analisis sistem lingkungan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Komponen abiotik, biotik, manusia",
+          "explanationId": "Komponen abiotik mencakup batuan, air, udara, dan iklim; biotik mencakup organisme dan komunitasnya; manusia berperan sebagai pengubah kecepatan perubahan. Analisis lingkungan selalu memetakan tiga kelompok ini beserta relasinya.",
+          "misconception": "Manusia sering diperlakukan di luar sistem lingkungan; dalam geografi lingkungan manusia adalah komponen aktif yang terintegrasi dalam sistem."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Sfera: litosfer, hidrosfer, atmosfer, biosfer",
+          "explanationId": "Empat sfera utama menjadi bahasa pembagian lingkungan global yang saling berinteraksi pada antarmuka seperti pantai dan permukaan tanah. Perubahan pada satu sfera merambat ke sfera lain.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Lingkungan alami versus terbangun",
+          "explanationId": "Lingkungan alami dibentuk proses geofisik dan biologi, lingkungan terbangun adalah hasil rekayasa manusia seperti kota dan sawah. Keduanya kini berdampingan dan saling menembus di hampir seluruh lanskap Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Persoalan skala dan batas",
+          "explanationId": "Batas sistem dipilih sesuai tujuan analisis, dari mikrohabitat hingga earth system, dan pilihan skala memengaruhi kesimpulan. Kesadaran batas mencegah generalisasi keliru antar skala.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Ekosistem sebagai unit lingkungan",
+      "introId": "Ekosistem menyediakan kerangka fungsional untuk memahami dinamika lingkungan.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Aliran energi dan struktur trofik",
+          "explanationId": "Energi matahari masuk melalui produsen lalu mengalir ke konsumen dan dekomposer dengan kehilangan di tiap tingkat trofik. Struktur piramida ini menjelaskan mengapa predator puncak selalu langka.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Siklus nutrien dan produktivitas",
+          "explanationId": "Nutrien berputar antara vegetasi, tanah, dan dekomposer menjaga produktivitas ekosistem. Gangguan siklus seperti erosi hara menurunkan kesuburan dan produktivitas berkelanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Suksesi dan gangguan",
+          "explanationId": "Suksesi adalah perubahan komunitas bertahap setelah gangguan dari kolonisasi awal menuju kondisi matang. Rejim gangguan seperti kebakaran dan banjir membentuk mosaik umur komunitas.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Resiliensi dan ambang",
+          "explanationId": "Sistem menyerap gangguan hingga ambang tertentu lalu berpindah ke kondisi alternatif yang sulit dibalik. Pemahaman ambang menjadi dasar pengelolaan preventif.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Paradigma manusia-lingkungan",
+      "introId": "Sejarah pemikiran mengajarkan cara pandang yang kini dipakai dan dikritik.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Determinisme lingkungan dan kritiknya",
+          "explanationId": "Determinisme menganggap alam menentukan bentuk masyarakat, pandangan yang telah ditolak karena deterministik dan berisido rasialis. Warisannya tetap terlihat dalam narasi populer yang perlu dikritisi.",
+          "misconception": "Narasi populer seperti pesisir menghasilkan penduduk terbuka masih mengesankan determinisme; analisis modern menolak penentuan sebab tunggal semacam itu."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Possibilisme dan probabilisme",
+          "explanationId": "Possibilisme menegaskan alam menyediakan alternatif yang dipilih manusia sesuai teknologi dan budaya, probabilisme menilai peluang pilihan tersebut. Kerangka ini menyeimbangkan kebebasan manusia dengan kendala alam.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Ekologi budaya dan adaptasi",
+          "explanationId": "Ekologi budaya membaca bagaimana masyarakat menyesuaikan diri dengan lingkungan melalui praktik seperti sawah terasering dan sistem agroforestri. Adaptasi dipahami sebagai proses berkelanjutan bukan keadaan akhir.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Pengantar ekologi politik",
+          "explanationId": "Ekologi politik memasukkan kekuasaan, akses, dan ketimpangan ke dalam analisis masalah lingkungan. Lensa ini menjelaskan mengapa beban lingkungan sering jatuh pada kelompok paling lemah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Daya dukung dan batas",
+      "introId": "Konsep batas lingkungan memaksa perhitungan yang jujur atas kemampuan ruang menampung aktivitas.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Persamaan populasi-sumber daya",
+          "explanationId": "Relasi populasi dengan sumber daya dirumuskan dalam model pertumbuhan logistik dan konsumsi per kapita. Model sederhana ini menjadi titik awal diskusi kebijakan pembangunan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Dinamika overshoot dan degradasi",
+          "explanationId": "Ketika konsumsi melewati regenerasi, stok sumber daya menurun dan sistem masuk degradasi seperti penipisan air tanah atau erosi. Deteksi overshoot menuntut indikator dan pemantauan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Pengantar planetary boundaries",
+          "explanationId": "Kerangka planetary boundaries menetapkan batas aman proses-proses Bumi seperti perubahan iklim dan integritas biosfer. Kerangka global ini diadaptasi pada skala nasional dan daerah.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Debat batas dalam perencanaan Indonesia",
+          "explanationId": "Diskusi daya dukung hadir pada perencanaan air, lahan, dan permukiman Indonesia, dari krisis air tanah pesisir utara Jawa hingga daya dukung wisata. Debatnya menyentuh kepentingan ekonomi dan pemerataan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Pemikiran sistem",
+      "introId": "Alat berpikir sistem memungkinkan analisis hubungan yang tidak linier dan dinamis.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Sistem terbuka dan tertutup",
+          "explanationId": "Sistem terbuka bertukar energi dan materi dengan lingkungannya seperti hampir semua ekosistem, sistem tertutup jarang di alam. Identifikasi pertukaran menjadi kunci pemodelan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Loop umpan balik positif dan negatif",
+          "explanationId": "Umpan balik positif memperbesar perubahan seperti erosi yang mempercepat degradasi, negatif menstabilkan seperti predator mengendalikan herbivora. Pemetaan loop menjelaskan perilaku sistem tak terduga.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Keseimbangan, steady state, dan ambang",
+          "explanationId": "Sistem dapat berada pada keseimbangan statis, keseimbangan dinamis, atau berpindah kondisi setelah ambang. Konsep ini mendasari peringatan dini degradasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Kompleksitas dan perilaku emergen",
+          "explanationId": "Interaksi banyak komponen menghasilkan perilaku emergen yang tidak dapat diprediksi dari bagian tunggal. Kerendahan hati epistemik menjadi bagian dari analisis sistem.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Gradien lingkungan Indonesia",
+      "introId": "Gradien Indonesia menyediakan laboratorium alamiah untuk teori sistem.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Zonasi altitudinal gunung tropis",
+          "explanationId": "Suhu menurun dengan ketinggian membentuk zona vegetasi berurutan pada gunung seperti Gede Pangrango dan Semeru. Zonasi ini juga mengatur pertanian dan konservasi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Gradien pesisir-darat dan penggunaan lahan",
+          "explanationId": "Salinitas, drainase, dan akses membentuk urutan tambak, sawah, perkebunan, dan hutan dari pantai ke pegunungan. Gradien ini menuntun zonasi ruang pesisir.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Garis biogeografi Wallace dan Weber",
+          "explanationId": "Garis Wallace dan Weber membagi dominasi fauna Asia dan Australia di kepulauan Indonesia. Pola biogeografi ini menjadi dasar prioritas konservasi wilayah Wallacea.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Dinamika musiman yang digerakkan monsun",
+          "explanationId": "Monsun barat dan timur menciptakan ritme musim yang mengatur tanam, kebakaran, dan ketersediaan air. Dinamika ini dihubungkan dengan fenomena antar-tahun seperti El Nino.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Kerangka pemantauan lingkungan",
+      "introId": "Kerangka pemantauan mengubah teori menjadi instrumen kebijakan yang terukur.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Rantai kausal DPSIR",
+          "explanationId": "DPSIR menyusun penggerak, tekanan, kondisi, dampak, dan respons menjadi rantai kausal yang jelas. Kerangka ini membantu menemukan titik intervensi paling efektif.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pemilihan indikator dan indeks",
+          "explanationId": "Indikator dipilih berdasarkan relevansi, ketersediaan data, dan kemudahan interpretasi; beberapa digabung menjadi indeks. Indikator yang buruk menghasilkan kebijakan yang menyesatkan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Program pemantauan nasional",
+          "explanationId": "Program pemantauan lingkungan hidup nasional mengintegrasikan data mutu air, udara, dan hutan dari berbagai lembaga. Koordinasi data lintas lembaga menjadi tantangan utama.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Integrasi data lintas skala",
+          "explanationId": "Data desa, kabupaten, provinsi, dan nasional perlu diintegrasikan tanpa kehilangan konteks lokal. Integrasi memungkinkan agregat kebijakan sekaligus diagnosis lokal.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Memodelkan loop umpan balik laguna pesisir",
+      "task": "Gambar diagram loop umpan balik sistem laguna pesisir yang memuat salinitas, mangrove, tambak, dan alih fungsi, lalu identifikasi loop penguat dan penstabil serta titik intervensi."
+    },
+    {
+      "title": "Menganalisis zonasi altitudinal dari data suhu",
+      "task": "Dengan data suhu beberapa stasiun pada ketinggian berbeda, hitung gradien lapse lokal dan prediksi zona vegetasi, lalu bandingkan dengan peta penutupan lahan aktual."
+    },
+    {
+      "title": "Menyusun rantai DPSIR isu Indonesia",
+      "task": "Pilih satu isu lingkungan Indonesia seperti rob pesisir utara Jawa atau kebakaran gambut, susun rantai DPSIR lengkap, dan usulkan dua indikator untuk tiap komponen."
+    },
+    {
+      "title": "Menghitung indeks lingkungan sederhana",
+      "task": "Susun indeks sederhana dari tiga indikator lingkungan desa, normalisasi data, agregat, dan interpretasi hasil dengan menyebut keterbatasan pembobotan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan umpan balik positif dan negatif dengan satu contoh lingkungan Indonesia untuk masing-masing.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa determinisme lingkungan ditolak dan bagaimana possibilisme mengaturnya?",
+      "type": "konsep"
+    },
+    {
+      "q": "Dengan gradien lapse 0.6 derajat C per 100 m, jika suhu kaki gunung pada ketinggian 500 m adalah 25 derajat C, hitung perkiraan suhu pada puncak ketinggian 3176 m.",
+      "type": "numerik"
+    },
+    {
+      "q": "Analisis gradien pesisir-darat pantai utara Jawa sebagai sistem lingkungan dengan mengaitkan proses fisik dan keputusan manusia.",
+      "type": "esai"
+    },
+    {
+      "q": "Buat rancangan kerangka pemantauan DPSIR untuk kebakaran gambut di satu kabupaten, mencakup penggerak hingga respons beserta indikatornya.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menempatkan manusia di luar sistem lingkungan padahal manusia adalah komponen aktif sistem.",
+    "Mengira suksesi selalu menuju satu puncak klimaks tetap dan mengabaikan rejim gangguan.",
+    "Menggunakan istilah daya dukung tanpa menyebut anggaran dasar dan asumsi konsumsi yang dipakai.",
+    "Membangun rantai DPSIR tanpa bukti data sehingga hubungan sebab-akibat menjadi spekulatif.",
+    "Menggabungkan indikator menjadi indeks tanpa menjelaskan normalisasi dan pembobotan."
+  ],
+  "conceptualSummary": "Sistem lingkungan membingkai alam dan manusia sebagai satu jaringan berinteraksi melalui aliran energi dan siklus nutrien dalam batas yang didefinisikan sadar. Ekosistem menyediakan unit analisis dengan suksesi, gangguan, resiliensi, dan ambang yang menjelaskan perpindahan kondisi. Paradigma manusia-lingkungan dari determinisme hingga ekologi politik memberi lensa kritis untuk membaca hubungan itu sepanjang sejarah. Konsep daya dukung dan overshoot, serta alat pemikiran sistem seperti loop umpan balik, menuntun perhitungan batas pembangunan. Gradien Indonesia dari zonasi gunung, pesisir-darat, garis Wallace-Weber, hingga monsun menjadi laboratorium nyata bagi seluruh konsep tersebut, yang ditutup dengan kerangka pemantauan DPSIR dan indikator.",
+  "textbooks": [
+    "Kump, L. R., Kasting, J. F., & Crane, R. G. (2013). The Earth System (3rd ed.). Pearson.",
+    "Marsh, W. M., & Grossa, J. M. (2005). Environmental Geography: Science, Land Use, and Earth Systems (3rd ed.). Wiley.",
+    "Goudie, A. (2018). The Human Impact on the Natural Environment (7th ed.). MIT Press.",
+    "White, I. D., Mottershead, D. N., & Harrison, S. J. (1992). Environmental Systems: An Introductory Text (2nd ed.). Chapman & Hall.",
+    "Botkin, D. B., & Keller, E. A. (2014). Environmental Science: Earth as a Living Planet (9th ed.). Wiley."
+  ],
+  "software": [
+    "QGIS",
+    "Excel/R",
+    "System modelling tools",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menjelaskan dinamika lingkungan dengan kosakata sistem",
+    "Menempatkan paradigma manusia-lingkungan secara kritis",
+    "Menerapkan konsep daya dukung pada kasus nyata",
+    "Menganalisis gradien lingkungan Indonesia di lapangan",
+    "Merancang kerangka pemantauan sederhana dengan indikator"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis lingkungan sebagai sistem yang mengintegrasikan proses biofisik dan manusia serta menerjemahkannya menjadi indikator pemantauan."
+}

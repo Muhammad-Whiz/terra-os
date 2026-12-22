@@ -1,0 +1,363 @@
+{
+  "code": "H-06",
+  "title": "Conservation Geography (Geografi Konservasi)",
+  "nameId": "Geografi Konservasi",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini menerapkan analisis geografi untuk konservasi keanekaragaman hayati. Mahasiswa menguasai konsep biodiversitas, yakni kekayaan jenis, endemisme, kejarangan (rarity), dan pembingkaian hotspot yang diterapkan pada Sundaland dan Wallacea, kemudian membandingkan strategi in-situ dari taman nasional hingga cagar biosphere dengan kelembagaan ex-situ. Jaringan kawasan suaka alam dan suaka satwa liar (KSA) yang dikelola KLHK dikaji melalui kasus andalan: Ujung Kulon, Gunung Leuser, Komodo, dan Lorentz. Kategori kawasan lindung IUCN dan penilaian Red List, pemilihan kawasan prioritas lewat gap analysis dan perencanaan konservasi sistematis, koridor satwa liar, serta manajemen konflik manusia-satwa dibahas bersama konservasi komunitas dan ekowisata. Instrumen kebijakan dari CITES hingga UU No. 5 Tahun 1990 ditelaah bersama konflik dan kompromi antara konservasi dengan pembangunan.",
+  "deepIntroduction": "Indonesia berada di jantung dua dari tiga hotspot biodiversitas utama negara kepulauan: Sundaland di barat dan Wallacea di timur, dipisahkan garis Wallace yang menandai pergeseran fauna Asia dan Australasia. Kekayaan ini memikul tekanan luar biasa dari deforestasi, perburuan, konversi lahan, dan ekspansi komoditas, sehingga pertanyaan geografi menjadi sentral: di mana sumber daya konservasi harus dialokasikan agar jasa ekologis dan keberlangsungan spesies terjaga dengan biaya yang dapat dipertanggungjawabkan. Geografi konservasi menjawabnya dengan menggabungkan pola biodiversitas, proses ancaman, perancangan kawasan lindung, dan relasi masyarakat dengan satwa. Teori biogeografi pulau yang lahir dari pengamatan kepulauan ini sendiri menjadi fondasi perancangan cagar yang berukuran, terhubung, dan representatif.\n\nPerencanaan konservasi modern bergerak melampaui cara intuitif menjadi sistematis: gap analysis menguji mana spesies dan ekosistem yang belum terlindungi, perencanaan konservasi sistematis berbasis perangkat seperti Marxan mencari solusi komplementaritas yang murah dan teruji, dan desain koridor menghubungkan fragmen habitat. Pada saat yang sama praktik konservasi tidak pernah netral secara politik: penunjukan taman nasional dapat menggusur hak masyarakat lokal, konflik manusia-satwa menimbulkan korban pada dua pihak, dan ekowisata bisa membebani ekosistem yang seharusnya dilindungi. Mahasiswa dilatih membaca jaringan KSA KLHK, kategori IUCN, penilaian Red List, kebijakan nasional UU No. 5 Tahun 1990, serta rezim internasional CITES, sambil menimbang kompromi nyata antara konservasi dengan pembangunan. Latihan berbasis spasial seperti gap analysis, jalur koridor biaya terendah, dan zonasi wisata menjadi jembatan antara teori dan praktik profesional.",
+  "objectivesId": [
+    "Menjelaskan konsep biodiversitas dan pola biogeografi Indonesia",
+    "Membandingkan strategi konservasi in-situ dan ex-situ",
+    "Menguraikan jaringan KSA melalui kasus taman nasional andalan",
+    "Menerapkan kategori IUCN dan metode pemilihan kawasan prioritas",
+    "Mengevaluasi koridor, mitigasi konflik manusia-satwa, dan pendekatan komunitas",
+    "Menilai instrumen kebijakan konservasi beserta kompromi antar tujuan"
+  ],
+  "prerequisitesId": [
+    "Sistem Lingkungan (H-01)",
+    "Biogeografi",
+    "Pengelolaan Sumber Daya Alam (H-07)"
+  ],
+  "conceptsId": [
+    {"term": "Biodiversitas", "en": "Biodiversity", "def": "Keanekaragaman kehidupan pada level gen, spesies, dan ekosistem beserta proses yang menopangnya."},
+    {"term": "Endemisme", "en": "Endemism", "def": "Kondisi spesies yang hanya hidup pada wilayah geografis tertentu sehingga sangat rentan terhadap degradasi habitatnya."},
+    {"term": "Hotspot", "en": "Biodiversity hotspot", "def": "Wilayah dengan kekayaan jenis endemik tinggi yang kehilangan habitatnya secara berat sehingga menjadi prioritas konservasi global."},
+    {"term": "Konservasi in-situ", "en": "In-situ conservation", "def": "Perlindungan spesies di habitat aslinya melalui kawasan lindung dan pengelolaan landscape yang menopang proses ekologis."},
+    {"term": "Konservasi ex-situ", "en": "Ex-situ conservation", "def": "Pelestarian di luar habitat asli seperti kebun binatang, kebun raya, dan bank benih sebagai cadangan keanekaragaman."},
+    {"term": "KSA", "en": "Nature reserve and wildlife sanctuary network", "def": "Jaringan kawasan suaka alam dan suaka satwa liar yang dikelola KLHK sebagai inti konservasi in-situ nasional."},
+    {"term": "Kategori IUCN", "en": "IUCN protected area categories", "def": "Sistem klasifikasi kawasan lindung dunia dari perlindungan penuh hingga pengelolaan habitat dan landscape terkelola."},
+    {"term": "Gap analysis", "en": "Gap analysis", "def": "Metode yang menguji kesenjangan antara distribusi elemen biodiversitas dan kawasan lindung eksisting untuk menemukan prioritas."},
+    {"term": "Perencanaan konservasi sistematis", "en": "Systematic conservation planning", "def": "Kerangka pemilihan kawasan prioritas dengan prinsip representativeness, complementarity, dan efisiensi biaya."},
+    {"term": "Koridor satwa liar", "en": "Wildlife corridor", "def": "Ruang penghubung antar fragmen habitat yang memungkinkan pergerakan spesies dan aliran gen antarpopulasi."},
+    {"term": "Konflik manusia-satwa", "en": "Human-wildlife conflict", "def": "Situasi interaksi negatif antara satwa dan manusia yang menimbulkan kerugian di kedua sisi dan menuntut manajemen khusus."},
+    {"term": "Ekowisata", "en": "Ecotourism", "def": "Model wisata berbasis alam yang menuntut tanggung jawab lingkungan, pendidikan pengunjung, dan manfaat bagi masyarakat lokal."}
+  ],
+  "theoriesId": [
+    "Teori biogeografi pulau dan perancangan cagar: hubungan spesies-area dan dinamika imigrasi-kepunahan menentukan ukuran, bentuk, dan konektivitas kawasan lindung.",
+    "Teori perencanaan konservasi sistematis: pemilihan prioritas dilakukan dengan prinsip representativeness, complementarity, dan efisiensi agar suaka benar-benar melindungi elemen biodiversitas.",
+    "Teori commons dan konservasi berbasis komunitas: pengelolaan sumber daya bersama dapat lestari bila hak, aturan, dan pengawasan komunitas diposisikan adil.",
+    "Kerangka dampak ekowisata: manfaat ekonomi, efek lingkungan, dan persepsi sosial wisata harus dinilai bersama karena keseimbangannya menentukan keberlanjutan kegiatan.",
+    "Ekologi politik konservasi: penunjukan kawasan lindung tidak netral karena melibatkan relasi kekuasaan, akses lahan, dan distribusi manfaat antar aktor."
+  ],
+  "applicationsId": [
+    "Zonasi kawasan lindung dan penyusunan rencana manajemen",
+    "Perencanaan koridor satwa liar di Sumatera dan Kalimantan",
+    "Pengembangan ekowisata untuk komunitas di sekitar taman",
+    "Penilaian Red List dan perencanaan aksi spesies"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Ujung Kulon sebagai benteng terakhir badak Jawa",
+      "location": "Ujung Kulon, Banten (Semenanjung Ujung Kulon Taman Nasional)",
+      "detail": "Taman Nasional Ujung Kulon yang diakui sebagai Warisan Dunia UNESCO menyimpan satu-satunya populasi badak Jawa (Rhinoceros sondaicus) di dunia yang dipantau dengan kamera jebak oleh pengelola taman bersama mitra konservasi. Kondisi ini menjadikan penataan habitat, penyakit, dan tekanan perburuan sebagai isu krusial di satu wilayah terbatas. Kasus ini memperlihatkan betapa rapuhnya konservasi bila seluruh spesies tergantung pada satu lokasi geografis."
+    },
+    {
+      "title": "Ekosistem Gunung Leuser dan orangutan Sumatera",
+      "location": "Taman Nasional Gunung Leuser, Aceh dan Sumatera Utara",
+      "detail": "Taman Nasional Gunung Leuser menjadi bagian dari Warisan Dunia Hutan Hujan Tropis Sumatera dan habitat utama orangutan Sumatera (Pongo abelii) bersama harimau dan gajah Sumatera. Inisiatif ekosistem Leuser memperluas perlindungan ke wilayah penting di luar batas taman sehingga konservasi bergerak pada skala landscape. Kasus ini menunjukkan peran koridor dan konservasi berbasis ekosistem pada spesies bermigrasi jauh."
+    },
+    {
+      "title": "Komodo sebagai kawasan wisata dan konservasi",
+      "location": "Taman Nasional Komodo, NTT (Pulau Komodo, Rinca, Padar)",
+      "detail": "Taman Nasional Komodo yang ditetapkan sebagai Warisan Dunia UNESCO menyimpan kadal purba Varanus komodoensis yang hanya hidup di beberapa pulau kecil di tengah tekanan ekowisata dan perubahan habitat. Pengelolaan taman menimbang kapasitas daya dukung wisata dengan kelestarian spesies flagship serta ekosistem laut sekitarnya. Kasus ini cocok untuk mengkaji trade-off antara pendapatan wisata dan kelestarian."
+    },
+    {
+      "title": "Lorentz sebagai representasi ekosistem tertinggi",
+      "location": "Taman Nasional Lorentz, Papua",
+      "detail": "Taman Nasional Lorentz yang menjadi Warisan Dunia UNESCO menjangkau ekosistem berlapis dari salju pegunungan Puncak Jaya hingga mangrove pantai sehingga sangat representatif bagi konservasi Indonesia. Kawasan ini menyimpan keanekaragaman endemik dan ruang hidup masyarakat adat Papua yang bergantung pada sumber daya hutan. Lorentz menjadi contoh pentingnya integrasi konservasi dengan pengakuan hak masyarakat adat."
+    }
+  ],
+  "internationalExample": "Yellowstone National Park di Amerika Serikat yang ditetapkan pada 1872 menjadi taman nasional pertama di dunia dan menjadi model yang menyebarkan ide taman nasional ke banyak negara. Warisannya juga menunjukkan dilema lama konservasi: penggusuran masyarakat adat demi pembentukan kawasan yang sekarang dikritik dan dibenahi dalam pendekatan konservasi modern.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Konsep biodiversitas",
+      "introId": "Konsep pengukuran dan pembingkaian biodiversitas menentukan mana yang dianggap penting dan layak dilindungi.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Ukuran kekayaan, endemisme, dan rarity",
+          "explanationId": "Kekayaan jenis menghitung jumlah spesies pada suatu wilayah, endemisme menekankan spesies yang hanya hidup di sana, sedangkan rarity menilai kelangkaan berdasar sebaran dan ukuran populasi. Ukuran berbeda menghasilkan prioritas berbeda sehingga pemilihan ukuran harus disebut eksplisit dalam studi biodiversitas. Geografi menilai ukuran-ukuran ini pada peta yang dapat dibandingkan antarwilayah.",
+          "misconception": "Kesalahan umum adalah menganggap wilayah dengan kekayaan jenis tertinggi selalu prioritas; wilayah endemik dan langka bisa lebih krusial dari sekadar kaya jenis."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Pembingkaian hotspot",
+          "explanationId": "Konsep hotspot konservasi menggabungkan kekayaan endemik tinggi dengan kehilangan habitat berat sehingga memprioritaskan wilayah yang paling terancam. Indonesia memiliki hotspot Sundaland dan Wallacea di antara hotspot global dunia. Pembingkaian ini berguna untuk alokasi dana global namun perlu disandingkan dengan prioritas nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Pola Sundaland dan Wallacea",
+          "explanationId": "Sundaland di barat diwarisi fauna Asia seperti harimau dan orangutan sedangkan Wallacea di timur menampilkan spesies endemik transisi seperti mamalia Sulawesi. Garis Wallace memisahkan pengaruh fauna Asia dan Australasia dan menghasilkan pola endemisme pulau yang khas. Memahami pola ini membantu mahasiswa membaca distribusi spesies Indonesia secara biogeografi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Proses ancaman dan risiko kepunahan",
+          "explanationId": "Ancaman utama biodiversitas Indonesia meliputi konversi habitat, perburuan, perdagangan satwa, polusi, dan perubahan iklim yang bekerja berlapis. Penilaian risiko kepunahan memakai kriteria IUCN Red List seperti pergeseran sebaran, ukuran populasi, dan kecenderungan penurunan. Menautkan ancaman dengan geografi memungkinkan intervensi yang tepat lokasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Strategi in-situ",
+      "introId": "Perlindungan di habitat asli menjadi strategi utama konservasi dengan beragam tipe kawasan dan skala.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Taman nasional dan cagar alam",
+          "explanationId": "Taman nasional melindungi ekosistem luas dengan pengelolaan wisata dan penelitian sedangkan cagar alam berfokus pada perlindungan penuh tanpa pemanfaatan wisata. Di Indonesia keduanya berada dalam sistem KSA KLHK dengan status hukum berbeda. Pilihan tipe kawasan memengaruhi kegiatan yang diperbolehkan dan tingkat integritas habitatnya.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Cagar biosphere dan kawasan Ramsar",
+          "explanationId": "Cagar biosphere UNESCO memadukan zona inti, zona penyangga, dan zona transisi yang melibatkan komunitas sehingga konservasi terintegrasi pembangunan; Cibodas di kawasan Gunung Gede Pangrango menjadi cagar biosphere Indonesia pertama. Kawasan Ramsar menetapkan lahan basah internasional yang penting bagi burung air dan fungsi ekosistemnya, dengan contoh Taman Nasional Berbak di Jambi dan Danau Sentarum di Kalimantan Barat. Status internasional menambah legitimasi dan dukungan kelembagaan bagi pengelolaan kawasan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Kawasan perlindungan laut",
+          "explanationId": "Kawasan konservasi perairan dilindungi dari penangkapan berlebih dan perusakan habitat dengan zonasi seperti zona inti tanpa tangkapan. Indonesia memiliki sistem KKPD yang meliputi taman wisata perairan dan konservasi terumbu serta pesisir. Efektivitasnya bergantung pada pengelolaan partisipatif masyarakat pesisir dan penegakan zonasi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Zona penyangga dan taman lintas batas",
+          "explanationId": "Zona penyangga (buffer) meringankan tekanan di tepi kawasan lindung dengan kegiatan ramah lingkungan oleh komunitas sekitar. Taman lintas batas (transboundary) menghubungkan kawasan lindung antarnegara seperti kawasan hutan Borneo antara Malaysia dan Indonesia. Pendekatan ini menangkap pergerakan satwa yang tidak mengenal batas administratif.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Kawasan lindung Indonesia",
+      "introId": "Jaringan KSA Indonesia membentuk arsitektur konservasi in-situ nasional yang diuji melalui taman andalan.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Jaringan KSA dan manajemen KLHK",
+          "explanationId": "KSA (kawasan suaka alam dan suaka satwa liar) dikelola KLHK melalui unit Balai Taman Nasional dan BALAI KSA dengan rencana manajemen 25 tahun, 5 tahun, dan tahunan. Jaringan ini terbentang pada hampir semua ekosistem dari hutan hujan Sumatera hingga savana NTT dan karst Papua. Penataan kelembagaan menjadi kunci integritas kawasan karena tekanan perburuan dan pembalakan tak berhenti di batas administratif.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Ujung Kulon dan habitat badak Jawa",
+          "explanationId": "Taman Nasional Ujung Kulon menyimpan populasi badak Jawa yang hanya ada di dunia sehingga seluruh program manajemen menitikberatkan pada habitat dan kesehatan satu spesies. Pemantauan kamera, penataan padang rumput, dan pengendalian penyakit menjadi agenda berkelanjutan. Kasus ini mengajarkan risiko konsentrasi konservasi pada satu kawasan kecil.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Gunung Leuser dan sebaran orangutan",
+          "explanationId": "Taman Nasional Gunung Leuser bersama ekosistem Leuser menampung orangutan Sumatera, harimau, gajah, dan beruang pada habitat hutan hujan yang tersambung dengan daerah di luar taman. Tekanan pembukaan lahan dan jalan di luar kawasan menuntut pendekatan landscape yang melibatkan pemerintah Aceh dan masyarakat. Kasus ini menunjukkan bahwa batas administratif taman tidak cukup menampung kebutuhan spesies besar.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Nilai Warisan Dunia Komodo dan Lorentz",
+          "explanationId": "Taman Nasional Komodo dan Lorentz diakui UNESCO sebagai Warisan Dunia karena nilai alamnya yang khas pada dua ekosistem yang sangat berbeda. Komodo menyimpan kadal purba pada pulau kecil sedangkan Lorentz menjangkau rentang ekosistem tertinggi dari salju hingga mangrove. Perbandingan keduanya memperkenalkan kriteria nominasi Warisan Dunia serta tantangan manajemen wisata dan masyarakat adat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Pemilihan kawasan prioritas",
+      "introId": "Menentukan kawasan yang dilindungi bukan pekerjaan intuitif, melainkan proses analitis yang dapat diuji dan diulang.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Metode gap analysis",
+          "explanationId": "Gap analysis membandingkan peta sebaran elemen biodiversitas dengan peta kawasan lindung untuk mengidentifikasi elemen yang belum terwakili. Metode ini praktis karena menggunakan data yang tersedia seperti sebaran spesies, ekosistem, dan elevasi. Hasilnya menjadi dasar usulan perluasan kawasan atau penetapan kawasan baru.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Prinsip perencanaan konservasi sistematis",
+          "explanationId": "Perencanaan konservasi sistematis menetapkan targets representasi, memakai data sebaran, menilai viabilitas, dan menyusun portofolio kawasan yang teruji secara eksplisit. Kerangka Margules dan Sarkar menuntut kejujuran data serta proses keputusan yang dapat ditelusuri. Pendekatan ini meminimalkan bias penunjukan kawasan yang hanya memilih wilayah mudah diusulkan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Complementarity dan representativeness",
+          "explanationId": "Representativeness menuntut seluruh tipe ekosistem dan kelompok spesies terwakili dalam sistem kawasan lindung, sedangkan complementarity menuntut kawasan baru menambah elemen yang belum terlindungi. Prinsip ini menjaga efisiensi alokasi karena kawasan baru dipilih berdasar nilai tambahnya, bukan kedekatan dengan kawasan lama. Perangkat seperti Marxan menerapkan prinsip ini secara optimisasi.",
+          "misconception": "Kesalahan umum adalah memilih kawasan baru berdasarkan kedekatan dengan kawasan lama; pemilihan yang benar menilai nilai tambah biodiversitas kawasan baru."
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Lapisan biaya dan feasibility",
+          "explanationId": "Pemilihan prioritas mempertimbangkan biaya perolehan dan pengelolaan lahan, risiko konflik sosial, serta peluang implementasi. Lapisan biaya dan feasibility mencegah solusi idealis yang tidak realistis dalam kelembagaan nyata. Pendekatan ini menjadikan perencanaan konservasi pekerjaan politik-ekonomi bukan hanya ekologi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Koridor dan konflik",
+      "introId": "Konektivitas habitat dan penataan relasi manusia-satwa menjadi agenda konservasi yang paling menantang di lapangan.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Perancangan koridor satwa liar",
+          "explanationId": "Koridor dirancang dengan analisis jalur biaya terendah (least-cost path) yang mempertimbangkan habitat yang dipilih satwa, topografi, dan tekanan manusia. Lebar, vegetasi, dan mitigasi jalan menjadi komponen penting dalam desain. Di Indonesia koridor menghubungkan fragmen hutan untuk gajah, orangutan, dan harimau antar kawasan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Mitigasi konflik manusia-satwa",
+          "explanationId": "Mitigasi mencakup penjagaan perseptronik, gerai awal sistem, adaptasi pola tanam, dan pembatasan akses habitat pada spesies seperti gajah dan harimau. Pendekatan yang baik menurunkan insiden sebelum korban terjadi alih-alih merespons setelah kejadian. Kesuksesannya membutuhkan kelembagaan komunitas dan insentif kehidupan yang mendukung.",
+          "misconception": "Kesalahan umum adalah menganggap konflik dapat diselesaikan hanya dengan translokasi satwa; kajian lapangan menunjukkan seringnya konflik berulang bila penyebab habitat dan sumber daya tidak ditangani."
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Kasus gajah, harimau, orangutan",
+          "explanationId": "Gajah Sumatera menghadapi fragmentasi habitat akibat ekspansi perkebunan kelapa sawit dan pembukaan hutan yang menuntun konflik pada tepi kawasan. Harimau Sumatera berinteraksi dengan ternak pada tepi hutan yang menyebabkan korban di kedua sisi. Orangutan di Kalimantan menghadapi kehilangan habitat perkebunan sehingga tim rescue bekerja merelokasi individu ke habitat aman. Kasus-kasus ini memperlihatkan relasi antara tata guna lahan dan interaksi satwa.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Skema kompensasi dan koeksistensi",
+          "explanationId": "Skema kompensasi memberi penggantian pada kerugian ternak atau tanaman agar komunitas tidak membalas dengan membunuh satwa, sedangkan koeksistensi menata ulang kehidupan agar interaksi tidak berubah menjadi korban. Program insentif seperti pembayaran jasa ekosistem dan asuransi satwa dikembangkan secara global. Kesuksesan skema bergantung pada kepercayaan dan pembayaran yang tepat waktu.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Komunitas dan ekowisata",
+      "introId": "Konservasi yang berlangsung lama mengandalkan kelestarian hubungan dengan masyarakat yang hidup di sekitar kawasan.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Model konservasi komunitas",
+          "explanationId": "Model konservasi komunitas memberi ruang pada masyarakat adat dan lokal untuk mengelola hutan, perikanan, dan satwa di wilayah mereka, contohnya hutan adat yang diakui setelah putusan Mahkamah Konstitusi dan HKm (hutan kemasyarakatan). Kepemilikan aturan dan pengawasan komunitas menjadi faktor keberhasilan menurut studi commons. Pendekatan ini memperbaiki keadilan sambil menjaga integritas ekosistem.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Manfaat dan jebakan ekowisata",
+          "explanationId": "Ekowisata menawarkan pendapatan alternatif bagi komunitas dan dukungan bagi konservasi namun bisa menjebak bila kapasitas daya dukung diabaikan. Tekanan pengunjung, konstruksi fasilitas, dan distorsi ekonomi lokal menjadi risiko yang harus dikelola. Prinsip ekowisata menuntut edukasi pengunjung dan retensi manfaat di masyarakat lokal.",
+          "misconception": "Kesalahan umum adalah menganggap semua wisata alam otomatis ekowisata; tanpa manajemen daya dukung dan distribusi manfaat, wisata menjadi tekanan baru pada ekosistem."
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Taman Wisata dan zonasi destinasi",
+          "explanationId": "Kawasan taman wisata alam berada dalam sistem perlindungan KLHK dengan zonasi yang memisahkan zona inti, pemanfaatan, penyangga, dan rehabilitasi. Zonasi destinasi wisata menempatkan infrastruktur dan jalur wisata pada zona pemanfaatan sambil menjaga zona sensitif. Penataan ini menjadi alat utama menurunkan dampak pada habitat sensitif.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Integrasi penghidupan",
+          "explanationId": "Konservasi yang sukses menyediakan alternatif penghidupan seperti agroforestri, perikanan tangkap berkelanjutan, dan layanan wisata yang tidak menekan sumber daya. Integrasi penghidupan menuntut pemahaman musim, jaringan pasar, dan preferensi komunitas. Tanpa integrasi ini komunitas tetap bergantung pada eksploitasi sumber daya yang dilarang di kawasan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Kebijakan dan kompromi",
+      "introId": "Kerangka hukum dan rezim internasional menyediakan aturan konservasi sementara kompromi antara kelestarian dan pembangunan menuntut penilaian eksplisit.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "UU No. 5 Tahun 1990 dan regulasi KLHK",
+          "explanationId": "UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya menetapkan sistem KSA, KSA kelautan, dan konservasi ex-situ beserta sanksi perburuan. Regulasi KLHK menurunkannya menjadi aturan zonasi, perizinan wisata, dan pembinaan kawasan. Mahasiswa harus mampu menelusuri rantai regulasi saat menilai kebijakan kawasan tertentu.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Implementasi CITES",
+          "explanationId": "CITES mengatur perdagangan spesies yang dilindungi dengan daftar apendiks dan perizinan internasional. Di Indonesia implementasi CITES dilakukan oleh KLHK melalui perizinan perdagangan satwa dan pemantauan jalur pemasok. Kelemahan implementasi seperti penyelundupan menuntut pengawasan lintas batas dan penegakan hukum yang lebih kuat.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Kelembagaan ex-situ: kebun binatang, kebun raya, bank benih",
+          "explanationId": "Kebun binatang menyelamatkan spesies di luar habitat lewat program pembiakan, kebun raya menjaga keanekaragaman tumbuhan Indonesia melalui jaringan kebun raya nasional, dan bank benih menyimpan koleksi genetik jangka panjang. Kelembagaan ex-situ tidak menggantikan in-situ namun menjadi cadangan dan laboratorium riset. Integrasi keduanya meningkatkan ketahanan konservasi pada risiko kepunahan habitat.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Konflik konservasi dan pembangunan",
+          "explanationId": "Proyek infrastruktur, perkebunan, dan pertambangan sering berhadapan dengan kawasan lindung dan habitat satwa sehingga menimbulkan konflik sosial dan ekologis. Kasus perencanaan jalan lintas Aceh pada ekosistem Leuser memperlihatkan dilema antara akses pembangunan dengan integritas habitat. Menilai konflik ini menuntut kemampuan menimbang trade-off secara eksplisit dengan data biodiversitas dan sosial.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Gap analysis sebaran spesies terhadap kawasan lindung",
+      "task": "Unduh peta sebaran satu kelompok spesies (misalnya mamalia besar Sumatera) dan peta kawasan lindung KSA, jalankan overlay di QGIS, hitung persentase sebaran yang terwakili, lalu tulis usulan prioritas perluasan kawasan."
+    },
+    {
+      "title": "Merancang koridor dengan jalur biaya terendah",
+      "task": "Buat lapisan kesesuaian habitat dari tutupan lahan, elevasi, dan jarak dari jalan, kemudian jalankan analisis jalur biaya terendah untuk menghubungkan dua kawasan lindung, dan tulis rekomendasi lebar serta vegetasi koridor."
+    },
+    {
+      "title": "Penilaian zonasi taman dan tekanan wisata",
+      "task": "Ambil satu taman nasional wisata, tinjau zonasi pemanfaatannya terhadap daya dukung wisata dari literatur, dan tulis analisis tekanan wisata pada zona sensitif beserta rekomendasi penataan."
+    },
+    {
+      "title": "Debat kompromi konservasi dengan peta",
+      "task": "Untuk satu kasus rencana infrastruktur yang menyeberangi habitat satwa, susun dua alternatif rute dengan analisis spasial, lalu debatkan trade-off konservasi dan pembangunan secara tim dengan bukti peta."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan ukuran kekayaan jenis, endemisme, dan rarity serta mengapa pilihan ukuran memengaruhi penetapan kawasan prioritas konservasi.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan strategi konservasi in-situ dan ex-situ serta bagaimana keduanya saling melengkapi dalam sistem konservasi Indonesia?",
+      "type": "konsep"
+    },
+    {
+      "q": "Gunakan hubungan spesies-area S = cA^z dengan c = 10 dan z = 0,25. Hitung jumlah spesies yang diharapkan pada area 100 km2 dan 400 km2, lalu jelaskan implikasinya bagi perancangan ukuran kawasan lindung.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi efektivitas jaringan KSA Indonesia dalam melindungi spesies bermigrasi jauh seperti gajah dan orangutan, serta kaji peran koridor dan konservasi berbasis landscape.",
+      "type": "esai"
+    },
+    {
+      "q": "Kaji secara kritis dilema ekowisata pada kasus Taman Nasional Komodo: pada kondisi apa ekowisata mendukung konservasi dan pada kondisi apa ia menjadi tekanan baru?",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menilai prioritas konservasi hanya dari kekayaan jenis tanpa mempertimbangkan endemisme, rarity, dan proses ancaman.",
+    "Menganggap batas administratif kawasan lindung otomatis melindungi spesies yang bergerak melintasi kawasan sehingga mengabaikan koridor dan landscape.",
+    "Menyamakan wisata alam dengan ekowisata tanpa memeriksa manajemen daya dukung dan distribusi manfaat.",
+    "Menganggap konservasi ex-situ dapat menggantikan perlindungan habitat in-situ.",
+    "Menilai konflik manusia-satwa hanya dari sisi kerugian manusia tanpa menimbang kebutuhan habitat dan tekanan penggunaan lahan."
+  ],
+  "conceptualSummary": "Geografi konservasi menjadikan pola biodiversitas, proses ancaman, dan perancangan kawasan sebagai satu kesatuan analitis yang saling menguatkan. Teori biogeografi pulau dan perencanaan konservasi sistematis menyediakan alat untuk menentukan ukuran, konektivitas, dan prioritas kawasan lindung dengan representativeness serta complementarity. Jaringan KSA Indonesia dan kasus andalan seperti Ujung Kulon, Gunung Leuser, Komodo, dan Lorentz memperlihatkan beragam tantangan dari konsentrasi spesies langka hingga manajemen wisata dan hak adat. Koridor satwa, mitigasi konflik, dan model konservasi komunitas menautkan kelestarian dengan kehidupan masyarakat yang menopangnya. Pada akhirnya kebijakan konservasi berada pada medan kompromi yang menuntut penilaian trade-off berbasis bukti spasial dan sosial.",
+  "textbooks": [
+    "Primack, R. B. (2014). Essentials of Conservation Biology (6th ed.). Sinauer Associates.",
+    "Pullin, A. S. (2002). Conservation Biology. Cambridge University Press.",
+    "Groves, C. R. (2003). Drafting a Conservation Blueprint: A Practitioner's Guide. Island Press.",
+    "Margules, C. R., & Sarkar, S. (2007). Systematic Conservation Planning. Cambridge University Press.",
+    "Worboys, G. L., Lockwood, M., & De Lacy, T. (2006). Protected Area Management: Principles and Practice (2nd ed.). CSIRO Publishing."
+  ],
+  "software": [
+    "QGIS",
+    "Marxan",
+    "R",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menganalisis pola biodiversitas secara biogeografi",
+    "Menerapkan alat pemilihan prioritas seperti gap analysis",
+    "Mengevaluasi sistem kawasan lindung dan tata kelolanya",
+    "Merancang pilihan mitigasi konflik dan koridor satwa",
+    "Menimbang kompromi konservasi dan pembangunan secara kritis"
+  ],
+  "finalCompetency": "Mahasiswa mampu merancang dan mengevaluasi strategi konservasi Indonesia dengan analisis spasial biodiversitas, perancangan kawasan, dan penilaian kompromi yang adil."
+}

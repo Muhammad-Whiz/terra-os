@@ -1,0 +1,337 @@
+{
+ "nameId": "Geologi Umum",
+ "descriptionId": "Mata kuliah ini menyajikan lingkup dan konsep unifying geologi sebagai fondasi studi ilmu kebumian. Mahasiswa menelaah struktur internal Bumi (kerak, mantel, inti), siklus batuan, pembedaan mineral dan batuan, serta penataan waktu geologi melalui penanggalan relatif dan radiometrik. Uniformitarianisme diperkenalkan sebagai kunci metodologis untuk membaca lanskap dan strata, dan tektonik lempeng disajikan sebagai kerangka utama proses geologi. Mahasiswa diperkenalkan pada peta geologi, potongan penampang (cross-section), dan hubungan lapangan. Kursus ditutup dengan geologi Indonesia, menyoroti Rak Sunda yang stabil, busur vulkanik aktif sistem Sunda-Banda, dan zona tabrakan Sulawesi, Laut Moluku, serta Banda, yang menjadikan kepulauan ini laboratorium alami geologi.",
+ "deepIntroduction": "Geologi umum menyediakan bahasa dasar semua cabang ilmu kebumian: tanpa memahami kerak-mantel-inti, siklus batuan, dan skala waktu geologi, mahasiswa tidak akan dapat membaca peta geologi, menafsirkan bahaya gunung api, atau memahami asal sumberdaya mineral. Kursus ini menanamkan dua cara berpikir khas geologi: penalaran proses (bagaimana suatu material dan bentuk lahan terbentuk) dan penalaran waktu (urutan peristiwa yang direkam dalam strata). Keduanya bersatu dalam prinsip uniformitarianisme: proses yang bekerja hari ini menjadi kunci membaca rekaman masa lalu. Konteks Indonesia memperkuat urgensi kursus ini: kepulauan kita berdiri di atas konvergensi lempeng aktif dengan vulkanisme besar dan zona tabrakan, sehingga setiap rekamannya adalah bagian dari kehidupan sehari-hari masyarakat.\n\nKursus ini juga membuka pintu karier geologi praktis. Pemahaman material dan struktur menjadi dasar investigasi geoteknik; penanggalan dan stratigrafi menopang eksplorasi sumberdaya; kerangka tektonik menjelaskan lokasi geothermal panas bumi di busur vulkanik. Mahasiswa belajar membaca peta geologi dan sketsa penampang, keterampilan yang akan dipertajam di geologi struktur dan pemetaan geologi (D-04, D-10). Latihan laboratorium menekankan identifikasi batuan tangan (hand specimen), penanggalan relatif, dan pembacaan peta sederhana. Dengan fondasi ini, mahasiswa siap masuk mineralogi, petrologi, dan stratigrafi dengan kerangka yang sudah terbentuk.",
+ "objectivesId": [
+  "Mendeskripsikan struktur internal Bumi dan material-material utamanya.",
+  "Menerapkan logika penanggalan relatif dan radiometrik pada masalah geologi.",
+  "Menjelaskan tektonik lempeng sebagai kerangka unifying proses geologi.",
+  "Membaca dan menafsirkan peta geologi tingkat pengantar.",
+  "Merangkum kerangka geologi Indonesia secara sistematis."
+ ],
+ "prerequisitesId": [
+  "Ilmu kebumian tingkat SMA"
+ ],
+ "conceptsId": [
+  {"term": "Kerak, mantel, dan inti", "en": "Crust, mantle, core", "def": "Tiga lapisan utama bumi menurut komposisi: kerak silikat tipis, mantel silikat tebal, dan inti logam besi-nikel."},
+  {"term": "Siklus batuan", "en": "Rock cycle", "def": "Model perpindahan material antar kelas batuan (beku, sedimen, metamorf) melalui proses meleleh, pelapukan, dan metamorfosis."},
+  {"term": "Mineral versus batuan", "en": "Mineral versus rock", "def": "Mineral adalah senyawa kristalin alamiah dengan komposisi teratur, sedangkan batuan adalah agregat mineral atau mineraloid."},
+  {"term": "Skala waktu geologi", "en": "Geologic time scale", "def": "Kerangka berjenjang (eon, era, periode) yang menata sejarah bumi berdasarkan bukti stratigrafi dan penanggalan isotop."},
+  {"term": "Uniformitarianisme", "en": "Uniformitarianism", "def": "Prinsip bahwa proses geologi masa kini bekerja menurut hukum yang sama di masa lalu, menjadi kunci interpretasi rekaman geologi."},
+  {"term": "Batas lempeng", "en": "Plate boundary", "def": "Zona interaksi lempeng litosfer: divergen (menyebar), konvergen (bertabrakan), dan transform (menggeser), dengan proses khas masing-masing."},
+  {"term": "Ketidakselarasan", "en": "Unconformity", "def": "Permukaan kontak yang menyatakan jeda pelapisan (hiatus) akibat erosi atau non-deposisi antara dua paket strata."},
+  {"term": "Peta geologi", "en": "Geologic map", "def": "Peta yang menyajikan sebaran satuan batuan dan struktur di permukaan beserta kontak, orientasi, dan usia relatifnya."},
+  {"term": "Rak Sunda", "en": "Sunda Shelf", "def": "Landas benua dangkal yang menghubungkan Jawa, Sumatra, dan Kalimantan, inti stabil (kraton bagian tepi) dari wilayah geologi Indonesia."},
+  {"term": "Penanggalan radiometrik", "en": "Radiometric dating", "def": "Metode penentuan usia absolut berdasarkan peluruhan isotop induk ke isotop anak dengan taha waktu (half-life) yang diketahui."}
+ ],
+ "theoriesId": [
+  "Uniformitarianisme (aktualisme): proses masa kini menjadi kunci membaca rekaman masa lalu, dari Hutton sampai Lyell.",
+  "Tektonik lempeng: kerangka unifying yang menjelaskan distribusi gempa, gunung api, dan bentuk lahan global.",
+  "Model siklus batuan: perpindahan material antar kelas batuan sebagai mesin daur ulang kerak.",
+  "Peluruhan radioaktif dan penanggalan isotop: waktu absolut diukur dari rasio isotop induk-anak dengan taha waktu yang tetap.",
+  "Asal-usul bumi dari nebula: model kondensasi nebula yang menjelaskan struktur lapisan bumi awal."
+ ],
+ "applicationsId": [
+  "Dukungan investigasi lokasi geoteknik (fondasi bangunan, terowongan).",
+  "Eksplorasi sumberdaya mineral dan energi.",
+  "Penilaian air tanah dan sumberdaya geothermal.",
+  "Evaluasi bahaya untuk perencanaan ruang dan mitigasi bencana."
+ ],
+ "indonesiaExamples": [
+  {"title": "Rak Sunda sebagai inti stabil Indonesia", "location": "Laut Jawa dan landas kontinen antara Jawa, Sumatra, Kalimantan", "detail": "Rak Sunda (Sunda Shelf) adalah landas benua dangkal yang menyatukan Jawa, Sumatra, dan Kalimantan sebagai inti stabil (bagian tepi benua Asia) dalam geologi Indonesia. Kontras dengan wilayah sekitarnya yang aktif menjadikan Rak Sunda kunci pemetaan struktur, migrasi hayati, dan sejarah permukaan laut Kuartener."},
+  {"title": "Busur vulkanik aktif sistem Sunda-Banda", "location": "Busur Sunda: Sumatra-Jawa-Bali-Nusa Tenggara", "detail": "Busur vulkanik Sunda-Banda, dengan gunung seperti Merapi, Merbabu, dan Kelimutu, terbentuk oleh subduksi lempeng di sisi selatan Indonesia dan menandai proses geologi aktif yang paling terlihat di negara ini. Kasus ini memperlihatkan hubungan subduksi, vulkanisme, dan risiko bencana sekaligus sumberdaya panas bumi."},
+  {"title": "Zona tabrakan Sulawesi dan Laut Moluku", "location": "Sulawesi, Laut Moluku, dan Banda", "detail": "Zona tabrakan Sulawesi dan Laut Moluku menunjukkan geologi Indonesia bagian timur yang kompleks: sisa lempeng tua yang sedang dihancurkan, busur muda, dan pembalikan polaritas subduksi. Kasus ini menjadikan wilayah timur Indonesia laboratorium alami untuk mempelajari evolusi zona tabrakan."},
+  {"title": "Peta geologi lembar-peta Indonesia dan unit batuan", "location": "Nasional (karya survey geologi nasional)", "detail": "Peta geologi lembar Indonesia yang diproduksi lembaga survei nasional menata sebaran unit batuan dari kompleks metamorf tua sampai endapan kuartener vulkanik. Peta ini menunjukkan cara kerja peta geologi sebagai dokumen sintesis lapangan, bukan sekadar warna-warni dekoratif."}
+ ],
+ "internationalExample": "Grand Canyon di Arizona, Amerika Serikat, memperlihatkan sekitar dua kilometer strata sedimen berusia ratusan juta tahun yang terpotong ketidakselarasan dan mengikuti prinsip superposisi secara nyata. Profil ini menjadi contoh global paling ikonik untuk mengajarkan penanggalan relatif, ketidakselarasan, dan sejarah pelapisan.",
+ "topics": [
+  {
+   "topic_id": "D-01-T01",
+   "titleId": "Lingkup Geologi",
+   "introId": "Topik pembuka menetapkan cabang-cabang geologi, hakikatnya sebagai ilmu sejarah, dan metode kerjanya.",
+   "subtopics": [
+    {
+     "id": "D-01-T01-S01",
+     "titleId": "Cabang geologi fisik dan historis",
+     "explanationId": "Geologi fisik mempelajari proses dan material bumi (batuan, struktur, proses permukaan), sedangkan geologi historis menyusun kronologi peristiwa dari rekaman strata dan fosil. Dua cabang ini saling menopang: proses hanya masuk akal bila ditempatkan dalam waktu. Kursus ini menyediakan keduanya sebagai kerangka dasar.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T01-S02",
+     "titleId": "Geologi ekonomi dan sumberdaya",
+     "explanationId": "Geologi ekonomi menelaah asal dan distribusi bahan tambang: bijih logam, batubara, hidrokarbon, dan material industri. Pemahamannya penting bagi Indonesia yang ekonominya menopang ekspor mineral dan energi. Kursus ini menyiapkan fondasi mineralogi dan petrologi yang akan memperdalam bidang ini.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T01-S03",
+     "titleId": "Geologi teknik dan lingkungan",
+     "explanationId": "Geologi teknik menerapkan pengetahuan batuan dan struktur untuk kestabilan lereng, fondasi, dan terowongan; geologi lingkungan menelaah kualitas air tanah, limbah, dan bahaya alam. Keduanya memindahkan ilmu dasar ke masalah masyarakat. Karier di bidang ini menuntut penguasaan peta geologi dan analisis lokasi.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T01-S04",
+     "titleId": "Geologi sebagai ilmu sejarah",
+     "explanationId": "Geologi adalah ilmu sejarah dalam arti ia menyusun narasi peristiwa masa lalu dari bukti yang tersimpan (strata, fosil, isotop), mirip sejarawan tetapi dengan bahan fisik. Konsekuensinya: geolog bekerja dengan inferensi berjenjang dan selalu menimbang bukti alternatif. Cara berpikir ini berbeda dari eksperimen laboratorium murni.",
+     "misconception": "Kesalahan umum menganggap geologi kurang ilmiah karena tidak bisa bereksperimen; padahal inferensi geologi mengikuti logika pembuktian yang ketat dan dapat diuji ulang."
+    },
+    {
+     "id": "D-01-T01-S05",
+     "titleId": "Metode: observasi, pemetaan, penanggalan",
+     "explanationId": "Metode geologi berdiri di atas tiga pilar: observasi lapangan yang cermat, pemetaan yang menyusun data spasial, dan penanggalan yang menetapkan waktu. Ketiganya saling menopang; penanggalan tanpa pemetaan kehilangan konteks, dan observasi tanpa penanggalan kehilangan urutan. Kursus ini melatih ketiganya secara bertahap.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T02",
+   "titleId": "Struktur Internal Bumi",
+   "introId": "Topik ini menjelaskan lapisan bumi dan bukti-bukti yang mengungkap struktur yang tak terlihat.",
+   "subtopics": [
+    {
+     "id": "D-01-T02-S01",
+     "titleId": "Kerak: samudra dan benua",
+     "explanationId": "Kerak samudra tipis, muda, dan basaltik, sedangkan kerak benua tebal, tua, dan granitik-komposisi. Perbedaan ini menjelaskan mengapa benua mengapung lebih tinggi dan menyimpan sejarah yang jauh lebih lama. Di Indonesia, kontras kerak ini tampak pada Rak Sunda (benua) dan lempeng samudra yang menyelam di selatan dan timur.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T02-S02",
+     "titleId": "Mantel dan zonasi komposisinya",
+     "explanationId": "Mantel menyusun volume terbesar bumi dengan komposisi silikat besi-magnesium, terbagi zona atas dan bawah dengan perubahan mineral bila tekanan meningkat. Konveksi mantel meski lambat menjadi mesin pergerakan lempeng. Pengertian mantel menyiapkan pemahaman magma dan metamorfisme pada kursus lanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T02-S03",
+     "titleId": "Inti dan geodinamo",
+     "explanationId": "Inti besi-nikel terbagi inti luar cair dan inti dalam padat; aliran logam konduktif di inti luar memicu geodinamo yang menghasilkan medan magnet bumi. Medan magnet ini menjadi data paleomagnetisme yang kelak membuktikan pergerakan benua. Pengertian inti menautkan geologi dengan geofisika.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T02-S04",
+     "titleId": "Diskontinuitas Moho, Gutenberg, Lehmann",
+     "explanationId": "Diskontinuitas menandai batas lapisan: Mohorovicic (kerak-mantel), Gutenberg (mantel-inti), dan Lehmann (inti luar-inti dalam). Batas ini terdeteksi dari perubahan kecepatan gelombang seismik yang menembus bumi. Nama-nama ini menjadi kosakata standar geofisika yang wajib dikuasai sejak awal.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T02-S05",
+     "titleId": "Bukti dari seismologi dan meteorit",
+     "explanationId": "Struktur bumi terungkap dari gelombang seismik (bayangan S-wave di inti luar) dan pembanding kosmik: meteorit besi menyajikan contoh komposisi inti, korierta meteorit mendekati mantel. Gabungan dua bukti ini menghasilkan model struktur internal yang kokoh. Kasus ini menunjukkan cara sains membaca objek yang tidak bisa diamati langsung.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T03",
+   "titleId": "Mineral dan Batuan",
+   "introId": "Topik ini memperkenalkan bahan pembangun kerak dan cara menatauhnya ke dalam kelas batuan.",
+   "subtopics": [
+    {
+     "id": "D-01-T03-S01",
+     "titleId": "Definisi dan sifat mineral",
+     "explanationId": "Mineral adalah zat padat kristalin alamiah dengan komposisi kimiawi teratur dan struktur kristal tertentu; sifat diagnostiknya meliputi kekerasan, cleavage, warna, dan kilap. Definisi ini menebalkan beda mineral dengan batuan atau material buatan. Latihan mengidentifikasi sifat pada spesimen tangan menjadi dasar kursus mineralogi.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T03-S02",
+     "titleId": "Kelompok mineral pembentuk batuan",
+     "explanationId": "Mineral pembentuk batuan dominan adalah silikat (kuarsa, feldspar, mika, piroksen, amphibole, olivine) beserta beberapa non-silikat seperti karbonat. Kenalilah kelompok ini sebagai kosakata dasar semua deskripsi batuan. Distribusi mereka menurut lingkungan menjadi dasar pengelompokan batuan.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T03-S03",
+     "titleId": "Kelas beku, sedimen, metamorf",
+     "explanationId": "Batuan beku terbentuk dari magma, batuan sedimen dari akumulasi material hasil pelapukan dan pengendapan, dan batuan metamorf dari perubahan batuan lama di bawah panas-tekkan. Tiga kelas ini saling berhubungan melalui siklus batuan. Kemampuan mengelompokkan spesimen ke kelas yang benar adalah keterampilan dasar pertama.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T03-S04",
+     "titleId": "Siklus batuan dan perpindahan material",
+     "explanationId": "Siklus batuan menggambarkan perpindahan material antar kelas melalui meleleh, pelapukan, erosi, dan metamorfosis, digerakkan tektonik dan energi surya. Siklus ini menunjukkan kerak sebagai sistem dinamis yang tidak pernah berhenti. Pemahaman siklus menjadi kerangka untuk menafsirkan sebaran batuan di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T03-S05",
+     "titleId": "Dasar spesimen tangan",
+     "explanationId": "Identifikasi spesimen tangan (hand specimen) memadukan pengamatan warna, tekstur, mineral, kekerasan, dan kilap dalam satu proses sistematis. Latihan ini menuntut kesabaran dan ketelitian, karena pembeda antar batuan sering halus. Spesimen tangan menjadi dasar sebelum mahasiswa masuk ke mikroskop petrografi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T04",
+   "titleId": "Waktu Geologi",
+   "introId": "Topik ini melatih cara geolog menetapkan urutan dan usia peristiwa.",
+   "subtopics": [
+    {
+     "id": "D-01-T04-S01",
+     "titleId": "Prinsip penanggalan relatif",
+     "explanationId": "Penanggalan relatif menetapkan urutan (siapa lebih tua) dengan prinsip superposisi, horizontality asli, kontinuitas lateral, penetrasi (cross-cutting), dan inklusi. Prinsip ini memungkinkan pembacaan urutan peristiwa dari satu outcrop atau peta geologi. Latihan soal penanggalan relatif menjadi latihan klasik kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T04-S02",
+     "titleId": "Penanggalan radiometrik dan isotop",
+     "explanationId": "Penanggalan radiometrik mengukur peluruhan isotop induk menjadi isotop anak dengan taha waktu yang diketahui, menghasilkan usia absolut. Metode berbeda (K-Ar, U-Pb, C-14) dipakai untuk rentang waktu dan material yang berbeda. Pemahaman syarat (sistem tertutup) menentukan kredibilitas usia yang dihasilkan.",
+     "misconception": "Kesalahan umum menganggap metode radiometrik menghasilkan usia untuk semua material; C-14 hanya cocok untuk bahan organik muda, bukan batuan beku tua."
+    },
+    {
+     "id": "D-01-T04-S03",
+     "titleId": "Struktur skala waktu geologi",
+     "explanationId": "Skala waktu geologi berjenjang dari eon, era, periode, sampai epoch, ditata berdasarkan bukti strata, fosil, dan penanggalan isotop. Mengetahui hierarki ini membuat mahasiswa mampu membaca literatur geologi yang menyebut usia seperti Miosen atau Kambrium. Skala ini juga menjadi kerangka kursus sejarah bumi (D-07).",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T04-S04",
+     "titleId": "Deep time dan usia bumi",
+     "explanationId": "Bumi berusia sekitar 4,6 miliar tahun berdasarkan penanggalan meteorit dan batuan tertua; konsep deep time menuntut imajinasi waktu yang jauh melampaui pengalaman manusia. Menyadari skala ini mengubah cara membaca proses: perubahan 1 mm/tahun pada 10 juta tahun menghasilkan kilometer. Deep time adalah pengalaman intelektual inti kursus geologi.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T04-S05",
+     "titleId": "Laju proses geologi",
+     "explanationId": "Proses geologi berlaju sangat beragam: gempa terjadi dalam detik, erosi lembah dalam ribuan tahun, metamorfisme dalam jutaan tahun. Menyadari rentang ini menghindarkan mahasiswa dari salah menafsirkan rekaman: struktur cepat dan lambat dapat bertumpuk di satu outcrop. Laju proses juga kunci untuk model bahaya bencana.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T05",
+   "titleId": "Uniformitarianisme dan Penalaran Geologi",
+   "introId": "Topik ini memperkenalkan prinsip metodologis terpenting geologi dan batas-batas penerapannya.",
+   "subtopics": [
+    {
+     "id": "D-01-T05-S01",
+     "titleId": "Hutton, Playfair, dan Lyell",
+     "explanationId": "James Hutton menetapkan gagasan bumi yang diatur proses berkelanjutan (deodat: no vestige of a beginning), Playfair memopulerkan logikanya, dan Charles Lyell menyusunnya menjadi paradigma sains dalam Principles of Geology. Tradisi ini memindahkan geologi dari spekulasi ke sains inferensi. Kisah ini menautkan geologi dengan sains abad 19 secara luas.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T05-S02",
+     "titleId": "Aktualisme dan analogi proses",
+     "explanationId": "Aktualisme memperhalus uniformitarianisme: proses masa kini dipakai sebagai analogi untuk membaca rekaman masa lalu, dengan mengakui perbedaan konteks (misalnya atmosfer beroksigen masa kini belum tentu sama di masa lalu). Analisis proses-ekosistem modern, seperti proksi biologis, diaplikasikan ke rekaman kuno. Metode ini menjadi alat inti interpretasi geologi.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T05-S03",
+     "titleId": "Debat catastrophism",
+     "explanationId": "Catastrophism klasik (Cuvier) menawarkan peristiwa besar sebagai penjelasan rekaman geologi, dan perdebatannya dengan gradualisme berlangsung abad ke-19. Sains modern menerima kedua-duanya: proses berjalan lambat umumnya dominan, tetapi peristiwa katastrofik (impak, megatsunami) nyata dan membekas besar. Debat ini mengajarkan geolog menimbang proses multi-regime.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T05-S04",
+     "titleId": "Membaca lanskap sebagai rekaman",
+     "explanationId": "Lanskap adalah dokumen yang menyimpan proses: lembah-V mengungkap erosi sungai, terrasmen sungai menyimpan sejarah pengangkatan, dan dataran aluvial menunjukkan akumulasi. Latihan membaca citra satelit dan foto udara membuat mahasiswa mempraktikkan cara ini sejak awal. Keterampilan ini jembatan menuju geomorfologi dan pemetaan geologi.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T05-S05",
+     "titleId": "Batas inferensi uniformitarian",
+     "explanationId": "Uniformitarianisme punya batas: proses mungkin berbeda intensitas atau konteks di masa lalu (atmosfer awal, laju produksi kerak), sehingga analogi harus diuji buktinya. Geolog yang baik menyebut asumsi analoginya dan mengakui interpretasi alternatif. Kesadaran ini menjaga geologi tetap sains yang menyanggah dirinya sendiri.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T06",
+   "titleId": "Ikhtisar Tektonik Lempeng",
+   "introId": "Topik ini menyajikan kerangka utama geologi modern sebagai fondasi semua cabang lanjutan.",
+   "subtopics": [
+    {
+     "id": "D-01-T06-S01",
+     "titleId": "Litosfer dan batas lempeng",
+     "explanationId": "Litosfer (kerak plus mantel atas kaku) terpecah menjadi lempeng yang bergerak di atas asthenosfer, dan interaksinya terkonsentrasi di batas lempeng. Distribusi gempa dan gunung api dunia mengikuti batas ini secara nyata. Peta lempeng Indonesia memperlihatkan konvergensi selatan (Sunda) dan timur (Molucca, Banda) yang kompleks.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T06-S02",
+     "titleId": "Pengaturan divergen, konvergen, transform",
+     "explanationId": "Batas divergen menghasilkan kerak baru (mid-ocean ridge), konvergen menghasilkan subduksi atau tabrakan benua (busur, pegunungan), dan transform menggeser kerak secara horizontal (gempa shallow kuat). Setiap pengaturan menghasilkan struktur, magmatisme, dan seismisitas khas. Pengenalan ini menjadi dasar semua cabang geologi lanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T06-S03",
+     "titleId": "Hotspot dan aktivitas intraplate",
+     "explanationId": "Hotspot adalah aktivitas vulkanik jauh dari batas lempeng, dianggap terkait plume mantel, menghasilkan rangkaian pulau seperti Hawaii. Aktivitas intraplate menunjukkan bahwa deformasi kerak bisa terjadi jauh dari batas lempeng. Konsep ini menambah kompleksitas pada model lempeng sederhana.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T06-S04",
+     "titleId": "Kendali tektonik atas sebaran batuan",
+     "explanationId": "Sebaran batuan mengikuti tektonik: batuan beku di busur dan ridge, batuan sedimen di cekungan, batuan metamorf di zona tabrakan dan shear. Membaca peta batuan berarti membaca sejarah tektonik. Di Indonesia, pola batuan vulkanik mengikuti busur Sunda-Banda dengan nyata.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T06-S05",
+     "titleId": "Tektonik sebagai teori unifying",
+     "explanationId": "Tektonik lempeng menyatukan penjelasan gempa, vulkanisme, gunung api, sebaran fosil, dan paleoklimat dalam satu kerangka, menjadikannya teori paling unifying di ilmu bumi. Penafsiran apa pun dalam geologi modern harus konsisten dengan kerangka ini. Kursus ini memperkenalkannya; kursus D-05 memperdalam hingga kinematik dan geodinamika.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-01-T07",
+   "titleId": "Peta Geologi dan Geologi Indonesia",
+   "introId": "Topik penutup menghubungkan alat dasar (peta geologi) dengan geologi Indonesia sebagai sintesis.",
+   "subtopics": [
+    {
+     "id": "D-01-T07-S01",
+     "titleId": "Elemen peta dan unit batuan",
+     "explanationId": "Peta geologi menyajikan satuan batuan dengan warna usia, simbol struktur (strike-dip, sisa gugur), kontak, dan legenda berjenjang. Membaca peta berarti mengidentifikasi unit, kontak, dan pola struktur. Latihan pertama kursus ini melatih pembacaan peta geologi sederhana sebelum mahasiswa masuk ke pemetaan lapangan.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T07-S02",
+     "titleId": "Potongan penampang dan diagram blok",
+     "explanationId": "Potongan penampang (cross-section) menggambarkan struktur batuan di bawah permukaan sepanjang garis peta, sedangkan diagram blok menampilkan hubungan permukaan dan penampang secara 3D. Kedua alat ini mengubah peta 2D menjadi model ruang yang masuk akal. Latihan sketching penampang menjadi tugas standar kursus.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T07-S03",
+     "titleId": "Rak Sunda dan inti stabil",
+     "explanationId": "Rak Sunda adalah landas benua dangkal yang menyatukan Jawa, Sumatra, dan Kalimantan sebagai tepi benua Asia yang stabil, tempat menyimpan cekungan sedimen dan sejarah permukaan laut Kuartener. Kontrasnya dengan busur vulkanik aktif menjadikan Rak Sunda kunci struktur regional Indonesia. Pemahamannya penting untuk membaca peta geologi kepulauan.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T07-S04",
+     "titleId": "Busur vulkanik aktif sistem Sunda-Banda",
+     "explanationId": "Busur vulkanik Sunda-Banda terbentuk oleh subduksi lempeng di selatan dan timur Indonesia, menghasilkan rangkaian gunung api besar seperti Merapi dan Kelimutu beserta risiko gempa dan tsunami. Busur ini juga menyimpan sumberdaya geothermal dan mineral epithermal. Kasus ini menuntut pembacaan subduksi, vulkanisme, dan kebijakan kebencanaan sekaligus.",
+     "misconception": null
+    },
+    {
+     "id": "D-01-T07-S05",
+     "titleId": "Zona tabrakan: Sulawesi, Laut Moluku, Banda",
+     "explanationId": "Zona tabrakan Sulawesi, Laut Moluku, dan Banda menampilkan geologi Indonesia timur yang kompleks: penutupan lempeng tua, ophiolite, busur muda, dan pembalikan polaritas subduksi. Wilayah ini menjadi laboratorium alami evolusi zona tabrakan yang dikaji internasional. Pemahamannya menyiapkan mahasiswa untuk tektonik lempeng lanjutan (D-05).",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {"title": "Identifikasi spesimen batuan dan mineral", "task": "Dengan 10 spesimen tangan yang disediakan, klasifikasikan ke kelas beku/sedimen/metamorf dan mineral utamanya; laporkan sifat diagnostik yang Anda pakai untuk tiap keputusan."},
+  {"title": "Latihan penanggalan relatif", "task": "Selesaikan lima soal urutan peristiwa (strata, penetrasi, inklusi, ketidakselarasan) dan tuliskan urutan peristiwa dari yang tertua ke termuda dengan alasan tiap langkah."},
+  {"title": "Pembacaan peta geologi dan penampang", "task": "Baca satu lembar peta geologi sederhana: identifikasi unit batuan, kontak, dan struktur; buat potongan penampang sketsa sepanjang garis yang ditunjuk."},
+  {"title": "Survei batuan bangunan kampus", "task": "Jelajahi batuan bahan bangunan di kampus, identifikasi jenisnya, dokumentasikan lokasi dan foto, lalu buat peta sederhana distribusi bahan bangunan."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan kerak samudra dan kerak benua dari sisi komposisi, ketebalan, dan usia, beserta implikasinya bagi tektonik lempeng.", "type": "konsep"},
+  {"q": "Analisislah mengapa Indonesia menjadi laboratorium alami geologi dengan menautkan Rak Sunda, busur vulkanik Sunda-Banda, dan zona tabrakan Sulawesi-Moluku-Banda dalam satu kerangka tektonik.", "type": "esai"},
+  {"q": "Sebutkan tiga prinsip penanggalan relatif dan jelaskan cara masing-masing menetapkan urutan usia.", "type": "konsep"},
+  {"q": "Suatu isotop memiliki taha waktu 1 juta tahun; bila dalam sampel tersisa 12,5% isotop induk, hitung berapa jumlah taha waktu yang telah lewat dan estimasikan usia absolutnya.", "type": "numerik"},
+  {"q": "Evaluasilah pernyataan bahwa uniformitarianisme berarti proses masa lalu sama persis dengan masa kini; uraikan versi aktualisme yang benar dan batas penerapannya.", "type": "esai"}
+ ],
+ "commonMistakes": [
+  "Menyamakan mineral dengan batuan, atau menganggap semua bahan padat di alam adalah mineral.",
+  "Menafsirkan penanggalan relatif sebagai usia absolut, atau sebaliknya.",
+  "Memakai metode penanggalan radiometrik tanpa menyesuaikan dengan jenis material dan rentang waktunya.",
+  "Menganggap uniformitarianisme berarti proses masa kini identik dengan masa lalu tanpa menimbang konteksnya.",
+  "Membaca peta geologi hanya pada warna unit tanpa memeriksa simbol struktur, kontak, dan legenda."
+ ],
+ "conceptualSummary": "Geologi umum menata fondasi disiplin: struktur internal bumi, material (mineral dan batuan), waktu geologi, dan kerangka tektonik lempeng. Uniformitarianisme menjadi kunci metodologis untuk membaca lanskap dan strata sebagai rekaman proses. Peta geologi dan potongan penampang adalah alat komunikasi inti yang harus dikuasai sejak awal. Geologi Indonesia, dengan Rak Sunda yang stabil, busur vulkanik Sunda-Banda aktif, dan zona tabrakan Sulawesi-Moluku-Banda, menyediakan konteks nyata yang membumikan semua konsep ini. Kursus ini membuka jalur menuju mineralogi, petrologi, stratigrafi, dan pemetaan geologi dengan kerangka yang sudah terbentuk.",
+ "competenciesId": [
+  "Mendeskripsikan struktur dan material bumi secara akurat.",
+  "Menerapkan logika penanggalan relatif dan radiometrik.",
+  "Menjelaskan pengaturan tektonik lempeng dan prosesnya.",
+  "Membaca peta geologi sederhana dan menyusun penampang.",
+  "Mengaitkan kerangka tektonik dengan geologi Indonesia."
+ ],
+ "finalCompetency": "Mahasiswa mampu menjelaskan struktur bumi, material, dan waktu geologi dalam kerangka tektonik lempeng, serta membaca peta geologi sederhana pada konteks Indonesia."
+}

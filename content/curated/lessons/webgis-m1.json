@@ -1,0 +1,196 @@
+{
+  "moduleId": "webgis-m1",
+  "lessons": [
+    {
+      "id": "webgis-m1-l1",
+      "title": "Model Klien-Server dan Layanan Peta",
+      "minutes": 25,
+      "objectives": [
+        "Menjelaskan model klien-server pada peta web dan peran tiap komponen.",
+        "Membedakan tile raster dan tile vector beserta konsekuensi tiap pendekatan.",
+        "Menyebutkan pola URL XYZ dan relasi level zoom dengan keperincian.",
+        "Membandingkan WMS, WMTS, dan WFS serta memilih layanan sesuai kebutuhan.",
+        "Membaca permintaan jaringan peta web di developer tools untuk mendiagnosis masalah."
+      ],
+      "prerequisites": [
+        "Memahami format data dan CRS (gisf-m6-l1, gisf-m3)",
+        "Menyelesaikan gdm-m1-l2 (menerbitkan data melalui GeoServer)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Klien dan server",
+          "definition": "Pembagi kerja web: klien (peramban) meminta, server menyimpan dan menyajikan; peta web adalah aplikasi klien-server."
+        },
+        {
+          "term": "Tile (petak)",
+          "definition": "Cuplikan peta berukuran tetap (lazimnya 256x256 piksel) yang disajikan per level zoom, di-cache, dan dikirim cepat."
+        },
+        {
+          "term": "Pola XYZ",
+          "definition": "Penomoran tile web: x dan y posisi petak, z level zoom; skema baku yang memungkinkan pustaka apa pun meminta petak yang sama."
+        },
+        {
+          "term": "Tile raster",
+          "definition": "Gambar jadi (PNG/WebP) yang dirender server; sederhana di klien, gaya terkunci saat dirender."
+        },
+        {
+          "term": "Tile vector",
+          "definition": "Data geometri dan atribut terkompresi yang dirender klien (WebGL); gaya dapat diubah saat runtime dan teks tetap tajam."
+        },
+        {
+          "term": "WMS/WMTS/WFS",
+          "definition": "Layanan OGC: WMS menyajikan gambar peta sesuai permintaan, WMTS menyajikan tile standar, WFS menyajikan data fitur untuk kueri dan unduhan."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Klien, Server, dan Alur Permintaan Peta",
+          "level": 1,
+          "contentMd": "Peta web adalah aplikasi jaringan: peramban (klien) mengirim permintaan HTTP, server merespons. Ketika Anda membuka peta daring, yang terjadi: klien memuat HTML, CSS, dan JavaScript aplikasi; pustaka peta (Leaflet, MapLibre, dan sejenisnya) menghitung tile mana yang dibutuhkan untuk tampilan saat ini; peramban meminta tile atau data dari server; gambar dan data diterima, disimpan di cache, lalu dirender.\n\nTiga prinsip menentukan kualitas pengalaman: latensi (jarak tempuh permintaan), caching (bila tile pernah diambil dan belum berubah, salinan lokal dipakai), dan jumlah permintaan (satu layar bisa menarik belasan tile sekaligus). Maka arsitektur peta web dibangun untuk mengirim sedikit, sesering perlu, dan secepat mungkin.\n\nPeran dibagi tiga: server data (basis data geospasial seperti PostGIS dari gdm-m1), server peta (merender tile atau melayani WMS/WFS, misalnya GeoServer), dan klien (merender serta mengelola interaksi). Pemisahan ini menjelaskan kenapa lapisan berbeda sumber (basemap daring plus data lokal GeoJSON) dapat hidup berdampingan di satu peta.\n\nKlien peramban modern merender dengan WebGL (MapLibre) atau DOM/canvas (Leaflet); perbedaan mesin render itu dibahas pada pelajaran berikutnya bersama isu performa. Yang harus melekat sekarang: setiap kelambatan peta adalah cerita permintaan jaringan, dan cerita itu bisa dibaca, bukan ditebak."
+        },
+        {
+          "id": "s2",
+          "heading": "Tile dan Pola XYZ",
+          "level": 2,
+          "contentMd": "Menyajikan seluruh peta Indonesia sebagai satu gambar mustahil dilakukan cepat; karenanya web mengadopsi tile: peta dirender menjadi petak-petak kecil per level zoom. Penomorannya baku: z (level zoom, lazimnya 0 hingga 20 ke atas), x (kolom petak dari barat ke timur), y (baris dari utara ke selatan). URL tile biasa berbentuk https://.../{z}/{x}/{y}.png; pustaka peta menghitung x dan y dari koordinat tengah layar dan tingkat zoom.\n\nDi level 0 seluruh dunia satu petak; tiap kenaikan z membelah jumlah petak empat kali. Keperincian ikut naik sekitar dua kali per zoom; perhitungan persisnya bergantung latitude pada skema Web Mercator. Inilah alasan peta web memilih proyeksi Web Mercator (EPSG:3857): petak persegi sederhana dan serasi dengan peta daring global, dengan konsekuensi distorsi luas yang sudah Anda kenal dari gisf-m3-l2: jangan menghitung luas di Web Mercator.\n\nKarena tile statis, mereka sangat cocok di-cache di tiga tempat: peramban, server cache, dan jaringan pengirim (CDN). Tile yang sering diminta tidak dihitung ulang; biayanya dirender sekali lalu dibayar sekali. Prinsip ini menjelaskan kenapa basemap publik bisa melayani jutaan pengguna, dan kenapa lapisan dinamis yang dirender per permintaan (WMS) lebih mudah lambat pada jam sibuk.\n\nAturan praktis pertama arsitektur: data yang jarang berubah dirender menjadi tile; data yang selalu berubah dilayani dengan cara lain dan batasannya dinyatakan terbuka."
+        },
+        {
+          "id": "s3",
+          "heading": "Tile Raster versus Tile Vector",
+          "level": 3,
+          "contentMd": "Dua keluarga tile mendominasi web. Tile raster adalah gambar jadi: server merender (menyusun simbol, teks, warna) lalu mengirim PNG/WebP. Keunggulannya: klien sederhana, tampilan konsisten piksel demi piksel, murah untuk perangkat lama. Kelemahannya: gaya terkunci saat dirender; mengubah warna berarti merender ulang seluruh piramida tile; teks tidak dapat dibaca ulang per bahasa pengguna.\n\nTile vector mengirim data (geometri dan atribut terkompresi; format lazimnya Mapbox Vector Tiles/MVT yang juga dipakai MapLibre) dan menyerahkan rendering ke klien WebGL. Keunggulan: gaya berubah saat runtime (tema gelap, label bahasa lain), teks tetap tajam saat zoom, rotasi dan kemiringan alami, berkas kecil untuk area kosong. Kelemahan: klien bekerja lebih keras, alat perenderan lebih rumit, dan perhatian lisensi data lebih ketat karena yang dikirim adalah data, bukan gambar.\n\nPemilihan: basemap untuk pemakaian umum lazim raster (sederhana, stabil); aplikasi yang butuh gaya dinamis atau banyak data vektor sendiri memakai vector tiles atau menambah GeoJSON langsung. Banyak portal modern menghadirkan keduanya untuk dataset yang sama.\n\nKaitan regulasi Indonesia: ketika data pemerintah disajikan sebagai tile vector, isi atribut ikut terbuka ke klien; maka periksa dulu klasifikasi dan lisensi data sebelum memilih format, sesuai kerangka UU RI No. 4 Tahun 2011 dan ketentuan lembaga pemilik data. Pilihan format adalah keputusan kelembagaan, bukan sekadar preferensi teknis."
+        },
+        {
+          "id": "s4",
+          "heading": "WMS, WMTS, dan WFS: Layanan OGC",
+          "level": 4,
+          "contentMd": "OGC menstandarkan layanan peta yang saling melengkapi. WMS (Web Map Service) merender gambar sesuai permintaan: klien menyebut layer, bounding box, ukuran, dan CRS; server mengirim gambar. Kuat untuk data yang berubah atau simbologi kompleks di sisi server, tetapi tidak berupa tile sehingga cache-nya lebih sulit dan permintaan pada area besar sering berat.\n\nWMTS (Web Map Tile Service) adalah versi tile dari WMS: petak prarender pada level zoom tetap dengan skema standar; cepat dan ramah cache; cocok untuk basemap dan data besar yang jarang berubah.\n\nWFS (Web Feature Service) bukan gambar: ia mengirim data fitur (geometri dan atribut, lazimnya GML atau GeoJSON) dengan kemampuan kueri (filter, bbox). Untuk analisis dan unduhan data, WFS adalah layanan yang tepat; untuk visualisasi cepat, WMS dan WMTS lebih efisien.\n\nPemetaan kebutuhan: lihat peta cepat: WMTS atau tile XYZ; butuh simbologi kompleks di sisi server: WMS; butuh data untuk dianalisis atau disunting di klien: WFS atau unduhan langsung (GeoJSON, GeoPackage). Portal data nasional Indonesia (BIG melalui portal tanahair) menyediakan sebagian layanan ini; memahami perbedaan ketiganya membuat Anda mampu memilih cara melayani data sendiri dengan tepat pula, bukan memakai satu layanan untuk semua kebutuhan lalu mengeluh performanya."
+        },
+        {
+          "id": "s5",
+          "heading": "Membaca Jaringan: Developer Tools sebagai Stetoskop",
+          "level": 5,
+          "contentMd": "Tab Network di developer tools peramban (F12) adalah alat diagnosis peta web yang paling sering terpakai. Setiap tile, permintaan WMS, dan berkas GeoJSON muncul sebagai baris: nama, metode, status, ukuran, dan waktu. Dari situ Anda dapat membaca: apakah peta lambat karena satu berkas besar (GeoJSON puluhan MB) atau karena ratusan tile kecil yang tidak cache; apakah ada permintaan gagal (berwarna merah, status 404 atau 403); dan apakah permintaan berulang untuk tile yang sama (cache tidak bekerja).\n\nStatus HTTP yang sering dijumpai: 200 (berhasil), 404 (tile atau path salah), 403 (akses ditolak, kunci API atau lisensi), 500 (galat server). Galat CORS tidak tampil sebagai status; ia terlihat di tab Console sebagai kegagalan membaca respons lintas origin, dan dibahas tuntas pada pelajaran berikutnya.\n\nPraktik pemecahan masalah berurutan: buka tab Network, muat ulang peta, saring berdasarkan tipe (Img untuk tile, XHR atau Fetch untuk data), lihat yang paling lambat atau gagal, lalu uji URL tile langsung di peramban. Kebiasaan ini mengubah keluhan peta saya tidak muncul dari tebakan menjadi diagnosis yang bisa ditindaklanjuti.\n\nDokumentasikan temuan: tangkapan layar tab Network beserta catatan permintaan terlama dan gagal menjadi bukti awal saat melapor ke penyedia layanan atau saat mengukur efek perbaikan. Optimasi tanpa pengukuran adalah tebakan yang mahal."
+        },
+        {
+          "id": "s6",
+          "heading": "Mengelola Layanan Peta: Konteks Indonesia",
+          "level": 6,
+          "contentMd": "Menjalankan peta web untuk instansi bukan hanya memasang kode; ia adalah keputusan arsitektur. Pertanyaan pertama: data seberapa sering berubah? Data tata ruang yang berubah bulanan cocok WMS atau tile yang diregenerasi berkala; data yang jarang berubah cocok tile prarender dan CDN. Pertanyaan kedua: pengguna siapa dan perangkat apa? Perangkat kelas bawah dan jaringan pulau kecil menuntut tile ringan serta cache agresif.\n\nKonteks regulasi Indonesia: penyajian informasi geospasial tunduk pada UU RI No. 4 Tahun 2011; data resmi dari BIG dipublikasikan melalui portal tanahair.indonesia.go.id dengan beragam layanan. Memakai layanan resmi untuk konteks, dan menyajikan data proyek sendiri melalui server Anda sendiri (GeoServer dari gdm-m1-l2), adalah pola arsitektur yang lazim dan dapat dipertanggungjawabkan.\n\nBiaya dan keberlanjutan: tile prarender menurunkan beban komputasi berulang; cache dan CDN menurunkan latensi; batas kuota layanan pihak ketiga (kunci API, kebijakan penggunaan tile publik) wajib dicatat. Semua keputusan itu tertulis di dokumen arsitektur satu halaman: sumber data, layanan, cache, dan ketergantungan pihak ketiga.\n\nTake-away: peta web yang baik terasa segera bagi pengguna di pulau terjauh; itu hasil desain tile, cache, dan layanan, bukan kebetulan. Arsitektur yang benar memindahkan biaya ke tempat yang paling murah: render sekali, layani berkali-kali."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Mendiagnosis dan Memilih Layanan",
+        "prompt": "Sebuah pemda menyajikan peta tata ruang daring untuk publik: basemap tile raster publik, lapisan RTRW sebagai WMS dari GeoServer, dan unduhan shapefile. Keluhan: peta lambat pada jam sibuk dan kadang lapisan RTRW kosong. Tugas: (a) jelaskan langkah diagnosis dengan developer tools (apa yang dilihat di tab Network dan Console); (b) usulkan dua perbaikan arsitektur dengan alasan (pertimbangkan WMTS/tile prarender dan cache); (c) kapan data RTRW sebaiknya juga disajikan sebagai WFS, dan untuk siapa; (d) jelaskan kenapa menghitung luas zonasi langsung pada Web Mercator menyesatkan dan apa yang harus dilakukan.",
+        "hints": [
+          "Tile prarender memindahkan biaya render dari setiap permintaan menjadi sekali render; cache di CDN memangkas latensi.",
+          "Web Mercator mempertahankan sudut lokal, bukan luas; perhitungan luas dilakukan pada CRS yang sesuai dan satuannya dilaporkan."
+        ],
+        "solution": "(a) Buka developer tools, tab Network: muat ulang halaman, saring Img untuk tile dan XHR/Fetch untuk WMS serta GeoJSON; catat permintaan terlama, yang gagal (404/403), dan tile berulang (cache tidak jalan); buka tab Console untuk galat CORS atau JavaScript. Bila permintaan WMS RTRW berukuran besar dan lambat di jam sibuk, server merender ulang gambar per permintaan; bila RTRW kosong, periksa responsnya: gambar kosong dari server berarti masalah parameter (bbox, CRS, nama layer) atau data di server, bukan klien. (b) Dua perbaikan: (1) prarender RTRW menjadi tile (WMTS atau XYZ) karena data relatif stabil, sehingga beban jam sibuk dilayani dari cache, bukan render ulang; (2) pasang cache dan header caching yang benar (CDN bila tersedia) agar tile basemap dan RTRW di-cache peramban; ukur kembali setelah perbaikan dengan tab Network. (c) WFS layak ditambahkan untuk konsumen data: konsultan perencana, BPBD, atau aplikasi analisis yang butuh geometri dan atribut untuk analisis serta unduhan terstruktur, bukan hanya gambar; sertakan filter dan batasan lisensi. (d) Web Mercator (EPSG:3857) mempertahankan sudut lokal namun distorsi luasnya besar dan bergantung latitude; menghitung luas dari geometri atau piksel 3857 menghasilkan angka yang meleset. Perhitungan luas dilakukan pada CRS proyeksi meter yang sesuai (zona UTM) atau CRS setara-luas di sisi data, dan satuannya dilaporkan bersama peta."
+      },
+      "references": [
+        "Open Geospatial Consortium. OGC standards (WMS, WMTS, WFS): ogc.org.",
+        "MapLibre Project. MapLibre Documentation: maplibre.org.",
+        "OpenStreetMap Foundation. Tile server dan kebijakan penggunaan: openstreetmap.org.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+        "Badan Informasi Geospasial. Portal Tanah Air Indonesia: tanahair.indonesia.go.id."
+      ]
+    },
+    {
+      "id": "webgis-m1-l2",
+      "title": "Basemap, Rendering, Performa, dan CORS",
+      "minutes": 25,
+      "objectives": [
+        "Menjelaskan peran basemap dan kriteria memilihnya untuk aplikasi peta.",
+        "Menguraikan alur rendering klien: DOM/canvas versus WebGL dan implikasinya.",
+        "Menerapkan praktik performa: piramida tile, cache, dan pemangkasan data.",
+        "Menjelaskan CORS: penyebab, diagnosis, dan perbaikan sisi server.",
+        "Menyusun arsitektur peta web sederhana yang sesuai kebutuhan proyek."
+      ],
+      "prerequisites": [
+        "Menyelesaikan webgis-m1-l1 (tile, XYZ, WMS/WMTS/WFS)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Basemap",
+          "definition": "Lapisan peta dasar yang menyediakan konteks lokasi; lazim raster tile atau vector tile dari penyedia atau komunitas."
+        },
+        {
+          "term": "WebGL",
+          "definition": "Standar perenderan grafis di peramban yang memakai GPU; mesin visual pustaka peta generasi GL seperti MapLibre."
+        },
+        {
+          "term": "Piramida tile",
+          "definition": "Susunan tile dari zoom rendah (kasar) ke tinggi (halus) yang dirender dan di-cache berjenjang."
+        },
+        {
+          "term": "Cache",
+          "definition": "Penyimpanan salinan respons (tile) agar permintaan berikutnya tidak dihitung ulang; berada di peramban, server, dan CDN."
+        },
+        {
+          "term": "CORS",
+          "definition": "Cross-Origin Resource Sharing: mekanisme header HTTP yang mengizinkan peramban membaca respons dari origin lain."
+        },
+        {
+          "term": "Pemangkasan data",
+          "definition": "Penyederhanaan geometri dan seleksi atribut agar payload kecil dan rendering cepat pada peta web."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Basemap: Konteks yang Dipilih, Bukan Diambil Seadanya",
+          "level": 1,
+          "contentMd": "Basemap adalah lapisan yang menjawab di mana saya sebelum data Anda berbicara: jalan, nama tempat, relief. Pilihan basemap menentukan rasa aplikasi dan beban jaringannya. Opsi yang lazim: tile raster komunitas OpenStreetMap (lengkap, gratis dengan kebijakan penggunaan wajar), vector tiles penyedia dengan gaya dapat disesuaikan, dan basemap resmi seperti peta dasar BIG untuk konteks kelembagaan Indonesia.\n\nKriteria memilih: kelengkapan wilayah (kepadatan OSM bervariasi antar daerah; cek wilayah studi sebelum mengklaim), gaya yang cocok dengan data (basemap tenang untuk data tematik ramai), lisensi dan atribusi (OSM mensyaratkan atribusi di bawah ODbL), kebijakan penggunaan (batas permintaan tile publik), dan ketersediaan caching.\n\nKesalahan lazim: menumpuk basemap ramai dengan data tematik ramai; hasilnya tidak ada pesan yang menang. Disiplin hierarki visual (carto-m1-l1) berlaku penuh: basemap mundur ke latar tenang, data proyek maju.\n\nPraktik: uji basemap pada wilayah studi sebenarnya sebelum memutuskan, dan dokumentasikan sumber basemap beserta syarat lisensinya di README proyek; atribusi bukan formalitas, ia bagian dari lisensi dan kredibilitas peta. Ingat pula rencana cadangan: bila layanan basemap pihak ketiga tidak tersedia (kuota habis, jaringan pulau), aplikasi harus tetap menampilkan data proyek; basemap adalah konteks, bukan satu-satunya isi."
+        },
+        {
+          "id": "s2",
+          "heading": "Rendering Klien: DOM/Canvas versus WebGL",
+          "level": 2,
+          "contentMd": "Peramban merender peta lewat dua mesin. Pendekatan DOM/canvas (Leaflet dan sejenisnya): tile raster ditempel sebagai elemen gambar; geometri GeoJSON digambar pada canvas atau SVG. Sederhana, ringan untuk kasus klasik, tetapi jumlah geometri besar membuat lambat karena tiap fitur dikelola terpisah oleh peramban.\n\nPendekatan WebGL (MapLibre GL JS, generasi GL): seluruh scene digambar oleh GPU dalam satu pipeline; vector tiles didekode menjadi geometri, disusun menjadi buffers, lalu dirender per frame. Konsekuensinya: ribuan fitur tetap halus, kamera bisa miring dan berputar, gaya diinterpolasi mulus antar zoom. Harganya: kompleksitas lebih tinggi, gaya dideklarasikan lewat style spec, dan debugging lebih abstrak.\n\nImplikasi praktis untuk memilih: peta dengan data statis sedang dan kebutuhan sederhana cukup tile plus canvas; peta dengan data besar, gaya dinamis, atau 3D memakai WebGL. Perbedaan ini menjelaskan mengapa modul MapLibre memakai style spec dan layers, bukan dialog simbologi seperti QGIS: gaya adalah dokumen yang dirender mesin, bukan klik yang disimpan.\n\nRendering juga menentukan urutan lapisan: dalam WebGL, urutan layers di style adalah urutan gambar; lapisan terbawah ditulis dahulu, data utama di atas basemap, label paling atas. Menyusun urutan yang salah membuat basemap menutupi data, kelalaian yang terasa sebagai data hilang padahal hanya tertutup."
+        },
+        {
+          "id": "s3",
+          "heading": "Performa: Piramida, Cache, dan Data yang Dipangkas",
+          "level": 3,
+          "contentMd": "Performa peta web lahir dari tiga lapis keputusan. Lapis data: jangan kirim seluruh negara bila layar menampilkan satu kecamatan; potong bbox, sederhanakan geometri (simplifikasi yang menjaga topologi), dan kirim hanya atribut yang dipakai; GeoJSON puluhan MB bisa turun ke ratusan KB setelah dipangkas. Generalisasi dari carto-m1 (skala menentukan detail) berlaku juga di sini: kirimkan keperincian sesuai zoom yang dituju.\n\nLapis tile: bangun piramida tile berjenjang (zoom rendah hingga tinggi); tile yang jarang berubah dirender sekali (prarender) atau di-cache saat pertama diminta; letakkan cache di depan pengguna (CDN) agar latensi turun. Batasi level zoom maksimum sesuai data: menawarkan zoom 19 pada data skala 1:50.000 hanya menghasilkan tile kosong dan kuota terbakar.\n\nLapis klien: cache peramban berjalan bila header respons benar; permintaan yang sama jangan dibuat berulang oleh kode; muat lapisan berat hanya saat diperlukan (lazy load); dan tampilkan indikator muat agar pengguna tahu sistem bekerja.\n\nUkuran keberhasilan performa: waktu tampil tile pertama dan jumlah permintaan per interaksi; keduanya dibaca di tab Network. Optimasi tanpa pengukuran adalah tebakan; ukur dulu, perbaiki yang paling lambat, ukur lagi, dan simpan angka sebelum-sesudah di log proyek sebagai bukti perbaikan."
+        },
+        {
+          "id": "s4",
+          "heading": "CORS: Mengapa Data Anda Menolak Muncul",
+          "level": 4,
+          "contentMd": "Peramban menegakkan kebijakan same-origin: JavaScript dari satu origin (protokol, domain, port) tidak boleh membaca respons dari origin lain tanpa izin. Izin itu disebut CORS (Cross-Origin Resource Sharing): server mengirim header Access-Control-Allow-Origin yang menyebut origin mana yang boleh membaca. Tanpa header itu, permintaan fetch data GeoJSON dari domain lain gagal di klien, meskipun URL-nya benar dan bisa dibuka langsung di peramban.\n\nPenting dipahami: CORS adalah proteksi yang ditegakkan klien, bukan batasan server; curl atau QGIS membaca data itu tanpa masalah. Maka gejala khasnya: peta di localhost gagal memuat GeoJSON dari domain lain sementara tautan itu terbuka normal; Console menampilkan galat CORS, dan respons di Network tampak berhasil tetapi diblokir dari pembacaan.\n\nPerbaikan berada di sisi server yang menyajikan data: tambahkan konfigurasi CORS (GeoServer punya pengaturan untuk itu; server berkas statis seperti nginx memerlukan blok header). Alternatif sisi aplikasi: proksikan permintaan melalui server Anda sendiri (origin sama) saat server data tidak bisa diubah.\n\nKebiasaan diagnosis: baca pesan Console dengan kata CORS, periksa header respons di Network (Access-Control-Allow-Origin ada atau tidak), lalu putuskan memperbaiki server atau memakai proxy. Menebak dan mengubah kode klien tanpa memahami mekanisme ini membuang waktu; galat CORS bukan galat JavaScript Anda."
+        },
+        {
+          "id": "s5",
+          "heading": "Menyusun Arsitektur Peta Sederhana",
+          "level": 5,
+          "contentMd": "Aplikasi peta proyek tidak butuh kecanggihan maksimal; ia butuh kecocokan. Arsitektur minimal yang kuat: (1) basemap tile publik atau vector tile penyedia; (2) data proyek sebagai GeoJSON statis yang dipangkas (untuk data kecil hingga menengah yang jarang berubah) atau layanan WMS/WFS dari GeoServer (untuk data besar atau dinamis); (3) klien MapLibre atau Leaflet; (4) hosting statis untuk kode.\n\nTiga pertanyaan penentu: seberapa besar data (di atas puluhan MB per berkas, berhenti mengirim GeoJSON mentah; sederhanakan atau pindah ke tile dan layanan), seberapa sering data berubah (jarang: statis plus cache; sering: layanan server), dan siapa penggunanya (publik luas: batasi kunci API dan kuota; internal: boleh lebih fleksibel).\n\nDokumentasi arsitektur satu halaman menyelamatkan proyek: diagram alur sumber data ke layanan ke klien, daftar ketergantungan pihak ketiga (basemap, kunci API), kebijakan cache, dan siapa yang memegang kredensial. Tanpa itu, pergantian anggota tim memulai dari nol dan keputusan lama dilupakan.\n\nTerakhir, rencanakan kegagalan: bila basemap pihak ketiga tak tersedia, aplikasi harus tetap menampilkan data proyek dengan pesan yang jelas; bila layanan data mati, halaman menunjukkan status, bukan keheningan. Aplikasi yang tahu cara gagalnya adalah aplikasi yang layak dipercaya di lapangan."
+        },
+        {
+          "id": "s6",
+          "heading": "Checklist Sebelum Publikasi",
+          "level": 6,
+          "contentMd": "Sebelum peta web proyek diumumkan, luluskan enam pemeriksaan. Pertama, lisensi dan atribusi: basemap dan data pihak lain tercantum dengan syarat yang benar (OSM/ODbL, sumber BIG, lisensi data Anda sendiri). Kedua, performa: tile pertama tampil cepat pada jaringan lambat; berkas data terbesar diukur dan dipangkas bila perlu. Ketiga, CORS dan kunci: semua sumber data terbaca dari domain produksi (bukan hanya localhost), dan kunci API tidak terekspos di kode publik tanpa batasan domain.\n\nKeempat, akurasi dan CRS: data ditampilkan pada posisi benar (cek terhadap basemap), dan perhitungan apa pun yang ditampilkan (luas, jarak) dilakukan pada CRS yang benar di sisi data, bukan dari Web Mercator. Kelima, pengalaman gagal: apa yang dilihat pengguna saat layanan mati; sediakan pesan dan cadangan. Keenam, aksesibilitas: kontras warna, label terbaca, dan peta tetap berfungsi tanpa interaksi kompleks pada perangkat kecil.\n\nChecklist ini adalah versi web dari kontrol mutu proyek (gisf-m10-l2): ditulis sebelum peluncuran, dijalankan berulang setiap rilis, dan hasilnya dicatat. Peta web yang profesional bukan yang fiturnya terbanyak, melainkan yang setiap komponennya diketahui statusnya oleh pembuatnya.\n\nTake-away jalur: tile, cache, layanan, dan CORS adalah empat kata yang menjelaskan sebagian besar pengalaman peta web yang baik dan buruk. Penguasaan keempatnya membuat Anda mampu membaca, membangun, dan mempertanggungjawabkan arsitektur peta, sebelum masuk ke kode MapLibre pada modul berikutnya."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Merancang dan Menyidik Arsitektur Peta Web",
+        "prompt": "Proyek kelompok akan menampilkan peta risiko banjir satu kota: data risiko (GeoPackage 180 MB), basemap, dan popup atribut per kelurahan. Tugas: (a) pilih cara menyajikan data risiko (GeoJSON statis, WMS, atau tile) dengan alasan menurut ukuran data dan kebutuhan interaksi; (b) tulis langkah memangkas payload bila tetap memakai GeoJSON; (c) jelaskan mengapa fetch GeoJSON dari domain lain gagal di localhost dan bagaimana dua jalur perbaikannya; (d) susun checklist enam butir sebelum publikasi untuk proyek ini.",
+        "hints": [
+          "Ukuran data adalah penentu pertama; popup atribut tidak menuntut seluruh geometri dikirim sekali muat.",
+          "CORS diperbaiki di server penyaji data atau dihindari dengan proxy pada server sendiri."
+        ],
+        "solution": "(a) Dengan 180 MB, GeoJSON statis tidak layak dimuat sekaligus; pilih tile (raster prarender untuk peta risiko bila simbologi tetap, atau vector tile bila gaya dinamis) atau WMS dari GeoServer untuk simbologi kompleks; atribut popup dilayani terpisah (WFS atau endpoint kecil per kelurahan) sehingga payload awal kecil dan interaksi tetap kaya. (b) Bila tetap GeoJSON: potong per kota atau per zoom, sederhanakan geometri (presisi koordinat dikurangi, simplifikasi yang menjaga topologi), kirim hanya atribut yang dipakai, kompres (gzip), pecah menjadi beberapa berkas per wilayah, dan aktifkan cache server. (c) Kegagalan terjadi karena kebijakan same-origin peramban: JavaScript di localhost hanya boleh membaca respons domain lain bila servernya mengirim header Access-Control-Allow-Origin; tanpa itu respons diblokir meskipun URL benar (terlihat di Console sebagai galat CORS). Dua jalur: (1) perbaiki server penyaji data dengan konfigurasi CORS (GeoServer atau nginx); (2) bila server tak bisa diubah, buat proxy di server sendiri sehingga permintaan ber-origin sama. (d) Checklist: lisensi dan atribusi basemap dan data tercantum; waktu muat terukur cepat pada jaringan lambat; CORS dan kunci API aman di domain produksi; posisi data benar terhadap basemap dan perhitungan luas di CRS yang benar; perilaku saat layanan mati terdefinisi (pesan dan cadangan); tampilan terbaca pada perangkat kecil (kontras, label, panel yang dapat ditutup)."
+      },
+      "references": [
+        "MapLibre Project. MapLibre Documentation dan style spec: maplibre.org.",
+        "OpenStreetMap Foundation. Kebijakan penggunaan tile OSM: openstreetmap.org.",
+        "Open Geospatial Consortium. OGC standards: ogc.org.",
+        "Mozilla Developer Network. CORS documentation: developer.mozilla.org.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+      ]
+    }
+  ]
+}

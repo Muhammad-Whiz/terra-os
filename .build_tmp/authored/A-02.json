@@ -1,0 +1,338 @@
+{
+ "nameId": "Sejarah dan Filsafat Pemikiran Geografi",
+ "descriptionId": "Mata kuliah ini menelusuri perkembangan intelektual geografi dari zaman klasik sampai keilmuan kritis masa kini. Mahasiswa mempelajari fondasi Yunani-Roma pada Strabo dan Ptolemy, geografi Islam abad pertengahan melalui Al-Idrisi dan Ibn Battuta, serta transformasi kartografi pada zaman penjelajahan. Modernisasi disiplin diikuti melalui Humboldt dan Ritter, antropogeografi Ratzel, sintesis regional Vidal de la Blache, konsepsi korologis Hettner, debat ekssepsionalisme Hartshorne-Schaefer, revolusi kuantitatif, hingga belokan humanistik, radikal, dan kritis. Perhatian khusus diberikan pada perkembangan kelembagaan geografi di Indonesia, dari survei topografi masa kolonial sampai berdirinya Fakultas Geografi Universitas Gadjah Mada pada 1950 dan peran disiplin kini dalam perencanaan nasional serta studi kebencanaan.",
+ "deepIntroduction": "Sejarah pemikiran geografis bukan sekadar daftar nama dan tahun; ia adalah arkeologi cara berpikir yang masih hidup dalam praktik hari ini. Ketika mahasiswa membuat peta koroplet, ia mewarisi revolusi kuantitatif; ketika ia menolak menyalahkan warga miskin atas pilihan tempat tinggalnya, ia mewarisi belokan kritis pasca 1970-an. Memahami genealogi ini membuat geograf tidak mudah terjebak menganggap cara pandangnya satu-satunya cara yang sah, dan mampu membaca literatur lama tanpa salah menafsirkan istilah seperti wilayah atau lanskap yang maknanya bergeser antarparadigma. Dalam konteks Indonesia, sejarah ini khususnya penting karena pengukuran ruang nusantara dimulai dalam kerangka kolonial, lalu direbut kembali sebagai alat perencanaan nasional; kesadaran atas lapisan sejarah ini membentuk geograf yang lebih kritis dan reflektif.\n\nMata kuliah ini menghubungkan dua jalur besar yang jarang diajarkan bersama: historiografi global geografi dan sejarah kelembagaan geografi Indonesia. Jalur pertama memberi kerangka pembanding internasional, dari Strabo sampai Harvey; jalur kedua menelusuri survei topografi Hindia Belanda, akademi geografi masa awal kemerdekaan, hingga Fakultas Geografi Universitas Gadjah Mada yang didirikan pada 1950 sebagai fakultas geografi pertama di Indonesia. Mahasiswa juga berlatih membaca sumber primer, membandingkan peta historis, dan berdebat dalam seminar filsafat, keterampilan yang melatih ketajaman argumentasi. Kuliah ini menyiapkan mahasiswa untuk studi lanjutan dalam sejarah kartografi, geografi kritis, dan historiografi sains Indonesia, serta membekali guru geografi dengan kedalaman naratif untuk mengajar materi sejarah pemikiran.",
+ "objectivesId": [
+  "Menelusuri perkembangan pemikiran geografis dari zaman kuno hingga masa kini secara berurutan kronologis.",
+  "Membandingkan posisi-posisi filsafat utama di dalam disiplin geografi.",
+  "Mengevaluasi secara kritis debat ekssepsionalisme antara Hartshorne dan Schaefer.",
+  "Menjelaskan dampak belokan kuantitatif dan belokan kritis terhadap arah keilmuan geografi.",
+  "Menghubungkan sejarah intelektual global dengan perkembangan geografi di Indonesia."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)"
+ ],
+ "conceptsId": [
+  {"term": "Korologi", "en": "Chorology", "def": "Konsepsi Hettner-Hartshorne yang memandang tugas geografi sebagai penjelasan perbedaan (areal differentiation) di antara kawasan-kawasan permukaan bumi."},
+  {"term": "Diferensiasi kawasan", "en": "Areal differentiation", "def": "Ide bahwa wilayah-wilayah bumi berbeda secara karakteristik dan perbedaan itulah objek utama geografi."},
+  {"term": "Possibilisme", "en": "Possibilism", "def": "Pandangan bahwa lingkungan menyediakan kemungkinan, sementara manusia yang memilih di antara kemungkinan itu, dikembangkan Sekolah Prancis Vidal de la Blache."},
+  {"term": "Determinisme lingkungan", "en": "Environmental determinism", "def": "Pandangan klasik (Ratzel, Semple) bahwa lingkungan fisik secara kuat membentuk nasib dan karakter masyarakat; kini dipandang terlalu sederhana."},
+  {"term": "Lanskap (Landschaft)", "en": "Landscape (Landschaft)", "def": "Konsep kunci Sekolah Jerman-Prancis yang memperlakukan wajah wilayah sebagai objek studi geografi yang utuh dan bermakna budaya."},
+  {"term": "Positivisme", "en": "Positivism", "def": "Filosofi ilmu yang menuntut pengetahuan bersumber dari observasi terukur dan pengujian hipotesis, menjadi dasar revolusi kuantitatif."},
+  {"term": "Revolusi kuantitatif", "en": "Quantitative revolution", "def": "Gerakan 1950-1960-an yang mengubah geografi menjadi ilmu spasial berbasis statistik, pemodelan, dan pencarian hukum keruangan."},
+  {"term": "Ekssepsionalisme", "en": "Exceptionalism", "def": "Klaim bahwa geografi bersifat khas karena metodenya berbeda dari ilmu lain; inti debat Hartshorne versus Schaefer tahun 1953."},
+  {"term": "Geografi kritis", "en": "Critical geography", "def": "Arus pasca 1970-an yang mempermasalahkan relasi kekuasaan, ketimpangan, dan ideologi dalam pengaturan ruang."},
+  {"term": "Pergeseran paradigma", "en": "Paradigm shift", "def": "Konsep Kuhn yang dipakai untuk menjelaskan pergantian kerangka dominan dalam geografi, misalnya dari korologi ke ilmu spasial."}
+ ],
+ "theoriesId": [
+  "Possibilisme Vidal de la Blache: lingkungan membatasi tetapi tidak menentukan, dan manusia memilih jalur penyesuaian yang disebut genres de vie.",
+  "Debat ekssepsionalisme Hartshorne versus Schaefer: pertarungan 1950-an tentang apakah geografi ilmu idioografik yang khas ataukah ilmu nomotetik seperti lainnya.",
+  "Positivisme dan ilmu spasial: kerangka yang menempatkan geografi sebagai sains pencari hukum pola keruangan yang dapat diuji.",
+  "Geografi humanistik tempat dan dunia-hidup (lifeworld): arus Yi-Fu Tuan dan Relph yang mengembalikan makna, pengalaman, dan tempat ke pusat geografi.",
+  "Kritik radikal-Marxis Harvey: pembacaan ruang sebagai arena produksi kapital, ketimpangan, dan perebutan kekuasaan."
+ ],
+ "applicationsId": [
+  "Analisis historis doktrin perencanaan ruang di Indonesia untuk menelusuri asal-usul kebijakan tata ruang.",
+  "Telaah kritis narasi pembangunan wilayah dalam dokumen dan wacana publik.",
+  "Perancangan kurikulum dan bahan ajar geografi yang berakar pada sejarah disiplin.",
+  "Riset peta arsip dan peta warisan (heritage mapping) untuk museum dan konservasi kartografi.",
+  "Analisis wacana kebijakan (policy discourse analysis) lintas sektor."
+ ],
+ "indonesiaExamples": [
+  {"title": "Survei topografi Hindia Belanda dan warisan kartografi kolonial", "location": "Jawa dan Sumatra (arsip Topografische Inrichting, Batavia)", "detail": "Pemerintah kolonial membentuk Topografische Inrichting di Batavia untuk memetakan wilayah jajahan secara sistemis, dan peta topografi Jawa-nya menjadi rujukan administrasi, militer, dan perkebunan. Koleksi ini kini menjadi sumber riset sejarah ruang Indonesia, memperlihatkan bagaimana pemetaan merupakan instrumen kekuasaan sekaligus arsip pengetahuan wilayah."},
+  {"title": "Berdirinya Fakultas Geografi Universitas Gadjah Mada (1950)", "location": "Yogyakarta", "detail": "Fakultas Geografi UGM yang berdiri pada 1950, berakar dari akademi kartografi-surveyor era revolusi, menjadi fakultas geografi pertama di Indonesia. Peristiwa ini menandai nasionalisasi ilmu geografi: dari alat survei kolonial menjadi disiplin akademik yang memasok perencana pembangunan nasional."},
+  {"title": "Geografi dagang jalur rempah di Maluku", "location": "Maluku (Ambon, Banda, Ternate)", "detail": "Kepulauan Maluku menjadi simpul geografi dagang cengkih dan pala yang tercatat dalam tulisan pelancong dan kartografer Asia-Eropa sejak abad 15-16. Sejarahnya memperlihatkan cara pengetahuan geografis, politik cengkeh monopoli, dan peta navigasi saling membentuk, termasuk lewat karya seperti Suma Oriental Tome Pires."},
+  {"title": "Geograf dalam perencanaan nasional awal Indonesia", "location": "Jakarta dan Yogyakarta (era 1950-1970-an)", "detail": "Lulusan geografi awal Indonesia dilibatkan dalam perencanaan transmigrasi, penataan wilayah, dan pembangunan perkotaan pada era awal kemerdekaan. Peran ini menunjukkan bagaimana tradisi sintesis kawasan dimanfaatkan negara baru untuk merancang distribusi penduduk dan sumberdaya di kepulauan."}
+ ],
+ "internationalExample": "Great Trigonometrical Survey di India Britania (awal abad ke-19) memetakan anak benua India dengan triangulasi raksasa selama puluhan tahun dan menghasilkan pengukuran gunung tertinggi dunia (kemudian bernama Mount Everest). Proyek ini menjadi contoh klasik cara negara kolonial mengubah ruang menjadi data terukur, sebuah paralel langsung bagi pemahaman praktik survei topografi Hindia Belanda di Indonesia.",
+ "topics": [
+  {
+   "topic_id": "A-02-T01",
+   "titleId": "Fondasi Klasik",
+   "introId": "Topik ini mengawali penelusuran dari geografi Yunani-Roma dan kosmografi abad pertengahan sebagai akar intelektual disiplin.",
+   "subtopics": [
+    {
+     "id": "A-02-T01-S01",
+     "titleId": "Geografi Yunani dari Herodotus sampai Strabo",
+     "explanationId": "Herodotus menggabungkan perjalanan dengan kajian wilayah dan masyarakat, sedangkan Strabo menulis Geographia yang menyusun pengetahuan kawasan untuk pembaca negarawan Roma. Tradisi Yunani menetapkan dua jalur yang bertahan hingga kini: deskripsi kawasan (regional) dan penyelidikan umum (systematic). Memahami fondasi ini menunjukkan bahwa pertanyaan geografis, bukan teknologinya, yang paling awal dibangun.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T01-S02",
+     "titleId": "Geographia Ptolemy dan pemetaan koordinat",
+     "explanationId": "Ptolemy pada abad ke-2 menyusun Geographia dengan katalog koordinat lintang-bujur ribuan tempat dan instruksi proyeksi peta dunia, meletakkan dasar pemetaan matematis. Karyanya hilang dari Eropa lalu muncul kembali pada abad ke-15 dan langsung membentuk kartografi Renaissance. Kisah ini menunjukkan cara pengetahuan bergerak lintas peradaban dan waktu.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T01-S03",
+     "titleId": "Tradisi ensiklopedis Roma dan abad pertengahan",
+     "explanationId": "Penulis seperti Pliny the Elder mengumpulkan pengetahuan dunia dalam bentuk ensiklopedia, dan tradisi ini berlanjut pada kompilasi abad pertengahan yang mencampur observasi, legenda, dan otoritas kuno. Mode ensiklopedis ini mendefinisikan cara geografi abad pertengahan menyimpan pengetahuan sebelum kritik sumber modern lahir. Mahasiswa belajar membaca genre ini secara historis, bukan mengukurnya dengan standar sains hari ini.",
+     "misconception": "Kesalahan umum menilai karya abad pertengahan sebagai bodoh atau keliru, padahal harus dibaca sebagai produk epistemologi zamannya."
+    },
+    {
+     "id": "A-02-T01-S04",
+     "titleId": "Peta T-O dan kosmografi Kristen",
+     "explanationId": "Peta T-O menggambarkan dunia sebagai lingkaran terbagi tiga benua dengan Jerusalem di tengah dan Timur di atas, mencerminkan kosmologi Kristen, bukan pengukuran. Peta-peta ini adalah dokumen imajinasi keruangan keagamaan yang menunjukkan bahwa peta selalu menyampaikan pandangan dunia pembuatnya. Konteks ini penting untuk membaca peta secara kritis sampai hari ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T01-S05",
+     "titleId": "Warisan deskripsi kawasan klasik",
+     "explanationId": "Pola deskripsi kawasan klasik, yaitu merangkum letak, batas, penduduk, dan keistimewaan suatu wilayah, diwariskan ke literatur perjalanan dan regional geography modern. Warisan ini menjelaskan mengapa metode monografi tetap terasa natural bagi geograf. Mahasiswa dituntut menimbang kekuatan naratif tradisi ini sekaligus risiko deskripsi yang statis.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T02",
+   "titleId": "Geografi Islam",
+   "introId": "Peradaban Islam abad 8-15 melestarikan dan mengembangkan geografi matematis serta geografi perjalanan, menjembatani antikuitas dan Renaissance Eropa.",
+   "subtopics": [
+    {
+     "id": "A-02-T02-S01",
+     "titleId": "Al-Khwarizmi dan geografi matematis",
+     "explanationId": "Al-Khwarizmi menyusun kitab kitab ash-shurat al-ard (rupabumi) yang memperbaiki koordinat Ptolemy dengan data observasi yang lebih luas, memadukan astronomi dan geografi. Karya ilmuwan Baghdad ini menunjukkan kontinuitas korektif atas sumber kuno. Tradisi matematis Islam menjadi tautan penting dalam sejarah pengukuran bumi.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T02-S02",
+     "titleId": "Peta dunia Al-Idrisi dan Tabula Rogeriana",
+     "explanationId": "Al-Idrisi, bekerja untuk Raja Roger II di Sisilia, menyusun Tabula Rogeriana (1154), peta dunia berbasis laporan perjalanan yang sistematis dan tetap menjadi rujukan paling akurat pada zamannya. Karyanya memperlihatkan metodologi komposit: sintesis sumber tertulis, wawancara pelancong, dan observasi. Tabula Rogeriana juga membuktikan aliran pengetahuan geografis Islam ke Eropa.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T02-S03",
+     "titleId": "Geografi perjalanan: Ibn Battuta dan wawasan asabiyyah Ibn Khaldun",
+     "explanationId": "Ibn Battuta menempuh perjalanan jauh melintasi dunia Islam selama hampir tiga dekade dan mencatat keragaman kawasan, sementara Ibn Khaldun dalam Muqaddimah merumuskan asabiyyah (kohesi sosial) sebagai faktor kebangkitan dan keruntuhan peradaban. Gabungan keduanya mengantisipasi geografi perjalanan dan geografi sosial modern. Analisis Ibn Khaldun tentang lingkungan dan masyarakat bahkan menyentuh argumen deterministik yang nanti dibahas ulang di Eropa.",
+     "misconception": "Mahasiswa sering menganggap geografi Islam hanya sejarah perjalanan; padahal ada pula tradisi teoretis dan matematis yang serius."
+    },
+    {
+     "id": "A-02-T02-S04",
+     "titleId": "Geografi jalur dagang kepulauan Melayu",
+     "explanationId": "Geografer dan pelancong Muslim merekam jalur dagang yang menyusuri Selat Malaka hingga kepulauan rempah, menghasilkan pengetahuan keruangan tentang Nusantara jauh sebelum Eropa datang. Sumber-sumber ini menempatkan Indonesia dalam jaringan perdagangan samudra Hindia dan China. Bagi sejarah geografi Indonesia, tradisi ini menunjukkan bahwa Nusantara sudah dipetakan dari dalam dan luar sebelum era kolonial.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T02-S05",
+     "titleId": "Penyaluran ke pemikiran Renaissance Eropa",
+     "explanationId": "Pengetahuan geografis Islam disalurkan ke Eropa melalui Spanyol dan Sisilia, penerjemahan di Toledo, serta perdagangan Mediterania, memberi bahan bagi kartografi dan astronomi Renaissance. Aliran ini menundukkan klaim bahwa pemetaan modern lahir murni di Eropa. Mahasiswa belajar menelusuri genealogi pengetahuan secara lintas-peradaban.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T03",
+   "titleId": "Zaman Penjelajahan",
+   "introId": "Zaman penjelajahan mengubah peta dunia secara radikal dan melahirkan kartografi navigasi serta geografi sistematis awal.",
+   "subtopics": [
+    {
+     "id": "A-02-T03-S01",
+     "titleId": "Ekspedisi Iberia dan perluasan peta dunia",
+     "explanationId": "Ekspedisi Spanyol dan Portugal pada abad 15-16 membuka Samudra Atlantik dan rute Asia, termasuk kedatangan Eropa ke kepulauan rempah Nusantara, sehingga peta dunia terus direvisi. Perjanjian pembagian pengaruh seperti Tordesillas menunjukkan kartografi menjadi instrumen politik. Era ini menjadikan pengetahuan geografis aset strategis negara.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T03-S02",
+     "titleId": "Proyeksi Mercator dan kartografi navigasi",
+     "explanationId": "Proyeksi Mercator (1569) memetakan bumi sedemikian rupa sehingga kompas kapal bisa diikuti garis lurus, sangat berguna untuk navigasi samudra tetapi mendistorsi luas wilayah tinggi lintang. Kasus ini menjadi pelajaran klasik bahwa setiap proyeksi menyelamatkan satu properti dengan mengorbankan properti lain. Diskusinya membiasakan mahasiswa kritis terhadap peta navigasi yang masih lazim di aplikasi peta.",
+     "misconception": "Kesalahan umum menganggap proyeksi Mercator keliru; ia sebenarnya sangat tepat untuk tujuan navigasi dan keliru bila dipakai untuk membandingkan luas wilayah."
+    },
+    {
+     "id": "A-02-T03-S03",
+     "titleId": "Columbian exchange dan pengetahuan kawasan global",
+     "explanationId": "Pertukaran Columbian memindahkan tanaman, hewan, penyakit, dan manusia antara Dunia Lama dan Dunia Baru, mengubah lanskap dan demografi dua belahan bumi. Geografisnya menunjukkan bahwa globalisasi ekologis dimulai lebih awal daripada globalisasi ekonomi modern. Contoh nyatanya adalah masuknya jagung, ubi, dan kentang ke Asia yang kelak mengubah pertanian Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T03-S04",
+     "titleId": "Ensiklopedia Pencerahan dan catatan perjalanan",
+     "explanationId": "Era Pencerahan melahirkan kompilasi besar dan catatan perjalanan ilmiah yang menjadikan observasi langsung sebagai standar pengetahuan. Genre ini menurunkan autoritas kuno dan menaikkan pengalaman lapangan, melatih gaya yang kelak dipakai Humboldt. Mahasiswa membaca cuplikan catatan perjalanan untuk melihat kelahiran epistemologi observasi.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T03-S05",
+     "titleId": "Varenius dan geografi sistematis awal",
+     "explanationId": "Bernhard Varenius dalam Geographia Generalis (1650) memisahkan geografi umum (prinsip bumi secara umum) dari geografi khusus (deskripsi wilayah tertentu), meletakkan kerangka dualisme yang bertahan lama. Karyanya diadopsi Isaac Newton sebagai buku teks di Cambridge, menandai pengakuan geografi dalam komunitas sains. Varenius adalah penghubung era penjelajahan menuju profesionalisasi abad 19.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T04",
+   "titleId": "Humboldt, Ritter, dan Profesionalisasi",
+   "introId": "Abad ke-19 menjadikan geografi ilmu universitas yang berdiri sendiri melalui karya Humboldt dan Ritter serta jaringan kelembagaannya.",
+   "subtopics": [
+    {
+     "id": "A-02-T04-S01",
+     "titleId": "Ilmu fisik Humboldt, isoterma, dan Kosmos",
+     "explanationId": "Alexander von Humboldt mengukur alam secara empiris di Amerika Latin dan Asia, memperkenalkan isoterma (garis suhu sama) dan gagasan vegetasi berzonasi, lalu merangkumnya dalam Kosmos. Ia memperkenalkan cara melihat keterkaitan proses alam ( Physik der Erde ) yang menjadikannya bapak geografi fisik modern dan ilmu bumi terpadu. Etosnya mengukur, menggambarkan, dan membandingkan tetap menjadi model penelitian lapangan.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T04-S02",
+     "titleId": "Geografi regional komparatif Ritter",
+     "explanationId": "Carl Ritter memandang bumi sebagai organisme tempat proses fisik dan perkembangan manusia saling menyesuaikan, dan menekankan studi perbandingan antarwilayah sebagai metode geografi. Posisinya di universitas Berlin bersama Humboldt menjadi simbol masuknya geografi ke akademia. Perbandingan antarwilayah yang ia latih menjadi akar metode regional komparatif.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T04-S03",
+     "titleId": "Institusionalisasi universitas Jerman",
+     "explanationId": "Universitas Jerman abad ke-19 menciptakan pola kursi (chair) geografi, disertasi, dan jurnal yang kemudian disalin banyak negara. Institusionalisasi ini mengubah geografi dari hobi terpelajar menjadi profesi akademik dengan standar berjenjang. Indonesia mengikuti pola serupa ketika fakultas geografi pertama berdiri di Yogyakarta pada 1950.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T04-S04",
+     "titleId": "Masyarakat geografis dan era eksplorasi",
+     "explanationId": "Royal Geographical Society London, Gesellschaft für Erdkunde Berlin, dan masyarakat serupa mengorganisasi ekspedisi, menerbitkan jurnal, dan mempopulerkan geografi kepada publik. Masyarakat-masyarakat ini menjadi motor eksplorasi Afrika, Asia, dan kutub, sekaligus forum antara sains dan kepentingan imperial. Institusi ini masih hidup kini sebagai jaringan ilmiah global.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T04-S05",
+     "titleId": "Antropogeografi Ratzel dan determinisme lingkungan",
+     "explanationId": "Friedrich Ratzel mengembangkan antropogeografi yang memperlakukan negara sebagai organisme yang membutuhkan ruang (Lebensraum), dan muridnya, Ellen Semple, menyerapkannya menjadi determinisme lingkungan di Amerika. Gagasan ini kemudian dikritik habis karena membenarkan imperialisme dan menyederhanakan relasi manusia-lingkungan. Studi kasus ini melatih mahasiswa menimbang tanggung jawab etis teori geografis.",
+     "misconception": "Banyak mahasiswa menyalahkan Semple seolah ia pencetus determinisme; akarnya justru Ratzel dan tradisi biogeografi Jerman yang ia serap."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T05",
+   "titleId": "Sekolah Prancis dan Debat Anglo-Amerika",
+   "introId": "Topik ini menelusuri jalur Prancis possibilisme dan monografi kawasan, lalu debat metodologi besar Anglo-Amerika pada 1939-1953.",
+   "subtopics": [
+    {
+     "id": "A-02-T05-S01",
+     "titleId": "Vidal de la Blache, possibilisme, dan genres de vie",
+     "explanationId": "Paul Vidal de la Blache mengajukan possibilisme: lingkungan menyediakan kemungkinan, dan masyarakat memilih gaya hidup (genres de vie) yang mengolah kemungkinan itu. Pendekatannya menolak determinisme Ratzel tanpa jatuh pada klaim kebebasan mutlak manusia. Genres de vie menjadi konsep kunci untuk membaca masyarakat agraria seperti sawah di Jawa atau ladang di Sumatra.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T05-S02",
+     "titleId": "Studi pays dan monografi kawasan",
+     "explanationId": "Sekolah Vidalian mendokumentasikan pays, wilayah kecil dengan kesatuan lanskap dan gaya hidup, melalui monografi rinci yang menjadi model regional geography Prancis. Monografi ini menuntut kerja lapangan intensif dan sintesis fisik-sosial. Model ini juga masuk ke pendidikan geografi Indonesia melalui metode monografik.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T05-S03",
+     "titleId": "Konsepsi korologis Hettner",
+     "explanationId": "Alfred Hettner merumuskan geografi sebagai ilmu perbedaan kawasan (chorology): tugasnya membandingkan dan menjelaskan perbedaan antarwilayah, bukan mencari hukum umum. Konsepsi ini memberi geografi identitas metodologis yang tegas pada awal abad ke-20. Hartshorne kemudian menerjemahkan kerangka ini ke dunia Anglo-Amerika.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T05-S04",
+     "titleId": "Sintesis diferensiasi kawasan Hartshorne",
+     "explanationId": "Richard Hartshorne dalam The Nature of Geography (1939) menyusun sintesis besar: geografi adalah ilmu diferensiasi kawasan yang bersifat idioografik, mendeskripsikan dan menjelaskan keunikan wilayah. Posisi ini menepis tuntutan agar geografi mencari hukum seperi fisika. Buku ini menjadi kanon yang kelak diserang Schaefer.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T05-S05",
+     "titleId": "Kritik Schaefer 1953 dan debat ekssepsionalisme",
+     "explanationId": "Fred Schaefer (1953) menuduh Hartshorne menganut ekssepsionalisme: klaim keluarbiasaan geografi yang menolak hukum umum, dan ia menyerukan geografi sebagai sains pencari regularitas keruangan. Debat ini membuka jalan revolusi kuantitatif dan memecah disiplin selama satu dekade. Memahami debat ini melatih mahasiswa berpikir tentang status epistemologis disiplin ilmu apa pun.",
+     "misconception": "Kesalahan umum menganggap Hartshorne menolak statistik; ia menolak menjadikan pencarian hukum umum sebagai definisi geografi, bukan menolak metode kuantitatif itu sendiri."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T06",
+   "titleId": "Transformasi Abad ke-20",
+   "introId": "Abad ke-20 mengalirkan geografi melalui revolusi kuantitatif, ilmu regional, geografi humanistik, dan kritik radikal yang mengubah wajah disiplin.",
+   "subtopics": [
+    {
+     "id": "A-02-T06-S01",
+     "titleId": "Revolusi kuantitatif dan ilmu spasial",
+     "explanationId": "Pada 1950-1960-an geografi mengadopsi statistik, pemodelan, dan teori lokasi, mengubah dirinya dari deskripsi kawasan menjadi ilmu spasial pencari hukum. Tokoh-tokoh seperti Garrison di Seattle melatih generasi analis keruangan. Revolusi ini melahirkan literatur teknis yang kini menjadi fondasi modul berpikir spasial dan GIS.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T06-S02",
+     "titleId": "Walter Isard dan ilmu regional",
+     "explanationId": "Walter Isard mendirikan ilmu regional (regional science), gabungan ekonomi, geografi, dan perencanaan yang memodelkan lokasi, perdagangan antarwilayah, dan pertumbuhan regional dengan matematika formal. Bidang ini menarik sebagian geograf menuju analisis kuantitatif yang lebih teoretis. Jejaknya tampak pada analisis ketimpangan antarwilayah dan pemodelan ekonomi ruang yang dipakai pemerintah Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T06-S03",
+     "titleId": "Geografi humanistik: Tuan, Relph, tempat",
+     "explanationId": "Pada 1970-an Yi-Fu Tuan dan Edward Relph mengembalikan subjektivitas ke geografi: pengalaman, makna tempat (sense of place), dan ketidak-tempatan (placelessness) menjadi objek kajian. Geografi humanistik mengkritik ilmu spasial yang menghapus manusia dari peta matematisnya. Konsep tempat kini menjadi standar dalam studi perkotaan dan pariwisata, misalnya analisis rasa tempat Kota Tua Jakarta.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T06-S04",
+     "titleId": "Geografi radikal-Marxis: Harvey",
+     "explanationId": "David Harvey dalam Social Justice and the City (1973) membawa Marx ke geografi, memperlakukan ruang kota sebagai produk kapital dan konflik kelas. Geografi radikal membuka analisis gentrifikasi, ketimpangan, dan eksploitasi sumberdaya lintas negara. Kerangka ini kini lazim dalam studi peremajaan kawasan kota di Indonesia dan konflik lahan.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T06-S05",
+     "titleId": "Positivisme dan para kritiknya",
+     "explanationId": "Positivisme menuntut observasi terukur dan pengujian hipotesis, tetapi menerima kritik karena menganggap ilmu itu netral, menghapus subjek manusia, dan mengabaikan nilai. Kritik humanistik, radikal, dan strukturalis menuntut pengakuan posisi peneliti dan relasi kekuasaan. Persoalan ini tetap aktual dalam geografi digital hari ini.",
+     "misconception": "Banyak mahasiswa menyamakan antipositivisme dengan antistatistik; kritik arus kritis menyasar asumsi dan klaim netralitas, bukan metode statistiknya."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-02-T07",
+   "titleId": "Perkembangan Kontemporer dan Indonesia",
+   "introId": "Topik penutup menyambung arus global kontemporer dengan sejarah geografi Indonesia, dari kartografi kolonial hingga kelembagaan nasional.",
+   "subtopics": [
+    {
+     "id": "A-02-T07-S01",
+     "titleId": "Geografi kritis, pascastruktural, dan pasca kolonial",
+     "explanationId": "Arus kontemporer membawa geografi ke analisis wacana, identitas, dan warisan kolonialisme dalam cara memandang ruang (postcolonial geography). Topik seperti penamaan ruang, peta sebagai kekuasaan, dan suara subaltern kini diterima dalam literatur utama. Lensa ini berguna untuk membaca warisan kolonial dalam kebijakan ruang Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T07-S02",
+     "titleId": "GIScience dan belokan digital",
+     "explanationId": "Geographic information science (GIScience) mengubah geografi menjadi disiplin komputasi yang menghasilkan peta web, big data lokasi, dan pemodelan sela waktu. Belokan digital juga memunculkan kritik tentang privasi dan bias algoritma. Mahasiswa kini belajar geografi pada lingkungan di mana data terbuka dan layanan peta daring sudah menjadi standar.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T07-S03",
+     "titleId": "Survei topografi kolonial di Hindia",
+     "explanationId": "Pemerintah kolonial menyelenggarakan survei topografi dan pemetaan sistematis Hindia untuk administrasi, militer, dan ekonomi perkebunan, dengan lembaga seperti Topografische Inrichting di Batavia. Peta-peta ini menetapkan batas, nomenklatur, dan pilihan ruang yang masih memengaruhi peta modern Indonesia. Membaca arsip ini secara kritis adalah latihan geografi pasca kolonial yang konkret.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T07-S04",
+     "titleId": "Fakultas Geografi UGM 1950",
+     "explanationId": "Fakultas Geografi Universitas Gadjah Mada didirikan pada 1950, berakar pada akademi pendidikan kartografi dan surveyor masa revolusi, dan menjadi fakultas geografi pertama di Indonesia. Institusi ini melahirkan generasi geograf yang mengisi biro perencanaan, pemetaan, dan statistik nasional. Sejarahnya menunjukkan tautan erat antara geografi dan proyek negara baru Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-02-T07-S05",
+     "titleId": "Geografi dalam perencanaan dan studi kebencanaan Indonesia",
+     "explanationId": "Hingga kini geograf Indonesia berperan dalam perencanaan ruang (RTRW), transmigrasi dan pembangunan wilayah, serta studi kebencanaan setelah UU Penanggulangan Bencana membangun kelembagaan BNPB dan BPBD. Pengalaman tsunami Aceh 2004 mempercepat integrasi geografi, geologi, dan manajemen risiko dalam kebijakan. Peran ini melanjutkan tradisi sintesis kawasan ke arena kebijakan kontemporer.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {"title": "Membaca sumber primer klasik", "task": "Baca cuplikan terjemahan Strabo, Ptolemy, dan Ibn Battuta yang disediakan dosen; tandai satu argumen geografis dari masing-masing sumber dan tulis catatan kritis 300 kata tentang metode pengetahuannya."},
+  {"title": "Perbandingan peta dunia historis", "task": "Unduh tiga peta dunia dari David Rumsey Map Collection (misalnya Ptolemy, Tabula Rogeriana, Mercator) dan bandingkan pilihan proyeksi, kawasan yang dipertunjukkan rinci, serta biasnya dalam tabel analisis."},
+  {"title": "Seminar debat Hartshorne versus Schaefer", "task": "Bergabung dalam tim pro Hartshorne atau pro Schaefer; susun argumen 5 menit dari sumber primer keduanya, lalu tulis refleksi posisi Anda sendiri setelah debat."},
+  {"title": "Linimasa pemikiran dan kelembagaan Indonesia", "task": "Bangun linimasa digital yang menggabungkan peristiwa global (Ptolemy, Mercator, revolusi kuantitatif) dan Indonesia (survei kolonial, UGM 1950, BNPB) dengan anotasi hubungan kausal yang bisa Anda pertanggungjawabkan."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Uraikan jalur penyaluran pengetahuan geografis dari tradisi Islam ke Renaissance Eropa, lengkap dengan dua contoh tokoh dan karyanya.", "type": "esai"},
+  {"q": "Jelaskan perbedaan inti antara determinisme lingkungan dan possibilisme beserta satu contoh masyarakat Indonesia yang lebih cocok dijelaskan dengan possibilisme.", "type": "konsep"},
+  {"q": "Apa klaim inti Schaefer terhadap Hartshorne dalam debat ekssepsionalisme 1953, dan bagaimana akibatnya bagi arah geografi Amerika?", "type": "konsep"},
+  {"q": "Analisislah surat kabar atau dokumen kebijakan Indonesia yang menggambarkan suatu wilayah sebagai kawatir atau maju, dengan lensa geografi kritis.", "type": "esai"},
+  {"q": "Berdasarkan narasi sejarah, urutkan peristiwa berikut dan sebutkan dekade masing-masing: berdirinya Fakultas Geografi UGM, revolusi kuantitatif, terbitnya The Nature of Geography Hartshorne, dan berdirinya BNPB.", "type": "numerik"}
+ ],
+ "commonMistakes": [
+  "Memandang sejarah geografi sebagai daftar hafalan tokoh-tahun tanpa memahami logika pergeseran paradigma.",
+  "Membaca teks klasik dengan standar sains hari ini sehingga salah menilai konteks epistemologi zamannya.",
+  "Menyamakan kritik Schaefer terhadap Hartshorne dengan kritik terhadap semua penggunaan statistik.",
+  "Menganggap determinisme lingkungan kembali populer secara ilmiah, padahal ia lebih banyak muncul sebagai bias populer yang harus dikritisi.",
+  "Memisahkan sejarah geografi global dari sejarah geografi Indonesia, padahal keduanya saling terkait melalui kolonialisme dan nasionalisme."
+ ],
+ "conceptualSummary": "Geografi berkembang melalui lapisan paradigma: deskripsi kawasan klasik dan Islam, kartografi penjelajahan, profesionalisasi Humboldt-Ritter, korologi Hettner-Hartshorne, revolusi kuantitatif, lalu belokan humanistik, radikal, dan kritis. Setiap pergeseran menjawab persoalan zamannya tentang cara geografi seharusnya menjadi ilmu. Sejarah Indonesia menyusuri jalur sendiri dari survei kolonial menuju berdirinya Fakultas Geografi UGM 1950 dan peran geograf dalam perencanaan serta kebencanaan nasional. Membaca sejarah ini membentuk kesadaran reflektif bahwa cara pandang geografis selalu bersejarah dan bisa diuji. Mahasiswa yang menguasai genealogi ini mampu berargumen lebih tajam dan membaca literatur lintas masa secara adil.",
+ "competenciesId": [
+  "Menelusuri tahapan besar sejarah pemikiran geografi secara kronologis dan konseptual.",
+  "Membandingkan filsafat-filsafat yang bersaing di dalam disiplin.",
+  "Mengevaluasi debat ekssepsionalisme secara kritis dengan sumber primer.",
+  "Menghubungkan perkembangan global dengan trajektori geografi Indonesia.",
+  "Menganalisis teks dan peta geografis historis secara kritis."
+ ],
+ "finalCompetency": "Mahasiswa mampu menelusuri dan menilai secara kritis perkembangan pemikiran geografi global dan Indonesia, serta memposisikan dirinya dalam perdebatan filsafat disiplin."
+}

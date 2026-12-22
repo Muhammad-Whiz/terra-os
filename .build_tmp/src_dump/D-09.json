@@ -1,0 +1,154 @@
+{
+ "code": "D-09",
+ "division": "Geology and Earth Sciences",
+ "title": "Volcanology (Vulkanologi)",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 6-7",
+ "credits": "3 SKS",
+ "description": "Volcanology studies magma generation, eruption dynamics, volcanic products, and hazard mitigation. The course explains melting mechanisms - decompression, flux melting, heat transfer - and magma evolution, then analyzes eruption styles from effusive Hawaiian basaltic activity to explosive Strombolian, Vulcanian, and Plinian eruptions, quantified by the Volcanic Explosivity Index. Volcanic products - lavas, tephra, pyroclastic density currents, lahars - and landforms from shield volcanoes to stratovolcanoes and calderas are treated systematically. Monitoring techniques combine seismicity, deformation, gas geochemistry, and remote sensing into multiparameter assessment. The Indonesian focus covers Ring of Fire tectonics and landmark eruptions of Merapi 2010, Krakatau 1883 and 2018, Samalas 1257, Tambora 1815, and the Toba supereruption, with mitigation practice anchored in PVMBG's observatory network, hazard maps, sabo dam engineering, and community-based preparedness.",
+ "objectives": [
+  "Explain magma generation and eruption dynamics",
+  "Classify eruption styles using the VEI",
+  "Identify volcanic products and landforms",
+  "Interpret monitoring data for volcanic activity",
+  "Assess hazards and PVMBG mitigation practice in Indonesia"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Petrology",
+  "Plate Tectonics"
+ ],
+ "topics": [
+  {
+   "title": "Magma Generation and Evolution",
+   "subtopics": [
+    "Decompression, flux, and heat-transfer melting",
+    "Flux melting in subduction zones",
+    "Fractional crystallization and evolution",
+    "Volatile content and gas exsolution",
+    "Magma ascent and storage"
+   ]
+  },
+  {
+   "title": "Eruption Styles and VEI",
+   "subtopics": [
+    "Effusive Hawaiian eruptions",
+    "Strombolian and Vulcanian activity",
+    "Plinian and ultra-Plinian eruptions",
+    "Volcanic Explosivity Index (VEI)",
+    "Phreatic and phreatomagmatic events"
+   ]
+  },
+  {
+   "title": "Volcanic Products",
+   "subtopics": [
+    "Lava flows and lava domes",
+    "Tephra fall and dispersal",
+    "Pyroclastic density currents",
+    "Lahars and volcanic flooding",
+    "Volcanic gases and aerosols"
+   ]
+  },
+  {
+   "title": "Volcano Types and Landforms",
+   "subtopics": [
+    "Shield volcanoes",
+    "Stratovolcanoes",
+    "Calderas and collapse structures",
+    "Maars and tuff rings",
+    "Monogenetic volcanic fields"
+   ]
+  },
+  {
+   "title": "Monitoring Techniques",
+   "subtopics": [
+    "Volcano seismicity and tremor",
+    "Deformation: tilt, EDM, GNSS, InSAR",
+    "Gas geochemistry: SO2, CO2",
+    "Thermal and satellite remote sensing",
+    "Multiparameter integration"
+   ]
+  },
+  {
+   "title": "Indonesian Volcanism",
+   "subtopics": [
+    "Ring of Fire and the Sunda-Banda arcs",
+    "Merapi: 2010 eruption and lahars",
+    "Krakatau 1883 and 2018 flank collapse",
+    "Samalas 1257 and Tambora 1815",
+    "Toba supereruption"
+   ]
+  },
+  {
+   "title": "Hazard Mitigation and PVMBG",
+   "subtopics": [
+    "Volcanic hazard maps and zoning",
+    "PVMBG observatories and alert levels",
+    "Sabo dams and lahar control",
+    "Community-based preparedness",
+    "Aviation and tourism risk management"
+   ]
+  }
+ ],
+ "concepts": [
+  "VEI",
+  "Pyroclastic flow",
+  "Lahar",
+  "Tephra",
+  "Caldera",
+  "Stratovolcano",
+  "Flux melting",
+  "Vulcanian eruption",
+  "Sabo dam",
+  "Alert level",
+  "PVMBG"
+ ],
+ "theories": [
+  "Volcanic Explosivity Index (Newhall & Self, 1982)",
+  "Pyroclastic flow dynamics models",
+  "Magma chamber evolution theory",
+  "Volcanic crisis management frameworks"
+ ],
+ "applications": [
+  "Volcanic hazard zoning for land use",
+  "Aviation ash advisory support",
+  "Geothermal exploration",
+  "Lahar engineering mitigation"
+ ],
+ "labs": [
+  "Tephra grain-size analysis",
+  "Volcano morphology mapping from DEMs",
+  "Simple eruption column modeling",
+  "Tremor signal observation exercise"
+ ],
+ "fieldwork": [
+  "Volcano observatory visit (e.g., Merapi)",
+  "Volcanic deposit traverse and logging"
+ ],
+ "software": [
+  "Satellite InSAR processors",
+  "Python or MATLAB signal analysis",
+  "QGIS",
+  "SWARM (seismic display)",
+  "Google Earth Pro"
+ ],
+ "textbooks": [
+  "Schmincke, H.-U. (2004). Volcanism. Springer.",
+  "Sigurdsson, H., Houghton, B., McNutt, S., Rymer, H., & Stix, J. (Eds.). (2015). The Encyclopedia of Volcanoes (2nd ed.). Academic Press.",
+  "Parfitt, E. A., & Wilson, L. (2008). Fundamentals of Physical Volcanology. Wiley-Blackwell.",
+  "Francis, P., & Oppenheimer, C. (2004). Volcanoes (2nd ed.). Oxford University Press.",
+  "Cas, R. A. F., & Wright, J. V. (1987). Volcanic Successions: Modern and Ancient. Unwin Hyman."
+ ],
+ "competencies": [
+  "Explain magma generation and eruption styles",
+  "Classify volcanic products and landforms",
+  "Interpret monitoring data streams",
+  "Assess volcanic hazards in Indonesian settings",
+  "Apply PVMBG mitigation frameworks"
+ ],
+ "advanced": [
+  "Physical volcanology modeling",
+  "Volcanic ash dispersal forecasting",
+  "Volcanic crisis communication research"
+ ]
+}

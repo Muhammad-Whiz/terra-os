@@ -1,0 +1,150 @@
+{
+ "code": "A-07",
+ "division": "Foundations of Geography",
+ "title": "Regional Geography and Area Monographs (Geografi Regional dan Monografi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 3-5",
+ "credits": "3 SKS",
+ "description": "Regional Geography and Area Monographs trains students to describe, delimit, and synthesize regions. The course examines the concept of region, distinctions among formal (uniform), functional (nodal), and perceptual (vernacular) regions, and regionalization methods from indicator weighting and overlay to statistical clustering. It gives special weight to the monograph method (metode monografik), long used in Indonesian geographic education and regional planning documentation, and to techniques of regional synthesis writing that integrate physical, social, and economic conditions. Students survey world regional geography and then apply the monographic method to Indonesian macro-regions - Java, Sumatra, Kalimantan, Sulawesi, Papua, and Bali-Nusa Tenggara - producing structured regional portraits that connect natural conditions, population, livelihood systems, and regional development policy.",
+ "objectives": [
+  "Define and delimit formal, functional, and perceptual regions",
+  "Apply indicator and clustering methods of regionalization",
+  "Prepare monographic documents using the metode monografik",
+  "Write integrated regional syntheses with cartographic support",
+  "Compare Indonesian macro-regions and connect analysis to planning"
+ ],
+ "prerequisites": [
+  "Introduction to Geography",
+  "Geographic principles and concepts"
+ ],
+ "topics": [
+  {
+   "title": "Concept and Theory of Region",
+   "subtopics": [
+    "Region as analytic and planning unit",
+    "Formal (uniform) regions",
+    "Functional (nodal) regions",
+    "Perceptual (vernacular) regions",
+    "Region-building and regional identity"
+   ]
+  },
+  {
+   "title": "Regionalization Methods",
+   "subtopics": [
+    "Indicator selection and weighting",
+    "Overlay and composite indexing",
+    "Statistical clustering and typologies",
+    "Boundary delimitation problems",
+    "Scale and aggregation effects"
+   ]
+  },
+  {
+   "title": "Monograph Method (Metode Monografik)",
+   "subtopics": [
+    "Historical use in Indonesian geography",
+    "Standard monographic components",
+    "Physical condition sections",
+    "Population and livelihood sections",
+    "Infrastructure and institutional sections"
+   ]
+  },
+  {
+   "title": "Regional Synthesis Writing",
+   "subtopics": [
+    "Systematic versus thematic organization",
+    "Integrating physical and human evidence",
+    "Regional problems and potentials",
+    "Development strategy formulation",
+    "Referencing and cartographic support"
+   ]
+  },
+  {
+   "title": "World Regional Geography Overview",
+   "subtopics": [
+    "Major world realms and defining criteria",
+    "Development contrasts and typologies",
+    "Globalization and regional restructuring",
+    "Case realms: East Asia, South Asia, Africa",
+    "Comparative regional method"
+   ]
+  },
+  {
+   "title": "Indonesian Regional Geography I",
+   "subtopics": [
+    "Java: volcanic core and demographic weight",
+    "Sumatra: Barisan axis and plantation coasts",
+    "Kalimantan: basins, peatlands, extractive economy",
+    "Sulawesi: four arms, nickel frontier, Wallace's Line"
+   ]
+  },
+  {
+   "title": "Indonesian Regional Geography II",
+   "subtopics": [
+    "Papua: highlands, southern savannas, autonomy issues",
+    "Bali-Nusa Tenggara: seasonal tropics and tourism",
+    "Wallace and Weber biogeographic lines",
+    "Provincial disparity and center-region relations",
+    "Monographic study of one selected region"
+   ]
+  }
+ ],
+ "concepts": [
+  "Region",
+  "Regionalization",
+  "Monograph method",
+  "Formal region",
+  "Functional region",
+  "Perceptual region",
+  "Regional synthesis",
+  "Wallace's Line",
+  "Regional disparity",
+  "Area studies"
+ ],
+ "theories": [
+  "Formal-functional-perceptual regional taxonomy",
+  "Sequence occupance (Whittlesey)",
+  "Core-periphery and dependency perspectives",
+  "World-systems theory (introduction)",
+  "Regional disparity and convergence models"
+ ],
+ "applications": [
+  "District and provincial regional profiles",
+  "RTRW spatial planning support documents",
+  "Tourism area monographs",
+  "Regional investment potential studies"
+ ],
+ "labs": [
+  "Indicator-based regionalization of Indonesian provinces",
+  "Monograph outline construction",
+  "Regional synthesis writing workshop",
+  "Comparative world realm analysis"
+ ],
+ "fieldwork": [
+  "Village or district monographic field study",
+  "Regional observation traverse (market, port, farm)"
+ ],
+ "software": [
+  "QGIS",
+  "Microsoft Excel",
+  "SPSS or R (clustering)",
+  "Google Earth Pro"
+ ],
+ "textbooks": [
+  "de Blij, H. J., Muller, P. O., & Nijman, J. (2014). Geography: Realms, Regions, and Concepts (16th ed.). Wiley.",
+  "Hartshorne, R. (1959). Perspective on the Nature of Geography. Rand McNally.",
+  "Minshull, R. (1967). Regional Geography: Theory and Practice. Hutchinson.",
+  "Fisher, C. A. (1964). South-East Asia: A Social, Economic and Political Geography. Methuen."
+ ],
+ "competencies": [
+  "Delimit and classify regions with data",
+  "Prepare monographic regional documents",
+  "Write integrated regional syntheses",
+  "Compare Indonesian macro-regions systematically",
+  "Connect regional analysis to planning policy"
+ ],
+ "advanced": [
+  "Regional science and spatial econometrics",
+  "Indonesian area studies",
+  "Critical regionalism and region-making research"
+ ]
+}

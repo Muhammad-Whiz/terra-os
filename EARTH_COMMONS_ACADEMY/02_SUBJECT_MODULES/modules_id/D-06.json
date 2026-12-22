@@ -1,0 +1,149 @@
+{
+ "code": "D-06",
+ "title": "Stratigraphy (Stratigrafi)",
+ "nameId": "Stratigrafi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 4-5",
+ "credits": "3 SKS",
+ "descriptionId": "Stratigrafi menyediakan prinsip dan metode untuk mengorganisasi batuan berlapis dalam ruang dan waktu. Mata kuliah ini mengajarkan prinsip dasar seperti superposisi, horisontalitas awal, kesinambungan lateral, dan suksesi fauna, lalu menguraikan tiga cabang formal: litostratigrafi dengan hierarki grup, formasi, anggota, dan lapisan; biostratigrafi dengan fosil indeks dan biozona; serta kronostratigrafi dengan GSSP dan skala waktu geologi. Mahasiswa belajar mengenali dan menafsirkan ketidakselarasan, menerapkan analisis fasies dan Hukum Walther untuk rekonstruksi lingkungan pengendapan, serta menyusun kolom stratigrafi dan panel korelasi. Rekaman stratigrafi cekungan sedimen Indonesia dibahas dari sekuens Paleozoikum Sumatra dan Borneo hingga lapisan batubara Tersier dan terumbu karbonat cekungan Sunda dan Banda, disertai pengenalan kode stratigrafi nasional IAGI yang digunakan dalam nomenklatur formasi resmi.",
+ "deepIntroduction": "Strata adalah arsip waktu bumi: setiap lapisan menyimpan informasi tentang lingkungan, iklim, dan kehidupan pada saat ia terendap. Stratigrafi memberi aturan baku untuk membaca arsip itu, mulai dari prinsip superposisi yang menyatakan lapisan atas lebih muda, sampai kerangka formal yang memisahkan unit berdasarkan isi batuan (litostratigrafi), isi fosil (biostratigrafi), dan waktu terbentuk (kronostratigrafi). Pemisahan tiga kerangka ini penting karena satu formasi batuan bisa memiliki umur yang bergeser dari satu tempat ke tempat lain, dan kebingungan antara unit batuan dengan unit waktu adalah salah satu sumber kesalahan terbesar dalam geologi terapan. Mata kuliah ini menekankan ketelitian definisi, pengukuran seksi, dan dokumentasi agar mahasiswa terbiasa dengan standar pelaporan ilmiah.\n\nBagi Indonesia, stratigrafi adalah alat kerja sehari-hari: cekungan sedimen Tersier seperti Sumatra Tengah, Sunda, dan Jawa Timur menampung sumberdaya minyak, gas, dan batubara; terumbu karbonat Miosen seperti di Gunung Sewu menyimpan akuifer; dan lapisan vulkanik Kuarter mendokumentasikan sejarah letusan. Karena itu mata kuliah ini menghubungkan teori dengan praktik lapangan berupa pengukuran seksi stratigrafi, logging singkapan, dan pengambilan sampel mikrofosil, sekaligus menanamkan disiplin nomenklatur menurut kode stratigrafi Indonesia yang diterbitkan IAGI. Mahasiswa yang menyelesaikan modul ini siap menyusun kolom stratigrafi sendiri dan mengkorelasinya antar seksi secara terkoordinasi.",
+ "objectivesId": [
+  "Menerapkan prinsip-prinsip dasar stratigrafi pada suksesi batuan.",
+  "Mendefinisikan dan mengkorelasikan unit litostratigrafi sesuai hierarki dan kode nomenklatur.",
+  "Menggunakan biostratigrafi sebagai kendali umur dalam korelasi seksi.",
+  "Menafsirkan ketidakselarasan dan arsitektur sekuens (sequence) berbasis stratigrafi sekuensi.",
+  "Menyusun kolom stratigrafi dan panel korelasi dari data lapangan maupun log."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Petrologi (D-03)"
+ ],
+ "conceptsId": [
+  {"term": "Litostratigrafi", "en": "lithostratigraphy", "def": "Pengorganisasian batuan berdasarkan litologi dan posisi stratigrafiknya ke dalam unit formal grup, formasi, anggota, dan lapisan."},
+  {"term": "Biostratigrafi", "en": "biostratigraphy", "def": "Pengorganisasian batuan berdasarkan isi fosilnya menjadi biozona yang memberi korelasi dan kendali umur relatif."},
+  {"term": "Kronostratigrafi", "en": "chronostratigraphy", "def": "Pengorganisasian batuan berdasarkan umur absolutnya menjadi unit waktu yang baku pada skala waktu geologi internasional."},
+  {"term": "Formasi", "en": "formation", "def": "Unit litostratigrafi dasar berupa batuan dengan ciri litologi konsisten yang cukup besar untuk dipetakan dan diberi nama resmi."},
+  {"term": "Ketidakselarasan", "en": "unconformity", "def": "Permukaan yang menandai jeda pengendapan beserta waktu geologi yang hilang, meliputi angular unconformity, disconformity, dan nonconformity."},
+  {"term": "Fasies", "en": "facies", "def": "Ciri keseluruhan satu unit batuan yang mencerminkan lingkungan pengendapannya, baik dari sisi litologi maupun fosil."},
+  {"term": "Biozona", "en": "biozone", "def": "Selang stratigrafi yang dibatasi kemunculan fosil tertentu, misalnya zona kemunculan pertama atau terakhir taksa."},
+  {"term": "GSSP", "en": "Global Boundary Stratotype Section and Point", "def": "Seksi rujukan dunia yang menetapkan batas bawah unit kronostratigrafi, ditandai spike emas di lokasinya."},
+  {"term": "Systems tract", "en": "systems tract", "def": "Paket sedimen berkorelasi dalam satu siklus permukaan laut, seperti lowstand, transgressive, dan highstand systems tract."},
+  {"term": "Seksi tipe", "en": "type section", "def": "Seksi rujukan yang mendefinisikan suatu unit litostratigrafi beserta batas-batasnya, seharusnya dijaga sebagai lokasi baku."}
+ ],
+ "theoriesId": [
+  "Prinsip suksesi fauna: fosil muncul, berkembang, dan punah dalam urutan yang dapat diidentifikasi, sehingga urutan fosil memberi kerangka waktu relatif yang andal.",
+  "Hukum Walther tentang fasies: fasies yang bersanding vertikal dalam suksesi terendap berasal dari lingkungan yang bersanding lateral, dasar rekonstruksi lingkungan pengendapan.",
+  "Stratigrafi sekuensi model Vail: siklus perubahan permukaan laut relatif menghasilkan paket sedimen berulang yang dibatasi permukaan tidak sesuai (unconformity) dan permukaan genangan.",
+  "Kerangka skala waktu geologi: hierarki eon, era, sistem, seri, dan stadium yang dikalibrasi radiometrik menjadi standar komunikasi waktu global.",
+  "Sintesis gradualisme-katastrofisme: rekaman strata mencampur proses lambat kontinu dan peristiwa cepat ekstrem, sehingga penafsiran harus menimbang keduanya."
+ ],
+ "applicationsId": [
+  "Eksplorasi hidrokarbon dan korelasi reservoir antar sumur.",
+  "Korelasi seam batubara untuk perencanaan tambang.",
+  "Pemetaan akuifer air tanah dalam cekungan sedimen.",
+  "Penentuan unit pemetaan resmi dalam survei geologi."
+ ],
+ "indonesiaExamples": [
+  {"title": "Formasi Wonosari dan Formasi Kepek di Karst Gunung Sewu", "location": "Gunungkidul dan Bantul, Yogyakarta", "detail": "Batugamping Formasi Wonosari (Miosen) dan Formasi Kepek yang menutupinya secara tidak selaras (unconformity) merekam sejarah landas karbonat dan jeda pengendapan di selatan Jawa. Gunung Sewu menjadi contoh klasik terumbu karbonat Miosen sekaligus laboratorium identifikasi ketidakselarasan di lapangan."},
+  {"title": "Formasi Mengkarang sebagai sekuens Paleozoikum Sumatra", "location": "Jambi, Sumatra", "detail": "Formasi Mengkarang (Karbonifer) berisi batupasir, serpih, dan batukapur yang mengandung flora dan fauna purba, merekam pengendapan Paleozoikum di tepian Gondwana. Studi formasi ini menunjukkan keterhubungan Sumatra dengan riwayat tektonik pra-Tersier dan penggunaan fosil untuk umur relatif."},
+  {"title": "Lapisan batubara Neogen Cekungan Kutai", "location": "Kalimantan Timur", "detail": "Cekungan Kutai memuat seam batubara Neogen berlapis yang dikorelasi antar tambang memakai key bed dan biostratigrafi palinologi. Kasus ini memperlihatkan penerapan langsung korelasi litostratigrafi dan biostratigrafi pada perencanaan tambang."},
+  {"title": "Kode Stratigrafi Indonesia (IAGI) dalam nomenklatur resmi", "location": "Berlaku nasional", "detail": "Kode Stratigrafi Indonesia yang diterbitkan IAGI mengatur penamaan grup, formasi, anggota, dan lapisan beserta prosedur penetapan seksi tipe. Penamaan resmi seperti Formasi Halang atau Formasi Talangakar hanya sah bila memenuhi aturan kode ini."}
+ ],
+ "internationalExample": "GSSP batas Ediacaran-Cambrian di Fortune Head, Newfoundland, Kanada, ditandai spike emas dan kemunculan fosil jejak Trichophycus pedum, menjadi contoh nyata penetapan batas unit waktu global. Lokasi rujukan seperti ini dijaga ketat dan dijadikan standar korelasi internasional, prinsip yang sama diikuti seksi tipe formasi di Indonesia.",
+ "topics": [
+  {"topic_id": "D-06-T01", "titleId": "Prinsip-Prinsip Stratigrafi", "introId": "Topik pembuka menanamkan prinsip dasar yang menjadi fondasi seluruh cabang stratigrafi. Mahasiswa belajar menurunkan urutan relatif dan memahami hubungan fasies-lingkungan.",
+   "subtopics": [
+    {"id": "D-06-T01-S01", "titleId": "Superposisi dan horisontalitas awal", "explanationId": "Prinsip superposisi menyatakan lapisan di atas lebih muda daripada lapisan di bawahnya, sedangkan horisontalitas awal menyatakan sedimen terendap sejajar gravitasi. Keduanya menjadi titik nol pembacaan urutan strata, kecuali strata telah terlipat atau terbalik.", "misconception": "Mahasiswa sering menerapkan superposisi pada strata yang terlipat atau terbalik tanpa verifikasi top/bottom structures seperti gradasi ukuran butir, sehingga urutan relatif yang diturunkan terbalik."},
+    {"id": "D-06-T01-S02", "titleId": "Kesinambungan lateral", "explanationId": "Lapisan yang terendap pada saat sama bersambung lateral hingga terpotong tepi cekungan atau tererosi, meski di lapangan tertutup tanah. Prinsip ini mengizinkan korelasi antar singkapan yang terpisah.", "misconception": null},
+    {"id": "D-06-T01-S03", "titleId": "Suksesi fauna", "explanationId": "Asosiasi fosil berubah secara terurut dari lapisan ke lapisan karena evolusi dan kepunahan, memberi urutan relatif lintas wilayah. Prinsip ini adalah dasar biostratigrafi dan korelasi jarak jauh.", "misconception": null},
+    {"id": "D-06-T01-S04", "titleId": "Relasi memotong dan inklusi", "explanationId": "Batu yang memotong batuan lain lebih muda daripada yang dipotongnya, dan fragmen inklusi lebih tua daripada batuan penyangga. Kedua prinsip menyelesaikan urutan pada kontak intrusif dan breksi.", "misconception": null},
+    {"id": "D-06-T01-S05", "titleId": "Konsep fasies dan Hukum Walther", "explanationId": "Fasies mencerminkan lingkungan, dan Hukum Walther menyatakan fasies yang bersanding vertikal berasal dari lingkungan yang bersanding lateral. Hukum ini dipakai untuk mengembalikan suksesi menjadi peta lingkungan, dengan catatan permukaan tidak sesuai melanggarnya.", "misconception": "Kesalahan umum adalah menerapkan Hukum Walther secara mentah pada suksesi yang dipotong unconformity, padahal jeda waktu bisa mengganti lingkungan secara lompatan sehingga urutan fasies tidak lagi kontinu."}
+   ]},
+  {"topic_id": "D-06-T02", "titleId": "Litostratigrafi", "introId": "Topik ini membahas unit batuan formal dan praktik penamaannya. Mahasiswa belajar mendefinisikan formasi dan memetakan litofasies.",
+   "subtopics": [
+    {"id": "D-06-T02-S01", "titleId": "Hierarki: grup, formasi, anggota, lapisan", "explanationId": "Formasi adalah unit dasar yang dipetakan; formasi tersusun menjadi grup, dipecah menjadi anggota, dan lapisan (bed) sebagai unit terkecil. Hierarki ini membuat peta geologi konsisten dan mudah dikomunikasikan antar peneliti.", "misconception": null},
+    {"id": "D-06-T02-S02", "titleId": "Seksi tipe dan kriteria batas", "explanationId": "Setiap formasi didefinisikan pada seksi tipe dengan batas atas-bawah yang jelas; batas dipilih pada perubahan litologi yang mudah dilacak di lapangan. Kualitas seksi tipe menentukan mutu seluruh unit.", "misconception": null},
+    {"id": "D-06-T02-S03", "titleId": "Praktik pendefinisian formasi", "explanationId": "Mendefinisikan formasi menuntut survei, pengukuran seksi, deskripsi litologi, proposal nama, dan publikasi resmi. Latihan merancang formasi fiktif melatih ketelitian prosedur ini.", "misconception": null},
+    {"id": "D-06-T02-S04", "titleId": "Pemetaan litofasies", "explanationId": "Litofasies dipetakan berdasarkan karakter batuan dan struktur sedimentasi, dijajaran pada panel korelasi untuk membaca perubahan lateral. Peta litofasies menjadi jembatan menuju interpretasi lingkungan.", "misconception": null},
+    {"id": "D-06-T02-S05", "titleId": "Nomenklatur formasi Indonesia", "explanationId": "Nomenklatur Indonesia mengikuti kode IAGI: nama lokal ditambah kata Formasi, tanpa gelar ganda, dengan rujukan daerah tipe. Penamaan yang rapi menjaga warisan literatur nasional tetap terstruktur.", "misconception": null}
+   ]},
+  {"topic_id": "D-06-T03", "titleId": "Biostratigrafi", "introId": "Topik ini mengajarkan penggunaan fosil sebagai alat korelasi dan umur. Mahasiswa berkenalan dengan zonasi foraminifera, nannofosil, dan palinologi tropika.",
+   "subtopics": [
+    {"id": "D-06-T03-S01", "titleId": "Fosil indeks dan biozona", "explanationId": "Fosil indeks ideal muncul melimpah, tersebar luas, dan evolusinya cepat sehingga cocok untuk korelasi. Biozona menyusun sejarah hidup menjadi selang yang dapat dibandingkan antar cekungan.", "misconception": null},
+    {"id": "D-06-T03-S02", "titleId": "Zonasi foraminifera dan nannofosil", "explanationId": "Foraminifera besar dan planktonik serta nannofosil menjadi tulang punggung stratigrafi Tersier Indonesia dan kawasan. Zonasi baku seperti pada foraminifera besar berguna untuk umur reservoir cekungan migas.", "misconception": null},
+    {"id": "D-06-T03-S03", "titleId": "Palinologi di cekungan tropika", "explanationId": "Spora dan pollen tropika banyak dihasilkan vegetasi hutan, sehingga palinologi efektif untuk batubara dan lingkungan delta Indonesia. Palinomorf juga sensitif terhadap perubahan iklim kuaterner.", "misconception": null},
+    {"id": "D-06-T03-S04", "titleId": "Tipe-tipe biozona", "explanationId": "Biozona dibedakan menjadi range zone, assemblage zone, dan abundance zone berdasarkan makna fosilnya. Pemilihan tipe zona menentukan presisi korelasi.", "misconception": null},
+    {"id": "D-06-T03-S05", "titleId": "Batas-batas korelasi biostratigrafi", "explanationId": "Korelasi fosil terpengaruh kendali fasies, redeposisi, dan diagenesis, sehingga biostratigrafi perlu dikombinasikan dengan kronostratigrafi. Diskusi batas ini melatih sikap kritis terhadap data fosil.", "misconception": null}
+   ]},
+  {"topic_id": "D-06-T04", "titleId": "Kronostratigrafi dan Waktu", "introId": "Topik ini menghubungkan strata dengan skala waktu global. Mahasiswa belajar GSSP, magnetostratigrafi, kemostratigrafi, dan kalibrasi radiometrik.",
+   "subtopics": [
+    {"id": "D-06-T04-S01", "titleId": "Konsep GSSP dan skala waktu", "explanationId": "GSSP menetapkan batas bawah unit kronostratigrafi pada seksi rujukan dunia yang ditandai fisik di lapangan. Skala waktu geologi internasional dibangun dari jaringan GSSP ini.", "misconception": null},
+    {"id": "D-06-T04-S02", "titleId": "Stadium, seri, dan sistem", "explanationId": "Hierarki kronostratigrafi dari stadium ke seri ke sistem memperkenalkan unit waktu formal yang selalu berpasangan dengan unit geokronologi. Mahasiswa belajar memakai istilah dengan benar, misalnya batuan yang terbentuk pada geokron Miosen merupakan bagian dari kronostratigrafi bernama Seri Miosen.", "misconception": "Kesalahan umum adalah mencampur istilah kronostratigrafi dan geokronologi, misalnya menyebut batuan berumur sistem Miosen padahal Miosen adalah seri (unit kronostratigrafi) dan umurnya adalah Miosen pada geokronologi."},
+    {"id": "D-06-T04-S03", "titleId": "Magnetostratigrafi", "explanationId": "Pembalikan medan magnet yang terekam pada batuan menghasilkan pola strip yang dikalibrasi ke skala waktu magnetik global. Magnetostratigrafi mengisi lubang presisi di interval fosil miskin.", "misconception": null},
+    {"id": "D-06-T04-S04", "titleId": "Kemostratigrafi dan siklostratigrafi", "explanationId": "Perubahan isotop seperti delta 13C dan delta 18O serta siklus Milankovitch memberi penanda waktu global dan ritme siklus sedimentasi. Metode ini kuat untuk korelasi berpresisi tinggi di antara cekungan.", "misconception": null},
+    {"id": "D-06-T04-S05", "titleId": "Kalibrasi radiometrik", "explanationId": "Usia absolut dari mineral seperti zirkon mengkalibrasi batas-batas skala waktu dan memastikan korelasi tidak melayang. Kalibrasi menjadi jembatan antara urutan relatif dan waktu nyata.", "misconception": null}
+   ]},
+  {"topic_id": "D-06-T05", "titleId": "Ketidakselarasan dan Sekuens", "introId": "Topik ini memperkenalkan stratigrafi sekuensi sebagai kerangka membaca arsitektur cekungan. Mahasiswa memahami systems tract dan kontrol permukaan laut relatif.",
+   "subtopics": [
+    {"id": "D-06-T05-S01", "titleId": "Tipe ketidakselarasan dan pengenaliannya", "explanationId": "Unconformity diidentifikasi dari permukaan erosi, breksi basal, paleosol, dan lompatan biostratigrafi. Pengenalan yang tepat menentukan usia rekaman yang hilang.", "misconception": null},
+    {"id": "D-06-T05-S02", "titleId": "Dasar stratigrafi sekuens", "explanationId": "Stratigrafi sekuensi menguraikan cekungan menjadi paket siklus yang dibatasi permukaan tidak sesuai akibat perubahan permukaan laut relatif dan pasokan sedimen. Model ini lahir dari seismik refleksi dan kini dipakai global.", "misconception": null},
+    {"id": "D-06-T05-S03", "titleId": "Systems tract: lowstand, transgressive, highstand", "explanationId": "Setiap siklus terbagi menjadi lowstand saat permukaan rendah, transgressive saat genangan, dan highstand saat permukaan tinggi, masing-masing dengan geometri dan fasies khas. Systems tract menjadi unit kerja dalam analisis reservoir.", "misconception": null},
+    {"id": "D-06-T05-S04", "titleId": "Permukaan genangan dan eksposur", "explanationId": "Maximum flooding surface dan surfaces of exposure menjadi penanda penting yang dapat dilacak seismik maupun log. Permukaan ini membatasi penafsiran fasies dan mengendalikan distribusi reservoir.", "misconception": null},
+    {"id": "D-06-T05-S05", "titleId": "Kontrol base level", "explanationId": "Base level dikendalikan eustasi, subsidence, sedimen suplai, dan kompensasi isostatik, kombinasi yang menentukan transgresi-regresi. Pemahaman kontrol ini penting untuk prediksi arsitektur sedimen.", "misconception": null}
+   ]},
+  {"topic_id": "D-06-T06", "titleId": "Rekaman Stratigrafi Indonesia", "introId": "Topik penutup menerapkan seluruh metode pada arsip stratigrafi Indonesia dari Paleozoikum hingga Kuarter. Mahasiswa juga mempelajari kode stratigrafi nasional IAGI.",
+   "subtopics": [
+    {"id": "D-06-T06-S01", "titleId": "Sekuens Paleozoikum Sumatra dan Borneo", "explanationId": "Unit Paleozoikum seperti Formasi Mengkarang di Jambi dan sekuens Karbonifer Kalimantan merekam tepian Gondwana dan akresinya ke Sundaland. Rekaman ini memberi konteks pra-Tersier bagi sumberdaya mineral.", "misconception": null},
+    {"id": "D-06-T06-S02", "titleId": "Teranes Mesozoikum Indonesia timur", "explanationId": "Indonesia timur memuat teranes Mesozoikum yang terakresi selama penutupan lembengan, seperti blok Bantimala di Sulawesi Selatan dengan rekaman Trias-Kapur. Stratigrafi teranes menjadi kunci memahami riwayat suture wilayah ini.", "misconception": null},
+    {"id": "D-06-T06-S03", "titleId": "Cekungan Tersier: Sunda, Sumatra Tengah, Jawa Timur", "explanationId": "Cekungan Tersier Indonesia tersusun atas paket transgresi-regresi dengan siklus fasies nonklasik-klasik yang kaya reservoir. Urutan litostratigrafi seperti Formasi Talangakar hingga Formasi Muaraenim di Sumatra Tengah menjadi peta kerja eksplorasi migas.", "misconception": null},
+    {"id": "D-06-T06-S04", "titleId": "Seam batubara dan terumbu karbonat", "explanationId": "Lapisan batubara Neogen Kalimantan dan Sumatra dikorelasi dengan palinologi dan key bed, sementara buildup karbonat seperti Formasi Wonosari dan Baturaja menjadi reservoir dan akuifer. Keduanya menampilkan aplikasi stratigrafi pada sumberdaya.", "misconception": null},
+    {"id": "D-06-T06-S05", "titleId": "Unit vulkanik dan pesisir Kuarter", "explanationId": "Strata Kuarter berupa produk vulkanik, sedimen pesisir, dan teras karang merekam perubahan permukaan laut dan letusan; unit ini paling relevan untuk mitigasi dan infrastruktur. Pencatatan unit Kuarter memerlukan penanganan khusus karena cepat berubah.", "misconception": null},
+    {"id": "D-06-T06-S06", "titleId": "Kode stratigrafi nasional IAGI", "explanationId": "Kode Stratigrafi Indonesia mengatur pembentukan unit formal, penamaan, dan penggantian nama agar literatur nasional konsisten. Mahasiswa berlatih menilai apakah proposal unit baru memenuhi kode ini.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Menyusun kolom stratigrafi dari log", "task": "Dari log singkapan yang diberikan (ketebalan, litologi, struktur sedimentasi, fosil), gambar kolom stratigrafi skala 1:1000 dengan SedLog atau kertas tangan, lengkap dengan legend dan deskripsi tiap unit, lalu identifikasi kontak dan kemungkinan unconformity."},
+  {"title": "Korelasi berbasis fosil", "task": "Gunakan daftar kemunculan foraminifera besar dari lima seksi yang disediakan untuk menyusun panel korelasi, tentukan biozona di tiap seksi, dan tulis interpretasi umur relatif serta lompatan yang terdeteksi."},
+  {"title": "Identifikasi unconformity pada peta", "task": "Pada peta geologi latihan, temukan minimal dua unconformity, jelaskan bukti geometrinya (strike yang dipotong, pola kontak), dan perkirakan selang waktu yang hilang dari data umur yang diberikan."},
+  {"title": "Analisis fasies dari foto inti", "task": "Dari 12 foto inti, klasifikasikan fasies tiap foto (litologi, struktur sedimentasi, fosil), susun urutan fasies, dan terapkan Hukum Walther untuk mengembalikan suksesi menjadi tren lingkungan pengendapan."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan unit litostratigrafi, biostratigrafi, dan kronostratigrafi beserta contoh unit formal masing-masing.", "type": "konsep"},
+  {"q": "Sebuah seksi mengandung fasies batupasir delta yang bergradasi keup ke atas menjadi batulumpur laut dalam. Terapkan Hukum Walther dan jelaskan peristiwa yang dicatatnya.", "type": "esai"},
+  {"q": "Diketahui zona N14 foraminifera besar pada lapisan bawah dan zona N14 pada lapisan atas dengan unconformity di antaranya. Tentukan selang umur yang hilang dan bukti lapangan yang mendukungnya.", "type": "numerik"},
+  {"q": "Diskusikan bagaimana stratigrafi sekuensi menjelaskan siklus transgresi-regresi pada cekungan Tersier Jawa Timur, dari sisi systems tract dan kontrol base level.", "type": "esai"},
+  {"q": "Apa syarat sah sebuah formasi baru menurut kode stratigrafi IAGI, dan mengapa seksi tipe harus dilindungi?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Mencampur unit batuan dengan unit waktu, misalnya menyebut Formasi berumur seragam padahal umurnya diakron (bergeser) antar lokasi.",
+  "Menerapkan superposisi pada strata terlipat atau terbalik tanpa memeriksa struktur atas-bawah lapisan.",
+  "Menamai unit baru tanpa seksi tipe yang terukur dan terpublikasi sehingga melanggar kode stratigrafi.",
+  "Mengandalkan satu fosil tunggal untuk korelasi tanpa mempertimbangkan facies control dan redeposisi.",
+  "Mengabaikan unconformity saat membaca kolom stratigrafi sehingga sejarah pengendapan ditafsirkan kontinu padahal ada jutaan tahun yang hilang."
+ ],
+ "conceptualSummary": "Stratigrafi mengubah tumpukan batuan berlapis menjadi sejarah yang teratur melalui prinsip dasar dan tiga kerangka formal yang saling melengkapi. Litostratigrafi menyediakan unit peta yang praktis, biostratigrafi memberi kendali umur dan korelasi, dan kronostratigrafi menyambungkan rekaman lokal ke skala waktu global melalui GSSP. Analisis fasies, Hukum Walther, dan stratigrafi sekuensi memungkinkan rekonstruksi lingkungan serta arsitektur cekungan. Diterapkan pada rekaman Indonesia dari Paleozoikum Sumatra, teranes Sulawesi, cekungan Tersier migas, hingga unit Kuarter, stratigrafi menjadi alat utama eksplorasi sumberdaya dan pemetaan resmi. Disiplin nomenklatur menurut kode IAGI menjaga agar pengetahuan ini konsisten untuk generasi berikutnya.",
+ "textbooks": [
+  "Boggs, S. (2012). Principles of Sedimentology and Stratigraphy (5th ed.). Pearson.",
+  "Nichols, G. (2009). Sedimentology and Stratigraphy (2nd ed.). Wiley-Blackwell.",
+  "Prothero, D. R., & Schwab, F. (2014). Sedimentary Geology: An Introduction to Sedimentary Rocks and Stratigraphy (3rd ed.). W. H. Freeman.",
+  "Miall, A. D. (2016). Stratigraphy: A Modern Synthesis. Springer.",
+  "Salvador, A. (Ed.). (1994). International Stratigraphic Guide (2nd ed.). Geological Society of America."
+ ],
+ "software": [
+  "SedLog (log drawing)",
+  "Strater (Golden Software)",
+  "QGIS",
+  "Microsoft Excel",
+  "Micropaleontological image databases"
+ ],
+ "competenciesId": [
+  "Menerapkan prinsip stratigrafi untuk menurunkan urutan relatif suksesi batuan.",
+  "Mendefinisikan dan memetakan unit litostratigrafi sesuai kode nomenklatur.",
+  "Mengkorelasikan seksi menggunakan biostratigrafi dan menilai batas-batasnya.",
+  "Menafsirkan ketidakselarasan dan arsitektur sekuens dari data lapangan maupun log.",
+  "Menyusun kolom stratigrafi dan panel korelasi yang rapi dan terdokumentasi."
+ ],
+ "finalCompetency": "Mahasiswa mampu menyusun, mendefinisikan, dan mengkorelasikan unit stratigrafi secara profesional sesuai kode nomenklatur Indonesia, sebagai dasar pemetaan, eksplorasi sumberdaya, dan penelitian cekungan."
+}

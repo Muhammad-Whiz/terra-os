@@ -1,0 +1,440 @@
+{
+  "code": "C-11",
+  "title": "Historical Geography",
+  "nameId": "Geografi Sejarah",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2 SKS",
+  "descriptionId": "Geografi Sejarah (Historical Geography) merekonstruksi geografi masa lalu dan menjelaskan perubahan lanskap dari waktu ke waktu. Mata kuliah ini mendefinisikan posisi bidang keilmuan ini dibandingkan sejarah geografi, mengajarkan kritik sumber terhadap arsip, peta lama, toponim, arkeologi, dan catatan perjalanan, lalu menerapkannya pada kasus-kasus Indonesia. Mahasiswa menganalisis tata ruang kerajaan Srivijaya dan Majapahit, kartografi kolonial dari jaringan VOC hingga survei Landmeetkunde Belanda, geografi eksploitasi Cultuurstelsel, urbanisasi dan migrasi historis, serta perubahan teritorial pasca kemerdekaan termasuk pemekaran wilayah dan debat perpindahan ibu kota negara. Metode penelitian menekankan georeferensi peta historis dan historical GIS. Kunjungan lapangan dan arsip menghubungkan bukti dokumenter dengan lanskap yang masih bertahan, sehingga mempersiapkan mahasiswa untuk riset warisan budaya, sejarah spasial, dan kajian teritorial berbasis bukti.",
+  "deepIntroduction": "Geografi sejarah memandang lanskap sebagai dokumen yang bisa dibaca: setiap jalan, kanal, batas desa, dan nama tempat adalah jejak keputusan manusia pada periode tertentu. Berbeda dengan sejarah yang menempatkan ruang sebagai latar peristiwa, geografi sejarah menjadikan ruang itu sendiri sebagai objek yang berubah dalam waktu. Pendekatan palimpsest memungkinkan peneliti melapisi peta lama dengan peta baru, membaca sisa struktur kolonial di kota modern, atau menelusuri bagaimana batas administratif terbentuk dan terdeformasi. Kritik sumber menjadi keterampilan inti: peta kolonial dibuat untuk tujuan pemerintahan dan perpajakan, arsip ditulis dari sudut pandang kekuasaan, dan toponim bergeser mengikuti perubahan bahasa serta rezim. Karena itu geografer sejarah harus mampu triangulasi antara arsip, peta, arkeologi, dan tradisi lisan.\n\nIndonesia adalah laboratorium geografi sejarah yang sangat kaya. Rekonstruksi tata ruang Srivijaya di muara Musi dan Majapahit di Trowulan menunjukkan bagaimana negara maritim dan agraris mengorganisasi wilayahnya secara berbeda. Jejak kolonial dapat dilacak dari jaringan entrepot VOC, pemetaan topografi Landmeetkunde, hingga geografi tanam paksa yang membentuk pola desa Jawa. Pasca kemerdekaan, ruang Indonesia terus berubah melalui pembentukan provinsi, pemekaran kabupaten dan kota, hingga keputusan memindahkan ibu kota negara ke Nusantara. Dengan georeferensi peta historis dan historical GIS, mahasiswa dapat mengukur perubahan penggunaan lahan, menguji legasi jalan pos Daendels, dan menyusun narasi spasial yang berbasis bukti, bukan sekadar anekdot. Mata kuliah ini menuntut keterampilan baca arsip, kerja lapangan, dan analisis GIS secara bersamaan.",
+  "objectivesId": [
+    "Menjelaskan ruang lingkup dan metode geografi sejarah",
+    "Menggunakan arsip, peta, dan toponim sebagai sumber sejarah secara kritis",
+    "Merekonstruksi geografi masa lalu Indonesia dari berbagai sumber",
+    "Menganalisis geografi dan kartografi kolonial serta legasinya",
+    "Menerapkan historical GIS untuk mengkaji perubahan lanskap"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Sejarah Indonesia"
+  ],
+  "conceptsId": [
+    {
+      "term": "Palimpsest",
+      "en": "Palimpsest",
+      "def": "Lanskap yang menumpukkan jejak berbagai periode, sehingga sisa fase lama masih terbaca di bawah bentang fase yang lebih baru."
+    },
+    {
+      "term": "Toponimi",
+      "en": "Toponymy",
+      "def": "Kajian nama tempat; nama desa, sungai, dan gunung menyimpan informasi tentang bahasa, kekuasaan, dan pemanfaatan lahan pada masa lalu."
+    },
+    {
+      "term": "Politik mandala",
+      "en": "Mandala polity",
+      "def": "Model negara pra-modern Asia Tenggara yang kekuasaannya menyebar bergradasi dari pusat ritual dan ekonomi, tanpa batas garis tegas seperti negara modern."
+    },
+    {
+      "term": "Sistem tanam paksa",
+      "en": "Cultuurstelsel",
+      "def": "Sistem kultuur 1830-1870 yang mewajibkan desa di Jawa menanam komoditas ekspor dan menyerahkan sebagian hasilnya sebagai pajak, membentuk geografi tanaman kolonial."
+    },
+    {
+      "term": "Entrepot",
+      "en": "Entrepot",
+      "def": "Pelabuhan perantara yang hidup dari distribusi ulang komoditas antarwilayah, seperti Banten dan Malaka pada era perdagangan rempah."
+    },
+    {
+      "term": "Survei kolonial",
+      "en": "Colonial survey",
+      "def": "Pemetaan sistematis oleh negara kolonial, misalnya oleh Landmeetkunde, yang menghasilkan peta topografi dan data statistik untuk administrasi wilayah jajahan."
+    },
+    {
+      "term": "Kartografi historis",
+      "en": "Historical cartography",
+      "def": "Kajian dan rekonstruksi peta masa lalu, termasuk georeferensi peta lama agar dapat dibandingkan secara spasial dengan kondisi kini."
+    },
+    {
+      "term": "Perubahan lanskap",
+      "en": "Landscape change",
+      "def": "Transformasi bentang alam dan bentang buatan manusia akibat proses alamiah, ekonomi, dan politik dalam rentang waktu panjang."
+    },
+    {
+      "term": "Demografi historis",
+      "en": "Historical demography",
+      "def": "Rekonstruksi dinamika penduduk masa lalu dari register, arsip kolonial, dan sumber tidak langsung sebelum era sensus modern."
+    },
+    {
+      "term": "Perubahan teritorial",
+      "en": "Territorial change",
+      "def": "Perubahan batas dan struktur wilayah administratif, misalnya pembentukan provinsi, pemekaran daerah, atau perpindahan ibu kota negara."
+    }
+  ],
+  "theoriesId": [
+    "Model lanskap palimpsest: lanskap dibaca sebagai dokumen berlapis yang menyimpan jejak setiap periode pemanfaatan ruang.",
+    "Model negara mandala: kerajaan pra-modern dipahami sebagai jaringan pusat-pusat kekuasaan dengan gradasi pengaruh, bukan wilayah berbatas garis.",
+    "Geografi kolonial inti-pinggiran (core-periphery): kawasan inti eksploitasi dan pinggiran penyedia sumber daya dihubungkan lewat jaringan pelabuhan, jalan, dan kebun kolonial.",
+    "Path dependence dalam lanskap: keputusan investasi jalan, irigasi, dan kota pada masa lalu mengunci pola ruang yang bertahan sampai sekarang.",
+    "Perspektif longue duree Annales: struktur mendalam ekonomi dan demografi dianggap lebih menentukan bentuk ruang daripada peristiwa politik singkat."
+  ],
+  "applicationsId": [
+    "Pemetaan dan konservasi warisan budaya (heritage mapping) di kawasan kota tua dan situs arkeologi",
+    "Historical GIS perubahan penggunaan lahan Jawa dari peta kolonial ke citra satelit kini",
+    "Bukti historis untuk penyelesaian sengketa batas administratif antardaerah",
+    "Sejarah publik dan produk museum berupa peta interaktif, pameran, dan garis waktu digital"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Trowulan sebagai pusat ruang Majapahit",
+      "location": "Mojokerto, Jawa Timur",
+      "detail": "Situs Trowulan berumur sekitar abad ke-14 dan diindikasikan sebagai pusat ibu kota Majapahit, dengan sisa kanal, Waduk Segaran, Gerbang Wringin Lawang, dan Candi Bajang Ratu. Pola kanal dan waduk menunjukkan rekayasa hidrologi berskala besar yang mengorganisasi permukiman, sawah, dan ritus. Rekonstruksi tata ruangnya dilakukan melalui survei arkeologi permukaan dan pemetaan, contoh nyata membaca politik mandala dari bukti material."
+    },
+    {
+      "title": "Kota Tua Jakarta sebagai palimpsest kolonial",
+      "location": "Jakarta Barat dan Jakarta Utara",
+      "detail": "Batavia yang dibangun VOC sejak 1619 dirancang sebagai kota benteng berkanal di tepi Ciliwung dengan grid di dalam tembok, sementara kampung penduduk tumbuh di luar tembok. Relokasi pusat kota ke Weltevreden pada abad ke-19 meninggalkan kota tua yang terbengkalai dan kini menjadi kawasan konservasi. Lapisan VOC, Hindia Belanda, dan Jakarta modern terbaca jelas pada jaringan jalan dan bangunannya."
+    },
+    {
+      "title": "Geografi tembakau Karesidenan Kedu",
+      "location": "Temanggung dan Magelang, Jawa Tengah",
+      "detail": "Kedu menjadi kawasan unggulan tembakau dalam Cultuurstelsel karena tanah vulkaniknya, dengan wajib tanam melalui sistem kerja desa dan gedong pengeringan yang tersebar di pedesaan. Legasinya masih terlihat pada pola permukiman desa padat, gedong tembakau tua, dan keunggulan varietas tembakau lokal hingga kini. Kasus ini menunjukkan bagaimana kebijakan fiskal kolonial membekas sebagai geografi pertanian permanen."
+    },
+    {
+      "title": "Pemekaran provinsi di kawasan Papua",
+      "location": "Provinsi Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya",
+      "detail": "Pada 2022 pemerintah membentuk empat provinsi baru di kawasan Papua sebagai bagian dari gelombang pemekaran nasional pasca desentralisasi. Peta administratif Indonesia berubah cepat sehingga data statistik, batas, dan capaian pembangunan harus selalu dibaca konteks periodenya. Kasus ini contoh nyata perubahan teritorial yang menuntut kehati-hatian membaca data lintas waktu."
+    }
+  ],
+  "internationalExample": "Di Inggris, W. G. Hoskins dalam buku The Making of the English Landscape (1955) membaca lanskap pedesaan Inggris sebagai arsip berjalan yang menyimpan jejak ladang abad pertengahan, pagar hasil enclosure, dan jalan berliku pra-modern. Karya ini menjadi fondasi tradisi pembacaan lanskap dalam geografi sejarah modern dan memengaruhi banyak peneliti lanskap di dunia.",
+  "topics": [
+    {
+      "topic_id": "C11-T1",
+      "titleId": "Ruang Lingkup dan Metode",
+      "introId": "Bagian pembuka ini menegaskan apa yang dikaji geografi sejarah, bagaimana ia berbeda dari sejarah geografi, dan periodesasi ruang Indonesia yang dipakai sepanjang kuliah.",
+      "subtopics": [
+        {
+          "id": "C11-T1-S1",
+          "titleId": "Tradisi geografi sejarah",
+          "explanationId": "Ada dua tradisi besar: sekolah Berkeley yang dipelopori Carl Sauer membaca lanskap sebagai artefak budaya, dan sekolah Inggris H. C. Darby yang merekonstruksi geografi masa lalu lewat potongan waktu (cross-section). Keduanya menyepakati bahwa sumber tertulis, peta, dan bukti material harus dipakai bersama. Mahasiswa perlu mengenali tradisi mana yang sedang dipakai dalam suatu penelitian.",
+          "misconception": "Menganggap geografi sejarah sama dengan cerita sejarah naratif, padahal ia adalah analisis spasial atas bukti masa lalu."
+        },
+        {
+          "id": "C11-T1-S2",
+          "titleId": "Rekonstruksi geografi masa lalu",
+          "explanationId": "Rekonstruksi berarti menyusun kembali peta keadaan ruang pada suatu waktu tertentu dari sumber yang terpencar: arsip, peta kadastral, foto udara lama, dan arkeologi. Hasilnya berupa peta rekonstruksi yang selalu disertai tingkat ketidakpastian. Kejujuran epistemologis mencatat sumber dan asumsi adalah bagian dari metode.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T1-S3",
+          "titleId": "Pendekatan vertikal versus horizontal",
+          "explanationId": "Pendekatan horizontal membuat potongan lintas ruang pada satu tahun tertentu, misalnya geografi Jawa pada 1900. Pendekatan vertikal menelusuri satu tema atau satu tempat menembus waktu, misalnya sejarah panjang jalur pantura. Keduanya saling melengkapi dan pemilihannya bergantung pertanyaan penelitian.",
+          "misconception": "Mengira satu pendekatan lebih benar daripada yang lain, padahal keduanya menjawab jenis pertanyaan yang berbeda."
+        },
+        {
+          "id": "C11-T1-S4",
+          "titleId": "Geografi sejarah versus sejarah geografi",
+          "explanationId": "Geografi sejarah (historical geography) mengkaji geografi masa lalu sebagai objek, sedangkan sejarah geografi (history of geography) mengkaji perkembangan disiplin dan gagasan geografinya sendiri. Contoh: memetakan sawah di Kedu tahun 1850 adalah geografi sejarah, sedangkan menelusuri pemikiran kartografer Belanda adalah sejarah geografi. Perbedaan ini menentukan literatur dan metode yang dipakai.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T1-S5",
+          "titleId": "Periodisasi ruang Indonesia",
+          "explanationId": "Untuk keperluan analisis, ruang Indonesia lazim diperiodekan menjadi era prasejarah dan kerajaan agraris-maritim, era kolonial VOC dan Hindia Belanda, masa revolusi dan awal kemerdekaan, era Orde Baru, serta era desentralisasi. Setiap periode punya logika ruang yang berbeda, dari jaringan pelabuhan hingga jaringan jalan nasional. Periodisasi ini menjadi kerangka membaca semua sumber sejarah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T2",
+      "titleId": "Sumber dan Bukti",
+      "introId": "Topik ini melatih kritik sumber terhadap lima jenis bukti utama geografi sejarah: arsip, peta lama, toponim, arkeologi, dan catatan perjalanan serta tradisi lisan.",
+      "subtopics": [
+        {
+          "id": "C11-T2-S1",
+          "titleId": "Arsip dan laporan kolonial",
+          "explanationId": "Arsip seperti Koloniaal Verslag, dagangboek VOC, dan laporan residensi kolonial tersimpan di ANRI serta perpustakaan besar, dengan banyak koleksi kini terdigitalisasi. Arsip kolonial ditulis untuk kepentingan pemerintahan sehingga bias administratif dan fiskalnya harus diantisipasi. Latihan kunci adalah membaca angka produksi dan daftar penduduk dengan memahami cara pengumpulannya.",
+          "misconception": "Menganggap angka di laporan kolonial akurat dan netral, padahal sering dibuat untuk kepentingan pajak atau propaganda administrasi."
+        },
+        {
+          "id": "C11-T2-S2",
+          "titleId": "Peta lama dan analisis kartografis",
+          "explanationId": "Peta lama membawa informasi proyeksi, skala, simbol, dan tujuan pembuatannya yang harus dibaca dahulu sebelum dipakai sebagai data. Analisis mencakup identitas pembuat, tanggal, basis survei, dan apa yang sengaja tidak dipetakan. Peta yang diproduksi untuk perpajakan misalnya sangat detail pada ladang pajak namun kosong di daerah tak teruntung.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T2-S3",
+          "titleId": "Toponim sebagai bukti historis",
+          "explanationId": "Nama tempat menyimpan lapisan bahasa dan kekuasaan: akar Sanskerta dan Jawa Kuno menandai era kerajaan, akar Belanda menandai era kolonial, dan perubahan resmi nama menandai perubahan rezim. Distribusi akhiran nama desa dapat memetakan gelombang permukiman lama. Metode ini murah tetapi menuntut kehati-hatian terhadap ejaan lama dan folk etymology.",
+          "misconception": "Menerka asal nama tempat tanpa bukti filologis, misalnya menghubungkan nama desa dengan cerita rakyat modern tanpa sumber."
+        },
+        {
+          "id": "C11-T2-S4",
+          "titleId": "Arkeologi dan budaya material",
+          "explanationId": "Situs, artefak, struktur irigasi, dan temuan permukaan memberi bukti ruang yang tidak tertulis di arsip, seperti pola kanal Trowulan atau distribusi bata sejarah. Metode survei permukaan dan pemetaan situs memungkinkan rekonstruksi tanpa penggalian besar. Integrasi data arkeologi ke GIS membuat bukti material teruji spasial.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T2-S5",
+          "titleId": "Catatan perjalanan dan sejarah lisan",
+          "explanationId": "Catatan pelaut dan pengelana, seperti jurnal navigator asing abad ke-16 hingga ke-19 atau laporan perjalanan resmi, memberi deskripsi rute, pelabuhan, dan produksi lokal yang jarang ada di arsip statistik. Sejarah lisan menangkap memori ruang dari pelaku hidup, misalnya veteran pembangunan jalan atau warga kota tua. Keduanya bersifat subjektif sehingga harus dijadikan triangulasi dengan sumber lain.",
+          "misconception": "Memperlakukan catatan perjalanan sebagai fakta penuh, padahal penulisnya menyaring realitas lewat kepentingan dan stereotip era sendiri."
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T3",
+      "titleId": "Perubahan Lanskap",
+      "introId": "Topik ini membaca lanskap sebagai hasil proses panjang: palimpsest, pergerakan muka tebing agraria, evolusi pesisir, dan infrastruktur komunikasi yang membekas di ruang.",
+      "subtopics": [
+        {
+          "id": "C11-T3-S1",
+          "titleId": "Lanskap palimpsest",
+          "explanationId": "Konsep palimpsest menjelaskan bahwa lanskap menumpukkan jejak: sawah berteras di atas sistem irigasi lama, jalan tol di atas koridor jalan pos, dan kota baru di atas kota benteng. Membaca palimpsest berarti mengidentifikasi sisa struktur dan menetapkan periodenya. Di Indonesia contoh terbaiknya adalah kawasan Kota Tua Jakarta dan lanskap kebun kuno di lereng gunung Jawa.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T3-S2",
+          "titleId": "Perbatasan agraria dan sejarah deforestasi",
+          "explanationId": "Pergerakan perbatasan agraria, dari pembukaan hutan menjadi ladang dan kebun di Sumatra hingga ekspansi sawah di Jawa dan Sulawesi, membentuk geometri tutupan lahan hingga kini. Data kolonial tentang kebun, laporan kawanan hutan, dan peta tutupan lahan digunakan untuk merekonstruksi kurva deforestasi. Analisis ini penting untuk memahami akar konflik tenurial di perbatasan agraria modern.",
+          "misconception": "Menganggap deforestasi hanya fenomena kontemporer, padahal penebangan dan pembukaan kebun kolonial sudah mengubah tutupan lahan sejak abad ke-19."
+        },
+        {
+          "id": "C11-T3-S3",
+          "titleId": "Evolusi lanskap pesisir dan sungai",
+          "explanationId": "Muara, delta, dan pesisir utara Jawa berubah cepat karena sedimentasi, penurunan muka tanah, dan rekayasa kanal. Pelabuhan yang dulunya di tepi laut kini berada jauh di darat, seperti fenomena yang banyak terjadi di pesisir utara Jawa. Membaca evolusi ini penting untuk memahami kenapa situs pelabuhan kuno tidak selalu berada di garis pantai sekarang.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T3-S4",
+          "titleId": "Sejarah jalan dan komunikasi",
+          "explanationId": "Jalan Pos Anyer-Panarukan yang dibangun pada era Daendels awal abad ke-19 mengunci geometri jaringan jalan pantura Jawa hingga kini, dengan banyak ruas jalan nasional menimpa koridor lama. Telegraf, kereta api, dan pelabuhan menambah lapisan berikutnya. Menelusuri sejarah koridor membantu menjelaskan mengapa pusat-pusat kota modern menempel di jalur lama.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T3-S5",
+          "titleId": "Perbandingan seri peta antarwaktu",
+          "explanationId": "Seri peta topografi yang diproduksi berulang pada tahun berbeda memungkinkan deteksi perubahan secara sistematis, dari tutupan hutan, jalur kereta, hingga permukiman. Kuncinya adalah georeferensi yang cermat dan pemahaman atas perbedaan simbol serta skala antarseri. Hasilnya berupa peta perubahan yang dapat dihitung per kelas lahan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T4",
+      "titleId": "Kerajaan Kuno dan Organisasi Spasial",
+      "introId": "Topik ini merekonstruksi cara kerajaan kuno Indonesia mengorganisasi ruangnya, dari kerajaan maritim Srivijaya hingga struktur mandala Majapahit dan tata agraria awal.",
+      "subtopics": [
+        {
+          "id": "C11-T4-S1",
+          "titleId": "Geografi kerajaan maritim Srivijaya",
+          "explanationId": "Srivijaya berkuasa dari muara Sungai Musi di Palembang dengan mengendalikan jalur Selat Malaka, memungut cukai kapal, dan mengikat pelabuhan satelit. Catatan biksu I-Tsing yang singgah pada 671 M menjadi sumber asing penting selain prasasti lokal. Rekonstruksi ruangnya menonjolkan logika jalur laut, bukan wilayah darat berbatas.",
+          "misconception": "Membayangkan Srivijaya sebagai negara dengan batas provinsi seperti sekarang, padahal kekuasaannya berupa jaringan pelabuhan dan gradasi pengaruh."
+        },
+        {
+          "id": "C11-T4-S2",
+          "titleId": "Struktur spasial mandala Majapahit",
+          "explanationId": "Majapahit dipahami banyak ahli sebagai politik mandala: pusat di Trowulan dengan lingkar sawah dan pemukiman, dikelilingi simpul kerajaan bawahan yang loyalitasnya bergradasi. Kanal, waduk, dan gerbang monumental menandai tata ruang pusat. Model ini membantu menjelaskan kenapa daftar wilayah Majapahit tidak setara dengan peta batas modern.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T4-S3",
+          "titleId": "Nagarakretagama sebagai sumber geografis",
+          "explanationId": "Kakawin Nagarakretagama yang disusun Mpu Prapanca tahun 1365 M mendaftar tempat dan kerajaan, sehingga banyak dipakai untuk memetakan lingkup Majapahit. Namun teks ini adalah karya puji politik yang memuat simbol dan retorika, bukan daftar administratif resmi. Geografer harus memverifikasi nama-nama tempat dengan bukti prasasti, arkeologi, dan toponimi.",
+          "misconception": "Memperlakukan daftar wilayah di Nagarakretagama sebagai batas administratif yang sahih dan memetakannya secara literal."
+        },
+        {
+          "id": "C11-T4-S4",
+          "titleId": "Politik pelabuhan dan hinterland",
+          "explanationId": "Banyak kerajaan tumbuh sebagai politik pelabuhan yang hidup dari komoditas hinterland-nya: Banten dengan lada Priangan, Demak dengan beras Jawa pedalaman, Gresik dengan perdagangan timur. Relasi pelabuhan-hinterland menciptakan jalur roda ekonomi yang masih terbaca pada jalan dan pasar modern. Konsep ini mempertemukan geografi sejarah dengan geografi ekonomi.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T4-S5",
+          "titleId": "Irigasi awal dan tatanan agraria",
+          "explanationId": "Bukti arkeologis dan prasasti menunjukkan rekayasa irigasi, terasering, dan waduk sejak era klasik, yang menopang tatanan agraria desa dan upeti kepada pusat. Struktur seperti Waduk Segaran menunjukkan kemampuan mobilisasi tenaga berskala besar. Tata agraria ini menjadi akar pola sawah dan desa Jawa yang bertahan panjang.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T5",
+      "titleId": "Geografi Kolonial",
+      "introId": "Topik ini menganalisis ruang kolonial Indonesia: jaringan entrepot VOC, pemetaan topografi Landmeetkunde, geografi tanam paksa, kebun Sumatra, dan rencana kota kolonial.",
+      "subtopics": [
+        {
+          "id": "C11-T5-S1",
+          "titleId": "Jaringan VOC dan geografi entrepot",
+          "explanationId": "VOC membangun jaringan entrepot yang menghubungkan Malaka, Batavia, Ambon, dan pelabuhan rempah lain, dengan Batavia sebagai simpul pengendali sejak 1619. Logika ruangnya adalah kendali jalur laut dan monopoli komoditas, bukan penguasaan darat luas. Jejaknya bertahan pada pola kota benteng dan nama-nama bangunan gudang.",
+          "misconception": "Menganggap VOC menguasai seluruh Nusantara sejak awal, padahal kekuasaannya terkonsentrasi pada simpul perdagangan dan jalur strategis."
+        },
+        {
+          "id": "C11-T5-S2",
+          "titleId": "Landmeetkunde dan pemetaan survei kolonial",
+          "explanationId": "Dinas Landmeetkunde melaksanakan survei topografi sistematis abad ke-19 hingga awal abad ke-20 yang menghasilkan peta skala besar untuk administrasi, militer, dan perpajakan. Proses survei, basis triangulasi, dan simbologinya menentukan apa yang masuk dan tidak masuk peta. Peta-peta ini kini menjadi sumber utama historical GIS Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T5-S3",
+          "titleId": "Geografi eksploitasi Cultuurstelsel",
+          "explanationId": "Cultuurstelsel 1830-1870 mengikat desa Jawa pada wajib tanam kopi, gula, indigo, dan tembakau dengan korpsi tanah dan tenaga yang diatur pemerintahan kewilayahan. Distribusi komoditas menciptakan geografi tanaman: kopi di lereng Priangan, gula di dataran aluvial, tembakau di Kedu. Geografi eksploitasi ini mengubah struktur desa, pembebanan kerja, dan lanskap agraria secara permanen.",
+          "misconception": "Menganggap Cultuurstelsel hanya kebijakan fiskal tanpa efek ruang, padahal ia membangun pabrik gula, jalan angkut, dan pola desa baru."
+        },
+        {
+          "id": "C11-T5-S4",
+          "titleId": "Kawasan kebun perbatasan Sumatra",
+          "explanationId": "Pesisir timur Sumatra berkembang menjadi kawasan kebun tembakau dan karet besar sejak akhir abad ke-19 dengan masuknya modal swasta Eropa dan kuli kontrak dari Cina dan Jawa. Medan tumbuh cepat sebagai kota kebun dengan rel kecil ke areal tanam. Perbatasan kebun ini juga melahirkan persoalan tenurial yang bersambung ke konflik agraria modern.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T5-S5",
+          "titleId": "Legasi tata kota kolonial",
+          "explanationId": "Perencanaan kolonial menghasilkan kota benteng, kota kebun, dan kota planologi dengan pemisahan zona Eropa dan pribumi, contohnya batas kota tembok Batavia dan pembagian kawasan di Semarang dan Surabaya. Rancangan yang dipengaruhi aliran modernitas, termasuk karya Thomas Karsten, membentuk pusat kota banyak kota Indonesia. Legasi ini terlihat pada pola grid, alun-alun, dan segregasi kawasan yang bertahan hingga kini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T6",
+      "titleId": "Demografi dan Migrasi Historis",
+      "introId": "Topik ini merekonstruksi dinamika penduduk Indonesia sebelum sensus modern, termasuk data pra-sensus, permukiman diaspora, migrasi kerja kolonial, urbanisasi Jawa, dan guncangan epidemi.",
+      "subtopics": [
+        {
+          "id": "C11-T6-S1",
+          "titleId": "Data penduduk sebelum sensus modern",
+          "explanationId": "Sebelum Volkstelling pertama pada 1930, data penduduk bersumber dari register desa, laporan pajak kapitan, dan estimasi administratif yang kualitasnya bervariasi. Demografi historis mengoreksi angka ini dengan memahami unit pencacahan dan tujuan pencacahannya. Keterampilan membaca celah data menjadi inti topik ini.",
+          "misconception": "Memperlakukan angka penduduk kolonial awal sebagai statistik modern, padahal banyak berupa estimasi dengan basis pencacahan tidak seragam."
+        },
+        {
+          "id": "C11-T6-S2",
+          "titleId": "Permukiman diaspora Cina dan Arab",
+          "explanationId": "Diaspora Cina membentuk pecinan di banyak kota pelabuhan dengan pola permukiman, klenteng, dan pasar yang khas, sementara komunitas Arab membentuk kampung Arab di Batavia, Surabaya, dan pelabuhan lain. Sistem kewajiban tempat tinggal era kolonial mengunci segregasi spasial kelompok ini. Jejaknya masih terbaca pada morfologi kota lama hingga kini.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T6-S3",
+          "titleId": "Migrasi kerja era kolonial",
+          "explanationId": "Kuli kontrak dipindahkan besar-besaran ke kebun Sumatra sejak akhir abad ke-19, sementara kolonisasi awal mengirim penduduk Jawa ke Lampung mulai 1905 sebagai cikal bakal transmigrasi. Migrasi kolonial menciptakan geografi permukiman baru dan percampuran budaya yang terdokumentasi di arsip kebun dan laporan kolonisasi. Topik ini menghubungkan sejarah dengan geografi migrasi kontemporer.",
+          "misconception": "Mengira transmigrasi dimulai pada era kemerdekaan, padahal program kolonisasi kolonial sudah berjalan sejak awal abad ke-20."
+        },
+        {
+          "id": "C11-T6-S4",
+          "titleId": "Urbanisasi historis Jawa",
+          "explanationId": "Jaringan kota Jawa tumbuh mengikuti kota benteng, pabrik gula, rel kereta, dan administrasi residensi, dengan Batavia, Semarang, dan Surabaya sebagai simpul besar. Konsentrasi penduduk dan ekonomi di Jawa yang terlihat kini berakar pada pilihan investasi kolonial ini. Analisis historis menjelaskan mengapa peta urbanisasi Indonesia timpang antarwilayah.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T6-S5",
+          "titleId": "Epidemi dan guncangan demografi",
+          "explanationId": "Wabah seperti variola, kolera, dan pes pada awal abad ke-20, ditambah pandemi influenza 1918, mengguncang populasi dan menggerakkan kebijakan kesehatan kolonial termasuk sanitasi kota. Dampaknya berbeda antarkawasan sehingga membentuk perbedaan demografi historis. Rekonstruksi guncangan ini penting agar pertumbuhan penduduk tidak dibaca sebagai garis lurus mulus.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C11-T7",
+      "titleId": "Perubahan Teritorial Pasca Kemerdekaan",
+      "introId": "Topik penutup mengkaji pembentukan batas provinsi, sejarah Irian Barat dan Timor Timur, pemekaran daerah, debat perpindahan ibu kota, serta legasi kolonial dalam perencanaan modern.",
+      "subtopics": [
+        {
+          "id": "C11-T7-S1",
+          "titleId": "Pembentukan batas provinsi",
+          "explanationId": "Pada awal kemerdekaan wilayah Indonesia dibagi ke sejumlah provinsi besar seperti Sumatra, Jawa Barat, Jawa Tengah, dan Jawa Timur, yang kemudian dipecah bertahap mengikuti dinamika administrasi dan politik. Setiap perubahan batas meninggalkan jejak pada seri peta administratif dan data statistik. Mahasiswa dilatih membaca seri peta provinsi sebagai kronik teritorial.",
+          "misconception": "Mengira pembagian provinsi saat kemerdekaan sama dengan provinsi kini, padahal banyak provinsi modern hasil pemecahan berlapis."
+        },
+        {
+          "id": "C11-T7-S2",
+          "titleId": "Sejarah Irian Barat dan Timor Timur",
+          "explanationId": "Penyerahan Irian Barat melalui perundingan dan Pepera 1969 menambah wilayah timur ke peta Indonesia, sementara Timor Timur terintegrasi pada 1976 lalu berpisah melalui jajak pendapat 1999 dan kemerdekaan 2002. Kasus ini menunjukkan bahwa peta teritorial bukan givens tetapi hasil proses politik panjang. Bahasan dibuat faktual dengan penekanan pembacaan sumber dari berbagai sisi.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T7-S3",
+          "titleId": "Pemekaran dan proliferasi wilayah",
+          "explanationId": "Era desentralisasi pasca 1999 memicu gelombang pemekaran yang melipatgandakan jumlah kabupaten dan kota serta menambah provinsi baru, termasuk empat provinsi di Papua pada 2022. Pemekaran mengubah peta administratif, alokasi anggaran, dan cakupan data statistik secara cepat. Analisis geografi politik menilai kapan pemekaran efisien dan kapan justru memperkeruh ketimpangan.",
+          "misconception": null
+        },
+        {
+          "id": "C11-T7-S4",
+          "titleId": "Debat perpindahan ibu kota (IKN)",
+          "explanationId": "Keputusan memindahkan ibu kota negara ke Nusantara di Kalimantan Timur melalui undang-undang 2022 adalah perubahan teritorial besar pertama sejak era Jakarta dipilih sebagai ibu kota kolonial. Debatnya menyentuh beban Jakarta, keadilan antarwilayah, dan risiko lingkungan hutan Kalimantan. Mahasiswa diajak membaca kasus ini sebagai persoalan geografi sejarah yang sedang berjalan.",
+          "misconception": "Menganggap perpindahan ibu kota hanya urusan konstruksi, padahal ia menyentuh hierarki kota, migrasi, dan pemetaan fungsi teritorial nasional."
+        },
+        {
+          "id": "C11-T7-S5",
+          "titleId": "Legasi kolonial dalam perencanaan modern",
+          "explanationId": "Undang-undang agraria modern mewarisi kadastral kolonial, banyak kota memakai rancangan kolonial sebagai inti kota, dan jaringan infrastruktur mengikuti koridor lama. Menyadari legasi ini membuat perencana lebih kritis terhadap asumsi yang terbawa dari era kolonial. Topik ini menutup mata kuliah dengan menghubungkan sejarah ke praktik tata ruang hari ini.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Georeferensi peta topografi kolonial",
+      "task": "Pilih satu lembar peta topografi kolonial dari koleksi digital yang tersedia, georeferensikan di QGIS dengan minimal 10 titik kontrol ground control points, catat nilai RMSE, lalu lapisi dengan citra satelit terkini dan tuliskan tiga temuan perubahan utama pada laporan satu halaman."
+    },
+    {
+      "title": "Analisis perubahan toponim",
+      "task": "Ambil satu kabupaten, bandingkan daftar nama desa pada peta lama dan peta administratif terkini, klasifikasikan 30 nama menurut asal linguistiknya dan catat semua perubahan nama atau ejaan, kemudian jelaskan pola perubahannya dalam tabel ringkas."
+    },
+    {
+      "title": "Historical GIS penggunaan lahan",
+      "task": "Digitalkan tiga kelas tutupan lahan (permukiman, sawah, hutan) dari peta lama sekitar tahun 1900 untuk satu wilayah pilihan, lakukan hal sama untuk kondisi terkini, hitung luas dan persentase perubahan per kelas, dan sajikan sebagai peta perubahan dengan diagram batang."
+    },
+    {
+      "title": "Survei kota tua dan kunjungan arsip",
+      "task": "Lakukan survei inventarisasi 20 bangunan atau situs warisan di kawasan kota tua terdekat dengan foto dan koordinat, lalu kunjungi arsip nasional atau perpustakaan besar untuk menemukan minimal dua dokumen atau peta historis yang relevan, dan padankan temuan lapangan dengan sumber tersebut dalam laporan singkat."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan konsep lanskap palimpsest dan berikan satu contoh nyata di Indonesia beserta lapisan periode yang terbaca di dalamnya.",
+      "type": "konsep"
+    },
+    {
+      "q": "Bandingkan pendekatan horizontal (potongan waktu) dan vertikal (tematik menembus waktu) dalam geografi sejarah, dan tunjukkan kapan masing-masing lebih tepat digunakan.",
+      "type": "esai"
+    },
+    {
+      "q": "Pada peta skala 1:50.000, jarak dua desa terukur 12 cm. Berapakah jarak nyatanya di lapangan dalam kilometer?",
+      "type": "numerik"
+    },
+    {
+      "q": "Nagarakretagama sering dipakai untuk memetakan lingkup Majapahit. Analisis nilai dan keterbatasan teks ini sebagai sumber geografis, dan usulkan cara memverifikasinya.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi dampak gelombang pemekaran daerah pasca 1999 terhadap peta administratif dan kualitas data statistik Indonesia, disertai contoh kasus nyata.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Membaca peta dan angka kolonial sebagai data netral tanpa kritik terhadap proyeksi, simbol, dan tujuan pemetaannya.",
+    "Memetakan daftar wilayah di Nagarakretagama sebagai batas administratif modern secara literal.",
+    "Mencampuradukkan geografi sejarah dengan sejarah geografi sehingga literatur dan metode yang dipakai salah sasaran.",
+    "Mengeoreferensi peta lama tanpa memeriksa distorsi kertas dan proyeksi lama sehingga hasilnya bergeser jauh dari posisi sebenarnya.",
+    "Menafsirkan toponim tanpa memperhatikan perubahan ejaan dan bahasa antarperiode, misalnya perbedaan ejaan kolonial dan ejaan resmi modern."
+  ],
+  "conceptualSummary": "Geografi sejarah merekonstruksi geografi masa lalu dan menjelaskan perubahan lanskap dengan cara membaca arsip, peta lama, toponim, arkeologi, dan tradisi lisan secara kritis dan saling menguatkan. Lanskap dipahami sebagai palimpsest yang menyimpan jejak berlapis, dari tata ruang Srivijaya dan Majapahit hingga legasi VOC, tanam paksa, dan kebun kolonial. Keterampilan teknis seperti georeferensi peta dan historical GIS memungkinkan perubahan dihitung, bukan hanya diceritakan. Perubahan teritorial pasca kemerdekaan, dari pembentukan provinsi hingga pemekaran dan rencana ibu kota baru, menunjukkan bahwa peta Indonesia terus ditulis ulang. Pada akhirnya, disiplin ini mengajarkan kehati-hatian epistemologis: setiap peta dan angka masa lalu adalah bukti yang harus dipertanyakan sumber, konteks, dan biasnya.",
+  "textbooks": [
+    "Baker, A. R. H. (2003). Geography and History: Bridging the Social Divide. Cambridge University Press.",
+    "Butlin, R. A. (1993). Historical Geography: Through the Gates of Space and Time. Arnold.",
+    "Elson, R. E. (1994). Village Java under the Cultivation System, 1830-1870. Allen and Unwin.",
+    "Geertz, C. (1963). Agricultural Involution: The Processes of Ecological Change in Indonesia. University of California Press."
+  ],
+  "software": [
+    "QGIS (georeferencing)",
+    "ArcGIS",
+    "Google Earth Historical Imagery",
+    "Timeline JS"
+  ],
+  "competenciesId": [
+    "Menilai sumber historis secara kritis meliputi bias, konteks, dan keandalannya",
+    "Mengeoreferensi dan membandingkan peta lama dengan kondisi kini",
+    "Merekonstruksi organisasi spasial masa lalu dari sumber ganda",
+    "Menjelaskan legasi kolonial pada lanskap dan tata kota modern",
+    "Menghasilkan analisis historical GIS yang terdokumentasi"
+  ],
+  "finalCompetency": "Mahasiswa mampu merekonstruksi dan mengevaluasi perubahan ruang Indonesia lintas periode secara kritis menggunakan bukti arsip, kartografi historis, dan historical GIS."
+}

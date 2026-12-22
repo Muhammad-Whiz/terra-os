@@ -1,0 +1,332 @@
+     1→     1→
+     2→     2→====================================================================================================
+     3→     3→QUERY [akreditasi]: akreditasi program studi geografi BAN-PT unggul fakultas
+     4→     4→====================================================================================================
+     5→     5→
+     6→     6→====================================================================================================
+     7→     7→QUERY [cpl]: capaian pembelajaran lulusan Sarjana Geografi KKNI CPL prodi
+     8→     8→====================================================================================================
+     9→     9→
+    10→    10→====================================================================================================
+    11→    11→QUERY [geomatika-untan]: Teknologi Pendidikan? Geomatika Untan Universitas Tanjungpura teknik geomatika
+    12→    12→====================================================================================================
+    13→    13→
+    14→    14→====================================================================================================
+    15→    15→QUERY [ipb]: IPB program studi geografi terapan fakultas
+    16→    16→====================================================================================================
+    17→    17→
+    18→    18→====================================================================================================
+    19→    19→QUERY [its]: Teknik Geomatika ITS kurikulum mata kuliah
+    20→    20→====================================================================================================
+    21→    21→[0] BUKU PEDOMAN MATA KULIAH COURSES MODULE
+    22→    22→    URL: https://www.its.ac.id/tgeomatika/wp-content/uploads/sites/32/2022/10/Module-Handbook-Magister-Teknik-Geomatika-13102022.pdf
+    23→    23→    by I TEKN — Buku Pedoman Mata Kuliah - Courses Module Handbook v. Struktur Mata Kuliah (Course Structure). Peta Kurikulum Magister Teknik Geomatika . Read more 132 pages
+    24→    24→[1] Kurikulum Teknik Geomatika ITS 2023-2028 | PDF
+    25→    25→    URL: https://id.scribd.com/document/914818926/Sosialisasi-Kurikulum-2023-2028-2
+    26→    26→    No Kode Mata Kuliah SKS Laboratorium Wajib atau pilihan · 1 Geodesi Lingkungan 3 Geodesi Satelit (lulus ) · 2 Satelit Altimetri 2 Geodesi Satelit (min. · 3 ... Read more
+    27→    27→[2] Kurikulum Program Studi
+    28→    28→    URL: https://www.google.com/goto?url=CAESgQEBxCJF18fqqPko_k-llLKwRVaEl1abmAN8WCR24Cl3qJbG7qf19logVqRrKf232sImotI-n1_fgSj3RiKyXVW6PmOHFI7hR5pbKslcqHmjo6jUq646HtOzFyPINV8Si3KabXCiw2-yEQUFCOXfCGs6VB-Jg31DSRkNkEs7-taI7sQ&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    29→    29→    Kurikulum Program Studi ; 1, GT25-11001, Hukum Agraria dan Geospasial ; 2, WI25-00001, Transformasi Keberlanjutan Sumatera ; 3, WI25-00002, Dasar Teknologi Digital ... Read more
+    30→    30→[3] Teknik Geomatika ITS (@its_geomatics)
+    31→    31→    URL: https://www.google.com/goto?url=CAESawHEIkXX3RdLr9xCEneRHbAeh5_Vm-8J-cUMi3t9rkg3Eikd2i1xfAArAzOlooH3NYFiURazD_Fx0EgUxjlzoShk4H56ppvKyJxWTaBFGSjYkaYWOkepz4Dr1r1LKt6PyNU2jb9siyTy8mUX&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    32→    32→    Akun Resmi #ITSGeomatics "Precise in Every Point, Excellent in Every Position" Surabaya | S1 • S2 • S3 Akademik & Akreditasi. Read more
+    33→    33→[4] 2023 DEPARTEMEN TEKNIK GEOMATIKA FAKULTAS
+    34→    34→    URL: https://www.google.com/goto?url=CAESpwEBxCJF19hsUmyv5fY7E7J-XAC0AYklbJgUCsuJ4-cYv3v-En4P7nZ4NXWnkcrqVUk1MiTraRdzfPwvflu2cux9BxI2Kq7Fn7Mh9_KsYzDKoQHK8yShf_uzZ9gLRZc3qco5J8s1skdlPO-uoetC_fsK12bKQjFXicWJiWJGjLz2hDdRIVPxSSjp-mJNhey85__Q7fgmsfPrKZuYpxGNVof4Dk-VxrAcWg&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    35→    35→    Dec 3, 2018 — TEKNIK GEOMATIKA . STATISTIKA Kode Mata Kuliah . Pada mata kuliah ini, mahasiswa akan belajar tentang perhitungan data statistik. Jurusan ... 3 pages
+    36→    36→[5] Kurikulum 2024 Teknik Geodesi dan Geomatika (151) - SIX ITB
+    37→    37→    URL: https://www.google.com/goto?url=CAESYgHEIkXXe7fj1Ch8nozQmF8e08ku_QB_5bubShG2Zn7FEV2VA1VUvbv754bBnGTog3p5FANJnEmXshFAuGrX4DMxQbmPfR1SQJ9vGJYgq_0lrWGea7BT7ds8unnA1tZo__My&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    38→    38→    Kurikulum 2024 Teknik Geodesi dan Geomatika (151 ) ; WI1103 · WI1111 · WI1112 ; Pengantar Prinsip Keberlanjutan · Laboratorium Fisika Dasar · Laboratorium Kimia Dasar ... Read more
+    39→    39→[6] Struktur Kurikulum – Departemen Teknik Geodesi
+    40→    40→    URL: https://www.google.com/goto?url=CAESagHEIkXXEf01zhxMaH-2QjW-zWBc0kdKP20RmmdNizhkZC0LUKuFDuhbDEbbzA07QVb45sFnQwx1QXXyQ0vCqtSlPUwYpqIY4lFZpbrIssu2sLG0yTfwdx--nxI52ieeua3lkbBUYXU1MpM&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    41→    41→    Kurikulum 2021 terdiri atas matakuliah wajib dan matakuliah pilihan. Semester 1. Kode, Nama Mata Kuliah , Sifat, SKS. FIU211101, Pendidikan Pancasila, Wajib, 2. Read more
+    42→    42→[7] Teknik Geomatika - Institut Teknologi Sepuluh Nopember
+    43→    43→    URL: https://www.google.com/goto?url=CAESkgEBxCJF10ow7BFpUHyWUuD-bftzshQwVtaKNzLy7kXPN8djyAdgsegZvQW9y92WgF_qUtUTmCSMny2R43EikyB91q8um_kd5zWFhtEVUFolib9aOhkXoex8LfnFu9V6dmWotmwsc7McaEq_vbRiXp4Kr-5FozQtmvZaUWM3lnqWNPDVVTtlPT5ePjcq7ZJcqKTFig&gsessionid=YfItR_Q0wmN2nk_x9CkDQZPwt9we0XsvOJnCaVaMpiEJJ_sZ30nPwg
+    44→    44→    Mata Kuliah yang dipelajari. Kalau kamu mengambil jurusan Teknik Geomatika , beberapa mata kuliah yang akan kamu dapatkan yaitu Pengantar Geomatika, Pemrograman ... Read more
+    45→    45→
+    46→    46→====================================================================================================
+    47→    47→QUERY [karst]: Karstologi UGM mata kuliah karst Indonesia studi
+    48→    48→====================================================================================================
+    49→    49→
+    50→    50→====================================================================================================
+    51→    51→QUERY [mkt]: Mata Kuliah Wajib Umum Pancasila Bahasa Indonesia mahasiswa S1 kurikulum nasional
+    52→    52→====================================================================================================
+    53→    53→
+    54→    54→====================================================================================================
+    55→    55→QUERY [pdf-ugm]: kurikulum ilmu geografi UGM PDF silabus buku pedoman
+    56→    56→====================================================================================================
+    57→    57→
+    58→    58→====================================================================================================
+    59→    59→QUERY [pdf-uny]: buku pedoman akademik FIS UNY pendidikan geografi PDF
+    60→    60→====================================================================================================
+    61→    61→
+    62→    62→====================================================================================================
+    63→    63→QUERY [pdf-upi]: buku pedoman akademik pendidikan geografi UPI PDF kurikulum
+    64→    64→====================================================================================================
+    65→    65→
+    66→    66→====================================================================================================
+    67→    67→QUERY [pedoman]: buku pedoman akademik fakultas geografi PDF kurikulum SKS
+    68→    68→====================================================================================================
+    69→    69→
+    70→    70→====================================================================================================
+    71→    71→QUERY [rps]: Rencana Pembelajaran Semester Geografi RPS PDF capaian pembelajaran
+    72→    72→====================================================================================================
+    73→    73→
+    74→    74→====================================================================================================
+    75→    75→QUERY [s2-ugm]: Magister Ilmu Geografi UGM kurikulum mata kuliah program studi
+    76→    76→====================================================================================================
+    77→    77→
+    78→    78→====================================================================================================
+    79→    79→QUERY [s2-ui]: Magister Ilmu Geografi UI program studi kurikulum
+    80→    80→====================================================================================================
+    81→    81→
+    82→    82→====================================================================================================
+    83→    83→QUERY [s2-upi]: Magister Pendidikan Geografi UPI kurikulum
+    84→    84→====================================================================================================
+    85→    85→
+    86→    86→====================================================================================================
+    87→    87→QUERY [s3]: doktor ilmu geografi program doktor geografi Indonesia universitas
+    88→    88→====================================================================================================
+    89→    89→
+    90→    90→====================================================================================================
+    91→    91→QUERY [ugm]: Fakultas Geografi UGM program studi sarjana kurikulum mata kuliah semester
+    92→    92→====================================================================================================
+    93→    93→[0] Mata Kuliah dan Kurikulum – Calon S1 – pw.geo.ugm.ac.id
+    94→    94→    URL: https://pw.geo.ugm.ac.id/mata-kuliah-dan-kurikulum-calon-s1
+    95→    95→    Kurikulum yang berlaku di program studi S1 Pembangunan Wilayah saat ini mengacu pada Kurikulum Tahun 2022. Mahasiswa wajib memenuhi syarat minimal 144 SKS ... Read more
+    96→    96→[1] Kurikulum - PRODI KARTOGRAFI DAN PENGINDERAAN JAUH
+    97→    97→    URL: https://www.google.com/goto?url=CAESYQHEIkXXptK8WldOGpoa55_rOQgmi77N8nwvpU1Zs3Q5mdKvi_1SylLkvWyNo-8wyuM-OBtAiUyHlBSEc9alPEx3AksXwpGzfIraJF7BPVk9BZbzHSEaYd9EfCjB2EP8PRc&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+    98→    98→    Sep 29, 2022 — Kurikulum PSKPJ dirancang untuk ditempuh selama 8 semester (4 tahun) dan saat ini program studi menerapkan 2 jenis kurikulum yaitu kurikulum ... Read more
+    99→    99→[2] Mengenal Program Studi Sarjana Fakultas Geografi UGM Sesi #3
+   100→   100→    URL: https://www.google.com/goto?url=CAESaAHEIkXXCiTXchnKNCnLOC4Ddg6WQkXCiMoMSwv-Jt8vLn7z7gR82L-p0zYckmyY_z_0tdnKGJnlahhnmvrbxjibUTcRcSO05NGOmyZEEOZIdOWLuTM0VtoTVcp6NeAf9FyYANp862ct&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   101→   101→    Mengenal Program Studi Sarjana Fakultas Geografi UGM Sesi #3 @FakultasGeografiUGM 12 likes 194 views Streamed 4y ago. Mada•4.7K views 2:19:45
+   102→   102→[3] Panduan S1 Kartografi UGM 2023 | PDF
+   103→   103→    URL: https://www.google.com/goto?url=CAESuAEBxCJF1wIdq8vNuRPnNjl8XxrOMr5NG-BMvNjXm_RMRR1ULwqYtHzMR5pPQh1J_SEHdc29kcnvX2BHujqjs80_ZY9aHKJCftGTJGvcBEzo6ZbpJ6t0lhHa7H9KMwVGRYE0wbylYvq7pby5UjXNHpbs-NfUqHpzBzsmfwdczTyXfKXQe7X6pWVyGcvpRh4dLShzTs9dQmNDd3ZqMMzCBQaJbgg0K6RtB3MpCHLih85_XLJK3JfkCx4e&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   104→   104→    Kurikulum untuk Program Studi Kartografi dan Penginderaan Jauh dirancang untuk ditempuh selama 8 semester (4 tahun).
+   105→   105→[4] Geografi Lingkungan di Universitas Gadjah Mada
+   106→   106→    URL: https://www.google.com/goto?url=CAESsQEBxCJF177TLvg2goUktqtsR7kkMG5UBhr_tiHHTvDLIlYvrKIEySpyT5kwGLeDBIebD7H_Clbjup5AcQlJThmt_0_JVzjdsgjXaik7lRiHGQwSeejDATZyew08Tp4uj29k2mmD1Z0szPJFX0YbhQVLaii2FWa2mfTYNaSkU2CM3k-u2RBl4dNOB0khen7WQVIHbBsMfUFQYbLZQIeXlTzpZ_FqR2EvrPbrPXq3FmHscsI&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   107→   107→    Susunan studi 8 semester Mata kuliah per semester . Semester 1· 12 mata kuliah . Panduan Kurikulum 2022 Program Sarjana Fakultas Geografi ,
+   108→   108→[5] Mengenal Program Studi Sarjana Fakultas Geografi UGM Sesi #1
+   109→   109→    URL: https://www.google.com/goto?url=CAESaAHEIkXXuaxe9p08pFeChoLRqgQ6EW5-lwfGu11vp3EPx2r7MXcN8FpZqPsJBwm_sqVvYLA4V8ciSTGmE_eehGJrDaHVCMMdzDL9uHy1NmwfQeI1l3v-5sRfgEKiz7fDnpV8RoVotsxg&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   110→   110→    Go to channel Fakultas Geografi UGM · Mengenal Program Studi Sarjana Fakultas Geografi UGM Sesi #2. Fakultas Geografi UGM •290 views · 1:20:36.
+   111→   111→[6] Fakultas Geografi UGM - Daftar Jurusan dan Daya
+   112→   112→    URL: https://www.google.com/goto?url=CAESeQHEIkXXHZILeuzgi9xfQFEybbx9RbNuOLQEv819v0Drk9K7thRPWqi3Prcf4iVY9pHsFpPPK71D2Aed4m18aKkYL0De0EGzlDgYIv3VLph4L0nJUpFDnHGAdWRHOlIRQkdZ2aL-C-T0WJxT8K48Ea1HDiqXC0DpzKk&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   113→   113→    Apr 5, 2022 — Untuk dua jurusan/ program studi jenjang S2, ada Program Studi Geografi dan Program Studi Penginderaan Jarak Jauh. Sedangkan di jenjang S3, cuma ... Read more
+   114→   114→[7] panduan akademik - program sarjana tahun 2018
+   115→   115→    URL: https://www.google.com/goto?url=CAESmAEBxCJF19JYY6Fh9OVkuKPR4Url_q4xahbfkbrnwWvU4_gJPzRHOAnhEEu2_8n0ZdSCWjl0N_779dRP664L8O9-Bsgc9VvZrPBHkc0jMs01rG8vcDRdLwLOiWB_YOoVdA6LjIWmHbyGv3zpBWgZXxO9u4Y6n7r3L1EZoSNeOnB8rGnGm4QOy8YCL_tpMARMLkD3hNYKrkdTrA&gsessionid=9wa1AfV0PoeqyCfnsFFdArG5If0GcY658_uL1fHYKJ-o9ZQNtBTPEg
+   116→   116→    1) Mata kuliah lintas program studi atau lintas fakultas dapat diambil oleh mahasiswa Program. Sarjana Fakultas Geografi yang telah menempuh minimal 4 semester . Read more 153 pages
+   117→   117→
+   118→   118→====================================================================================================
+   119→   119→QUERY [ugm-geomatika]: Teknik Geomatika UGM kurikulum mata kuliah semester
+   120→   120→====================================================================================================
+   121→   121→[0] Struktur Kurikulum – Departemen Teknik Geodesi
+   122→   122→    URL: https://geodesi.ugm.ac.id/struktur-kurikulum
+   123→   123→    Kurikulum 2021 Program Studi Sarjana Teknik Geodesi Departemen Teknik Geodesi FT- UGM direalisasikan sebesar 144 SKS yang diselenggarakan dalam 8 semester . Read more
+   124→   124→[1] Struktur Kurikulum Prodi Magister Teknik Geomatika
+   125→   125→    URL: https://geodesi.ugm.ac.id/prodi-magister-teknik-geomatika-struktur-kurikulum
+   126→   126→    Jul 3, 2023 — Mata Kuliah PMTGM direncanakan dengan lama pendidikan empat semester . Mata kuliah tersebut dijadwalkan dalam 4 (empat) semester ,
+   127→   127→[2] Kurikulum Magister Teknik Geomatika UGM | PDF
+   128→   128→    URL: https://www.google.com/goto?url=CAESmwEBxCJF17BoTZKzv5ZtSHGS99yDIrsusQaphKhvJYQg4nOzBG0-y8hFfhUnEftOYO1y1lkurpNU_uTEzkXM95096QJfzQq_GjCvjNmwede2tfxXFsGUDZnhWlHmhdxXskf_rbYEHJmKdWM-erGnDfE5D3JXrYncl82aiXOT8_0mCTVoA-Fggy-DNjzSj7Yn58AHM0YX8ZSEYAh1UA&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   129→   129→    Mata Kuliah PMTGM direncanakan dengan lama pendidikan empat semester . minimum 40 (empat puluh) SKS, dengan rincian kuliah wajib, Mata kuliah tersebut ...
+   130→   130→[3] KMTG FT UGM (Teknik Geodesi) on
+   131→   131→    URL: https://www.google.com/goto?url=CAESZAHEIkXXlzFqwL-tFgkjcO_67aHOjDrZUQIs6aGVb9wGe2dlHeXkE024lK9WM_piw0hJ60rguIbhxhBvnRidRAz3W3pFmwMsBIKosFiXC9OwV7fjdCLqts8J-OrUfS4BrrkX_hU&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   132→   132→    [PERALIHAN KURIKULUM 2021 KE KURIKULUM 2026 DTGD FT UGM ] Hallo mahasiswa Teknik Geodesi. Perkuliahan semester Gasal 2026 akan segera dimulai. Read more
+   133→   133→[4] Kurikulum Teknik Geodesi UGM 2016 | PDF
+   134→   134→    URL: https://www.google.com/goto?url=CAESgQEBxCJF1ykjwXi6bnmvjk6KjOzAxjrafAOHRSRKRD0omm8kM2fBdqjeIvtcaEdsu1UFBiwauKosG2KYD0L273FzmApdxRnJKedGkpOEcLtXzL1MYvxNnO7R6908Ua9kMq7mcthV8pC2oQxCvaYg1_n6DiPENGOQUQMlzHUJprHB0ts&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   135→   135→    Teknik Geodesi UGM menggunakan Kurikulum 2016. Kurikulum 2016 Program. SKS yang diselenggarakan dalam 8 semester .
+   136→   136→[5] Prodi Sarjana Teknik Geodesi New
+   137→   137→    URL: https://www.google.com/goto?url=CAEScwHEIkXXh1oI_3TB0dTZINHmXXH3za0Gp67qyjJZrlIbJmj8PTby__UkR9MtnAXyf-Y4xu0WtapvhMwy0lh2GAv29ynBqSnKoFmqWcErq54ppOAd5HPWayMbcY_MSyC91JKDNFtQiuga0GD-Iqsm95CdwpQ&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   138→   138→    Setidaknya 132 SKS wajib (69 mata kuliah ). dan 12 SKS pilihan (ditawarkan dari total. 57 SKS yang didistribusikan dalam 31 mata . kuliah pilihan) harus dicapai ... Read more
+   139→   139→[6] Kurikulum - Departemen Teknik Geomatika
+   140→   140→    URL: https://www.google.com/goto?url=CAESigEBxCJF1zYXPDdbZCmvXBL4iIREBFUxTfysI0jlmoWDj8kbAbl08cSBe6yQf6RN6caqV8JTyoVu1dfWH4t3kYb5sNHNDub0zMeJdGyYgP1OSFoeEFN5ZGI9hbfbf1izPjfZcyzPFmRakssBnqy_3ym9Vlx8G5UMslRlfso_r9wArW_FyIrYRj_xkSc&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   141→   141→    Struktur Kurikulum ; CM235102, Sistem Koordinat dan Proyeksi Peta, 2 ; CM235103, Pemrograman Data Spasial, 3 ; CM235104, Aplikasi Geodesi Satelit, 2 ; SEMESTER II. Read more
+   142→   142→[7] Kalau nggak paham, artinya perlu kuliah di S2 Teknik
+   143→   143→    URL: https://www.google.com/goto?url=CAESZwHEIkXXCvgf9hwaPmDJ9kvVYUJYLaeiB6lpGGVtwC2AzLCtD4iA_A1qaXExPbtOrwJUrThCy0qfuoDK7lx58cBGLxeJPdQ7SkHakio_-_V--8duPn5A7ny8BhWdMmpagZKBu5qX5d4&gsessionid=SJGta1ZO2TtPScJi5EWjEa4zKCvQozIBPuG1HDR-GIWy-8DPPsAAgw
+   144→   144→    Teknik Geomatika UGM , mari saya ceritakan. Ada sebuah ilmu yang sudah cukup tua umurnya, yaitu Remote Sensing alias Pengindraan Jauh.
+   145→   145→
+   146→   146→====================================================================================================
+   147→   147→QUERY [uho]: Pendidikan Geografi Universitas Halu Oleo kurikulum
+   148→   148→====================================================================================================
+   149→   149→[0] Program Studi S1-Geografi
+   150→   150→    URL: https://fmipa.uho.ac.id/geografi
+   151→   151→    Kurikulum dirancang berbasis riset, praktik lapangan, serta pemanfaatan teknologi geospasial untuk membekali mahasiswa kemampuan analisis keruangan, pemetaan, ... Read more
+   152→   152→[1] Kurikulum – Program Studi S1-Geografi
+   153→   153→    URL: https://fmipa.uho.ac.id/geografi/kurikulum
+   154→   154→    Kurikulum Program Studi S1-Geografi FMIPA Universitas Halu Oleo dirancang untuk memberikan dasar ilmu kimia yang kuat, disertai kemampuan analisis dan ... Read more
+   155→   155→[2] Fakultas Keguruan & Ilmu Pendidikan berhasil
+   156→   156→    URL: https://www.google.com/goto?url=CAESawHEIkXXENjpcP5Bg3moplCA7CSvOTrbJAO0hP6J9VzOpMZLQs59ADtNxePSelGoT3jIcHPgYXmcnvL_CHMRkwp0sNwNNWuBo4pvNwvW_uEbdjzbaTMdiyudyxhZ84kREEIorG8VkgZhMucW&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   157→   157→    Fakultas Keguruan & Ilmu Pendidikan berhasil mendapatkan Akreditasi “UNGGUL” pada Prodi Sarjana Pendidikan Geografi berdasarkan Surat ... Read more
+   158→   158→[3] universitas haluoleo - pendidikan geografi
+   159→   159→    URL: https://www.google.com/goto?url=CAESiwEBxCJF16ufTBFdosO9L3Fyw-HYWmBa3FFNsAxh-dtGZdfmWEgGY78KeUyejpykj6R_g32fUOZna_ZCr4ZXUe-X0ngUnARwgibmC1ExDTV4Wl0AqCKkrNbCtrSXmgBisfw5U1Saqh5hKEkq_WchsW-bV94_ey-GpBYei8H-Dgl_apStEKmDyYGDO62n&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   160→   160→    Kedua jurusan tersebut memiliki kurikulum hanya sampai pada tingkat Sarjana ... Pendidikan Geografi Fakultas Keguruan dan Ilmu Pendidikan Universitas Halu Oleo di ... Read more
+   161→   161→[4] Info Jurusan Geografi di Universitas Haluoleo
+   162→   162→    URL: https://www.google.com/goto?url=CAESewHEIkXXxfNLmQO2i7a4jNT4DCyzsZADLKGHO5DuEduBSRgEPd_gl1t6RXz5ZCsB4bK8eLv_BLzB4XUzV5CfBxsFgUrQjuyc_426HD2zOckSpuScA2SdUinh-_sTHwUqAaEROetRS5KjrYxGtPwg3fxdrF9vwjD7tfmN4g&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   163→   163→    Beberapa mata kuliah yang akan kamu pelajari di jurusan ini antara lain Geologi, Kartografi, Hidrologi, Oseanografi, Ekologi dan Lingkungan, Demografi, ... Read more
+   164→   164→[5] Kurikulum Program Studi Sarjana (S1) - geografi ui - FMIPA
+   165→   165→    URL: https://www.google.com/goto?url=CAESewHEIkXXtSrBCUw8UuJF6_blUZsV_CIghdOEzYPza_Si-qSsoK0tVE09ETJSipZRcalkqi2lSXPrMMP5F0dgZpoN7lNEUq_4xdgaqqvpYOx5_DqFE7zmum8LC2U-_RES3n4IJ0ScCr0INrNHr0MSO32Dyg1EmEazBskoUQ&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   166→   166→    Mata Kuliah Wajib Fakultas ; Berpikir Geografis · SCGE601002 (2 sks) · Handbook – Thinking Geographically · Lesson Plan Book – Thinking Geographically ; Kartografi. Read more
+   167→   167→[6] Berita Fakultas – Program Studi S1-Geografi
+   168→   168→    URL: https://www.google.com/goto?url=CAESbgHEIkXX0mPPYiBwGUfn6C5wKtf63fMifq5tJNY590VmEbRuxSFrGcQsQ6qg0JNMpWvT1VYgm1ZINC2ggo_dmlsB8jYTeCycFTrse9GQR1puIWsRY6UG8kgh2AliOQ8cObBibiopcwSoXguExf0T&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   169→   169→    FMIPA UHO — Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) Universitas Halu Oleo (UHO) melaksanakan kegiatan Workshop Finalisasi Kurikulum Program Studi ... Read more
+   170→   170→[7] Pendidikan Geografi FKIP UHO (@hmjpgeografifkipuho)
+   171→   171→    URL: https://www.google.com/goto?url=CAESawHEIkXXDczPnAw6zxludV-_baVeDyHucZNClsa8tNFg1lDwx9v3Dbp4PSZGOEfKxJ8Quhgph6Mer7ujZ6TgspP1-f1vQESoUCeUpVrRkSsSDNNbP2qAWExRu73dwCYXIw63Xw08Wcxa_Z9C&gsessionid=nGEMDvzjwjsGygpMmluXpIaaONigJlI8xwwuovTqdloozQ1i-FQIgg
+   172→   172→    Akun Resmi Himpunan Mahasiswa Jurusan Pendidikan Geografi Fakultas Keguruan dan Ilmu Pendidikan Universitas Halu Oleo . Read more
+   173→   173→
+   174→   174→====================================================================================================
+   175→   175→QUERY [ui]: Universitas Indonesia Ilmu Geografi FMIPA kurikulum mata kuliah sarjana
+   176→   176→====================================================================================================
+   177→   177→[0] Kurikulum S1 - Departemen Geografi UI - Universitas Indonesia
+   178→   178→    URL: https://geografi.ui.ac.id/en/kurikulum-program-studi-sarjana-s1
+   179→   179→    by E UI — Compulsory Faculty Courses ; Land Use Dynamics. Code: SCGE602013 (2 credits) · Handbook – Land Use Dynamics ; Qualitative Methods of Geography. Code: SCGE602005 (2 ... Read more
+   180→   180→[1] Kurikulum Program Magister (S2) - Departemen Geografi UI
+   181→   181→    URL: https://geografi.ui.ac.id/kurikulum-program-magister-s2
+   182→   182→    Kurikulum Jalur Kuliah -Riset (KR) ; 1. SCGE801101. Konsep dan Teori Ilmu Geografi , Mata Kuliah Wajib. Unduh ; 2. SCGE801102. Dinamika Spasial Lingkungan Fisik. Read more
+   183→   183→[2] Kurikulum Program Studi Sarjana (S1) - geografi ui - FMIPA
+   184→   184→    URL: https://www.google.com/goto?url=CAESewHEIkXXzbFNNWoxqlr-1JQyhF88DOCogEJd0Ts7XvQ2hgON3fwLpSJZZX6K1OIQ6dqibjyRQV3613n5dOKUAomOgT0HCXIT3tyvFu70vqp_LfCmoo8UOo38nz_jjLgyU2Gw5cAd6QMXGnAYwwrbpMkW4RcXEzaSFaryTQ&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   185→   185→    Mata kuliah fakultas yang menyajikan pengetahuan dan pemahaman ilmiah dasar sesuai dengan karakteristik ilmu - ilmu dasar, terdiri dari Fisika Dasar (2 sks) ... Read more
+   186→   186→[3] Departemen Geografi - FMIPA UI
+   187→   187→    URL: https://www.google.com/goto?url=CAESVwHEIkXXX1mcjfNn_SFTZqKF6UNgl-gMWhjFK8h382oT3YMVTYh74_wQSgTabykMU0pybEqt17w8PM-R0tLYl0o7-5ehYP3rm0lNdoa91gg6YFk2EgfOrg&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   188→   188→    Untuk menjadi pusat unggulan dan rujukan nasional dalam bidang Ilmu Geografi yang mampu berkontribusi di tingkat global dalam mendukung pembangunan ... Read more
+   189→   189→[4] Halo, Sobat UI! Mari kenalan dengan salah satu program
+   190→   190→    URL: https://www.google.com/goto?url=CAESyAEBxCJF1-5dXGAZ8UHF7Z4C_tm5QickVwXn-M3CYRE4MLrMZ_E94cAh7nd75GS5KTYZkUHT0IFFkEzEsuz-be_3X6QDnfs9HY4qSSU9lnpjHpZE_AVSIgU1H4ikxEfs1W3SBZi8NW1qAwfmFZksC83X3ZnMGG_b-LZltrBnwE_LQ0P6vEOAsttgEaCVPpftmOkhxFwrAiDZg09ZhjwbeXcVAURu3DHWt2gUTP8U5aGjh9o1Q3BtKyiPOi9mYlMvbcL7dUmijYU-Og&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   191→   191→    Program Studi Doktor Ilmu Geografi FMIPA UI resmi dibuka! Program Studi Doktor Ilmu Geografi FMIPA UI membuka peluang bagi para calon saintis ...
+   192→   192→[5] Kurikulum Geografi FMIPA UI 2005 | PDF
+   193→   193→    URL: https://www.google.com/goto?url=CAESgQEBxCJF19RBh93yKVsd0PRbDkH45rVTCUH9ojVPsv0_g8AvkjgKPBPWoh7ZtJYQcTZ2U07hTBpaor98Vcvde90gijUUj8Tz8R464Hvkt3HgT0G5I1zw5xvspACvetnOvu_bgYI5X8x8zUL2AWL1Z5MEKQByVSlzUCrP1IH1q-U39FE&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   194→   194→    Mata Kuliah di Departemen Geografi dikelompokkan atas: · 1 GEO 40512 Metodologi Penelitian Geografi 2 Wajib · 2 GEO 30234 Sistem Informasi Geografis 2 Wajib · 3 ... Read more
+   195→   195→[6] Departemen Geografi UI (@geografi_ui)
+   196→   196→    URL: https://www.google.com/goto?url=CAESaQHEIkXXTNvY8zq0gbEQNDkgNzg020cPLZcmXaaLNnywMO0azuALSWUGGc3xY9Sh7Huoq_yszRIZ6XySEz_MnAUd6kG3i66CO9W5Md8RR2v4DamVE_AeFQv3Z-24zEQKcnoHWyxO4y3iVQ&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   197→   197→    Halo, Sobat Geograf 👋🌍 Ingin tahu lebih dalam tentang bagaimana cara pandang dan analisis keruangan dalam geografi ? Departemen Geografi FMIPA UI bersama ...
+   198→   198→[7] FMIPA UI Luncurkan Program Kelas Internasional Melalui
+   199→   199→    URL: https://www.google.com/goto?url=CAES0AEBxCJF1zXPyo85VpPFFkSXnd7aTUIc-ElvjXyggXORhL0dJoBlvhmS06dW-93ZXrmzAs5did8ssOyKOcOFbxoTMfMcjibho20KioaQdx_w-v1h4jWyFeAy5tBUuKjLP2wHmBU1Gqr8WDDsKCCiKXDTPaHg2lYNJwGZhYROm8rwYeU9kWDKv-MytmNoM97ojMoFW8EKDVPDhjqVPzFlqv30gThuD6Buk4lEB2F4Pckoz8fXL2dcv-0uxQca1iXFXKK6xWh0HPN67yppsxxEM-54&gsessionid=y-3mQmnsUVLpBbpkMVT4I6Se5HLD2Euq47t6Ppqn22_VK_k0uFpAHw
+   200→   200→    Nov 23, 2025 — Program ini menjadi kelas internasional pertama di FMIPA UI dengan kurikulum berstandar global melalui kolaborasi dengan dua universitas riset ... Read more
+   201→   201→
+   202→   202→====================================================================================================
+   203→   203→QUERY [ulm]: Pendidikan Geografi Universitas Lambung Mangkurat kurikulum
+   204→   204→====================================================================================================
+   205→   205→[0] KURIKULUM - PROGRAM STUDI GEOGRAFI
+   206→   206→    URL: https://geografi.ulm.ac.id/kurikulum-2020-2
+   207→   207→    Dengan pendekatan interdisipliner, kurikulum ini mengintegrasikan aspek fisik dan sosial dalam kajian geografis serta menerapkan teknologi geospasial terkini ... Read more
+   208→   208→[1] Pendidikan Geografi ULM - Universitas Lambung Mangkurat
+   209→   209→    URL: https://pendgeografi.ulm.ac.id
+   210→   210→    Capaian Pembelajaran Lulusan. Kurikulum. Kurikulum. Kurikulum 2020 Kurikulum 2025 · Konseling Akademik dan Rencana Studi · Mekanisme Banding Nilai · Aktivitas ... Read more
+   211→   211→[2] Pendidikan Geografi FKIP ULM (@pendidikan.geografiulm)
+   212→   212→    URL: https://www.google.com/goto?url=CAESbgHEIkXXZSwYr8rO3ELRX2XX-RK_ZfqKa9kIgrkfv7qO-7UB63TDGakrM4m5xjs4beRIH5DT-Lwykn_hF8SM65vjeQscAxixKr6yXbzbrRwqPAlu11gkUbeH_odV5htA0QFxpq7IjgA2E91DSkgB&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   213→   213→    Akun Resmi Jurusan Pendidikan Geografi Fakultas Keguruan dan Ilmu Pendidikan ULM . Kemahasiswaan : @himapendgeo.fkipulm. Read more
+   214→   214→[3] jurusan/program studi geografi
+   215→   215→    URL: https://www.google.com/goto?url=CAESmgEBxCJF1waZGrYXelpqe9YUtxCwoaTREtlZY5xWcJ-dlrekg5mTA4OWIOJJ3_4L-yDGYuW24J261xhjUj7epFHpSXlO0Z82rKD1dhr1rst0D1vbqHSiN9xmSiSmD_W5vl2EAE_gAtAN_zANwG5XNL9mfNKrVlrL05lGSDRIiEkzpX07KYFpNZE9YheuXC8ZWrXHVnRkNNo_Qm2U&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   216→   216→    UNIVERSITAS LAMBUNG MANGKURAT . FAKULTAS ILMU SOSIAL DAN ILMU POLITIK. KURIKULUM PROGRAM STUDI S1 GEOGRAFI ANGKATAN TAHUN 2019 ... DGPW712 Kompetensi Pembelajaran ... Read more 2 pages
+   217→   217→[4] Struktur Kurikulum - Pendidikan Geografi
+   218→   218→    URL: https://www.google.com/goto?url=CAESdAHEIkXXzKONhWaVnumpLGQy3Up8vKwVnc-XXkAWOt3Dyym0GSHXNxhK_3yhhN5lpVGQDmKlZNh2idV_PivzggTF3rJuhHfJ9IY0QO4Pav4mWrdueRVLu_e_j4ShPm7CWND2AmIkJ8LPslNxfgAGzEROQ4ok&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   219→   219→    No. Kode. Mata Kuliah. SKS. Status. Prasyarat. W. P. Semester 1. 1. 8720202018. Pendidikan Pancasila. 2. w. 2. 8720202011. Bahasa Indonesia. Read more
+   220→   220→[5] Sejarah | Pendidikan Geografi FKIP ULM - WordPress.com
+   221→   221→    URL: https://www.google.com/goto?url=CAEScAHEIkXXEA-e2wrHf4epDDw62oIfc1AK97rRiefYH1tDzQtXkflgbXpxzlNhwrqM6-fYJ6Yk7OERSpqVbdhQ4CAANBOeZA1aBLOCz8ca3xrNPm00HaPB7vXfrBKAek57tLse91ir6ChRDIXh8kzzKVk&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   222→   222→    Fakultas Keguruan dan Ilmu Pendidikan Universitas Lambung Mangkurat (FKIP UNLAM ) ... Kurikulum · Perkuliahan · Peta Kampus · Profil · Sejarah · Pimpinan · Visi dan ... Read more
+   223→   223→[6] universitas lambung mangkurat - geografi
+   224→   224→    URL: https://www.google.com/goto?url=CAESigEBxCJF17tqsg_05VipPJ7MEwGokJ3oY8aDPgAx9Pd9Fa24Um4E0vcj-jQDJw2hNFBCLzhtht5fzH8fNUaVoExA8GUa6wx6hu3LNzEWXrgnkt0ppuS61btbYZpzBFS0D84iNgHN6X9XN56Z5-LkrckN8ugac7J3Xb4Vq6JkbpDXibqJ6gJsnsN2gNk&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   225→   225→    Program Studi S1 Geografi merupakan salah satu program studi di FISIP ULM yang digagas sejak Tahun 2018 melalui Surat Keputusan Rektor ULM No. 429/UN8/OT/2018 ... Read more
+   226→   226→[7] SIGEO ULM | Beranda
+   227→   227→    URL: https://www.google.com/goto?url=CAESUwHEIkXX1GjrLh0EJ0QbYmxqAE4rSROox9_nRNeso6LrHNNm0of9C1jAdZDvddgckMELY_JiekpPnm5NuLflxAL3mLqIIyDuoTHTRtRmWaGpjkss&gsessionid=5hTEjFGkoW-XAUqN3Nk5STOJ3SSpcy6XFwf4v3zBoNQDDp_L2qOapQ
+   228→   228→    Selamat Datang. di SIGEO ULM, Sistem Informasi Tracer Study Program Studi Geografi , Fakultas Ilmu Sosial dan Ilmu Politik, Universitas Lambung Mangkurat . Read more
+   229→   229→
+   230→   230→====================================================================================================
+   231→   231→QUERY [um]: Pendidikan Geografi UM Universitas Negeri Malang kurikulum mata kuliah
+   232→   232→====================================================================================================
+   233→   233→[0] Katalog Prodi S1 Geogra - GEOGRAFI | UM
+   234→   234→    URL: https://geografi.um.ac.id/wp-content/uploads/2016/06/Katalog-S1-Geografi-2016.pdf
+   235→   235→    Matakuliah ini berisi tentang konsep-prinsip-proses dan gaya geomorfologi, struktur dan stadia geomorfologi, metode dan pendekatan penelitian geomorfologi, ... Read more 105 pages
+   236→   236→[1] Program Studi S1 Geografi UM | PDF
+   237→   237→    URL: https://id.scribd.com/document/480979583/DOKUMEN-KATALOG-PRODI-S1-GEOGRAFI-2018-docx
+   238→   238→    Oct 21, 2020 — ditempuh mahasiswa geografi sejumlah 20 sks dan matakuliah pilihan minat sebanyak 4 sks. Matakuliah pilihan dapat dipilih sesuai minat, lintas ... Read more
+   239→   239→[2] Kurikulum - GEOGRAFI | UM - Universitas Negeri Malang
+   240→   240→    URL: https://www.google.com/goto?url=CAESYQHEIkXXrM48GZ-BZMFshy40Sfm0xB06nY7b7IztzQrXMNu0h_jNdXhppoPoKylP-dBAQNE6Fo8ZZQUasB-ZE7wH1kcSi1MYg_El2H1fRdbRhHlPRlxvhjoHyPx8qbsY9UM&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   241→   241→    Sarjana Pendidikan Geografi Handbook Bachelor Geography Education. Pendidikan Geografi Doktoral Pendidikan Geografi . Pendidikan Kurikulum Sarjana Pendidikan ...
+   242→   242→[3] Departemen Geografi Universitas Negeri Malang (UM
+   243→   243→    URL: https://www.google.com/goto?url=CAESawHEIkXXazPwNFi9XZwMW7oe5LJg_6moAvW9cQEmJskcT63QqXdpliiBZEGDsUr4ydubVxeYnhlRdOOyjGd5ce-71QlFKviH5tTDxD9ehmFPesCDxmDYwn7Y609mns-l3ickW8DlMmkcCf3A&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   244→   244→    Bagian dari kurikulum Geografi Desa dan Kota ini bertujuan untuk mendalami evolusi lanskap urban, morfologi, dan karakteristik urban dalam ... Read more
+   245→   245→[4] Pendidikan Geografi di Universitas Negeri Malang
+   246→   246→    URL: https://www.google.com/goto?url=CAESswEBxCJF1_uT1RXfDgPfmHAIspVkbFBLpiRagbgzeIiV8YCHHjU9tz4BOILh_vTFwvtT0O_SqgJgrK5IbX8zArWp17O-25wf0PAfnorbBgV7Z_V1MJtznH8iRjg4dXHp7KewrSgcAEY4v2wrklFwc4TX2uPy_ggnHcmT5k8WkbZ576f-4S-vG49Ln5Y2J_2mJLwc2F1rkNIv778l0neLFKHMGzHwvpGHDS2jvZqa7rasr4m8xQ&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   247→   247→    Mata kuliah per semester · PGEO236003. Geografi Sosial dan Budaya. Wajib. 3 SKS · PGEO236002. Geologi dan Geomorfologi. Wajib. 3 SKS · PGEO236004. Hidrologi. Wajib. Read more
+   248→   248→[5] PKKMB UM 2021 Video Pengenalan Jurusan Geografi (FIS)
+   249→   249→    URL: https://www.google.com/goto?url=CAESaAHEIkXXChn20jZXKV_7AzPAY23f83i39EoQGpKyjLTVflSD8Z7x2WS7NK65SK1CKp5p_4J5DIs-cKZlWvt5yPPFUNF-WfeIjSIj-lb0ivHEjwPJyOt2LNJh-TzWUdz-dxgWiQK32zuQ&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   250→   250→    Video ini berisi tentang deskripsi Jurusan Geografi , salah satu Jurusan yang ada di Fakultas Ilmu Sosial (FIS). Di dalam video ini, ...
+   251→   251→[6] Info Jurusan Geografi di Universitas Negeri Malang
+   252→   252→    URL: https://www.google.com/goto?url=CAESgAEBxCJF1-Uegf0S7xA_BT5m-g_dT-hwKkiFgMN5oe8PnsTVLriT8taY6zdaBruzfj67lZL-B2uG0lQaalKaWWP7S8fejhFQ6loNhfGJ29OpfTkQjbtJ9rkhOxm4btBRkv9VvsI-WhYPh3-Ig_Fl4p7bycQqP6JZBcBC7miAQyO6oQ&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   253→   253→    Mata Kuliah yang dipelajari. Beberapa mata kuliah yang akan kamu pelajari di jurusan ini antara lain Geologi, Kartografi, Hidrologi, Oseanografi, Ekologi dan ... Read more
+   254→   254→[7] S2 Pendidikan Geografi - Sekolah Pascasarjana UM
+   255→   255→    URL: https://www.google.com/goto?url=CAESgwEBxCJF1wNJQQA8EDlf8hdbq9ihP0wdukiUkgHH1h-khaBjLxhMonbTxX3a7L72ENMvZoSaT4E2FpgbI6YTA1pVpwhWdeB8_a8dkf2YVX7nUqmn4PT6xm65FCL8h6iowprgHdo1k-pgzdfZ10HL6blXqXR-qqK3x3m1PvigiR46CP7Ghw&gsessionid=8e5rdB0yw4LH3rwoEcmo22fK40NQaIK3qW2fFuIsDH0A7e4DHWT5ow
+   256→   256→    STRUKTUR KURIKULUM · Tabel 1. · DESKRIPSI MATA KULIAH · MKPS 801 Landasan Pendidikan (2/2) · Matakuliah ini membahas pendidikan sebagai sistem yang kompleks yang ... Read more
+   257→   257→
+   258→   258→====================================================================================================
+   259→   259→QUERY [uncen]: Pendidikan Geografi Universitas Cenderawasih kurikulum
+   260→   260→====================================================================================================
+   261→   261→[0] Fakultas Keguruan dan Ilmu Pendidikan
+   262→   262→    URL: https://www.uncen.ac.id/fakultas/fkip
+   263→   263→    Fakultas Keguruan dan Ilmu Pendidikan · Program Studi Pendidikan Geografi · Program Studi Pendidikan Sejarah · Program Studi PPKN. Read more
+   264→   264→[1] Kurikulum - Pendidikan Geografi - UNY
+   265→   265→    URL: https://s2pmpg.fisip.uny.ac.id/id/kurikulum-1
+   266→   266→    Mar 25, 2024 — Kurikulum Kurikulum Primary. Digital Pembelajaran Geografi 1) Kurikulum dan Pembelajaran Geografi 3) PGO6325 Strategi Pembelajaran Geografi 3)
+   267→   267→[2] Struktur Kurikulum - Pendidikan Geografi
+   268→   268→    URL: https://geo.fisipol.unesa.ac.id/page/struktur-kurikulum
+   269→   269→    No. Kode. Mata Kuliah. SKS. Status. Prasyarat. W. P. Semester 1. 1. 8720202018. Pendidikan Pancasila. 2. w. 2. 8720202011. Bahasa Indonesia. Read more
+   270→   270→[3] STRUKTUR KURIKULUM JURUSAN PENDIDIKAN
+   271→   271→    URL: https://www.google.com/goto?url=CAESlAEBxCJF15RrVduVcZi0RDdL13Z0f-6iegyhNstGODdBwK82aXzM3_-EZXw6ar3I2l-kkxOa4wLvwR2oC_VsObX3pT-yLQ7cOoGrpq_MpybR5viyKtqxli5C0WQW4rWCOjpo6LGzMtLpwvArOeo7du6MNxGFXB1A2k0rXijxXvUZDJ3myZL4D3AmxBBXIXlhaPSgtsY7&gsessionid=mJv-jO0IeUdVIRRn9Jxs6UiaVhaXDoNy0hXdAKZybmo51h6PO8DLww
+   272→   272→    TEKNOLOGI INFORMASI 2. STRUKTUR KURIKULUM JURUSAN. KURIKULUM /UMUM (KW) GEOGRAFI REGIONAL NEGARA-NEGARA BERKEMBANG. PRAKTIKUM SISTEM INFORMASI GEOGRAFI (SIG) ... 4 pages
+   273→   273→[4] Pendidikan Geografi (S1)
+   274→   274→    URL: https://www.google.com/goto?url=CAESagHEIkXX6bqx0cGc4oqQcZIvJZV8n-HrjbB-7v0O3vwGYVmRfenKZ9quLmNiG1veOKmvfjP7O_qb1CfGDaemIrbtOATvu1UK4zumD0a6FgnKHYMh8wqjkwuLe96MxT1Vk2cUukElIbRVyHo&gsessionid=mJv-jO0IeUdVIRRn9Jxs6UiaVhaXDoNy0hXdAKZybmo51h6PO8DLww
+   275→   275→    Beban belajar yang dapat ditempuh oleh mahasiswa antara 144 – 156 sks yang Masa Tempuh Kurikulum tujuh semester atau 3,5 tahun. Pembelajaran dapat dilaksanakan ... Read more
+   276→   276→[5] Jurusan Pendidikan Geografi FKIP
+   277→   277→    URL: https://www.google.com/goto?url=CAESaAHEIkXXozhApZnlM3Lo_lX7MCAS-ant4s1FOCs1qLsvNiPlywiqzUgtWsumk03kd8bcDTW0vyuJzFqmm4DVYpfSsxUeRT73vAZhU4M30_cFRh3YjkTjKWpouWr7vczLk847syca1ksk&gsessionid=mJv-jO0IeUdVIRRn9Jxs6UiaVhaXDoNy0hXdAKZybmo51h6PO8DLww
+   278→   278→    Paparan Proses Perkuliahan - Jurusan Pendidikan Geografi FKIP. Universitas · views ; Pengenalan, Etika Akademik, Paparan Kurikulum dan Perkulihan ...
+   279→   279→[6] Pendidikan Geografi - Fakultas Keguruan dan Ilmu Pendidikan
+   280→   280→    URL: https://www.google.com/goto?url=CAESaQHEIkXXe9chnLibNRPcvlXntO0UTs_KEq4XlymxXYJuoOScXpBrAdNqN3RhhvGbnyG3G4_e7a0yc-jBQdyV9OaYQcosefrRQzHUCRoyUPMNshWkWh6L6fouEPrQX5y2rGd6VVjf_kMBOw&gsessionid=mJv-jO0IeUdVIRRn9Jxs6UiaVhaXDoNy0hXdAKZybmo51h6PO8DLww
+   281→   281→    Profil Program Studi Pendidikan Geografi . Informasi identitas, legalitas, arah pengembangan, dan profil lulusan Program Studi Pendidikan Geografi FKIP ... Read more
+   282→   282→[7] Pendidikan Geografi (S1) - Universitas Negeri Semarang
+   283→   283→    URL: https://www.google.com/goto?url=CAESaAHEIkXXRRnATEB4ToaSa1obCFWT8ysmpXlUFVF7hJAb0dbVu4WX_Mg1SjHrdVjowLYBeVHDY2H1rcKVwZjzVzU3smZ9qk0hJanMwFb73BGzltSqHu3mgRpuG__DVy15KWMsTuw7Nls0&gsessionid=mJv-jO0IeUdVIRRn9Jxs6UiaVhaXDoNy0hXdAKZybmo51h6PO8DLww
+   284→   284→    Prodi Pendidikan Geografi S1 merupakan salah satu program studi yang berada di bawah naungan Fakultas Ilmu Sosial dan Ilmu Politik (FISIP) Universitas ... Read more
+   285→   285→
+   286→   286→====================================================================================================
+   287→   287→QUERY [unesa]: Pendidikan Geografi UNESA Universitas Negeri Surabaya kurikulum mata kuliah
+   288→   288→====================================================================================================
+   289→   289→[0] Struktur Kurikulum - Pendidikan Geografi
+   290→   290→    URL: https://geo.fisipol.unesa.ac.id/page/struktur-kurikulum
+   291→   291→    No. Kode. Mata Kuliah . SKS. Status. Prasyarat. W. P. Semester 1. 1. 8720202018. Pendidikan Pancasila. 2. w. 2. 8720202011. Bahasa Indonesia. Read more
+   292→   292→[1] Profil Program Studi S1 Pendidikan Geografi Unesa
+   293→   293→    URL: https://sindig.unesa.ac.id/kurikulum/s1-pendidikan-geografi
+   294→   294→    Struktur Kurikulum S1 Pendidikan Geografi Universitas Negeri Surabaya . Kurikulum 2026 S1 Pendidikan Geografi . Semester ke 1. Kode, Mata Kuliah , SKS, Wajib ... Read more
+   295→   295→[2] Kurikulum - Pendidikan Geografi - Universitas Negeri Surabaya
+   296→   296→    URL: https://geo.fisipol.unesa.ac.id/page/kurikulum
+   297→   297→    KURIKULUM KKNI (2017) PENDIDIKAN GEOGRAFI - UNESA. 1. Pengantar Geografi . Pengantar Sos&Antro. Kartografi Dasar. Geologi Umum. Geomorfologi Umum. Read more
+   298→   298→[3] Modul Handbook - Pendidikan Geografi
+   299→   299→    URL: https://www.google.com/goto?url=CAEScAHEIkXXRLQUlMywo-dkPSy51p0YecGS7E24yOl6ooUe-0Ofi60LULZ3BLeDQWSDPLzUpd2hi4xv6EhUkABWDiSK7jDM8CucHX4__eq6fxwwr984kKPnDTGs-K6510WhWRC6gf2FFSJSYOaTSnRYi4w&gsessionid=DDTr8G5OnWhtg_OvpGvDVrQLEhy-IuGIbkHvWLGdreP1pN1kY2JIzQ
+   300→   300→    No. Kode. Mata Kuliah . SKS. Semester 1. 1. 8720202018. Pendidikan Pancasila. 2. 2. 8720202011. Bahasa Indonesia. 2. 3. 8720202181. Filsafat Ilmu. Read more
+   301→   301→[4] Kurikulum S1 Pendidikan Geografi - sindig unesa
+   302→   302→    URL: https://www.google.com/goto?url=CAESggEBxCJF13QgTotaeIeFTs8rBr7C0xTfGAlzCtCVzFnxnaEAnGCGge194akvjmVAuK_tdR3BA1rg2idOeu-9zoX-Mmo6NguUntEgxMZFSPI56LB49cp5UZWBmx-5CbmYrIlDq5OgKoMJLRzrcymYxjIh7EUtVsnhMpFfsAo33FCUKBjs&gsessionid=DDTr8G5OnWhtg_OvpGvDVrQLEhy-IuGIbkHvWLGdreP1pN1kY2JIzQ
+   303→   303→    S1 Pendidikan Geografi UNESA . Semester 1. Kode, Mata Kuliah , SKS. Semester 2. Kode, Mata Kuliah ... UNIVERSITAS NEGERI SURABAYA . Kampus Lidah, Jl. Lidah Wetan, Read more
+   304→   304→[5] Kurikulum - S2 Pendidikan Geografi
+   305→   305→    URL: https://www.google.com/goto?url=CAESdAHEIkXXtmMY6267TmCXSCOw8c4Zi2XwYJkvsv1qsBWUs5yzmAoymg3ehW9J_7Mi5AMWTRW3Ay3w21mnImWhMHNbUpZUNCd0ntK9zFWYBA-8nkLUmtym76vvDsr1hJjM4_gM8lw6trQ1_4DMZ2fBe9VlMCSZ&gsessionid=DDTr8G5OnWhtg_OvpGvDVrQLEhy-IuGIbkHvWLGdreP1pN1kY2JIzQ
+   306→   306→    Kurikulum ; 8. xx3250208. Geopolitik Pembangunan Global dan Nasional ; 9. xx3250309. Pembangunan Wilayah Berbasis Ekologi, Sumberdaya, dan Bencana ; 10. xx3250210. Read more
+   307→   307→[6] Mata Kuliah Geografi Manusia - SIAKAD Unesa
+   308→   308→    URL: https://www.google.com/goto?url=CAESigEBxCJF1-rpXz1ynsgg004d9uGLFKtglNPQ23hniu7DwlKp7WqwW-Fg7bI7T4Ucpq7DOIX363u3dGEwjAo84rodQuJSHc4lE4buB-YeKgBzJ6UZj9lgf8SF7sIcWdKKVZscuWJwsDpdIKlslGXWN4gUiPU7MX1-dsko2Fy8IzEvTxcYQkj1Fxv8MhQ&gsessionid=DDTr8G5OnWhtg_OvpGvDVrQLEhy-IuGIbkHvWLGdreP1pN1kY2JIzQ
+   309→   309→    Deskripsi Mata Kuliah : Sebagai mata kuliah wajib di prodi Pendidikan Geografi , geografi manusia mempelajari tentang hubungan faktor-faktor geografis ... Read more
+   310→   310→[7] PERKULIAHAN LUAR KELAS MATAKULIAH ANALISIS
+   311→   311→    URL: https://www.google.com/goto?url=CAESlAEBxCJF12I3FG1MIzU9pP9HUPFarxZp2QT3CtgW8jnO9Zuo2yMQ_b_Zr8i0C8jvVJA5iYQztLuGcliq4euMw09he4L68izsDUEYuGEhZnUR6C9QHSjAIS2Rit4oR_PERWCq0bXum8OJ2W4ELYkx3IKe9d-IYVW9NBjemjIhmymgACpN8KJPdvq7ab7r_oAKpSGgdss0&gsessionid=DDTr8G5OnWhtg_OvpGvDVrQLEhy-IuGIbkHvWLGdreP1pN1kY2JIzQ
+   312→   312→    May 30, 2025 — Matakuliah Analisis Wilayah merupakan kelompok geografi terpadu dalam kurikulum S1 Pendidikan Geografi Fisipol Unesa .
+   313→   313→
+   314→   314→====================================================================================================
+   315→   315→QUERY [unesa-geografi]: Universitas Negeri Surabaya S1 Geografi prodi FIS
+   316→   316→====================================================================================================
+   317→   317→[0] Pendidikan Geografi | FISIPOL | Universitas Negeri Surabaya
+   318→   318→    URL: https://geo.fisipol.unesa.ac.id
+   319→   319→    Universitas Negeri Surabaya ( UNESA ) Tim mahasiswa dari Program Studi S1 Pendidikan Geografi berhasil meraih Juara Harapan 2 dalam ajang Prodi S1
+   320→   320→[1] universitas negeri surabaya - p. geografi
+   321→   321→    URL: https://masuk-ptn.com/universitas/universitas-negeri-surabaya/p-geografi-2107
+   322→   322→    Setelah IKIP Surabaya berubah menjadi UNESA nama tersebut berubah menjadi Fakultas Ilmu Sosial ( FIS ). LAB. laboratorium SIG dan PJ, Laboratorium Geografi ... Read more
+   323→   323→[2] Prodi S1 Pendidikan Geografi FISIPOL UNESA sukses
+   324→   324→    URL: https://www.google.com/goto?url=CAESZAHEIkXXH9VUXw61Lm2INSxq7i3ZBMbEeoqodzV-8Ugg7xLEoRLa12DZ2tcURvROxu3sWSsoVn_UMCw1hSQvIoWYBxm0DphC0C6cNiJ2VP1qe2DbjYLQRgsmZOhCx1xHPfeskWA&gsessionid=_6o5LHjZrma0PkVKWnqCeGYcAJI26sC5uWZQ30AEqa6sTpM-HkC56w
+   325→   325→    Prodi S1 Pendidikan Geografi FISIPOL UNESA sukses menggelar Guest Lecture “Remote Sensing for Air Pollution” bersama dosen Universiti Sains ... Read more
+   326→   326→[3] SELAMAT DATANG, MABA GEONESA
+   327→   327→    URL: https://www.google.com/goto?url=CAESZwHEIkXXPlhGV0NMelIyP_7QRijIyJCJVLe5lICdPPL_CBxVVZy99ai5IT0dH9J25oX8K_TvoY5J5GVN5XZeFDO95naoTAohpn2eWqvF5MjldzIY_usXIRq5KAKs28OzyQ5vPMty6_Y&gsessionid=_6o5LHjZrma0PkVKWnqCeGYcAJI26sC5uWZQ30AEqa6sTpM-HkC56w
+   328→   328→    Selamat bergabung di Program Studi Pendidikan Geografi , Fakultas Ilmu Sosial dan Ilmu Politik, Universitas Negeri Surabaya . ✨ Mari mulai ...
+   329→   329→[4] Pendidikan Geografi | FISIPOL | Universitas Negeri Surabaya
+   330→   330→    URL: https://www.google.com/goto?url=CAESZAHEIkXXRPdwLX5_dq3_iFGklY6dOEYI0F8kR_Ji68YgNBl1YCyAF4odGh1d-rE7HxO2UHC6PlfKebJ2jO7-qqlB5Wufj72k1fs8KvCxS37aeflctf1GmL-Dv0E73ms5fZQWlZU&gsessionid=_6o5LHjZrma0PkVKWnqCeGYcAJI26sC5uWZQ30AEqa6sTpM-HkC56w
+
+[showing lines 1-330 of 402; use offset=331 with limit to continue reading]

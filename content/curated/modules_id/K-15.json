@@ -1,0 +1,148 @@
+{
+  "code": "K-15",
+  "title": "Geospatial Applications for Disaster and Climate Resilience (Geospasial untuk Kebencanaan dan Ketahanan Iklim)",
+  "nameId": "Geospasial untuk Kebencanaan dan Ketahanan Iklim",
+  "division": "Advanced Geography",
+  "divisionId": "Geografi Lanjut",
+  "level": "S2/S3 postgraduate and advanced S1 elective",
+  "semester": "Typically Semester 1-2 (S2 elective)",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini mengintegrasikan sains geospasial ke dalam siklus penanggulangan bencana dan praktik ketahanan iklim. Mahasiswa membangun alur kerja pra-selama-pasca bencana: pemodelan multi-bahaya (banjir, longsor, tsunami, vulkanik), basis data paparan (exposure) dengan pemetaan penduduk dasimetrik, dan penilaian kerusakan dari citra untuk mendukung PDNA. Materi mencakup pemantauan hotspot untuk krisis kebakaran lahan gambut Indonesia, pemantauan kekeringan dengan SPI dan curah hujan satelit (CHIRPS), kerangka penilaian risiko iklim, arsitektur sistem peringatan dini, dan basis data kerugian. Metode partisipatif, termasuk pemetaan komunitas dan pemodelan 3D partisipatif, menyeimbangkan sistem teknis.",
+  "deepIntroduction": "Praktik kebencanaan modern berdiri di atas satu premis sederhana: keputusan cepat membutuhkan informasi spasial yang benar, cepat, dan dapat dipertanggungjawabkan. Ketika gempa Palu 2018 terjadi, tim tanggap darurat tidak hanya membutuhkan angka korban, tetapi peta likuefaksi, keterpaparan infrastruktur, dan citra pascagempa untuk mengarahkan bantuan. Mata kuliah ini melatih mahasiswa merancang pipeline geoinformatika bencana lengkap: dari model bahaya, basis data paparan, sampai produk informasi untuk pengambilan keputusan komando.\n\nKonteks Indonesia menjadikan mata kuliah ini sangat strategis. Indonesia menghadapi hampir seluruh spektrum bahaya: gempa, tsunami, vulkanik, banjir, longsor, kekeringan, dan kebakaran lahan gambut yang lintas negara asapnya. Institusi nasional (BNPB, BMKG, BIG, MAGMA, Pusat Vulkanologi) telah membangun sistem dan portal data resmi yang dapat diintegrasikan mahasiswa ke dalam analisis. Namun integrasi data multi-sumber menuntut pemahaman teknis dan metodologis yang jujur: model bukan realitas, peta risiko bukan prediksi kejadian, dan pemetaan partisipatif bukan sekadar pelengkap teknis tetapi jalan menuju keadilan informasi.",
+  "objectivesId": [
+    "Menyusun alur kerja geospasial terstruktur untuk keseluruhan siklus penanggulangan bencana",
+    "Mengintegrasikan model multi-bahaya dengan data paparan dan kerentanan",
+    "Memetakan paparan penduduk dan bangunan menggunakan pendekatan dasimetrik dan tingkat bangunan",
+    "Melakukan penilaian kerusakan pascakejadian dan analisis pendukung PDNA",
+    "Memantau hotspot kebakaran dan kekeringan pertanian dengan data satelit",
+    "Merancang sistem peringatan dini dan program pemetaan berbasis komunitas"
+  ],
+  "prerequisitesId": ["SIG", "Penginderaan jauh", "Dasar sains kebencanaan"],
+  "conceptsId": [
+    {"term": "bahaya, paparan, kerentanan", "en": "hazard, exposure, vulnerability", "def": "Tiga komponen risiko: peristiwa berbahaya, elemen yang terpapar, dan kerentanan elemen terpapar."},
+    {"term": "pemetaan dasimetrik", "en": "dasymetric mapping", "def": "Teknik mendistribusikan penduduk dari unit administrasi ke permukiman nyata dengan data penunjang (bangunan, citra)."},
+    {"term": "PDNA", "en": "Post-Disaster Needs Assessment", "def": "Kerangka penilaian kebutuhan pascabencana lintas sektor untuk perencanaan pemulihan."},
+    {"term": "hotspot", "en": "hotspot", "def": "Deteksi termal kebakaran dari satelit (MODIS, VIIRS, Sentinel-3) sebagai indikator titik api aktif."},
+    {"term": "SPI", "en": "Standardized Precipitation Index", "def": "Indeks presipitasi terstandar untuk mengklasifikasikan kekeringan meteorologis pada berbagai skala waktu."},
+    {"term": "sistem peringatan dini", "en": "early warning system", "def": "Sistem empat komponen: pengetahuan risiko, pemantauan-prakiraan, diseminasi, dan kapabilitas respons."},
+    {"term": "prakiraan berbasis dampak", "en": "impact-based forecasting", "def": "Prakiraan yang menekankan dampak yang mungkin terjadi, bukan hanya parameter cuaca."},
+    {"term": "pemodelan 3D partisipatif", "en": "participatory 3D modeling", "def": "Penyusunan maket relief bersama masyarakat untuk menggabungkan pengetahuan lokal dengan data geospasial."},
+    {"term": "basis data kerugian", "en": "loss database", "def": "Rekaman sistematis kejadian dan kerugian bencana untuk analisis pola dan kebijakan (mis. DIBI)."},
+    {"term": "InaRISK", "en": "InaRISK", "def": "Platform penilaian risiko nasional BNPB dengan peta bahaya, paparan, dan kerugian diharapkan."},
+    {"term": "pemetaan komunitas", "en": "community-based mapping", "def": "Pemetaan yang dilakukan dan dimiliki masyarakat untuk kebutuhan mereka sendiri."}
+  ],
+  "theoriesId": [
+    "Formulasi risiko sebagai fungsi bahaya, paparan, dan kerentanan: landasan kuantitatif semua penilaian risiko modern.",
+    "Model tekanan dan peluruhan (Pressure and Release, PAR): kerentanan diproduksi oleh akar-akar sosial, bukan sekadar paparan fisik.",
+    "Teori empat komponen sistem peringatan dini: sistem yang baik gagal bila salah satu komponen lemah.",
+    "Pemikiran resiliensi dalam pengurangan risiko: kapasitas menyerap, menyesuaikan, dan pulih dari kejadian.",
+    "Citizen science dan ko-produksi pengetahuan: data masyarakat yang terstruktur menaikkan mutu informasi risiko."
+  ],
+  "applicationsId": [
+    "Produksi produk peta risiko mengikuti alur kerja InaRISK BNPB",
+    "Pemantauan hotspot kebakaran gambut dan respons asap lintas kabupaten",
+    "Penilaian kerusakan pascagempa mendukung penentuan prioritas bantuan",
+    "Pemetaan banjir komunitas dengan maket 3D partisipatif untuk perencanaan desa"
+  ],
+  "indonesiaExamples": [
+    {"title": "Likuefaksi Palu 2018", "location": "Sulawesi Tengah", "detail": "Gempa 28 September 2018 memicu likuefaksi massal di Petobo dan Balaroa; analisis citra pascabencana (Sentinel-1/2) dan pemetaan cepat menjadi contoh nyata pentingnya paparan tingkat bangunan dan interprestasi kerusakan cepat untuk respons."},
+    {"title": "Karhutla dan hotspot gambut", "location": "Kalimantan Tengah dan Riau", "detail": "Musim El Nino 2015 dan 2019 memicu kebakaran gambut masif; pemantauan hotspot MODIS/VIIRS dan komposit burned area menjadi alur kerja harian lembaga nasional dan menjadi kasus klasik pemantauan bahaya berkala."},
+    {"title": "Banjir Jakarta dan maket 3D", "location": "DKI Jakarta dan pesisir utara", "detail": "Banjir monsun berulang di DAS Ciliwung memicu pemetaan partisipatif komunitas di kampung bantaran; integrasi pengetahuan lokal dengan DEM dan model banjir menjadi praktik kunci ketahanan urban."},
+    {"title": "Peta risiko Merapi dan zonasi", "location": "Jawa Tengah dan Daerah Istimewa Yogyakarta", "detail": "Kawasan Rawan Bencana (KRB) Merapi diperbarui berkala oleh Pusat Vulkanologi; integrasi model lahar-piroklastik dengan paparan penduduk menjadi contoh peta risiko operasional resmi."}
+  ],
+  "internationalExample": "Kerangka Sendai untuk Pengurangan Risiko Bencana 2015-2030 menetapkan target pemahaman risiko (prioritas 1) yang menuntut data kerugian dan peta risiko nasional: kerangka global yang menjadi acuan reformasi DIBI dan sistem peringatan dini multi-bahaya di banyak negara.",
+  "topics": [
+    {"topic_id": "K-15-T01", "titleId": "Pipeline geoinformatika bencana", "introId": "Struktur alur data dan keputusan pada fase pra, selama, dan pasca bencana.",
+     "subtopics": [
+      {"id": "K-15-T01-S01", "titleId": "fase pra, selama, dan pasca bencana", "explanationId": "Fase pra membangun data dan model; fase selama menuntut produk cepat (damage proxy map, peta evakuasi); fase pasca menghasilkan analisis mendalam untuk pemulihan. Alur kerja geospasial harus dirancang untuk ketiganya karena kebutuhan informasi berbeda drastis.", "misconception": "Mahasiswa sering mengira pekerjaan geospasial bencana hanya terjadi saat bencana terjadi; kenyataannya kualitas respons ditentukan oleh persiapan data pra-bencana."},
+      {"id": "K-15-T01-S02", "titleId": "risiko sebagai bahaya, paparan, dan kerentanan", "explanationId": "Risiko = f(bahaya, paparan, kerentanan): model bahaya tanpa data paparan tidak menghasilkan estimasi kerugian. Kerentanan sosial-ekonomi (fasilitas, pendapatan, kelompok rentan) menentukan seberapa besar dampak berubah menjadi kerugian.", "misconception": null},
+      {"id": "K-15-T01-S03", "titleId": "aliran data dan struktur koordinasi", "explanationId": "Sistem komando insiden membutuhkan produk informasi standar (situasi map, dashboards); aliran data dari lapangan, satelit, dan institusi harus dirancang dengan peran dan format jelas untuk menghindari tumpang tindih produksi peta."},
+      {"id": "K-15-T01-S04", "titleId": "logistik basemap dan citra", "explanationId": "Basemap dan citra terkini adalah kebutuhan pertama respons: siapkan basemap offline, lisensi data, dan alur pre/post image pairing (mis. Sentinel-1 sebelum/sesudah) sebelum kejadian."},
+      {"id": "K-15-T01-S05", "titleId": "produk informasi untuk keputusan komando", "explanationId": "Produk respons harus ringkas, georeferensi, dan menjawab keputusan konkret (mana yang disikat dulu, mana yang aman untuk tenda darurat); kompleksitas analisis tidak bernilai bila tidak terbaca pengambil keputusan.", "misconception": "Produk analitik yang terlalu teknis sering tidak dipakai komando; mahasiswa harus melatih komunikasi visual untuk audiens darurat."}
+     ]},
+    {"topic_id": "K-15-T02", "titleId": "Integrasi pemodelan multi-bahaya", "introId": "Model banjir, longsor, tsunami, vulkanik dan integrasinya.",
+     "subtopics": [
+      {"id": "K-15-T02-S01", "titleId": "model banjir, longsor, tsunami, dan vulkanik", "explanationId": "Empat keluarga model membutuhkan data dan asumsi berbeda: banjir hidraulik DEM resolusi tinggi, longsor suseptibilitas berbasis faktor pemicu, tsunami generasi-propagasi-runup, vulkanik simulasi lahar-piroklastik. Memahami asumsi tiap model adalah prasyarat interpretasi peta risikonya.", "misconception": "Memperlakukan semua peta bahaya seakan dibuat dengan metode sama; kelas akurasi dan tujuan tiap peta berbeda."},
+      {"id": "K-15-T02-S02", "titleId": "standar peta bahaya dan InaRISK", "explanationId": "Indonesia memiliki standar peta bahaya nasional (mis. KRB vulkanik, peta banjir InaRISK) dengan tingkat detail untuk perencanaan dan respons; platform InaRISK BNPB menyediakan peta bahaya-paparan-kerugian yang dihitung dengan skenario probabilitas."},
+      {"id": "K-15-T02-S03", "titleId": "penilaian probabilistik versus skenario", "explanationId": "Penilaian probabilistik menghitung kerugian diharapkan tahunan (AAL) dari distribusi kejadian; penilaian skenario menghitung dampak kejadian spesifik. Keduanya berbeda tujuan: alokasi anggaran vs rencana kontingensi.", "misconception": "Menganggap peta skenario 100 tahun sebagai prediksi kejadian tahun depan; probabilitas tahunan tidak bekerja demikian."},
+      {"id": "K-15-T02-S04", "titleId": "analisis tumpang tindih multi-bahaya", "explanationId": "Wilayah dapat terpapar lebih dari satu bahaya (mis. pesisir dekat gunung api); analisis multi-bahaya mengidentifikasi tumpang tindih untuk prioritisasi mitigasi dan menghindari mitigasi satu bahaya yang memperburuk bahaya lain."},
+      {"id": "K-15-T02-S05", "titleId": "validasi model dengan data kejadian", "explanationId": "Model divalidasi dengan data kejadian historis (dokumentasi banjir, takaran lahar, runup tsunami); tanpa validasi, peta risiko hanya hipotesis. Dokumentasi kejadian lokal sering sumber validasi terbaik di Indonesia."}
+     ]},
+    {"topic_id": "K-15-T03", "titleId": "Pemetaan paparan dan kerentanan", "introId": "Dari penduduk administrasi ke paparan tingkat bangunan.",
+     "subtopics": [
+      {"id": "K-15-T03-S01", "titleId": "pemetaan penduduk dasimetrik (konsep WorldPop)", "explanationId": "Penduduk per desa didistribusikan ke grid permukiman menggunakan penunjang bangunan/citra; pendekatan WorldPop menjadi standar global. Hasilnya memungkinkan estimasi penduduk terpapar pada resolusi jauh lebih baik daripada titik pusat desa.", "misconception": "Menempatkan seluruh penduduk di titik pusat desa (centroid) menghasilkan estimasi paparan yang bias besar di desa membentang."},
+      {"id": "K-15-T03-S02", "titleId": "footprint bangunan dan inventaris paparan", "explanationId": "Footprint bangunan (dari OSM, digitalisasi, atau AI) dengan atribut material dan jumlah lantai membentuk inventaris paparan; klasifikasi material (baja, kayu, campuran) menentukan fragilitas pada bahaya gempa."},
+      {"id": "K-15-T03-S03", "titleId": "kurva kerentanan dan konsep fragilitas", "explanationId": "Kurva kerentanan mengaitkan intensitas bahaya dengan probabilitas kerusakan per tipe bangunan; di Indonesia kurva spesifik masih terbatas sehingga praktik menggunakan kurva global dengan adaptasi dan penandaan ketidakpastian."},
+      {"id": "K-15-T03-S04", "titleId": "paparan lifeline dan infrastruktur", "explanationId": "Rumah sakit, jalan utama, listrik, dan air bersih adalah lifeline: paparannya menentukan kapasitas respons. Analisis jalur kritis (mis. jalan satu-satunya keluar lembah) menuntut analisis jaringan."},
+      {"id": "K-15-T03-S05", "titleId": "integrasi dengan data sensus Indonesia", "explanationId": "Sensus BPS memberi atribut demografi per desa yang digabung ke paparan; tautan kode wilayah harus dibersihkan (kode desa berubah saat pemekaran) sebelum join spasial."}
+     ]},
+    {"topic_id": "K-15-T04", "titleId": "Penilaian kerusakan dan dukungan pemulihan", "introId": "Interprestasi pascakejadian, PDNA, dan pemantauan rekonstruksi.",
+     "subtopics": [
+      {"id": "K-15-T04-S01", "titleId": "interprestasi citra pascakejadian", "explanationId": "Citra radar (Sentinel-1) mendeteksi perubahan permukaan tanpa terhalang awan; komposit optik pascakejadian membandingkan dengan baseline. Hasilnya damage proxy map untuk prioritisasi, bukan penilaian per bangunan otomatis.", "misconception": "Mengklaim damage proxy dari radar sebagai penilaian kerusakan per bangunan; produk radar ini indikasi area berubah, bukan klasifikasi kerusakan struktural."},
+      {"id": "K-15-T04-S02", "titleId": "alur kerja pendukung PDNA", "explanationId": "PDNA menggabungkan penilaian kerusakan sektor (perumahan, infrastruktur, ekonomi) dengan kebutuhan pemulihan; geospasial menyediakan inventaris aset terdampak dan prioritisasi wilayah berdasarkan intensitas dan paparan."},
+      {"id": "K-15-T04-S03", "titleId": "klasifikasi kerusakan bangunan (gaya EMS98)", "explanationId": "Skala EMS98 mengklasifikasikan kerusakan struktural G1-G5; pada praktik citra resolusi tinggi mendukung G1-G3, kelas berat membutuhkan verifikasi lapangan."},
+      {"id": "K-15-T04-S04", "titleId": "laporan crowdsourced dengan PetaBencana.id", "explanationId": "PetaBencana.id mengagregasi laporan warga (air, kerusakan) menjadi peta kejadian hidup; data ini valah untuk fase respons dan validasi model, dengan catatan bias lokasi pengguna."},
+      {"id": "K-15-T04-S05", "titleId": "pemantauan rekonstruksi", "explanationId": "Citra berkala memantau kemajuan rekonstruksi (bangunan baru, perbaikan jalan); pemantauan ini memperkuat akuntabilitas program pemulihan jangka panjang."}
+     ]},
+    {"topic_id": "K-15-T05", "titleId": "Pemantauan kebakaran, asap, dan kekeringan", "introId": "Hotspot, kebakaran gambut, dan SPI dengan CHIRPS.",
+     "subtopics": [
+      {"id": "K-15-T05-S01", "titleId": "deteksi hotspot dan fire danger rating", "explanationId": "Hotspot dari MODIS/VIIRS/Sentinel-3 dideteksi dari anomali termal band SWIR-IR; fire danger rating (mis. FFMC komponen FWI) menambah lapisan risiko cuaca untuk antisipasi, bukan hanya deteksi."},
+      {"id": "K-15-T05-S02", "titleId": "perilaku kebakaran gambut dan pemetaan burned area", "explanationId": "Kebakaran gambut menyala di bawah permukaan dan berputar lambat: hotspot permukaan meremehkan luas sebenarnya. Pemetaan burned area (komposit NBR sebelum-sesudah) menghitung luas terbakar lebih andal.", "misconception": "Menjumlahkan titik hotspot untuk menghitung luas terbakar; hotspot adalah deteksi pada saat lintasan satelit, bukan luas."},
+      {"id": "K-15-T05-S03", "titleId": "konteks dispersi asap", "explanationId": "Asap lintas batas (haze) ditentukan angin dan stabilitas atmosfer; model dispersi sederhana berasal dari hutan meteorologi dan data cuaca BMKG. Peta hotspot tanpa konteks angin menghasilkan tafsir respons yang salah."},
+      {"id": "K-15-T05-S04", "titleId": "SPI dengan curah hujan CHIRPS", "explanationId": "CHIRPS menyediakan curah hujan satelit harian 0,05 derajat sejak 1981; SPI menghitung anomali presipitasi terstandar untuk skala 1-24 bulan. SPI negatif berkepanjangan menandakan kekeringan meteorologis."},
+      {"id": "K-15-T05-S05", "titleId": "dampak kekeringan pada sistem padi", "explanationId": "Kekeringan El Nino menggeser jadwal tanam padi dan menurunkan produksi musim; pemetaan kekeringan pertanian menggabungkan SPI, kondisi vegetasi (NDVI), dan kalender tanam untuk penilaian dampak."}
+     ]},
+    {"topic_id": "K-15-T06", "titleId": "Risiko iklim dan peringatan dini", "introId": "Kerangka risiko iklim, prakiraan dampak, dan arsitektur EWS.",
+     "subtopics": [
+      {"id": "K-15-T06-S01", "titleId": "kerangka penilaian risiko iklim", "explanationId": "Risiko iklim menilai paparan terhadap bahaya iklim masa depan (banjir rob, kekeringan panjang) dengan skenario emisi; hasilnya memasuki perencanaan pembangunan (adaptasi), bukan hanya darurat."},
+      {"id": "K-15-T06-S02", "titleId": "konsep prakiraan berbasis dampak", "explanationId": "Impact-based forecasting menjawab apa yang akan terjadi (banjir di kampung X, sirkulasi terganggu) daripada hanya parameter cuaca; dibangun di atas model bahaya + paparan + ambang dampak."},
+      {"id": "K-15-T06-S03", "titleId": "arsitektur sistem peringatan dini empat komponen", "explanationId": "EWS efektif membutuhkan pengetahuan risiko, pemantauan-prakiraan, diseminasi yang dipahami, dan kapabilitas respons; kegagalan pada satu komponen menggagalkan keseluruhan (pelajaran banyak kejadian historis)."},
+      {"id": "K-15-T06-S04", "titleId": "kanal diseminasi termasuk cell broadcast", "explanationId": "Diseminasi multi-kanal (siren, radio, aplikasi, cell broadcast) menjangkau populasi berbeda; cell broadcast memungkinkan pesan ke semua HP di area tanpa jaringan sosial."},
+      {"id": "K-15-T06-S05", "titleId": "integrasi layanan BMKG dan BNPB", "explanationId": "Praktik nasional menghubungkan prakiraan BMKG (bahaya) dengan tetap respons BNPB (paparan); mahasiswa belajar membaca produk resmi dan menyusun integrasi yang konsisten dengan alur kerja lembaga."}
+     ]},
+    {"topic_id": "K-15-T07", "titleId": "Data kerugian dan pemetaan partisipatif", "introId": "Basis data kerugian, pemetaan komunitas, dan etika risiko.",
+     "subtopics": [
+      {"id": "K-15-T07-S01", "titleId": "basis data kerugian dan kerusakan", "explanationId": "Basis data kerugian (mis. DIBI BNPB) merekam kejadian dan dampak secara sistematis; mutu data kejadian menentukan mutu analisis tren risiko nasional."},
+      {"id": "K-15-T07-S02", "titleId": "register risiko tingkat desa", "explanationId": "Register risiko desa mendokumentasikan kejadian kecil yang tidak masuk berita: banjir genangan rutin, longsor mikro; sumber informasi risiko hipolokal yang sering hilang dari data nasional."},
+      {"id": "K-15-T07-S03", "titleId": "pemodelan 3D partisipatif dan pemetaan komunitas", "explanationId": "Maket 3D partisipatif menggabungkan pengetahuan lokal (titik aman, jalur evakuasi riil) dengan DEM resmi; prosesnya sama pentingnya dengan produknya karena membangun kepemilikan komunitas atas peta risikonya."},
+      {"id": "K-15-T07-S04", "titleId": "data terbuka dan interoperabilitas untuk DRR", "explanationId": "Standar terbuka (GeoJSON, WMS, schema kejadian) memungkinkan data lintas lembaga dan komunitas terintegrasi; format tertutup adalah risiko respons."},
+      {"id": "K-15-T07-S05", "titleId": "etika dan keadilan dalam pemetaan risiko", "explanationId": "Peta risiko dapat memengaruhi nilai lahan, akses bantuan, dan citra wilayah; etika pemetaan menuntut transparansi metode, keterlibatan terdampak, dan kehati-hatian publikasi sebelum validasi lapangan."}
+     ]}
+  ],
+  "practicalExercises": [
+    {"title": "Pemetaan paparan banjir dengan data dasimetrik", "task": "Distribusikan penduduk desa ke grid permukiman menggunakan footprint bangunan OSM dan DEMNAS; hitung paparan di dalam zona kelas bahaya banjir InaRISK untuk satu kecamatan; tuliskan ketidakpastian estimasi."},
+    {"title": "Perhitungan SPI dari CHIRPS", "task": "Hitung SPI 3-bulan untuk satu stasiun grid di Jawa Timur dari tahun 2015-2024; identifikasi periode kekeringan El Nino 2015 dan 2019 dan cocokkan dengan berita gagal panen lokal."},
+    {"title": "Analisis deret waktu hotspot", "task": "Unduh hotspot MODIS/VIIRS 2015-2024 untuk satu kabupaten gambut; buat deret bulanan dan diskusikan hubungannya dengan indeks iklim (ONI) tanpa mengklaim kausalitas."},
+    {"title": "Ekstraksi dan integrasi data InaRISK", "task": "Ambil peta bahaya dari portal resmi, reproject ke CRS proyek, dan susun peta tumpang tindih bahaya-paparan dengan disclaimer metode yang jujur."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan penilaian risiko probabilistik dan skenario beserta konteks penggunaan masing-masing di lembaga pemerintah.", "type": "esai"},
+    {"q": "Mengapa penjumlahan titik hotspot bukan metode yang valid untuk menghitung luas terbakar? Usulkan metode alternatif yang lebih tepat dan jelaskan alasannya.", "type": "esai"},
+    {"q": "Rancang sistem peringatan dini banjir kilat untuk satu lembah dengan empat komponen EWS: sebutkan data, aktor, kanal, dan indikator keberhasilan.", "type": "esai"},
+    {"q": "Sebuah desa di dataran gambut menolak dipetakan sebagai wilayah rawan kebakaran karena takut memengaruhi akses kredit. Bagaimana Anda menangani dilema etika ini?", "type": "konsep"},
+    {"q": "Hitung estimasi paparan penduduk untuk dua skenario: centroid desa vs distribusi dasimetrik pada footprint. Jelaskan mengapa hasilnya berbeda dan mana yang lebih dapat dipertanggungjawabkan.", "type": "numerik"}
+  ],
+  "commonMistakes": [
+    "Memperlakukan peta bahaya sebagai prediksi kejadian, bukan sebagai distribusi probabilitas atau skenario.",
+    "Menghitung luas terbakar dari jumlah hotspot alih-alih burned area mapping.",
+    "Memetakan paparan dengan centroid desa tanpa distribusi dasimetrik.",
+    "Mengklaim penilaian kerusakan per bangunan dari damage proxy radar.",
+    "Memetakan risiko tanpa melibatkan komunitas terdampak dan tanpa mendokumentasikan ketidakpastian."
+  ],
+  "conceptualSummary": "Mata kuliah ini melatih pipeline geospasial kebencanaan lengkap: risiko dibangun dari bahaya, paparan, dan kerentanan; pemodelan multi-bahaya diintegrasikan dengan data institusional nasional; pemantauan kebakaran dan kekeringan memakai data satelit operasional; peringatan dini membutuhkan empat komponen; dan pemetaan partisipatif menyeimbangkan teknologi dengan keadilan informasi. Integritas metodologis (ketidakpastian, disclaimer, validasi kejadian) adalah kompetensi inti yang membedakan analis risiko profesional dari pembuat peta kasual.",
+  "textbooks": [
+    "Smith, K. (2013). Environmental Hazards: Assessing Risk and Reducing Disaster (6th ed.). Routledge.",
+    "Wisner, B., Blaikie, P., Cannon, T., & Davis, I. (2004). At Risk: Natural Hazards, People's Vulnerability and Disasters (2nd ed.). Routledge.",
+    "Alexander, D. (1993). Natural Disasters. UCL Press.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley."
+  ],
+  "software": ["QGIS", "Google Earth Engine", "Python", "InaRISK platform", "R"],
+  "competenciesId": [
+    "Menghasilkan produk penilaian risiko end-to-end dengan dokumentasi metode dan ketidakpastian",
+    "Mengintegrasikan aliran data satelit dan institusi nasional dalam satu alur kerja",
+    "Menyelenggarakan lokakarya pemetaan partisipatif yang etis",
+    "Mendukung PDNA dan perencanaan pemulihan dengan analisis spasial",
+    "Merancang peringatan dini yang sesuai kapasitas komunitas"
+  ],
+  "finalCompetency": "Mahasiswa mampu menyusun dan mempertanggungjawabkan pipeline geospasial bencana lengkap dari pemodelan bahaya, paparan, monitoring, sampai produk keputusan dan peringatan dini yang melibatkan komunitas."
+}

@@ -1,0 +1,410 @@
+{
+  "code": "G-03",
+  "title": "Satellite Systems for Earth Observation (Sistem Satelit Observasi Bumi)",
+  "nameId": "Sistem Satelit Observasi Bumi",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini memetakan sistem satelit penyedia data observasi Bumi dengan menghubungkan mekanika orbit, desain sensor, dan kebijakan data. Mahasiswa membandingkan orbit matahari-sinkron dan geostasioner, parameter orbit, serta arsitektur pemindaian whiskbroom dan pushbroom. Keluarga satelit utama dikaji sistematis: Landsat, Sentinel-1/2/3/5P, MODIS pada Terra dan Aqua, SPOT, WorldView, Pleiades, PlanetScope, serta misi hiperspektral seperti EO-1 Hyperion dan PRISMA. Sistem Indonesia mendapat porsi khusus meliputi satelit mikro LAPAN-A2 dan LAPAN-A3, rangkaian satelit Nusantara, dan warisan satelit komunikasi Palapa. Mahasiswa berlatih memperoleh data melalui USGS EarthExplorer, portal Copernicus, dan LAADS, lalu menilai kompromi resolusi, siklus revisita, dan lisensi untuk riset maupun aplikasi nasional.",
+  "deepIntroduction": "Setiap citra yang mahasiswa analisis lahir dari keputusan teknis yang diambil bertahun-tahun sebelumnya: ketinggian orbit, kemiringan, arsitektur sensor, dan kebijakan lisensi. Mata kuliah ini menghubungkan tiga lapisan pengetahuan itu menjadi satu pemahaman utuh. Pada lapisan orbit, mekanika Keplerian menjelaskan mengapa orbit matahari-sinkron selalu melewati suatu lokasi pada jam penerangan yang sama, mengapa satelit geostasioner seperti Himawari-8 dapat mengamati Indonesia hampir menit demi menit, dan bagaimana geometri sapuan menentukan revisita. Pada lapisan sensor, perbandingan whiskbroom dan pushbroom menjelaskan perbedaan mutu geometri antara Landsat dan Sentinel-2, sementara imaging spectrometry membuka era hiperspektral.\n\nLapisan ketiga adalah sistem satelit itu sendiri dan akses datanya. Mahasiswa menginventarisasi keluarga satelit dari warisan Landsat yang arsipnya bebas sejak 1972, konstelasi Sentinel untuk pemetaan all-weather dan spektral, MODIS untuk pengamatan harian, hingga sistem komersial resolusi tinggi. Perhatian khusus diberikan pada sistem nasional: satelit mikro LAPAN-A2 dan LAPAN-A3, arah generasi satelit Nusantara, serta warisan Palapa yang menghubungkan kepulauan sejak 1976. Keterampilan praktis pengambilan data dari EarthExplorer, Copernicus, dan LAADS menjadi bagian tak terpisahkan dari kuliah, karena keputusan proyek selalu melibatkan kompromi resolusi, revisita, dan biaya lisensi.",
+  "objectivesId": [
+    "Menjelaskan jenis orbit dan parameter yang mengatur cakupan serta revisita",
+    "Membandingkan arsitektur pencitraan whiskbroom dan pushbroom",
+    "Mengarakterisasi keluarga satelit multispektral, radar, dan hiperspektral utama",
+    "Menjelaskan program satelit Indonesia dari LAPAN hingga Nusantara dan Palapa",
+    "Memperoleh data melalui portal EarthExplorer, Copernicus, dan LAADS",
+    "Menilai kompromi resolusi, revisita, dan lisensi untuk kebutuhan proyek"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Radiasi Elektromagnetik"
+  ],
+  "conceptsId": [
+    {
+      "term": "Orbit matahari-sinkron",
+      "en": "Sun-synchronous orbit",
+      "def": "Orbit kutub miring yang menjaga satelit melewati setiap lokasi pada jam lokal yang sama sehingga kondisi penerangan citra konsisten antar tanggal."
+    },
+    {
+      "term": "Orbit geostasioner",
+      "en": "Geostationary orbit",
+      "def": "Orbit setinggi sekitar 36.000 km di atas khatulistiwa yang membuat satelit tampak diam relatif terhadap Bumi, memberi pengamatan hampir kontinu atas cakupan disk, seperti Himawari-8 untuk wilayah Indonesia."
+    },
+    {
+      "term": "Whiskbroom",
+      "en": "Whiskbroom",
+      "def": "Arsitektur sensor yang menyapu piksel satu per satu secara melintang menggunakan cermin berputar, seperti pada ETM+ Landsat-7."
+    },
+    {
+      "term": "Pushbroom",
+      "en": "Pushbroom",
+      "def": "Arsitektur sensor yang merekam satu baris penuh sekaligus menggunakan larik detektor linear saat satelit bergerak, memberikan geometri lebih stabil seperti pada MSI Sentinel-2 dan OLI Landsat-8/9."
+    },
+    {
+      "term": "Periode revisita",
+      "en": "Revisit period",
+      "def": "Selang waktu satelit kembali mengamati lokasi yang sama, ditentukan orbit dan lebar sapuan, misalnya 16 hari untuk satu satelit Landsat dan 5 hari untuk konstelasi dua satelit Sentinel-2."
+    },
+    {
+      "term": "Bingkai scene path-row",
+      "en": "Path-row scene frame",
+      "def": "Pembagian peta orbit menjadi bingkai tetap untuk memudahkan arsip dan pencarian, sebagaimana sistem WRS pada Landsat dengan indeks path dan row."
+    },
+    {
+      "term": "Sensor hiperspektral",
+      "en": "Hyperspectral sensor",
+      "def": "Sensor yang merekam puluhan hingga ratusan pita sempit berurutan sehingga menghasilkan spektrum nyaris kontinu per piksel untuk identifikasi material."
+    },
+    {
+      "term": "Konstelasi satelit",
+      "en": "Satellite constellation",
+      "def": "Sekelompok satelit identik yang dioperasikan bersama untuk memperpendek revisita, misalnya PlanetScope dengan ratusan satelit kecil pengamatan harian."
+    },
+    {
+      "term": "Tasking",
+      "en": "Tasking",
+      "def": "Kemampuan memesan satelit komersial untuk mengambil citra pada waktu dan lokasi tertentu, penting untuk keadaan darurat dan pemantauan terarah."
+    },
+    {
+      "term": "Lisensi data terbuka",
+      "en": "Open data licence",
+      "def": "Kebijakan yang mengizinkan penggunaan, penggandaan, dan distribusi data tanpa biaya dengan batasan minimal, sebagaimana arsip Landsat dan Sentinel."
+    },
+    {
+      "term": "Segmen darat",
+      "en": "Ground segment",
+      "def": "Jaringan stasiun penerima, pusat pengolahan, dan arsip yang mengubah sinyal satelit menjadi produk siap pakai untuk pengguna."
+    },
+    {
+      "term": "TROPOMI",
+      "en": "TROPOMI",
+      "def": "Spektrometer pada Sentinel-5P yang mengukur gas atmosfer seperti NO2, SO2, dan CO dengan resolusi spatia tinggi untuk pemantauan kualitas udara global."
+    }
+  ],
+  "theoriesId": [
+    "Mekanika orbit observasi Bumi (elemen Keplerian)",
+    "Geometri sampling scanner whiskbroom dan pushbroom",
+    "Teori desain konstelasi dan cakupan",
+    "Kebijakan data terbuka dan model Landsat-Sentinel"
+  ],
+  "applicationsId": [
+    "Pemetaan penutupan lahan nasional dan regional",
+    "Pemantauan harian cuaca dan titik panas kebakaran",
+    "Pemetaan perkotaan dan infrastruktur resolusi tinggi",
+    "Pemantauan kualitas udara dengan TROPOMI di atas Jawa"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Sentinel-2 dan Sentinel-1 untuk karhutla",
+      "location": "Sumatra dan Kalimantan",
+      "detail": "Saat kebakaran besar 2015 dan 2019, kombinasi Sentinel-2 untuk bekas terbakar dan Sentinel-1 SAR yang menembus asap serta awan menjadi acuan pemantauan. Konstelasi dua satelit Sentinel-2 dengan revisita sekitar lima hari memungkinkan pembaruan peta bekas kebakaran secara cepat untuk pelaporan dan rehabilitasi."
+    },
+    {
+      "title": "Satelit mikro LAPAN-A2 dan LAPAN-A3",
+      "location": "Orbit matahari-sinkron, dikendalikan dari Indonesia",
+      "detail": "LAPAN-A2 diluncurkan 2015 dan LAPAN-A3 (satelit IPB) diluncurkan 2016, keduanya satelit mikro observasi Bumi buatan nasional dengan kamera multispektral untuk pemantauan sumber daya alam. Keberadaannya menandai kemampuan segmen satelit, segmen darat, dan pengendalian misi secara mandiri sebelum integrasi ke BRIN tahun 2021."
+    },
+    {
+      "title": "Warisan Palapa dan satelit Nusantara",
+      "location": "Orbit geostasioner di atas khatulistiwa",
+      "detail": "Satelit Palapa yang diluncurkan sejak 1976 menghubungkan komunikasi kepulauan Indonesia dan menjadi bukti keterlibatan nasional di orbit geostasioner. Generasi berlanjut melalui satelit komunikasi Nusantara dan visi satelit observasi nasional yang dikelola bersama BRIN dan mitris strategis."
+    },
+    {
+      "title": "Himawari-8 geostasioner untuk Indonesia",
+      "location": "Disk penuh wilayah Indonesia",
+      "detail": "Karena berada di orbit geostasioner, Himawari-8 mengamati seluruh wilayah Indonesia hampir terus-menerus dengan pengulangan disk sekitar sepuluh menit. BMKG mengandalkannya untuk peringatan dini cuaca ekstrem dan pemantauan asap kebakaran, contoh nyata nilai orbit geostasioner bagi negara kepulauan."
+    }
+  ],
+  "internationalExample": "Program Copernicus Uni Eropa menyediakan konstelasi Sentinel-1, Sentinel-2, Sentinel-3, dan Sentinel-5P dengan kebijakan data terbuka penuh dan revisita pendek, menjadi acuan dunia atas model data EO publik. Model ini meniru jejak kebijakan terbuka Landsat yang dimulai NASA dan USGS sejak era 1970-an dan diperluas gratis pada 2008.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Orbit dan parameter orbital",
+      "introId": "Geometri orbit adalah fondasi setiap keputusan cakupan dan revisita satelit observasi Bumi.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Orbit kutub matahari-sinkron",
+          "explanationId": "Orbit kutub miring khusus menjaga jam melewati bujur lokal tetap konstan sehingga citra antar tanggal setara penerangannya. Hampir semua satelit pemetaan memakai orbit ini.",
+          "misconception": "Mahasiswa sering mengira matahari-sinkron berarti satelit selalu berada di bawah matahari; sebenarnya yang disinkronkan adalah waktu lintasan lokal terhadap matahari."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Orbit geostasioner dan cakupan Himawari-8 atas Indonesia",
+          "explanationId": "Satelit geostasioner mengorbit setinggi sekitar 36.000 km di atas khatulistiwa dan tampak diam relatif permukaan. Himawari-8 yang mengisi posisi ini mencakup seluruh Indonesia dan menjadi tulang punggung peringatan dini cuaca BMKG.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Ketinggian, kemiringan, periode, lintasan titik nodal",
+          "explanationId": "Empat parameter ini menentukan jejak satelit di permukaan serta pilihan jam akuisisi. Perubahan kecil parameter orbit mengubah pola tumpang tindih trek dan revisita.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Sapuan, siklus orbit, dan geometri revisita",
+          "explanationId": "Lebar sapuan menentukan jarak antar trek sedangkan siklus orbit menentukan berapa hari seluruh trek mengulang. Kombinasi keduanya menghasilkan pola revisita spesifik bagi setiap misi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Arsitektur sensor",
+      "introId": "Cara sensor menyapu permukaan menentukan mutu geometri dan radiometri citra yang dihasilkan.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Pemindaian melintang whiskbroom",
+          "explanationId": "Cermin berputar menyapu piksel satu per satu sepanjang garis melintang. Karena setiap piksel diamati lama, radiometri baik tetapi geometri rentan distorsi kecepatan cermin.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Pencitraan larik linear pushbroom",
+          "explanationId": "Larik detektor merekam satu baris penuh saat satelit bergerak sehingga tidak ada bagian bergerak pada jalur pencitraan. Geometrinya lebih stabil dan menjadi standar sensor baru seperti MSI dan OLI.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Imaging spectrometry dan desain hiperspektral",
+          "explanationId": "Spektrometer pencitraan membagi spektrum menjadi puluhan hingga ratusan pita sempit per piksel. Desain ini menuntut kalibrasi ketat dan volume data besar.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Dasar kalibrasi dan koregistrasi",
+          "explanationId": "Sensor dikalibrasi radiometrik dan geometrik sebelum data layak analisis, dan pita antar sensor harus dikoregistrasi. Prosedur dasar ini menjaga konsistensi arsip lintas misi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Keluarga Landsat",
+      "introId": "Landsat adalah arsip panjang paling berharga bagi studi perubahan di seluruh dunia termasuk Indonesia.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Warisan MSS hingga OLI-2 Landsat-9",
+          "explanationId": "Keluarga Landsat berlanjut dari sensor MSS era 1970-an hingga OLI dan OLI-2 pada Landsat-8 dan Landsat-9 dengan mutu radiometrik tinggi. Kontinuitas ini menjadikan arsipnya unik untuk analisis lima dekade.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Pita multispektral 30 m dan pita termal",
+          "explanationId": "Pita tampak dan NIR beresolusi 30 m, pita pan-sharpening 15 m, serta pita termal kasar menutup kebutuhan pemetaan dan suhu permukaan. Kombinasi pita ini menjadi standar de facto banyak algoritma global.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Pengulangan 16 hari dan sistem path-row WRS",
+          "explanationId": "Satu satelit Landsat mengulang bingkai sama setiap 16 hari menurut sistem WRS path-row. Dengan dua satelit aktif offset 8 hari, cakupan praktis lebih sering.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Arsip gratis yang memungkinkan studi perubahan sejak 1972",
+          "explanationId": "Kebijakan akses bebas sejak 2008 membuka arsip empat dekade bagi semua negara. Bagi Indonesia arsip ini menjadi sumber utama studi deforestasi dan urbanisasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Program Sentinel dan MODIS",
+      "introId": "Konstelasi modern menawarkan revisita pendek dan pita kaya untuk pemantauan operasional.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Sentinel-1 SAR untuk pemetaan all-weather",
+          "explanationId": "Sentinel-1 menyediakan citra radar C-band dua satelit yang menembus awan dan bekerja siang malam. Bagi Indonesia berawan, data ini menjadi pilihan utama untuk pemetaan banjir dan pertanian padi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Sentinel-2 MSI pita 10-20 m dan revisita 5 hari",
+          "explanationId": "MSI merekam 13 pita dari tampak hingga SWIR dengan resolusi 10, 20, dan 60 m serta revisita lima hari. Kombinasi resolusi dan frekuensi ini menjadikannya standar pemetaan detail nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Misi atmosfer Sentinel-3 dan Sentinel-5P TROPOMI",
+          "explanationId": "Sentinel-3 mengamati suhu permukaan laut, vegetasi global, dan laut lepas, sementara TROPOMI pada Sentinel-5P mengukur gas pencemar dengan resolusi tinggi. Keduanya melengkapi dimensi atmosfer observasi Bumi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "MODIS Terra/Aqua 36 pita untuk pemantauan harian",
+          "explanationId": "MODIS merekam 36 pita dengan cakupan harian dua satelit, ideal untuk titik panas kebakaran dan dinamika cepat. Resolusi kasar 250-1000 m ditukar dengan frekuensi harian.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Sistem resolusi tinggi dan komersial",
+      "introId": "Sistem komersial menyediakan detail sangat tinggi dan kemampuan pemesanan terarah.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Kemampuan tasking SPOT, WorldView, dan Pleiades",
+          "explanationId": "Sistem ini dapat dipesan untuk mengambil citra lokasi tertentu pada jendela waktu tertentu. Kemampuan ini krusial untuk bencana dan audit terarah namun memerlukan biaya.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Konstelasi harian PlanetScope",
+          "explanationId": "Ratusan satelit kecil PlanetScope mengamati hampir seluruh daratan setiap hari dengan resolusi sekitar 3 m. Data ini mengubah kemampuan pemantauan cepat lahan pertanian dan kehutanan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Hiperspektral EO-1 Hyperion dan PRISMA",
+          "explanationId": "Hyperion membuka era hiperspektral orbital sedangkan PRISMA Italia menyediakan pita sempit ratusan pada rentang VNIR-SWIR. Data hiperspektral mendukung identifikasi mineral dan vegetasi tingkat species.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Lisensi komersial dan biaya tasking",
+          "explanationId": "Data komersial dibatasi lisensi penggunaan dan harga area atau pemesanan. Perencanaan proyek harus mencantumkan anggaran dan hak penggunaan sejak awal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Sistem satelit Indonesia",
+      "introId": "Perjalanan satelit nasional menunjukkan pembangunan kapasitas dari penerima data hingga operasi satelit.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Satelit mikro EO LAPAN-A2/LAPAN-A3 (IPB)",
+          "explanationId": "LAPAN-A2 (2015) dan LAPAN-A3 alias satelit IPB (2016) membawa kamera multispektral untuk pemantauan wilayah Indonesia dengan revisita tinggi pada pita hijau, merah, dan NIR. Program ini membangun kapasitas integrasi satelit segmen darat dan pengendalian misi nasional.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Nusantara-1/2 dan inisiatif komunikasi",
+          "explanationId": "Satelit komunikasi Nusantara melanjutkan tradisi Palapa untuk konektivitas nasional. Posisi orbit dan frekuensi menjadi aset strategis yang dijaga negara.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Warisan seri Palapa dan konektivitas nasional",
+          "explanationId": "Palapa yang memulai operasinya tahun 1976 menjadi salah satu satelit komunikasi pertama negara berkembang dan menghubungkan ribuan pulau. Warisan kelembagaan dan keahliannya mempengaruhi generasi satelit berikutnya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Arah riset BRIN dan segmen darat",
+          "explanationId": "Pascaintegrasi LAPAN ke BRIN tahun 2021, pengembangan satelit dan pemrosesan data dilanjutkan bersama pusat riset nasional. Stasiun penerima di berbagai lokasi mendukung arsip dan diseminasi data EO nasional.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Akses data dan kebijakan",
+      "introId": "Keterampilan mencari, mengunduh, dan menilai lisensi data adalah kompetensi operasional wajib.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Alur kerja USGS EarthExplorer",
+          "explanationId": "EarthExplorer menjadi portal utama arsip Landsat dan banyak data USGS dengan pencarian berbasis peta dan tanggal. Mahasiswa berlatih menyaring hasil berdasarkan tutupan awan dan path-row.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Copernicus Open Access dan LAADS DAAC",
+          "explanationId": "Portal Copernicus menyediakan Sentinel-1 dan Sentinel-2, sementara LAADS menjadi rumah produk MODIS dan VIIRS. Setiap portal memiliki format, tingkat pemrosesan, dan alat unduh berbeda.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Lisensi terbuka versus komersial",
+          "explanationId": "Data terbuka memungkinkan publikasi dan redistribusi bebas, data komersial terikat lisensi dan hak cipta. Pemilihan lisensi harus disesuaikan dengan tujuan akademik, pemerintah, atau komersial.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Kompromi resolusi-revisita-biaya dalam desain proyek",
+          "explanationId": "Desain pemantauan menyeimbangkan resolusi spasial yang diinginkan, frekuensi pengamatan, dan anggaran. Sering kombinasi data terbuka dan komersial terbatas menjadi solusi paling rasional.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pencarian dan unduhan scene Landsat via EarthExplorer",
+      "task": "Cari satu scene Landsat path-row untuk wilayah Jawa pada musim kering, saring berdasarkan tutupan awan, unduh, dan catat metadata orbit serta tingkat pemrosesannya."
+    },
+    {
+      "title": "Menyusun tumpukan Sentinel-2 dari portal Copernicus",
+      "task": "Kumpulkan beberapa scene Sentinel-2 dari satu tile pada berbagai musim melalui Copernicus Data Space, lalu buat tabel tanggal, tutupan awan, dan produkt level yang diunduh."
+    },
+    {
+      "title": "Perbandingan cakupan MODIS harian versus Landsat 30 m",
+      "task": "Untuk wilayah sama di Kalimantan, bandingkan ketersediaan MODIS harian dan scene Landsat 16 hari pada satu bulan, lalu jelaskan trade-off frekuensi versus detail untuk pemantauan kebakaran."
+    },
+    {
+      "title": "Membaca metadata orbit dan menghitung revisita",
+      "task": "Baca parameter orbit dari metadata satu misi, hitung perkiraan interval revisita untuk lokasi studi, dan uji kesesuaian revisita tersebut dengan kebutuhan satu kasus pemantauan yang ditentukan dosen."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan orbit matahari-sinkron dan geostasioner serta implikasinya bagi pemantauan Indonesia.",
+      "type": "konsep"
+    },
+    {
+      "q": "Bandingkan arsitektur whiskbroom dan pushbroom beserta dampaknya terhadap geometri citra.",
+      "type": "konsep"
+    },
+    {
+      "q": "Konstelasi dua satelit Sentinel-2 memberi revisita 5 hari; hitung perkiraan jumlah pengamatan terhadap satu lokasi selama satu tahun.",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan perjalanan program satelit Indonesia dari Palapa, LAPAN-A2/A3, hingga Nusantara dan posisinya dalam lanskap observasi Bumi global.",
+      "type": "esai"
+    },
+    {
+      "q": "Buat rekomendasi sumber data untuk proyek pemantauan kebakaran gambut tahunan dengan mempertimbangkan resolusi, revisita, tutupan awan, dan lisensi, lalu pertanggungjawabkan pilihan Anda.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Mengira revisita satelit sama dengan siklus orbit tanpa memperhitungkan lebar sapuan dan tumpang tindih trek.",
+    "Menganggap data komersial bebas digunakan hanya karena telah diunduh dari portal.",
+    "Mencari arsip Sentinel di EarthExplorer dan arsip Landsat di portal Copernicus sehingga pencarian gagal.",
+    "Memilih sensor hanya berdasarkan resolusi spasial tertinggi tanpa menimbang revisita dan kebutuhan proyek.",
+    "Mengabaikan tingkat pemrosesan produk (misalnya L1C versus L2A) sehingga data tidak siap analisis."
+  ],
+  "conceptualSummary": "Sistem satelit observasi Bumi adalah hasil penyatuan mekanika orbit, arsitektur sensor, dan kebijakan data. Orbit matahari-sinkron memberi konsistensi penerangan untuk pemetaan, orbit geostasioner memberi pengamatan hampir kontinu untuk cuaca, dan desain whiskbroom atau pushbroom menentukan mutu geometri citra. Keluarga Landsat dan Sentinel menjadi tulang punggung data terbuka global sementara sistem komersial menambah detail dan kemampuan tasking. Indonesia telah membangun jejak dari Palapa, satelit mikro LAPAN-A2/A3, hingga arah satelit Nusantara di bawah BRIN. Kompetensi utama lulusan adalah memilih dan mengakses data yang tepat dengan menimbang resolusi, revisita, dan lisensi.",
+  "textbooks": [
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson.",
+    "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing (2nd ed.). CRC Press.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Campbell, J. B., & Wynne, R. H. (2011). Introduction to Remote Sensing (5th ed.). Guilford Press.",
+    "Rees, W. G. (2013). Physical Principles of Remote Sensing (3rd ed.). Cambridge University Press."
+  ],
+  "software": [
+    "USGS EarthExplorer",
+    "Copernicus Data Space Browser",
+    "LAADS DAAC",
+    "QGIS",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menjelaskan bagaimana desain orbit menentukan cakupan dan revisita",
+    "Membedakan keluarga satelit observasi Bumi utama beserta pita dan kegunaannya",
+    "Memperoleh data yang sesuai secara mandiri dari portal publik",
+    "Menilai lisensi dan kompromi resolusi untuk kebutuhan anggaran proyek",
+    "Menempatkan misi Indonesia dalam lanskap observasi Bumi global"
+  ],
+  "finalCompetency": "Mahasiswa mampu menghubungkan desain orbit dan sensor dengan kebutuhan aplikasi serta mengakses data satelit yang tepat secara mandiri dan patuh lisensi."
+}

@@ -1,0 +1,225 @@
+{
+  "pathways": [
+    {
+      "id": "gisf",
+      "title": "Dasar-dasar GIS (GIS Foundations)",
+      "description": "Jalur fondasi membangun cara berpikir geografis, memahami peta, sistem koordinat, data spasial, kueri, analisis dasar, visualisasi tematik, dan menuntaskan satu proyek terapan dengan data riil.",
+      "targetLearner": "Mahasiswa semester awal Geografi, GIS, Geomatika, Perencanaan Wilayah, atau siapa pun yang memulai dari nol tanpa latar pemrograman.",
+      "outcomes": [
+        "Menjelaskan cara berpikir geografis dan mengajukan pertanyaan geografis yang tepat",
+        "Membaca dan mengkritisi peta: skala, legenda, simbol, hierarki visual",
+        "Mengidentifikasi CRS data, menjelaskan distorsi proyeksi, dan melakukan transformasi",
+        "Membedakan data vektor dan raster serta menilai kualitas dan metadata",
+        "Melakukan kueri atribut dan spasial, buffer, clip, intersect, dissolve di QGIS",
+        "Merancang peta tematik choropleth dan simbol bertingkat yang benar secara kartografis",
+        "Menuntaskan satu proyek terapan dengan data terbuka dan menuliskan keterbatasannya"
+      ],
+      "prerequisites": ["Tidak ada prasyarat formal; kemampuan dasar membaca tabel dan folder file cukup"],
+      "competencies": ["geographic-thinking", "cartography", "gis", "geospatial-data"],
+      "estimatedHours": 42,
+      "completionRequirements": "Seluruh pelajaran inti selesai dibaca, minimal 7 assessment lulus (skor 70 persen), dan 1 proyek terapan dikumpulkan.",
+      "modules": [
+        {
+          "id": "gisf-m1",
+          "title": "Pendahuluan Berpikir Geografis",
+          "summary": "Memahami apa itu geografi, cara berpikir spasial, jenis pertanyaan geografis, observasi lapangan, skala geografis, dan sistem geografis.",
+          "lessons": [
+            { "id": "gisf-m1-l1", "title": "Apa itu Geografi dan Mengapa Ia Penting", "summary": "Definisi geografi modern, dua cabang utama (fisik dan manusia), relevansi geografi untuk Indonesia kepulauan, dan contoh masalah nyata yang dijawab geografi.", "minutes": 20 },
+            { "id": "gisf-m1-l2", "title": "Berpikir Spasial dan Pertanyaan Geografis", "summary": "Lima pertanyaan geografis inti (what, where, why there, so what, what if), hubungan spasial, dan melatih membentuk pertanyaan riset sederhana.", "minutes": 25 },
+            { "id": "gisf-m1-l3", "title": "Skala Geografis dan Sistem Geografis", "summary": "Skala lokal sampai global, interaksi manusia-lingkungan, konsep sistem (masukan-proses-keluaran), dan studi kasus DAS Kapuas sebagai sistem geografis.", "minutes": 25 }
+          ]
+        },
+        {
+          "id": "gisf-m2",
+          "title": "Fondasi Kartografi",
+          "summary": "Peta sebagai media komunikasi, elemen peta, skala, orientasi, legenda, simbol, warna, hierarki visual, dan cara menafsirkan peta dengan kritis.",
+          "lessons": [
+            { "id": "gisf-m2-l1", "title": "Peta dan Komunikasi Kartografis", "summary": "Definisi peta, fungsi komunikasi, klasifikasi peta (umum vs tematik), dan anatomi peta yang lengkap.", "minutes": 20 },
+            { "id": "gisf-m2-l2", "title": "Skala, Orientasi, dan Simbol", "summary": "Skala numerik dan grafis, konversi skala, simbol titik-garis-areal, serta latihan membaca peta RBI BIG.", "minutes": 25 },
+            { "id": "gisf-m2-l3", "title": "Warna dan Hierarki Visual", "summary": "Skema warna berurutan vs kualitatif, aksesibilitas warna, hierarki visual, dan kesalahan umum desain peta.", "minutes": 20 }
+          ]
+        },
+        {
+          "id": "gisf-m3",
+          "title": "Sistem Koordinat",
+          "summary": "Koordinat geografis, lintang-bujur, datum, CRS geografis vs proyeksi, distorsi, identifikasi CRS, dan transformasi antar CRS.",
+          "lessons": [
+            { "id": "gisf-m3-l1", "title": "Koordinat Geografis dan Datum", "summary": "Lintang-bujur, derajat-menit-detik vs desimal, datum geodetik (WGS84, EPSG:4326) dan datum nasional Indonesia (DGN95, EPSG:23830 konsep dasar).", "minutes": 25 },
+            { "id": "gisf-m3-l2", "title": "Proyeksi Peta dan Distorsi", "summary": "Mengapa proyeksi diperlukan, jenis proyeksi (silinder, kerucut, azimut), jenis distorsi, dan memilih proyeksi untuk peta Indonesia.", "minutes": 25 },
+            { "id": "gisf-m3-l3", "title": "Identifikasi dan Transformasi CRS", "summary": "Membaca CRS metadata, memahami on-the-fly reprojection, konsekuensi CRS salah (kasus jarak terhitung salah), dan langkah reprojection di QGIS.", "minutes": 30 }
+          ]
+        },
+        {
+          "id": "gisf-m4",
+          "title": "Data Spasial",
+          "summary": "Data vektor (titik, garis, poligon), data raster, atribut, kualitas data, dan metadata.",
+          "lessons": [
+            { "id": "gisf-m4-l1", "title": "Data Vektor: Titik, Garis, Poligon", "summary": "Model geometri OGC, kesesuaian objek dunia nyata ke geometri, atribut tabel, dan contoh peta dasar Indonesia.", "minutes": 25 },
+            { "id": "gisf-m4-l2", "title": "Data Raster dan Grid", "summary": "Sel grid, resolusi spasial, band, DEM sebagai raster, kompromi resolusi-ukuran file, dan sumber raster nasional (DEMNAS).", "minutes": 25 },
+            { "id": "gisf-m4-l3", "title": "Kualitas Data dan Metadata", "summary": "Akurasi posisi dan atribut, kelengkapan, konsistensi, linage, dan standar metadata (ISO 19115) serta mengapa metadata menyelamatkan analisis.", "minutes": 20 }
+          ]
+        },
+        {
+          "id": "gisf-m5",
+          "title": "Fondasi GIS",
+          "summary": "Komponen GIS, arsitektur, alur kerja, perolehan data, persiapan data, basis data spasial, dan keterbatasan GIS.",
+          "lessons": [
+            { "id": "gisf-m5-l1", "title": "Komponen dan Alur Kerja GIS", "summary": "Perangkat keras, perangkat lunak, data, manusia, metode; alur kerja perolehan sampai diseminasi; perbandingan QGIS dan ArcGIS tanpa memaksakan lisensi.", "minutes": 20 },
+            { "id": "gisf-m5-l2", "title": "Perolehan dan Persiapan Data", "summary": "Sumber data (pemetaan resmi, crowdsourcing, sensor), georeferensi peta hasil pindai, pembersihan data, dan kasus menggabungkan peta desa dengan OSM.", "minutes": 25 }
+          ]
+        },
+        {
+          "id": "gisf-m6",
+          "title": "Manajemen Data Spasial",
+          "summary": "Organisasi file, GeoJSON, GeoPackage, keterbatasan Shapefile, tabel atribut, tipe data, pembersihan, dan metadata.",
+          "lessons": [
+            { "id": "gisf-m6-l1", "title": "Format Data: GeoPackage, GeoJSON, Shapefile", "summary": "Perbandingan format, mengapa Shapefile bermasalah (batas nama kolom, multi-file), keunggulan GeoPackage, dan praktik penamaan folder proyek.", "minutes": 20 },
+            { "id": "gisf-m6-l2", "title": "Tabel Atribut dan Pembersihan Data", "summary": "Tipe field, null vs nol, kesalahan penulisan, standardisasi atribut, dan alat Field Calculator untuk perbaikan.", "minutes": 25 }
+          ]
+        },
+        {
+          "id": "gisf-m7",
+          "title": "Kueri Spasial",
+          "summary": "Kueri atribut, kueri spasial, filtering, seleksi, hubungan antar fitur, intersection, dan spatial join.",
+          "lessons": [
+            { "id": "gisf-m7-l1", "title": "Kueri Atribut dan Seleksi", "summary": "Filter Query Builder, operator logika, seleksi manual vs kueri, dan latihan memilih kecamatan berpenduduk padat.", "minutes": 20 },
+            { "id": "gisf-m7-l2", "title": "Kueri Spasial dan Spatial Join", "summary": "Relasi spasial (intersects, within, contains), spatial join agregat, dan kasus menghitung jumlah fasilitas kesehatan per kecamatan.", "minutes": 30 }
+          ]
+        },
+        {
+          "id": "gisf-m8",
+          "title": "Analisis Spasial",
+          "summary": "Buffering, overlay, kedekatan, konsep interpolasi, kepadatan, analisis terrain, konsep analisis jaringan, dan pemilihan metode yang tepat.",
+          "lessons": [
+            { "id": "gisf-m8-l1", "title": "Buffer dan Overlay", "summary": "Logika buffer, jarak analisis yang beralasan, overlay clip-intersect-union-dissolve, dan kasus zona buffer sungai untuk tata ruang.", "minutes": 30 },
+            { "id": "gisf-m8-l2", "title": "Analisis Terrain dari DEM", "summary": "Elevasi, slope, aspect, hillshade; interpretasi morfologi; dan kasus kemiringan lereng untuk kawasan rawan longsor di dataran vulkanik.", "minutes": 30 },
+            { "id": "gisf-m8-l3", "title": "Memilih Metode yang Tepat", "summary": "Kapan buffer cukup, kapan perlu jaringan jalan rute nyata, kapan interpolasi diperlukan; risiko kesimpulan berlebihan dari metode sederhana.", "minutes": 20 }
+          ]
+        },
+        {
+          "id": "gisf-m9",
+          "title": "Visualisasi",
+          "summary": "Komposisi peta, peta tematik, choropleth, simbol bertingkat, klasifikasi data, desain peta, dan interpretasi.",
+          "lessons": [
+            { "id": "gisf-m9-l1", "title": "Peta Choropleth dan Klasifikasi Data", "summary": "Aturan choropleth (normalisasi), metode klasifikasi (equal interval, quantile, natural breaks) dan pengaruhnya pada narasi peta.", "minutes": 25 },
+            { "id": "gisf-m9-l2", "title": "Komposisi Peta Akhir", "summary": "Menyusun layout lengkap: judul, legenda, skala, panah utara, sumber data, proyeksi; mengekspor peta cetak dan peta digital.", "minutes": 25 }
+          ]
+        },
+        {
+          "id": "gisf-m10",
+          "title": "Proyek Terapan",
+          "summary": "Proyek geografis end-to-end menggunakan data riil: rumusan masalah, data, analisis, peta, interpretasi, dan keterbatasan.",
+          "lessons": [
+            { "id": "gisf-m10-l1", "title": "Merancang Proyek Geografis", "summary": "Dari pertanyaan ke rencana analisis: memilih dataset, metode, produk akhir, dan menuliskan keterbatasan secara jujur.", "minutes": 25 },
+            { "id": "gisf-m10-l2", "title": "Menuntaskan dan Mengomunikasikan Proyek", "summary": "Eksekusi analisis, penyusunan peta final, penulisan laporan ringkas, checklist mutu sebelum pengumpulan, dan pengumpulan via Terra Projects.", "minutes": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carto",
+      "title": "Kartografi dan Desain Peta",
+      "description": "Jalur untuk menguasai komunikasi visual spasial: simbologi, klasifikasi, tipografi peta, komposisi, dan kritik kartografis terhadap peta nyata.",
+      "targetLearner": "Mahasiswa yang sudah memahami dasar GIS dan ingin menghasilkan peta berkualitas publikasi.",
+      "outcomes": ["Merancang simbologi sesuai jenis data", "Memilih klasifikasi yang jujur", "Menyusun komposisi peta publikasi", "Mengkritisi peta secara kartografis"],
+      "prerequisites": ["Dasar-dasar GIS (modul 1-4)"],
+      "competencies": ["cartography", "gis"],
+      "estimatedHours": 18,
+      "completionRequirements": "Seluruh pelajaran selesai, 2 assessment lulus, dan 1 peta tematik final dikumpulkan.",
+      "modules": [
+        { "id": "carto-m1", "title": "Sistem Simbologi Kartografis", "summary": "Skema visual Bertin, variabel visual, dan penerapannya.", "lessons": [ { "id": "carto-m1-l1", "title": "Variabel Visual dan Jenis Data", "summary": "Kecocokan variabel visual (ukuran, warna, bentuk, tekstur) dengan skala pengukuran data.", "minutes": 20 } ] },
+        { "id": "carto-m2", "title": "Tipografi dan Pelabelan Peta", "summary": "Prinsip pelabelan, penempatan label, dan alat otomatis.", "lessons": [ { "id": "carto-m2-l1", "title": "Menempatkan Label dengan Benar", "summary": "Aturan pelabelan titik, garis, areal; konflik label dan solusinya di QGIS.", "minutes": 20 } ] },
+        { "id": "carto-m3", "title": "Komposisi dan Produksi Peta", "summary": "Layout cetak, ekspor, dan standar peta resmi.", "lessons": [ { "id": "carto-m3-l1", "title": "Dari Layar ke Publikasi", "summary": "DPI, CMYK vs RGB, ukuran kertas umum, dan checklist mutu peta sebelum terbit.", "minutes": 20 } ] }
+      ]
+    },
+    {
+      "id": "spdf",
+      "title": "Fondasi Data Spasial",
+      "description": "Jalur memahami anatomi data spasial secara mendalam: model data, format, struktur atribut, kualitas, metadata, dan disiplin manajemen file proyek.",
+      "targetLearner": "Mahasiswa yang sering kebingungan antar format data dan ingin bekerja rapi.",
+      "outcomes": ["Menguasai struktur vektor-raster", "Menilai kualitas dan metadata", "Mengelola format data modern", "Membangun kebiasaan kerja data yang dapat direproduksi"],
+      "prerequisites": ["Dasar-dasar GIS (modul 1-4)"],
+      "competencies": ["geospatial-data", "gis"],
+      "estimatedHours": 15,
+      "completionRequirements": "Seluruh pelajaran selesai dan 1 assessment lulus.",
+      "modules": [
+        { "id": "spdf-m1", "title": "Anatomi Data Vektor", "summary": "Geometri, topologi sederhana, dan atribut.", "lessons": [ { "id": "spdf-m1-l1", "title": "Geometri, Geometri Valid, dan Topologi", "summary": "Validitas geometri, kesalahan umum (sliver, overlap, dangle), dan alat validasi di QGIS.", "minutes": 25 } ] },
+        { "id": "spdf-m2", "title": "Anatomi Data Raster", "summary": "Grid, georeferensi raster, piramida, dan kompresi.", "lessons": [ { "id": "spdf-m2-l1", "title": "Raster di Balik Layar", "summary": "GeoTransform, nodata, kompresi lossy vs lossless, dan piramida untuk performa.", "minutes": 25 } ] }
+      ]
+    },
+    {
+      "id": "rsf",
+      "title": "Fondasi Penginderaan Jauh",
+      "description": "Jalur memahami cara kerja citra satelit: fisika spektrum, sensor, resolusi, interpretasi visual, dan alur pengolahan citra dasar.",
+      "targetLearner": "Mahasiswa geografi/geomatika yang mulai belajar penginderaan jauh.",
+      "outcomes": ["Menjelaskan interaksi energi dan objek", "Membaca metadata citra Landsat/Sentinel", "Melakukan interpretasi visual citra", "Menjalankan komposit warna dan penajaman dasar"],
+      "prerequisites": ["Dasar-dasar GIS (modul 1-4)"],
+      "competencies": ["remote-sensing", "geospatial-data"],
+      "estimatedHours": 16,
+      "completionRequirements": "Seluruh pelajaran selesai dan 1 assessment lulus.",
+      "modules": [
+        { "id": "rsf-m1", "title": "Prinsip Fisika Penginderaan Jauh", "summary": "Spektrum elektromagnetik, reflektansi, dan tanda tangan spektral.", "lessons": [ { "id": "rsf-m1-l1", "title": "Cahaya, Spektrum, dan Objek Bumi", "summary": "Panjang gelombang, reflektansi vegetasi-air-tanah, dan mengapa band NIR penting untuk vegetasi.", "minutes": 25 } ] },
+        { "id": "rsf-m2", "title": "Sensor dan Citra Satelit", "summary": "Orbit, resolusi (spasial, spektral, temporal, radiometrik), Landsat dan Sentinel.", "lessons": [ { "id": "rsf-m2-l1", "title": "Landsat dan Sentinel untuk Indonesia", "summary": "Karakteristik Landsat 8/9 dan Sentinel-2, akses data gratis, dan pemilihan citra sesuai kebutuhan.", "minutes": 25 } ] },
+        { "id": "rsf-m3", "title": "Interpretasi Visual Citra", "summary": "Elemen interpretasi: warna, tekstur, pola, bentuk, bayangan.", "lessons": [ { "id": "rsf-m3-l1", "title": "Membaca Citra dengan Mata Terlatih", "summary": "Komposit warna alami dan false color, mengenali tutupan lahan Indonesia dari citra.", "minutes": 25 } ] }
+      ]
+    },
+    {
+      "id": "gdm",
+      "title": "Manajemen Data Geospasial",
+      "description": "Jalur disiplin kerja data: organisasi proyek, basis data spasial GeoPackage dan PostGIS, dokumentasi, dan reproduksibilitas.",
+      "targetLearner": "Mahasiswa yang mengelola banyak dataset dan ingin bekerja seperti profesional.",
+      "outcomes": ["Merancang struktur proyek data", "Menggunakan GeoPackage multi-layer", "Memahami konsep PostGIS", "Mendokumentasikan data agar dapat direproduksi"],
+      "prerequisites": ["Fondasi Data Spasial"],
+      "competencies": ["geospatial-data", "geospatial-programming"],
+      "estimatedHours": 14,
+      "completionRequirements": "Seluruh pelajaran selesai dan 1 assessment lulus.",
+      "modules": [
+        { "id": "gdm-m1", "title": "Basis Data Spasial", "summary": "Dari file ke database: keuntungan, konsep PostGIS, dan kapan database diperlukan.", "lessons": [ { "id": "gdm-m1-l1", "title": "Kapan File Tidak Cukup", "summary": "Batas file untuk data besar dan multi-pengguna; pengenalan PostgreSQL+PostGIS tanpa instalasi wajib.", "minutes": 20 } ] }
+      ]
+    },
+    {
+      "id": "span",
+      "title": "Analisis Spasial",
+      "description": "Jalur analisis: dari buffer sederhana hingga analisis kesesuaian, statistik spasial konsep dasar, dan argumen metodologis.",
+      "targetLearner": "Mahasiswa tingkat akhir atau peneliti muda.",
+      "outcomes": ["Memilih metode analisis yang benar", "Membangun model kesesuaian multi-kriteria sederhana", "Menginterpretasi hasil dengan keterbatasan yang jujur"],
+      "prerequisites": ["Dasar-dasar GIS lengkap"],
+      "competencies": ["gis", "geographic-thinking"],
+      "estimatedHours": 20,
+      "completionRequirements": "Seluruh pelajaran selesai, 1 assessment lulus, dan 1 studi analisis dikumpulkan.",
+      "modules": [
+        { "id": "span-m1", "title": "Analisis Kesesuaian Multi-Kriteria", "summary": "Weighted overlay, pembobotan, dan sensitivitas bobot.", "lessons": [ { "id": "span-m1-l1", "title": "Menggabungkan Kriteria dalam Peta Kesesuaian", "summary": "Standardisasi skor, pembobotan, dan uji sensitivitas sederhana untuk kawasan pertanian berkelanjutan.", "minutes": 30 } ] },
+        { "id": "span-m2", "title": "Statistik Spasial Konsep Dasar", "summary": "Pola spasial, autocorrelation konsep, dan jebakan interpretasi.", "lessons": [ { "id": "span-m2-l1", "title": "Tetangga Itu Berpengaruh", "summary": "Konsep spatial autocorrelation, implikasi pada uji statistik klasik, dan intuisi cluster vs acak.", "minutes": 25 } ] }
+      ]
+    },
+    {
+      "id": "gprog",
+      "title": "Pemrograman Geospasial",
+      "description": "Jalur otomatisasi: Python untuk GIS (GeoPandas, Rasterio), SQL spasial, dan skrip analisis yang dapat digunakan ulang.",
+      "targetLearner": "Mahasiswa yang ingin mengotomasi tugas GIS berulang.",
+      "outcomes": ["Menulis skrip Python geospasial dasar", "Membaca data vektor-raster dengan library", "Menyusun pipeline analisis sederhana"],
+      "prerequisites": ["Dasar-dasar GIS lengkap; dasar Python membantu"],
+      "competencies": ["geospatial-programming"],
+      "estimatedHours": 22,
+      "completionRequirements": "Seluruh pelajaran selesai dan 1 skrip analisis dikumpulkan.",
+      "modules": [
+        { "id": "gprog-m1", "title": "Python untuk Geospasial", "summary": "GeoPandas untuk vektor, Rasterio untuk raster.", "lessons": [ { "id": "gprog-m1-l1", "title": "GeoPandas: GIS dalam Python", "summary": "GeoDataFrame, membaca shapefile/GeoJSON, buffer, dan spatial join dalam beberapa baris kode.", "minutes": 30 } ] }
+      ]
+    },
+    {
+      "id": "webgis",
+      "title": "Fondasi WebGIS",
+      "description": "Jalur peta web: arsitektur WebGIS, GeoJSON, MapLibre, tile, dan mempublikasikan peta interaktif ringan.",
+      "targetLearner": "Mahasiswa yang ingin mempublikasikan peta online.",
+      "outcomes": ["Memahami arsitektur klien-server peta", "Menyiapkan GeoJSON untuk web", "Membuat peta interaktif dasar dengan MapLibre", "Menerapkan prinsip performa peta web"],
+      "prerequisites": ["Dasar-dasar GIS lengkap"],
+      "competencies": ["webgis"],
+      "estimatedHours": 18,
+      "completionRequirements": "Seluruh pelajaran selesai dan 1 peta web sederhana dikumpulkan.",
+      "modules": [
+        { "id": "webgis-m1", "title": "Arsitektur Peta Web", "summary": "Klien, server, tile, dan format data web.", "lessons": [ { "id": "webgis-m1-l1", "title": "Bagaimana Peta Web Bekerja", "summary": "Tile piramida zoom, raster vs vector tiles, dan mengapa peta web dirancang untuk hemat bandwidth.", "minutes": 20 } ] },
+        { "id": "webgis-m2", "title": "MapLibre untuk Peta Interaktif", "summary": "Inisialisasi peta, sumber GeoJSON, styling layer.", "lessons": [ { "id": "webgis-m2-l1", "title": "Peta Interaktif Pertama Anda", "summary": "Memuat GeoJSON ke MapLibre, memberi warna berdasar atribut, dan popup informatif.", "minutes": 30 } ] }
+      ]
+    }
+  ]
+}

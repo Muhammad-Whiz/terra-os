@@ -1,0 +1,2206 @@
+[
+ {
+  "subject": "A-01",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "A-01",
+  "tool": "QGIS (introductory)"
+ },
+ {
+  "subject": "A-01",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "A-01",
+  "tool": "ArcGIS Online"
+ },
+ {
+  "subject": "A-02",
+  "tool": "David Rumsey Map Collection (online)"
+ },
+ {
+  "subject": "A-02",
+  "tool": "Archive and library databases"
+ },
+ {
+  "subject": "A-02",
+  "tool": "Zotero reference manager"
+ },
+ {
+  "subject": "A-02",
+  "tool": "Presentation and visualization tools"
+ },
+ {
+  "subject": "A-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "A-03",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "A-03",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "A-03",
+  "tool": "Concept-mapping tools (e.g., XMind)"
+ },
+ {
+  "subject": "A-03",
+  "tool": "ArcGIS Online"
+ },
+ {
+  "subject": "A-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "A-04",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "A-04",
+  "tool": "R (sf, spdep packages)"
+ },
+ {
+  "subject": "A-04",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "A-04",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "A-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "A-05",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "A-05",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "A-05",
+  "tool": "PostgreSQL/PostGIS"
+ },
+ {
+  "subject": "A-05",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "A-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "A-06",
+  "tool": "R (statistical analysis)"
+ },
+ {
+  "subject": "A-06",
+  "tool": "NVivo (qualitative coding)"
+ },
+ {
+  "subject": "A-06",
+  "tool": "Mendeley/Zotero reference managers"
+ },
+ {
+  "subject": "A-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "A-07",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "A-07",
+  "tool": "SPSS or R (clustering)"
+ },
+ {
+  "subject": "A-07",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "D-01",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "D-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-01",
+  "tool": "Mindat.org mineral database"
+ },
+ {
+  "subject": "D-01",
+  "tool": "Stereonet (introductory)"
+ },
+ {
+  "subject": "D-01",
+  "tool": "Cross-section drafting tools"
+ },
+ {
+  "subject": "D-02",
+  "tool": "Mindat.org database"
+ },
+ {
+  "subject": "D-02",
+  "tool": "XRD interpretation software"
+ },
+ {
+  "subject": "D-02",
+  "tool": "CrystalMaker"
+ },
+ {
+  "subject": "D-02",
+  "tool": "ImageJ (grain measurement)"
+ },
+ {
+  "subject": "D-02",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "D-03",
+  "tool": "Digital petrographic microscopy systems"
+ },
+ {
+  "subject": "D-03",
+  "tool": "TAS/QAPF plotting tools"
+ },
+ {
+  "subject": "D-03",
+  "tool": "ImageJ (texture analysis)"
+ },
+ {
+  "subject": "D-03",
+  "tool": "Mindat.org database"
+ },
+ {
+  "subject": "D-03",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "D-04",
+  "tool": "Stereonet (Allmendinger)"
+ },
+ {
+  "subject": "D-04",
+  "tool": "FaultKin"
+ },
+ {
+  "subject": "D-04",
+  "tool": "Stereo32"
+ },
+ {
+  "subject": "D-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-04",
+  "tool": "Move (introductory)"
+ },
+ {
+  "subject": "D-05",
+  "tool": "GPlates"
+ },
+ {
+  "subject": "D-05",
+  "tool": "Stereonet (Allmendinger)"
+ },
+ {
+  "subject": "D-05",
+  "tool": "GPS velocity processing tools (introductory)"
+ },
+ {
+  "subject": "D-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-05",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "D-06",
+  "tool": "SedLog (log drawing)"
+ },
+ {
+  "subject": "D-06",
+  "tool": "Strater (Golden Software)"
+ },
+ {
+  "subject": "D-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-06",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "D-06",
+  "tool": "Micropaleontological image databases"
+ },
+ {
+  "subject": "D-07",
+  "tool": "TimeScale Creator (TSCreator)"
+ },
+ {
+  "subject": "D-07",
+  "tool": "Paleobiology Database navigator"
+ },
+ {
+  "subject": "D-07",
+  "tool": "GPlates"
+ },
+ {
+  "subject": "D-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-07",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "D-08",
+  "tool": "SeisComP (introductory)"
+ },
+ {
+  "subject": "D-08",
+  "tool": "SWARM (USGS)"
+ },
+ {
+  "subject": "D-08",
+  "tool": "Python or MATLAB wave analysis"
+ },
+ {
+  "subject": "D-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-08",
+  "tool": "SAC (introductory)"
+ },
+ {
+  "subject": "D-09",
+  "tool": "Satellite InSAR processors"
+ },
+ {
+  "subject": "D-09",
+  "tool": "Python or MATLAB signal analysis"
+ },
+ {
+  "subject": "D-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-09",
+  "tool": "SWARM (seismic display)"
+ },
+ {
+  "subject": "D-09",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "D-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "D-10",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "D-10",
+  "tool": "Stereonet (Allmendinger)"
+ },
+ {
+  "subject": "D-10",
+  "tool": "FieldMove Clino (digital field mapping)"
+ },
+ {
+  "subject": "D-10",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "B-01",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "B-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "B-01",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "B-01",
+  "tool": "Surfer"
+ },
+ {
+  "subject": "B-01",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "B-02",
+  "tool": "GrADS"
+ },
+ {
+  "subject": "B-02",
+  "tool": "MetPy"
+ },
+ {
+  "subject": "B-02",
+  "tool": "Python"
+ },
+ {
+  "subject": "B-02",
+  "tool": "R"
+ },
+ {
+  "subject": "B-02",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "B-03",
+  "tool": "R"
+ },
+ {
+  "subject": "B-03",
+  "tool": "Python"
+ },
+ {
+  "subject": "B-03",
+  "tool": "CDO"
+ },
+ {
+  "subject": "B-03",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "B-03",
+  "tool": "New_LocClim (FAO)"
+ },
+ {
+  "subject": "B-04",
+  "tool": "HEC-RAS"
+ },
+ {
+  "subject": "B-04",
+  "tool": "HEC-HMS"
+ },
+ {
+  "subject": "B-04",
+  "tool": "SWMM"
+ },
+ {
+  "subject": "B-04",
+  "tool": "ArcGIS with Arc Hydro"
+ },
+ {
+  "subject": "B-04",
+  "tool": "R"
+ },
+ {
+  "subject": "B-05",
+  "tool": "ODV (Ocean Data View)"
+ },
+ {
+  "subject": "B-05",
+  "tool": "Python"
+ },
+ {
+  "subject": "B-05",
+  "tool": "MATLAB"
+ },
+ {
+  "subject": "B-05",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "B-05",
+  "tool": "Surfer"
+ },
+ {
+  "subject": "B-06",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "B-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "B-06",
+  "tool": "MaxEnt"
+ },
+ {
+  "subject": "B-06",
+  "tool": "R (vegan)"
+ },
+ {
+  "subject": "B-06",
+  "tool": "DIVA-GIS"
+ },
+ {
+  "subject": "B-07",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "B-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "B-07",
+  "tool": "R"
+ },
+ {
+  "subject": "B-07",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "B-07",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "B-08",
+  "tool": "HEC-RAS"
+ },
+ {
+  "subject": "B-08",
+  "tool": "SWMM"
+ },
+ {
+  "subject": "B-08",
+  "tool": "R"
+ },
+ {
+  "subject": "B-08",
+  "tool": "Python"
+ },
+ {
+  "subject": "B-08",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "B-09",
+  "tool": "FRAGSTATS"
+ },
+ {
+  "subject": "B-09",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "B-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "B-09",
+  "tool": "Guidos Toolbox"
+ },
+ {
+  "subject": "B-09",
+  "tool": "R"
+ },
+ {
+  "subject": "B-09",
+  "tool": "TerrSet (IDRISI)"
+ },
+ {
+  "subject": "B-10",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "B-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "B-10",
+  "tool": "InaSAFE"
+ },
+ {
+  "subject": "B-10",
+  "tool": "HEC-RAS"
+ },
+ {
+  "subject": "B-10",
+  "tool": "R"
+ },
+ {
+  "subject": "B-11",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "B-11",
+  "tool": "Python"
+ },
+ {
+  "subject": "B-11",
+  "tool": "R"
+ },
+ {
+  "subject": "B-11",
+  "tool": "Stella (system dynamics)"
+ },
+ {
+  "subject": "B-11",
+  "tool": "SNAP (Sentinel Application Platform)"
+ },
+ {
+  "subject": "C-01",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-01",
+  "tool": "R (demography packages)"
+ },
+ {
+  "subject": "C-01",
+  "tool": "Spectrum/DemProj"
+ },
+ {
+  "subject": "C-02",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-02",
+  "tool": "R (demography, MortalityLaws)"
+ },
+ {
+  "subject": "C-02",
+  "tool": "Spectrum/DemProj"
+ },
+ {
+  "subject": "C-02",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "C-03",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "C-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-03",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "C-03",
+  "tool": "SketchUp"
+ },
+ {
+  "subject": "C-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-04",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "C-04",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "C-04",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "C-04",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "C-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-05",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-05",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "C-05",
+  "tool": "Stata"
+ },
+ {
+  "subject": "C-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-06",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-06",
+  "tool": "R"
+ },
+ {
+  "subject": "C-06",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "C-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-07",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "C-07",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "C-07",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-07",
+  "tool": "R"
+ },
+ {
+  "subject": "C-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-08",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "C-08",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "C-08",
+  "tool": "R"
+ },
+ {
+  "subject": "C-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-09",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "C-09",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-09",
+  "tool": "MAXQDA"
+ },
+ {
+  "subject": "C-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-10",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "C-10",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "C-10",
+  "tool": "R"
+ },
+ {
+  "subject": "C-10",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-11",
+  "tool": "QGIS (georeferencing)"
+ },
+ {
+  "subject": "C-11",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "C-11",
+  "tool": "Google Earth Historical Imagery"
+ },
+ {
+  "subject": "C-11",
+  "tool": "Timeline JS"
+ },
+ {
+  "subject": "C-12",
+  "tool": "QGIS (network analysis)"
+ },
+ {
+  "subject": "C-12",
+  "tool": "ArcGIS Network Analyst"
+ },
+ {
+  "subject": "C-12",
+  "tool": "TransCAD"
+ },
+ {
+  "subject": "C-12",
+  "tool": "R"
+ },
+ {
+  "subject": "C-12",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-13",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-13",
+  "tool": "R"
+ },
+ {
+  "subject": "C-13",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-13",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "C-14",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-14",
+  "tool": "R"
+ },
+ {
+  "subject": "C-14",
+  "tool": "Stata"
+ },
+ {
+  "subject": "C-14",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-15",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "C-15",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "C-15",
+  "tool": "Excel"
+ },
+ {
+  "subject": "C-15",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "E-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-01",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "E-01",
+  "tool": "InaGeoportal web services"
+ },
+ {
+  "subject": "E-01",
+  "tool": "ArcGIS Online"
+ },
+ {
+  "subject": "E-02",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-02",
+  "tool": "PROJ"
+ },
+ {
+  "subject": "E-02",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "E-02",
+  "tool": "GDAL/OGR"
+ },
+ {
+  "subject": "E-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-03",
+  "tool": "PROJ/cs2cs"
+ },
+ {
+  "subject": "E-03",
+  "tool": "GNSS handheld receivers"
+ },
+ {
+  "subject": "E-03",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "E-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-04",
+  "tool": "Inkscape"
+ },
+ {
+  "subject": "E-04",
+  "tool": "ColorBrewer"
+ },
+ {
+  "subject": "E-04",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "E-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-05",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "E-05",
+  "tool": "ColorBrewer"
+ },
+ {
+  "subject": "E-05",
+  "tool": "LibreOffice Calc"
+ },
+ {
+  "subject": "E-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-06",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "E-06",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "E-06",
+  "tool": "GNSS handhelds"
+ },
+ {
+  "subject": "E-07",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "E-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-07",
+  "tool": "EO Browser (Sentinel Hub)"
+ },
+ {
+  "subject": "E-07",
+  "tool": "ERDAS IMAGINE"
+ },
+ {
+  "subject": "E-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "E-08",
+  "tool": "Inkscape"
+ },
+ {
+  "subject": "E-08",
+  "tool": "GDAL/OGR"
+ },
+ {
+  "subject": "E-08",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "E-09",
+  "tool": "Leaflet"
+ },
+ {
+  "subject": "E-09",
+  "tool": "OpenLayers"
+ },
+ {
+  "subject": "E-09",
+  "tool": "MapLibre"
+ },
+ {
+  "subject": "E-09",
+  "tool": "QGIS2Web"
+ },
+ {
+  "subject": "E-09",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "F-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-01",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "F-01",
+  "tool": "ArcGIS Online"
+ },
+ {
+  "subject": "F-01",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "F-01",
+  "tool": "InaGeoportal"
+ },
+ {
+  "subject": "F-02",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-02",
+  "tool": "PostGIS"
+ },
+ {
+  "subject": "F-02",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "F-02",
+  "tool": "GRASS GIS"
+ },
+ {
+  "subject": "F-03",
+  "tool": "PostgreSQL/PostGIS"
+ },
+ {
+  "subject": "F-03",
+  "tool": "SpatiaLite"
+ },
+ {
+  "subject": "F-03",
+  "tool": "QGIS DB Manager"
+ },
+ {
+  "subject": "F-03",
+  "tool": "pgAdmin"
+ },
+ {
+  "subject": "F-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-04",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "F-04",
+  "tool": "GRASS GIS"
+ },
+ {
+  "subject": "F-04",
+  "tool": "ArcGIS Spatial Analyst"
+ },
+ {
+  "subject": "F-04",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "F-05",
+  "tool": "Python"
+ },
+ {
+  "subject": "F-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-05",
+  "tool": "GDAL/OGR"
+ },
+ {
+  "subject": "F-05",
+  "tool": "GeoPandas"
+ },
+ {
+  "subject": "F-05",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "F-05",
+  "tool": "Git"
+ },
+ {
+  "subject": "F-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-06",
+  "tool": "PostGIS/pgRouting"
+ },
+ {
+  "subject": "F-06",
+  "tool": "ArcGIS Network Analyst"
+ },
+ {
+  "subject": "F-06",
+  "tool": "OSRM"
+ },
+ {
+  "subject": "F-06",
+  "tool": "NetworkX"
+ },
+ {
+  "subject": "F-07",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "F-07",
+  "tool": "GRASS GIS"
+ },
+ {
+  "subject": "F-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-07",
+  "tool": "WhiteboxTools"
+ },
+ {
+  "subject": "F-07",
+  "tool": "ArcGIS Spatial Analyst"
+ },
+ {
+  "subject": "F-08",
+  "tool": "GeoServer"
+ },
+ {
+  "subject": "F-08",
+  "tool": "Leaflet"
+ },
+ {
+  "subject": "F-08",
+  "tool": "MapLibre"
+ },
+ {
+  "subject": "F-08",
+  "tool": "QGIS2Web"
+ },
+ {
+  "subject": "F-08",
+  "tool": "JOSM"
+ },
+ {
+  "subject": "F-08",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "F-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-09",
+  "tool": "ArcGIS Spatial Analyst"
+ },
+ {
+  "subject": "F-09",
+  "tool": "TerrSet/IDRISI"
+ },
+ {
+  "subject": "F-09",
+  "tool": "Marxan"
+ },
+ {
+  "subject": "F-09",
+  "tool": "R"
+ },
+ {
+  "subject": "F-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "F-10",
+  "tool": "GRASS GIS"
+ },
+ {
+  "subject": "F-10",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "F-10",
+  "tool": "QField"
+ },
+ {
+  "subject": "F-10",
+  "tool": "GDAL/OGR"
+ },
+ {
+  "subject": "F-10",
+  "tool": "JOSM"
+ },
+ {
+  "subject": "F-11",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "F-11",
+  "tool": "ArcGIS Online"
+ },
+ {
+  "subject": "F-11",
+  "tool": "ArcGIS Enterprise"
+ },
+ {
+  "subject": "F-11",
+  "tool": "ArcGIS Survey123"
+ },
+ {
+  "subject": "F-11",
+  "tool": "Avenza Maps"
+ },
+ {
+  "subject": "G-01",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-01",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "G-01",
+  "tool": "EO Browser (Sentinel Hub)"
+ },
+ {
+  "subject": "G-02",
+  "tool": "R (spectral plotting)"
+ },
+ {
+  "subject": "G-02",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "G-02",
+  "tool": "SNAP"
+ },
+ {
+  "subject": "G-02",
+  "tool": "Python (NumPy/Matplotlib)"
+ },
+ {
+  "subject": "G-03",
+  "tool": "USGS EarthExplorer"
+ },
+ {
+  "subject": "G-03",
+  "tool": "Copernicus Data Space Browser"
+ },
+ {
+  "subject": "G-03",
+  "tool": "LAADS DAAC"
+ },
+ {
+  "subject": "G-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-03",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-04",
+  "tool": "Agisoft Metashape"
+ },
+ {
+  "subject": "G-04",
+  "tool": "Pix4D"
+ },
+ {
+  "subject": "G-04",
+  "tool": "ERDAS Imagine (LPS)"
+ },
+ {
+  "subject": "G-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-05",
+  "tool": "Google Earth Pro"
+ },
+ {
+  "subject": "G-05",
+  "tool": "ERDAS Imagine"
+ },
+ {
+  "subject": "G-05",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "G-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-06",
+  "tool": "SNAP"
+ },
+ {
+  "subject": "G-06",
+  "tool": "ERDAS Imagine"
+ },
+ {
+  "subject": "G-06",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "G-06",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-07",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-07",
+  "tool": "QGIS (SCP plugin)"
+ },
+ {
+  "subject": "G-07",
+  "tool": "R (randomForest)"
+ },
+ {
+  "subject": "G-07",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "G-07",
+  "tool": "eCognition"
+ },
+ {
+  "subject": "G-08",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-08",
+  "tool": "SNAP"
+ },
+ {
+  "subject": "G-08",
+  "tool": "R/Python"
+ },
+ {
+  "subject": "G-08",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "G-09",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "G-09",
+  "tool": "R (bfast, terra)"
+ },
+ {
+  "subject": "G-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-09",
+  "tool": "Python"
+ },
+ {
+  "subject": "G-10",
+  "tool": "SNAP"
+ },
+ {
+  "subject": "G-10",
+  "tool": "ISCE"
+ },
+ {
+  "subject": "G-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-10",
+  "tool": "Python"
+ },
+ {
+  "subject": "G-11",
+  "tool": "LAStools"
+ },
+ {
+  "subject": "G-11",
+  "tool": "CloudCompare"
+ },
+ {
+  "subject": "G-11",
+  "tool": "PDAL"
+ },
+ {
+  "subject": "G-11",
+  "tool": "FUSION"
+ },
+ {
+  "subject": "G-11",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-12",
+  "tool": "Agisoft Metashape"
+ },
+ {
+  "subject": "G-12",
+  "tool": "Pix4D"
+ },
+ {
+  "subject": "G-12",
+  "tool": "OpenDroneMap"
+ },
+ {
+  "subject": "G-12",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "G-12",
+  "tool": "Mission planning apps"
+ },
+ {
+  "subject": "H-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-01",
+  "tool": "Excel/R"
+ },
+ {
+  "subject": "H-01",
+  "tool": "System modelling tools"
+ },
+ {
+  "subject": "H-01",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-02",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-02",
+  "tool": "Excel/SPSS"
+ },
+ {
+  "subject": "H-02",
+  "tool": "Stakeholder mapping tools"
+ },
+ {
+  "subject": "H-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-03",
+  "tool": "Excel (matrices)"
+ },
+ {
+  "subject": "H-03",
+  "tool": "Screening models (air, water)"
+ },
+ {
+  "subject": "H-04",
+  "tool": "R/Python"
+ },
+ {
+  "subject": "H-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-04",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-04",
+  "tool": "Scenario tools"
+ },
+ {
+  "subject": "H-05",
+  "tool": "Excel/R"
+ },
+ {
+  "subject": "H-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-05",
+  "tool": "Dashboard tools"
+ },
+ {
+  "subject": "H-06",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-06",
+  "tool": "Marxan"
+ },
+ {
+  "subject": "H-06",
+  "tool": "R"
+ },
+ {
+  "subject": "H-06",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-07",
+  "tool": "R/Excel"
+ },
+ {
+  "subject": "H-07",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-07",
+  "tool": "Scenario tools"
+ },
+ {
+  "subject": "H-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-08",
+  "tool": "InaRISK-type hazard tools"
+ },
+ {
+  "subject": "H-08",
+  "tool": "R/Excel"
+ },
+ {
+  "subject": "H-08",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-09",
+  "tool": "Document analysis tools"
+ },
+ {
+  "subject": "H-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-09",
+  "tool": "Excel"
+ },
+ {
+  "subject": "H-09",
+  "tool": "Legal databases"
+ },
+ {
+  "subject": "H-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-10",
+  "tool": "RUSLE tools"
+ },
+ {
+  "subject": "H-10",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-10",
+  "tool": "R/Excel"
+ },
+ {
+  "subject": "H-11",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "H-11",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "H-11",
+  "tool": "IDRISI/TerrSet"
+ },
+ {
+  "subject": "H-11",
+  "tool": "R/Python"
+ },
+ {
+  "subject": "I-01",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-01",
+  "tool": "R"
+ },
+ {
+  "subject": "I-01",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "I-01",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "I-02",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-02",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "I-02",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-02",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "I-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-03",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-03",
+  "tool": "R"
+ },
+ {
+  "subject": "I-03",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "I-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-04",
+  "tool": "TerrSet/IDRISI"
+ },
+ {
+  "subject": "I-04",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "I-04",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-05",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-05",
+  "tool": "NVivo"
+ },
+ {
+  "subject": "I-05",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "I-06",
+  "tool": "R"
+ },
+ {
+  "subject": "I-06",
+  "tool": "Stata"
+ },
+ {
+  "subject": "I-06",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-06",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "I-07",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-07",
+  "tool": "ArcGIS Network Analyst"
+ },
+ {
+  "subject": "I-07",
+  "tool": "OpenStreetMap/OSRM"
+ },
+ {
+  "subject": "I-07",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-08",
+  "tool": "R"
+ },
+ {
+  "subject": "I-08",
+  "tool": "Stata"
+ },
+ {
+  "subject": "I-08",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-08",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "I-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-09",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "I-09",
+  "tool": "R"
+ },
+ {
+  "subject": "I-09",
+  "tool": "InVEST"
+ },
+ {
+  "subject": "I-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "I-10",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "I-10",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "I-10",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-01",
+  "tool": "Mendeley"
+ },
+ {
+  "subject": "J-01",
+  "tool": "Zotero"
+ },
+ {
+  "subject": "J-01",
+  "tool": "Google Scholar"
+ },
+ {
+  "subject": "J-01",
+  "tool": "NVivo (introduction)"
+ },
+ {
+  "subject": "J-02",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "J-02",
+  "tool": "R"
+ },
+ {
+  "subject": "J-02",
+  "tool": "Python (statsmodels)"
+ },
+ {
+  "subject": "J-02",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-03",
+  "tool": "R"
+ },
+ {
+  "subject": "J-03",
+  "tool": "Python (geopandas)"
+ },
+ {
+  "subject": "J-03",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "J-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "J-04",
+  "tool": "NVivo"
+ },
+ {
+  "subject": "J-04",
+  "tool": "ATLAS.ti"
+ },
+ {
+  "subject": "J-04",
+  "tool": "MAXQDA"
+ },
+ {
+  "subject": "J-04",
+  "tool": "Microsoft Word"
+ },
+ {
+  "subject": "J-05",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "J-05",
+  "tool": "R"
+ },
+ {
+  "subject": "J-05",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-05",
+  "tool": "Google Forms"
+ },
+ {
+  "subject": "J-06",
+  "tool": "Zotero"
+ },
+ {
+  "subject": "J-06",
+  "tool": "Mendeley"
+ },
+ {
+  "subject": "J-06",
+  "tool": "Microsoft Word"
+ },
+ {
+  "subject": "J-06",
+  "tool": "Grammarly"
+ },
+ {
+  "subject": "J-07",
+  "tool": "VOSviewer"
+ },
+ {
+  "subject": "J-07",
+  "tool": "Zotero"
+ },
+ {
+  "subject": "J-07",
+  "tool": "Mendeley"
+ },
+ {
+  "subject": "J-07",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "J-08",
+  "tool": "ArcGIS"
+ },
+ {
+  "subject": "J-08",
+  "tool": "Google Earth"
+ },
+ {
+  "subject": "J-08",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-09",
+  "tool": "R"
+ },
+ {
+  "subject": "J-09",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "J-09",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "J-09",
+  "tool": "Microsoft Excel"
+ },
+ {
+  "subject": "J-10",
+  "tool": "Microsoft Word"
+ },
+ {
+  "subject": "J-10",
+  "tool": "Zotero"
+ },
+ {
+  "subject": "J-10",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "J-10",
+  "tool": "SPSS"
+ },
+ {
+  "subject": "J-11",
+  "tool": "Turnitin"
+ },
+ {
+  "subject": "J-11",
+  "tool": "Zotero"
+ },
+ {
+  "subject": "J-11",
+  "tool": "Mendeley"
+ },
+ {
+  "subject": "J-11",
+  "tool": "Microsoft Word"
+ },
+ {
+  "subject": "J-12",
+  "tool": "Microsoft PowerPoint"
+ },
+ {
+  "subject": "J-12",
+  "tool": "Canva"
+ },
+ {
+  "subject": "J-12",
+  "tool": "Adobe Illustrator"
+ },
+ {
+  "subject": "J-12",
+  "tool": "Zoom"
+ },
+ {
+  "subject": "K-01",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-01",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "K-01",
+  "tool": "Python (NumPy, SciPy, LandLab)"
+ },
+ {
+  "subject": "K-01",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "K-01",
+  "tool": "CloudCompare"
+ },
+ {
+  "subject": "K-02",
+  "tool": "R (climdex.pcic)"
+ },
+ {
+  "subject": "K-02",
+  "tool": "Python (xarray, pandas)"
+ },
+ {
+  "subject": "K-02",
+  "tool": "CDO/NCO"
+ },
+ {
+  "subject": "K-02",
+  "tool": "ERA5 and CORDEX archives"
+ },
+ {
+  "subject": "K-02",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-03",
+  "tool": "R (spdep, gstat, spatialreg)"
+ },
+ {
+  "subject": "K-03",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "K-03",
+  "tool": "PySAL"
+ },
+ {
+  "subject": "K-03",
+  "tool": "Python (mgwr, scikit-gstat)"
+ },
+ {
+  "subject": "K-03",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-04",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-04",
+  "tool": "ArcGIS Pro"
+ },
+ {
+  "subject": "K-04",
+  "tool": "PostGIS"
+ },
+ {
+  "subject": "K-04",
+  "tool": "GeoServer"
+ },
+ {
+  "subject": "K-04",
+  "tool": "GRASS GIS"
+ },
+ {
+  "subject": "K-05",
+  "tool": "Python (scikit-learn)"
+ },
+ {
+  "subject": "K-05",
+  "tool": "PyTorch"
+ },
+ {
+  "subject": "K-05",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "K-05",
+  "tool": "XGBoost"
+ },
+ {
+  "subject": "K-05",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-06",
+  "tool": "Python (SciPy, pandas)"
+ },
+ {
+  "subject": "K-06",
+  "tool": "R"
+ },
+ {
+  "subject": "K-06",
+  "tool": "SWAT"
+ },
+ {
+  "subject": "K-06",
+  "tool": "AERMOD"
+ },
+ {
+  "subject": "K-06",
+  "tool": "QUAL2K"
+ },
+ {
+  "subject": "K-07",
+  "tool": "HEC-HMS"
+ },
+ {
+  "subject": "K-07",
+  "tool": "HEC-RAS"
+ },
+ {
+  "subject": "K-07",
+  "tool": "SWAT"
+ },
+ {
+  "subject": "K-07",
+  "tool": "MODFLOW"
+ },
+ {
+  "subject": "K-07",
+  "tool": "QGIS and Python"
+ },
+ {
+  "subject": "K-08",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-08",
+  "tool": "R"
+ },
+ {
+  "subject": "K-08",
+  "tool": "PostGIS"
+ },
+ {
+  "subject": "K-08",
+  "tool": "Protege ontology editor"
+ },
+ {
+  "subject": "K-08",
+  "tool": "Python (GeoPandas)"
+ },
+ {
+  "subject": "K-09",
+  "tool": "ENVI"
+ },
+ {
+  "subject": "K-09",
+  "tool": "SNAP"
+ },
+ {
+  "subject": "K-09",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "K-09",
+  "tool": "Python (rasterio, GDAL)"
+ },
+ {
+  "subject": "K-09",
+  "tool": "R"
+ },
+ {
+  "subject": "K-10",
+  "tool": "NetLogo"
+ },
+ {
+  "subject": "K-10",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "K-10",
+  "tool": "Python (GeoPandas, MovingPandas)"
+ },
+ {
+  "subject": "K-10",
+  "tool": "PostGIS"
+ },
+ {
+  "subject": "K-10",
+  "tool": "R"
+ },
+ {
+  "subject": "K-11",
+  "tool": "R"
+ },
+ {
+  "subject": "K-11",
+  "tool": "Python (pandas, statsmodels)"
+ },
+ {
+  "subject": "K-11",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-11",
+  "tool": "DepthmapX"
+ },
+ {
+  "subject": "K-11",
+  "tool": "GeoDa"
+ },
+ {
+  "subject": "K-12",
+  "tool": "Fragstats"
+ },
+ {
+  "subject": "K-12",
+  "tool": "MaxEnt"
+ },
+ {
+  "subject": "K-12",
+  "tool": "Circuitscape"
+ },
+ {
+  "subject": "K-12",
+  "tool": "Dinamica EGO"
+ },
+ {
+  "subject": "K-12",
+  "tool": "R (landscapemetrics)"
+ },
+ {
+  "subject": "K-13",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-13",
+  "tool": "SAGA GIS"
+ },
+ {
+  "subject": "K-13",
+  "tool": "PHREEQC"
+ },
+ {
+  "subject": "K-13",
+  "tool": "Python"
+ },
+ {
+  "subject": "K-14",
+  "tool": "GAMIT/GLOBK"
+ },
+ {
+  "subject": "K-14",
+  "tool": "SNAP or ISCE"
+ },
+ {
+  "subject": "K-14",
+  "tool": "RTKLIB"
+ },
+ {
+  "subject": "K-14",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-14",
+  "tool": "Python (NumPy)"
+ },
+ {
+  "subject": "K-15",
+  "tool": "QGIS"
+ },
+ {
+  "subject": "K-15",
+  "tool": "Google Earth Engine"
+ },
+ {
+  "subject": "K-15",
+  "tool": "Python"
+ },
+ {
+  "subject": "K-15",
+  "tool": "InaRISK platform"
+ },
+ {
+  "subject": "K-15",
+  "tool": "R"
+ }
+]

@@ -1,0 +1,453 @@
+{
+ "code": "K-11",
+ "title": "Advanced Urban and Regional Analysis (Analisis Perkotaan dan Regional Lanjut)",
+ "nameId": "Analisis Perkotaan dan Regional Lanjut",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 2-3 (S2 elective)",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini menerapkan metode kuantitatif lanjut pada kota dan wilayah dengan jangkar kasus kebijakan Indonesia. Mahasiswa menganalisis bentuk perkotaan, fungsi kepadatan, space syntax, dan simulasi; perekonomian regional melalui input-output, SAM, dan konsep CGE; pemodelan migrasi; serta kerangka interaksi penggunaan lahan dan transportasi (LUTI). Modul ekonometrik mencakup model harga lahan hedonik dan desain evaluasi kuasi-eksperimental, sementara perencanaan skenario dan analitik smart city menghubungkan model dengan praktik. Tugas akhir mengevaluasi megaproyek dan kebijakan Indonesia: kerangka analisis relokasi ibu kota (IKN), integrasi transportasi Jabodetabek, dan pengurangan disparitas regional. Ketelitian kuantitatif dipadukan dengan diskusi kritis asumsi model dan pemanfaatannya dalam kebijakan.",
+ "deepIntroduction": "Analisis perkotaan dan regional lanjut berangkat dari pengakuan bahwa kota dan wilayah adalah sistem yang kompleks, di mana keputusan kebijakan lokal menghasilkan respons agregat yang tidak selalu intuitif. Fungsi kepadatan, pola polisentris, dan struktur jaringan jalan bukan sekadar deskripsi morfologi, melainkan manifestasi proses ekonomi dan sosial yang dapat dimodelkan. Rangkaian alat analisisnya membentang dari metrik bentuk kota dan space syntax yang mengukur integrasi jaringan, hingga model perekonomian regional input-output dan SAM yang menelusuri perambatan guncangan antar sektor, serta CGE yang menangkap perubahan harga dan perilaku ketika kebijakan besar diterapkan. Pada lapisan spasial-dinamis, model interaksi gravitasi dan kerangka LUTI menghubungkan investasi transportasi dengan perkembangan lahan.\n\nKonteks Indonesia memberi bahan uji yang kaya dan strategis. Relokasi ibu kota ke IKN Nusantara membutuhkan kerangka penilaian dampak yang melampaui aritmetika proyek; integrasi transportasi Jabodetabek menuntut penilaian aksesibilitas dan perubahan pola penggunaan lahan; disparitas antarwilayah menghadirkan pertanyaan klasik geografi ekonomi yang dapat diuji dengan model spasial. Mata kuliah ini melatih mahasiswa menjadi analis kebijakan perkotaan-regional yang berbasis bukti: mengestimasi model dengan disiplin ekonometrik, menyadari asumsi dan keterbatasannya, merancang evaluasi kuasi-eksperimental yang kredibel, dan mengkomunikasikan ketidakpastian kepada pengambil kebijakan. Kombinasi rigor kuantitatif dan refleksi kritis inilah yang membedakan analisis pascasarjana dari pelaporan statistik konvensional.",
+ "objectivesId": [
+  "Mengukur bentuk perkotaan, kepadatan, dan struktur spasial secara kuantitatif",
+  "Menyusun analisis dampak input-output dan SAM regional",
+  "Menjelaskan konsep model CGE dan model interaksi spasial",
+  "Memodelkan migrasi dan interaksi penggunaan lahan-transportasi",
+  "Mengestimasi model hedonik dan evaluasi kebijakan kuasi-eksperimental",
+  "Mengevaluasi megaproyek Indonesia dengan metode skenario dan ekonometrik"
+ ],
+ "prerequisitesId": [
+  "Dasar ekonomi perkotaan dan regional",
+  "Statistika atau ekonometrika",
+  "SIG"
+ ],
+ "conceptsId": [
+  {
+   "term": "Fungsi kepadatan penduduk",
+   "en": "population density function",
+   "def": "Fungsi matematis yang menggambarkan penurunan kepadatan penduduk dari pusat kota ke tepi, lazim diestimasi dengan bentuk eksponensial Clark atau polinomial. Koefisiennya menjadi indikator struktur dan kematangan perkembangan kota."
+  },
+  {
+   "term": "Pengganda input-output",
+   "en": "input-output multiplier",
+   "def": "Rasio perubahan output total terhadap perubahan permintaan akhir yang menelusuri efek langsung, tidak langsung, dan induksi dalam tabel interindustri. Pengganda menjadi dasar analisis dampak proyek regional."
+  },
+  {
+   "term": "Matriks akuntansi sosial",
+   "en": "social accounting matrix (SAM)",
+   "def": "Perluasan tabel input-output yang mencakup aliran pendapatan antara faktor produksi, rumah tangga, pemerintah, dan sektor. SAM memungkinkan analisis distribusi dampak antar kelompok pendapatan."
+  },
+  {
+   "term": "Model keseimbangan umum terkomputasi",
+   "en": "computable general equilibrium (CGE) model",
+   "def": "Model numerik ekonomi keseluruhan yang menyelesaikan harga dan kuantitas keseimbangan setelah kebijakan diubah, menangkap perilaku produsen, rumah tangga, dan perdagangan. Ia menjadi standar evaluasi kebijakan skala besar."
+  },
+  {
+   "term": "Model gravitasi",
+   "en": "gravity model",
+   "def": "Model interaksi spasial yang memperkirakan aliran antar wilayah proporsional terhadap ukuran dan berbanding terbalik terhadap jarak dengan pengali deterensi. Ia mendasari analisis komuter, perdagangan, dan migrasi."
+  },
+  {
+   "term": "LUTI",
+   "en": "land use-transport interaction model",
+   "def": "Kerangka pemodelan yang menghubungkan sistem transportasi dan penggunaan lahan secara dua arah: transportasi membentuk aksesibilitas yang mendorong pengembangan lahan, dan pola lahan menentukan permintaan pergerakan. Contoh keluarganya meliputi Lowry dan UrbanSim."
+  },
+  {
+   "term": "Aksesibilitas",
+   "en": "accessibility",
+   "def": "Ukuran potensi keterjangkauan peluang (kerja, layanan) dari suatu lokasi dengan mempertimbangkan biaya pergerakan dan berat penurunan jarak. Ia variabel penghubung utama transportasi dan penggunaan lahan."
+  },
+  {
+   "term": "Model harga hedonik",
+   "en": "hedonic price model",
+   "def": "Model yang menguraikan harga properti menjadi harga implisit karakteristiknya, termasuk lokasi, lingkungan, dan struktur. Estimasinya memungkinkan monetisasi manfaat kebijakan seperti transit dan kualitas udara."
+  },
+  {
+   "term": "Space syntax",
+   "en": "space syntax",
+   "def": "Rangkaian metrik konfigurasi jaringan (integrasi, choice) pada peta aksial yang mengaitkan struktur jalan dengan pola pergerakan dan penggunaan lahan. Metriknya menjelaskan mengapa koridor tertentu lebih sibuk secara konfigurasi."
+  },
+  {
+   "term": "Polisentrisitas",
+   "en": "polycentricity",
+   "def": "Struktur wilayah metropolitan dengan beberapa pusat aktivitas yang relatif kuat, diukur dari distribusi kepadatan kerja, intensitas subpusat, dan keterhubungan antar pusat. Polisentrisitas memengaruhi pola kemacetan dan pemerataan."
+  },
+  {
+   "term": "Perencanaan skenario",
+   "en": "scenario planning",
+   "def": "Metode perencanaan yang membangun beberapa masa depan konsisten dengan asumsi berbeda untuk menguji ketahanan strategi terhadap ketidakpastian. Ia menggeser perencanaan dari prediksi tunggal ke pengujian alternatif."
+  },
+  {
+   "term": "Desain kuasi-eksperimental",
+   "en": "quasi-experimental design",
+   "def": "Rancangan evaluasi yang meniru eksperimen tanpa penugasan acak, meliputi difference-in-differences, regresi discontinuity, dan matching. Ia menaikkan kredibilitas klaim kausal kebijakan pada data observasional."
+  }
+ ],
+ "theoriesId": [
+  "Model perkotaan monosentris (Alonso-Muth-Mills): harga lahan dan kepadatan ditentukan tradeoff biaya lahan dan biaya komute dari pusat, menjadi baseline teoretis untuk menguji struktur kota nyata.",
+  "Teori inti-pinggiran new economic geography (Krugman): konsentrasi industri muncul dari interaksi skala ekonomi, biaya transportasi, dan permintaan pasar, menjelaskan polarisasi wilayah dan kebijakan pengembangan pinggiran.",
+  "Maksimalisasi entropi dalam interaksi spasial (Wilson): distribusi aliran terpandu prinsip paling tak pasti menghasilkan model gravitasi yang dapat diuji, menjadikan gravitasi bukan analogi fisika semata melainkan turunan statistik formal.",
+  "Teori perkembangan perkotaan polisentris: metropolitan modern berkembang sebagai jejaring pusat-pusat sekunder yang dibentuk aglomerasi subpusat dan aksesibilitas, menantang asumsi monosentris klasik.",
+  "Teori interaksi spasial dan gravitasi: aliran orang, barang, dan informasi diprediksi dari massa asal-tujuan dan biaya pergerakan, menjadi fondasi model transportasi, migrasi, dan perdagangan antarwilayah."
+ ],
+ "applicationsId": [
+  "Kerangka analisis dampak relokasi ibu kota negara (IKN Nusantara)",
+  "Penilaian integrasi transportasi Jabodetabek dan dampak aksesibilitasnya",
+  "Perencanaan pengembangan wilayah dan penurunan disparitas regional",
+  "Penapisan kebijakan pertumbuhan kota dengan metode skenario"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Kerangka analisis dampak relokasi ibu kota ke IKN Nusantara",
+   "location": "Penajam Paser Utara dan Kutai Kartanegara, Kalimantan Timur",
+   "detail": "Relokasi ibu kota dari Jakarta ke Nusantara menuntut analisis dampak berlapis: proyeksi populasi dan permintaan lahan di Kalimantan Timur, efek pengeluaran konstruksi pada ekonomi regional lewat input-output, dan skenario perkembangan perekonomian penyangga. Mahasiswa membangun kerangka penilaian yang membandingkan skenario pembangunan bertahap, dampak pada disparitas regional, serta risiko pembengkakan biaya dan pergeseran target, memakai struktur model yang dipelajari dalam mata kuliah ini."
+  },
+  {
+   "title": "Integrasi transportasi Jabodetabek dan aksesibilitas",
+   "location": "Jakarta, Bogor, Depok, Tangerang, dan Bekasi",
+   "detail": "Integrasi tarif dan jaringan KRL, MRT, LRT, dan TransJakarta mengubah aksesibilitas relatif pusat dan pinggiran metropolitan, sehingga dapat diuji dengan perhitungan aksesibilitas sebelum-sesudah dan model LUTI sederhana. Analisis menunjukkan koridor yang terintegrasi menaikkan keterjangkauan kerja bagi komuter pinggiran, sekaligus memunculkan potensi perubahan harga lahan di stasiun yang memerlukan evaluasi hedonik dan kebijakan penangkapan nilai lahan (land value capture)."
+  },
+  {
+   "title": "Disparitas regional Jawa-Bali dan luar Jawa",
+   "location": "Provinsi-provinsi Jawa-Bali dibanding Sumatra, Kalimantan, Sulawesi, dan Indonesia timur",
+   "detail": "Konsentrasi aktivitas ekonomi pada Jawa yang didominasi Jakarta menempatkan disparitas regional sebagai agenda klasik pembangunan Indonesia yang dapat dianalisis dengan tabel input-output regional, analisis gravitasi perdagangan antarprovinsi, dan indikator polisentrisitas sistem kota. Analisis mahasiswa mengevaluasi efektivitas kebijakan seperti pembangunan koridor ekonomi khusus (KEK) dan pembangunan IKN dalam meredistribusi aktivitas ekonomi."
+  },
+  {
+   "title": "Pengukuran polisentrisitas metropolitan Bandung dan Surabaya",
+   "location": "Bandung Raya dan Gerbangkertosusila",
+   "detail": "Metropolitan Bandung dan Surabaya berkembang tidak monosentris: subpusat seperti Cimahi dan Kuningan pada Bandung Raya serta Sidoarjo dan Gresik pada Gerbangkertosusila menampung pekerjaan dan layanan yang signifikan. Pengukuran polisentrisitas dari distribusi kepadatan kerja dan analisis jaringan memberikan dasar kebijakan pengembangan transit dan penataan subpusat yang realistis, bukan asumsi satu pusat tunggal."
+  }
+ ],
+ "internationalExample": "Evaluasi kuasi-eksperimental pada pembukaan metro: studi dampak jalur subway pada harga properti dan pola komuter di berbagai kota (misalnya perluasan Washington Metro atau metode difference-in-differences pada metro Taipei dan Beijing) menunjukkan praktik internasional mengestimasi efek transit secara kausal. Pendekatan ini menjadi tolok ukur yang mahasiswa dapat meniru untuk mengevaluasi efek MRT Jakarta dan integrasi transportasi Jabodetabek.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Analisis perkotaan kuantitatif",
+   "introId": "Topik ini melatih pengukuran struktur kota secara kuantitatif dari fungsi kepadatan, metrik bentuk, hingga analisis jaringan space syntax. Pengukuran polisentrisitas pada metropolitan Indonesia menutup modul.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Estimasi fungsi kepadatan penduduk",
+     "explanationId": "Fungsi kepadatan klasik Clark (eksponensial menurun dari pusat) dan turunannya (negatif kuadrat, polinomial) diestimasi dengan regresi log kepadatan terhadap jarak ke CBD pada unit sensus. Koefisien gradien menyatakan intensitas desentralisasi: gradient yang melembut menandakan kota yang mengembang merata. Praktiknya menuntut jarak yang tepat (euclidean atau jaringan), unit kecil, dan pemeriksaan residual spasial karena hasil estimasi sensitif terhadap pilihan unit agregasi (MAUP).",
+     "misconception": "Mahasiswa mengestimasi fungsi kepadatan pada unit administrasi besar dan menyimpulkan gradient lembut, padahal agregasi kasar meratakan gradasi lokal dan menghasilkan bias desentralisasi semu."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Metrik bentuk perkotaan: kompak, fragmentasi, kontiguitas",
+     "explanationId": "Bentuk kota dikuantifikasi dengan metrik seperti compactness (rasio perimeter-area atau indeks Richardson), fragmentasi (rasio kawasan terbangun vs jumlah patch), dan kontiguitas dari morfometri landscape. Metrik ini memungkinkan pembandingan antarkota dan antarwaktu, misalnya mengejar efek kebijakan seperti pembatasan lahan pertanian. Pemilihan metrik harus dikaitkan dengan proses: fragmentasi tinggi dari sprawl berbeda implikasinya dari fragmentasi akibat topografi.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Integrasi space syntax dan peta aksial",
+     "explanationId": "Space syntax merepresentasikan jaringan jalan sebagai peta aksial (garis lurus ruang bergerak) dan menghitung integrasi (kedekatan topologis global) dan choice (frekuensi dilalui jalur terpendek). Studi lintas kota memperlihatkan korelasi antara integrasi lokal dan intensitas pejalan kaki serta penggunaan lahan komersial di koridor. Analisisnya berguna untuk merancang koridor transit dan memahami kegagalan penggunaan ruang publik yang bukan karena lokasi geografis melainkan konfigurasi jaringan.",
+     "misconception": "Kesalahan umum adalah menghubungkan metrik space syntax dengan volume kendaraan bermotor langsung, padahal metriknya konfigurasi topologis yang lebih kuat menjelaskan pergerakan non-motorized dan pilihan rute."
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Analisis distribusi pekerjaan dan aktivitas",
+     "explanationId": "Struktur kota modern ditentukan distribusi pekerjaan, bukan hanya penduduk: analisis lokasi kerja dari data BPS atau geotag POI mengungkap subpusat kerja, zona perkantoran, dan kawasan industri. Ukuran disebar kerja-kerja (jobs-housing balance) menjadi indikator efisiensi komute. Penggabungan dengan data OD komuter mengidentifikasi mismatch yang menyebabkan kemacetan terstruktur pada koridor tertentu.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Pengukuran polisentrisitas metropolitan Indonesia",
+     "explanationId": "Polisentrisitas diukur dari distribusi ukuran subpusat kerja, gradien kepadatan multi-pusat (regresi dengan variabel dummy subpusat), dan intensitas interaksi antar pusat dari OD komuter. Metropolitan Indonesia seperti Bandung Raya dan Gerbangkertosusila memperlihatkan pola campuran: pusat lama masih dominan tetapi subpusat pinggiran tumbuh. Hasil pengukuran menentukan desain kebijakan: membangun transit feeder antar subpusat berbeda desainnya dari transit radial ke satu pusat.",
+     "misconception": "Mahasiswa mengklaim metropolitan Indonesia sudah polisentris hanya karena ada banyak pusat komersial, padahal polisentrisitas ditentukan besaran relatif pekerjaan dan interaksi antar pusat, bukan keberadaan mall."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Pemodelan input-output dan SAM regional",
+   "introId": "Topik ini mengajarkan struktur tabel input-output regional dan SAM beserta perhitungan pengganda untuk analisis dampak proyek dan guncangan. Penerapan disasar pada data regional Indonesia.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Struktur tabel input-output dan pengganda",
+     "explanationId": "Tabel input-output memetakan aliran antara sektor produksi, permintaan akhir, dan nilai tambah; inversi matriks Leontief menghasilkan pengganda output, tenaga kerja, dan nilai tambah untuk tiap sektor. Perhitungan praktisnya dilakukan dari tabel agregat yang dipublikasi BPS (misalnya tabel input-output nasional yang disusun setiap lima tahun). Pengganda yang tinggi tidak selalu berarti sektor prioritas: interpretasi harus menyertakan ketergantungan impor dan kapasitas riil.",
+     "misconception": "Mahasiswa melaporkan pengganda output nasional untuk analisis dampak proyek lokal tanpa penyesuaian kebocoran (leakage) ke impor dan luar wilayah, sehingga estimasi dampak regional sangat overestimated."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Regionalisasi dan teknik hibrida",
+     "explanationId": "Karena tabel input-output regional jarang tersedia, regionalisasi menyusun tabel lokal dari data nasional dengan metode SLQ, PLQ, atau teknik hibrida yang menyisipkan data survei langsung untuk sektor utama. Teknik hibrida seperti GRIT menjaga struktur nasional namun menggantikan sektor penting dengan data lokal lebih akurat. Kualitas regionalisasi menentukan kredibilitas analisis dampak dan harus dilaporkan secara transparan.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Konsep matriks akuntansi sosial (SAM)",
+     "explanationId": "SAM melengkapi input-output dengan aliran pendapatan: dari sektor ke faktor produksi (tenaga kerja, modal), ke rumah tangga menurut kelas pendapatan, lalu ke konsumsi dan pajak. Dengan SAM, analisis dampak dapat menunjukkan distribusi manfaat antar kelompok, misalnya berapa proporsi dampak proyek yang jatuh pada rumah tangga berpendapatan rendah melalui pasar kerja. SAM menjadi dasar model CGE yang lebih kompleks.",
+     "misconception": "Kesalahan umum adalah menganggap SAM hanya tabel input-output dengan baris tambahan, padahal struktur akuntansinya memerlukan identitas pembayaran faktor dan disproporsionalitas perilaku rumah tangga antar kelas."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Analisis dampak untuk proyek dan guncangan",
+     "explanationId": "Analisis dampak menyisipkan perubahan permintaan akhir (belanja proyek, hilangnya aktivitas, guncangan bencana) ke tabel dan menghitung efek total melalui pengganda. Penerapan yang baik menyatakan asumsi kapasitas (ada pengangguran atau perekonomian penuh), tren harga, dan periode waktu. Analisis dampak IKN, sarana transportasi, atau bencana seperti gempa menggunakan kerangka ini dengan pendekatan bertahap sesuai jadwal belanja.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Aplikasi regional Java-Bali",
+     "explanationId": "Perekonomian Jawa-Bali yang terhubung rapat menyediakan bahan analisis regional Indonesia yang paling kaya: struktur interindustri antar provinsi, ketergantungan Jakarta sebagai pusat permintaan, dan pembagian manfaat pembangunan infrastruktur. Analisis mahasiswa membandingkan pengganda sektor pada Jawa vs luar Jawa untuk menilai di mana belanja publik menghasilkan efek terbesar, dan menafsirkan implikasi kebijakan pemerataan dengan keterbatasan data yang ada.",
+     "misconception": "Mahasiswa mengasumsikan struktur industri antar provinsi Java-Bali serupa sehingga bisa saling meminjam koefisien, padahal struktur ekonomi Sumatra berbasis komoditas berbeda dengan manufaktur Jawa."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Model CGE untuk kebijakan regional",
+   "introId": "Topik ini memperkenalkan model keseimbangan umum terkomputasi sebagai instrumen evaluasi kebijakan skala besar. Mahasiswa memahami blok perilaku, eksperimen kebijakan, serta asumsi dan batas interpretasi hasilnya.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Konsep keseimbangan umum terkomputasi",
+     "explanationId": "Model CGE menyelesaikan sistem harga dan kuantitas yang memenuhi keseimbangan pasar barang, faktor, dan neraca institusi ketika kebijakan berubah, berbeda dari input-output yang mempertahankan harga dan koefisien tetap. Struktur dasarnya mencakup produsen yang memaksimalkan keuntungan, rumah tangga memaksimalkan utilitas, dan perdagangan antarwilayah dengan elastisitas substitusi Armington. Kekuatan CGE adalah menangkap perubahan harga dan substitusi yang diabaikan model statis.",
+     "misconception": "Mahasiswa menganggap CGE sekadar input-output dengan persamaan tambahan, padahal yang mendasar berbeda: CGE menyelesaikan keseimbangan harga-kuantitas dan hasilnya sangat bergantung elastisitas parameter perilaku."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Blok perilaku produsen dan rumah tangga",
+     "explanationId": "Blok produsen menggunakan fungsi produksi (misalnya CES atau Leontief bertingkat) dan permintaan faktor turunannya, sedangkan blok rumah tangga memakai sistem permintaan (LES/CES) dan fungsi tabungan. Kalibrasi parameter dilakukan dari basis data SAM dengan elastisitas dari literatur karena tidak semua parameter dapat diestimasi dari satu periode. Kualitas blok perilaku menentukan kepercayaan hasil eksperimen kebijakan.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Eksperimen kebijakan: pajak, subsidi, infrastruktur",
+     "explanationId": "CGE menjalankan eksperimen counterfactual dengan membandingkan baseline dan skenario kebijakan: menaikkan tarif, memberi subsidi energi, atau investasi infrastruktur yang menurunkan biaya perdagangan antarwilayah. Hasil yang dilaporkan mencakup perubahan output, kesejahteraan (ekuivalen variasi), dan distribusi antar kelompok atau wilayah. Untuk IKN dan megaproyek Indonesia, eksperimen CGE menguji skenario pembangunan dan kebijakan penunjang pada perekonomian regional.",
+     "misconception": "Kesalahan umum adalah membaca hasil CGE sebagai prediksi tunggal tanpa menyebutkan bahwa hasilnya adalah perbandingan dua keseimbangan simulatif yang bergantung asumsi elastisitas."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "CGE spasial dan konsep aglomerasi",
+     "explanationId": "CGE spasial memasukkan biaya transportasi antarwilayah dan konsentrasi aktivitas sehingga dapat menangkap aglomerasi yang mendorong polarisasi, mengintegrasikan ide new economic geography ke kebijakan. Kompleksitas komputasi dan kebutuhan data membuatnya dipakai pada studi besar (misalnya evaluasi perluasan jaringan transportasi Eropa). Konsepnya penting untuk menafsirkan mengapa investasi transportasi bisa menumpukan bukan meratakan aktivitas.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Asumsi, batasan, dan interpretasi",
+     "explanationId": "CGE bertumpu pada asumsi yang memerlukan audit kritis: representasi teknologi, elastisitas yang kalibrasi dari data sekali periode, penutupan makro (closure rules), dan statika komparatif yang tidak memodelkan transisi waktu. Hasil yang valid untuk perbandingan keseimbangan tidak otomatis menjadi prediksi jalur waktu implementasi. Praktik baiknya adalah analisis sensitivitas parameter dan penyajian rentang hasil, bukan angka tunggal presisi semu.",
+     "misconception": "Mahasiswa menyajikan hasil CGE dengan presisi satu angka tanpa analisis sensitivitas elastisitas, menciptakan keyakinan palsu kepada pembuat kebijakan."
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Pemodelan migrasi dan demografi",
+   "introId": "Topik ini membahas model migrasi gravitasi dan kesempatan penghalang, matriks migrasi, transisi desa-kota Indonesia, proyeksi penduduk, serta tradeoff komuter versus migrasi permanen.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Model gravitasi dan kesempatan penghalang (intervening opportunities)",
+     "explanationId": "Model gravitasi migrasi memperkirakan aliran dari massa asal, massa tujuan, dan biaya pergerakan dengan pengali deterensi yang diestimasi dari data, sedangkan model Stouffer menyatakan aliran sebagai fungsi kesempatan yang lebih dekat daripada tujuan (intervening opportunities). Perbandingan keduanya mengajarkan bahwa bentuk fungsional harus diuji, bukan diasumsikan, karena deterensi migrasi bisa berbeda antar tipe migrasi. Estimasi modern memakai log-linear atau maksimalisasi entropi dengan kendali margin.",
+     "misconception": "Mahasiswa memakai bentuk gravitasi tanpa menguji determinasi dan mengabaikan zero flow yang besar pada data migrasi, sehingga estimasi log-linear bias."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Matriks migrasi dan ukuran migrasi seumur hidup",
+     "explanationId": "Matriks migrasi asal-tujuan dari data sensus atau survei SUSENAS menjadi basis analisis intensitas, komposisi, dan efisiensi migrasi antar provinsi. Ukuran yang lazim mencakup laju migrasi, proporsi migran seumur hidup (lifetime migration) dari pertanyaan tempat lahir, dan indeks preferensi net migration. Interpretasi harus menyadari migrasi seumur hidup menumpuk beberapa dekade, berbeda dari migrasi periodik yang menangkap gejala terbaru.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Transisi desa-kota di Indonesia",
+     "explanationId": "Indonesia mengalami transisi struktural: migrasi desa-kota menyuplai pertumbuhan megakota Jawa sejak era 1970-1980-an, kemudian bergeser ke komuter antarwilayah yang membentuk metro besar seperti Jabodetabek, serta migrasi baru ke kawasan ekonomi baru dan timur Indonesia. Analisisnya menelusuri perubahan tujuan migrasi, profil migran menurut pendidikan, dan hubungan migrasi dengan diversifikasi pekerjaan di daerah asal. Kerangka ini menjelaskan mengapa kebijakan pengembangan daerah memengaruhi arah arus migrasi dengan jeda waktu yang panjang.",
+     "misconception": "Kesalahan umum adalah menganggap migrasi desa-kota semata disebabkan tarikan pekerjaan kota tanpa mempertimbangkan faktor dorongan seperti keterbatasan lahan dan pendidikan di desa."
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Metode proyeksi penduduk",
+     "explanationId": "Proyeksi penduduk memakai metode kohort-komponen (fertilitas, mortalitas, migrasi), metode rasio (ratio method) untuk subwilayah, dan pendekatan probabilistik untuk menyatakan rentang ketidakpastian. Pada skala kabupaten, migrasi menjadi komponen yang paling tidak pasti sehingga skenario migrasi harus eksplisit. Proyeksi penduduk memasok permintaan pada model LUTI, analisis layanan publik, dan estimasi pasar perumahan.",
+     "misconception": "Mahasiswa memperlakukan proyeksi sebagai prediksi tunggal tanpa menyebut skenario migrasi dan fertilitas, padahal proyeksi resmi BPS menghasilkan beberapa skenario yang harus dilaporkan."
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Tradeoff komuter versus migrasi",
+     "explanationId": "Rumah tangga memilih antara berpindah tempat tinggal permanen (migrasi) atau bertempat tinggal tetap sambil komute (mobilitas harian), dipengaruhi harga perumahan di tujuan, biaya transportasi, dan ikatan sosial di asal. Di Jabodetabek, harga rumah Jakarta mendorong komuter jarak jauh dengan biaya waktu yang masif, menjadikan kebijakan transit dan perumahan terjangkau bagian dari kebijakan mobilitas. Analisis tradeoff memandu perencanaan jaringan dan pengembangan subpusat yang mengurangi kebutuhan komute panjang.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Interaksi penggunaan lahan dan transportasi (LUTI)",
+   "introId": "Topik ini membahas keluarga model LUTI yang menghubungkan transportasi dan lahan dua arah, dengan penerapan skenario jaringan dan kasus MRT serta jalan tol Jabodetabek.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Keluarga dan komponen model LUTI",
+     "explanationId": "Keluarga model LUTI mencakup model Lowry klasik (distribusi pekerjaan menarik permukiman), UrbanSim (simulasi parsel dinamis), MEPLAN dan TRANUS (linkage ekonomi-transportasi), serta model migrasi-tanah hybrid modern. Komponen umumnya meliputi model distribusi aktivitas, model pemilihan lokasi, model harga tanah, dan model permintaan pergerakan yang saling mengumpan balik setiap tahun simulasi. Pemilihan keluarga bergantung tujuan kebijakan, ketersediaan data, dan horizon waktu.",
+     "misconception": "Mahasiswa menganggap LUTI hanya model empat tahap transportasi dengan tambahan lahan, padahal inti LUTI adalah umpan balik dua arah aksesibilitas-pengembangan lahan yang tidak ada pada model transportasi konvensional."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Aksesibilitas dan ukuran potensial",
+     "explanationId": "Aksesibilitas dihitung sebagai potensi terjangkau peluang: jumlah pekerjaan terjangkau dalam waktu tertentu (isochrone), bentuk eksponensial Hansen, atau logsum dari model pilihan. Pemilihan bentuk memengaruhi hasil kebijakan, dan dekomposisi aksesibilitas (ke pusat, antar subpusat, lokal) memberi pemahaman struktur. Aksesibilitas menjadi variabel penghubung dari jaringan ke model lahan dan harga.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Pengujian skenario jaringan transportasi",
+     "explanationId": "Skenario jaringan (menambah koridor transit, integrasi tarif, jalan tol baru) diuji dengan menghitung ulang matriks biaya pergerakan lalu menyebarkan efek ke aksesibilitas, distribusi pergerakan, dan keterjangkauan kelompok. Metrik yang dilaporkan mencakup perubahan aksesibilitas pekerjaan bagi kuintil berpendapatan rendah, bukan hanya waktu tempuh rata-rata, agar dimensi pemerataan terlihat. Uji sensitivitas kecepatan feeder dan tarif sangat penting di kawasan dengan data berkala terbatas.",
+     "misconception": "Kesalahan umum adalah menguji skenario hanya pada ukuran efisiensi rata-rata, padahal distribusi manfaat antar kelompok pendapatan bisa berbeda tajam dan menjadi dasar penilaian kebijakan yang adil."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Respons pengembangan lahan terhadap infrastruktur",
+     "explanationId": "Investasi transportasi mengubah harga tanah dan memicu pengembangan di lokasi dengan aksesibilitas naik, dengan elastisitas respons yang bergantung peraturan lahan, kapasitas infrastruktur publik, dan ekspektasi pasar. Model LUTI menangkap respons ini melalui model pengembangan probabilitas parsel dan harga tanah. Kesalahan klasik perencanaan adalah merancang infrastruktur tanpa antisipasi respons lahan, sehingga kemacetan kembali mengejar kapasitas baru.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Kasus MRT dan jalan tol Jabodetabek",
+     "explanationId": "MRT Jakarta Fase 1 (Lebak Bulus-Bundaran HI) dan jaringan tol Jabodetabek menunjukkan dua respons lahan yang berbeda: koridor transit mendorong intensifikasi TOD di sekitar stasiun, sementara tol baru memperluas perkembangan pinggiran (dispersi) yang menaikkan komute panjang. Analisis LUTI sederhana pada kasus ini melatih mahasiswa menghubungkan data aksesibilitas, harga tanah, dan pola pengembangan teramati dengan asumsi model yang eksplisit.",
+     "misconception": "Mahasiswa menyimpulkan transit otomatis mendorong TOD, padahal intensifikasi bergantung regulasi lahan sekitar stasiun, ketersediaan feeder, dan pasar properti; tanpa itu transit baru hanya memindahkan komute."
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Perencanaan skenario dan simulasi perkotaan",
+   "introId": "Topik ini mengajarkan metode skenario partisipatif, model pertumbuhan kota untuk penapisan kebijakan, sensitivitas rencana, analitik smart city, dan desain dashboard indikator.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Matriks skenario dan metode partisipatif",
+     "explanationId": "Skenario dibangun pada dua atau tiga dimensi penggerak utama yang paling tidak pasti (misalnya pertumbuhan ekonomi dan kebijakan penggunaan lahan) sehingga membentuk matriks masa depan yang saling mengunci secara internal. Metode partisipatif melibatkan pemangku kepentingan menentukan penggerak dan menilai pilihan, meningkatkan legitimasi dan kekayaan informasi lokal. Skenario yang baik eksplisit soal asumsi, tidak saling bertentangan, dan cukup berbeda untuk menguji ketahanan strategi.",
+     "misconception": "Mahasiswa membuat skenario hanya best-case dan worst-case tanpa dimensi penggerak eksplisit, padahal skenario yang bermanfaat dibangun dari kombinasi penggerak independen yang dipertimbangkan secara sistematis."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Model pertumbuhan kota untuk penapisan kebijakan",
+     "explanationId": "Model automata sel dan LUTI digunakan untuk menapis kebijakan: membandingkan hasil skenario pembatasan konversi sawah, pengembangan kota baru, atau koridor transit sebelum investasi. Penapisan (screening) menekankan pembandingan relatif antar skenario, bukan presisi absolut, sehingga bias model yang konsisten antar skenario lebih tidak fatal. Praktiknya menyertakan indikator kebijakan yang relevan seperti konversi sawah produktif dan populasi di kawasan rawan.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Sensitivitas rencana terhadap asumsi",
+     "explanationId": "Rencana yang baik tetap layak di berbagai skenario (robust), dan sensitivitas diuji dengan mengganti asumsi kunci seperti pertumbuhan, kecepatan transit, dan kebijakan lahan lalu membandingkan kinerja rencana. Metrik robustness meliputi rentang performa, probabilitas kegagalan ambang, dan keandalan adopsi berbagai masa depan. Uji sensitivitas yang disiplin mengubah diskusi kebijakan dari memperdebatkan prediksi menjadi memilih strategi yang tangguh.",
+     "misconception": "Kesalahan umum adalah merancang rencana pada satu proyeksi terbaik tanpa uji sensitivitas, sehingga rencana rapuh ketika asumsi dasar bergeser."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Analitik data smart city",
+     "explanationId": "Smart city menghasilkan aliran data sensor, CCTV, IoT, dan layanan digital yang dapat meningkatkan pemantauan kota (lalu lintas, kebersihan, layanan darurat) bila dikelola dengan standar data, interoperabilitas, dan tata kelola yang disiplin. Analitiknya mencakup deteksi anomali, optimasi operasional, dan evaluasi layanan. Risiko yang harus dikelola adalah bias sensor, silo data antar dinas, dan privasi warga yang diatur regulasi perlindungan data.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Desain dashboard dan indikator",
+     "explanationId": "Dashboard kebijakan yang berguna memilih indikator yang terhubung keputusan (bukan sekadar banyak), menyatakan target dan baseline, menyediakan metadata kualitas data, dan menampilkan tren serta disebaran bukan angka agregat saja. Desain antarmuka mengikuti hierarki informasi dari ringkasan ke detail dan menyertakan catatan ketidakpastian. Evaluasi berkala menentukan apakah dashboard benar-benar mengubah keputusan, bukan hanya dipajang.",
+     "misconception": "Mahasiswa merancang dashboard dengan puluhan indikator dekoratif tanpa kaitan keputusan, sehingga tidak dipakai pengambil kebijakan dan menumpuk beban pemeliharaan data."
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Ekonometrika data perkotaan dan evaluasi kebijakan",
+   "introId": "Topik penutup memadukan estimasi model hedonik, desain evaluasi kuasi-eksperimental, ketergantungan spasial pada regresi perkotaan, dan kerangka penilaian megaproyek serta integrasi transportasi Jabodetabek.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Estimasi model harga lahan hedonik",
+     "explanationId": "Model hedonik mengestimasi harga implisit karakteristik properti (luas, legalitas, jarak transit, banjir, kualitas lingkungan) dengan regresi harga atau log-harga pada data transaksi atau penawaran. Isu metodologisnya meliputi seleksi sampel transaksi, heteroskedastisitas, kolinearitas lokasi, dan pemilihan bentuk spasial (GWR untuk heterogenitas lokal). Interpretasi yang benar adalah willingness to pay marginal, bukan klaim kausal kebijakan tanpa strategi identifikasi.",
+     "misconception": "Mahasiswa menafsirkan koefisien hedonik sebagai efek kausal kebijakan (misalnya transit menaikkan harga X persen) tanpa mengatasi endogenitas penempatan infrastruktur dan variabel terlewat."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Desain evaluasi kuasi-eksperimental",
+     "explanationId": "Evaluasi kuasi-eksperimental menetapkan counterfactual yang kredibel: difference-in-differences membandingkan unit terdampak dan pembanding sebelum-sesudah dengan trend parallel, regresi discontinuity memanfaatkan ambang administratif, dan matching/propensity score menyusun pembanding setara. Kredibilitas ditentukan bukan oleh kecanggihan estimator melainkan validitas pembanding dan uji placebo. Desain ini menjadi standar evaluasi megaproyek modern yang bisa diterapkan pada MRT Jakarta atau KEK.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Ketergantungan spasial pada regresi perkotaan",
+     "explanationId": "Data perkotaan bermasalah autokorelasi spasial: residu bertetangga berkorelasi sehingga uji klasik bias dan estimasi tidak efisien, didiagnosis dengan Moran I pada residu dan diatasi dengan lag/error spatial model (SAR/SEM) atau error standar robust. Mengabaikan dependensi spasial bisa membalik temuan, terutama pada data kecil granular. Praktiknya selalu uji residu spasial dan laporkan specifikasi yang dipilih beserta alasannya.",
+     "misconception": "Kesalahan umum adalah mengabaikan uji Moran pada residu dan melaporkan p-value OLS seolah valid, padahal dependensi spasial menaikkan type I error secara substansial."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Penilaian megaproyek: kerangka IKN",
+     "explanationId": "Penilaian megaproyek menyatukan analisis CBA konvensional (NPV, BCR dengan discount rate yang sensitif), analisis dampak ekonomi regional (input-output/CGE), risiko pembengkakan biaya, dan penilaian distribusi antarwilayah. Kerangka IKN memerlukan pula analisis risiko lingkungan dan skenario kecepatan pembangunan yang menentukan manfaat. Standar internasional seperti Flyvbjerg menekankan optimisme bias dan referensi class forecasting sebagai koreksi praktik penilaian yang sering terlalu optimistis.",
+     "misconception": "Mahasiswa menilai megaproyek hanya dari proyeksi manfaat proyek tanpa menguji optimisme bias dan skenario keterlambatan, sehingga BCR hasil penilaian secara sistematis terlalu tinggi."
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Penilaian integrasi transportasi Jabodetabek",
+     "explanationId": "Penilaian integrasi tarif dan jaringan Jabodetabek membandingkan aksesibilitas sebelum-sesudah, mengestimasi perubahan permintaan dengan model pilihan, dan mengevaluasi distribusi manfaat antar komuter berpendapatan berbeda. Metode kuasi-eksperimental dapat memanfaatkan waktu implementasi berbeda antar koridor sebagai variasi identifikasi. Kesimpulan yang jujur menyatakan efek terukur, efek yang belum bisa disimpulkan, dan risiko kebijakan seperti keberlanjutan subsidi integrasi.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Estimasi fungsi kepadatan dan metrik bentuk kota Indonesia",
+   "task": "Ambil data kepadatan penduduk tingkat desa/kelurahan BPS untuk satu kota (misalnya Semarang atau Makassar), estimasi fungsi kepadatan eksponensial Clark terhadap jarak ke CBD, hitung metrik kompak dan fragmentasi dari peta terbangun, dan bandingkan hasil antar dua sensus untuk menilai arah perkembangan struktural kota."
+  },
+  {
+   "title": "Perhitungan pengganda input-output dari tabel publikasi",
+   "task": "Gunakan tabel input-output BPS (misalnya 54 sektor), agregat ke 10-12 sektor, hitung matriks Leontief dan pengganda output serta tenaga kerja, lalu simulasikan dampak belanja konstruksi satu proyek infrastruktur dan laporkan asumsi kebocoran impor serta batas interpretasi."
+  },
+  {
+   "title": "Regresi hedonik harga tanah",
+   "task": "Susun data harga tanah atau KNJ/pedoman penilaian untuk satu kota, estimasi log harga terhadap luas, jarak transit/CBD, status banjir, dan kategori zonasi dengan statsmodels; uji residu dengan Moran I dan laporkan implikasi dependensi spasial terhadap koefisien lokasi."
+  },
+  {
+   "title": "Analisis aksesibilitas pada jaringan transit yang diusulkan",
+   "task": "Bangun jaringan jalan/transit di QGIS, hitung aksesibilitas pekerjaan (isochrone 45 menit) untuk skenario tanpa dan dengan koridor transit baru di Jabodetabek, bandingkan perubahan aksesibilitas per kuintil pendapatan atau wilayah, dan tuliskan implikasi distribusi manfaat kebijakan."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan logika model perkotaan monosentris Alonso-Muth-Mills dan mengapa gradien kepadatan kota riil sering melembut dibanding prediksi model.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan antara analisis input-output dan model CGE dalam menangani perubahan harga dan substitusi ketika kebijakan diberlakukan?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu tabel input-output memperlihatkan pengganda output sektor konstruksi 2,1 pada tingkat nasional. Saat analisis dampak proyek kabupaten, angka mana yang lebih tepat dipakai dan penyesuaian apa yang perlu dilakukan?",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang desain difference-in-differences untuk mengevaluasi efek tarif integrasi KRL-Jabodetabek terhadap volume penumpang, menyebutkan pembanding, uji trend parallel, dan ancaman validitas utamanya.",
+   "type": "esai"
+  },
+  {
+   "q": "Mengapa pengukuran polisentrisitas harus memakai distribusi pekerjaan dan interaksi antarpusat, bukan sekadar keberadaan pusat komersial pinggiran?",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Menggunakan pengganda input-output nasional untuk analisis dampak regional tanpa penyesuaian kebocoran impor dan luar wilayah.",
+  "Menafsirkan koefisien hedonik sebagai efek kausal kebijakan tanpa mengatasi endogenitas dan variabel terlewat pada penempatan infrastruktur.",
+  "Mengabaikan autokorelasi spasial pada regresi perkotaan sehingga uji signifikansi klasik bias dan temuan tidak reliabel.",
+  "Merancang rencana atau skenario hanya pada satu proyeksi terbaik tanpa uji sensitivitas dan robustness terhadap asumsi kunci.",
+  "Mengklaim polisentrisitas dari keberadaan pusat komersial tanpa mengukur distribusi pekerjaan dan interaksi antar pusat."
+ ],
+ "conceptualSummary": "Analisis perkotaan dan regional lanjut menggabungkan pengukuran struktur kota, model perekonomian regional, dan disiplin ekonometrik untuk menjawab pertanyaan kebijakan yang nyata. Fungsi kepadatan, metrik bentuk, dan space syntax mendeskripsikan struktur, sedangkan input-output, SAM, dan CGE menelusuri perambatan ekonomi kebijakan dengan tingkat kompleksitas perilaku yang meningkat. Model migrasi dan LUTI menghubungkan pergerakan manusia dengan investasi transportasi dan respons lahan dalam umpan balik dua arah. Evaluasi kuasi-eksperimental dan uji dependensi spasial menaikkan kredibilitas klaim kausal pada data observasional perkotaan. Kasus IKN, Jabodetabek, dan disparitas regional menuntut penggunaan seluruh perangkat ini dengan kesadaran penuh atas asumsi, ketidakpastian, dan distribusi manfaat kebijakan.",
+ "textbooks": [
+  "Batty, M. (2013). The New Science of Cities. MIT Press.",
+  "Fujita, M., Krugman, P., & Venables, A. J. (1999). The Spatial Economy: Cities, Regions, and International Trade. MIT Press.",
+  "Wilson, A. G. (2011). Entropy in Urban and Regional Modelling. Routledge.",
+  "Fotheringham, A. S., & Rogerson, P. A. (Eds.). (2009). The SAGE Handbook of Spatial Analysis. SAGE."
+ ],
+ "software": [
+  "R",
+  "Python (pandas, statsmodels)",
+  "QGIS",
+  "DepthmapX",
+  "GeoDa"
+ ],
+ "competenciesId": [
+  "Menganalisis bentuk perkotaan secara kuantitatif",
+  "Menjalankan model dampak regional (input-output, SAM)",
+  "Menafsirkan eksperimen kebijakan CGE",
+  "Memodelkan migrasi dan interaksi transportasi-penggunaan lahan",
+  "Mengevaluasi megaproyek dengan desain yang robust"
+ ],
+ "finalCompetency": "Mahasiswa mampu melakukan analisis kebijakan perkotaan dan regional berbasis bukti dengan model kuantitatif lanjut, evaluasi kausal yang kredibel, dan komunikasi ketidakpastian kepada pengambil keputusan."
+}

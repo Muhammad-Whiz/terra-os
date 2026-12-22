@@ -1,0 +1,451 @@
+{
+  "code": "G-01",
+  "title": "Fundamentals of Remote Sensing (Dasar Penginderaan Jauh)",
+  "nameId": "Dasar Penginderaan Jauh",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah pengantar yang membangun fondasi fisik dan metodologis penginderaan jauh sebagai ilmu memperoleh informasi permukaan Bumi tanpa kontak langsung. Mahasiswa mengkaji proses penginderaan jauh tujuh elemen (A-G) mulai dari sumber energi, atmosfer, interaksi target, perekaman, pengolahan, interpretasi, hingga aplikasi. Sistem pasif dan aktif dibandingkan secara sistematis, bersama empat resolusi yaitu spasial, spektral, radiometrik, dan temporal yang menentukan kemampuan deteksi sebuah sensor. Jenis platform dari stasiun darat, pesawat udara, hingga satelit dievaluasi beserta kegunaan operasionalnya. Perkembangan dari era foto udara ke era satelit dipetakan dengan penempatan penginderaan jauh Indonesia: pendirian LAPAN pada 1963, peleburan ke BRIN pada 2021, dan rangkaian satelit Nusantara.",
+  "deepIntroduction": "Penginderaan jauh menjawab pertanyaan paling dasar dalam ilmu kebumian: bagaimana kita dapat mengetahui kondisi permukaan Bumi tanpa menyentuhnya secara langsung. Jawabannya terletak pada energi elektromagnetik. Setiap objek di permukaan Bumi memantulkan, menyerap, dan memancarkan energi dengan ciri khas, dan sensor yang dipasang pada platform mulai dari menara, pesawat udara, hingga satelit mampu merekam energi tersebut menjadi citra. Mata kuliah ini menuntun mahasiswa memahami rantai proses tujuh elemen dari sumber energi (A), transmisi atmosfer (B), interaksi dengan target (C), perekaman oleh sensor (D), pengolahan (E), interpretasi (F), hingga aplikasi (G) yang dilengkapi umpan balik menuju perancangan ulang sistem.\n\nBagi Indonesia, penguasaan dasar penginderaan jauh bukan sekadar latihan akademik. Tutupan awan tropis yang lembap menuntut pemahaman cermat tentang kapan sistem pasif optik dapat bekerja dan kapan sistem aktif radar menjadi keharusan. Kebutuhan nasional, dari pemutakhiran peta dasar oleh BIG, pemantauan penutupan lahan untuk pelaporan KLHK, pengawasan cuaca dan bencana oleh BMKG, hingga estimasi areal padi untuk ketahanan pangan, seluruhnya bertumpu pada kemampuan memilih resolusi spasial, spektral, radiometrik, dan temporal yang tepat. Sejarahnya pun nasional: LAPAN berdiri sejak 1963, mengembangkan satelit mikro LAPAN-A2 dan LAPAN-A3, lalu melebur ke BRIN pada 2021, di samping warisan satelit komunikasi Palapa dan generasi baru satelit Nusantara.",
+  "objectivesId": [
+    "Menjelaskan basis fisika penginderaan jauh dan proses tujuh elemen (A-G)",
+    "Membedakan sistem pasif dan aktif serta mencocokkannya dengan permasalahan pemetaan",
+    "Mengevaluasi kompromi antara resolusi spasial, spektral, radiometrik, dan temporal",
+    "Membandingkan platform darat, udara, dan luar angkasa beserta kegunaan operasionalnya",
+    "Menelusuri sejarah penginderaan jauh termasuk transisi LAPAN ke BRIN di Indonesia"
+  ],
+  "prerequisitesId": [
+    "Ilmu Kebumian Dasar",
+    "Kartografi Dasar",
+    "Pengantar Sistem Informasi Geografis"
+  ],
+  "conceptsId": [
+    {
+      "term": "Penginderaan jauh",
+      "en": "Remote sensing",
+      "def": "Ilmu dan teknik memperoleh informasi tentang objek atau wilayah tanpa kontak fisik langsung, umumnya melalui rekaman energi elektromagnetik oleh sensor pada platform udara atau luar angkasa."
+    },
+    {
+      "term": "Sensor pasif",
+      "en": "Passive sensor",
+      "def": "Sensor yang mengandalkan sumber energi alami, terutama pantulan cahaya matahari atau pancaran termal Bumi, sehingga rekamannya bergantung pada kondisi penerangan dan cuaca."
+    },
+    {
+      "term": "Sensor aktif",
+      "en": "Active sensor",
+      "def": "Sensor yang memancarkan energi sendiri seperti radar dan LiDAR, sehingga dapat beroperasi siang dan malam serta menembus awan pada pita mikro gelombang."
+    },
+    {
+      "term": "Platform",
+      "en": "Platform",
+      "def": "Wadah tempat sensor dipasang, mulai dari menara dan stasiun darat, pesawat udara dan UAV, hingga orbit satelit, yang menentukan cakupan dan skala pengamatan."
+    },
+    {
+      "term": "Resolusi spasial",
+      "en": "Spatial resolution",
+      "def": "Ukuran piksel terkecil pada citra atau kemampuan sensor membedakan dua objek berdekatan di permukaan Bumi, misalnya 10 m pada Sentinel-2 atau 30 m pada Landsat."
+    },
+    {
+      "term": "Resolusi spektral",
+      "en": "Spectral resolution",
+      "def": "Lebar dan jumlah pita panjang gelombang yang direkam sensor; semakin sempit dan semakin banyak pita, semakin detail informasi spektral yang diperoleh."
+    },
+    {
+      "term": "Resolusi radiometrik",
+      "en": "Radiometric resolution",
+      "def": "Kemampuan sensor membedakan tingkat kecerahan dalam bentuk kedalaman bit kuantisasi, misalnya 8 bit dengan 256 tingkat atau 12 bit dengan 4096 tingkat."
+    },
+    {
+      "term": "Resolusi temporal dan periode revisita",
+      "en": "Temporal resolution and revisit",
+      "def": "Selang waktu antara dua pengamatan berturut-turut atas lokasi yang sama, yang menentukan kesesuaian sensor untuk memantau dinamika seperti musim tanam padi."
+    },
+    {
+      "term": "Tanda tangan spektral",
+      "en": "Spectral signature",
+      "def": "Kurva pantulan atau pancaran khas suatu objek pada berbagai panjang gelombang yang menjadi dasar identifikasi penutupan lahan secara visual maupun digital."
+    },
+    {
+      "term": "Lebar sapuan",
+      "en": "Swath width",
+      "def": "Lebar jalur permukaan Bumi yang direkam sensor dalam satu sapuan, misalnya 290 km untuk sensor MSI Sentinel-2, yang memengaruhi frekuensi cakupan ulang suatu wilayah."
+    },
+    {
+      "term": "Verifikasi lapangan",
+      "en": "Ground truth",
+      "def": "Pengumpulan data lapangan untuk memastikan atau mengoreksi interpretasi citra, mencakup koordinat, foto, dan deskripsi penutupan lahan pada titik sampel."
+    },
+    {
+      "term": "Proses tujuh elemen (A-G)",
+      "en": "Seven-element process (A-G)",
+      "def": "Kerangka proses penginderaan jauh dari sumber energi (A), atmosfer (B), interaksi target (C), perekaman (D), pengolahan (E), interpretasi (F), hingga aplikasi (G)."
+    }
+  ],
+  "theoriesId": [
+    "Teori radiasi elektromagnetik dalam pandangan gelombang dan kuantum",
+    "Teori transfer radiasi melalui atmosfer",
+    "Teori sampling citra digital dan kompromi antar resolusi",
+    "Model sistem informasi penginderaan jauh dari akuisisi hingga aplikasi"
+  ],
+  "applicationsId": [
+    "Pemetaan dasar topografi dan tematik nasional oleh BIG",
+    "Pemantauan penutupan lahan untuk pelaporan KLHK",
+    "Pengawasan cuaca dan bencana oleh BMKG",
+    "Estimasi areal padi untuk mendukung ketahanan pangan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Sentinel-2 untuk pemetaan bekas kebakaran gambut",
+      "location": "Kalimantan Tengah",
+      "detail": "Episode kebakaran lahan dan gambut (karhutla) tahun 2015 dan 2019 di Kalimantan Tengah termasuk yang terburuk dalam dua dekade terakhir. Citra optik Sentinel-2 dengan pita SWIR beresolusi 10-20 m digunakan untuk memetakan bekas terbakar dan area gambut terdegradasi, didampingi data titik panas MODIS dan VIIRS dalam sistem pemantauan karhutla nasional. Komposit bebas awan menjadi kebutuhan wajib karena tutupan awan tropis yang tebal."
+    },
+    {
+      "title": "Arsip Landsat untuk deteksi deforestasi",
+      "location": "Sumatra dan Kalimantan",
+      "detail": "Dengan arsip bebas biaya sejak 1972, Landsat menjadi tulang punggung analisis deforestasi di Indonesia. KLHK dan banyak peneliti menggunakan deret tahunan Landsat untuk memetakan perubahan hutan menjadi kebun, lahan terbuka, dan areal permukiman baru, termasuk pada front deforestasi di Kalimantan dan pesisir timur Sumatra."
+    },
+    {
+      "title": "Satelit mikro nasional LAPAN-A2 dan LAPAN-A3",
+      "location": "Bandung dan orbit matahari-sinkron",
+      "detail": "LAPAN mengembangkan satelit mikro observasi Bumi LAPAN-A2 yang diluncurkan pada 2015 dan LAPAN-A3 yang dikenal pula sebagai satelit IPB dan diluncurkan pada 2016, keduanya membawa kamera untuk pemantauan sumber daya alam Indonesia. Pengalaman kelembagaan ini dilanjutkan ke arah generasi satelit Nusantara setelah LAPAN melebur ke BRIN pada 2021."
+    },
+    {
+      "title": "Himawari-8 untuk pemantauan asap dan cuaca",
+      "location": "Seluruh wilayah Indonesia dari orbit geostasioner",
+      "detail": "Satelit geostasioner Himawari-8 milik Badan Meteorologi Jepang mencakup seluruh wilayah Indonesia dan dimanfaatkan BMKG untuk pemantauan cuaca ekstrem serta sebaran asap karhutla dengan pengulangan penuh cakupan disk setiap sekitar sepuluh menit."
+    }
+  ],
+  "internationalExample": "Program Landsat Amerika Serikat (NASA dan USGS) yang dimulai dengan peluncuran Landsat-1 pada 1972 dan kebijakan arsip terbuka tanpa biaya sejak 2008 menjadi model global ketersediaan data penginderaan jauh. Inisiatif serupa diikuti program Copernicus Uni Eropa dengan satelit Sentinel-1 dan Sentinel-2 yang datanya terbuka bagi semua negara termasuk Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Definisi dan ruang lingkup penginderaan jauh",
+      "introId": "Topik pembuka yang menetapkan batasan penginderaan jauh sebagai disiplin serta posisinya dalam keluarga ilmu geospasial.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Pengukuran jarak jauh versus in-situ",
+          "explanationId": "Pengukuran in-situ dilakukan langsung pada objek sehingga akurat tetapi terbatas cakupan, sedangkan penginderaan jauh menangkap area luas secara serentak namun memerlukan verifikasi lapangan. Keduanya saling melengkapi dalam praktik pemetaan dan pemantauan.",
+          "misconception": "Sebagian mahasiswa menganggap citra satelit dapat sepenuhnya menggantikan survei lapangan; kenyataannya validasi in-situ tetap diperlukan untuk menilai akurasi."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Transfer informasi elektromagnetik",
+          "explanationId": "Informasi tentang objek terbawa oleh energi elektromagnetik yang dipantulkan atau dipancarkan objek tersebut. Sensor menerjemahkan energi yang tiba menjadi nilai digital per piksel yang dapat dianalisis.",
+          "misconception": "Kesalahan umum adalah menganggap citra merekam objek secara langsung; citra sebenarnya merekam energi yang berinteraksi dengan objek."
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Hubungan dengan fotogrametri, kartografi, dan SIG",
+          "explanationId": "Fotogrametri menyumbang pengukuran geometris dari foto dan citra, kartografi menyediakan kerangka perekaman spasial, dan SIG menjadi ruang integrasi serta analisis data. Keempatnya membentuk rantai geoinformasi yang utuh.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Rantai akuisisi geoinformasi",
+          "explanationId": "Data mengalir dari platform dan sensor menuju penerimaan, pengolahan, diseminasi, hingga pengguna akhir. Kegagalan pada satu mata rantai seperti kalibrasi akan menurunkan mutu seluruh produk akhir.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S5",
+          "titleId": "Terminologi Indonesia: penginderaan jauh",
+          "explanationId": "Padanan resmi dalam bahasa Indonesia adalah penginderaan jauh, sebagaimana digunakan LAPAN/BRIN dan dokumen perundang-undangan nasional. Istilah ini menjadi baku dalam literatur dan kurikulum Indonesia.",
+          "misconception": "Literatur lama kadang memakai padanan takrif lain; padanan baku yang berlaku saat ini adalah penginderaan jauh."
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Sumber energi dan prinsip radiasi",
+      "introId": "Topik ini menjelaskan asal energi yang direkam sensor dan prinsip radiasi yang mengatur perilakunya.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Radiasi matahari sebagai sumber pasif dominan",
+          "explanationId": "Sebagian besar sistem pasif mengandalkan pantulan cahaya matahari yang mencapai permukaan Bumi. Intensitas radiasi ini menentukan jendela pengamatan pada pita tampak dan inframerah dekat.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Energi elektromagnetik dan spektrum",
+          "explanationId": "Energi elektromagnetik terbentang dari gelombang sangat pendek hingga gelombang radio, dan setiap daerah spektrum memberi informasi berbeda tentang objek. Penginderaan jauh memanfaatkan daerah ultraviolet hingga mikro gelombang.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Pancaran termal mandiri Bumi",
+          "explanationId": "Bumi memancarkan energi termal sesuai suhunya, terutama pada pita inframerah termal, sehingga dapat direkam siang dan malam tanpa cahaya matahari. Prinsip ini menjadi dasar sensor termal dan deteksi kebakaran.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Pantulan versus pancaran",
+          "explanationId": "Pantulan adalah proporsi energi matahari yang dikembalikan permukaan, sedangkan pancaran adalah energi yang dipancarkan objek sendiri berdasarkan suhu dan emisivitasnya. Sistem optik pasif memakai pantulan, sistem termal memakai pancaran.",
+          "misconception": "Sering disalahpahami bahwa citra inframerah termal menunjukkan pantulan cahaya; sebenarnya pita termal merekam pancaran energi objek."
+        },
+        {
+          "id": "T2-S5",
+          "titleId": "Kebutuhan pita untuk observasi Bumi",
+          "explanationId": "Pita sensor harus diletakkan pada jendela atmosfer yang tembus cahaya dan menanggapi ciri spektral target. Pemilihan pita yang tepat menentukan keberhasilan deteksi vegetasi, air, maupun permukaan termal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Proses penginderaan jauh (A-G)",
+      "introId": "Kerangka proses tujuh elemen menyusun seluruh alur dari energi hingga aplikasi menjadi satu rantai yang dapat diuji.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "A sumber energi dan B transmisi atmosfer",
+          "explanationId": "Proses dimulai dari sumber energi berupa matahari atau pancaran sensor aktif. Energi kemudian melintasi atmosfer yang mengalami hamburan dan penyerapan sehingga hanya sebagian yang tiba di permukaan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "C interaksi energi dengan target",
+          "explanationId": "Di permukaan, energi dipantulkan, diserap, atau ditransmisikan sesuai sifat fisik dan kimia objek. Pola interaksi inilah yang membentuk tanda tangan spektral yang dibaca penganalisis.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "D perekaman oleh sensor",
+          "explanationId": "Sensor pada platform merekam energi yang kembali melalui atmosfer dalam bentuk nilai digital per piksel. Kualitas perekaman ditentukan oleh empat resolusi sensor.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "E pengolahan dan F interpretasi",
+          "explanationId": "Data mentah dikoreksi radiometrik dan geometrik lalu ditingkatkan keterbacaannya sebelum ditafsirkan secara visual atau digital. Tahapan ini mengubah angka menjadi informasi tematik.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S5",
+          "titleId": "G aplikasi dan umpan balik perancangan",
+          "explanationId": "Hasil interpretasi diaplikasikan pada permasalahan nyata seperti pemetaan dan pemantauan. Pengalaman aplikasi menjadi umpan balik untuk memperbaiki desain sensor dan prosedur pengamatan berikutnya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Sistem pasif versus aktif",
+      "introId": "Perbandingan dua keluarga besar sistem sensor menjadi dasar pengambilan keputusan teknis di daerah tropis.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Sistem multispektral pantulan matahari",
+          "explanationId": "Sistem seperti Landsat dan Sentinel-2 merekam pantulan matahari pada beberapa pita dan menjadi standar pemetaan penutupan lahan. Kelemahannya adalah ketergantungan pada cuaca cerah.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Sistem inframerah termal",
+          "explanationId": "Sensor termal merekam pancaran panas permukaan dan berguna untuk suhu permukaan, kebakaran, dan anomali vulkanik. Rekaman dapat dilakukan siang dan malam namun resolusi spasialnya biasanya lebih kasar.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Pengukuran jarak aktif radar dan LiDAR",
+          "explanationId": "Radar mengukur waktu kembali sinyal mikro gelombang sedangkan LiDAR mengukur waktu kembali pulsa laser, keduanya menghasilkan pengukuran jarak aktif. Hasilnya berupa citra radar, awan titik, dan model ketinggian.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Penembusan awan di daerah tropis lembap",
+          "explanationId": "Radar pita mikro mampu menembus awan sehingga sangat penting bagi Indonesia yang berawan hampir sepanjang tahun, sedangkan sensor optik pasif sering terhalang. Perencanaan pemantauan tropis harus mempertimbangkan hal ini sejak awal.",
+          "misconception": "Mitos umum mengatakan radar dapat menembus semua cuaca tanpa kehilangan mutu; pada hujan sangat lebat pita pendek seperti X dan C dapat terdegradasi."
+        },
+        {
+          "id": "T4-S5",
+          "titleId": "Kekuatan operasional tiap keluarga sistem",
+          "explanationId": "Sistem pasif unggul pada interpretasi spektral dan klasifikasi penutupan lahan, sistem aktif unggul pada geometri, ketinggian, dan kondisi all-weather. Kombinasi keduanya sering menjadi solusi terbaik.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Platform dan kompromi resolusi",
+      "introId": "Pemilihan platform menentukan skala pengamatan, sedangkan empat resolusi saling mengekang satu sama lain.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Platform darat dan menara",
+          "explanationId": "Platform darat seperti menara pengamatan dan spektrometer portabel memberikan pengukuran sangat detail untuk kalibrasi. Cakupannya sempit sehingga berperan sebagai jembatan antara lapangan dan citra.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Platform udara dan UAV",
+          "explanationId": "Pesawat udara dan drone memberikan resolusi sangat tinggi dengan fleksibilitas penjadwalan. Biaya per area lebih tinggi sehingga cocok untuk wilayah prioritas seperti lokasi bencana atau proyek infrastruktur.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Orbit luar angkasa dan jejak cakupan",
+          "explanationId": "Satelit menawarkan cakupan sinoptik dan pengulangan teratur dengan geometri orbit yang dapat dihitung. Jenis orbit sun-sinkron dan geostasioner memberi karakter revisita yang berbeda.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Resolusi spasial, spektral, radiometrik, temporal",
+          "explanationId": "Empat resolusi ini saling berkompromi karena pita, energi, dan payload satelit terbatas. Peningkatan satu resolusi sering mengorbankan resolusi lain, misalnya pita lebih banyak dengan resolusi spasial lebih kasar.",
+          "misconception": "Mahasiswa sering mengira sensor terbaik adalah yang resolusi spasialnya paling tinggi; pemilihan yang benar bergantung pada tujuan pengamatan."
+        },
+        {
+          "id": "T5-S5",
+          "titleId": "Menyeimbangkan cakupan, detail, dan frekuensi pengamatan",
+          "explanationId": "Perancangan pemantauan menuntut keseimbangan antara area luas, detail objek, dan kecepatan pengulangan. Untuk padi misalnya revisita pendek lebih penting daripada resolusi sangat tinggi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Keunggulan dan keterbatasan",
+      "introId": "Penilaian kritis terhadap kelebihan dan keterbatasan penginderaan jauh mencegah penggunaan berlebihan di luar kemampuannya.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Cakupan sinoptik dan berulang",
+          "explanationId": "Sensor satelit mampu merekam wilayah sangat luas secara serentak dan mengulanginya teratur. Kemampuan ini mustahil dicapai oleh survei lapangan konvensional.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Akses ke wilayah sulit dijangkau",
+          "explanationId": "Kawasan terpencil seperti pedalaman Papua, permukaan gunung api aktif, dan perairan jauh dapat diamati tanpa kehadiran fisik tim. Ini mempercepat pemetaan dan pemantauan bencana.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Persoalan tutupan awan di Indonesia",
+          "explanationId": "Iklim tropis lembap membuat citra optik bersih langit langkanya, sehingga arsip panjang dan komposit banyak tanggal diperlukan. Radar dan data termal menjadi pelengkap penting.",
+          "misconception": "Banyak analisis pemula mengabaikan metadata tutupan awan sehingga hasil klasifikasi tercemar piksel awan yang salah dibaca sebagai penutupan lahan."
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Distorsi geometrik dan radiometrik",
+          "explanationId": "Citra mentah mengandung distorsi dari geometri sensor, topografi, dan atmosfer. Koreksi radiometrik dan geometrik wajib dilakukan sebelum analisis kuantitatif.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S5",
+          "titleId": "Biaya, kebijakan data, dan batas interpretasi",
+          "explanationId": "Data terbuka seperti Landsat dan Sentinel menurunkan biaya, tetapi data komersial resolusi tinggi tetap mahal dan berlisensi. Batas interpretasi muncul dari piksel campuran dan keterbatasan makna fisik.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Sejarah dan penginderaan jauh Indonesia",
+      "introId": "Penelusuran sejarah memberi konteks kelembagaan dan arah pengembangan kapasitas nasional.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Dari balon dan foto udara menuju Landsat 1972",
+          "explanationId": "Penginderaan jauh modern berawal dari foto udara dan eksperimen kamera pada balon serta pesawat. Era satelit dibuka oleh Landsat-1 pada 1972 yang membawa pengamatan teratur Bumi menjadi kenyataan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pendirian LAPAN (1963) dan program awal",
+          "explanationId": "LAPAN didirikan pada 1963 dan menjadi ujung tombak pengembangan antariksa serta pemanfaatan citra satelit di Indonesia. Stasiun penerima dan kerja sama internasional dibangun sejak era awal.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Satelit mikro LAPAN-A2 dan LAPAN-A3",
+          "explanationId": "LAPAN mengembangkan satelit mikro observasi Bumi LAPAN-A2 (diluncurkan 2015) dan LAPAN-A3 yang juga dikenal sebagai satelit IPB (diluncurkan 2016). Keduanya membuktikan kemampuan nasional merancang dan mengoperasikan satelit pemantauan sumber daya alam.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Transisi kelembagaan LAPAN ke BRIN (2021)",
+          "explanationId": "Pada 2021 LAPAN melebur ke Badan Riset dan Inovasi Nasional (BRIN) sebagai bagian penataan riset nasional. Fungsi pengembangan teknologi antariksa dan observasi Bumi dilanjutkan dalam struktur BRIN.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S5",
+          "titleId": "Satelit Nusantara dan strategi observasi Bumi nasional",
+          "explanationId": "Rangkaian satelit Nusantara menjadi arah pengembangan kapasitas satelit nasional meliputi kebutuhan komunikasi dan observasi. Strategi observasi Bumi nasional menekankan integrasi data satelit asing dan domestik untuk kebutuhan pemetaan dan pemantauan.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Eksplorasi citra Landsat dan Sentinel di penampil daring",
+      "task": "Buka citra Landsat dan Sentinel-2 untuk wilayah Jawa pada EO Browser atau Google Earth Engine, lalu catat perbedaan warna, detail, dan tanggal akuisisi pada area yang sama."
+    },
+    {
+      "title": "Perbandingan resolusi sensor dari metadata",
+      "task": "Unduh metadata beberapa scene Landsat dan Sentinel-2, bandingkan resolusi spasial, jumlah pita, kedalaman bit, dan periode revisita dalam tabel ringkas, lalu jelaskan implikasinya untuk satu tujuan pemantauan."
+    },
+    {
+      "title": "Identifikasi citra pasif versus aktif satu wilayah",
+      "task": "Pilih satu wilayah seperti pesisir Jawa Timur, bandingkan citra optik Sentinel-2 dan radar Sentinel-1, lalu tuliskan tiga perbedaan tampilan beserta kegunaan masing-masing."
+    },
+    {
+      "title": "Verifikasi lapangan sederhana",
+      "task": "Pilih area kecil di sekitar kampus, cocokkan fitur pada citra resolusi tinggi dengan pengamatan lapangan berbekal GPS dan dokumentasi foto, lalu laporkan ketidakcocokan yang ditemukan dan penyebabnya."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan tahapan proses penginderaan jauh A-G dan berikan contoh gangguan pada tahap atmosfer untuk wilayah tropis Indonesia.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan mendasar antara sensor pasif dan aktif, serta kapan radar menjadi pilihan wajib di Indonesia?",
+      "type": "konsep"
+    },
+    {
+      "q": "Sebuah sensor berpita lebar sapuan 290 km menghasilkan trek bersebelahan setiap hari dengan tumpang tindih penuh; hitung jumlah hari minimum untuk meng-cover wilayah sepanjang 1160 km.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi kompromi antara resolusi spasial, spektral, radiometrik, dan temporal dalam perancangan misi observasi Bumi dengan contoh Landsat dan Sentinel-2.",
+      "type": "esai"
+    },
+    {
+      "q": "Diskusikan makna transisi LAPAN ke BRIN tahun 2021 bagi pengembangan penginderaan jauh Indonesia dengan memperhatikan peran satelit mikro LAPAN-A2/A3 dan program satelit Nusantara.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap citra satelit merekam objek secara langsung tanpa memahami peran energi elektromagnetik dan atmosfer.",
+    "Mencampuradukkan resolusi spasial dengan resolusi spektral ketika membaca spesifikasi sensor.",
+    "Mengabaikan pengaruh tutupan awan tropis sehingga merencanakan pemantauan hanya dengan sensor optik pasif.",
+    "Menganggap satelit geostasioner dan matahari-sinkron memberikan pengamatan harian yang sama untuk semua lokasi.",
+    "Memakai istilah foto udara dan citra satelit secara bergantian tanpa memahami perbedaan geometri proyeksi sentral dan selisih proyeksi peta."
+  ],
+  "conceptualSummary": "Dasar penginderaan jauh membangun kerangka berpikir bahwa informasi permukaan Bumi dapat direkonstruksi dari energi elektromagnetik yang direkam tanpa kontak langsung. Proses tujuh elemen A-G menghubungkan sumber energi, atmosfer, target, sensor, pengolahan, interpretasi, dan aplikasi dalam satu rantai koheren. Pemilihan sistem pasif atau aktif serta penyeimbangan empat resolusi menjadi keputusan teknis utama, terutama di wilayah tropis Indonesia yang berawan. Platform darat, udara, dan luar angkasa menyediakan skala pengamatan yang saling melengkapi. Dengan sejarah LAPAN sejak 1963 hingga integrasi ke BRIN pada 2021, Indonesia menempatkan penginderaan jauh sebagai kapasitas strategis nasional.",
+  "textbooks": [
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Campbell, J. B., & Wynne, R. H. (2011). Introduction to Remote Sensing (5th ed.). Guilford Press.",
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson.",
+    "Rees, W. G. (2013). Physical Principles of Remote Sensing (3rd ed.). Cambridge University Press.",
+    "Sabins, F. F., & Ellis, J. M. (2020). Remote Sensing: Principles, Interpretation, and Applications (4th ed.). Waveland Press."
+  ],
+  "software": [
+    "Google Earth Engine",
+    "QGIS",
+    "Google Earth Pro",
+    "EO Browser (Sentinel Hub)"
+  ],
+  "competenciesId": [
+    "Menjelaskan basis fisika dan logika proses penginderaan jauh",
+    "Memilih platform dan resolusi yang sesuai untuk permasalahan tertentu",
+    "Membaca metadata dan menilai kesesuaian citra untuk kebutuhan pengguna",
+    "Menghubungkan produk penginderaan jauh dengan kebutuhan pemetaan nasional",
+    "Melakukan verifikasi lapangan dasar yang menghubungkan lapangan dengan citra"
+  ],
+  "finalCompetency": "Mahasiswa mampu menjelaskan fondasi fisik dan proses penginderaan jauh serta memilih sistem, platform, dan resolusi yang tepat untuk kebutuhan pemetaan dan pemantauan di Indonesia."
+}

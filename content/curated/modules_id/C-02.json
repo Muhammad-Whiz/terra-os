@@ -1,0 +1,442 @@
+{
+  "code": "C-02",
+  "title": "Demography and Population Analysis",
+  "nameId": "Demografi",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Demografi memberikan fondasi kuantitatif analisis kependudukan, yaitu pengukuran dan pemodelan fertilitas, mortalitas, migrasi, serta perubahan penduduk. Mata kuliah ini membangun literasi data kependudukan dari sensus, registrasi, dan survei, kemudian melatih perhitungan rate, ratio, dan proporsi, standardisasi langsung dan tidak langsung, hingga penyusunan tabel hidup. Mahasiswa menguasai metode proyeksi komponen dengan skenario asumsi, analisis kohort, dan model pertumbuhan penduduk. Konteks utama adalah demografi Indonesia yang sangat beragam antarprovinsi, mencakup penurunan fertilitas, penuaan penduduk, dan urbanisasi. Kompetensi akhirnya diarahkan pada kemampuan menilai kualitas data, menghitung indikator secara akurat, dan menerapkan metode pada data Indonesia untuk kebutuhan perencanaan.",
+  "deepIntroduction": "Demografi adalah disiplin yang menjadikan peristiwa manusia sebagai objek pengukuran presisi: kelahiran, kematian, dan perpindahan diubah menjadi rate, ratio, dan tabel hidup yang dapat dibandingkan antarwilayah dan antarwaktu. Kekuatan demografi terletak pada disiplin konsep denominaor dan numerator, karena kesalahan kecil dalam memilih populasi terpapar dapat mengubah kesimpulan total. Bagi geografi, demografi menyediakan mesin kuantitatif untuk membaca diferensial spasial, misalnya mengapa mortalitas bayi di satu provinsi jauh lebih tinggi daripada provinsi lain, atau bagaimana migrasi menggeser struktur umur kota dan desa. Di Indonesia, sumber data yang beragam seperti Sensus Penduduk, registrasi Dukcapil, SUPAS, Susenas, dan SDKI menuntut kemampuan teknis untuk memilih data yang tepat dan menilai kualitasnya.\nMata kuliah ini berfungsi sebagai jembatan dari geografi penduduk yang konseptual menuju analisis kependudukan yang aplikatif. Mahasiswa akan membangun tabel hidup abridges di spreadsheet, melakukan standardisasi mortalitas antarprovinsi, menghitung TFR dari data fertilitas menurut umur, dan menjalankan proyeksi komponen dengan skenario asumsi. Perangkat praktis mencakup Excel, R dengan paket demografi, dan Spectrum/DemProj yang lazim dipakai lembaga perencanaan. Konteks Indonesia yang khas, dengan struktur umur muda, fertilitas mendekati tingkat penggantian, dan penuaan yang mulai terjadi, memberikan laboratorium nyata untuk menguji setiap metode terhadap dinamika penduduk sesungguhnya.",
+  "objectivesId": [
+    "Menjelaskan sistem data demografi dan menilai kualitasnya",
+    "Menghitung dan membakukan rate, ratio, dan proporsi kependudukan",
+    "Menyusun tabel hidup abridged dan menafsirkan harapan hidup",
+    "Mengukur fertilitas dan mortalitas beserta diferensialnya di Indonesia",
+    "Menjalankan proyeksi penduduk metode komponen dengan skenario asumsi",
+    "Menerapkan metode demografi pada data Indonesia untuk keperluan perencanaan"
+  ],
+  "prerequisitesId": [
+    "Geografi Penduduk",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Angka kelahiran kasar",
+      "en": "Crude birth rate",
+      "def": "Jumlah kelahiran hidup per seribu penduduk per tahun, bersifat kasar karena denominatornya seluruh penduduk tanpa memperhitungkan struktur umur."
+    },
+    {
+      "term": "Fertilitas total",
+      "en": "Total fertility rate",
+      "def": "Rata-rata jumlah anak yang akan dilahirkan seorang wanita sepanjang masa reproduksinya bila mengikuti pola fertilitas menurut umur pada tahun tertentu."
+    },
+    {
+      "term": "Angka kematian bayi",
+      "en": "Infant mortality rate",
+      "def": "Jumlah kematian bayi di bawah satu tahun per seribu kelahiran hidup dalam satu tahun, menjadi indikator klasik kualitas kesehatan masyarakat."
+    },
+    {
+      "term": "Harapan hidup",
+      "en": "Life expectancy",
+      "def": "Rata-rata tahun yang akan dijalani seseorang bila pola mortalitas menurut umur saat ini berlaku terus, dihitung dari tabel hidup."
+    },
+    {
+      "term": "Tahun-orang hidup",
+      "en": "Person-years lived",
+      "def": "Akumulasi waktu hidup penduduk dalam satuan tahun-orang yang menjadi denominasi tepat untuk rate dan kolom Lx dalam tabel hidup."
+    },
+    {
+      "term": "Standardisasi",
+      "en": "Standardization",
+      "def": "Teknik mengoreksi perbedaan struktur umur antarpopulasi agar rate dapat dibandingkan, baik dengan bobot populasi standar maupun melalui pendekatan tidak langsung."
+    },
+    {
+      "term": "Kohort",
+      "en": "Cohort",
+      "def": "Kelompok orang yang mengalami peristiwa yang sama pada periode yang sama, misalnya kohort kelahiran, yang diteliti sepanjang waktu untuk memahami dinamika demografi."
+    },
+    {
+      "term": "Momentum penduduk",
+      "en": "Population momentum",
+      "def": "Kecenderungan penduduk terus tumbuh setelah fertilitas turun ke tingkat penggantian karena struktur umur yang masih muda."
+    },
+    {
+      "term": "Struktur umur stabil",
+      "en": "Stable age structure",
+      "def": "Kondisi teoretis ketika fertilitas dan mortalitas konstan dalam jangka panjang sehingga komposisi umur penduduk tidak lagi berubah dan hanya tumbuh pada laju tetap."
+    },
+    {
+      "term": "Proyeksi komponen",
+      "en": "Component projection",
+      "def": "Metode proyeksi penduduk yang memproyeksikan tiap kelompok umur dengan memperhitungkan kelahiran, kematian, dan migrasi secara terpisah."
+    }
+  ],
+  "theoriesId": [
+    "Teori Transisi Demografi",
+    "Transisi Epidemiologis dan Kesehatan",
+    "Teori Populasi Stabil (Lotka)",
+    "Transisi Demografi Kedua",
+    "Tabel Hidup Model Coale-Demeny"
+  ],
+  "applicationsId": [
+    "Proyeksi resmi penduduk yang menopang kerja BPS dan Bappenas",
+    "Estimasi kebutuhan layanan kesehatan berdasarkan profil penduduk",
+    "Masukan aktuarial sistem pensiun dan asuransi",
+    "Pemantauan indikator demografi untuk laporan MDG dan SDG"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Harapan hidup Indonesia naik terus",
+      "location": "Nasional, data BPS dan SDKI",
+      "detail": "Harapan hidup penduduk Indonesia meningkat dari sekitar 45 tahun pada era 1950-an menjadi lebih dari 70 tahun saat ini, mencerminkan transisi mortalitas yang berhasil. Selisih harapan hidup antarprovinsi masih besar sehingga sering menjadi latihan standardisasi dan analisis tabel hidup."
+    },
+    {
+      "title": "Diferensial fertilitas antarprovinsi",
+      "location": "Antara lain Papua versus Jawa",
+      "detail": "TFR Indonesia secara nasional sudah mendekati tingkat penggantian, namun provinsi seperti Papua masih memiliki fertilitas jauh lebih tinggi daripada Jawa atau Sumatera. Kasus ini dipakai untuk melatih perhitungan ASFR, TFR, dan interpretasi standardisasi antarwilayah."
+    },
+    {
+      "title": "Proyeksi penduduk Indonesia oleh BPS",
+      "location": "Nasional, BPS-Bappenas",
+      "detail": "BPS bersama Bappenas menyusun proyeksi penduduk berbasis metode komponen yang menjadi acuan perencanaan nasional, termasuk antisipasi puncak bonus demografi sekitar 2020-2035 dan kesiapan menghadapi masyarakat berpenduduk lanjut usia."
+    },
+    {
+      "title": "Kematian bayi menurun di era MDG",
+      "location": "Nasional",
+      "detail": "Angka kematian bayi Indonesia menurun secara konsisten dan target MDG untuk kematian bayi telah tercapai sebelum 2015, didorong imunisasi, sanitasi, dan layanan kesehatan ibu-anak. Tren ini menjadi contoh klasik transisi epidemiologis dalam data nasional."
+    }
+  ],
+  "internationalExample": "Tabel hidup model Coale-Demeny dan World Population Prospects PBB digunakan sebagai standar internasional untuk membandingkan mortalitas negara-negara. Kasus yang sering dikaji adalah kontras harapan hidup Jepang yang di atas 84 tahun dengan negara-negara Afrika Sub-Sahara yang masih di bawah 60 tahun, menunjukkan jurang transisi epidemiologis global.",
+  "topics": [
+    {
+      "topic_id": "C02-T1",
+      "titleId": "Sistem Data Demografi",
+      "introId": "Topik ini mengenalkan arsitektur data demografi: populasi register dan registrasi vital, evaluasi cakupan dan isi sensus, survei sampel nasional, kesalahan umur dan undercount, serta standar data internasional.",
+      "subtopics": [
+        {
+          "id": "C02-T1-S1",
+          "titleId": "Populasi register dan registrasi vital",
+          "explanationId": "Sistem register kependudukan mencatat setiap penduduk secara kontinu melalui administrasi seperti Dukcapil, mencakup kelahiran, kematian, dan perpindahan. Register yang lengkap memungkinkan statistik vital tahunan tanpa sensus besar. Di Indonesia kelengkapan registrasi masih bervariasi antardaerah sehingga sering dikombinasikan dengan sensus dan survei.",
+          "misconception": "Registrasi vital sering dianggap lengkap secara otomatis; kenyataannya banyak peristiwa di daerah terpencil yang terlambat atau tidak dicatat sehingga kelengkapannya harus dievaluasi."
+        },
+        {
+          "id": "C02-T1-S2",
+          "titleId": "Evaluasi cakupan dan isi sensus",
+          "explanationId": "Kualitas sensus dinilai dari cakupan, apakah seluruh penduduk tercatat, dan isi, apakah karakteristik seperti umur tercatat benar. Alat evaluasinya mencakup post enumeration survey, analisis rasio jenis kelamin menurut umur, dan indeks Whipple untuk deteksi age heaping. Evaluasi ini menentukan seberapa jauh data sensus boleh dipakai tanpa koreksi.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T1-S3",
+          "titleId": "Survei sampel: SUPAS, Susenas, DHS",
+          "explanationId": "SUPAS mengisi celah informasi kependudukan di antara dua sensus, Susenas menyediakan data kesejahteraan tahunan, dan SDKI versi Indonesia dari DHS memberi indikator fertilitas dan mortalitas yang kaya. Karena berbasis sampel, hasilnya disertai margin kesalahan. Mahasiswa belajar membaca desain sampel dan bobot survei sebelum menghitung indikator.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T1-S4",
+          "titleId": "Undercount dan kesalahan pelaporan umur",
+          "explanationId": "Undercount berarti sebagian penduduk tidak tercatat, sedangkan misreporting umur berarti umur tercatat tidak akurat, sering berupa age heaping pada angka bulat. Kedua cacat ini mendistorsi piramida penduduk dan seluruh indikator berbasis umur. Teknik koreksi seperti smoothing distribusi umur dan metode tidak langsung dipelajari untuk menjaga validitas analisis.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T1-S5",
+          "titleId": "Sistem data internasional dan standar",
+          "explanationId": "PBB menetapkan prinsip dan standar sensus serta menyediakan database global seperti World Population Prospects dan Demographic Yearbook. Standar internasional memungkinkan perbandingan antarnegara dengan definisi yang konsisten. Mahasiswa belajar menggunakan sumber ini sebagai pembanding ketika data nasional terbatas atau tidak sebanding definisinya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T2",
+      "titleId": "Rate, Ratio dan Standardisasi",
+      "introId": "Topik ini membangun disiplin pengukuran demografi: rate kasar, standardisasi langsung dan tidak langsung, relasi ratio, proporsi, dan person-years, komparabilitas antarprovinsi dan antarperiode, serta konsep populasi terpapar.",
+      "subtopics": [
+        {
+          "id": "C02-T2-S1",
+          "titleId": "Rate kasar: CBR dan CDR",
+          "explanationId": "Crude birth rate dan crude death rate menghitung kelahiran dan kematian per seribu penduduk per tahun dengan denominasi seluruh penduduk. Keduanya mudah dihitung namun sensitif terhadap struktur umur sehingga wilayah dengan penduduk muda atau tua bisa tampak berbeda tanpa perbedaan perilaku nyata. Karena itu rate kasar selalu dibandingkan dengan ukuran yang sudah dibakukan.",
+          "misconception": "CDR rendah sering disalahartikan sebagai kesehatan yang baik; padahal wilayah dengan penduduk muda seperti Jakarta bisa ber-CDR rendah hanya karena struktur umurnya."
+        },
+        {
+          "id": "C02-T2-S2",
+          "titleId": "Standardisasi langsung dan tidak langsung",
+          "explanationId": "Standardisasi langsung menerapkan rate menurut umur wilayah studi pada struktur umur populasi standar, sedangkan metode tidak langsung memakai rate standar pada struktur wilayah studi untuk menghasilkan standardized mortality ratio. Pilihan metode bergantung pada ketersediaan data menurut umur. Teknik ini wajib saat membandingkan mortalitas provinsi yang struktur umurnya berbeda.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T2-S3",
+          "titleId": "Ratio, proporsi dan person-years",
+          "explanationId": "Ratio membandingkan dua kelompok yang tidak saling menyusun, proporsi mengukur bagian terhadap keseluruhan, sedangkan person-years mengakumulasi waktu eksposur untuk denominasi rate yang tepat. Ketepatan memilih bentuk ukuran ini mencegah kesalahan interpretasi klasik. Contoh person-years adalah kolom Lx tabel hidup dan penghitungan incidence dalam studi kesehatan.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T2-S4",
+          "titleId": "Komparabilitas antarprovinsi dan antarperiode",
+          "explanationId": "Perbandingan indikator antarprovinsi atau antarperiode hanya sah bila definisi, denominasi, dan metodologi data serupa. Perubahan batas administrasi, metode sensus, dan definisi migran dapat merusak komparabilitas. Mahasiswa dilatih menulis catatan metodologis dan melakukan penyesuaian sebelum membuat klaim perbandingan.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T2-S5",
+          "titleId": "Populasi terpapar sebagai denominasi rate",
+          "explanationId": "Rate yang benar menggunakan populasi terpapar atau exposed population, misalnya kelahiran dibagi wanita usia subur, bukan seluruh penduduk. Kesalahan denominasi adalah sumber bias paling umum dalam analisis kependudukan. Topik ini menekankan disiplin mencocokkan numerator dengan denominator yang tepat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T3",
+      "titleId": "Pengukuran Fertilitas",
+      "introId": "Topik ini menguraikan hierarki ukuran fertilitas dari CBR dan GFR hingga TFR, perbandingan kohort dan periode, paritas dan rate reproduksi, serta pola penurunan fertilitas Indonesia.",
+      "subtopics": [
+        {
+          "id": "C02-T3-S1",
+          "titleId": "Crude birth rate dan general fertility rate",
+          "explanationId": "CBR menghitung kelahiran per seribu seluruh penduduk sedangkan GFR menghitung per seribu wanita usia subur sehingga lebih menangkap perilaku reproduksi. Keduanya tetap terpengaruh komposisi umur dalam kelompok usia subur. Mahasiswa memahami kapan GFR lebih tepat dipakai dan keterbatasannya.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T3-S2",
+          "titleId": "Fertilitas menurut umur dan TFR",
+          "explanationId": "Age-specific fertility rate mengukur kelahiran pada tiap kelompok umur wanita, dan penjumlahannya dikalikan panjang kelompok umur menghasilkan TFR. TFR menjadi ukuran sintetis periode yang paling banyak dikutip karena tidak terpengaruh struktur umur. Mahasiswa berlatih menghitung TFR dari data Susenas atau SDKI dan menafsirkan jaraknya dengan tingkat penggantian sekitar 2,1.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T3-S3",
+          "titleId": "Fertilitas kohort versus periode",
+          "explanationId": "Ukuran periode merangkum perilaku reproduksi seluruh kelompok umur pada satu tahun, sedangkan ukuran kohort mengikuti generasi wanita yang sama sepanjang usia reproduksinya. Perubahan pola penundaan kelahiran dapat membuat TFR periode sementara lebih rendah daripada fertilitas kohort. Pemahaman ini penting agar tren TFR tidak disalahartikan sebagai perubahan keluarga final.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T3-S4",
+          "titleId": "Paritas dan rate reproduksi",
+          "explanationId": "Analisis paritas melacak jumlah anak yang sudah dilahirkan wanita dan progresi antarparitas, sedangkan gross dan net reproduction rate menerjemahkan fertilitas ke generasi berikutnya dengan memperhitungkan mortalitas. Ukuran ini menghubungkan fertilitas dengan potensi pertumbuhan jangka panjang. Konsepnya menjadi dasar teori populasi stabil yang dipelajari kemudian.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T3-S5",
+          "titleId": "Pola penurunan fertilitas Indonesia",
+          "explanationId": "Fertilitas Indonesia turun dari sekitar lima anak per wanita pada awal 1970-an menjadi sekitar dua anak pada era 2010-an, dipengaruhi program KB, pendidikan wanita, dan urbanisasi. Penurunan tidak seragam karena provinsi seperti Papua masih jauh di atas rata-rata nasional. Pola diferensial ini menjadi bahan latihan menghitung dan membandingkan TFR antarwilayah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T4",
+      "titleId": "Pengukuran Mortalitas",
+      "introId": "Topik ini membahas ukuran mortalitas bayi dan balita, transisi penyebab kematian, mortalitas dewasa dan maternal, diferensial mortalitas provinsi di Indonesia, serta sumber data untuk estimasi mortalitas.",
+      "subtopics": [
+        {
+          "id": "C02-T4-S1",
+          "titleId": "Angka kematian bayi dan balita",
+          "explanationId": "Angka kematian bayi per seribu kelahiran hidup dan angka kematian balita mencerminkan kualitas layanan kesehatan, sanitasi, dan gizi. Keduanya sensitif terhadap perbaikan sosial sehingga menjadi indikator pembangunan standar. Indonesia berhasil menurunkan kematian bayi secara konsisten dan mencapai target MDG sebelum 2015.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T4-S2",
+          "titleId": "Penyebab kematian dan transisi epidemiologis",
+          "explanationId": "Struktur penyebab kematian bergeser dari penyakit menular ke penyakit tidak menular seiring transisi epidemiologis. Data penyebab kematian di Indonesia masih sebagian besar berasal dari sampel seperti SDKI dan sistem registrasi yang belum lengkap. Pemahaman transisi ini penting untuk merencanakan sistem kesehatan yang tengah menghadapi beban ganda penyakit.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T4-S3",
+          "titleId": "Ukuran mortalitas dewasa dan maternal",
+          "explanationId": "Mortalitas dewasa diukur dengan probabilitas kematian antarumur dewasa seperti 15 sampai 60 tahun, sedangkan maternal mortality ratio menghitung kematian ibu per seratus ribu kelahiran hidup. Estimasi kematian ibu Indonesia diperoleh dari SDKI dan sensus karena peristiwa langkah. Angkanya berfluktuasi antarsurvei sehingga perlu dibaca hati-hati dengan interval kesalahan.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T4-S4",
+          "titleId": "Diferensial mortalitas provinsi di Indonesia",
+          "explanationId": "Harapan hidup dan mortalitas bayi sangat bervariasi antarprovinsi Indonesia, dengan provinsi berkembang lebih lambat seperti Papua tertinggal dari provinsi seperti DKI Jakarta atau DIY. Diferensial ini mencerminkan kesenjangan layanan, ekonomi, dan geografi. Kasus ini menjadi bahan standar latihan standardisasi langsung dan tidak langsung.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T4-S5",
+          "titleId": "Sumber data untuk estimasi mortalitas",
+          "explanationId": "Estimasi mortalitas di Indonesia mengandalkan kombinasi registrasi vital yang belum lengkap, SDKI, Susenas, sensus dengan pertanyaan kelahiran dan kematian, serta metode tidak langsung seperti metode anak yang pernah lahir. Pemilihan sumber menentukan validitas angka. Mahasiswa belajar menilai keterbatasan tiap sumber dan menyusun estimasi yang transparan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T5",
+      "titleId": "Tabel Hidup",
+      "introId": "Topik inti ini melatih konstruksi tabel hidup abridged, pembacaan probabilitas bertahan dan kolom lx, harapan hidup pada umur 0 dan umur x, konsep multiple decrement secara ringkas, serta fungsi tabel hidup sebagai masukan proyeksi.",
+      "subtopics": [
+        {
+          "id": "C02-T5-S1",
+          "titleId": "Konstruksi tabel hidup abridged",
+          "explanationId": "Tabel hidup abridged mengelompokkan umur dalam interval lima tahun dan menghitung fungsi-fungsi kematian dari rate menurut umur. Alur perhitungan bergerak dari mx ke qx, lx, dx, Lx, Tx, hingga ex. Mahasiswa membangunnya di spreadsheet untuk memahami mekanika di balik angka harapan hidup yang sering dikutip.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T5-S2",
+          "titleId": "Probabilitas bertahan dan kolom lx",
+          "explanationId": "Kolom lx menunjukkan jumlah yang masih hidup dari kohort hipotesis radikal 100.000 pada tiap umur, sedangkan qx adalah probabilitas mati antarumur. Perbandingan antarumur menghasilkan probabilitas bertahan yang menjadi dasar perhitungan pensiun dan asuransi. Pembacaan kolom ini melatih ketelitian konsep kohort sintetis.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T5-S3",
+          "titleId": "Harapan hidup pada lahir dan umur x",
+          "explanationId": "Harapan hidup saat lahir adalah rata-rata tahun hidup bayi baru lahir bila pola mortalitas saat ini berlaku, sedangkan harapan hidup pada umur x mengukur sisa harapan hidup seseorang yang sudah mencapai umur x. Keduanya bisa bergerak berbeda ketika mortalitas dewasa berubah. Di Indonesia harapan hidup lahir sudah melewati 70 tahun dan terus meningkat.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T5-S4",
+          "titleId": "Konsep multiple decrement secara ringkas",
+          "explanationId": "Tabel multiple decrement memperluas tabel hidup dengan membagi kematian atau keluar menurut penyebab atau alasan tertentu. Aplikasinya mencakup tabel hidup penyebab kematian, tabel hidup keaktifan angkatan kerja, dan tabel hidup perkawinan. Topik ini diperkenalkan ringkas sebagai jembatan menuju metode lanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T5-S5",
+          "titleId": "Tabel hidup dalam masukan proyeksi",
+          "explanationId": "Tabel hidup menyediakan rasio bertahan yang dipakai proyeksi komponen untuk memindahkan kelompok umur dari satu periode ke periode berikutnya. Perubahan asumsi mortalitas langsung mengubah hasil proyeksi dan proporsi penduduk lanjut usia. Dengan demikian kualitas tabel hidup menentukan kredibilitas seluruh proyeksi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T6",
+      "titleId": "Migrasi dan Model Pertumbuhan",
+      "introId": "Topik ini membahas pengukuran migrasi dalam bentuk rate, arus, dan matriks, model pertumbuhan eksponensial dan logistik, waktu penggandaan dan akuntansi pertumbuhan, analisis kohort, serta pengantar matriks Leslie.",
+      "subtopics": [
+        {
+          "id": "C02-T6-S1",
+          "titleId": "Rate, arus, dan matriks migrasi",
+          "explanationId": "Migrasi diukur sebagai rate per seribu penduduk, sebagai arus antardaerah, dan sebagai matriks origin-destination yang memetakan perpindahan antarwilayah. Matriks ini memungkinkan analisis efektivitas migrasi dan propulsivitas arus. Data migrasi Indonesia berasal dari pertanyaan tempat tinggal sebelumnya dalam sensus dan survei.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T6-S2",
+          "titleId": "Model pertumbuhan eksponensial dan logistik",
+          "explanationId": "Model eksponensial menggambarkan pertumbuhan pada laju tetap yang menghasilkan kurva melengkung cepat, sedangkan model logistik membatasi pertumbuhan menuju kapasitas maksimum lingkungan. Kedua model menjadi dasar pemahaman dinamika penduduk sebelum metode komponen dipakai. Perbandingannya mengajarkan kapan model sederhana cukup dan kapan tidak.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T6-S3",
+          "titleId": "Waktu penggandaan dan akuntansi pertumbuhan",
+          "explanationId": "Waktu penggandaan dihitung dengan aturan 70 dibagi laju pertumbuhan persen dan memberi gambaran cepat kecepatan pertumbuhan. Akuntansi pertumbuhan memecah perubahan penduduk menjadi kontribusi kelahiran, kematian, dan migrasi. Pemecahan ini penting karena provinsi dengan migrasi besar bisa tumbuh jauh di atas pertumbuhan alaminya.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T6-S4",
+          "titleId": "Analisis kohort dan kohort sintetis",
+          "explanationId": "Analisis kohort mengikuti generasi yang sama sepanjang waktu, sedangkan kohort sintetis menggabungkan data lintas umur pada satu periode untuk menghindari kebutuhan data longitudinal. Teknik ini banyak dipakai dalam analisis fertilitas dan migrasi ketika data kohort sejati tidak tersedia. Mahasiswa memahami bias yang muncul saat periode dan kohort berbeda perilaku.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T6-S5",
+          "titleId": "Matriks Leslie secara ringkas",
+          "explanationId": "Matriks Leslie merepresentasikan dinamika populasi menurut umur dalam bentuk aljabar matriks yang menggabungkan fertilitas dan bertahan hidup. Model ini menjadi fondasi proyeksi komponen formal dan analisis populasi stabil. Pengantar ringkasnya dilatih dengan spreadsheet atau R untuk merasakan mekanisme proyeksi bertahap.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C02-T7",
+      "titleId": "Proyeksi dan Demografi Indonesia",
+      "introId": "Topik penutup merangkai metode proyeksi komponen kohort-survival, desain skenario asumsi dan uji sensitivitas, teori populasi stabil, keragaman demografi antarprovinsi beserta penuaan dan fertilitas, serta peran urbanisasi dalam tren demografi Indonesia.",
+      "subtopics": [
+        {
+          "id": "C02-T7-S1",
+          "titleId": "Metode proyeksi komponen kohort-survival",
+          "explanationId": "Metode komponen memproyeksikan penduduk menurut kelompok umur dan jenis kelamin dengan menerapkan rasio bertahan dari tabel hidup, asumsi fertilitas, dan asumsi migrasi pada tiap langkah. Metode ini standar yang dipakai BPS dan PBB. Mahasiswa menjalankannya secara manual ringkas dan dengan Spectrum/DemProj untuk memahami seluruh rantai perhitungan.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T7-S2",
+          "titleId": "Skenario asumsi dan sensitivitas",
+          "explanationId": "Proyeksi dibangun di atas skenario tinggi, medium, dan rendah untuk fertilitas, mortalitas, dan migrasi, lalu sensitivitasnya diuji dengan mengubah satu asumsi pada satu waktu. Uji sensitivitas menunjukkan asumsi mana yang paling menentukan hasil, umumnya fertilitas untuk jangka panjang dan migrasi untuk wilayah kecil. Praktik ini melatih kejujuran tentang ketidakpastian proyeksi.",
+          "misconception": "Proyeksi sering dilaporkan sebagai angka tunggal tanpa rentang; padahal tanpa skenario dan uji sensitivitas, ketidakpastiannya tersembunyi."
+        },
+        {
+          "id": "C02-T7-S3",
+          "titleId": "Teori populasi stabil",
+          "explanationId": "Teori populasi stabil Lotka menunjukkan bahwa fertilitas dan mortalitas konstan dalam jangka panjang akan menghasilkan struktur umur yang tetap dan pertumbuhan laju konstan. Teori ini menjelaskan mengapa struktur umur masa depan lebih dipengaruhi fertilitas daripada mortalitas. Konsepnya menjadi dasar pembahasan momentum penduduk dan konvergensi demografi.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T7-S4",
+          "titleId": "Keragaman provinsi, penuaan dan fertilitas",
+          "explanationId": "Demografi provinsi Indonesia sangat beragam: DIY dan Bali sudah lanjut usia dengan fertilitas rendah, sementara provinsi di timur masih muda dengan fertilitas tinggi. Keragaman ini membuat kebijakan nasional tunggal kurang tepat dan menuntut perencanaan berbasis profil lokal. Analisis komparatif antarprovinsi menjadi latihan inti topik ini.",
+          "misconception": null
+        },
+        {
+          "id": "C02-T7-S5",
+          "titleId": "Urbanisasi dalam tren demografi Indonesia",
+          "explanationId": "Urbanisasi menjadi tren besar demografi Indonesia dengan lebih dari separuh penduduk kini tinggal di wilayah perkotaan, didorong migrasi dan rekategorisasi wilayah. Urbanisasi mengubah struktur umur kota dan desa serta menuntut perencanaan hunian, transportasi, dan layanan. Hubungan urbanisasi dengan transisi fertilitas dan penuaan dibahas dengan data sensus dan proyeksi.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membangun tabel hidup abridged di spreadsheet",
+      "task": "Bangun tabel hidup abridged lima tahunan untuk satu provinsi menggunakan data mortalitas menurut umur dari BPS atau model life table, lengkapi kolom mx hingga ex, dan tulis interpretasi harapan hidup lahir serta pada umur 60."
+    },
+    {
+      "title": "Standardisasi mortalitas provinsi",
+      "task": "Hitung standardized mortality ratio dan rate terbakukan dua provinsi dengan struktur umur berbeda menggunakan metode langsung dan tidak langsung, lalu bandingkan kesimpulan yang muncul dari rate kasar versus terbakukan."
+    },
+    {
+      "title": "Skenario proyeksi komponen",
+      "task": "Jalankan proyeksi komponen satu kabupaten lima belas tahun ke depan di Spectrum/DemProj atau R dengan tiga skenario fertilitas dan migrasi, lalu buat grafik perbandingan hasil dan uji sensitivitas asumsi paling berpengaruh."
+    },
+    {
+      "title": "Menghitung TFR dan IMR dari data survei",
+      "task": "Hitung ASFR, TFR, dan estimasi kematian bayi dari tabel publikasi SDKI atau Susenas untuk dua provinsi, sertakan catatan kesalahan sampling, dan bandingkan posisi keduanya terhadap tingkat penggantian."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan standardisasi langsung dan tidak langsung serta kondisi data yang membuat masing-masing menjadi pilihan yang tepat.",
+      "type": "konsep"
+    },
+    {
+      "q": "Sebuah kabupaten memiliki CBR 22 per seribu dan GFR 90 per seribu wanita usia subur. Jelaskan mengapa kedua angka bisa berbeda maknanya dan apa implikasi struktur umurnya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Buatlah tabel hidup abridged sederhana dari data yang diberikan dan jelaskan makna kolom lx, Lx, dan ex.",
+      "type": "numerik"
+    },
+    {
+      "q": "Analisislah mengapa struktur umur masa depan Indonesia lebih sensitif terhadap asumsi fertilitas daripada mortalitas dengan merujuk teori populasi stabil dan momentum penduduk.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasilah keterbatasan data registrasi vital Indonesia untuk pengukuran mortalitas dan usulkan kombinasi sumber data yang dapat mengatasinya.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Mencampur numerator dan denominator yang tidak sepadan, misalnya membagi kelahiran dengan seluruh penduduk lalu menyebutnya GFR.",
+    "Membandingkan rate kasar antarwilayah tanpa standardisasi struktur umur sehingga kesimpulan bias.",
+    "Mengabaikan bobot dan desain sampel ketika menghitung indikator dari data Susenas atau SDKI.",
+    "Menganggap proyeksi sebagai ramalan pasti tanpa skenario dan uji sensitivitas asumsi.",
+    "Tidak memeriksa age heaping dan undercount sebelum menggunakan data umur sensus untuk analisis."
+  ],
+  "conceptualSummary": "Demografi menyediakan mesin pengukuran bagi analisis kependudukan: konsep rate dengan populasi terpapar yang tepat, standardisasi untuk komparabilitas, dan kohort untuk membaca dinamika generasi. Sumber data Indonesia, dari sensus dan Dukcapil hingga SUPAS, Susenas, dan SDKI, harus selalu dievaluasi cakupan dan isinya sebelum dipakai. Tabel hidup dan metode proyeksi komponen menjadi puncak keterampilan teknis karena menghubungkan mortalitas, fertilitas, dan migrasi menjadi gambaran masa depan. Konteks Indonesia yang beragam antarprovinsi, dari fertilitas tinggi di timur hingga penuaan di Jawa, menjadikan setiap metode relevan untuk kebijakan nyata. Pada akhirnya kemampuan demografi diukur dari akurasi perhitungan sekaligus kejujuran menyatakan ketidakpastiannya.",
+  "textbooks": [
+    "Preston, S., Heuveline, P. and Guillot, M. (2001). Demography: Measuring and Modeling Population Processes. Blackwell.",
+    "Rowland, D. (2003). Demographic Methods and Concepts. Oxford University Press.",
+    "Newell, C. (1986). Methods and Models in Demography. Guilford Press.",
+    "Weeks, J. R. (2015). Population: An Introduction to Concepts and Issues. Cengage Learning.",
+    "Nitisastro, W. (1970). Population Trends in Indonesia. Cornell University Press."
+  ],
+  "software": [
+    "Excel",
+    "R (demography, MortalityLaws)",
+    "Spectrum/DemProj",
+    "SPSS"
+  ],
+  "competenciesId": [
+    "Menghitung ukuran demografi secara akurat",
+    "Membangun dan menafsirkan tabel hidup",
+    "Menjalankan proyeksi penduduk metode komponen",
+    "Mengkritisi kualitas data demografi",
+    "Menerapkan metode pada data Indonesia"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengukur, memodelkan, dan memproyeksikan dinamika penduduk dengan metode demografi standar dan menerapkannya secara kritis pada data Indonesia."
+}

@@ -1,0 +1,478 @@
+{
+  "code": "C-13",
+  "title": "Migration Studies",
+  "nameId": "Kajian Migrasi",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Kajian Migrasi (Migration Studies) memeriksa penyebab, pola, dan konsekuensi mobilitas manusia. Mata kuliah ini mendefinisikan jenis dan ukuran migrasi, mengembangkan teori dari hukum Ravenstein, kerangka dorong-tarik Lee, model pendapatan harapan Todaro, hingga mobiliti transisi Zelinsky dan pendekatan sistem dunia, serta melatih mahasiswa menggunakan data migrasi sensus dan survei. Latihan kuantitatif memanfaatkan data migrasi antarsensus dan seumur hidup dari BPS. Kasus Indonesia mencakup aliran keluar Java-Bali, migrasi sirkuler desa-kota, program transmigrasi beserta sejarah, capaian, dan kritiknya, serta migrasi tenaga kerja internasional TKI/TKWN. Isu migrasi kembali, remitansi, jaringan migran, adaptasi, dan pemindahan paksa melengkapi kuliah, menghubungkan analisis mobilitas dengan perencanaan pembangunan dan kebijakan perlindungan pekerja migran.",
+  "deepIntroduction": "Migrasi adalah komponen penduduk yang paling kompleks dibandingkan kelahiran dan kematian karena melibatkan keputusan individual, jaringan sosial, kebijakan negara, dan geografi kesempatan. Konsekuensinya bersifat ganda: di daerah asal remitansi dan pengetahuan baru masuk tetapi tenaga produktif keluar, sedangkan di daerah tujuan tenaga kerja bertambah namun tekanan pada perumahan dan layanan publik ikut naik. Karena itu kajian migrasi menuntut kerangka teori yang berlapis, dari hukum Ravenstein yang klasik, dorong-tarik Lee, model pendapatan harapan Todaro, mobiliti transisi Zelinsky, hingga perspektif sistem dunia dan new economics of labor migration yang melihat rumah tangga sebagai pelaku strategis.\n\nIndonesia menyediakan lanskap migrasi yang kaya untuk belajar. Aliran seumur hidup dan antarsensus BPS menunjukkan perpindahan besar dari Java-Bali ke luar pulau, urbanisasi masif ke Jabodetabek, serta arus masuk ke wilayah penghasil migas dan perkebunan seperti Riau dan Kalimantan Timur. Program transmigrasi yang berakar dari kolonisasi kolonial menjadi contoh kebijakan migrasi terencana skala besar dengan capaian sekaligus kritik tenurial dan lingkungan. Di sisi internasional, pekerja migran Indonesia di Malaysia, Arab Saudi, dan Hong Kong membawa remitansi besar bagi desa pengirim seperti di Jawa Timur dan Nusa Tenggara Barat, namun juga menghadapi risiko perekrutan tidak resmi. Mata kuliah ini memadukan latihan kuantitatif (matriks asal-tujuan, indeks efektivitas migrasi) dengan riset kualitatif rumah tangga migran, sehingga mahasiswa siap menyumbang pada perencanaan pasar tenaga kerja regional dan kebijakan perlindungan pekerja migran.",
+  "objectivesId": [
+    "Mendefinisikan jenis migrasi dan konsep pengukurannya",
+    "Menerapkan teori-teori migrasi utama pada kasus nyata",
+    "Menganalisis pola migrasi internal di Indonesia",
+    "Mengevaluasi program transmigrasi secara kritis",
+    "Menilai migrasi tenaga kerja internasional dan remitansinya"
+  ],
+  "prerequisitesId": [
+    "Geografi Penduduk",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Migrasi seumur hidup",
+      "en": "Lifetime migration",
+      "def": "Perpindahan yang diukur dengan membandingkan tempat kelahiran dan tempat tinggal sekarang seseorang pada satu titik waktu sensus."
+    },
+    {
+      "term": "Aliran migrasi",
+      "en": "Migration stream",
+      "def": "Rangkaian perpindahan penduduk antara asal dan tujuan tertentu yang membentuk pola dominan searah, biasanya disertai counterstream ke arah sebaliknya."
+    },
+    {
+      "term": "Faktor dorong dan tarik",
+      "en": "Push-pull factors",
+      "def": "Kondisi negatif di asal yang mendorong pergi dan kondisi positif di tujuan yang menarik migran, dipengaruhi pula hambatan antara dan faktor personal."
+    },
+    {
+      "term": "Migrasi berantai",
+      "en": "Chain migration",
+      "def": "Pola migrasi yang mengikuti jejak keluarga atau kenalan sebelumnya melalui jaringan yang menyediakan informasi, tiket, dan tempat tinggal awal."
+    },
+    {
+      "term": "Migrasi sirkuler",
+      "en": "Circular migration",
+      "def": "Perpindahan berulang antara asal dan tujuan dalam jangka pendek atau musiman tanpa relokasi permanen, umum pada migrasi desa-kota."
+    },
+    {
+      "term": "Remitansi",
+      "en": "Remittances",
+      "def": "Kirim uang dan barang pekerja migran kepada keluarga di daerah asal, yang menjadi sumber pendapatan penting dan modal pembangunan lokal."
+    },
+    {
+      "term": "Transmigrasi",
+      "en": "Transmigration",
+      "def": "Program perpindahan penduduk terencana dari pulau padat seperti Jawa ke daerah jarang penduduk yang diberi lahan dan bantuan permukiman baru."
+    },
+    {
+      "term": "TKI/TKWN",
+      "en": "TKI/TKWN",
+      "def": "Tenaga Kerja Indonesia/Tenaga Kerja Wanita Nusantara, sebutan pekerja migran Indonesia di luar negeri yang kini disebut pula PMI (Pekerja Migran Indonesia)."
+    },
+    {
+      "term": "Mobiliti transisi",
+      "en": "Mobility transition",
+      "def": "Konsep Zelinsky bahwa perubahan tingkat perkembangan masyarakat mengubah pola mobilitasnya dari nomadisme, migrasi desa-kota, hingga sirkulasi dan komuting."
+    },
+    {
+      "term": "Pemindahan paksa",
+      "en": "Displacement",
+      "def": "Perpindahan penduduk yang dipaksakan oleh bencana, konflik, atau pembangunan tanpa pilihan kembali yang aman dan layak dalam waktu dekat."
+    }
+  ],
+  "theoriesId": [
+    "Hukum migrasi Ravenstein: migrasi berjarak pendek dominan, mengalir bertahap, setiap arus disertai arus balik, dan didorong terutama oleh faktor ekonomi.",
+    "Teori dorong-tarik Lee: keputusan bermigrasi dihasilkan interaksi faktor positif dan negatif di asal dan tujuan, hambatan antara, serta faktor personal.",
+    "Model pendapatan harapan Todaro: migrasi desa-kota dipandu perbandingan pendapatan harapan antara sektor informal kota dan pendapatan pertanian, bukan sekadar selisih upah.",
+    "Mobiliti transisi Zelinsky: tahap perkembangan demografis-ekonomi masyarakat menentukan pola dominan mobilitasnya, dari migrasi pionir hingga sirkulasi dan komuting.",
+    "Teori sistem dunia: migrasi adalah produk globalisasi dan penetrasi kapital yang menumbuhkan link pasar tenaga kerja antara pinggiran dan inti dunia.",
+    "New economics of labor migration: keputusan migrasi diambil rumah tangga untuk mendiversifikasi pendapatan dan mengatasi risiko, bukan semata pilihan individual maksimalisasi upah."
+  ],
+  "applicationsId": [
+    "Pemetaan aliran migrasi dari data sensus untuk perencanaan wilayah",
+    "Perencanaan pasar tenaga kerja regional dan prediksi angkatan kerja",
+    "Perencanaan layanan perlindungan pekerja migran di daerah pengirim",
+    "Evaluasi lokasi dan dampak permukiman transmigrasi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Arus keluar Java-Bali dan daya tarik Batam",
+      "location": "Jawa, Bali, Kepulauan Riau (Batam)",
+      "detail": "Data migrasi BPS secara konsisten menunjukkan Java-Bali sebagai kawasan pengirim bersih penduduk ke Sumatra dan Kalimantan, sementara Batam menarik pendatang karena industri dan kedekatannya dengan Singapura. Pola ini memperlihatkan kombinasi tarik ekonomi dan kedekatan geografis pada aliran antarwilayah. Analisis matriks asal-tujuan membuat arus dominan seperti ini terlihat jelas."
+    },
+    {
+      "title": "Transmigrasi dari kolonisasi kolonial hingga era Reformasi",
+      "location": "Lampung (Gedong Tataan), Sumatra Selatan, Sulawesi, dan wilayah lainnya",
+      "detail": "Kolonisasi awal era kolonial dimulai dari Gedong Tataan di Lampung pada 1905, dilanjutkan program transmigrasi besar-besaran pada masa Repelita untuk memindahkan penduduk Jawa ke luar pulau. Program ini mengubah komposisi demografis banyak daerah dan memicu kritik konflik lahan adat serta kerusakan lingkungan. Pasca 1998 program ditata ulang dan nama transmigrasi dihapus lewat undang-undang pemberdayaan masyarakat transmigrasi 2009."
+    },
+    {
+      "title": "Desa pengirim pekerja migran di Ponorogo dan Lombok Timur",
+      "location": "Ponorogo, Jawa Timur dan Lombok Timur, Nusa Tenggara Barat",
+      "detail": "Ponorogo dan Lombok Timur dikenal luas sebagai daerah pengirim pekerja migran ke Malaysia dan Timur Tengah, dengan jaringan berantai lewat sanak keluarga dan calo lokal. Remitansi mengubah rumah tangga dan lanskap desa, dari pembangunan rumah batu bata hingga modal usaha kecil. Namun ketergantungan remitansi juga memunculkan persoalan disrupsi keluarga dan risiko perekrutan tidak resmi."
+    },
+    {
+      "title": "Pemindahan paksa akibat bencana erupsi Sinabung",
+      "location": "Karo, Sumatra Utara",
+      "detail": "Erupsi Gunung Sinabung yang aktif kembali sejak 2010 memaksa penduduk desa-desa lereng seperti dalam radius bahaya direlokasi ke permukiman pengungsian permanen pemerintah. Kasus ini menampilkan dinamika pemindahan paksa bencana yang menyangkut kompensasi lahan, mata pencaharian, dan identitas komunitas. Pembelajarannya relevan untuk pengelolaan risiko gunung api dan kebijakan relokasi."
+    }
+  ],
+  "internationalExample": "Filipina membangun sistem migrasi tenaga kerja nasional sejak era 1970-an dengan lembaga pemerintah penempatan dan perlindungan OFW, sehingga remitansi pekerja migran menjadi salah satu pilar ekonomi negara itu. Kasus ini sering dibandingkan dengan Indonesia karena keduanya menghadapi feminisasi migrasi domestik dan persoalan perlindungan pekerja di negara tujuan.",
+  "topics": [
+    {
+      "topic_id": "C13-T1",
+      "titleId": "Konsep dan Jenis Migrasi",
+      "introId": "Topik pembuka menegaskan definisi migran dan interval migrasi, taksonomi migrasi internal-internasional, jenis perpindahan, serta ukuran lifetime dan antarsensus.",
+      "subtopics": [
+        {
+          "id": "C13-T1-S1",
+          "titleId": "Definisi migran dan interval migrasi",
+          "explanationId": "Definisi migran selalu operasional: sensus BPS lazim memakai tempat tinggal lima tahun lalu (migration interval) dibandingkan tempat tinggal kini, dengan batas minimal jarak antarkecamatan. Perbedaan definisi mengubah angka migrasi drastis, sehingga pembaca data wajib mencatat pertanyaan yang diajukan. Tanpa kesadaran definisi, perbandingan antarsensus menjadi keliru.",
+          "misconception": "Menganggap migrasi konsep tunggal yang seragam antarnegara, padahal definisi dan interval pengukuran berbeda antarsumber data."
+        },
+        {
+          "id": "C13-T1-S2",
+          "titleId": "Migrasi internal versus internasional",
+          "explanationId": "Migrasi internal berlangsung dalam batas negara (antarkecamatan, antarkabupaten, antarprovinsi), sedangkan migrasi internasional menyeberangi batas negara dengan implikasi visa, kewarganegaraan, dan perlindungan. Keduanya berbeda sumber datanya: internal dari sensus, internasional dari catatan administrasi. Analisisnya juga berbeda dalam kerangka kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T1-S3",
+          "titleId": "Jenis sirkuler, musiman, permanen, dan sementara",
+          "explanationId": "Migrasi permanen memindahkan tempat tinggal utama, migrasi sementara dan musiman mengikuti musim tanam atau kontrak kerja, sementara sirkuler berulang bolak-balik seperti pendatang Batam yang kembali ke desa. Banyak migrasi Indonesia bersifat sirkuler sehingga data sensus yang menghitung relokasi permanen meremehkan mobilitas riil. Metode survei rumah tangga menangkap mobilitas berulang lebih baik.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T1-S4",
+          "titleId": "Migrasi paksa dan sukarela",
+          "explanationId": "Migrasi sukarela dipandu kalkulasi peluang, sementara migrasi paksa disebabkan bencana, konflik, atau pembangunan seperti relokasi akibat bendungan. Dalam praktik batasnya abu-abu karena pilihan yang tampak sukarela sering dibentuk kemiskinan struktural. Kategori ini menentukan jaminan hukum dan perlindungan yang berlaku bagi migran.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T1-S5",
+          "titleId": "Ukuran lifetime dan antarsensus",
+          "explanationId": "Migrasi lifetime membandingkan tempat lahir dengan tempat tinggal kini dan mencatat akumulasi perpindahan seumur hidup, sedangkan migrasi antarsensus menangkap perpindahan lima tahun terakhir yang lebih segar. Keduanya melengkapi: lifetime menunjukkan pola historis, antarsensus menunjukkan arus mutakhir. BPS mencatat keduanya sehingga mahasiswa bisa membandingkan era.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T2",
+      "titleId": "Teori Migrasi",
+      "introId": "Topik ini membangun fondasi teoretis dari Ravenstein, Lee, Todaro, Zelinsky, hingga perspektif sistem dunia dan jaringan migrasi.",
+      "subtopics": [
+        {
+          "id": "C13-T2-S1",
+          "titleId": "Hukum migrasi Ravenstein",
+          "explanationId": "Ravenstein merumuskan generalisasi dari data sensus Inggris abad ke-19: migrasi jarak pendek mendominasi, berlangsung bertahap, tiap arus ada arus balik, penduduk urban kurang bermigrasi, dan ekonomi adalah motivasi utama. Hukum-hukum ini masih menjadi titik awal uji empiris pada data modern. Mahasiswa dilatih menguji mana yang bertahan di konteks Indonesia.",
+          "misconception": "Memperlakukan hukum Ravenstein sebagai hukum deterministik yang pasti benar, padahal ia adalah generalisasi empiris yang perlu diuji ulang tiap konteks."
+        },
+        {
+          "id": "C13-T2-S2",
+          "titleId": "Kerangka dorong-tarik Lee",
+          "explanationId": "Lee menyusun faktor pada asal dan tujuan menjadi positif, negatif, atau netral, ditambah hambatan antara (jarak, biaya, kebijakan) dan faktor personal (usia, pendidikan, jaringan). Kerangka ini menjelaskan kenapa orang pada kondisi serupa membuat pilihan berbeda. Kegunaannya pada desain pertanyaan wawancara rumah tangga migran.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T2-S3",
+          "titleId": "Model neoklasik dan pendapatan harapan Todaro",
+          "explanationId": "Model neoklasik menekankan selisih upah antarwilayah sebagai mesin migrasi, sedangkan Todaro koreksi bahwa keputusan bergantung pada pendapatan harapan: probabilitas memperoleh pekerjaan kota dikali selisih upah. Model Todaro menjelaskan urbanisasi cepat meski pengangguran kota tinggi. Keduanya menjadi dasar model ekonomi migrasi kuantitatif.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T2-S4",
+          "titleId": "Mobiliti transisi Zelinsky",
+          "explanationId": "Zelinsky menautkan pola mobilitas dengan tahap transisi demografi: masyarakat pra-modern jarang bermigrasi jauh, transisi awal memicu migrasi desa-kota besar, masyarakat matang didominasi sirkulasi dan komuting. Kerangka ini membaca migrasi sebagai sistem yang berubah dengan pembangunan. Untuk Indonesia, kombinasi urbanisasi cepat dan sirkuler cocok digambarkan dengan model ini.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T2-S5",
+          "titleId": "Sistem dunia dan jaringan migrasi",
+          "explanationId": "Perspektif sistem dunia melihat migrasi sebagai akibat penetrasi kapital global yang merusak ekonomi pinggiran dan menautkan pasar kerjanya ke inti dunia, sedangkan teori jaringan menunjukkan bahwa setiap gelombang migran menurunkan biaya migrasi bagi pengikut. Kedua perspektif menjelaskan kenapa aliran seperti TKI ke Malaysia bertahan puluhan tahun. Jaringan juga menjadi variabel kunci dalam model empiris migrasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T3",
+      "titleId": "Pengukuran dan Data",
+      "introId": "Topik ini melatih pengukuran migrasi: laju dan matriks aliran, pertanyaan migrasi di sensus BPS, pengukuran survei, matriks asal-tujuan, dan metode estimasi tak langsung.",
+      "subtopics": [
+        {
+          "id": "C13-T3-S1",
+          "titleId": "Laju migrasi dan matriks aliran",
+          "explanationId": "Laju migrasi dihitung sebagai jumlah pendatang dibagi populasi berisiko per periode, sedangkan matriks aliran merekam origin-destination lengkap dengan diagonal tetap di tempat. Dari matriks dapat dihitung net migration, gross migration, dan indeks efektivitas migrasi. Keterampilan menyusun matriks adalah dasar semua analisis migrasi kuantitatif.",
+          "misconception": "Menghitung laju migrasi tanpa populasi berisiko yang tepat sehingga angka tidak dapat dibandingkan antarwilayah."
+        },
+        {
+          "id": "C13-T3-S2",
+          "titleId": "Pertanyaan migrasi sensus BPS",
+          "explanationId": "Sensus BPS menyematkan pertanyaan tempat tinggal lima tahun lalu, tempat lahir, dan tempat tinggal sebelumnya sehingga memungkinkan pembacaan migrasi antarsensus dan lifetime. Kualitas jawaban dipengaruhi kognisi responden dan batas wilayah yang berubah akibat pemekaran. Praktik yang baik adalah menyelaraskan kode wilayah antarperiode sensus.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T3-S3",
+          "titleId": "Pengukuran migrasi melalui survei",
+          "explanationId": "Survei seperti Susenas dan SUPAS menangkap migrasi dengan sampel yang memungkinkan analisis karakteristik, sementara survei rumah tangga migran khusus mewawancarai keluarga yang tertinggal. Survei menangkap migrasi sirkuler dan sementara yang lolos dari sensus. Desain sampel dan pertanyaan menentukan kualitas hasilnya.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T3-S4",
+          "titleId": "Matriks asal-tujuan",
+          "explanationId": "Matriks asal-tujuan menyajikan jumlah pemindah antarunit wilayah dan menjadi bahan pemetaan arus, perhitungan indeks efektivitas, serta input model gravitasi. Pemilihan unit analisis (kecamatan versus provinsi) mengubah pola yang terlihat karena migrasi pendek jarang melintasi provinsi. Latihan praktikum membangun matriks ini langsung dari data sensus.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T3-S5",
+          "titleId": "Metode estimasi tak langsung",
+          "explanationId": "Bila data langsung tidak ada, migrasi bisa diestimasi tak langsung dari selisih pertumbuhan penduduk terhadap pertumbuhan alami, atau dari metode survival ratio antarsensus. Metode ini berguna untuk periode sebelum data migrasi lengkap. Mahasiswa mempelajari asumsi dan batas kesalahan tiap metode.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T4",
+      "titleId": "Migrasi Internal di Indonesia",
+      "introId": "Topik ini menganalisis pola migrasi internal Indonesia: arus keluar Java-Bali, aliran desa-kota dan sirkularitas, arus antarprovinsi, masuknya penduduk ke Indonesia Timur, dan dinamika urbanisasi.",
+      "subtopics": [
+        {
+          "id": "C13-T4-S1",
+          "titleId": "Arus keluar Java-Bali ke luar pulau",
+          "explanationId": "Java-Bali menjadi kawasan pengirim bersih penduduk yang mengalir ke Sumatra, Kalimantan, dan Sulawesi, dipengaruhi kepadatan tinggi, program transmigrasi historis, dan peluang perkebunan serta migas. Pola ini konsisten pada data lifetime maupun antarsensus meski intensitasnya berubah era demi era. Analisisnya menuntut pembacaan arus bersih per provinsi.",
+          "misconception": "Mengira arus keluar Jawa mengosongkan desa Jawa secara drastis, padahal pertumbuhan alami masih tinggi sehingga penduduk Jawa tetap bertambah."
+        },
+        {
+          "id": "C13-T4-S2",
+          "titleId": "Aliran desa-kota dan sirkularitas",
+          "explanationId": "Migrasi desa-kota mendominasi arus internal dengan pola sirkuler kuat: pendatang bekerja di kota sementara keluarga tetap di desa, dan kembali saat musim atau usia pensiun. Sirkularitas ini membuat remitansi menjadi ekonomi desa penting. Metode sensus yang hanya menghitung relokasi permanen perlu dilengkapi survei mobilitas.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T4-S3",
+          "titleId": "Arus antarprovinsi dan destinasi",
+          "explanationId": "Matriks antarprovinsi menunjukkan destinasi populer seperti DKI Jakarta dan penyangganya, Riau, Kalimantan Timur, dan Kepulauan Riau, yang bertahan karena sektor migas, industri, dan pelabuhan. Arus balik ke provinsi asal juga nyata, membentuk pasangan stream-counterstream. Pemetaan choropleth dan flow map membuat pola ini mudah dikomunikasikan.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T4-S4",
+          "titleId": "Migrasi masuk ke Indonesia Timur",
+          "explanationId": "Indonesia Timur menerima pendatang melalui transmigrasi historis, proyek migas di Papua, dan perdagangan perbatasan, menciptakan masyarakat multietnis di kota seperti Manokwari dan Jayapura. Interaksi pendatang dan penduduk lokal menuntut kebijakan integrasi yang sensitif. Analisis demografis di wilayah ini juga menghadapi data yang lebih jarang.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T4-S5",
+          "titleId": "Dinamika urbanisasi melalui migrasi",
+          "explanationId": "Urbanisasi Indonesia sebagian besar digerakkan migrasi desa-kota dan rekonsifikasi wilayah desa menjadi kota, menjadikan aglomerasi Jabodetabek sebagai magnet terbesar. Migrasi memengaruhi struktur usia kota karena pendatang didominasi usia produktif. Kebijakan pengembangan kota baru dan koridor mengubah arah arus ini dari waktu ke waktu.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T5",
+      "titleId": "Program Transmigrasi",
+      "introId": "Topik ini menelusuri program transmigrasi Indonesia dari kolonisasi kolonial hingga era Repelita, desain lokasi, dampak demografis, kritiknya, dan transformasi pasca 1998.",
+      "subtopics": [
+        {
+          "id": "C13-T5-S1",
+          "titleId": "Dari kolonisasi kolonial ke era Repelita",
+          "explanationId": "Kolonisatie kolonial dimulai pada 1905 dengan koloni Gedong Tataan di Lampung untuk meredakan kepadatan Jawa, lalu disambung program transmigrasi era Repelita yang memindahkan jutaan keluarga dengan subsidi lahan dan rumah. Logika kebijakannya bergeser dari keseimbangan penduduk ke pengembangan wilayah. Sejarah panjang ini membuat jejak demografisnya terlihat di banyak provinsi luar Jawa.",
+          "misconception": "Menganggap transmigrasi dimulai pada era kemerdekaan, padahal akar kolonisasi kolonialnya sudah berjalan sejak awal abad ke-20."
+        },
+        {
+          "id": "C13-T5-S2",
+          "titleId": "Pemilihan lokasi dan desa permukiman",
+          "explanationId": "Seleksi lokasi menilai ketersediaan lahan, kesuburan tanah, air, dan akses, lalu merancang unit permukiman dengan rumah, kebun, dan lahan sawah per keluarga beserta fasilitas desa. Desain ini menciptakan morfologi desa transmigrasi yang berbeda dari desa lama, misalnya jalur lurus dan petak seragam. Evaluasi spasial lokasi menjadi aplikasi langsung keterampilan GIS.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T5-S3",
+          "titleId": "Capaian dan dampak demografis",
+          "explanationId": "Transmigrasi menurunkan tekanan penduduk di Jawa, membuka areal perkebunan dan pangan, serta menciptakan komunitas multietnis baru di luar pulau. Komposisi penduduk Lampung, Sulawesi Tengah, dan Kalimantan berubah permanen karena program ini. Dampaknya diukur lewat perbandingan struktur penduduk dan ekonomi daerah tujuan sebelum-sesudah.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T5-S4",
+          "titleId": "Kritik: konflik lahan dan lingkungan",
+          "explanationId": "Kritik utama menyoroti tumpang tindih lahan dengan hak masyarakat adat, konversi hutan, dan kegagalan sebagian lokasi karena tanah tidak sesuai. Konflik agraria di bekas lokasi transmigrasi masih aktif hingga kini dan banyak dikaji secara empiris. Kritik ini melatih pembacaan kebijakan dari perspektif tenurial dan ekologis.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T5-S5",
+          "titleId": "Transformasi dan pemansuhan pasca 1998",
+          "explanationId": "Setelah 1998 pendanaan terbatas, fokus bergeser ke pemberdayaan masyarakat transmigrasi yang sudah menetap, dan nama transmigrasi dihapus melalui undang-undang pemberdayaan masyarakat transmigrasi tahun 2009. Agenda kini berupa penyelesaian sisa masalah lahan dan penguatan ekonomi komunitas. Kasus ini contoh evolusi kebijakan migrasi terencana dalam satu abad.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T6",
+      "titleId": "Migrasi Tenaga Kerja Internasional",
+      "introId": "Topik ini menelaah arus TKI/TKWN ke Malaysia, Arab Saudi, dan Hong Kong, sistem rekrutmen dan perlindungan, feminisasi migrasi, risiko migrasi tidak resmi, dan sistem migrasi tenaga kerja ASEAN.",
+      "subtopics": [
+        {
+          "id": "C13-T6-S1",
+          "titleId": "Arus TKI/TKWN: Malaysia, Arab Saudi, Hong Kong",
+          "explanationId": "Tujuan utama pekerja migran Indonesia meliputi Malaysia untuk sektor perkebunan dan konstruksi, Arab Saudi dan Hong Kong untuk kerja domestik dan perawatan, dengan variasi profil menurut negara tujuan. Arus ini membentuk korelasi kuat antara daerah pengirim seperti Jawa Timur dan Nusa Tenggara Barat dengan destinasi tertentu. Pemetaan arus internasional membutuhkan data administrasi penempatan dan sensus penduduk di negara tujuan.",
+          "misconception": "Menganggap semua pekerja migran Indonesia bekerja di sektor domestik, padahal komposisinya beragam dari perkebunan, konstruksi, manufaktur, hingga maritim."
+        },
+        {
+          "id": "C13-T6-S2",
+          "titleId": "Rekrutmen, penempatan, dan perlindungan (BP2MI)",
+          "explanationId": "Alur pemberangkatan mencakup rekrutmen oleh PJTKI, penempatan melalui perusahaan penempatan atau penempatan mandiri, dan perlindungan lintas tahap. UU Perlindungan Pekerja Migran Indonesia tahun 2017 melahirkan BP2MI sebagai badan khusus yang menangani pengurusan dan perlindungan bermula hingga pulang. Pemahaman alur ini penting untuk menilai titik rawan perekrutan tidak resmi.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T6-S3",
+          "titleId": "Feminisasi migrasi tenaga kerja",
+          "explanationId": "Sebagian besar pekerja migran Indonesia perempuan yang terkonsentrasi di kerja domestik dan perawatan, membentuk pola feminisasi migrasi dengan konsekuensi perlindungan khusus dan perubahan peran gender di desa asal. Ban pemberangkatan TKW domestik tertentu pernah diterapkan namun menurunkan arus resmi tanpa menghapus arus tidak resmi. Isu ini menuntut pendekatan gender dalam kebijakan migrasi.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T6-S4",
+          "titleId": "Risiko migrasi tidak resmi",
+          "explanationId": "Migrasi tidak resmi lewat jalur pengurasan tanpa dokumen meninggalkan pekerja tanpa perlindungan kontrak, asuransi, dan akses konsuler, dengan risiko eksploitasi dan trafficking. Biaya migrasi tidak resmi lebih murah di depan namun mahal secara risiko jangka panjang. Kebijakan menekannya lewat penurunan biaya jalur resmi dan penegakan terhadap calo.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T6-S5",
+          "titleId": "Sistem migrasi tenaga kerja ASEAN",
+          "explanationId": "ASEAN menjadi kawasan dengan arus tenaga kerja besar antarnegara anggotanya, diatur kerangka ASEAN Consensus on the Protection of the Rights of Migrant Workers tahun 2017. Implementasinya tidak seragam karena perbedaan hukum nasional dan posisi negara pengirim-tujuan. Kajian regional membantu membaca bagaimana Indonesia bernegosiasi dalam sistem ini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T7",
+      "titleId": "Migrasi Kembali, Remitansi, dan Jaringan",
+      "introId": "Topik ini membahas tipologi migrasi kembali, remitansi dan pembangunan lokal, jaringan migran dan chain migration, adaptasi integrasi, serta brain drain dan brain gain.",
+      "subtopics": [
+        {
+          "id": "C13-T7-S1",
+          "titleId": "Tipologi migrasi kembali",
+          "explanationId": "Migrasi kembali bervariasi dari kembali sukses dengan modal, kembali karena gagal di tujuan, kembali usia pensiun, hingga kembali sirkuler berkala. Tipologi ini menentukan dampaknya di desa asal dan kebutuhan layanan reintegrasi. Program reintegrasi pekerja migran kini diarahkan pada penggunaan remitansi menjadi usaha produktif.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T7-S2",
+          "titleId": "Remitansi dan pembangunan lokal",
+          "explanationId": "Remitansi meningkatkan konsumsi, membiayai pendidikan anak, dan membangun rumah, namun dampak produktifnya bergantung pada akses ke tabungan, usaha mikro, dan lembaga keuangan desa. Efek agregatnya terlihat pada ekonomi desa pengirim besar seperti di Jawa Timur dan NTB. Kebijakan memaksimalkan remitansi melalui literasi keuangan dan fasilitasi investasi.",
+          "misconception": "Menganggap remitansi selalu otomatis membangunkan desa, padahal tanpa instrumen produktif sebagian besar habis untuk konsumsi."
+        },
+        {
+          "id": "C13-T7-S3",
+          "titleId": "Jaringan migran dan migrasi berantai",
+          "explanationId": "Jaringan migran menyediakan informasi, pinjaman tiket, dan tempat menginap awal sehingga menurunkan biaya migrasi bagi pengikut dan membentuk konsentrasi asal-tujuan spesifik, misalnya komunitas desa tertentu di kota industri. Chain migration menjelaskan kenapa arus bertahan bahkan ketika selisih upah mengecil. Jaringan juga menjadi objek riset untuk menilai loyalitas dan proteksi sosial.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T7-S4",
+          "titleId": "Adaptasi dan integrasi",
+          "explanationId": "Adaptasi pendatang mencakup pekerjaan, perumahan, bahasa, dan jaringan sosial, dengan pola integrasi berbeda antara migrasi internal dan internasional. Di kota Indonesia, komunitas pendatang sering menempati kampung kota dengan jaringan asal yang sama. Kebijakan inklusi menuntut layanan administratif dan ruang sosial yang ramah pendatang.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T7-S5",
+          "titleId": "Brain drain dan brain gain",
+          "explanationId": "Brain drain terjadi saat SDM terbaik pergi permanen, sedangkan brain gain muncul bila diaspora berkontribusi lewat investasi, transfer ilmu, dan kembali berkala. Debat ini relevan untuk kota pengirim lulusan tinggi dan untuk migrasi internasional berkualifikasi. Kebijakan diaspora mencoba mengubah drain menjadi gain melalui koneksi keilmuan dan investasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C13-T8",
+      "titleId": "Pemindahan Paksa dan Pembangunan",
+      "introId": "Topik penutup membahas pengungsi dan IDP, pemindahan paksa bencana dan iklim di Indonesia, kaitan migrasi-pembangunan, tata kelola migrasi, serta etika dan hak pekerja migran.",
+      "subtopics": [
+        {
+          "id": "C13-T8-S1",
+          "titleId": "Pengungsi dan penduduk terpindah internal",
+          "explanationId": "IDP (internally displaced persons) berpindah dalam batas negara akibat konflik atau bencana tanpa menyeberangi batas, sehingga tidak tercakup konvensi pengungsi internasional namun tetap ditangani hukum kemanusiaan nasional. Kasus konflik dan bencana di Indonesia menghasilkan populasi terpindah yang butuh pemulihan berkelanjutan. Analisisnya menuntut data cepat dan pendekatan proteksi.",
+          "misconception": "Menyamakan istilah pengungsi dengan IDP, padahal status hukum dan tanggung jawab negara untuk keduanya berbeda."
+        },
+        {
+          "id": "C13-T8-S2",
+          "titleId": "Pemindahan paksa bencana dan iklim di Indonesia",
+          "explanationId": "Bencana seperti erupsi Sinabung, gempa Palu 2018, dan banjir pesisir memindahkan ratusan ribu orang sementara dan permanen, ditambah risiko jangka panjang penurunan muka tanah Jakarta utara. Penduduk pesisir dan lereng gunung aktif menanggung risiko iklim dan geologis tertinggi. Perencanaan relokasi menuntut keseimbangan keselamatan, mata pencaharian, dan ikatan sosial.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T8-S3",
+          "titleId": "Kaitan migrasi dan pembangunan",
+          "explanationId": "Migrasi dan pembangunan saling membentuk: pembangunan menurunkan migrasi hanya setelah mencapai ambang karena penduduk miskin justru tak mampu pindah, sementara remitansi dan keterampilan balik menambah kapasitas pembangunan daerah asal. Pendekatan migration and development menuntut kebijakan dua arah di asal dan tujuan. Kasus desa pengirim pekerja migran memperlihatkan dinamika ini secara konkret.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T8-S4",
+          "titleId": "Tata kelola migrasi dan desentralisasi",
+          "explanationId": "Tata kelola migrasi melibatkan pemerintah pusat untuk kebijakan nasional dan pemerintah daerah untuk layanan seperti BP3MI daerah, data pengirim, dan reintegrasi. Desentralisasi membuat daerah pengirim dan tujuan punya ruang kebijakan sendiri namun juga memicu ketidakseragaman layanan. Koordinasi antarjenjang menjadi tantangan utama tata kelola.",
+          "misconception": null
+        },
+        {
+          "id": "C13-T8-S5",
+          "titleId": "Etika dan hak pekerja migran",
+          "explanationId": "Isu etika mencakup hak atas informasi pra-keberangkatan, kontrak adil, non-diskriminasi, dan perlindungan keluarga tertinggal, yang dikawal konvensi internasional dan UU perlindungan pekerja migran. Penelitian migrasi menuntut etika riset pada responden yang rentan. Mahasiswa dilatih merancang riset yang menghormati martabat migran.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membangun matriks asal-tujuan dari data sensus",
+      "task": "Ambil data migrasi antarsensus BPS untuk satu provinsi pilihan, susun matriks asal-tujuan antarkabupaten atau kota dengan spreadsheet, hitung jumlah pendatang, penduduk pergi, dan net migration tiap unit, lalu interpretasikan pola arus dominannya."
+    },
+    {
+      "title": "Memetakan arus migrasi antarprovinsi",
+      "task": "Dari matriks provinsi yang tersedia, pilih sepuluh arus terbesar dan visualisasikan sebagai peta aliran (flow map) di QGIS dengan ketebalan garis sebanding volume, kemudian tuliskan dua penjelasan potensial atas tiga arus teratas."
+    },
+    {
+      "title": "Menghitung indeks efektivitas migrasi",
+      "task": "Gunakan data in-migration dan out-migration beberapa provinsi untuk menghitung migration effectiveness index (net dibagi gross) dan bandingkan hasilnya antarprovinsi, jelaskan apa artinya bila indeks mendekati nol atau mendekati satu."
+    },
+    {
+      "title": "Survei keluarga migran di desa",
+      "task": "Wawancarai lima rumah tangga yang anggotanya bekerja migran di satu desa pilihan, susun profil migrasi (tujuan, durasi, jalur pemberangkatan, remitansi dan penggunaannya), dan bandingkan pola temuan lapangan dengan teori jaringan dan dorong-tarik."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan pengukuran migrasi lifetime dan migrasi antarsensus, dan tunjukkan implikasi definisi terhadap perbandingan angka antarwaktu.",
+      "type": "konsep"
+    },
+    {
+      "q": "Bandingkan model neoklasik dan model pendapatan harapan Todaro dalam menjelaskan urbanisasi di negara berkembang, dengan contoh kasus Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Sebuah kota menerima 12.000 pendatang dan kehilangan 8.000 penduduk yang pindah keluar dalam satu periode. Hitunglah net migration, gross migration, dan migration effectiveness index-nya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi program transmigrasi Indonesia dari sisi capaian demografis dan kritik tenurial-lingkungan, serta jelaskan transformasi kebijakannya pasca 1998.",
+      "type": "esai"
+    },
+    {
+      "q": "Bagaimana jaringan migran (chain migration) menurunkan biaya migrasi dan membentuk konsentrasi asal-tujuan? Berikan contoh nyata dari migrasi tenaga kerja Indonesia.",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Membandingkan angka migrasi dari sumber berbeda tanpa menyadari perbedaan definisi migran dan interval pengukuran.",
+    "Menghitung laju migrasi dengan pembagi populasi yang salah sehingga tidak dapat dibandingkan antarwilayah.",
+    "Menganggap migrasi selalu permanen dan mengabaikan mobilitas sirkuler dan musiman yang dominan di Indonesia.",
+    "Membaca data migrasi tanpa memperhatikan perubahan batas wilayah akibat pemekaran antarperiode sensus.",
+    "Menyamakan transmigrasi dengan migrasi spontan, padahal keduanya berbeda mekanisme, biaya, dan konsekuensi kebijakannya."
+  ],
+  "conceptualSummary": "Kajian migrasi membaca perpindahan penduduk sebagai sistem yang diukur dengan definisi operasional cermat, dari ukuran lifetime dan antarsensus hingga matriks asal-tujuan dan indeks efektivitas. Teori Ravenstein, Lee, Todaro, Zelinsky, sistem dunia, dan new economics menjelaskan motivasi berlapis dari selisih pendapatan harapan hingga strategi rumah tangga mengatasi risiko. Data Indonesia memperlihatkan arus keluar Java-Bali, urbanisasi Jabodetabek, dan migrasi sirkuler desa-kota, sementara transmigrasi menjadi contoh kebijakan terencana dengan capaian dan kritik tenurial. Migrasi internasional TKI/TKWN menghadirkan remitansi besar bagi desa pengirim namun risiko perlindungan yang mengikat kebijakan BP2MI. Pada akhirnya, mobilitas harus dibaca dalam hubungannya dengan pembangunan, kesetaraan, dan hak-hak migran.",
+  "textbooks": [
+    "Castles, S., de Haas, H. and Miller, M. (2020). The Age of Migration. Red Globe Press.",
+    "Hatton, T. and Williamson, J. (1998). The Age of Mass Migration. Oxford University Press.",
+    "Weeks, J. R. (2015). Population: An Introduction to Concepts and Issues. Cengage Learning.",
+    "Suryadinata, L., Arifin, E. and Ananta, A. (2003). Indonesia's Population: Ethnicity and Religion in a Changing Political Landscape. ISEAS."
+  ],
+  "software": [
+    "Excel",
+    "R",
+    "QGIS",
+    "SPSS"
+  ],
+  "competenciesId": [
+    "Mengukur migrasi dari data resmi dengan definisi yang tepat",
+    "Menerapkan teori migrasi secara kritis pada kasus",
+    "Memetakan arus migrasi Indonesia dari data sensus",
+    "Mengevaluasi transmigrasi dan migrasi tenaga kerja secara berimbang",
+    "Menilai kaitan migrasi dengan pembangunan dan perlindungan migran"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengukur, memetakan, dan menafsirkan pola migrasi internal dan internasional Indonesia secara kritis serta mengaitkannya dengan kebijakan pembangunan dan perlindungan pekerja migran."
+}

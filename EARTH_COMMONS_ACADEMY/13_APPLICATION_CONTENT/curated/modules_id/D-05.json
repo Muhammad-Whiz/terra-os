@@ -1,0 +1,158 @@
+{
+ "code": "D-05",
+ "title": "Plate Tectonics and Geodynamics (Tektonik Lempeng dan Geodinamika)",
+ "nameId": "Tektonik Lempeng dan Geodinamika",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 5-6",
+ "credits": "3 SKS",
+ "descriptionId": "Mata kuliah ini mengembangkan teori kinematik dan dinamik yang menyatukan seluruh ilmu kebumian. Materi meliputi reologi litosfer-astenosfer, isostasi, kinematik lempeng di permukaan bola, serta tiga kelas batas lempeng divergen, konvergen, dan transform beserta struktur, magma, dan seismisitas khasnya. Zona subduksi dibahas mendetail, bersama hotspot, bulu mantel (mantle plume), dan siklus Wilson dari rift benua hingga pembukaan samudra, penutupan, dan orogeni. Bukti historis dari drift benua Wegener hingga seafloor spreading dan hipotesis Vine-Matthews ditafsirkan ulang dalam kerangka lempeng modern. Kerangka teori tersebut diterapkan pada tektonik Indonesia, termasuk Dangkalan Sunda, tumbukan busur-benua Banda, kompleks tumbukan Laut Maluku, kawasan junction tiga lempeng Sulawesi, dan evolusi tektonik Neogen kepulauan ini.",
+ "deepIntroduction": "Tektonik lempeng adalah paradigma yang mengubah geologi dari kumpulan deskripsi lokal menjadi ilmu penjelas yang menyatukan gempa, gunung api, pegunungan, dan dasar samudra dalam satu kerangka gerak. Inti teorinya sederhana: litosfer dingin dan kaku pecah menjadi lempeng yang bergerak di atas astenosfer yang lebih lunak, dan hampir semua peristiwa geologi besar terkonsentrasi di batas-batasnya. Meski begitu, implikasinya sangat luas, karena kecepatan lempeng menentukan di mana cekungan penghasil minyak terbentuk, di mana busur vulkanik tumbuh, dan di mana kota harus dibangun dengan standar tahan gempa. Mata kuliah ini menuntun mahasiswa dari reologi dan isostasi, melalui matematika kinematik lempeng dengan kutub Euler, sampai evolusi kerak melalui siklus Wilson.\n\nIndonesia adalah salah satu laboratorium tektonik teraktif di dunia: tiga lempeng besar bertemu di wilayah yang padat penduduk, menghasilkan subduksi Jawa, busur Banda, tumbukan Laut Maluku, dan rotasi blok Sundaland. Setiap topik dalam kuliah ini ditutup dengan studi kasus Indonesia agar teori tidak berhenti sebagai diagram, melainkan menjadi alat membaca peta bahaya, lokasi panas bumi, dan cekungan sedimentasi. Mahasiswa juga belajar memahami perkembangan sejarah teori, dari penolakan awal terhadap Wegener sampai revolusi plate tectonics tahun 1960-an, untuk menghargai bahwa sains berjalan lewat bukti, debat, dan keberanian mengubah paradigma.",
+ "objectivesId": [
+  "Menjelaskan reologi litosfer-astenosfer dan prinsip isostasi kerak bumi.",
+  "Menghitung gerak relatif lempeng menggunakan kutub Euler dan vektor rotasi di permukaan bola.",
+  "Mengkarakterisasi batas lempeng divergen, konvergen, dan transform beserta asosiasi struktural, magmatis, dan seismiknya.",
+  "Mengevaluasi bukti hotspot, bulu mantel, dan tahapan siklus Wilson dari rekaman geologi.",
+  "Menganalisis sistem tektonik Indonesia dan evolusi Neogen kepulauan Indonesia secara konsisten dengan kerangka lempeng."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Geologi Struktur (D-04)",
+  "Fisika: mekanika"
+ ],
+ "conceptsId": [
+  {"term": "Litosfer", "en": "lithosphere", "def": "Selubung luar bumi yang dingin dan kaku, terdiri dari kerak dan mantel atas, yang pecah menjadi lempeng-lempeng tektonik."},
+  {"term": "Astenosfer", "en": "asthenosphere", "def": "Lapisan mantel di bawah litosfer yang bersifat lunak dan dapat mengalir, memungkinkan lempeng bergerak di atasnya."},
+  {"term": "Subduksi", "en": "subduction", "def": "Proses tenggelamnya litosfer samudra yang dingin ke dalam mantel pada batas konvergen, sumber gempa megathrust dan magma busur."},
+  {"term": "Siklus Wilson", "en": "Wilson cycle", "def": "Urutan kehidupan samudra dari rift benua, pembukaan dan pelebaran dasar laut, subduksi, hingga penutupan dan tumbukan benua."},
+  {"term": "Kutub Euler", "en": "Euler pole", "def": "Titik poros rotasi lempeng pada permukaan bola; kecepatan gerak relatif dua lempeng meningkat seiring jarak dari kutub tersebut."},
+  {"term": "Hotspot", "en": "hotspot", "def": "Titik vulkanisme intraplate yang dianggap berasal dari bulu mantel, membentuk jejak pulau seiring lempeng bergerak di atasnya."},
+  {"term": "Prisma akresi", "en": "accretionary wedge", "def": "Akumulasi sedimen yang tergulung di depan busur akibat subduksi, ciri khas margin konvergen seperti di selatan Jawa."},
+  {"term": "Cekungan back-arc", "en": "back-arc basin", "def": "Cekungan samudra kecil yang terbentuk di belakang busur karena regangan akibat penyisihan sudut geser (roll-back) lempeng yang menunjam."},
+  {"term": "Junction tiga lempeng", "en": "triple junction", "def": "Titik pertemuan tiga lempeng dan tiga batas lempeng, misalnya kawasan Sulawesi yang menghubungkan batas subduksi dan geser."},
+  {"term": "Dangkalan Sunda", "en": "Sunda Shelf", "def": "Perluasan kerak benua yang dangkal di antara Jawa, Kalimantan, dan Sumatra, inti blok Sundaland yang bergerak sebagai mikroplate."},
+  {"term": "Busur Banda", "en": "Banda arc", "def": "Busur vulkanik dan palung melengkung di timur Indonesia yang mencerminkan subduksi lempeng Indo-Australia dan tumbukan dengan margin Australia."}
+ ],
+ "theoriesId": [
+  "Teori tektonik lempeng: menyatakan bahwa litosfer kaku terbagi menjadi lempeng yang bergerak dan sebagian besar deformasi terjadi di batas-batasnya.",
+  "Siklus Wilson: menjelaskan buka-tutupnya samudra secara berulang melalui tahap rifting, spreading, subduksi, dan tumbukan sepanjang waktu geologi.",
+  "Hipotesis bulu mantel (mantle plume): mengusulkan kolom material panas yang naik dari dalam mantel sebagai sumber hotspot dan provinsi batuan beku besar.",
+  "Model isostasi Airy, Pratt, dan fleksur: menjelaskan keseimbangan gravitasi kerak yang mengendalikan elevasi dan penurunan cekungan.",
+  "Hipotesis Vine-Matthews: mengaitkan strip anomali magnetik simetris di sekitar punggungan samudra dengan seafloor spreading dan pembalikan medan magnet bumi."
+ ],
+ "applicationsId": [
+  "Analisis sumber gempa dan tsunami dari geometri zona subduksi dan kecepatan lempeng.",
+  "Penentuan target eksplorasi mineral berdasarkan setting tektonik (busur, back-arc, suture).",
+  "Penetapan lokasi lapangan panas bumi pada zona subduksi dan rift.",
+  "Studi evolusi cekungan untuk eksplorasi hidrokarbon."
+ ],
+ "indonesiaExamples": [
+  {"title": "Tumbukan busur-benua di Busur Banda", "location": "Timor, Seram, dan Kepulauan Maluku Tenggara", "detail": "Margin benua Australia menunjam di bawah busur Banda menghasilkan tumbukan muda yang masih aktif, terbukti dari keteranggian Timor dan melange di Seram. Kawasan ini memperlihatkan tahap akhir siklus Wilson ketika samudra hampir habis dikonsumsi. Studi Banda menggambarkan bagaimana subduksi bertransformasi menjadi tumbukan kontinental."},
+  {"title": "Kompleks tumbukan Laut Maluku", "location": "Laut Maluku, antara Sangihe dan Halmahera", "detail": "Dua busur vulkanik, Sangihe dan Halmahera, saling bertumbukan dengan lembengan Laut Maluku yang hampir sepenuhnya terserap, menjadikannya satu-satunya kompleks tumbukan busur-busur aktif yang dapat dipelajari langsung. Seismisitas kompleks di sana menunjukkan lempeng yang terdorong dua arah. Kasus ini kaya akan deformasi difus (diffuse deformation) yang menantang model lempeng ideal."},
+  {"title": "Kawasan junction tiga lempeng Sulawesi", "location": "Sulawesi dan sekitarnya", "detail": "Sulawesi terletak di pertemuan lempeng Indo-Australia, Eurasia, dan Pacific-Philippine Sea, sehingga dirotasi dan dipecah oleh sesar Palu-Koro dan Matano. Rotasi blok Sulawesi didukung data paleomagnetik dan GPS. Kawasan ini menjadi contoh kerumitan kinematik lempeng yang tidak dapat dijelaskan dengan enam lempeng besar saja."},
+  {"title": "Blok Sundaland dan Dangkalan Sunda", "location": "Sumatra, Jawa, Kalimantan, dan Laut Jawa", "detail": "Sundaland bergerak sebagai blok mikro ke arah tenggara relatif terhadap Eurasia, tercermin dari kecepatan stasiun GPS di Jawa dan Kalimantan. Dangkalan Sunda yang telah lama stabil menunjukkan sejarah kerak benua yang sejak awal Neogen menjadi panggung cekungan migas seperti di Jawa timur laut. Studi blok ini menghubungkan kinematik lempeng dengan cekungan sedimentasi."}
+ ],
+ "internationalExample": "Islandia terletak tepat di atas Punggungan Tengah Atlantik (Mid-Atlantic Ridge) dan ditambah dorongan bulu mantel Islandia, sehingga pembukaan samudra dapat diamati di darat. Retakan megah seperti Thingvellir yang melebar beberapa sentimeter per tahun membuat Islandia menjadi ruang kelas alami bagi batas divergen dan seafloor spreading.",
+ "topics": [
+  {"topic_id": "D-05-T01", "titleId": "Litosfer dan Reologi", "introId": "Topik pembuka menjelaskan mengapa bumi terbagi menjadi litosfer kaku dan astenosfer lunak. Mahasiswa belajar konsep isostasi, fleksur, dan aliran panas sebagai dasar dinamika lempeng.",
+   "subtopics": [
+    {"id": "D-05-T01-S01", "titleId": "Litosfer versus astenosfer", "explanationId": "Litosfer adalah selubung kaku yang berperilaku elastis dalam waktu singkat, sedangkan astenosfer adalah lapisan mantel yang meleleh secara viscous dan dapat mengalir. Pembedaan ini berbasis reologi, bukan hanya kimia, sehingga litosfer kimia dan mekanik dapat berbeda ketebalannya.", "misconception": "Mahasiswa sering menyamakan litosfer dengan kerak, padahal litosfer mencakup kerak ditambah mantel atas yang kaku sehingga tebalnya bisa mencapai lebih dari 100 km di bawah benua tua."},
+    {"id": "D-05-T01-S02", "titleId": "Isostasi: model Airy dan Pratt", "explanationId": "Model Airy menganggap kerak mengapung dengan akar lebih tebal di bawah pegunungan, sedangkan Pratt menganggap perbedaan densitas lateral menentukan elevasi. Keduanya menjelaskan mengapa kerak benua mengapung tinggi dan mengapa pembebanan es atau sedimen menurunkan permukaan.", "misconception": null},
+    {"id": "D-05-T01-S03", "titleId": "Kekakuan fleksural lempeng", "explanationId": "Litosfer menekuk (flexure) di bawah beban seperti pulau vulkanik, delta, dan nappes, dengan kekakuan fleksural yang makin besar pada litosfer tua dan dingin. Model fleksur memperbaiki isostasi lokal dan menjelaskan moat sedimen di sekitar beban.", "misconception": null},
+    {"id": "D-05-T01-S04", "titleId": "Aliran panas dan geoterm", "explanationId": "Profil geoterm menunjukkan kenaikan suhu terhadap kedalaman dan dikendalikan usia kerak: kerak samudra muda panas, kerak benua kraton dingin. Panas ini menentukan ketebalan litosfer mekanik dan lokasi magma.", "misconception": null},
+    {"id": "D-05-T01-S05", "titleId": "Debat konveksi mantel", "explanationId": "Perdebatan antara konveksi seluruh-mantel dan dua lapis mantel menentukan sumber kekuatan gerak lempeng, dari slab pull hingga bulu mantel. Kuliah menutup topik dengan menimbang bukti tomografi seismik dan geodesi.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T02", "titleId": "Kinematik Lempeng", "introId": "Topik ini membangun matematika gerak lempeng di permukaan bola. Mahasiswa belajar menghitung vektor gerak relatif dan memanfaatkan data geodesi serta paleomagnetik.",
+   "subtopics": [
+    {"id": "D-05-T02-S01", "titleId": "Kutub Euler dan rotasi di permukaan bola", "explanationId": "Gerak lempeng digambarkan sebagai rotasi di sekitar kutub Euler; kecepatan linier sebanding dengan jarak sudut dari kutub. Dari tiga vektor kecepatan di tiga lokasi, kutub dan laju rotasi lempeng dapat dihitung.", "misconception": "Kesalahan umum adalah menganggap kecepatan lempeng seragam di seluruh lempeng, padahal kecepatan relatif meningkat menjauhi kutub Euler dan dapat berbeda dua kali lipat antara dua sisi lempeng yang sama."},
+    {"id": "D-05-T02-S02", "titleId": "Vektor gerak relatif lempeng", "explanationId": "Vektor gerak relatif dihitung melalui penjumlahan rotasi sepanjang jaringan lempeng, dan orientasinya harus konsisten dengan strike punggungan serta kecepatan slip sesar transform. Latihan menghitung vektor di batas Jawa-Sumatra menjadi inti praktikum.", "misconception": null},
+    {"id": "D-05-T02-S03", "titleId": "Geodesi GPS dan kecepatan lempeng", "explanationId": "Jaringan GPS mengukur kecepatan stasiun langsung dalam milimeter per tahun, mengkonfirmasi model kinematik dan mengungkap blok mikro serta deformasi difus di Indonesia. Geodesi mengubah tektonik dari hipotesis geologi menjadi sains terukur.", "misconception": null},
+    {"id": "D-05-T02-S04", "titleId": "Metode rekonstruksi lempeng", "explanationId": "Rekonstruksi menyatukan data palung, anomali magnetik, hotspot, dan paleomagnetik untuk memulihkan posisi lempeng masa lalu dengan perangkat lunak seperti GPlates. Ketidakpastian diungkapkan lewat tangkai kepastian (confidence ellipses).", "misconception": null},
+    {"id": "D-05-T02-S05", "titleId": "Paleomagnetisme sebagai bukti kinematik", "explanationId": "Arah magnetisasi fosil pada batuan memberi paleolatitude dan rotasi vertikal, bukti kunci drift benua dan rotasi blok seperti di Sulawesi. Latihan deklinasi dan inklinasi menghubungkan data batuan dengan gerak lempeng.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T03", "titleId": "Batas Divergen dan Transform", "introId": "Topik ini membahas pembuatan kerak baru di punggungan dan pelepasan gerak lempeng di sesar transform. Mahasiswa belajar evolusi margin pasif dan cekungan rift.",
+   "subtopics": [
+    {"id": "D-05-T03-S01", "titleId": "Rifting benua dan margin pasif", "explanationId": "Rifting benua menghasilkan rift diiringi vulkanik, kemudian margin pasif yang tenggelam seiring pendinginan dan pembebanan sedimen; contoh modernnya Laut Merah dan margin timur Afrika. Urutan ini adalah tahap awal siklus Wilson.", "misconception": null},
+    {"id": "D-05-T03-S02", "titleId": "Punggungan tengah samudra dan seafloor spreading", "explanationId": "Di punggungan tengah samudra magma naik dan mendingin menjadi kerak baru, laju pembukaannya terbaca dari pola anomali magnetik simetris. Laju cepat menghasilkan punggungan landai lebar, laju lambat menghasilkan punggungan curam dengan lembah tengah dalam.", "misconception": null},
+    {"id": "D-05-T03-S03", "titleId": "Sesar transform dan zona retak", "explanationId": "Transform fault menghubungkan segmen punggungan dengan slip searah gerak lempeng, sedangkan fracture zone di luar segmen aktif adalah jejak fosil tanpa pergeseran berlawanan. Konsep ini pengecualian penting karena slip transform berlawanan dengan arah diskontinuitasnya.", "misconception": "Mahasiswa sering menafsirkan offset punggungan pada fracture zone sebagai geseran aktif, padahal offset itu dibentuk sejak pemisahan segmen dan kedua sisi zona retak bergerak searah setelahnya."},
+    {"id": "D-05-T03-S04", "titleId": "Plato samudra", "explanationId": "Plato samudra seperti Ontong Java terbentuk dari vulkanisme masif dan lebih tebal dari kerak samudra normal, sehingga tahan subduksi dan mengubah geometri palung. Keberadaan plato menjelaskan bukit palung dan perubahan jalur subduksi.", "misconception": null},
+    {"id": "D-05-T03-S05", "titleId": "Pengembangan cekungan rift dan sag", "explanationId": "Cekungan rift terbentuk dari pemuluran saat sesar normal aktif, kemudian berubah menjadi sag basin saat termal subsidence mengikuti pecahnya kerak. Urutan ini mengendalikan fasies sedimen dan sistem migas pada margin pasif.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T04", "titleId": "Batas Konvergen dan Subduksi", "introId": "Topik inti ini menguraikan zona subduksi, mesin utama geologi Indonesia. Mahasiswa mempelajari geometri slab, magma busur, prisma akresi, hingga tumbukan benua.",
+   "subtopics": [
+    {"id": "D-05-T04-S01", "titleId": "Zona Benioff dan geometri slab", "explanationId": "Zona Benioff adalah bidang seismisitas menurun yang menggambarkan lintasan slab menunjam; sudutnya dipengaruhi usia kerak dan aliran mantel. Struktur slab yang dilipat atau putus terbaca dari tomografi seismik.", "misconception": null},
+    {"id": "D-05-T04-S02", "titleId": "Magma busur dan prisma akresi", "explanationId": "Dehidrasi slab menyuburkan mantel wedge sehingga magma busur muncul di atas kedalaman slab sekitar 100 km, membentuk busur vulkanik seperti Jawa. Sedimen di depan busur terkorek dan menumpuk menjadi prisma akresi yang terangkat dan terlipat.", "misconception": null},
+    {"id": "D-05-T04-S03", "titleId": "Cekungan back-arc", "explanationId": "Roll-back slab menarik busur menjauh dan membuka cekungan back-arc, contoh nyatanya Laut Andaman dan Laut Banda. Cekungan ini menampung kerak samudra baru dan sistem hidrotermal.", "misconception": null},
+    {"id": "D-05-T04-S04", "titleId": "Obduksi dan ofiolit", "explanationId": "Bila kerak samudra terdorong ke atas margin alih-alih menunjam, terbentuk ofiolit seperti di Meratus dan Timor-Tanimbar. Obduksi menandai kegagalan subduksi karena kerak terlalu tebal atau ringan.", "misconception": null},
+    {"id": "D-05-T04-S05", "titleId": "Tumbukan benua-benua", "explanationId": "Kerak benua tidak dapat menunjam jauh, sehingga penutupan samudra berakhir tumbukan yang menebalkan kerak dan mengangkat pegunungan seperti Himalaya. Tahap ini menutup siklus Wilson dan menghasilkan plateau serta nappes besar.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T05", "titleId": "Hotspot dan Siklus Wilson", "introId": "Topik ini membahas vulkanisme di dalam lempeng dan kehidupan samudra dalam kerangka siklus Wilson. Mahasiswa menilai bukti bulu mantel dan rekaman superkontinental.",
+   "subtopics": [
+    {"id": "D-05-T05-S01", "titleId": "Hipotesis bulu mantel", "explanationId": "Bulu mantel diusulkan sebagai kolom panas yang naik dari lapisan dalam dan mencair lewat pengurangan tekanan (decompression), menjelaskan vulkanisme intraplate. Debat plume versus plate tetap terbuka dan diuji dengan bukti seismik serta geokimia.", "misconception": null},
+    {"id": "D-05-T05-S02", "titleId": "Jejak hotspot dan ridge aseismik", "explanationId": "Lempeng yang bergerak di atas hotspot meninggalkan jejak pulau yang menua sejauh jaraknya, seperti rantai Hawaii-Emperor. Jejak ini menjadi kronometer lempeng dan sumber data laju rotasi mutlak.", "misconception": "Kesalahan umum adalah menganggap jejak hotspot selalu lurus dan menunjukkan gerak lempeng sempurna, padahal perubahan arah seperti belokan Hawaii-Emperor dapat berarti perubahan gerak lempeng atau gerak bulu itu sendiri."},
+    {"id": "D-05-T05-S03", "titleId": "Tahapan siklus Wilson", "explanationId": "Siklus Wilson mengurutkan embrional rift, samudra muda, samudra matang, subduksi, penutupan, hingga tumbukan dan erosi. Samudra Atlantik berada di tahap matang, Mediterania di tahap penutupan, dan Himalaya di tahap tumbukan.", "misconception": null},
+    {"id": "D-05-T05-S04", "titleId": "Siklus superkontinent", "explanationId": "Superkontinent seperti Pangaea dan Rodinia terbentuk dan pecah secara periodik dalam ratusan juta tahun, mengendalikan iklim global dan provinsi mineral. Kajian ini memperluas siklus Wilson ke skala planetary.", "misconception": null},
+    {"id": "D-05-T05-S05", "titleId": "Provinsi batuan beku besar (LIP)", "explanationId": "LIP seperti Deccan dan Siberian Traps memuntahkan jutaan km kubik lava dalam waktu singkat dan berpotensi memicu kepunahan massal. Asosiasi LIP dengan plume menjadikan mereka laboratorium uji hipotesis bulu mantel.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T06", "titleId": "Perkembangan Historis Teori", "introId": "Topik ini menelusuri jalan sains dari drift benua hingga paradigma lempeng. Mahasiswa belajar bagaimana bukti mengalahkan skeptisisme.",
+   "subtopics": [
+    {"id": "D-05-T06-S01", "titleId": "Drift benua Wegener", "explanationId": "Wegener mengumpulkan bukti kecocokan pesisir, fosil, iklim purba, dan litologi lintas samudra untuk mengusulkan Pangaea. Teorinya ditolak karena mekanisme gerak belum tersedia, pelajaran penting tentang bukti versus mekanisme.", "misconception": null},
+    {"id": "D-05-T06-S02", "titleId": "Seafloor spreading: Hess dan Vine-Matthews", "explanationId": "Hess mengusulkan perluasan dasar laut, lalu Vine dan Matthews menghubungkannya dengan strip anomali magnetik simetris sebagai rekaman pembalikan medan magnet. Kombinasi ini memberi mekanisme dan kronometer sekaligus.", "misconception": null},
+    {"id": "D-05-T06-S03", "titleId": "Konsolidasi paradigma lempeng tahun 1960-an", "explanationId": "Dalam satu dekade, peta seismisitas global, jaringan seismograf, dan ekspedisi pemerindahan dasar laut menyatukan bukti menjadi paradigma baru. Konferensi dan makna kunci seperti Morgan, McKenzie, dan Wilson menuntaskan revolusi ini.", "misconception": null},
+    {"id": "D-05-T06-S04", "titleId": "Mobilisme versus fixisme", "explanationId": "Debat mobilisme-fixisme memperlihatkan dua budaya sains: benua tetap versus kerak yang bergerak. Kemenangan mobilisme menunjukkan bahwa paradigma berubah ketika bukti lintas disiplin bertemu.", "misconception": null},
+    {"id": "D-05-T06-S05", "titleId": "Penyempurnaan modern: mikroplate dan deformasi difus", "explanationId": "Tektonik modern mengakui blok mikro dan zona deformasi lebar seperti di China dan Indonesia, di mana deformasi tidak terkonsentrasi di batas sempit. Model semi-blok kinematik kini menjadi standar zona tumbukan aktif.", "misconception": null}
+   ]},
+  {"topic_id": "D-05-T07", "titleId": "Tektonik Indonesia", "introId": "Topik penutup menerapkan seluruh teori pada kepulauan Indonesia. Mahasiswa belajar evolusi Neogen dan rekonstruksi palinspastik wilayah ini.",
+   "subtopics": [
+    {"id": "D-05-T07-S01", "titleId": "Dangkalan Sunda dan blok Sundaland", "explanationId": "Sundaland bergerak sebagai blok mikro ke arah tenggara akibat dorongan subduksi dan ekstraksi dari tumbukan India-Eurasia, dipisahkan dari Eurasia oleh zona deformasi. Data GPS dan paleomagnetik menjadi bukti kinematiknya.", "misconception": null},
+    {"id": "D-05-T07-S02", "titleId": "Tumbukan busur-benua Banda", "explanationId": "Penunjamkan margin Australia di bawah busur Banda menghasilkan timbulan Timor, melange Seram, dan akumulasi seismisitas dalam. Kasus ini menggambarkan subduksi yang sedang mati menjadi tumbukan.", "misconception": null},
+    {"id": "D-05-T07-S03", "titleId": "Kompleks tumbukan Laut Maluku", "explanationId": "Laut Maluku adalah kompleks tumbukan busur-busur aktif dengan dua slab berlawanan arah dari Sangihe dan Halmahera. Wilayah ini menantang model lempeng keras karena deformasi menyebar luas.", "misconception": null},
+    {"id": "D-05-T07-S04", "titleId": "Kawasan junction tiga lempeng Sulawesi", "explanationId": "Pertemuan tiga lempeng di Sulawesi memicu rotasi arm-ke-utara, pembukaan cekungan teluk Tomini dan Bone, serta jaringan sesar Palu-Koro dan Matano. Rotasi blok terbaca dari paleomagnetik dan geodesi.", "misconception": null},
+    {"id": "D-05-T07-S05", "titleId": "Evolusi Neogen dan rekonstruksi palinspastik", "explanationId": "Sejak Neogen, rotasi Sundaland, ekspansi cekungan seperti Kutai dan Jawa, serta aktivasi busur menghasilkan konfigurasi kepulauan saat ini. Rekonstruksi palinspastik dengan GPlates membantu mahasiswa menggerakkan Indonesia mundur sepanjang waktu.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Perhitungan gerak relatif lempeng dengan kutub Euler", "task": "Dari data kutub Euler Indo-Australia-Sunda yang diberikan, hitung kecepatan relatif di tiga titik (Selat Sunda, Lombok, Banda) menggunakan rumus kecepatan linier terhadap jarak sudut dari kutub, lalu bandingkan dengan vektor GPS aktual dan tulis diskusi simpangannya."},
+  {"title": "Interpretasi profil anomali magnetik", "task": "Interpretasikan profil anomali magnetik simetris di seberang punggungan yang disediakan, identifikasi anomali simetris key (misalnya anomaly 5), hitung laju spreading, dan laporkan usia kerak di kedua sisi profil."},
+  {"title": "Analisis peta tektonik Asia Tenggara", "task": "Pada peta tektonik regional, identifikasi batas divergen, konvergen, transform, dan zona deformasi difus; gambar vektor gerak relatif di setiap batas utama dan tulis satu halaman penilaian mengapa Sulawesi menantang model lempeng keras."},
+  {"title": "Rekonstruksi palinspastik sederhana dengan GPlates", "task": "Gunakan GPlates untuk memainkan ulang posisi Sundaland dari 50 Ma hingga kini, catat tiga perubahan penting (rotasi, pembukaan cekungan, aktivasi subduksi) dan sajikan sebagai keping tangkapan layar dengan keterangan."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan litosfer dan astenosfer dari sisi reologi, lalu uraikan mengapa pembedaan ini mendasari gerak lempeng.", "type": "esai"},
+  {"q": "Sebutkan tiga kelas batas lempeng beserta struktur, magmatisme, dan seismisitas khas masing-masing.", "type": "konsep"},
+  {"q": "Sebuah titik berjarak sudut 30 derajat dari kutub Euler dengan laju rotasi 0,7 derajat per juta tahun. Hitung kecepatan linier titik tersebut dalam cm per tahun.", "type": "numerik"},
+  {"q": "Nilaikan hipotesis bulu mantel versus penjelasan berbasis lempeng untuk vulkanisme Hawaii dan Islandia, dengan menyebut bukti pendukung dan lemah masing-masing.", "type": "esai"},
+  {"q": "Apa yang dimaksud kompleks tumbukan Laut Maluku dan mengapa kawasan ini menantang asumsi lempeng kaku ideal?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Menyamakan kerak dengan litosfer sehingga salah memahami ketebalan lempeng dan sumber kekakuannya.",
+  "Menganggap kecepatan lempeng seragam di semua titik, padahal kecepatan relatif bergantung jarak dari kutub Euler.",
+  "Menafsirkan seluruh offset di dasar laut sebagai sesar aktif, padahal fracture zone adalah jejak fosil tanpa slip sekarang.",
+  "Mengira subduksi selalu menenggelamkan kerak hingga selesai, padahal obduksi dan tumbukan dapat menghentikan subduksi sebelum kerak habis.",
+  "Membaca peta tektonik Indonesia sebagai hasil satu subduksi saja, mengabaikan interaksi tiga lempeng, blok mikro, dan rotasi blok."
+ ],
+ "conceptualSummary": "Tektonik lempeng menyatukan geologi melalui gerak litosfer kaku di atas astenosfer yang dapat mengalir, dengan reologi dan isostasi sebagai fondasi fisikanya. Kinematik di permukaan bola dinyatakan lewat kutub Euler dan kini diuji langsung oleh geodesi GPS. Batas divergen membuat kerak baru, batas konvergen mengonsumsinya lewat subduksi, dan transform menyambung gerakan di antaranya, sementara hotspot dan siklus Wilson memperluas kerangka ke skala intraplate dan waktu geologi panjang. Sejarah teori menunjukkan kekuatan bukti lintas disiplin dari drift benua hingga anomali magnetik. Diterapkan pada Indonesia, teori ini menjelaskan Sundaland, Busur Banda, Laut Maluku, dan Sulawesi sebagai sistem aktif yang mengendalikan gempa, gunung api, dan cekungan kepulauan ini.",
+ "textbooks": [
+  "Turcotte, D. L., & Schubert, G. (2014). Geodynamics (3rd ed.). Cambridge University Press.",
+  "Kearey, P., Klepeis, K. A., & Vine, F. J. (2009). Global Tectonics (3rd ed.). Wiley-Blackwell.",
+  "Cox, A., & Hart, R. B. (1986). Plate Tectonics: How It Works. Blackwell Scientific Publications.",
+  "Frisch, W., Meschede, M., & Blakey, R. C. (2011). Plate Tectonics: Continental Drift and Mountain Building. Springer.",
+  "Condie, K. C. (2011). Earth as an Evolving Planetary System (2nd ed.). Elsevier."
+ ],
+ "software": [
+  "GPlates",
+  "Stereonet (Allmendinger)",
+  "GPS velocity processing tools (introductory)",
+  "QGIS",
+  "Google Earth Pro"
+ ],
+ "competenciesId": [
+  "Menjelaskan proses batas lempeng dan reologi litosfer secara kuantitatif.",
+  "Menghitung gerak relatif lempeng dengan kutub Euler dan membandingkannya dengan data GPS.",
+  "Menafsirkan bukti paleomagnetik, anomali magnetik, dan geodesi secara integratif.",
+  "Merekonstruksi konfigurasi lempeng masa lalu menggunakan perangkat lunak rekonstruksi.",
+  "Menganalisis sistem tektonik Indonesia untuk keperluan bahaya, sumberdaya, dan penelitian."
+ ],
+ "finalCompetency": "Mahasiswa mampu menerapkan teori tektonik lempeng dan geodinamika secara kuantitatif untuk menjelaskan proses global dan sistem tektonik Indonesia, mulai dari kinematik lempeng hingga evolusi cekungan dan bahaya bencana."
+}

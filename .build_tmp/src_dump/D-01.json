@@ -1,0 +1,151 @@
+{
+ "code": "D-01",
+ "division": "Geology and Earth Sciences",
+ "title": "Introduction to Geology (Geologi Umum)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1",
+ "credits": "3 SKS",
+ "description": "Introduction to Geology presents the scope and unifying concepts of geological science as the foundation for earth science study. The course surveys Earth's internal structure - crust, mantle, and core - the rock cycle, the distinction between minerals and rocks, and the organization of geological time using relative and radiometric dating. Students learn uniformitarianism as the methodological key to reading landscapes and strata, receive an overview of plate tectonics as the master framework for geological processes, and are introduced to geological maps, cross-sections, and field relationships. The course closes with the geology of Indonesia, emphasizing the stable Sunda Shelf, the active volcanic arcs of the Sunda-Banda system, and the collision zones of Sulawesi, the Molucca Sea, and Banda, which make the archipelago a natural laboratory for geological study.",
+ "objectives": [
+  "Describe Earth's internal structure and major materials",
+  "Apply relative and radiometric dating logic to geologic problems",
+  "Explain plate tectonics as the unifying framework",
+  "Read and interpret introductory geological maps",
+  "Summarize the geological framework of Indonesia"
+ ],
+ "prerequisites": [
+  "High school earth science"
+ ],
+ "topics": [
+  {
+   "title": "Scope of Geology",
+   "subtopics": [
+    "Physical and historical geology branches",
+    "Economic geology and resources",
+    "Engineering and environmental geology",
+    "Geology as a historical science",
+    "Methods: observation, mapping, dating"
+   ]
+  },
+  {
+   "title": "Earth's Internal Structure",
+   "subtopics": [
+    "Crust: oceanic and continental",
+    "Mantle and its compositional zones",
+    "Core and the geodynamo",
+    "Moho, Gutenberg, and Lehmann discontinuities",
+    "Evidence from seismology and meteorites"
+   ]
+  },
+  {
+   "title": "Minerals and Rocks",
+   "subtopics": [
+    "Mineral definition and properties",
+    "Rock-forming mineral groups",
+    "Igneous, sedimentary, metamorphic classes",
+    "Rock cycle and material transfer",
+    "Hand specimen basics"
+   ]
+  },
+  {
+   "title": "Geological Time",
+   "subtopics": [
+    "Relative dating principles",
+    "Radiometric dating and isotopes",
+    "Structure of the geologic time scale",
+    "Deep time and the age of Earth",
+    "Rates of geological processes"
+   ]
+  },
+  {
+   "title": "Uniformitarianism and Geologic Reasoning",
+   "subtopics": [
+    "Hutton, Playfair, and Lyell",
+    "Actualism and process analogy",
+    "Catastrophism debate",
+    "Reading landscapes as records",
+    "Limits of uniformitarian inference"
+   ]
+  },
+  {
+   "title": "Plate Tectonics Overview",
+   "subtopics": [
+    "Lithosphere and plate boundaries",
+    "Divergent, convergent, transform settings",
+    "Hotspots and intraplate activity",
+    "Tectonic control of rock distribution",
+    "Tectonics as unifying theory"
+   ]
+  },
+  {
+   "title": "Geologic Maps and Indonesian Geology",
+   "subtopics": [
+    "Map elements and rock units",
+    "Cross-sections and block diagrams",
+    "Sunda Shelf and the stable core",
+    "Active volcanic arcs of the Sunda-Banda system",
+    "Collision zones: Sulawesi, Molucca Sea, Banda"
+   ]
+  }
+ ],
+ "concepts": [
+  "Crust, mantle, core",
+  "Rock cycle",
+  "Mineral versus rock",
+  "Geologic time scale",
+  "Uniformitarianism",
+  "Plate boundary",
+  "Unconformity",
+  "Geologic map",
+  "Sunda Shelf",
+  "Radiometric dating"
+ ],
+ "theories": [
+  "Uniformitarianism (actualism)",
+  "Plate tectonics",
+  "Rock cycle model",
+  "Radioactive decay and isotope dating",
+  "Nebular origin of the Earth"
+ ],
+ "applications": [
+  "Geotechnical site investigation support",
+  "Mineral and energy resource exploration",
+  "Groundwater and geothermal assessment",
+  "Hazard evaluation for spatial planning"
+ ],
+ "labs": [
+  "Mineral and rock hand-specimen identification",
+  "Geologic map reading exercises",
+  "Cross-section sketching",
+  "Relative dating sequence problems"
+ ],
+ "fieldwork": [
+  "Local outcrop visit and description",
+  "Campus-area building stone and rock survey"
+ ],
+ "software": [
+  "Google Earth Pro",
+  "QGIS",
+  "Mindat.org mineral database",
+  "Stereonet (introductory)",
+  "Cross-section drafting tools"
+ ],
+ "textbooks": [
+  "Tarbuck, E. J., & Lutgens, F. K. (2015). Earth Science (14th ed.). Pearson.",
+  "Grotzinger, J., & Jordan, T. H. (2014). Understanding Earth (7th ed.). W. H. Freeman.",
+  "Skinner, B. J., & Porter, S. C. (1995). The Dynamic Earth: An Introduction to Physical Geology. Wiley.",
+  "Plummer, C. C., Carlson, D. H., & Hammersley, L. (2013). Physical Geology (14th ed.). McGraw-Hill."
+ ],
+ "competencies": [
+  "Describe Earth structure and materials",
+  "Apply relative and radiometric dating logic",
+  "Explain plate tectonic settings",
+  "Read simple geological maps",
+  "Relate tectonics to Indonesian geology"
+ ],
+ "advanced": [
+  "Geochemistry and isotope geology",
+  "Geophysics and seismology",
+  "Basin analysis and sedimentology"
+ ]
+}

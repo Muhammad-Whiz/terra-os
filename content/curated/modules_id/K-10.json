@@ -1,0 +1,453 @@
+{
+ "code": "K-10",
+ "title": "Geocomputation and Geospatial Big Data (Geocomputation dan Big Data Geospasial)",
+ "nameId": "Geocomputation dan Big Data Geospasial",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini mengeksplorasi komputasi sebagai cara untuk menteorikan dan mensimulasikan sistem geografis serta menganalisis geodata masif buatan manusia. Mahasiswa mempelajari paradigma geocomputation, model automata sel dan berbasis agen (SLEUTH, NetLogo), serta komputasi evolusioner untuk optimasi spasial. Modul big geodata mencakup sumber data telepon seluler, media sosial, jejak GPS, dan VGI; pemrosesan awan dengan Google Earth Engine dan format cloud-native (COG, STAC); analitik trajektori; privasi dan etika big geodata; serta komputasi spasial berkinerja tinggi. Aplikasi diarahkan pada dinamika perkotaan Indonesia: pola mobilitas di Jakarta dan megakota Jawa, simulasi ekspansi kota, dan tanggap banjir crowdsourcing lewat PetaBencana.id. Mahasiswa menyelesaikan tugas akhir gabungan simulasi plus analitik pada dataset Indonesia nyata.",
+ "deepIntroduction": "Geocomputation mengangkat komputasi dari sekadar alat pengolahan menjadi medium teoretis: sistem geografis dipahami dengan cara dibangun sebagai model komputasional yang menghasilkan pola dari aturan lokal. Automata sel dan model berbasis agen memungkinkan peneliti menguji hipotesis proses, misalnya bagaimana keputusan puluhan ribu rumah tangga menghasilkan pola ekspansi permukiman yang teramati pada citra satelit. Dengan optimasi evolusioner, persoalan spasial yang ruang solusinya sangat besar seperti penentuan lokasi fasilitas atau alokasi lahan dapat dicari solusinya secara efisien. Paradigma ini menuntut disiplin baru: kalibrasi berbasis pola, uji replikabilitas kode, dan kejujuran tentang asumsi model.\n\nParalel dengan itu, big data geospasial mengubah sumber pengetahuan geografis: jejak telepon seluler, geotag media sosial, GPS kendaraan, dan kontribusi sukarela memproduksi triliunan titik lokasi yang merekam perilaku manusia secara near-real time. Indonesia menyediakan laboratorium yang kaya: PetaBencana.id mengumpulkan laporan banjir warga Jakarta secara real-time; Google COVID-19 Community Mobility Reports merilis tren mobilitas agregat per wilayah Indonesia; OpenStreetMap memuat jutaan bangunan yang dimetakan komunitas. Namun kekuatan data ini datang bersama bias sampel yang sistematis dan risiko privasi yang serius. Mata kuliah ini melatih mahasiswa menguasai kedua sisi: membangun model simulasi yang terkalibrasi dan menganalisis geodata masif secara bertanggung jawab pada infrastruktur komputasi awan dan paralel.",
+ "objectivesId": [
+  "Menjelaskan paradigma geocomputation dan computational thinking untuk geografi",
+  "Membangun model spasial automata sel dan berbasis agen",
+  "Mengoptimalkan persoalan spasial dengan komputasi evolusioner",
+  "Mengakuisisi, membersihkan, dan menganalisis sumber big geodata secara bertanggung jawab",
+  "Mengolah geodata pada skala besar dengan arsitektur awan dan paralel",
+  "Menerapkan analitik trajektori untuk pertanyaan mobilitas Indonesia"
+ ],
+ "prerequisitesId": [
+  "Dasar SIG",
+  "Pemrograman (Python)",
+  "Statistika"
+ ],
+ "conceptsId": [
+  {
+   "term": "Automata sel",
+   "en": "cellular automata (CA)",
+   "def": "Model komputasional berbasis sel grid yang statusnya berubah menurut aturan transisi dan status tetangga. Dalam geografi ia menjadi mesin simulasi perubahan penggunaan lahan."
+  },
+  {
+   "term": "Model berbasis agen",
+   "en": "agent-based model (ABM)",
+   "def": "Simulasi berisi agen otonom dengan aturan perilaku yang berinteraksi di lingkungan sehingga pola agregat muncul. ABM menghubungkan proses mikro dengan pola makro."
+  },
+  {
+   "term": "SLEUTH",
+   "en": "SLEUTH",
+   "def": "Model pertumbuhan perkotaan berbasis automata sel yang dikalibrasi dengan serangkaian peta sejarah perkotaan menggunakan lima koefisien perilaku (diffusion, breed, spread, slope resistance, road gravity). Namanya berasal dari acronym komponen tersebut."
+  },
+  {
+   "term": "Algoritma genetika",
+   "en": "genetic algorithm",
+   "def": "Metode optimasi terinspirasi evolusi yang menyeleksi populasi solusi melalui seleksi, crossover, dan mutasi hingga konvergen. Ia efektif untuk persoalan spasial dengan ruang solusi kombinasi sangat besar."
+  },
+  {
+   "term": "Geodata cloud-native",
+   "en": "cloud-native geodata",
+   "def": "Format dan layanan data yang dirancang untuk akses langsung dari penyimpanan awan tanpa unduhan, seperti COG, STAC, dan Zarr. Ia menggeser komputasi ke data, bukan data ke komputasi."
+  },
+  {
+   "term": "COG",
+   "en": "Cloud Optimized GeoTIFF",
+   "def": "Format GeoTIFF berstruktur tile dan overview yang memungkinkan pembacaan potongan raster spesifik lewat HTTP range request. Ia menjadi standar publikasi raster pada infrastruktur awan."
+  },
+  {
+   "term": "STAC",
+   "en": "SpatioTemporal Asset Catalog",
+   "def": "Spesifikasi katalog JSON yang menstandarkan penemuan aset geospasial berdasarkan waktu, wilayah, dan metadata. Ia menjadi tulang punggung pencarian koleksi citra antarplatform."
+  },
+  {
+   "term": "Trajektori",
+   "en": "trajectory",
+   "def": "Lintasan berwaktu yang direkonstruksi dari posisi sampel bergerak, diperkaya atribut kecepatan, arah, dan perhentian. Analitiknya menjawab pertanyaan mobilitas dan pola aktivitas."
+  },
+  {
+   "term": "Matriks asal-tujuan",
+   "en": "origin-destination (OD) matrix",
+   "def": "Tabel aliran pergerakan antar zona yang dirangkum dari trajektori atau data telekomunikasi. Ia menjadi dasar analisis komuter, perencanaan transportasi, dan model epidemiologi."
+  },
+  {
+   "term": "Agregasi penyelamat privasi",
+   "en": "privacy-preserving aggregation",
+   "def": "Teknik merangkum data lokasi pada unit dan ambang k-anonymity sehingga individu tidak dapat direidentifikasi, termasuk pembulatan spasial dan penambahan noise (differential privacy). Ia prasyarat publikasi hasil analisis mobilitas."
+  },
+  {
+   "term": "Pemodelan berorientasi pola",
+   "en": "pattern-oriented modeling",
+   "def": "Strategi kalibrasi dan validasi ABM dengan membandingkan beberapa pola agregat model terhadap pola empiris bersamaan, bukan satu statistik tunggal. Ia mengurangi risiko kalibrasi pada satu pola yang cocok secara kebetulan."
+  },
+  {
+   "term": "GeoHash dan indeks spasial",
+   "en": "spatial indexing (R-tree, GeoHash)",
+   "def": "Struktur data yang mempercepat query spasial dengan mengorganisasi objek berdasarkan kedekatan ruang, seperti R-tree pada basis data dan GeoHash sebagai encoding string grid. Ia kunci kinerja analitik big geodata."
+  }
+ ],
+ "theoriesId": [
+  "Geocomputation sebagai paradigma sains komputasional: geografi dipelajari dengan simulasi dan eksperimen komputasional di samping teori dan observasi, sebagaimana dirumuskan Openshaw dan Abrahart.",
+  "Teori sistem kompleks dan emergence: pola makro seperti pola kota dan pola aliran muncul dari interaksi lokal tanpa komando sentral, menjadikan model mikro esensial untuk menjelaskan pola.",
+  "Pemodelan berorientasi pola untuk validasi simulasi: model dianggap layak bila mereplikasi beberapa pola empiris berbeda skala sekaligus, bukan bila cocok pada satu kurva.",
+  "Skalabilitas spasiotemporal dan kompleksitas komputasi: pemilihan algoritma dan struktur data ditentukan oleh orde kompleksitas karena volume data masif mengubah persoalan yang terlihat sederhana menjadi tidak feasible.",
+  "Etika informasi untuk geodata: pengumpulan, analisis, dan publikasi data lokasi manusia dituntun prinsip persetujuan, minimisasi, dan keadilan agar tidak membahayakan subjek datanya."
+ ],
+ "applicationsId": [
+  "Simulasi pertumbuhan perkotaan untuk kawasan metropolitan Jawa seperti Jabodetabek",
+  "Analitik mobilitas dari data telepon yang dianonimkan untuk perencanaan transportasi",
+  "Platform tanggap banjir berbasis crowdsourcing seperti PetaBencana.id",
+  "Pemantauan perubahan lahan berbasis awan dengan Google Earth Engine"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "PetaBencana.id untuk tanggap banjir Jakarta",
+   "location": "Jakarta dan kota lain di Indonesia",
+   "detail": "PetaBencana.id adalah platform crowdsourcing yang merangkum laporan banjir warga melalui Twitter, Telegram, dan formulir web, memverifikasi admin komunitas, dan menyajikan peta banjir near-real time untuk DKI Jakarta dan kota lain. Data warga ini dipakai BPBD dan masyarakat untuk menilai kedalaman banjir terlapor secara langsung, menjadi contoh nyata big geodata sukarela yang operasional dalam tanggap darurat."
+  },
+  {
+   "title": "Google COVID-19 Community Mobility Reports untuk Indonesia",
+   "location": "Nasional dengan rincian per provinsi dan kabupaten/kota",
+   "detail": "Saat pandemi COVID-19, Google merilis Community Mobility Reports yang merangkum perubahan kunjungan ke kategori tempat (ritel, transit, taman, tempat kerja, permukiman) dari data lokasi perangkat yang dianonimkan dan diagregasi, termasuk untuk Indonesia. Laporan ini dipakai peneliti dan pembuat kebijakan untuk menilai efektivitas pembatasan sosial, contoh klasik penggunaan big data spasial agregat dengan penjagaan privasi bawaan."
+  },
+  {
+   "title": "Simulasi pertumbuhan perkotaan berbasis automata sel untuk Jabodetabek",
+   "location": "Jakarta, Bogor, Depok, Tangerang, dan Bekasi",
+   "detail": "Berbagai studi akademik Indonesia mengalibrasi model automata sel dan model serupa SLEUTH menggunakan peta perkotaan sejarah dari citra Landsat untuk mensimulasikan ekspansi Jabodetabek. Hasil simulasi dipakai untuk menguji skenario kebijakan seperti pengembangan kawasan baru dan jalur kereta cepat, memperlihatkan bagaimana model komputasional menjadi sarana diskusi kebijakan perencanaan."
+  },
+  {
+   "title": "OpenStreetMap Indonesia sebagai big geodata sukarela",
+   "location": "Nasional, terpadat di perkotaan dan kawasan bencana",
+   "detail": "Kontribusi OSM di Indonesia mencakup jutaan bangunan dan puluhan ribu kilometer jalan hasil pemetaan komunitas dan kampanye kemanusiaan, dengan kualitas terbaik di kota besar dan kawasan aktivasi bencana. Dataset ini menjadi sumber analitik geospasial masif: penilaian aksesibilitas fasilitas, hitungan footprint bangunan untuk estimasi populasi, dan penilaian kelengkapan data bertingkat wilayah."
+  }
+ ],
+ "internationalExample": "Hansen dan rekan (2013) memanfaatkan arsitektur paralel Google Earth Engine untuk menganalisis lebih dari 650 ribu citra Landsat dan memproduksi peta global kehilangan dan penambahan hutan tahunan pada resolusi 30 meter, publikasi yang menjadi tolok ukur analitik geodata masif berbasis awan. Karya ini mendemonstrasikan komputasi spasial pada skala petabait dan kini menjadi dasar pemantauan hutan berkelanjutan, termasuk penurunannya ke tingkat provinsi di Indonesia.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Paradigma geocomputation",
+   "introId": "Topik ini menetapkan cara berpikir komputasional untuk geografi: sistem dipahami melalui simulasi, eksplorasi pola, dan kode yang dapat direplikasi. Mahasiswa menelusuri sejarah dan aplikasi landmark geocomputation.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Dari geografi kuantitatif ke geocomputation",
+     "explanationId": "Geografi kuantitatif klasik menekankan model statistik yang menguji hipotesis pada data terbatas, sedangkan geocomputation muncul tahun 1990-an sebagai respons ketersediaan komputasi kuat dan data besar, menekankan simulasi, algoritma heuristik, dan eksplorasi pola tanpa hipotesis tetap. Openshaw dan Abrahart mendefinisikannya sebagai penggunaan komputasi untuk mensimulasikan dan menjelaskan sistem geografis yang kompleks. Perbedaannya bukan penggantian melainkan penambahan instrumen: statistik tetap berguna untuk pengujian, geocomputation untuk eksplorasi proses.",
+     "misconception": "Mahasiswa sering menganggap geocomputation hanya synonym GIS analisis, padahal intinya adalah pembangunan model proses dan algoritma yang menghasilkan pola, bukan sekadar memakai alat analisis siap pakai."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Komputasi sebagai pembangunan teori",
+     "explanationId": "Model komputasional adalah teori eksplisit: aturan perilaku agen dan transisi sel yang dituliskan dalam kode membuat asumsi yang biasanya tersirat menjadi teruji dan dapat dibantah. Eksperimen komputasional memungkinkan pengujian skenario kontrafaktis yang mustahil dilakukan di dunia nyata, misalnya kota tanpa jalan tol. Kemampuan membaca model sebagai teori menuntut kejelasan asumsi, parameter, dan ruang lingkup kevalidan.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Analisis berorientasi pola dan eksploratif",
+     "explanationId": "Paradigma ini menuntun peneliti mencari pola menarik pada data masif terlebih dahulu lalu merumuskan proses yang mampu menghasilkannya, kebalikan urutan hipotetik-deduktif klasik. Teknik eksplorasinya meliputi klasterisasi, deteksi hotspot, dan visualisasi interaktif yang digabung kesabaran metodologis agar serendipitas tidak berubah menjadi p-hacking. Pelaporan yang baik memisahkan temuan eksploratif dari pengujian konfirmatif.",
+     "misconception": "Kesalahan umum adalah melaporkan pola yang ditemukan eksploratif sebagai hasil pengujian konfirmatif tanpa validasi independen, memicu overfitting narasi."
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Replikabilitas dan praktik kode terbuka",
+     "explanationId": "Riset geocomputation harus dapat direplikasi: kode, data, versi pustaka, dan parameter terdokumentasi sehingga peneliti lain menghasilkan angka yang sama. Praktiknya mencakup kontrol versi Git, lingkungan virtual dan container, notebook yang bersih serta penjelasan, dan repositori publik. Replikabilitas bukan birokrasi tetapi jaminan kualitas yang juga mempercepat kolaborasi.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Sejarah dan aplikasi landmark geocomputation",
+     "explanationId": "Aplikasi landmark mencakup model kota berbasis automata sel SLEUTH untuk wilayah Santa Barbara dan San Francisco Bay, simulasi Batty tentang kota dinamis, pemetaan skrip Gauss-Markov Openshaw, hingga analitik mobilitas global era smartphone. Garis sejarahnya memperlihatkan transisi dari optimasi heuristik ke simulasi multi-agen lalu ke analitik big data berbasis awan. Mengenal lineage ini membantu mahasiswa memosisikan kontribusi risetnya secara historis.",
+     "misconception": "Mahasiswa menganggap geocomputation bidang baru tanpa sejarah, padahal akar hingga pemodelan kota era 1970-an dan mengeraskan algoritma heuristik tahun 1980-1990-an."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Automata sel dan pemodelan berbasis agen",
+   "introId": "Topik inti ini melatih pembangunan model simulasi spasial dari aturan transisi automata sel hingga desain agen dan validasi berorientasi pola. SLEUTH dan NetLogo menjadi instrumen praktikumnya.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Aturan transisi CA dan definisi tetangga",
+     "explanationId": "Automata sel spasial menetapkan status sel baru berdasarkan status saat ini, variabel lingkungan seperti kemiringan dan aksesibilitas, serta konfigurasi tetangga yang bisa Moore, von Neumann, atau berbobot jarak. Aturan transisi dapat deterministik, probabilistik, atau berbasis kesesuaian dengan kekuatan konversi. Pemilihan tetangga memengaruhi bentuk pola hasil: tetangga lebih luas menghasilkan pola lebih terhubung, tetangga sempit menghasilkan pola fragmen.",
+     "misconception": "Mahasiswa sering mengabaikan pengaruh konfigurasi tetangga lalu mengaitkan semua perubahan pola ke aturan transisi, padahal struktur tetangga menentukan pola emergent secara signifikan."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Model pertumbuhan urban SLEUTH dan kalibrasi",
+     "explanationId": "SLEUTH mensimulasikan pertumbuhan perkotaan dengan empat aturan pertumbuhan (spontaneous, new spreading center, edge growth, road-influenced) yang dikendalikan lima koefisien, dan dikalibrasi dengan membandingkan serangkaian peta urban sejarah pada fase brute force Monte Carlo. Skor kalibrasi seperti compare, Lee-Sallee, dan OGM membantu memilih koefisien terbaik sebelum prediksi skenario. Praktiknya menuntut peta sejarah yang konsisten definisi perkotaan antar tahunnya.",
+     "misconception": "Kesalahan umum adalah mengalibrasi SLEUTH dengan peta sejarah yang definisi kawasan urban berbeda antar tahun (misalnya kadang kota administratif kadang built-up), sehingga koefisien menangkap artefak data, bukan proses."
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Aturan keputusan dan interaksi agen",
+     "explanationId": "Agen didefinisikan dengan atribut, tujuan, aturan keputusan (heuristik, utility, atau learning sederhana), dan lingkungan tempat mereka bergerak serta berinteraksi. Interaksi dapat bersifat langsung (komunikasi, kompetisi) atau tak langsung (memodifikasi lingkungan bersama), dan heterogenitas agen menjadi sumber pola realistis yang hilang pada model agregat. Aturan harus diturunkan dari literatur, observasi lapangan, atau data perilaku agar tidak menjadi asumsi arbitrer.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Konsep desain model NetLogo",
+     "explanationId": "NetLogo menyediakan lingkungan pemrograman agen dengan patch, turtle, dan prosedur setup/go yang terstruktur, ideal untuk prototipe cepat ABM spasial. Desain model yang baik memisahkan inisialisasi, perilaku agen, penjadwalan (asinkron atau sinkron), dan peluaran pola yang diukur. Mengikuti protokol ODD (Overview, Design concepts, Details) membuat model dapat dibaca, direplikasi, dan dipublikasikan secara standar.",
+     "misconception": "Mahasiswa menulis model ad hoc tanpa protokol ODD sehingga mustahil direplikasi atau dipublikasikan di jurnal simulasi."
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Validasi dan pengujian berorientasi pola",
+     "explanationId": "Validasi ABM membandingkan beberapa pola keluaran simultan (misalnya morfologi urban, distribusi ukuran kawasan, pola mobilitas) dengan data empiris, bukan hanya satu statistik, karena satu pola bisa dicocokkan dengan parameter salah secara proses. Tekniknya mencakup uji sensitivity parameter, monte carlo multi-run untuk menilai variabilitas stokastik, dan robustness terhadap inisialisasi. dokumentasi pola yang diuji menjadi bagian tak terpisahkan dari publikasi model.",
+     "misconception": "Kesalahan umum adalah menjalankan model sekali dan mengklaim valid karena mirip, padahal simulasi stokastik membutuhkan banyak run dan bandingan distribusi, bukan satu hasil."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Komputasi evolusioner dan optimasi spasial",
+   "introId": "Topik ini mengajarkan pencarian solusi optimal pada persoalan spasial yang ruangnya sangat besar menggunakan algoritma genetika dan optimasi multiobjektif. Aplikasinya mencakup location-allocation, alokasi lahan, dan kalibrasi model simulasi.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Algoritma genetika untuk persoalan spasial",
+     "explanationId": "Algoritma genetika mengodekan solusi spasial sebagai kromosom (misalnya string pilihan lokasi atau zonasi), menilai kebugaran lewat fungsi objektif spasial, lalu berevolusi lewat seleksi, crossover, dan mutasi. Representasi kromosom harus selaras geometri persoalan: permutasi untuk rute, bitstring untuk seleksi situs, dan constraint handling untuk kendala spasial seperti kontiguitas. GA sangat cocok untuk ruang solusi yang tidak halus dan nonconvex seperti tata letak fasilitas.",
+     "misconception": "Mahasiswa sering mengodekan solusi tanpa memikirkan kendala spasial lalu menyaring hasil ilegal, padahal desain operator crossover dan mutasi yang menghormati kendala jauh lebih efisien."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Optimasi spasial multiobjektif",
+     "explanationId": "Persoalan spasial riil jarang punya satu objektif: memilih lokasi layanan kesehatan menyeimbangkan aksesibilitas, efisiensi biaya, dan pemerataan, sehingga dibutuhkan front Pareto yang memetakan tradeoff solusi tak terdominasi. Algoritma seperti NSGA-II menghasilkan front Pareto dalam satu run, dan keputusan final tetap kebijakan yang memilih titik di front. Menyajikan tradeoff eksplisit pada peta jauh lebih berguna bagi perencana daripada satu solusi tunggal.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Location-allocation dan optimasi penggunaan lahan",
+     "explanationId": "Location-allocation klasik (p-median, p-center, coverage) mencari lokasi fasilitas yang meminimalkan jarak atau memaksimalkan aksesibilitas populasi, dan versi besar diselesaikan dengan GA atau heuristik lokal karena NP-hard. Optimasi penggunaan lahan mengalokasikan kegiatan ke parsel dengan fungsi objektif ekonomi-ekologi dan kendala spasial, sering dikopel dengan model kesesuaian. Keduanya menuntut data permintaan spasial yang andal sebagai basis fungsi objektif.",
+     "misconception": "Kesalahan umum adalah memakai jarak euclidean untuk aksesibilitas padahal jarak jaringan atau waktu tempuh mengubah solusi optimal secara drastis."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Kalibrasi parameter simulasi dengan algoritma evolusioner",
+     "explanationId": "Parameter model simulasi seperti koefisien SLEUTH atau aturan agen dapat dikalibrasi dengan mengodekan parameter sebagai kromosom dan menjadikan skor pencocokan pola sebagai fungsi kebugaran. Pendekatan ini lebih efisien daripada grid search brute force ketika parameter banyak dan evaluasi satu run mahal. Tantangannya adalah overfitting pada data kalibrasi, yang diredam dengan validasi holdout dan regularisasi rentang parameter.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Penilaian kinerja heuristik",
+     "explanationId": "Karena heuristik tidak menjamin optimal global, kinerjanya dinilai dengan pembandingan terhadap solusi optimal bila tersedia (kasus kecil), lower/upper bound teoretis, algoritma pembanding, dan analisis sensitivitas seed acak. Metrik penilaian meliputi gap optimal, waktu konvergensi, dan stabilitas antar run. Pelaporan yang jujur menyebutkan berapa kali algoritma dijalankan dan seberapa bervariasi solusinya.",
+     "misconception": "Mahasiswa melaporkan satu run terbaik tanpa menyebut variabilitas antar seed, menciptakan ilusi algoritma yang lebih stabil daripada kenyataannya."
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Sumber big geodata dan pipeline",
+   "introId": "Topik ini mengenalkan sumber big geodata manusia (telepon, media sosial, GPS, VGI), bias bawaannya, serta pipeline pembersihan dan koreksi sampel. Penekanannya pada penilaian representativitas sebelum analisis.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Data CDR telepon seluler dan estimasi mobilitas",
+     "explanationId": "Call Detail Records merekam lokasi menara yang melayani panggilan dan SMS sehingga memungkinkan estimasi pergerakan populasi besar pada resolusi menara dan interval peristiwa. Analisisnya menghasilkan OD matrix, kepadatan populasi dinamis, dan deteksi event, dengan keterbatasan resolusi geografis tidak merata dan sampel hanya pengguna aktif. Di banyak negara data ini hanya diakses lewat kerja sama operator dengan protokol anonimisasi ketat.",
+     "misconception": "Mahasiswa menganggap lokasi menara CDR adalah lokasi pengguna, padahal perangkat terhubung ke menara terdekat yang tidak selalu mengandung posisi riil dan pergeseran pada tepi cakupan besar."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Geodata media sosial dan biasnya",
+     "explanationId": "Tweet dan post yang menyertakan geotag memberikan data aktivitas manusia dengan granularitas tinggi, tetapi biasnya sangat sistematis: hanya sebagian kecil pengguna yang mengaktifkan lokasi, profilnya condong urban, muda, dan berpenghasilan tinggi, serta konten dipengaruhi algoritma platform. Analisisnya wajib memverifikasi geotag (point vs place), mendeduplikasi bot, dan menyadari perubahan API akses. Penggunaan wajar dan etika scraping juga perlu diperhatikan.",
+     "misconception": "Kesalahan umum adalah menafsirkan kerapatan tweet sebagai kerapatan aktivitas populasi umum, padahal bias demografis pengguna sangat besar dan tak proporsional antarwilayah."
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Jejak GPS dan floating car data",
+     "explanationId": "Jejak GPS dari kendaraan, aplikasi navigasi, dan tracker menghasilkan trajektori presisi dengan sampling tak merata, cocok untuk analisis kecepatan, kemacetan, dan pola rute. Floating car data armada taksi atau ojek daring menjadi sumber analisis jaringan jalan dan waktu tempuh riil. Tantangan teknisnya adalah kepadatan sampling berbeda antar trajektori, noise posisi di kanion urban, dan ketepatan pemetaan ke jaringan (map matching).",
+     "misconception": null
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "VGI dan platform crowdsourcing",
+     "explanationId": "VGI seperti OpenStreetMap dan platform khusus seperti PetaBencana.id menghasilkan data sukarela dengan granularitas objek tinggi dan kelengkapan yang bergantung komunitas lokal. Pipeline VGI menuntut verifikasi kualitas (kelengkapan, akurasi posisi, konsistensi tag), pemantauan aktivitas mapper, dan integrasi bertahap dengan data resmi. Keunggulannya adalah kecepatan dan konteks lokal yang tidak dimiliki data komersial.",
+     "misconception": "Mahasiswa mengasumsikan VGI selalu lebih lambat atau lebih buruk dari data resmi, padahal dalam bencana kecepatan kontribusi sukarela sering mengungguli siklus produksi data institusional."
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Pembersihan data dan koreksi bias sampel",
+     "explanationId": "Pipeline big geodata mencakup deduplikasi, pembersihan geometri, normalisasi waktu, penanganan error sensor, dan filter anomali sebelum analisis. Koreksi bias sampel dilakukan dengan reweighting terhadap populasi referensi, kalibrasi terhadap data sensus atau survei, dan pelaporan batas kemampuan ekstrapolasi. Dokumentasi tiap langkah penting karena pilihan pembersihan mengubah hasil analisis secara substansial.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Pemrosesan awan dan format cloud-native",
+   "introId": "Topik ini membahas arsitektur komputasi awan untuk geodata masif: Google Earth Engine, format cloud-native COG, STAC, dan Zarr, serta kompromi biaya dan replikabilitas. Prinsip utamanya memindahkan komputasi ke data.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Arsitektur paralel Google Earth Engine",
+     "explanationId": "Earth Engine memindahkan komputasi ke petabyte katalog citra dengan distribusi eksekusi lazily pada server: operasi didefinisikan sebagai graf lazy dan dijalankan paralel per tile saat hasil diminta. Model ini mengubah cara berpikir dari unduh-olah lokal menjadi definisi komputasi pada katalog global. Keterbatasannya adalah kuota memori dan waktu, ketergantungan ekosistem tunggal, dan kebutuhan ekspor hasil untuk pipeline kompleks.",
+     "misconception": "Mahasiswa memperlakukan Earth Engine seperti GIS desktop (menyusun chain operasi raksasa dalam satu waktu), lalu terkena limit memori, padahal praktik baik memecah komputasi dan mengexport intermediate."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Konsep COG, STAC, dan Zarr",
+     "explanationId": "Cloud Optimized GeoTIFF menyimpan raster sebagai tile dan overview sehingga potongan piksel dapat dibaca langsung lewat HTTP range request tanpa unduhan utuh. STAC menyediakan katalog JSON standar untuk menemukan aset berdasarkan waktu, bbox, dan properti metadata, menghubungkan pustaka citra antar penyedia. Zarr menyimpan array chunked pada penyimpanan objek dan cocok untuk gridded data berdimensi banyak seperti iklim dan model atmosfer.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Analitik spasial serverless",
+     "explanationId": "Arsitektur serverless mengeksekusi fungsi analitik sesuai permintaan tanpa server yang disewa tetap, cocok untuk layanan query spasial episodic dan pipeline event-driven. Pola umumnya menggabungkan penyimpanan objek COG/Zarr, fungsi komputasi per tile, dan hasil agregat pada database spasial seperti PostGIS. Keuntungannya skala otomatis dan biaya sesuai pakai, dengan tantangan cold start dan komposisi pipeline multi-tahap.",
+     "misconception": "Mahasiswa menganggap serverless selalu lebih murah, padahal untuk beban berkelanjutan dengan query berat dan frekuensi tinggi, klaster dedicated bisa lebih efisien."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Tiling dan optimasi query",
+     "explanationId": "Kinerja analitik spasial ditentukan skema tiling data (grid regulier, quadtree, H3, GeoHash), indeks spasial (R-tree, GiST), dan predikat query yang memanfaatkan bounding box sebelum komputasi geometri penuh. Pemilihan resolusi dan tiling harus selaras dengan pola query (per kota, per tile visualisasi, per window analitik). Profil query dan pengukuran waktu eksekusi adalah langkah wajib sebelum optimasi.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Kompromi biaya dan replikabilitas",
+     "explanationId": "Infrastruktur awan menawarkan skala besar dengan biaya yang berubah menjadi fungsi penyimpanan, transfer data, dan jam komputasi, sehingga desain pipeline menuntut estimasi biaya dan keputusan tingkat resolusi yang rasional. Replikabilitas dapat terancam oleh ketergantungan layanan pribadi, perubahan API, dan lingkungan tak terdokumentasi, diredam dengan ekspor data dan kode terbuka, container, serta dokumentasi versi. Keseimbangan biaya-replikabilitas adalah kompetensi rekayasa riset yang harus dibiasakan.",
+     "misconception": "Kesalahan umum adalah membangun pipeline hanya pada satu platform komersial tanpa jalur replikasi, sehingga riset mati saat kuota habis atau kebijakan platform berubah."
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Analitik trajektori dan mobilitas",
+   "introId": "Topik ini melatih teknik analisis pergerakan manusia dari trajektori: segmentasi, kesamaan, matriks asal tujuan, deteksi aktivitas, dan agregasi penyelamat privasi, dengan kasus komuter Jakarta.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Segmentasi trajektori dan ukuran kesamaan",
+     "explanationId": "Trajektori mentah dipotong menjadi segmen (perjalanan, moda, tujuan) dengan threshold kecepatan, waktu berhenti, dan perubahan arah, lalu dibandingkan dengan ukuran kesamaan seperti Hausdorff, Fréchet, dan dynamic time warping yang mentoleransi sampling tak seragam. Klasterisasi kesamaan mengungkap pola pergerakan kelompok seperti rute komuter dominan. Pemilihan threshold segmentation memengaruhi hasil analisis dan harus dilaporkan.",
+     "misconception": "Mahasiswa memakai jarak euclidean antar titik mentah untuk membandingkan trajektori, padahal sampling rate berbeda dan noise membuat ukuran trajektori robust seperti DTW lebih tepat."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Peta aliran dan matriks asal-tujuan",
+     "explanationId": "OD matrix dirangkum dari trajektori atau CDR dengan memetakan titik ke zona (grid H3, administrasi, atau zona aktivitas) dan menghitung aliran antar pasangan zona, kemudian divisualisasi sebagai flow map dengan ketebalan menyatakan volume. Analisisnya membandingkan pola komuter pagi-malam, identifikasi zona magnet aktivitas, dan keseimbangan aliran. Agregasi zona menentukan hasil: zona terlalu besar menyembunyikan pola lokal, terlalu kecil memicu masalah privasi.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Deteksi aktivitas dari jejak pergerakan",
+     "explanationId": "Perhentian (stay point) diidentifikasi dari titik yang berada dalam radius waktu-ruang tertentu, lalu diklasifikasikan ke jenis aktivitas dengan konteks POI, waktu, dan durasi. Dari situ dibangun sequence aktivitas harian, ruang aktivitas (activity space), dan ukuran mobilitas seperti radius gyration. Akurasi deteksi sangat bergantung sampling frequency: data jarang menghasilkan perhentian yang hilang dan perjalanan yang salah tafsir.",
+     "misconception": "Kesalahan umum adalah mengklaim jenis aktivitas dari durasi berhenti semata tanpa konteks POI atau waktu, menghasilkan salah klasifikasi sistematis seperti memperlakukan transit sebagai aktivitas."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Teknik agregasi penyelamat privasi",
+     "explanationId": "Publikasi hasil analitik mobilitas menerapkan k-anonymity (minimal k individu per agregat), pemotongan spasiotemporal (blur), penghapusan trajektori jarang, dan differential privacy yang menambah noise terkalibrasi. Prinsipnya minimisasi data: cukup analisis pada level agregat, identitas dihapus di pipeline awal, dan akses data mentah terkontrol. Teknik ini wajib saat menggunakan data telekomunikasi atau aplikasi mobil di konteks riset Indonesia yang diatur UU PDP.",
+     "misconception": "Mahasiswa menganggap menghapus ID pengguna cukup untuk anonimisasi, padahal pola gerak unik dengan 4 titik saja sudah dapat mereidentifikasi individu."
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Kasus komuter dan mobilitas Jakarta",
+     "explanationId": "Mobilitas Jakarta menampilkan pola komuter antar-jabodetabek yang masif: kawasan pinggiran Bogor, Depok, Tangerang, Bekasi mengalir ke pusat Jakarta pada jam pagi dan balik arah pada sore, ditambah arus akhir pekan. Analisis dari data agregat seperti Google Mobility Reports dan OD berbasis VGI/transportasi daring mengungkap ketergantungan moda, zona magnet Pusat Jakarta, dan dampak kebijakan pembatasan mobilitas saat pandemi. Studi ini menjadi latihan menerapkan analitik trajektori pada konteks megakota Indonesia.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "HPC, etika, dan aplikasi",
+   "introId": "Topik penutup menghubungkan komputasi berkinerja tinggi dan indeks spasial skala besar dengan etika algoritmik serta aplikasi riset pada simulasi ekspansi kota Jawa dan PetaBencana.id.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Strategi paralelisasi (multiprocessing, GPU)",
+     "explanationId": "Paralelisasi spasial dapat dilakukan pada level tile (embarrassingly parallel untuk operasi raster), level trajektori, atau level run simulasi Monte Carlo yang mudah dibagi antar proses. Multiprocessing dan Dask cocok untuk CPU-bound di Python, sementara GPU unggul untuk operasi matrix seperti deep learning dan sebagian operasi raster intensif. Aturan desainnya adalah minimalkan komunikasi antar proses dan hindari bottelneck I/O dengan format yang mendukung akses tile.",
+     "misconception": "Mahasiswa mengira semua operasi otomatis lebih cepat dengan GPU, padahal operasi yang dominan I/O atau branching logika bisa malah lebih lambat dan membutuhkan profil terlebih dahulu."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Indeks spasial pada skala besar (R-tree, GeoHash)",
+     "explanationId": "R-tree mengorganisasi bounding box objek secara hierarkis dan menjadi standar indeks di PostGIS dan pustaka GIS, sementara GeoHash mengodekan lokasi menjadi string yang prefixnya menyatakan kedekatan sehingga mudah dipakai di database key-value. Untuk data miliaran titik, kombinasi partisi ruang-waktu dan indeks menentukan feasibility query. Pemilihan grid juga memengaruhi analisis downstream karena efek MAUP juga berlaku pada grid H3 dan GeoHash.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Privasi, persetujuan, dan etika algoritmik",
+     "explanationId": "Etika big geodata meliputi informed consent yang sulit pada data sekunder, minimisasi dan tujuan terbatas, transparansi algoritma yang memengaruhi keputusan publik, serta risiko diskriminasi saat model dilatih pada data yang bias. Regulasi seperti UU PDP Indonesia dan GDPR menetapkan hukum dasar perlindungan data pribadi, sedangkan etika riset menuntut tinjauan dan penilaian risiko pada desain analisis. Praktik baiknya adalah privacy by design sejak tahap pipeline, bukan sebagai penambahan akhir.",
+     "misconception": "Mahasiswa menganggap legalitas berarti etis, padahal pengumpulan data yang legal bisa tetap tidak adil bila profil kelompok rentan menanggung dampak analisis yang berbeda."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Simulasi ekspansi perkotaan untuk kota-kota Jawa",
+     "explanationId": "Simulasi ekspansi kota Jawa memadukan CA, data sejarah urban Landsat, faktor pendorong (aksesibilitas, topografi, rencana tata ruang) dan skenario kebijakan untuk menguji konsekuensi pertumbuhan Jabodetabek, Bandung, atau Surabaya. Hasilnya dievaluasi dengan pola sejarah (kalibrasi multi-perioda) dan dipakai untuk mengidentifikasi risiko konversi lahan pertanian produktif dan lahan rawan. Etika aplikasinya menuntut komunikasi ketidakpastian prediksi kepada pengambil kebijakan.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Tanggapan banjir crowdsourcing dengan PetaBencana.id",
+     "explanationId": "PetaBencana.id memperlihatkan pipeline lengkap big geodata sukarela: ingestion laporan warga dari berbagai kanal, validasi admin komunitas, penormalan data, penyajian peta near-real time, dan integrasi ke keputusan tanggap darurat BPBD Jakarta. Studi kasusnya mengungkap bias pelaporan (daerah dengan pengguna aktif lebih terlapor), desain UI yang mengubah perilaku pelaporan, dan pelajaran etika tentang penanganan data warga krisis. Platform ini menjadi model yang direplikasi untuk bencana lain dan kota lain di Indonesia.",
+     "misconception": "Mahasiswa mengasumsikan peta laporan warga mewakili sebaran banjir riil, padahal cakupan pelaporan bergantung penetrasi internet dan aktivitas komunitas sehingga area terluar cenderung underreported."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Kalibrasi model pertumbuhan urban gaya SLEUTH",
+   "task": "Susun tiga peta built-up sejarah untuk satu kota Jawa dari Landsat (misalnya 1990, 2005, 2020), jalankan kalibrasi brute force lima koefisien dengan skor compare dan Lee-Sallee, lalu prediksi ekspansi 2035 di bawah dua skenario kebijakan dan laporkan rentang hasil Monte Carlo."
+  },
+  {
+   "title": "Model berbasis agen di NetLogo",
+   "task": "Bangun ABM pemukiman informal di NetLogo dengan agen rumah tangga yang memilih lokasi berdasarkan keterjangkauan kerja, ketersediaan lahan, dan risiko banjir, gunakan protokol ODD, dan kalibrasi dengan pola distribusi ukuran kawasan dari citra satelit."
+  },
+  {
+   "title": "Deteksi perubahan Sentinel-2 di Google Earth Engine",
+   "task": "Di GEE, bangun pipeline NDVI dan klasifikasi terbimbing sederhana untuk satu kabupaten, bandingkan dua periode dengan export COG, kuantifikasi perubahan tutupan per kelas lahan, dan tulis catatan biaya komputasi serta langkah replikasi untuk reviewer."
+  },
+  {
+   "title": "Analitik trajektori dengan MovingPandas",
+   "task": "Gunakan sampel GPS publik (misalnya dataset trajektori terbuka), segmentasi perjalanan dengan threshold waktu-jarak, bangun OD matrix pada grid H3 resolusi 8, deteksi stay point, lalu terapkan agregasi k-anonymity sebelum visualisasi flow map dan laporkan efek pilihan grid terhadap pola aliran."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan mendasar antara paradigma geografi kuantitatif klasik dan geocomputation, serta berikan contoh persoalan yang paling cocok diselesaikan masing-masing.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan automata sel dan model berbasis agen dalam konteks simulasi kota, dan kapan keduanya paling tepat digunakan?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu agregat OD dihasilkan dengan grid H3 resolusi 8 (porsi luas sekitar 0,7 km2) berisi 3 aliran unik. Menurut prinsip k-anonymity k=5, apa yang harus dilakukan pada agregat tersebut sebelum publikasi dan mengapa?",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang strategi kalibrasi dan validasi berorientasi pola untuk model pertumbuhan urban satu metropolitan Jawa, menyebutkan pola yang diuji, metrik pencocokan, dan penanganan variabilitas stokastik.",
+   "type": "esai"
+  },
+  {
+   "q": "Identifikasi minimal tiga bias sistematis pada geotag media sosial untuk analisis pola kunjungan perkotaan, dan usulkan koreksi yang dapat dilakukan pada tahap pipeline.",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Mengalibrasi model CA dengan peta sejarah yang definisi kawasan urban tidak konsisten antar tahun sehingga koefisien menangkap artefak data.",
+  "Menafsirkan kerapatan geotag media sosial sebagai intensitas aktivitas populasi umum tanpa koreksi bias demografi pengguna.",
+  "Menjalankan simulasi stokastik satu kali dan mengklaim validasi tanpa multi-run dan pencocokan distribusi pola.",
+  "Menganggap menghapus ID pengguna sudah menganonimkan data lokasi, padahal pola gerak sedikit titik sudah cukup untuk reidentifikasi.",
+  "Membangun pipeline hanya di satu platform komersial tanpa jalur replikasi data, kode, dan versi lingkungan yang terdokumentasi."
+ ],
+ "conceptualSummary": "Geocomputation menjadikan komputasi medium teori: model CA dan ABM menghasilkan pola dari aturan lokal yang eksplisit dan dapat diuji lewat kalibrasi berorientasi pola. Komputasi evolusioner membuka solusi persoalan optimasi spasial besar dan menuntut pelaporan kinerja heuristik yang jujur. Big geodata manusia memberi sinyal mobilitas yang kaya namun bias, sehingga pipeline pembersihan, koreksi sampel, dan etika privasi menjadi bagian tak terpisahkan dari analisis. Arsitektur awan dan format cloud-native seperti COG, STAC, dan Zarr memungkinkan komputasi pada skala petabait dengan kompromi biaya dan replikabilitas yang harus dikelola. Kasus Indonesia seperti PetaBencana.id, mobility reports, simulasi Jabodetabek, dan OSM memperlihatkan bahwa kemampuan teknis hanya bermakna bila disertai penilaian kritis terhadap representasi dan dampaknya.",
+ "textbooks": [
+  "Openshaw, S., & Abrahart, R. J. (Eds.). (2000). GeoComputation. Taylor & Francis.",
+  "Benenson, I., & Torrens, P. M. (2004). Geosimulation: Automata-Based Modeling of Urban Phenomena. Wiley.",
+  "Heppenstall, A. J., Crooks, A. T., See, L. M., & Batty, M. (Eds.). (2012). Agent-Based Models of Geographical Systems. Springer.",
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+ ],
+ "software": [
+  "NetLogo",
+  "Google Earth Engine",
+  "Python (GeoPandas, MovingPandas)",
+  "PostGIS",
+  "R"
+ ],
+ "competenciesId": [
+  "Mengimplementasikan studi simulasi automata sel dan berbasis agen",
+  "Mengalibrasi model dengan metode berorientasi pola",
+  "Membangun pipeline geodata berbasis awan",
+  "Menganalisis trajektori dengan penjagaan privasi",
+  "Mengevaluasi bias dan etika big geodata"
+ ],
+ "finalCompetency": "Mahasiswa mampu merancang studi geocomputation dan analitik big geodata skala besar yang terkalibrasi, dapat direplikasi, dan bertanggung jawab secara etis untuk persoalan geospasial Indonesia."
+}

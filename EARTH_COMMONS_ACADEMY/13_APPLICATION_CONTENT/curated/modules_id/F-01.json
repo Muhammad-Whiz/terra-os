@@ -1,0 +1,386 @@
+{
+  "code": "F-01",
+  "title": "Introduction to Geographic Information Systems (Pengantar Sistem Informasi Geografis)",
+  "nameId": "Pengantar Sistem Informasi Geografis",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 2-3",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah pintu masuk ini mendefinisikan Sistem Informasi Geografis (SIG) sebagai sistem terpadu yang terdiri atas perangkat keras, perangkat lunak, data, manusia, dan prosedur. Mahasiswa menelusuri sejarah SIG dari Canada Geographic Information System (CGIS) pada era 1960-an, melewati era SIG desktop, hingga ekosistem open source dan komputasi awan masa kini. Fungsi inti SIG, yaitu input data, penyimpanan, analisis, dan output, dipelajari melalui alur kerja praktis di perangkat lunak. Ranah aplikasi dijelaskan dengan contoh nyata Indonesia pada sektor perencanaan, pertanian, kesehatan, kebencanaan, kehutanan, dan kelautan. Materi ditutup dengan siklus hidup proyek SIG serta konsep Infrastruktur Data Spasial (SDI) yang berakar pada Informasi Geospasial Nasional (IGN), Jaringan IGN (JIGN), dan InaGeoportal dalam kerangka UU No. 4 Tahun 2011, disertai gambaran karier dan sertifikasi profesional lulusan SIG.",
+  "deepIntroduction": "Sistem Informasi Geografis sering disalahpahami sebagai sekadar perangkat lunak pemetaan, padahal SIG adalah ekosistem sosioteknis: perangkat keras dan perangkat lunak tanpa data yang terkurasi, personel yang terlatih, dan prosedur kerja yang jelas tidak akan menghasilkan keputusan spasial yang baik. Dari sisi keilmuan, SIG juga merujuk pada geografi informasi (GIScience) yang mempelajari fondasi konseptual penyajian dan analisis fenomena berlokasi, mulai dari cara dunia direpresentasikan sebagai lapisan data, cara lokasi dinyatakan melalui georeferensi, hingga cara ketidakpastian dikelola. Mahasiswa perlu memahami perbedaan SIG dengan CAD yang berfokus desain teknis, dengan penginderaan jauh yang menghasilkan data dari citra, dan dengan kartografi yang menekankan komunikasi visual, agar mampu memilih alat yang tepat untuk setiap persoalan.\n\nKonteks Indonesia sangat kaya untuk pembelajaran SIG karena negara ini memiliki kerangka hukum nasional yang eksplisit. UU No. 4 Tahun 2011 tentang Informasi Geospasial menetapkan Badan Informasi Geospasial (BIG) sebagai lembaga pengampu, membentuk Informasi Geospasial Nasional (IGN) sebagai rujukan tunggal, dan menyelenggarakan Jaringan Informasi Geospasial Nasional (JIGN) yang tersambung melalui InaGeoportal. Dengan kerangka tersebut, aplikasi seperti penyaringan izin ruang, pemetaan batas desa, pemantauan lahan sawah, penilaian risiko bencana, dan pemetaan aksesibilitas fasilitas kesehatan dapat dibangun di atas data yang saling terhubung. Mata kuliah ini menuntun mahasiswa dari pemahaman konsep, praktik alur kerja dasar dengan QGIS, hingga kemampuan merancang proyek SIG kecil secara utuh dan mengenali jalur karier di pemerintahan maupun industri.",
+  "objectivesId": [
+    "Mendefinisikan SIG melalui lima komponen penyusunnya",
+    "Menelusuri sejarah SIG dari CGIS hingga era open source dan komputasi awan",
+    "Menjalankan alur kerja dasar input, penyimpanan, analisis, dan output data spasial",
+    "Mengilustrasikan aplikasi SIG pada berbagai sektor di Indonesia",
+    "Menjelaskan konsep SDI, IGN, JIGN, dan geoportal dalam ekosistem nasional",
+    "Merancang rencana proyek SIG kecil secara end to end"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi (Introduction to Geography)"
+  ],
+  "conceptsId": [
+    {"term": "Komponen SIG", "en": "GIS components", "def": "Lima unsur pembentuk sistem SIG: perangkat keras, perangkat lunak, data, manusia, dan prosedur yang bekerja bersama untuk menghasilkan informasi spasial."},
+    {"term": "Georeferensi", "en": "georeferencing", "def": "Proses menautkan data ke sistem koordinat bumi sehingga seluruh lapisan dapat dibandingkan dan ditumpang susun pada lokasi yang benar."},
+    {"term": "Metadata", "en": "metadata", "def": "Data tentang data, meliputi asal, akurasi, skala, datum, dan batasan penggunaan, yang menjadi syarat data dipercaya dan dapat ditukar antar lembaga."},
+    {"term": "Infrastruktur Data Spasial", "en": "spatial data infrastructure (SDI)", "def": "Kerangka kelembagaan, kebijakan, standar, dan jaringan yang memungkinkan data spasial ditemukan, diakses, dan dipakai bersama lintas lembaga."},
+    {"term": "Informasi Geospasial Nasional", "en": "IGN (Indonesian National Geospatial Information)", "def": "Rujukan tunggal informasi geospasial Indonesia yang ditetapkan UU No. 4/2011 dan dikelola oleh BIG."},
+    {"term": "Geoportal", "en": "geoportal", "def": "Pintu masuk web untuk menemukan, menelusuri metadata, dan mengakses layanan data spasial dari banyak penyedia dalam satu katalog."},
+    {"term": "Siklus hidup proyek SIG", "en": "GIS project lifecycle", "def": "Tahapan proyek SIG dari definisi masalah dan kebutuhan pengguna, akuisisi data, desain analisis, pelaporan hasil, hingga pemeliharaan dan pemutakhiran."},
+    {"term": "Interoperabilitas", "en": "interoperability", "def": "Kemampuan sistem dan data dari sumber berbeda untuk bekerja bersama melalui standar format, layanan, dan kosakata yang disepakati."},
+    {"term": "Data geografis versus data spasial", "en": "geographic versus spatial data", "def": "Data geografis selalu merujuk pada lokasi di permukaan bumi, sedangkan data spasial mencakup ruang lebih umum; dalam praktik SIG keduanya diikat oleh koordinat dan atribut."},
+    {"term": "Analisis tumpang susun", "en": "overlay analysis", "def": "Operasi menggabungkan dua atau lebih lapisan spasial untuk menghasilkan informasi baru, misalnya menyilangkan peta bahaya dengan peta penggunaan lahan."}
+  ],
+  "theoriesId": [
+    "Representasi spasial berbasis lapisan (layer-based representation): fenomena bumi dinyatakan sebagai tumpukan lapisan tematik yang dapat ditumpang susun untuk menghasilkan informasi baru.",
+    "SIG sebagai sistem pendukung keputusan (decision support system): nilai utama SIG terletak pada kemampuannya menyediakan opsi dan konsekuensi spasial bagi pengambil keputusan.",
+    "Kerangka kelembagaan SDI (spatial data infrastructure): keberhasilan pertukaran data bergantung pada kebijakan, standar, dan kerja sama antar lembaga, bukan hanya teknologi.",
+    "Paradigma GIScience Goodchild: SIG dipandang sebagai sains informasi geografis yang meneliti fondasi representasi, komputasi, dan ketidakpastian fenomena berlokasi."
+  ],
+  "applicationsId": [
+    "Penyaringan izin pemanfaatan ruang melalui tumpang susun peta RTRW dan peta tematik",
+    "Pemetaan aksesibilitas fasilitas kesehatan untuk perencanaan layanan publik",
+    "Dukungan pemantauan lahan sawah dan ketahanan pangan berbasis data spasial",
+    "Penetapan dan pemetaan batas desa sebagai basis administrasi dan pelayanan",
+    "Perencanaan kesiapsiagaan bencana dengan peta risiko dan zona rawan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "InaGeoportal sebagai pintu masuk data nasional",
+      "location": "Nasional, dikelola BIG (Jakarta)",
+      "detail": "InaGeoportal adalah geoportal nasional yang menghubungkan simpul-simpul Jaringan Informasi Geospasial Nasional (JIGN) dari kementerian, lembaga, dan pemerintah daerah. Pengguna dapat menelusuri metadata, memeriksa ketersediaan dataset, dan memuat layanan WMS/WFS langsung ke perangkat lunak SIG. Bagi mahasiswa, InaGeoportal menjadi latihan nyata mencari, menilai, dan memakai data resmi Indonesia."
+    },
+    {
+      "title": "Program penetapan batas desa",
+      "location": "Desa-desa di seluruh Indonesia",
+      "detail": "Pemerintah menjalankan program penetapan batas desa yang memanfaatkan SIG, citra satelit, dan survei lapangan untuk memastikan administrasi dan pelayanan publik melayani wilayah yang benar. Hasilnya berupa berita acara, peta batas, dan data vektor yang menjadi rujukan kelembagaan desa. Kasus ini menunjukkan alur lengkap dari kebutuhan hukum hingga produk geospasial."
+    },
+    {
+      "title": "InaRISK untuk penilaian risiko bencana",
+      "location": "BNPB, Jakarta, dengan perluasan ke daerah",
+      "detail": "InaRISK adalah sistem berbasis SIG yang dikembangkan BNPB untuk menilai risiko gempa, tsunami, banjir, dan tanah longsor dengan lapisan bahaya, kerentanan, dan kapasitas. Hasilnya digunakan untuk peta kawasan rawan bencana dan perencanaan mitigasi di daerah. Contoh ini memperlihatkan SIG sebagai pendukung keputusan kebencanaan."
+    },
+    {
+      "title": "Pemantauan lahan sawah oleh Kementerian Pertanian",
+      "location": "Kementerian Pertanian, dengan cakupan sentra pangan nasional",
+      "detail": "Kementerian Pertanian memanfaatkan SIG dan citra satelit untuk memetakan serta memantau perkembangan lahan sawah guna mendukung estimasi produksi pangan. Lapisan peta sawah, musim tanam, dan kondisi vegetasi digabungkan untuk menghasilkan informasi lintas waktu. Kasus ini menunjukkan peran SIG pada sektor pertanian dan ketahanan pangan."
+    }
+  ],
+  "internationalExample": "Canada Geographic Information System (CGIS) yang dikembangkan pada 1960-an di bawah arahan Roger Tomlinson untuk inventarisasi lahan Kanada diakui luas sebagai SIG pertama di dunia. CGIS memperkenalkan pemindaian peta, penyimpanan data di komputer, dan analisis tumpang susun yang menjadi fondasi SIG modern hingga kini.",
+  "topics": [
+    {
+      "topic_id": "gis-definition-and-components",
+      "titleId": "Definisi dan Komponen SIG",
+      "introId": "Topik pembuka ini menetapkan definisi kerja SIG sebagai sistem dan sebagai sains, lalu membedakannya dari teknologi serumpun.",
+      "subtopics": [
+        {
+          "id": "system-versus-science-definitions",
+          "titleId": "Definisi sistem versus definisi ilmu",
+          "explanationId": "Definisi sistem menekankan SIG sebagai alat terintegrasi untuk input, kelola, analisis, dan keluaran data spasial. Definisi ilmu (GIScience) menekankan pertanyaan mendasar tentang representasi dan analisis fenomena berlokasi. Keduanya saling melengkapi: sistem mengoperasikan, sains menjelaskan mengapa metode tertentu valid.",
+          "misconception": "Mahasiswa sering menganggap SIG hanya sama dengan aplikasi perangkat lunaknya, sehingga mengabaikan komponen data, manusia, dan prosedur."
+        },
+        {
+          "id": "hardware-software-data-people-procedures",
+          "titleId": "Perangkat keras, perangkat lunak, data, manusia, dan prosedur",
+          "explanationId": "Perangkat keras mencakup komputer, server, GPS, dan sensor; perangkat lunak menyediakan fungsi pengolahan. Data adalah bahan baku utama, manusia mengelola dan menafsirkan, sedangkan prosedur memastikan alur kerja terdokumentasi dan dapat diulang. Kegagalan proyek SIG umumnya bukan pada perangkat lunak, melainkan pada data yang buruk atau prosedur yang tidak jelas.",
+          "misconception": null
+        },
+        {
+          "id": "gis-versus-cad-remote-sensing-cartography",
+          "titleId": "SIG versus CAD, penginderaan jauh, dan kartografi",
+          "explanationId": "CAD unggul pada desain objek teknis dengan presisi geometri namun lemah pada analisis atribut spasial. Penginderaan jauh menghasilkan data dari citra, kartografi menekankan desain peta sebagai komunikasi, sementara SIG mengintegrasikan keduanya dengan analisis dan basis data. Kini ketiganya saling menyatu dalam alur kerja geospasial modern.",
+          "misconception": "Banyak pemula menganggap menggambar denah di CAD sudah sama dengan melakukan analisis SIG padahal belum ada struktur data dan analisis spasial."
+        },
+        {
+          "id": "geographic-versus-spatial-data",
+          "titleId": "Data geografis versus data spasial",
+          "explanationId": "Data geografis merujuk pada fenomena yang terikat lokasi di permukaan bumi, sedangkan data spasial lebih umum mencakup ruang apa pun. Dalam praktik, keduanya disusun dari komponen lokasi, atribut, dan waktu. Pemahaman ini penting saat menilai kesesuaian data untuk suatu analisis.",
+          "misconception": null
+        },
+        {
+          "id": "the-georeferencing-requirement",
+          "titleId": "Kewajiban georeferensi",
+          "explanationId": "Data hanya dapat ditumpang susun apabila merujuk pada sistem koordinat yang sama dan benar. Georeferensi mencakup datum, proyeksi, dan unit yang harus dinyatakan eksplisit pada setiap dataset. Kesalahan georeferensi adalah penyebab klasik lapisan bergeser ratusan meter atau lebih.",
+          "misconception": "Sering dianggap begitu data terbuka di peta berbasis web berarti sudah benar georeferensinya, padahal proyeksi tampilan berbeda dengan proyeksi asli data."
+        }
+      ]
+    },
+    {
+      "topic_id": "history-of-gis",
+      "titleId": "Sejarah SIG",
+      "introId": "Sejarah SIG membantu mahasiswa memahami mengapa arsitektur sistem hari ini berbentuk seperti sekarang.",
+      "subtopics": [
+        {
+          "id": "cgis-and-the-1960s-origins",
+          "titleId": "CGIS dan asal mula era 1960-an",
+          "explanationId": "CGIS dibangun untuk inventarisasi penggunaan lahan Kanada dan menjadi sistem pertama yang memindai peta ke komputer untuk dianalisis. Kontribusi Roger Tomlinson melahirkan istilah geographic information system. Era ini menetapkan gagasan lapisan dan inventarisasi lahan sebagai paradigma awal.",
+          "misconception": "Sering disangka SIG lahir dari dunia bisnis padahal bermula dari kebutuhan inventarisasi lahan dan manajemen sumber daya pemerintah."
+        },
+        {
+          "id": "overlay-experiments-and-land-information-systems",
+          "titleId": "Eksperimen tumpang susun dan sistem informasi lahan",
+          "explanationId": "Pada era 1960-1970-an peneliti seperti Ian McHarg mempopulerkan metode lapisan tumpang susun untuk penilaian kesesuaian lahan, walau masih dengan media transparansi manual. Sistem informasi lahan (LIS) berkembang untuk kebutuhan administrasi tanah dan pajak. Gagasan ini menjadi dasar operasi overlay pada SIG digital.",
+          "misconception": null
+        },
+        {
+          "id": "the-desktop-gis-era",
+          "titleId": "Era SIG desktop",
+          "explanationId": "Kehadiran komputer pribadi pada 1980-1990-an membawa SIG dari mainframe ke meja kerja melalui paket seperti ArcInfo dan MapInfo. Antarmuka grafis, harga yang lebih terjangkau, dan basis data relasional memperluas adopsi ke pemerintah daerah dan universitas. Era ini melahirkan profesi analis SIG modern.",
+          "misconception": null
+        },
+        {
+          "id": "rise-of-open-source-gis",
+          "titleId": "Kebangkitan SIG open source",
+          "explanationId": "Proyek seperti GRASS, PostGIS, GeoServer, dan QGIS membuktikan perangkat geospasial berkualitas dapat dibangun secara komunitas. Model open source menurunkan hambatan biaya bagi kampus, pemerintah daerah, dan organisasi kecil. Di Indonesia QGIS sangat luas dipakai di perkuliahan dan instansi daerah.",
+          "misconception": "Ada anggapan perangkat open source kurang berkualitas dibanding komersial, padahal banyak komponen inti infrastruktur geospasial dunia berbasis open source."
+        },
+        {
+          "id": "geospatial-web-and-cloud-era",
+          "titleId": "Era web geospasial dan komputasi awan",
+          "explanationId": "Kemunculan Google Maps, layanan tile, dan komputasi awan mengubah cara data disajikan dan diakses menjadi layanan daring. Pengguna kini mengonsumsi data sebagai layanan (WMS, WFS, tile) dan mengolah di platform awan. Era ini memunculkan WebGIS, big data geospasial, dan crowdsourcing seperti OpenStreetMap.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "core-gis-functions",
+      "titleId": "Fungsi Inti SIG",
+      "introId": "Mahasiswa mempelajari rantai fungsi dari data mentah hingga produk informasi yang dipakai pengambil keputusan.",
+      "subtopics": [
+        {
+          "id": "data-input-and-encoding",
+          "titleId": "Input dan penyandian data",
+          "explanationId": "Input mencakup digitalisasi peta, impor GPS, sensor jauh, survey, dan impor data terstruktur. Penyandian menetapkan skema atribut, jenis geometri, dan sistem koordinat sejak awal. Kualitas output sangat ditentukan disiplin pada tahap input.",
+          "misconception": "Umum dianggap memasukkan data hanya soal impor berkas, padahal keputusan skema dan georeferensi di tahap ini menentukan seluruh analisis berikutnya."
+        },
+        {
+          "id": "storage-and-database-management",
+          "titleId": "Penyimpanan dan pengelolaan basis data",
+          "explanationId": "SIG modern menyimpan geometri dan atribut dalam basis data spasial seperti PostGIS atau GeoPackage. Manajemen mencakup indeks spasial, versi data, cadangan, dan kontrol akses. Penataan yang baik membuat data mudah dicari, digabung, dan dijaga mutunya.",
+          "misconception": null
+        },
+        {
+          "id": "analysis-query-overlay-modeling",
+          "titleId": "Analisis: kueri, tumpang susun, dan pemodelan",
+          "explanationId": "Kueri menjawab pertanyaan atribut dan lokasi, overlay menyilangkan lapisan, sedangkan pemodelan merangkai banyak operasi menjadi alur penilaian. Contoh nyata adalah menentukan lokasi layanan kesehatan baru dengan menggabungkan populasi, jaringan jalan, dan lahan tersedia. Tahap inilah yang membedakan SIG dari sekadar gambar peta.",
+          "misconception": "Sering dianggap analisis selesai pada pembuatan peta visual, padahal nilai SIG terletak pada operasi spasial yang menghasilkan informasi baru."
+        },
+        {
+          "id": "output-maps-reports-services",
+          "titleId": "Output: peta, laporan, dan layanan",
+          "explanationId": "Keluaran SIG beragam, mulai peta cetak dan laporan statistik hingga layanan web dan dasbor interaktif. Pemilihan bentuk output harus mengikuti kebutuhan pengguna akhir. Peta yang baik menyertakan unsur kartografis dan metadata yang memadai.",
+          "misconception": null
+        },
+        {
+          "id": "workflow-integration",
+          "titleId": "Integrasi alur kerja",
+          "explanationId": "Fungsi input, kelola, analisis, dan output dirangkai menjadi alur kerja yang terdokumentasi dan dapat diulang. Model builder atau skrip membantu mengotomatiskan rangkaian proses agar konsisten. Integrasi yang baik memudahkan pemutakhiran data dan audit hasil.",
+          "misconception": "Kesalahan umum adalah mengeksekusi setiap langkah secara manual tanpa dokumentasi sehingga hasil sulit direproduksi."
+        }
+      ]
+    },
+    {
+      "topic_id": "application-domains",
+      "titleId": "Ranah Aplikasi",
+      "introId": "Aplikasi SIG di Indonesia membentang dari kota hingga laut, dan contoh nyata membantu mahasiswa melihat nilai praktisnya.",
+      "subtopics": [
+        {
+          "id": "urban-and-regional-planning",
+          "titleId": "Perencanaan kota dan wilayah",
+          "explanationId": "Perencana menggunakan SIG untuk menyusun RTRW, RDTR, analisis kesesuaian lahan, dan pemantauan pelaksanaan rencana. Tumpang susun peta rencana dengan kondisi eksisting mengungkap konflik pemanfaatan ruang. Banyak pemerintah kota di Indonesia kini membangun basis data spasial perencanaan sendiri.",
+          "misconception": "Dikira SIG hanya dipakai saat penyusunan rencana, padahal juga krusial untuk pemantauan dan evaluasi pelaksanaan ruang."
+        },
+        {
+          "id": "agriculture-and-land-resources",
+          "titleId": "Pertanian dan sumber daya lahan",
+          "explanationId": "SIG mendukung pemetaan lahan sawah, penilaian kesesuaian tanaman, dan pemantauan musim tanam. Gabungan data iklim, tanah, dan citra satelit menghasilkan rekomendasi yang lebih tepat lokasi. Contoh Indonesia adalah pemantauan lahan pangan oleh Kementerian Pertanian.",
+          "misconception": null
+        },
+        {
+          "id": "health-and-spatial-epidemiology",
+          "titleId": "Kesehatan dan epidemiologi spasial",
+          "explanationId": "Analisis spasial membantu memetakan penyebaran penyakit, akses ke fasilitas kesehatan, dan penentuan lokasi layanan baru. Peta kepemunculan kasus dikombinasikan dengan data populasi untuk menghitung beban penyakit per wilayah. Tradisi ini berakar pada peta kolera John Snow pada abad ke-19.",
+          "misconception": "Umum dianggap peta penyebaran penyakit cukup berupa warna per wilayah administrasi, padahal agregasi berlebihan dapat menyembunyikan pola lokal."
+        },
+        {
+          "id": "disaster-management",
+          "titleId": "Manajemen kebencanaan",
+          "explanationId": "SIG dipakai pada seluruh siklus bencana: penilaian risiko, kesiapsiagaan, tanggap darurat, dan pemulihan. BNPB mengembangkan InaRISK untuk menghitung risiko bencana secara spasial, sementara daerah menyusun peta kawasan rawan bencana. Ketersediaan data yang tergeoreferensi menentukan kecepatan respons.",
+          "misconception": null
+        },
+        {
+          "id": "forestry-and-marine-fisheries",
+          "titleId": "Kehutanan serta kelautan dan perikanan",
+          "explanationId": "Pada kehutanan, SIG mendukung pemantauan tutupan hutan, perizinan kawasan, dan pencegahan kebakaran. Pada kelautan, digunakan untuk zonasi perairan, pemetaan potensi perikanan, dan batas wilayah laut. Kedua sektor ini sangat bergantung pada data multi waktu dari satelit.",
+          "misconception": "Sering disangka SIG sulit dipakai di laut karena tidak ada 'peta' padahal perairan justru kaya data tematik seperti batimetri, arus, dan zonasi."
+        }
+      ]
+    },
+    {
+      "topic_id": "gis-project-lifecycle",
+      "titleId": "Siklus Hidup Proyek SIG",
+      "introId": "Proyek SIG yang berhasil dijalankan seperti proyek rekayasa, dengan tahapan yang jelas dan terdokumentasi.",
+      "subtopics": [
+        {
+          "id": "problem-definition-and-user-needs",
+          "titleId": "Definisi masalah dan kebutuhan pengguna",
+          "explanationId": "Tahap awal menetapkan pertanyaan yang harus dijawab, pengguna akhir, dan keputusan yang akan diambil. Penilaian kebutuhan (user needs assessment) mengumpulkan kebutuhan data, output, dan kemampuan organisasi. Proyek yang melewatkan tahap ini sering menghasilkan produk cerdas namun tidak terpakai.",
+          "misconception": "Kesalahan lazim adalah langsung mencari data dan beroperasi perangkat lunak tanpa definisi masalah yang tuntas."
+        },
+        {
+          "id": "data-acquisition-and-evaluation",
+          "titleId": "Akuisisi dan evaluasi data",
+          "explanationId": "Data diperoleh dari sumber resmi, survei lapangan, penginderaan jauh, atau digitisasi, lalu dinilai mutunya. Evaluasi mencakup akurasi, kesesuaian skala, mutu atribut, dan batasan lisensi. Di Indonesia langkah ini termasuk memeriksa data IGN melalui InaGeoportal.",
+          "misconception": "Banyak praktisi mengambil data internet tanpa memeriksa tahun, skala, dan syarat pakai sehingga hasil analisis menjadi meragukan."
+        },
+        {
+          "id": "analysis-design",
+          "titleId": "Desain analisis",
+          "explanationId": "Desain analisis menetapkan metode, urutan operasi, dan parameter yang menjawab pertanyaan proyek. Rancangan yang baik memperhitungkan asumsi data, unit analisis, dan cara menguji sensitivitas hasil. Dokumentasi desain memudahkan reproduksi dan penilaian sejawat.",
+          "misconception": null
+        },
+        {
+          "id": "product-delivery",
+          "titleId": "Pelaporan dan penyerahan produk",
+          "explanationId": "Produk dapat berupa peta, laporan teknis, basis data, atau layanan web. Penyerahan mencakup dokumentasi metadata, pelatihan pengguna, dan arsip data. Keberhasilan diukur dari apakah pengguna benar-benar memakai produk untuk keputusan.",
+          "misconception": null
+        },
+        {
+          "id": "maintenance-updating-and-costing",
+          "titleId": "Pemeliharaan, pemutakhiran, dan pembiayaan",
+          "explanationId": "Data spasial menua dengan cepat sehingga perlu jadwal pemutakhiran dan penanggung jawab jelas. Pembiayaan mencakup biaya data, tenaga, infrastruktur, dan pelatihan, bukan hanya lisensi perangkat lunak. Proyek tanpa rencana pemeliharaan biasanya mati setelah berkas pertama selesai.",
+          "misconception": "Sering dianggap proyek SIG selesai saat produk diserahkan, padahal siklus justru baru dimulai pada fase pemeliharaan."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatial-data-infrastructure-concept",
+      "titleId": "Konsep Infrastruktur Data Spasial",
+      "introId": "SDI menjelaskan bagaimana data spasial ditata agar dapat dibagi lintas lembaga, dan Indonesia punya kerangka hukumnya sendiri.",
+      "subtopics": [
+        {
+          "id": "sdi-components-data-metadata-clearinghouse",
+          "titleId": "Komponen SDI: data, metadata, dan clearinghouse",
+          "explanationId": "SDI tersusun atas data rujukan, metadata yang mendeskripsikan data, dan clearinghouse atau katalog daring sebagai jantung pencarian. Ditambah standar, kebijakan, dan kelembagaan, komponen ini memungkinkan data dibagikan secara efisien. Tanpa metadata, data tercepat pun sulit ditemukan dan dipercaya.",
+          "misconception": "Umum dianggap SDI sama dengan satu situs unduh data padahal yang dibangun adalah kerangka kelembagaan dan standar lintas lembaga."
+        },
+        {
+          "id": "metadata-standards-and-catalogs",
+          "titleId": "Standar metadata dan katalog",
+          "explanationId": "Standar metadata seperti ISO 19115 menetapkan unsur wajib seperti judul, tanggal, skala, sistem koordinat, dan kontak penyedia. Katalog menyimpan metadata agar data dapat dicari berdasarkan lokasi, tema, dan organisasi. Indonesia menerapkan standar nasional yang selaras dengan ISO untuk IGN.",
+          "misconception": null
+        },
+        {
+          "id": "ign-informasi-geospasial-nasional",
+          "titleId": "IGN (Informasi Geospasial Nasional)",
+          "explanationId": "IGN adalah rujukan tunggal informasi geospasial Indonesia yang ditetapkan berdasarkan UU No. 4/2011 dan dikelola BIG. IGN mencakup data rujukan seperti peta dasar, batas wilayah, dan tematik nasional. Keberadaan IGN menyatukan acuan sehingga data antar lembaga dapat dibandingkan.",
+          "misconception": "Sering disangka IGN adalah aplikasi peta, padahal IGN adalah himpunan data rujukan tunggal beserta ketentuan penggunaannya."
+        },
+        {
+          "id": "jign-network-and-geoportal-nodes",
+          "titleId": "Jaringan JIGN dan simpul geoportal",
+          "explanationId": "JIGN adalah jejaring penyelenggaraan yang menghubungkan produsen dan pengguna informasi geospasial dari pusat hingga daerah melalui simpul geoportal. Setiap lembaga mengelola datanya sendiri namun membuka akses melalui layanan web standar. InaGeoportal menjadi pintu masuk yang menyatukan simpul-simpul tersebut.",
+          "misconception": null
+        },
+        {
+          "id": "institutional-framework-of-uu-no-4-2011",
+          "titleId": "Kerangka kelembagaan UU No. 4 Tahun 2011",
+          "explanationId": "UU No. 4/2011 menetapkan prinsip penyelenggaraan informasi geospasial, peran BIG sebagai lembaga pengampu, dan kewajiban penyelenggara melaksanakan standar nasional. UU ini menjadi dasar legitimasi kerja sama data lintas kementerian dan daerah. Memahaminya penting agar praktik SIG selaras dengan regulasi.",
+          "misconception": "Kesalahan umum adalah mengira keputusan teknis bebas regulasi, padahal produksi dan distribusi data di Indonesia tunduk pada kerangka UU No. 4/2011."
+        }
+      ]
+    },
+    {
+      "topic_id": "careers-and-the-indonesian-ecosystem",
+      "titleId": "Karier dan Ekosistem Indonesia",
+      "introId": "Topik penutup memetakan peran profesi, jalur karier, dan praktik nyata memakai ekosistem data nasional.",
+      "subtopics": [
+        {
+          "id": "roles-analyst-technician-developer-manager",
+          "titleId": "Peran analis, teknisi, pengembang, dan manajer",
+          "explanationId": "Teknisi SIG menangani pengumpulan dan pemrosesan data, analis merancang dan menjalankan analisis, pengembang membangun aplikasi dan otomatisasi, sedangkan manajer mengelola program dan kelembagaan. Satu organisasi membutuhkan kombinasi keempat peran agar data mengalir menjadi keputusan. Mengetahui peran ini membantu mahasiswa menyusun jalur pengembangan diri.",
+          "misconception": "Sering dianggap semua pekerjaan SIG sama padahal kompetensi dan fokus harian antar peran berbeda jauh."
+        },
+        {
+          "id": "career-paths-in-government-and-industry",
+          "titleId": "Jalur karier di pemerintahan dan industri",
+          "explanationId": "Pemerintah pusat dan daerah membutuhkan tenaga SIG untuk penataan ruang, kebencanaan, pertanahan, dan statistik. Industri menyerap ahli SIG pada telekomunikasi, logistik, pertambangan, asuransi, dan teknologi lokasi. Start up berbasis peta di Indonesia juga berkembang mengikuti tuntutan layanan berbasis lokasi.",
+          "misconception": null
+        },
+        {
+          "id": "professional-certification-options",
+          "titleId": "Opsi sertifikasi profesional",
+          "explanationId": "Sertifikasi membuktikan kompetensi, misalnya skema sertifikasi kompetensi bidang pemetaan dan SIG dari lembaga sertifikasi profesi di Indonesia, sertifikat vendor untuk platform tertentu, serta sertifikasi internasional seperti GISP. Kampus juga mendorong sertifikasi operasional perangkat lunak. Mahasiswa sebaiknya memilih sertifikasi sesuai jalur karier yang dituju.",
+          "misconception": "Kesalahan umum adalah mengejar banyak sertifikasi tanpa arah padahal pemberi kerja menilai portofolio pekerjaan nyata sama pentingnya."
+        },
+        {
+          "id": "inageoportal-practice-for-users",
+          "titleId": "Praktik penggunaan InaGeoportal",
+          "explanationId": "Pengguna mempelajari cara mencari data berdasarkan tema dan wilayah, membaca metadata, dan memuat layanan WMS/WFS ke QGIS atau ArcGIS. Latihan ini menanamkan kebiasaan memakai data resmi dengan batasan penggunaan yang benar. Kemampuan ini adalah bekal wajib mahasiswa geospasial Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "local-government-gis-units",
+          "titleId": "Unit SIG pemerintah daerah",
+          "explanationId": "Banyak pemda membentuk unit atau tim informasi geospasial untuk mengelola data wilayah, mendukung perencanaan, dan menyediakan layanan publik. Unit ini bekerja dengan struktur data kelembagaan sesuai regulasi JIGN. Studi kasus di unit pemda memperlihatkan tantangan data, tenaga, dan pendanaan secara realistis.",
+          "misconception": "Sering dianggap pemda hanya konsumen data pusat padahal kini banyak pemda menjadi produsen data tematik wilayahnya sendiri."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Proyek QGIS pertama",
+      "task": "Buat proyek QGIS baru, muat minimal tiga lapisan (misalnya batas administrasi dari InaGeoportal, data titik dari CSV yang diberikan dosen, dan latar peta dasar), atur simbologi yang tepat, jalankan satu kueri atribut sederhana, lalu susun layout peta berjudul dengan unsur legenda, skala, dan sumber data. Kirim berkas proyek dan peta keluaran PDF."
+    },
+    {
+      "title": "Eksplorasi InaGeoportal dan metadata",
+      "task": "Pilih satu tema (misalnya kebencanaan atau pertanian), cari dua dataset pada InaGeoportal, bandingkan metadata keduanya (asal, tahun, skala, sistem koordinat, batasan pakai), lalu tulis satu halaman penilaian kesesuaian data untuk kasus yang ditetapkan."
+    },
+    {
+      "title": "Rancangan proyek SIG mini",
+      "task": "Susun proposal satu halaman untuk proyek SIG kecil di lingkungan kampus atau desa Anda: definisikan masalah dan pengguna, daftar kebutuhan data dan sumbernya, rancang analisis, tentukan output, dan buat rencana pemeliharaan. Presentasikan dalam 5 menit."
+    },
+    {
+      "title": "Pengambilan titik GPS di lapangan",
+      "task": "Rekam minimal 10 titik fasilitas di sekitar kampus menggunakan GPS atau aplikasi seluler, ekspor ke format GPV/CSV, muat ke QGIS, georeferensikan sesuai sistem koordinat yang benar, dan buat peta sederhana dengan atribut nama dan jenis fasilitas."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Sebutkan lima komponen SIG dan jelaskan mengapa data serta prosedur sering menjadi titik lemah implementasi.", "type": "konsep"},
+    {"q": "Jelaskan hubungan IGN, JIGN, dan InaGeoportal dalam kerangka SDI Indonesia beserta peran UU No. 4 Tahun 2011.", "type": "esai"},
+    {"q": "Apa perbedaan data geografis dan data spasial, serta mengapa georeferensi dianggap kewajiban pada setiap dataset?", "type": "konsep"},
+    {"q": "Uraikan tahapan siklus hidup proyek SIG bila diterapkan pada kasus pemetaan batas desa, dari definisi masalah hingga pemeliharaan.", "type": "esai"},
+    {"q": "Pada peta berskala 1:50.000 jarak dua desa terukur 12 cm. Berapa jarak sebenarnya dalam kilometer?", "type": "numerik"}
+  ],
+  "commonMistakes": [
+    "Menganggap SIG hanya perangkat lunak peta dan mengabaikan komponen data, manusia, serta prosedur.",
+    "Menggambar peta di CAD lalu menyebutnya analisis SIG padahal belum ada struktur data spasial dan operasi analisis.",
+    "Memuat data dari internet tanpa memeriksa sistem koordinat, skala, tahun, dan batasan penggunaan.",
+    "Melewatkan metadata sehingga data sulit ditemukan kembali dan mutunya tidak dapat dinilai.",
+    "Menyelesaikan proyek pada penyerahan peta tanpa rencana pemutakhiran sehingga basis data cepat usang."
+  ],
+  "conceptualSummary": "SIG adalah sistem terpadu perangkat keras, perangkat lunak, data, manusia, dan prosedur yang mengubah fenomena berlokasi menjadi informasi untuk keputusan. Perjalanan sejarahnya dari CGIS, era desktop, open source, hingga era awan menunjukkan pergeseran dari alat inventarisasi menjadi ekosistem layanan. Nilai SIG terletak pada rantai fungsi input, kelola, analisis, dan output yang dirancang mengikuti siklus hidup proyek. Di Indonesia, kerangka UU No. 4/2011 dengan IGN, JIGN, dan InaGeoportal menyediakan fondasi data rujukan dan kerja sama lintas lembaga. Mahasiswa yang menguasai konsep, praktik alat, dan ekosistem kelembagaan ini siap berkontribusi pada sektor publik maupun industri.",
+  "textbooks": [
+    "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "DeMers, M. N. (2009). Fundamentals of Geographic Information Systems (4th ed.). Wiley.",
+    "Heywood, I., Cornelius, S., & Carver, S. (2011). An Introduction to Geographical Information Systems (4th ed.). Pearson.",
+    "Burrough, P. A., & McDonnell, R. A. (1998). Principles of Geographical Information Systems. Oxford University Press."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS Pro",
+    "ArcGIS Online",
+    "Google Earth",
+    "InaGeoportal"
+  ],
+  "competenciesId": [
+    "Mengoperasikan SIG desktop untuk proyek dasar",
+    "Menjelaskan komponen dan sejarah SIG secara akurat",
+    "Mengidentifikasi solusi SIG untuk persoalan sektor tertentu",
+    "Bernavigasi dalam ekosistem geospasial Indonesia",
+    "Merencanakan proyek SIG kecil dari awal hingga akhir"
+  ],
+  "finalCompetency": "Mahasiswa mampu mendefinisikan, mengoperasikan, dan merancang proyek SIG dasar secara utuh sambil bernavigasi dalam ekosistem geospasial nasional Indonesia."
+}

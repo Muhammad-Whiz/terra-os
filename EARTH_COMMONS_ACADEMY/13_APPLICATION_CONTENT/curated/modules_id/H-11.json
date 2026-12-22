@@ -1,0 +1,363 @@
+{
+  "code": "H-11",
+  "title": "Land Use and Land Cover Change (Perubahan Penggunaan Lahan)",
+  "nameId": "Perubahan Penggunaan dan Penutupan Lahan (LUCC)",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "Postgraduate/advanced",
+  "semester": "Typically Semester 6-7",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah lanjutan geografi lingkungan ini memperlakukan perubahan penggunaan dan penutupan lahan (LUCC) sebagai bidang sains dengan relevansi Indonesia yang sangat kuat. Mahasiswa membedakan konsep penggunaan lahan dari penutupan lahan secara presisi, lalu menganalisis pendorongnya dari penyebab proksimat hingga gaya underlying demografis, ekonomi, teknologi, dan kelembagaan. Transisi penggunaan lahan termasuk hipotesis forest transition dan intensifikasi Boserup menjadi kerangka memahami dinamika deforestasi tropis: pembukaan rakyat versus korporasi, ekspansi sawit, dan konversi berbasis kebakaran pada gambut. Ekspansi perkotaan Jabodetabek menjadi kasus permukiman. Pendekatan pemodelan seperti rantai Markov dan otomata seluler diperkenalkan bersama pemikiran skenario. Mata kuliah ditutup dengan keterkaitan LUCC-karbon, kebutuhan klasifikasi untuk studi perubahan, dan evaluasi intervensi kebijakan atas lintasan lahan.",
+  "deepIntroduction": "Perubahan penggunaan dan penutupan lahan adalah antarmuka utama antara aktivitas manusia dan sistem Bumi: hampir semua persoalan lingkungan global dari emisi karbon, biodiversitas, air, hingga pangan melintasi lahan yang berubah. Bidang LUCC berkembang dari program riset internasional yang menuntut presisi konsep: land cover adalah penutupan biofisik permukaan seperti hutan dan lahan basah, sedangkan land use adalah keputusan fungsi dan pengelolaan seperti perkebunan dan permukiman. Kerangka pendorongnya memisahkan penyebab proksimat yang langsung mengubah lahan dari gaya underlying yang menggerakkannya, sehingga analisis tidak berhenti pada deskripsi alih-alih menelusuri kekuatan struktural. Bagi Indonesia, LUCC bukan studi akademik semata: deforestasi, ekspansi sawit, kebakaran gambut, dan ekspansi Jabodetabek menempatkan negara ini di pusat debat global tentang lahan.\n\nMata kuliah ini memperlakukan LUCC dengan disiplin sains: data yang dapat diulang dari arsip satelit, matriks transisi yang mengukur perubahan antar kelas, pemodelan Markov-CA yang memproyeksikan lintasan, dan skenario yang memisahkan kemungkinan dari kepastian. Mahasiswa dilatih membaca bukti deforestasi secara kritis, termasuk membedakan pola pembukaan rakyat dan korporasi, mengenali peran rantai kayu, pulp, dan perkebunan, serta mengevaluasi kebijakan seperti moratorium, zonasi, dan sertifikasi atas lintasan yang teramati. Keterkaitan LUCC dengan akuntansi karbon dan kebutuhan klasifikasi MRV REDD+ menjadikan keterampilan klasifikasi dan akurasi dari mata kuliah penginderaan jauh menjadi prasyarat nyata. Lulusan diharapkan mampu membangun akun lahan, menyusun skenario perencanaan, dan menilai kebijakan berbasis bukti lintasan yang terukur.",
+  "objectivesId": [
+    "Membedakan konsep penggunaan lahan dan penutupan lahan secara presisi",
+    "Menganalisis penyebab proksimat dan gaya underlying perubahan lahan",
+    "Menjelaskan transisi penggunaan lahan termasuk forest transition",
+    "Menafsirkan dinamika deforestasi dan sawit Indonesia secara kritis",
+    "Menerapkan dasar pemodelan Markov dan otomata seluler",
+    "Menghubungkan LUCC dengan emisi karbon dan evaluasi kebijakan"
+  ],
+  "prerequisitesId": [
+    "Sistem Lingkungan (H-01)",
+    "Klasifikasi Citra dan Penilaian Akurasi (G-07)",
+    "Pengelolaan Sumber Daya Alam (H-07)"
+  ],
+  "conceptsId": [
+    {"term": "Penggunaan lahan", "en": "Land use", "def": "Fungsi dan pengelolaan yang diberikan manusia pada lahan seperti sawah, perkebunan, dan permukiman."},
+    {"term": "Penutupan lahan", "en": "Land cover", "def": "Penutupan biofisik permukaan bumi seperti hutan, rumput, air, dan lahan gundul yang dapat diamati dari citra."},
+    {"term": "Pendorong proksimat", "en": "Proximate driver", "def": "Penyebab langsung yang mengubah permukaan lahan seperti perluasan lahan, pemanenan, dan pembangunan infrastruktur."},
+    {"term": "Gaya underlying", "en": "Underlying driver", "def": "Kekuatan struktural yang menggerakkan perubahan seperti demografi, ekonomi, teknologi, kelembagaan, dan budaya."},
+    {"term": "Transisi penggunaan lahan", "en": "Land use transition", "def": "Pergeseran lintasan penggunaan lahan jangka panjang seperti dari ekspansi frontir menuju intensifikasi atau pemulihan hutan."},
+    {"term": "Forest transition", "en": "Forest transition", "def": "Peralihan lintasan negara dari kehilangan hutan menuju perluasan hutan yang menyertai perubahan struktural ekonomi."},
+    {"term": "Frontir sawit", "en": "Oil palm frontier", "def": "Zona ekspansi perkebunan sawit yang bergerak ke wilayah hutan dan lahan masyarakat dengan dinamika tenurial tersendiri."},
+    {"term": "Konversi berbasis kebakaran", "en": "Fire-driven conversion", "def": "Perubahan lahan yang dilakukan atau dipercepat dengan kebakaran, terutama pada gambut di musim kemarau ekstrem."},
+    {"term": "Peri-urbanisasi", "en": "Peri-urbanisation", "def": "Perubahan wilayah pinggiran kota dari lahan pertanian menjadi permukiman dan fungsi perkotaan yang campuran."},
+    {"term": "Rantai Markov", "en": "Markov chain", "def": "Model probabilistik yang memproyeksikan perubahan kelas lahan menggunakan matriks probabilitas transisi antar periode."},
+    {"term": "Otomata seluler", "en": "Cellular automata (CA)", "def": "Model spasial yang memperbarui status sel berdasar aturan lingkungan tetangga sehingga pola ruang tumbuh dari interaksi lokal."},
+    {"term": "MRV", "en": "Measuring, Reporting, Verification", "def": "Sistem pengukuran, pelaporan, dan verifikasi emisi dan aksi mitigasi seperti pada REDD+ yang menuntut klasifikasi lahan yang andal."}
+  ],
+  "theoriesId": [
+    "Kerangka land change science: perubahan lahan dianalisis sebagai sistem manusia-lingkungan yang menautkan pengamatan satelit, pendorong, dan kelembagaan pada skala berganda.",
+    "Teori forest transition: kehilangan hutan negara bergerak sepanjang kurva pembangunan dan bisa berbalik ketika ekonomi berubah struktur serta lahan pertanian menyempit.",
+    "Teori intensifikasi Boserup: pertumbuhan penduduk mendorong intensifikasi pertanian alih-alih selalu ekspansi lahan, dengan konsekuensi buruh dan modal yang berbeda.",
+    "Pemodelan Markov-CA: kombinasi probabilitas transisi dengan aturan lingkungan sel menghasilkan proyeksi spasial yang dapat diuji dan diverifikasi terhadap data.",
+    "Ekologi politik deforestasi: pembukaan lahan dipahami sebagai hasil relasi kekuasaan, kebijakan, dan pasar, bukan sekadar reaksi demografi atau kemiskinan."
+  ],
+  "applicationsId": [
+    "Akun lahan nasional dan provinsi",
+    "Penyusunan level referensi REDD+",
+    "Analisis skenario perencanaan spasial",
+    "Skrining risiko deforestasi untuk rantai pasok"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Peri-urbanisasi Jabodetabek",
+      "location": "Jabodetabek (terutama Bekasi, Bogor, Depok)",
+      "detail": "Ekspansi permukiman Jabodetabek mengonversi sawah dan lahan terbuka menjadi hunian dan komersial pada pinggiran seperti Bekasi dan Bogor, dipicu pengembang, harga lahan, dan perpanjangan infrastruktur. Polanya menunjukkan fungsi campuran peri-urban dengan pasar lahan dan spekulasi yang menekan lahan sawah produktif di dataran aluvial. Kasus ini menjadi laboratorium klasik analisis transisi lahan perkotaan Indonesia."
+    },
+    {
+      "title": "Frontir ekspansi sawit Kalimantan Barat dan Tengah",
+      "location": "Kalimantan Barat (misalnya Ketapang) dan Kalimantan Tengah",
+      "detail": "Frontir perkebunan sawit bergerak dari Sumatera menuju Kalimantan Barat dan Tengah lalu Papua dengan pola kombinasi perusahaan besar, plasma, dan sawit rakyat yang tumpang tindih dengan hutan dan lahan adat. Ekspansi ini menautkan kebijakan izin, pasar global, dan tenurial sehingga dinamika deforestasinya berlapis. Analisis time series citra memetakan bagaimana frontir bergerak dari tepi jalan dan kawasan yang telah dibuka."
+    },
+    {
+      "title": "Konversi gambut berbasis kebakaran Kalimantan Tengah",
+      "location": "Kawasan ex-MRAP, Kalimantan Tengah",
+      "detail": "Pada musim kemarau ekstrem seperti El Nino 2015, lahan gambut yang dikeringkan oleh saluran warisan proyek megah terbakar luas sehingga tutupan berubah secara permanen pada banyak zona. Kebakaran tidak hanya mengubah penutupan lahan sekaligus memancarkan karbon gambut yang tersimpan berabad-abad. Kasus ini menunjukkan interaksi antara sejarah drainase, iklim global, dan keputusan lahan lokal."
+    },
+    {
+      "title": "Evaluasi peta moratorium terhadap pembukaan teramati",
+      "location": "Nasional (peta indikatif penundaan izin)",
+      "detail": "Peta indikatif moratorium hutan alam primer dan gambut dapat dibandingkan dengan pembukaan yang teramati dari arsip satelit untuk menguji sejauh mana instrumen kebijakan menahan konversi. Analisisnya menilai pembukaan yang terjadi di dalam maupun di luar peta beserta pencabutan dan pengecualian izin. Latihan evaluasi semacam ini menjadi contoh nyata penilaian kebijakan berbasis lintasan lahan."
+    }
+  ],
+  "internationalExample": "Transisi hutan pada Eropa Barat dan Amerika Serikat menjadi contoh klasik hipotesis Mather: setelah deforestasi panjang untuk pertanian dan industri, hutan kembali meluas ketika pertanian berpindah ke frontir dan efisiensi meningkat. Kasus ini menjadi kerangka perbandingan bagi debat apakah Indonesia sudah mendekati titik transisi hutan.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Fondasi sains LUCC",
+      "introId": "Presisi konsep, data, dan skala menjadi fondasi agar analisis perubahan lahan dapat diuji dan dibandingkan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Definisi penggunaan lahan versus penutupan lahan",
+          "explanationId": "Land cover menggambarkan penutupan biofisik yang dapat diamati seperti hutan dan air, sedangkan land use menggambarkan fungsi dan pengelolaan manusia seperti sawah dan perkebunan. Satu penutupan bisa menopang beberapa penggunaan dan sebaliknya sehingga pemetaan yang baik menyebut kelasnya secara jelas. Menjahit kedua konsep menjadi dasar komunikasi antara penginderaan jauh dan analisis sosial.",
+          "misconception": "Kesalahan umum adalah memakai istilah land use dan land cover bergantian tanpa presisi; perbedaannya menentukan desain kelas, metode klasifikasi, dan interpretasi data."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Program riset LUCC dan GLP",
+          "explanationId": "Program riset LUCC pada 1990-an membangun komunitas yang menautkan pengamatan satelit dengan analisis pendorong, kemudian berlanjut ke Global Land Programme yang memperluas fokus ke sistem lahan dan telecoupling. Warisannya adalah kerangka konsep dan protokol yang dipakai riset global. Mahasiswa perlu mengenal genealogi ini agar tidak mengulang perselisihan yang sudah tuntas.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Sumber data dan kebutuhan klasifikasi",
+          "explanationId": "Studi perubahan lahan bertumpu pada arsip satelit multitemporal, peta nasional tutupan lahan, data administratif, dan survei lapangan. Kebutuhan klasifikasi menuntut skema kelas yang konsisten antar waktu agar perubahan tidak bercampur perbedaan definisi. Kualitas akurasi menjadi penentu keandalan matriks transisi yang dihitung.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Masalah skala dan unit analisis",
+          "explanationId": "Temuan perubahan lahan sensitif terhadap skala piksel, batas unit analisis, dan modifiable areal unit problem sehingga hasil pada skala kabupaten bisa berbeda dari skala piksel. Pilihan unit menentukan pola yang tampak dan pendorong yang terdeteksi. Praktik baik adalah melaporkan analisis pada lebih dari satu skala dan menyebut sensitivitasnya.",
+          "misconception": "Kesalahan umum adalah menganggap hasil perubahan lahan tak berubah terhadap skala; agregasi unit analisis dapat mengubah kesimpulan secara sistematis."
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Pendorong perubahan",
+      "introId": "Analisis pendorong memisahkan penyebab langsung dari kekuatan struktural yang menggerakkannya.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Penyebab proksimat: ekspansi, pemanenan, infrastruktur",
+          "explanationId": "Penyebab proksimat yang diidentifikasi literatur global mencakup perluasan lahan pertanian dan permukiman, pemanenan kayu dan tambang, serta pembangunan infrastruktur seperti jalan yang membuka akses. Pada kasus Indonesia, ekspansi perkebunan dan infrastruktur menjadi pendorong proksimat yang menonjol pada frontir. Identifikasi proksimat menjadi titik mulai penelusuran kekuatan yang lebih dalam.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Gaya underlying demografis, ekonomi, teknologi",
+          "explanationId": "Gaya underlying mencakup demografi dan migrasi, permintaan komoditas dan harga global, serta teknologi pertanian dan transportasi yang mengubah kelayakan ekspansi. Pada frontir sawit, harga global dan permintaan pasar menjadi gaya yang menggerakkan pemberian izin dan penanaman rakyat. Analisis yang baik menautkan gaya ini dengan bukti empiris yang terukur, bukan asumsi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Pendorong kelembagaan dan kebijakan",
+          "explanationId": "Kelembagaan dan kebijakan seperti peraturan perizinan, desentralisasi, moratorium, dan program transmigrasi memengaruhi siapa yang boleh mengubah lahan dan dengan biaya apa. Perubahan regulasi dapat mengubah lintasan lahan secara cepat sehingga menjadi variabel penting pada analisis lintasan. Kebijakan yang kontradiktif antarsektor menjadi sumber ambiguitas yang dieksploitasi pelaku.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Interaksi pendorong dan umpan balik",
+          "explanationId": "Pendorong bekerja berinteraksi: jalan yang dibangun menurunkan biaya transportasi yang mendorong migrasi dan harga lahan sehingga mempercepat konversi. Umpan balik seperti degradasi lahan yang memaksa perpindahan pertanian juga menggerakkan lintasan. Pemahaman interaksi ini menjelaskan mengapa model satu pendorong jarang cukup menjelaskan perubahan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Transisi penggunaan lahan",
+      "introId": "Teori transisi menawarkan lintasan umum yang dapat diuji terhadap data Indonesia secara kritis.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Hipotesis forest transition",
+          "explanationId": "Hipotesis forest transition menyatakan bahwa negara bergerak dari fase kehilangan hutan menuju fase pemulihan ketika struktur ekonomi berubah dan lahan pertanian menyempit. Pemulihan bisa bersumber regenerasi alami maupun penanaman yang mengganti hutan alam dengan monokultur. Memeriksa kualitas pemulihan menjadi penting agar transisi tidak dirayakan semu.",
+          "misconception": "Kesalahan umum adalah menganggap bertambahnya luas hutan secara total sebagai transisi sejati; penambahan dari perkebunan tidak meniru fungsi hutan alam yang hilang."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Intensifikasi pertanian Boserup",
+          "explanationId": "Teori Boserup menyatakan pertumbuhan penduduk mendorong intensifikasi pengolahan lahan alih-alih selalu memperluas areal, dengan perubahan teknologi, buruh, dan modal. Pada sawah dan hortikultura Jawa intensifikasi panen menjadi contoh yang kuat. Teori ini menawarkan jalur menjaga pangan tanpa ekspansi frontir namun menuntut dukungan input yang berkelanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Lintasan dan fakta terstiling",
+          "explanationId": "Studi lintasan menggabungkan pola empiris yang berulang lintas negara menjadi fakta terstiling (stylised facts) seperti hubungan jalan-ekspansi dan harga lahan-konversi. Fakta terstiling memandu hipotesis riset tanpa menyeragamkan konteks lokal. Kecermatan menilai kapan pola berlaku dan kapan tidak menjadi kemampuan inti analisis.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Debat transisi di Indonesia",
+          "explanationId": "Debat transisi hutan Indonesia menilai apakah penurunan deforestasi pada dekade terakhir menandai peralihan lintasan atau hasil sementara stok hutan alam yang menyusut dan sirkulasi izin. Penambahan tutupan dari hutan tanaman dan perkebunan memperumit pengukuran transisi sejati. Debat ini menuntut data yang memisahkan hutan alam dari hutan tanaman.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Dinamika deforestasi tropis",
+      "introId": "Deforestasi tropis Indonesia berlangsung dengan pola yang berbeda antara pembukaan rakyat dan korporasi serta antara lahan mineral dan gambut.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Pola pembukaan rakyat versus korporasi",
+          "explanationId": "Pembukaan rakyat berlangsung bertahap mengikuti jalan dan pasar lokal dengan pola mosaik, sedangkan pembukaan korporasi berlangsung besar serentak mengikuti izin dan modal. Pola yang berbeda ini menghasilkan konsekuensi ekologis dan kelembagaan yang berbeda pula. Membedakan pola menjadi penting untuk merancang kebijakan yang tepat sasaran.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Frontir ekspansi sawit",
+          "explanationId": "Frontir sawit bergerak dari Sumatera menuju Kalimantan dan Papua dengan kombinasi perusahaan, plasma, dan sawit rakyat yang menumpuk pada lahan berizin dan tak berizin. Ekspansi menautkan harga global, kelembagaan izin, dan tenurial adat sehingga analisisnya menuntut lensa berlapis. Pemetaan time series menjadi alat utama mengikuti pergerakan frontir.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Konversi gambut berbasis kebakaran",
+          "explanationId": "Pada gambut yang dikeringkan, kebakaran menjadi mekanisme konversi cepat pada musim kemarau ekstrem seperti El Nino 2015 di Kalimantan Tengah. Kebakaran mengubah tutupan secara permanen sekaligus memancarkan karbon besar. Analisisnya menautkan sejarah drainase, iklim global, dan keputusan lahan lokal dalam satu sistem.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Rantai kayu, pulp, dan perkebunan",
+          "explanationId": "Deforestasi sering berlangsung bertingkat: penebangan kayu menurunkan nilai hutan, konsesi pulp mengeksploitasi sisa biomassa, lalu perkebunan menutup lahan yang telah terbuka. Rantai ini menjelaskan mengapa pembukaan yang tampak rakyat kadang menutupi tahap korporasi sebelumnya. Menelusuri rantai menjadi kunci membaca pendorong struktural pembukaan.",
+          "misconception": "Kesalahan umum adalah membaca pembukaan lahan sebagai keputusan lokal yang terpisah; rantai kayu-pulp-perkebunan menunjukkan bahwa banyak pembukaan rakyat terjadi setelah lahan dibuka aktor lain."
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Ekspansi lahan perkotaan",
+      "introId": "Ekspansi kota menjadi bentuk perubahan lahan yang paling permanen pada lanskap aluvial produktif Indonesia.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Konversi peri-urban Jabodetabek",
+          "explanationId": "Konversi peri-urban Jabodetabek mengalihkan sawah dan lahan terbuka pada pinggiran Bekasi, Bogor, dan Depok menjadi permukiman serta komersial yang dipicu pengembang, harga lahan, dan infrastruktur. Polanya menampilkan fungsi campuran dengan pasar lahan yang spekulatif. Kasus ini menjadi basis analisis transisi lahan perkotaan yang kuat karena data multitemporalnya kaya.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pola fungsional dan morfologis",
+          "explanationId": "Pola ekspansi perkotaan dibedakan menjadi fungsional (perubahan fungsi lahan dan ekonomi) dan morfologis (bentuk ruang seperti lini, lepas, dan infill). Pemetaan morfologi membantu mengenali tahap ekspansi dan implikasi layanan publiknya. Analisis kedua pola menautkan citra satelit dengan observasi lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Pasar lahan dan spekulasi",
+          "explanationId": "Pasar lahan peri-urban dikuasai spekulasi yang membuat lahan ditahan kosong menunggu kenaikan harga sehingga konversi terjadi tidak merata. Spekulasi juga menggerus akses petani terhadap lahan dan menekan produksi pangan peri-urban. Analisis pasar lahan menuntut data harga, izin, dan bentuk kepemilikan yang sering tidak terdokumentasi rapi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Implikasi hilangnya lahan pertanian",
+          "explanationId": "Hilangnya lahan sawah pada dataran aluvial menurunkan kapasitas produksi pangan lokal dan memaksa pertanian berpindah ke lahan marginal yang lebih rentan degradasi. Konversi juga mengurangi fungsi hidrologis resapan yang memperberabat banjir perkotaan. Kebijakan perlindungan lahan pertanian berkelanjutan menjadi respons yang diuji pada berbagai daerah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Pemodelan LUCC",
+      "introId": "Pemodelan menjadikan analisis perubahan lahan dapat memproyeksikan lintasan dan menguji skenario secara eksplisit.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Pemodelan transisi rantai Markov",
+          "explanationId": "Model Markov menggunakan matriks probabilitas transisi dari dua tanggal peta untuk memproyeksikan luas kelas pada periode berikutnya dengan asumsi kesinambungan pendorong. Kelemahan utamanya adalah ketiadaan lokasi spasial sehingga perlu digabungkan dengan komponen spasial. Transparansi asumsi menjadi kewajiban saat memakai hasil proyeksi.",
+          "misconception": "Kesalahan umum adalah memperlakukan proyeksi Markov sebagai prediksi kepastian; model hanya memindahkan pola historis dan sensitif terhadap perubahan kebijakan."
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Otomata seluler dan aturan lingkungan",
+          "explanationId": "Otomata seluler memperbarui status sel berdasar aturan lingkungan tetangga dan lapisan kesesuaian sehingga pola ruang seperti band komersial dan frontir dapat tumbuh dari interaksi lokal. Kombinasi Markov-CA menjadi standar pemodelan perubahan lahan pada literatur. Penetapan aturan tetangga memengaruhi bentuk hasil sehingga harus diuji dan didokumentasikan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Konstruksi skenario",
+          "explanationId": "Skenario dibangun sebagai kombinasi asumsi pendorong yang koheren seperti skenario kebijakan ketat versus ekspansi pasar untuk menjelajahi alternatif lintasan. Skenario memisahkan kemungkinan dari kepastian sehingga komunikasinya jujur kepada pengambil keputusan. Praktik baik menyertakan narasi kelembagaan di samping lapisan data spasial.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Kalibrasi dan validasi model",
+          "explanationId": "Kalibrasi menyetel parameter model terhadap periode historis sementara validasi menguji proyeksi terhadap data periode yang tidak dipakai kalibrasi. Ukuran kesesuaian seperti figure of merit menilai kualitas lokasi dan kuantitas proyeksi. Tanpa validasi yang jujur, hasil model berisiko dipakai sebagai klaim kepastian yang menyesatkan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "LUCC, karbon, dan kebijakan",
+      "introId": "Keterkaitan LUCC dengan karbon dan evaluasi kebijakan menjadikan studi lahan relevan bagi targets iklim dan rantai pasok.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Akuntansi emisi LUCC",
+          "explanationId": "Emisi dari perubahan lahan dihitung dengan menggabungkan perubahan tutupan, stok karbon per kelas, dan faktor emisi seperti oksidasi gambut. Ketidakpastian terbesar muncul pada stok karbon dan data kebakaran sehingga laporan harus menyebut rentangnya. Akuntansi yang baik menautkan peta perubahan dengan pengukuran lapangan yang terkalibrasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Kebutuhan klasifikasi MRV REDD+",
+          "explanationId": "Sistem MRV REDD+ menuntut klasifikasi tutupan lahan yang konsisten antar waktu dan terverifikasi agar level referensi emisi dapat dipertanggungjawabkan. Kebutuhan ini menuntut skema kelas yang memisahkan hutan alam, hutan tanaman, dan perkebunan secara jelas. Keterampilan klasifikasi dan penilaian akurasi menjadi prasyarat kerja MRV.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Intervensi kebijakan: moratorium, zonasi, sertifikasi",
+          "explanationId": "Kebijakan lahan berintervensi lewat moratorium izin, penegakan zonasi tata ruang, dan sertifikasi keberlanjutan yang bekerja pada jalur berbeda. Efektivitasnya berbeda antara pendorong korporasi dan rakyat sehingga kombinasi kebijakan sering diperlukan. Analisis kebijakan yang baik menguji tiap instrumen terhadap lintasan teramati, bukan klaim keberhasilannya.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Evaluasi efek kebijakan pada lintasan",
+          "explanationId": "Evaluasi efek kebijakan membandingkan lintasan lahan yang teramati dengan kontrafaktual yang diestimasi melalui metode seperti perbedaan-dalam-perbedaan atau pematching spasial. Tantangan utamanya adalah memisahkan efek kebijakan dari perubahan harga dan iklim yang bekerja bersamaan. Evaluasi yang kredibel menjadi dasar perbaikan kebijakan dan pelaporan komitmen internasional.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menghitung matriks transisi dari peta dua tanggal",
+      "task": "Ambil dua peta tutupan lahan yang konsisten untuk satu wilayah pada dua tahun berbeda, hitung matriks transisi antar kelas dengan cross-tabulation di QGIS atau R, dan tulis interpretasi perubahan terbesar beserta catatan akurasi peta."
+    },
+    {
+      "title": "Proyeksi Markov-CA untuk satu kabupaten",
+      "task": "Gunakan matriks transisi dan lapisan kesesuaian (jarak jalan, kota, elevasi) untuk menjalankan proyeksi Markov-CA sederhana pada satu kabupaten, bandingkan hasil dengan validasi pada periode yang dikenal, lalu tulis skenario proyeksi terkait kebijakan."
+    },
+    {
+      "title": "Memetakan ekspansi sawit dari deret waktu",
+      "task": "Gunakan Google Earth Engine untuk membentuk peta ekspansi perkebunan sawit pada satu frontir dari deret waktu citra, pisahkan pola blok korporasi dan mosaik rakyat, lalu tulis analisis pola frontirnya."
+    },
+    {
+      "title": "Evaluasi peta moratorium terhadap pembukaan teramati",
+      "task": "Bandinkan pembukaan lahan yang teramati pada periode moratorium dengan peta indikatif penundaan izin, hitung luasan pembukaan di dalam dan di luar peta, lalu tulis evaluasi efektivitas instrumen beserta keterbatasan data."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan presisi antara land use dan land cover serta implikasinya bagi desain klasifikasi dan interpretasi data perubahan lahan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan penyebab proksimat dan gaya underlying dalam LUCC serta bagaimana keduanya berinteraksi pada kasus deforestasi Indonesia?",
+      "type": "konsep"
+    },
+    {
+      "q": "Diberikan matriks probabilitas transisi: hutan ke hutan 0,9 dan hutan ke lahan pertanian 0,1; lahan pertanian ke pertanian 0,95 dan ke hutan 0,05. Untuk luas awal hutan 800 ha dan pertanian 200 ha, hitung luas tiap kelas setelah satu periode dan jelaskan asumsi modelnya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Tafsirkan bukti deforestasi dan ekspansi sawit Indonesia secara kritis dengan membedakan pola pembukaan rakyat dan korporasi serta peran rantai kayu-pulp-perkebunan.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi efek kebijakan moratorium, zonasi tata ruang, dan sertifikasi terhadap lintasan lahan Indonesia, termasuk tantangan metode evaluasi kontrafaktualnya.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Memakai istilah land use dan land cover bergantian tanpa presisi sehingga skema kelas dan interpretasi menjadi campur aduk.",
+    "Menganggap hasil klasifikasi dua tanggal langsung menjadi matriks transisi tanpa memperhatikan konsistensi skema kelas dan akurasi tiap peta.",
+    "Memperlakukan proyeksi Markov-CA sebagai prediksi kepastian tanpa menyebut asumsi, kalibrasi, dan validasinya.",
+    "Membaca pembukaan lahan rakyat sebagai pendorong utama tanpa menelusuri rantai kayu, pulp, dan perkebunan yang mendahuluinya.",
+    "Menilai keberhasilan kebijakan lahan dari klaim administratif alih-alih dari lintasan teramati beserta analisis kontrafaktual."
+  ],
+  "conceptualSummary": "LUCC menjadi sains yang menautkan pengamatan satelit, analisis pendorong, dan pemodelan lintasan dalam kerangka land change science yang presisi konsepnya. Teori transisi hutan dan intensifikasi Boserup memberi kerangka lintasan yang harus diuji terhadap bukti Indonesia yang berlapis: pembukaan rakyat dan korporasi, frontir sawit, kebakaran gambut, dan ekspansi Jabodetabek. Pemodelan Markov-CA beserta skenario memberi alat proyeksi yang teruji, sementara keterkaitan LUCC-karbon dan kebutuhan MRV menjadikan klasifikasi yang akurat sebagai kebutuhan nyata kebijakan iklim. Evaluasi kebijakan seperti moratorium, zonasi, dan sertifikasi menuntut analisis kontrafaktual yang jujur terhadap data teramati. Keterampilan lulusan adalah membangun akun lahan, memproyeksikan lintasan, dan menilai kebijakan berbasis bukti yang dapat diaudit.",
+  "textbooks": [
+    "Lambin, E. F., & Geist, H. J. (Eds.). (2006). Land-Use and Land-Cover Change: Local Processes and Global Impacts. Springer.",
+    "Gutman, G., Janetos, A. C., Justice, C. O., et al. (Eds.). (2004). Land Change Science: Observing, Monitoring and Understanding Trajectories of Change on the Earth's Surface. Kluwer Academic Publishers.",
+    "Anderson, J. R., Hardy, E. E., Roach, J. T., & Witmer, R. E. (1976). A Land Use and Land Cover Classification System for Use with Remote Sensor Data. U.S. Geological Survey Professional Paper 964.",
+    "Mather, A. S. (1986). Land Use. Longman.",
+    "Briassoulis, H. (2000). Analysis of Land Use Change: Theoretical and Modeling Approaches. Regional Research Institute, West Virginia University."
+  ],
+  "software": [
+    "QGIS",
+    "Google Earth Engine",
+    "IDRISI/TerrSet",
+    "R/Python"
+  ],
+  "competenciesId": [
+    "Membingkai persoalan LUCC dengan logika pendorong dan transisi",
+    "Menghasilkan matriks transisi dan proyeksi spasial yang teruji",
+    "Menafsirkan bukti deforestasi Indonesia secara kritis",
+    "Menghubungkan perubahan lahan dengan akuntansi karbon",
+    "Mengevaluasi intervensi kebijakan lahan berbasis lintasan teramati"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis, memodelkan, dan mengevaluasi perubahan penggunaan dan penutupan lahan Indonesia dengan standar sains LUCC yang terhubung ke kebijakan karbon dan tata ruang."
+}

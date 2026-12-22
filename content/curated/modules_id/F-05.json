@@ -1,0 +1,325 @@
+{
+  "code": "F-05",
+  "title": "GIS Programming and Geoprocessing (Geoprocessing dan Pemrograman SIG)",
+  "nameId": "Geoprocessing dan Pemrograman SIG",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Otomatisasi membedakan pengguna SIG dari profesional SIG. Mata kuliah ini membangun cara berpikir geoprocessing melalui alur kerja ModelBuilder, lalu memperdalamnya dengan Python: arcpy pada ArcGIS, perangkat GDAL/OGR, serta tumpukan data terbuka GeoPandas, Shapely, Fiona, dan Rasterio. Mahasiswa menyusun skrip untuk mengotomatiskan tugas umum seperti reproyeksi, clipping, dan buffering, membangun pemrosesan batch atas ratusan lembar peta, serta menambahkan penanganan galat dan pencatatan log. Penggunaan API mencakup endpoint REST dan pengambilan data geospasial seperti ekstrak OpenStreetMap. Analisis yang dapat direproduksi ditegakkan melalui kontrol versi Git, Jupyter notebook, dan dokumentasi asal-usul data. Proyek akhir membangun perangkat SIG sederhana, termasuk processing script QGIS dan struktur plugin QGIS yang siap dibagikan.",
+  "deepIntroduction": "Seorang analis yang mengeksekusi setiap langkah secara manual dapat menyelesaikan satu peta, tetapi tidak mampu memutakhirkan ratusan lembar setiap bulan tanpa kesalahan. Geoprocessing mengubah rangkaian langkah menjadi model dan skrip yang berjalan konsisten, dapat dijadwalkan, dan dapat diaudit. Mata kuliah ini dimulai dari pemodelan alur kerja dengan ModelBuilder agar konsep rantai peralatan terinternalisasi secara visual, lalu beralih ke Python sebagai bahasa standar otomatisasi geospasial: arcpy untuk lingkungan ArcGIS, GDAL/OGR sebagai mesin konversi universal, dan tumpukan terbuka GeoPandas, Shapely, Fiona, serta Rasterio untuk analisis data vektor dan raster. Penekanan bukan pada hafalan sintaks, melainkan pada pola berpikir: parameterisasi, iterasi atas kumpulan berkas, penanganan galat, dan pencatatan log yang membuat skrip aman dijalankan tanpa pengawasan.\n\nParuh kedua mata kuliah memakai keterampilan otomatisasi untuk persoalan nyata di Indonesia: memproses lembar peta Rupabumi Indonesia secara batch, memperbarui lapisan turunan OpenStreetMap secara terjadwal, mengunduh data terbuka dari portal BIG dan BPS secara programatis, dan menyusun jalur validasi untuk penyerahan data instansi sesuai standar nasional. Disiplin reproduksibilitas dijaga dengan Git, Jupyter notebook, dan dokumentasi provenance sehingga setiap hasil dapat dibangun ulang persis oleh rekan kerja. Proyek akhir meminta mahasiswa mengemas pekerjaan menjadi perangkat: processing script yang muncul di toolbox QGIS dan struktur plugin yang siap dipublikasikan. Lulusan membawa serta portofolio kode geospasial, keterampilan yang sangat dicari di industri dan birokrasi yang tengah membangun sistem datanya.",
+  "objectivesId": [
+    "Merancang alur kerja geoprocessing dan model ModelBuilder",
+    "Menulis skrip tugas SIG dengan arcpy dan GDAL/OGR",
+    "Mengotomatiskan pemrosesan batch dengan penanganan galat yang kokoh",
+    "Mengambil data geospasial melalui API dan menangani GeoJSON",
+    "Membangun analisis yang dapat direproduksi dengan Git, Jupyter, dan perangkat QGIS"
+  ],
+  "prerequisitesId": [
+    "Analisis Spasial (Spatial Analysis)",
+    "Pemrograman Python Dasar (Basic Python Programming)"
+  ],
+  "conceptsId": [
+    {"term": "Geoprocessing", "en": "geoprocessing", "def": "Rangkaian operasi atas data spasial yang dirangkai menjadi alur kerja otomatis, mulai dari potong, bufer, hingga analisis bertingkat."},
+    {"term": "ModelBuilder", "en": "ModelBuilder", "def": "Lingkungan pemodelan visual di ArcGIS yang menyusun peralatan menjadi diagram alur kerja yang dapat diparameterkan dan dibagikan."},
+    {"term": "arcpy", "en": "arcpy", "def": "Paket Python resmi ArcGIS yang membuka fungsi geoprocessing, kartografi, dan pengelolaan data kepada skrip."},
+    {"term": "GDAL/OGR", "en": "GDAL/OGR", "def": "Pustaka sumber terbuka universal untuk membaca, menulis, dan mengubah format data raster dan vektor yang menjadi mesin di balik banyak perangkat SIG."},
+    {"term": "GeoPandas", "en": "GeoPandas", "def": "Paket Python yang memperluas pandas untuk data geometri sehingga analisis vektor dapat ditulis ringkas seperti analisis tabel."},
+    {"term": "Shapely", "en": "Shapely", "def": "Paket Python untuk geometri planar yang menyediakan operasi intersect, buffer, dan union berbasis standar Simple Features."},
+    {"term": "Rasterio", "en": "Rasterio", "def": "Paket Python untuk membaca dan menulis raster dengan jendela pengambilan cepat, dibangun di atas GDAL dan ramah pada alur kerja modern."},
+    {"term": "Git", "en": "Git", "def": "Sistem kontrol versi terdistribusi yang mencatat sejarah perubahan kode dan data pendukung, menjadi fondasi kerja tim dan reproduksibilitas."},
+    {"term": "Processing script", "en": "processing script", "def": "Skrip yang dikemas dalam kerangka Processing QGIS sehingga muncul sebagai peralatan siap pakai dengan dialog parameter di toolbox."},
+    {"term": "Provenance data", "en": "data provenance", "def": "Catatan asal-usul data dan setiap transformasi yang dialaminya, menjadi syarat hasil analisis dapat diaudit dan direproduksi."}
+  ],
+  "theoriesId": [
+    "Model pemrograman aliran data dan alur kerja: komputasi disusun sebagai grafik aliran dari input melalui transformasi ke output sehingga mudah dipahami dan dioptimasi.",
+    "Prinsip riset yang dapat direproduksi dan provenance: hasil ilmiah harus dapat dibangun ulang dari data, kode, dan lingkungan yang tercatat.",
+    "Desain perangkat lunak modular: kode dipecah menjadi fungsi kecil yang dapat diuji dan digunakan ulang, mengurangi kesalahan pada skrip panjang.",
+    "Model pengembangan sumber terbuka: kolaborasi komunitas melalui repositori publik menghasilkan pustaka geospasial yang kokoh dan transparan."
+  ],
+  "applicationsId": [
+    "Pemrosesan batch ratusan lembar peta RBI untuk penyimpanan dan pemutakhiran",
+    "Pembaruan otomatis lapisan turunan OSM secara terjadwal untuk kebutuhan krisis",
+    "Pembangkitan laporan peta terskrip untuk laporan bulanan instansi",
+    "Jalur validasi data untuk penyerahan dataset instansi kepada BIG"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Pemrosesan batch lembar peta RBI",
+      "location": "Arsip data dasar nasional, cakupan seluruh lembar RBI",
+      "detail": "Lembar peta Rupabumi Indonesia berjumlah ratusan per skala sehingga reproyeksi, pemotongan, dan ekspor format wajib diotomatiskan dengan GDAL atau Python. Skrip menyusuri direktori lembar, menerapkan transformasi yang sama, dan mencatat log hasil per lembar. Kasus ini adalah latihan batch processing paling nyata bagi mahasiswa geospasial Indonesia."
+    },
+    {
+      "title": "Lapisan turunan OSM untuk pemetaan krisis",
+      "location": "Komunitas OSM Indonesia dan tim kemanusiaan berbasis pemetaan",
+      "detail": "Ekstrak OpenStreetMap wilayah Indonesia dari penyedia seperti Geofabrik dapat diunduh secara programatis lalu diproses menjadi lapisan jalan, bangunan, dan fasilitas siap pakai. Komunitas pemetaan kemanusiaan memanfaatkan alur semacam ini saat merespons bencana agar data terbaru tersedia cepat. Latihan kelas meniru alur unduh, pembersih, dan publikasi ini dengan skrip."
+    },
+    {
+      "title": "Mengunduh data terbuka BIG dan BPS secara programatis",
+      "location": "Portal data terbuka BIG dan BPS",
+      "detail": "Portal data BIG dan layanan data BPS menyediakan dataset yang dapat diambil melalui tautan unduhan dan API sederhana. Mahasiswa menulis skrip Python yang mengambil dataset, memeriksa tanggal pembaruan, dan menyimpan metadata unduhan. Kebiasaan ini mengubah pengambilan data dari pekerjaan manual menjadi pipeline yang bisa dijadwalkan."
+    },
+    {
+      "title": "Jalur validasi penyerahan data instansi",
+      "location": "Unit SIG pemerintah daerah dan pusat",
+      "detail": "Dataset yang akan diserahkan kepada BIG harus memenuhi standar nasional meliputi struktur atribut, klasifikasi, dan metadata. Jalur validasi terskrip memeriksa kelengkapan kolom, nilai domain, geometri valid, dan rekaman metadata sebelum dataset diunggah. Kasus ini menunjukkan pemrograman sebagai alat mutu kelembagaan."
+    }
+  ],
+  "internationalExample": "Pustaka GDAL dikembangkan sebagai proyek sumber terbuka internasional dan menjadi mesin konversi data di balik banyak platform besar dunia, termasuk layanan komputasi citra satelit seperti Google Earth Engine serta perangkat komersial dan publik. Keberadaan GDAL membuktikan bahwa perangkat kolaboratif terbuka dapat menjadi infrastruktur geospasial global yang dipercaya lintas sektor.",
+  "topics": [
+    {
+      "topic_id": "geoprocessing-concepts",
+      "titleId": "Konsep Geoprocessing",
+      "introId": "Topik pembuka menata cara berpikir geoprocessing sebelum menyentuh bahasa pemrograman.",
+      "subtopics": [
+        {
+          "id": "tools-chains-and-environments",
+          "titleId": "Peralatan, rantai, dan lingkungan",
+          "explanationId": "Geoprocessing disusun dari peralatan yang menerima input dan parameter, dirangkai menjadi rantai di mana output satu alat menjadi input alat berikutnya. Lingkungan kerja seperti proyeksi output dan ruang kerja mengikat perilaku seluruh rantai. Mahasiswa belajar menyatakan alur kerja secara eksplisit sebelum mengeksekusi.",
+          "misconception": "Umum menganggap geoprocessing hanyalah tombol alat padahal nilai utamanya ada pada rantai yang dirancang, diparameterkan, dan dapat diulang."
+        },
+        {
+          "id": "geoprocessing-history-in-gis",
+          "titleId": "Sejarah geoprocessing dalam SIG",
+          "explanationId": "Tradisi geoprocessing berakar dari skrip baris perintah era UNIX dan GRASS, berkembang menjadi pemodel visual seperti ModelBuilder, lalu kembali bergabung dengan bahasa skrip modern seperti Python. Pergeseran ini menunjukkan pola umum: visual untuk belajar, skrip untuk produksi. Memahami sejarah membantu mahasiswa memilih alat yang tepat.",
+          "misconception": null
+        },
+        {
+          "id": "workflow-design-principles",
+          "titleId": "Prinsip desain alur kerja",
+          "explanationId": "Alur kerja yang baik bersifat eksplisit pada input dan output, meminimalkan langkah, menangani galat, dan menyimpan hasil antara yang dapat diperiksa. Desain dimulai dari output yang diinginkan dan mundur ke input yang tersedia. Prinsip ini berlaku baik di ModelBuilder maupun skrip.",
+          "misconception": null
+        },
+        {
+          "id": "parameterization-and-documentation",
+          "titleId": "Parameterisasi dan dokumentasi",
+          "explanationId": "Nilai yang berubah seperti radius buffer dan path input dijadikan parameter, bukan konstanta yang ditulis diam-diam di dalam kode. Dokumentasi menyatakan tujuan, parameter, dan batasan alur kerja. Parameterisasi membuat satu model melayani banyak kasus tanpa menyalin model.",
+          "misconception": "Kesalahan umum menulis path dan angka langsung di dalam skrip sehingga skrip hanya jalan di satu komputer dan satu kasus."
+        }
+      ]
+    },
+    {
+      "topic_id": "modelbuilder-workflows",
+      "titleId": "Alur Kerja ModelBuilder",
+      "introId": "ModelBuilder menyediakan jembatan visual menuju otomatisasi sebelum pindah ke kode.",
+      "subtopics": [
+        {
+          "id": "building-chained-models",
+          "titleId": "Membangun model berantai",
+          "explanationId": "Model disusun dengan menarik peralatan ke kanvas dan menghubungkan output ke input secara berurutan. Antara langkah dapat disisipkan alat bantu seperti iterasi dan pemilih atribut. Model yang benar dapat dijalankan ulang dengan data berbeda tanpa penyuntingan.",
+          "misconception": "Umum menyusun model yang hanya jalan untuk satu dataset karena lupa menghubungkan antar alat dengan variabel parameter."
+        },
+        {
+          "id": "model-parameters-and-variables",
+          "titleId": "Parameter dan variabel model",
+          "explanationId": "Parameter ditandai sebagai input dialog model sehingga pengguna dapat mengisi saat menjalankan, sedangkan variabel menyimpan nilai seperti path dan konstanta. Penataan yang rapi membuat model dapat dibagikan ke rekan kerja. Mahasiswa menguji modelnya dengan dua dataset berbeda sebagai bukti parameterisasi.",
+          "misconception": null
+        },
+        {
+          "id": "iteration-and-batching",
+          "titleId": "Iterasi dan batching",
+          "explanationId": "Iterator menjalankan satu rangkaian alat atas setiap berkas atau kelompok dalam folder, misalnya buffer untuk setiap lembar peta. Batching mengubah pekerjaan berjam-jam menjadi pekerjaan berjalan sendiri. Pemahaman iterasi adalah kunci transisi menuju skrip Python.",
+          "misconception": null
+        },
+        {
+          "id": "sharing-and-documenting-models",
+          "titleId": "Membagikan dan mendokumentasikan model",
+          "explanationId": "Model diekspor sebagai berkas toolbox atau dikonversi menjadi skrip Python untuk dibagikan. Dokumentasi berupa deskripsi per alat, catatan parameter, dan contoh penggunaan menentukan apakah model benar-benar dipakai orang lain. Latihan mengemas model untuk diserahkan ke rekan sebagai ujian pemahaman.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "python-for-gis",
+      "titleId": "Python untuk SIG",
+      "introId": "Python adalah bahasa otomatisasi geospasial modern dengan ekosistem pustaka yang sangat kaya.",
+      "subtopics": [
+        {
+          "id": "arcpy-fundamentals",
+          "titleId": "Dasar arcpy",
+          "explanationId": "arcpy membuka seluruh geoprocessing ArcGIS kepada Python: mengelola workspace, menjalankan alat dengan parameter, dan mengakses kursor data untuk membaca serta menyunting atribut dan geometri. Pola kerja standar adalah impor arcpy, atur lingkungan, jalankan alat, tangani galat. Skrip arcpy memperluas nilai lisensi ArcGIS di organisasi.",
+          "misconception": "Umum menganggap arcpy berjalan di luar ArcGIS dengan bebas, padahal arcpy membutuhkan lisensi dan lingkungan ArcGIS."
+        },
+        {
+          "id": "gdal-ogr-command-line-tools",
+          "titleId": "Peralatan baris perintah GDAL/OGR",
+          "explanationId": "gdalinfo, gdal_translate, gdalwarp, dan ogr2ogr adalah peralatan inti untuk memeriksa metadata, mengubah format, dan reproyeksi data. Penguasaan baris perintah ini membuat mahasiswa sanggup memproses data apa pun tanpa bergantung antarmuka grafis. Peralatan yang sama dipakai di server produksi dan pipeline industri.",
+          "misconception": null
+        },
+        {
+          "id": "geopandas-shapely-and-fiona",
+          "titleId": "GeoPandas, Shapely, dan Fiona",
+          "explanationId": "GeoPandas menyimpan geometri dalam struktur tabel pandas sehingga kueri atribut, spatial join, dan overlay ditulis ringkas. Shapely menyediakan operasi geometri, sedangkan Fiona menangani pembacaan dan penulisan format berkas. Kombinasi ini adalah tumpukan terbuka yang paling banyak dipakai untuk analisis vektor di Python.",
+          "misconception": "Kesalahan umum mencampur operasi tingkat tabel dan tingkat geometri tanpa sadar, misalnya menulis loop per fitur padahal GeoPandas bisa vektorisasi satu baris."
+        },
+        {
+          "id": "rasterio-for-raster-processing",
+          "titleId": "Rasterio untuk pemrosesan raster",
+          "explanationId": "Rasterio membuka raster sebagai array numpy dengan metadata transformasi sehingga operasi sel dapat ditulis sebagai aritmetika array yang cepat. Pemutakan, penyaringan, dan hitung indeks vegetasi menjadi ringkas dan hemat memori. Rasterio dipadukan dengan GeoPandas pada alur analisis modern.",
+          "misconception": null
+        },
+        {
+          "id": "environment-and-dependency-management",
+          "titleId": "Pengelolaan lingkungan dan dependensi",
+          "explanationId": "Pustaka geospasial bergantung pada versi yang sensitif, sehingga lingkungan terisolasi seperti conda atau venv dikelola per proyek dan dicatat dalam berkas lingkungan. Praktik ini mencegah konflik paket dan memastikan skrip jalan di komputer lain. Mahasiswa menyerahkan berkas lingkungan bersama tugasnya.",
+          "misconception": "Umum memasang semua pustaka di satu lingkungan global sehingga proyek saling merusak dependensi."
+        }
+      ]
+    },
+    {
+      "topic_id": "scripting-automation",
+      "titleId": "Otomatisasi dengan Skrip",
+      "introId": "Topik ini melatih skrip yang berjalan kokoh atas kumpulan berkas besar tanpa pengawasan.",
+      "subtopics": [
+        {
+          "id": "batch-reprojection-and-clipping",
+          "titleId": "Reproyeksi dan clipping secara batch",
+          "explanationId": "Batch processing menerapkan reproyeksi dan pemotongan atas seluruh berkas dalam folder dengan loop terstruktur. Setiap berkas dicek sistem koordinat asalnya sebelum transformasi dan hasilnya diberi nama yang konsisten. Pola ini adalah pekerjaan harian pada arsip peta besar seperti lembar RBI.",
+          "misconception": "Kesalahan umum memproses seluruh berkas tanpa cek SRID asal sehingga sebagian hasil bergeser tanpa terlihat."
+        },
+        {
+          "id": "directory-loops-over-map-sheets",
+          "titleId": "Loop direktori atas lembar peta",
+          "explanationId": "Skrip menyusuri pohon direktori, menyaring ekstensi, dan menjalankan proses per lembar dengan pencatatan keberhasilan dan kegagalan. Penamaan output mengikuti pola lembar agar mudah diaudit. Latihan memakai folder lembar peta yang disediakan dosen.",
+          "misconception": null
+        },
+        {
+          "id": "error-handling-and-logging",
+          "titleId": "Penanganan galat dan pencatatan log",
+          "explanationId": "Skrip produksi membungkus operasi berisiko dalam blok penanganan galat sehingga satu berkas rusak tidak menghentikan seluruh batch. Log mencatat waktu, input, dan status per berkas untuk diperiksa setelahnya. Kebiasaan ini membedakan skrip tugas kuliah dari skrip layanan nyata.",
+          "misconception": "Umum mengabaikan penanganan galat sehingga batch gagal tengah jalan dan harus diulang dari nol tanpa catatan penyebab."
+        },
+        {
+          "id": "scheduling-repeated-tasks",
+          "titleId": "Penjadwalan tugas berulang",
+          "explanationId": "Tugas berulang seperti pembaruan lapisan mingguan dijadwalkan dengan penjadwal sistem operasi atau layanan cron, disertai log dan pemberitahuan kegagalan. Penjadwalan mengubah skrip menjadi layanan data yang hidup. Prinsip yang sama berlaku pada server JIGN dan portal data.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "apis-and-data-access",
+      "titleId": "API dan Akses Data",
+      "introId": "Data geospasial kini banyak berpindah melalui API, dan mahasiswa harus mampu memakainya secara terskrip.",
+      "subtopics": [
+        {
+          "id": "rest-api-basics",
+          "titleId": "Dasar REST API",
+          "explanationId": "REST API menyediakan data melalui URL dengan metode permintaan standar dan respons JSON atau XML. Mahasiswa belajar membaca dokumentasi, mengirim permintaan, memeriksa status, dan menangani paginasi. Keterampilan ini membuka akses ke ribuan layanan data dunia.",
+          "misconception": "Umum menganggap API selalu gratis dan tanpa batas padahal layanan nyata menerapkan kuota, kunci akses, dan aturan penggunaan yang wajib dihormati."
+        },
+        {
+          "id": "fetching-osm-via-the-overpass-api",
+          "titleId": "Mengambil OSM via Overpass API",
+          "explanationId": "Overpass API menjawab kueri terstruktur atas basis data OpenStreetMap, misalnya semua fasilitas kesehatan dalam suatu bbox. Mahasiswa menulis kueri Overpass QL sederhana, mengambil hasil GeoJSON, dan memprosesnya dengan Python. Teknik ini menjadi dasar pembaruan lapisan turunan secara otomatis.",
+          "misconception": null
+        },
+        {
+          "id": "geojson-handling-in-scripts",
+          "titleId": "Penanganan GeoJSON dalam skrip",
+          "explanationId": "GeoJSON adalah format pertukaran vektor berbasis JSON yang mudah dibaca dan diolah. Skrip belajar mengurai struktur GeoJSON, menyaring fitur, mengubah atribut, dan menyimpannya kembali atau memuat ke GeoPandas. Perhatian khusus diberikan pada sistem koordinat yang biasanya WGS84.",
+          "misconception": null
+        },
+        {
+          "id": "downloading-big-and-bps-open-data-programmatically",
+          "titleId": "Mengunduh data terbuka BIG dan BPS secara programatis",
+          "explanationId": "Mahasiswa menyusun skrip pengunduh data dari portal data BIG dan layanan publikasi BPS lengkap dengan catatan tanggal dan checksum sederhana. Pipeline ini mengurangi kerja manual dan menjamin versi data yang tercatat. Latihan ditutup dengan membaca lisensi dan aturan pengutipan dataset.",
+          "misconception": "Umum mengunduh data berulang-ulang tanpa catatan versi sehingga laporan memakai data yang tidak konsisten antar waktu."
+        }
+      ]
+    },
+    {
+      "topic_id": "reproducibility-and-tool-building",
+      "titleId": "Reproduksibilitas dan Pembangunan Perangkat",
+      "introId": "Topik penutup mengemas seluruh keterampilan menjadi hasil kerja yang dapat dibagikan dan dipertahankan.",
+      "subtopics": [
+        {
+          "id": "git-version-control-basics",
+          "titleId": "Dasar kontrol versi Git",
+          "explanationId": "Git mencatat sejarah perubahan berkas dengan commit, cabang, dan penggabungan, serta menyediakan repositori remote untuk kerja tim. Mahasiswa belajar alur commit yang kecil dan pesan yang bermakna. Kontrol versi adalah syarat dasar reproduksibilitas dan kolaborasi modern.",
+          "misconception": "Umum menganggap Git hanya untuk programer besar padahal disiplin kecil ini menyelamatkan proyek kuliah dari kehilangan progres."
+        },
+        {
+          "id": "jupyter-notebooks-for-geospatial-work",
+          "titleId": "Jupyter notebook untuk kerja geospasial",
+          "explanationId": "Jupyter menyatukan kode, hasil, peta, dan catatan dalam satu dokumen yang bisa dieksekusi ulang. Notebook dipakai untuk eksplorasi dan pelaporan analisis, sementara skrip final diekstrak untuk produksi. Praktik yang baik menyimpan notebook juga di Git agar sejarahnya tercatat.",
+          "misconception": "Sering dianggap notebook siap diproduksi padahal hasil notebook lama bisa menipu bila sel tidak dijalankan ulang secara bersih."
+        },
+        {
+          "id": "processing-scripts-as-qgis-tools",
+          "titleId": "Processing script sebagai peralatan QGIS",
+          "explanationId": "Skrip Python dapat dikemas dalam kerangka Processing QGIS sehingga muncul di toolbox dengan dialog parameter yang rapi. Peralatan semacam ini menaikkan skrip dari latihan menjadi aset tim yang dipakai petugas non-programer. Latihan membangun satu alat buffer-multi sesuai kebutuhan kasus.",
+          "misconception": null
+        },
+        {
+          "id": "qgis-plugin-structure",
+          "titleId": "Struktur plugin QGIS",
+          "explanationId": "Plugin QGIS tersusun dari berkas metadata, antarmuka dialog, dan logika Python yang dipanggil kerangka plugin. Mahasiswa mempelajari struktur minim dan alur eksekusi tanpa harus menulis plugin penuh. Pemahaman ini membuka jalur kontribusi ke ekosistem QGIS internasional.",
+          "misconception": null
+        },
+        {
+          "id": "sharing-to-public-repositories",
+          "titleId": "Membagikan ke repositori publik",
+          "explanationId": "Karya dibagikan melalui repositori publik dengan README yang menjelaskan kegunaan, berkas lingkungan untuk instalasi, dan lisensi yang jelas. Portofolio publik menjadi bukti kompetensi yang lebih kuat daripada daftar pelatihan. Mahasiswa menyerahkan tugas akhir dalam bentuk repositori siap pakai.",
+          "misconception": "Umum mengunggah kode tanpa README dan lisensi sehingga orang lain tidak bisa, atau tidak boleh, memakainya."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Model ModelBuilder analisis multi buffer",
+      "task": "Bangun model ModelBuilder yang menjalankan buffer tiga radius di sekitar titik fasilitas lalu menghitung penduduk per cincin, parameterkan input, radius, dan output, uji dengan dua dataset berbeda, ekspor model ke Python, dan tulis dokumentasi penggunaan singkat."
+    },
+    {
+      "title": "Skrip Python potong dan reproyeksi GeoTIFF",
+      "task": "Tulis skrip Python dengan GDAL/OGR atau Rasterio yang menyusuri folder, memeriksa SRID, mereproyeksi ke sistem koordinat yang ditetapkan, memotong dengan poligon wilayah kajian, menyimpan hasil dengan penamaan konsisten, dan menulis berkas log berisi status tiap berkas."
+    },
+    {
+      "title": "Notebook GeoPandas analisis overlay",
+      "task": "Buat Jupyter notebook yang memuat dua lapisan dengan GeoPandas, melakukan spatial join dan overlay, menghitung statistik per wilayah, serta menyajikan peta hasil di dalam notebook. Simpan notebook di repositori Git lengkap dengan berkas lingkungan dan README."
+    },
+    {
+      "title": "Processing script QGIS",
+      "task": "Kemas satu alur kerja pilihan (misalnya pembersihan geometri lalu klasifikasi) menjadi processing script QGIS dengan dialog parameter yang rapi, uji oleh satu rekan mahasiswa sebagai pengguna, perbaiki berdasarkan masukannya, dan serahkan repositori berisi skrip serta dokumentasi."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan pendekatan ModelBuilder dan skrip Python untuk otomatisasi, serta kapan masing-masing lebih tepat.", "type": "konsep"},
+    {"q": "Uraikan struktur skrip batch yang kokoh untuk memproses ratusan lembar peta, mencakup iterasi, penanganan galat, dan log.", "type": "esai"},
+    {"q": "Apa fungsi berkas lingkungan (environment file) dalam proyek Python geospasial dan apa risiko bila dikeluarkan dari repositori?", "type": "konsep"},
+    {"q": "Sebuah skrip memproses 250 lembar peta dengan waktu 40 detik per lembar secara berurutan. Berapa total waktu proses dalam jam, dibulatkan satu desimal?", "type": "numerik"},
+    {"q": "Mengapa provenance data dan kontrol versi Git menjadi syarat analisis yang dapat direproduksi, dan bagaimana Anda menerapkannya?", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menulis path dan parameter sebagai konstanta di dalam kode sehingga skrip tak dapat dipakai ulang.",
+    "Memproses batch tanpa penanganan galat sehingga satu berkas rusak menghentikan seluruh proses.",
+    "Lupa memeriksa SRID asal setiap berkas sebelum transformasi sehingga hasil bergeser senyap.",
+    "Mengabaikan Git dan berkas lingkungan sehingga hasil tidak dapat direproduksi rekan kerja.",
+    "Menyimpan hasil notebook Jupyter lama tanpa menjalankan ulang dari atas hingga bawah."
+  ],
+  "conceptualSummary": "Geoprocessing mengubah SIG dari alat interaktif menjadi sistem produksi yang otomatis, dapat dijadwalkan, dan dapat diaudit. Penguasaan bergerak dari pemodelan visual dengan ModelBuilder menuju Python, baik di jalur komersial arcpy maupun jalur terbuka GDAL/OGR, GeoPandas, dan Rasterio, dengan disiplin iterasi, penanganan galat, dan log sebagai pembeda skrip nyata. Akses data melalui API seperti Overpass dan portal terbuka BIG serta BPS membuat pipeline data hidup mengikuti pembaruan sumber. Reproduksibilitas dijaga melalui Git, Jupyter, dan dokumentasi provenance, sementara pengemasan menjadi processing script dan plugin QGIS mengangkat karya menjadi aset tim. Mahasiswa lulusan membawa portofolio kode geospasial yang menjadi pembeda karier di era data geospasial nasional yang bertumbuh cepat.",
+  "textbooks": [
+    "Garrard, C. (2016). Geoprocessing with Python. Manning Publications.",
+    "Westra, E. (2016). Python Geospatial Development (3rd ed.). Packt Publishing.",
+    "Lawhead, J. (2015). Learning Geospatial Analysis with Python (2nd ed.). Packt Publishing.",
+    "Neteler, M., & Mitasova, H. (2008). Open Source GIS: A GRASS GIS Approach (3rd ed.). Springer."
+  ],
+  "software": [
+    "Python",
+    "QGIS",
+    "GDAL/OGR",
+    "GeoPandas",
+    "ArcGIS Pro",
+    "Git"
+  ],
+  "competenciesId": [
+    "Mengotomatiskan tugas geoprocessing multi langkah",
+    "Menulis skrip Python geospasial yang kokoh",
+    "Memakai API untuk memperoleh data geospasial",
+    "Memelihara analisis yang dapat direproduksi dengan kontrol versi",
+    "Mengemas perangkat dan plugin sederhana"
+  ],
+  "finalCompetency": "Mahasiswa mampu membangun otomatisasi geospasial yang kokoh, dapat direproduksi, dan dikemas menjadi perangkat yang siap dipakai organisasi."
+}

@@ -1,0 +1,196 @@
+{
+  "code": "C-10",
+  "title": "Social Geography",
+  "nameId": "Geografi Sosial",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Sosial menganalisis hubungan antara fenomena sosial dan ruang. Mata kuliah ini membahas ruang sosial, stratifikasi dan pola spasial, pengukuran segregasi, ghetto dan enklave, interaksi sosial dan jaringan, serta teritorialitas dan keterikatan tempat. Topik melanjutkan ke analisis spasial masalah sosial seperti kemiskinan, kriminal, dan kesehatan, geografi kesejahteraan dengan indikator sosial IPM dan IPS, keadilan ruang, gender dan keberagaman sosial, serta masyarakat perkotaan Indonesia melalui kampung, gated community, dan komunitas migran. Mahasiswa menghitung indeks segregasi dari data sensus, membangun indikator komposit, memetakan aksesibilitas layanan, dan melakukan survei sosial sederhana. Kompetensi diarahkan pada kemampuan menerapkan temuan sosial-spasial pada perencanaan dan praktik pengembangan komunitas.",
+  "deepIntroduction": "Setiap masyarakat meninggalkan jejak di ruang: kelompok kaya dan miskin menempati wilayah berbeda, kelompok etnis membentuk enklave, fasilitas publik tersebar mengikuti kekuatan politik, dan rasa aman berbeda antar kawasan kota. Geografi Sosial membaca jejak ini dengan dua arah analisis: bagaimana struktur sosial menghasilkan pola ruang, dan bagaimana ruang pada gilirannya membentuk kesempatan hidup penghuninya. Konsep who gets what, where and how dari geografi kesejahteraan menjadi pertanyaan etis utama: siapa yang memperoleh layanan, di mana, dan dengan akibat apa. Di kota-kota Indonesia, kontras kampung dan gated community, konsentrasi kemiskinan di pinggiran kota, dan akses layanan kesehatan yang timpang antardaerah menjadikan pertanyaan ini sangat konkret.\nMata kuliah ini membekali mahasiswa dengan alat ukur dan metode lapangan: indeks segregasi dari data sensus, indikator komposit kesejahteraan dari Susenas, peta kemiskinan dan kriminalitas, analisis aksesibilitas fasilitas, serta metode survei dan pemetaan partisipatif. Bahasan gender dan interseksionalitas meluaskan lensa analisis agar pola ruang dibaca dari pengalaman beragam kelompok. Studi kasus Indonesia mencakup masyarakat kampung dan organisasinya, komunitas migran di kota, geografi kesejahteraan IPM dan IPS antarprovinsi, serta penilaian dampak sosial proyek. Pada akhirnya, kemampuan analitis ini diarahkan menjadi praktik: menyusun rekomendasi perencanaan yang adil dan mendukung pengembangan komunitas.",
+  "objectivesId": [
+    "Menjelaskan ruang sosial, perilaku spasial kelompok, dan teritorialitas",
+    "Mengukur segregasi dan menganalisis pola kelas serta etnis di kota",
+    "Menganalisis masalah sosial dalam ruang seperti kemiskinan dan kriminal",
+    "Membangun indikator komposit kesejahteraan dan kualitas hidup",
+    "Mengevaluasi klaim keadilan ruang dan akses terhadap layanan",
+    "Melakukan survei sosial dan menerapkan temuan pada perencanaan komunitas"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Ruang sosial", "en": "Social space", "def": "Susunan ruang yang dibentuk oleh relasi dan posisi kelompok sosial, mencakup distribusi penduduk menurut status, kelas, dan identitas."},
+    {"term": "Indeks segregasi", "en": "Segregation index", "def": "Ukuran statistik derajat pemisahan dua kelompok dalam ruang, umumnya indeks dissimilarity yang menunjukkan persentase kelompok yang harus pindah agar distribusi merata."},
+    {"term": "Ghetto", "en": "Ghetto", "def": "Kawasan yang terkunci secara sosial-ekonomi dengan penghuni satu kelompok yang terpinggirkan, berbeda dengan enklave yang relatif sukarela."},
+    {"term": "Modal sosial", "en": "Social capital", "def": "Sumber daya yang mengalir dari jaringan, kepercayaan, dan norma gotong royong komunitas yang membantu mobilitas dan ketahanan anggotanya."},
+    {"term": "Teritorialitas", "en": "Territoriality", "def": "Usaha individu atau kelompok mengendalikan ruang dan isinya untuk melindungi, menegaskan identitas, dan mengatur akses."},
+    {"term": "Keterikatan tempat", "en": "Place attachment", "def": "Ikatan emosional dan makna antara seseorang dengan tempatnya yang memengaruhi identitas, loyalitas, dan keputusan tinggal atau pindah."},
+    {"term": "Geografi kesejahteraan", "en": "Welfare geography", "def": "Cabang geografi yang memetakan distribusi kesejahteraan dan kebutuhan untuk menjawab pertanyaan siapa memperoleh apa, di mana."},
+    {"term": "Keadilan ruang", "en": "Spatial justice", "def": "Prinsip distribusi layanan, lingkungan, dan kesempatan yang adil antarwilayah dan antarkelompok dalam satu kota atau negara."},
+    {"term": "Geografi gender", "en": "Gender geography", "def": "Kajian cara gender membentuk dan dibentuk oleh ruang, mencakup mobilitas, keselamatan, akses kerja, dan pengalaman perempuan di ruang publik."},
+    {"term": "Kualitas hidup", "en": "Quality of life", "def": "Keadaan kesejahteraan keseluruhan seseorang yang mencakup kebutuhan material, kesehatan, lingkungan, dan kepuasan sosial yang diukur dengan indikator komposit."}
+  ],
+  "theoriesId": [
+    "Geografi Kesejahteraan (siapa memperoleh apa, di mana)",
+    "Analisis Kawasan Sosial (Shevky-Bell)",
+    "Keadilan Teritorial (Knox)",
+    "Produksi Ruang Lefebvre",
+    "Kerangka Interseksionalitas"
+  ],
+  "applicationsId": [
+    "Peta kemiskinan berbasis Susenas untuk penargetan program",
+    "Studi aksesibilitas fasilitas sosial",
+    "Pemantauan segregasi di kota",
+    "Penilaian dampak sosial proyek pembangunan"
+  ],
+  "indonesiaExamples": [
+    {"title": "Kontras kampung dan gated community di Jakarta", "location": "Jakarta, antara lain kawasan Pondok Indah dan kampung sekitarnya", "detail": "Jakarta memperlihatkan kontras ruang sosial yang ekstrem: kompleks gated community dengan fasilitas privat berdinding pengaman bersebelahan dengan kampung padat bergang sempit. Pola ini menunjukkan segregasi kelas yang kuat dan ketimpangan akses layanan dalam satu kota."},
+    {"title": "Indeks Pembangunan Manusia antarprovinsi", "location": "Nasional, data BPS Susenas", "detail": "IPM Indonesia meningkat konsisten namun selisih antarprovinsi masih besar, dengan provinsi seperti DKI Jakarta jauh di atas provinsi timur. Peta IPM menjadi alat geografi kesejahteraan untuk menargetkan intervensi pendidikan dan kesehatan."},
+    {"title": "Kampung dan organisasi masyarakat RT-RW", "location": "Nasional, kota-kota besar Indonesia", "detail": "Masyarakat kampung memiliki modal sosial kuat melalui jaringan RT-RW, kerja bakti, arisan, dan kegiatan keagamaan yang membantu bertahan hidup penghuni. Kasus ini menunjukkan peran modal sosial sebagai penyangga ketidakpastian ekonomi perkotaan."},
+    {"title": "Program PKH dan peta kemiskinan", "location": "Nasional, Kemensos dan BPS", "detail": "Program Keluarga Harapan menargetkan rumah tangga miskin berdasarkan pendaftaran sosial dan data kemiskinan wilayah. Pemetaan kemiskinan menjadi kunci akurasi penargetan, dan kesalahan penargetan menjadi isu evaluasi program perlindungan sosial."}
+  ],
+  "internationalExample": "Kasus segregasi rasial di kota-kota Amerika Serikat, yang diukur dengan indeks dissimilarity dan dikaitkan dengan sejarah redlining, menjadi pembanding klasik studi segregasi. Kajian kualitas hidup antarwilayah Uni Eropa dengan indeks komposit juga sering dipakai untuk membandingkan metode pengukuran kesejahteraan antarnegara.",
+  "topics": [
+    {
+      "topic_id": "C10-T1",
+      "titleId": "Ruang Sosial dan Kelompok",
+      "introId": "Topik pembuka menjelaskan ruang lingkup dan tradisi geografi sosial, kelompok sosial dan perilaku spasial, jarak sosial dan interaksi, jaringan serta modal sosial, dan teritorialitas dengan keterikatan tempat.",
+      "subtopics": [
+        {"id": "C10-T1-S1", "titleId": "Ruang lingkup dan tradisi geografi sosial", "explanationId": "Geografi sosial mempelajari hubungan dua arah antara struktur sosial dan ruang, dari tradisi ekologi manusia Chicago hingga pendekatan kritis yang menekankan kekuasaan dan ketimpangan. Tradisi ini menentukan pertanyaan penelitian: dari pola distribusi hingga produksi ruang oleh relasi sosial. Pemahaman tradisi membantu mahasiswa memilih lensa yang tepat untuk setiap isu.", "misconception": null},
+        {"id": "C10-T1-S2", "titleId": "Kelompok sosial dan perilaku spasial", "explanationId": "Kelompok sosial seperti kelas, etnis, dan agama menunjukkan perilaku spasial khas dalam memilih tempat tinggal, bekerja, dan berinteraksi. Perilaku ini menghasilkan pola agregat yang dapat dipetakan dari data sensus dan survei. Analisis perilaku spasial menjadi dasar studi segregasi dan pilihan tempat.", "misconception": null},
+        {"id": "C10-T1-S3", "titleId": "Jarak sosial dan interaksi", "explanationId": "Jarak sosial mengukur kedekatan relasi antarkelompok yang sering tidak sebanding dengan jarak fisis: tetangga dekat bisa memiliki jarak sosial jauh. Interaksi harian seperti pasar, sekolah, dan transportasi menurunkan jarak sosial antarkelompok. Konsep ini menautkan studi interaksi dengan integrasi ruang komunitas.", "misconception": null},
+        {"id": "C10-T1-S4", "titleId": "Jaringan dan modal sosial", "explanationId": "Jaringan sosial menghubungkan individu lintas ruang dan mengalirkan informasi kerja, pinjaman, dan dukungan bencana yang disebut modal sosial. Di kampung Indonesia, jaringan RT-RW, arisan, dan komunitas agama menjadi bentuk modal sosial yang sangat efektif. Modal sosial menjelaskan ketahanan komunitas yang tidak tampak dari indikator ekonomi semata.", "misconception": null},
+        {"id": "C10-T1-S5", "titleId": "Teritorialitas dan keterikatan tempat", "explanationId": "Teritorialitas adalah upaya mengendalikan ruang untuk perlindungan dan identitas, terlihat dari pagar, adat gang, dan zona klaim komunitas. Keterikatan tempat membangun identitas dan loyalitas yang membuat penghuni bertahan meski ekonomi menekan. Kedua konsep ini menjelaskan mengapa perebutan ruang kota sering berujung konflik.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T2",
+      "titleId": "Stratifikasi dan Segregasi",
+      "introId": "Topik ini membahas dimensi stratifikasi sosial, pengukuran indeks dissimilarity, ghetto dan enklave, segregasi etnis di kota Indonesia, serta kelas dan ruang residensial.",
+      "subtopics": [
+        {"id": "C10-T2-S1", "titleId": "Dimensi stratifikasi sosial", "explanationId": "Stratifikasi sosial bekerja pada dimensi ekonomi, pendidikan, pekerjaan, dan status yang saling berkelindan membentuk hierarki masyarakat. Setiap dimensi memiliki jejak spasial berbeda: pendapatan terlihat pada harga rumah, pendidikan pada akses sekolah. Memahami dimensi ini membantu memilih indikator yang tepat untuk mengukur segregasi.", "misconception": null},
+        {"id": "C10-T2-S2", "titleId": "Indeks dissimilarity dan pengukuran", "explanationId": "Indeks dissimilarity menghitung persentase anggota kelompok yang harus pindah dari wilayahnya agar distribusi dua kelompok menjadi merata, bernilai 0 hingga 100. Indeks ini dihitung dari data sensus tingkat kewilayahan dan sangat sensitif pada skala satuan wilayah. Mahasiswa berlatih menghitungnya dari data kecamatan untuk membandingkan segregasi antarkota.", "misconception": "Nilai indeks segregasi sering dibandingkan antarkota tanpa memperhatikan perbedaan skala satuan wilayah; hasilnya bisa menyesatkan."},
+        {"id": "C10-T2-S3", "titleId": "Ghetto dan enklave", "explanationId": "Ghetto adalah kawasan terkunci secara sosial-ekonomi karena paksaan dan diskriminasi, sedangkan enklave terbentuk relatif sukarela untuk dukungan komunitas dan strategi ekonomi seperti warung etnis. Pembedaan ini penting agar pola konsentrasi tidak disederhanakan. Di kota Indonesia, Pecinan dan kampung etnis lebih mirip enklave berfungsi daripada ghetto paksaan.", "misconception": null},
+        {"id": "C10-T2-S4", "titleId": "Segregasi etnis di kota Indonesia", "explanationId": "Kota Indonesia menunjukkan segregasi etnis moderat yang lahir dari sejarah kolonial, jaringan dagang, dan pilihan hunian, seperti konsentrasi komunitas Tionghoa di kawasan Pecinan dan komunitas Batak di kawasan tertentu. Pengukurannya menggunakan indeks segregasi dari data sensus etnis. Pola ini berubah seiring mobilitas dan perumahan baru.", "misconception": null},
+        {"id": "C10-T2-S5", "titleId": "Kelas dan ruang residensial", "explanationId": "Kelas sosial menghasilkan ruang residensial yang terstruktur: kawasan mewah berpagar, perumahan menengah, dan kampung berpendapatan rendah di tanah informal. Harga lahan dan akses kredit rumah menegaskan pemisahan ini. Pola kelas menjadi segregasi yang paling menonjol di kota-kota Indonesia.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T3",
+      "titleId": "Masalah Sosial dalam Ruang",
+      "introId": "Topik ini membahas pendekatan pemetaan kemiskinan, geografi kriminal dan rasa aman, pengantar geografi kesehatan dengan ekologi penyakit, tunakota dan tekanan hunian, serta kerentanan permukiman informal.",
+      "subtopics": [
+        {"id": "C10-T3-S1", "titleId": "Pendekatan pemetaan kemiskinan", "explanationId": "Pemetaan kemiskinan menggunakan data Susenas dan metode small area estimation untuk menghasilkan angka tingkat kota dan desa yang menjadi dasar penargetan program. Peta kemiskinan mengungkap konsentrasi wilayah miskin di pinggiran kota dan pedesaan timur Indonesia. Ketepatan pemetaan menentukan akurasi penyaluran bantuan sosial.", "misconception": null},
+        {"id": "C10-T3-S2", "titleId": "Geografi kriminal dan rasa aman", "explanationId": "Geografi kriminal menganalisis distribusi insiden, lokasi rawan, dan hubungan dengan penggunaan lahan serta penerangan jalan, sementara rasa aman sering tidak sebanding dengan tingkat kriminalitas objektif. Peta titik panas kriminalitas menjadi alat penempatan patroli dan perbaikan lingkungan. Perbedaan antara insiden dan persepsi menuntut dua jenis data yang berbeda.", "misconception": null},
+        {"id": "C10-T3-S3", "titleId": "Pengantar geografi kesehatan: ekologi penyakit", "explanationId": "Ekologi penyakit mempelajari interaksi lingkungan, vektor, dan manusia yang menghasilkan pola spasial penyakit seperti malaria di rawa dan dengue di kota padat. Peta kasus dan analisis kluster menjadi alat kesehatan masyarakat. Pendekatan ini menghubungkan geografi sosial dengan kesehatan lingkungan.", "misconception": null},
+        {"id": "C10-T3-S4", "titleId": "Tunakota dan tekanan hunian", "explanationId": "Penduduk tunakota menghadapi tekanan hunian berupa sewa mahal, hunian padat, dan risiko penggusuran karena tidak memiliki milik tetap. Tekanan ini menambah kerentanan penduduk migran dan pekerja informal di kota besar. Kebijakan rumah susun dan sewa terjangkau menjadi respons terhadap persoalan ini.", "misconception": null},
+        {"id": "C10-T3-S5", "titleId": "Kerentanan permukiman informal", "explanationId": "Permukiman informal berada di tanah yang tidak resmi sehingga rentan penggusuran, banjir, kebakaran, dan layanan publik terbatas. Kerentanannya berkaitan dengan status tenurial, bukan hanya kemiskinan pendapatan. Analisis kerentanan menjadi dasar kebijakan peningkatan di tempat atau relokasi yang berpihak.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T4",
+      "titleId": "Kesejahteraan dan Kualitas Hidup",
+      "introId": "Topik ini membahas tradisi geografi kesejahteraan, indikator sosial dan indeks komposit, pengukuran kualitas hidup, indikator Indonesia IPM dan IPS, serta analisis siapa memperoleh apa dan di mana.",
+      "subtopics": [
+        {"id": "C10-T4-S1", "titleId": "Tradisi geografi kesejahteraan", "explanationId": "Geografi kesejahteraan berkembang sejak 1970-an dengan pertanyaan who gets what, where and how yang membandingkan peta kebutuhan dengan peta penyediaan layanan. Tradisi ini menempatkan nilai keadilan di pusat analisis geografi. Pendekatan ini menjadi dasar penilaian kesenjangan wilayah secara etis.", "misconception": null},
+        {"id": "C10-T4-S2", "titleId": "Indikator sosial dan indeks komposit", "explanationId": "Indikator sosial seperti angka harapan sekolah, melek huruf, dan akses air dipadukan menjadi indeks komposit yang memudahkan perbandingan antarwilayah. Konstruksi indeks menuntut keputusan metodologis tentang normalisasi dan pembobotan. Ketidaktelitian konstruksi menghasilkan peringkat yang menyesatkan sehingga kehati-hatian metodologis wajib.", "misconception": null},
+        {"id": "C10-T4-S3", "titleId": "Pengukuran kualitas hidup", "explanationId": "Kualitas hidup diukur dari dimensi material, kesehatan, lingkungan, keamanan, dan kepuasan subjektif melalui kombinasi data statistik dan survei persepsi. Pengukuran yang baik menggabungkan indikator objektif dan subjektif. Di Indonesia, pengukuran kualitas hidup berkembang pada tingkat kabupaten dan kota untuk perencanaan.", "misconception": null},
+        {"id": "C10-T4-S4", "titleId": "Indikator Indonesia: IPM dan IPS", "explanationId": "IPM mengukur pembangunan manusia dari harapan hidup, pendidikan, dan pengeluaran per kapita, sedangkan IPS menunjukkan kerentanan sosial dari kombinasi indikator kekerasan dan kesejahteraan. Keduanya dihitung BPS secara tahunan antarprovinsi dan kabupaten. Peta IPM dan IPS menjadi alat standar untuk menilai kesenjangan sosial-spasial di Indonesia.", "misconception": null},
+        {"id": "C10-T4-S5", "titleId": "Analisis siapa memperoleh apa dan di mana", "explanationId": "Analisis who gets what, where membandingkan lokasi kebutuhan dengan lokasi penyediaan: rumah sakit, sekolah unggul, ruang hijau, dan air bersih. Ketimpangan antara kebutuhan dan penyediaan menunjukkan ketidakadilan spasial yang perlu diperbaiki kebijakan. Metode ini menggabungkan peta, statistik, dan penilaian etis.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T5",
+      "titleId": "Keadilan Ruang",
+      "introId": "Topik ini membahas konsep keadilan teritorial, akses terhadap layanan dan fasilitas, irisan dengan keadilan lingkungan, perdebatan hak atas kota, dan kesetaraan dalam perencanaan kota.",
+      "subtopics": [
+        {"id": "C10-T5-S1", "titleId": "Konsep keadilan teritorial", "explanationId": "Keadilan teritorial Knox mengukur seberapa merata kesejahteraan dan layanan dibagikan antarwilayah dalam satu sistem kota atau negara. Konsep ini menyediakan kriteria normatif untuk menilai hasil perencanaan. Analisisnya biasanya membandingkan indikator kesejahteraan antarkewilayahan administratif.", "misconception": null},
+        {"id": "C10-T5-S2", "titleId": "Akses terhadap layanan dan fasilitas", "explanationId": "Akses layanan diukur dari jarak, waktu tempuh, dan kemampuan bayar: puskesmas, sekolah, ruang hijau, dan transportasi publik. Peta aksesibilitas mengungkap wilayah yang terpinggirkan dari layanan dasar. Penilaian akses menjadi input langsung penempatan fasilitas baru dalam perencanaan.", "misconception": null},
+        {"id": "C10-T5-S3", "titleId": "Irisan keadilan lingkungan", "explanationId": "Keadilan lingkungan memperlihatkan bahwa beban lingkungan seperti tempat pembuangan sampah dan industri pencemar kerap menumpuk di kawasan miskin. Kasus kawasan di sekitar TPST dan kawasan industri memperlihatkan pola ini di Indonesia. Irisan ini menghubungkan geografi sosial dengan geografi lingkungan dan kebijakan.", "misconception": null},
+        {"id": "C10-T5-S4", "titleId": "Perdebatan hak atas kota", "explanationId": "Hak atas kota menegaskan hak seluruh warga terhadap ruang kota, dari hunian, ruang publik, hingga partisipasi keputusan. Perdebatan muncul saat penggusuran, komersialisasi ruang publik, dan kota yang dirancang untuk kelas menengah. Di Indonesia, isu penggusuran kampung dan privatisasi ruang publik menjadi bahan diskusi hak atas kota.", "misconception": null},
+        {"id": "C10-T5-S5", "titleId": "Kesetaraan dalam perencanaan kota", "explanationId": "Perencanaan kota yang setara menempatkan penilaian dampak distribusional pada setiap keputusan besar: transportasi, hunian, dan ruang publik. Instrumen seperti RTRW dan RDTR harus diuji dampaknya terhadap kelompok miskin. Pendekatan ini mengubah perencanaan dari netral wilayah menjadi berpihak pada keadilan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T6",
+      "titleId": "Gender dan Keberagaman Sosial",
+      "introId": "Topik ini membahas dasar geografi gender, mobilitas dan ruang berpandukan gender, umur, disabilitas dan ruang, pendekatan interseksionalitas, serta pekerjaan perawatan dan ruang kota.",
+      "subtopics": [
+        {"id": "C10-T6-S1", "titleId": "Dasar geografi gender", "explanationId": "Geografi gender menelaah cara gender membentuk pengalaman ruang: perempuan dan laki-laki menghadapi peluang, risiko, dan aturan ruang yang berbeda. Tradisi ini muncul dari kritik bahwa geografi klasik berorientasi pengalaman laki-laki. Lensa gender mengubah pertanyaan penelitian, dari pola agregat menjadi pengalaman hidup kelompok.", "misconception": null},
+        {"id": "C10-T6-S2", "titleId": "Mobilitas dan ruang berpandukan gender", "explanationId": "Mobilitas harian perempuan berbeda dari laki-laki karena pola pekerjaan berantai, tanggung jawab perawatan, dan keamanan malam. Rute perempuan cenderung berkelok melalui sekolah, pasar, dan tempat perawatan dibanding rute langsung ke pekerjaan. Desain transportasi yang responsif gender menyesuaikan pola mobilitas ini.", "misconception": null},
+        {"id": "C10-T6-S3", "titleId": "Umur, disabilitas dan ruang", "explanationId": "Anak, lansia, dan penyandang disabilitas menghadapi hambatan ruang seperti tangga, jarak fasilitas, dan transportasi yang tidak ramah. Analisisnya menuntut pembacaan ruang dari kebutuhan tubuh yang beragam. Prinsip aksesibilitas universal menjadi standar perencanaan yang inklusif.", "misconception": null},
+        {"id": "C10-T6-S4", "titleId": "Pendekatan interseksionalitas", "explanationId": "Interseksionalitas menegaskan bahwa identitas bertumpuk: perempuan miskin di kampung mengalami penindasan yang berbeda dari laki-laki miskin atau perempuan menengah di gated community. Pendekatan ini menolak kategori tunggal dan menuntut analisis pengalaman yang berlapis. Dalam geografi, lensa ini menghasilkan peta ketidakadilan yang lebih presisi.", "misconception": null},
+        {"id": "C10-T6-S5", "titleId": "Pekerjaan perawatan dan ruang kota", "explanationId": "Pekerjaan perawatan seperti menjaga anak, lansia, dan rumah besar dilakukan sebagian besar perempuan dan menuntut ruang kota yang mendukung: taman bermain, pasar dekat rumah, dan transportasi aman. Kegagalan menyediakan ruang perawatan menambah beban kerja tak terbayar perempuan. Topik ini menautkan geografi gender dengan perencanaan layanan kota.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T7",
+      "titleId": "Masyarakat Perkotaan Indonesia",
+      "introId": "Topik ini membahas masyarakat kampung dan organisasinya, gated community dan pinggiran kelas menengah, geografi sosial kota baru, komunitas migran di kota, serta bentuk partisipasi komunitas.",
+      "subtopics": [
+        {"id": "C10-T7-S1", "titleId": "Masyarakat kampung dan organisasinya", "explanationId": "Masyarakat kampung memiliki organisasi kuat melalui RT-RW, karang taruna, arisan, dan kegiatan keagamaan yang mengatur hidup bersama dan menyediakan dukungan sosial. Kepadatan gang memperkuat interaksi harian dan pengawasan sosial. Studi kampung menunjukkan modal sosial sebagai penyangga utama penduduk berpendapatan rendah.", "misconception": null},
+        {"id": "C10-T7-S2", "titleId": "Gated community dan pinggiran kelas menengah", "explanationId": "Gated community memisahkan diri dengan pagar, satpam, dan fasilitas privat sehingga membangun komunitas tertutup yang memperlebar segregasi ruang. Pinggiran kelas menengah seperti kawasan perumahan besar di Jabodetabek membentuk gaya hidup komuter dan konsumsi tertutup. Kasus ini menunjukkan produksi ruang oleh keinginan keamanan dan status kelas.", "misconception": null},
+        {"id": "C10-T7-S3", "titleId": "Geografi sosial kota baru", "explanationId": "Kota baru seperti Bumi Serpong Damai dan Lippo Karawaci membentuk masyarakat yang tumbuh dari komunitas migran kelas menengah dengan kelembagaan pengelolaan privat. Sosialitasnya berbeda dari kampung: relasi berbasis konsumsi dan asosiasi, bukan kekerabatan geografis. Analisisnya menautkan geografi sosial dengan perencanaan kota baru.", "misconception": null},
+        {"id": "C10-T7-S4", "titleId": "Komunitas migran di kota", "explanationId": "Komunitas migran membentuk konsentrasi pekerjaan dan hunian berbasis jaringan asal, seperti komunitas Madura di pasar Jakarta dan komunitas Batak di sektor jasa. Jaringan migran menyediakan pekerjaan, hunian, dan dukungan saat adaptasi kota. Pola ini menjelaskan rantai migrasi dan segregasi pekerjaan yang berlanjut lintas generasi.", "misconception": null},
+        {"id": "C10-T7-S5", "titleId": "Bentuk partisipasi komunitas", "explanationId": "Partisipasi komunitas berbentuk musyawarah, forum warga, pengawasan proyek, dan kelompok swadaya yang memengaruhi keputusan pembangunan lokal. Partisipasi yang bermakna menuntut akses informasi dan kapasitas kelembagaan, bukan hanya forum formal. Di Indonesia, warisan PNPM dan musyawarah desa menjadi basis partisipasi kontemporer.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C10-T8",
+      "titleId": "Metode dan Aplikasi",
+      "introId": "Topik penutup melatih metode kuesioner dan wawancara, pemetaan partisipatif, perhitungan indeks segregasi, penilaian dampak sosial, serta praktik pengembangan komunitas.",
+      "subtopics": [
+        {"id": "C10-T8-S1", "titleId": "Metode kuesioner dan wawancara", "explanationId": "Kuesioner menyediakan data terstandar untuk mengukur sikap, perilaku, dan karakteristik rumah tangga, sedangkan wawancara menangkap makna dan pengalaman yang tidak terkuantifikasi. Perancangan sampel dan pertanyaan menentukan validitas temuan. Kombinasi keduanya menjadi standar penelitian sosial-spasial di lapangan.", "misconception": null},
+        {"id": "C10-T8-S2", "titleId": "Pemetaan partisipatif", "explanationId": "Pemetaan partisipatif melibatkan warga memetakan sumber daya, risiko, dan penggunaan ruang menurut pengalaman mereka, menghasilkan pengetahuan lokal yang tidak tampak di peta resmi. Metode ini memberdayakan komunitas sekaligus memperkaya data perencanaan. Contoh pemetaan risiko banjir oleh kampung di pinggiran sungai menjadi latihan klasik.", "misconception": null},
+        {"id": "C10-T8-S3", "titleId": "Perhitungan indeks segregasi", "explanationId": "Praktik perhitungan indeks dissimilarity dan indeks segregasi etnis dilakukan dari data sensus tingkat kecamatan atau kelurahan. Latihan ini melatih kepekaan terhadap skala satuan wilayah dan interpretasi nilai. Hasilnya dibandingkan antarkota atau antarwaktu untuk memantau dinamika segregasi.", "misconception": null},
+        {"id": "C10-T8-S4", "titleId": "Penilaian dampak sosial", "explanationId": "Penilaian dampak sosial menelaah efek proyek pembangunan terhadap nafkah, hunian, akses, dan kohesi komunitas sebelum dan sesudah proyek. Metodenya mencakup survei, wawancara, dan analisis stakeholder. Di Indonesia, AMDAL menyertakan komponen sosial yang menjadi ajang penerapan keterampilan geografi sosial.", "misconception": null},
+        {"id": "C10-T8-S5", "titleId": "Praktik pengembangan komunitas", "explanationId": "Praktik pengembangan komunitas menerapkan temuan geografi sosial dalam pendampingan, fasilitasi kelompok, dan penguatan kelembagaan lokal. Geografer berperan menyediakan analisis ruang untuk mendukung strategi komunitas. Topik ini menutup mata kuliah dengan arah penerapan profesional keterampilan sosial-spasial.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Menghitung indeks dissimilarity dari data sensus", "task": "Ambil data komposisi etnis atau pendapatan tingkat kecamatan dari satu kota, hitung indeks dissimilarity untuk pasangan kelompok terpilih, dan bandingkan hasilnya dengan kota lain sambil menilai pengaruh skala satuan wilayah."},
+    {"title": "Membangun indikator komposit kesejahteraan", "task": "Gunakan beberapa indikator Susenas seperti pendidikan, kesehatan, dan akses layanan untuk membangun indeks komposit tingkat kabupaten/kota, petakan hasilnya di QGIS, dan jelaskan pola kesenjangan yang muncul."},
+    {"title": "Peta aksesibilitas fasilitas sosial", "task": "Petakan lokasi puskesmas dan sekolah di satu kota bersama jaringan jalan, hitung zona akses waktu tempuh di QGIS, dan identifikasi wilayah dengan akses buruk sebagai rekomendasi penempatan fasilitas baru."},
+    {"title": "Wawancara kampung versus gated community", "task": "Lakukan wawancara singkat di satu kampung dan satu kompleks perumahan tertutup tentang relasi sosial, keamanan, dan penggunaan ruang, lalu bandingkan pola sosial-spasial keduanya dalam laporan singkat."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan ghetto dan enklave serta berikan contoh pola konsentrasi etnis di kota Indonesia yang lebih mendekati enklave.", "type": "konsep"},
+    {"q": "Hitung indeks dissimilarity dari data dua kelompok pada tiga kecamatan yang diberikan, lalu interpretasikan nilainya.", "type": "numerik"},
+    {"q": "Analisislah pertanyaan who gets what, where and how pada satu kota Indonesia dengan membandingkan peta kebutuhan dan penyediaan layanan.", "type": "esai"},
+    {"q": "Bagaimana pendekatan interseksionalitas mengubah cara kita membaca ketidakadilan ruang di kota Indonesia? Berikan contoh konkret.", "type": "esai"},
+    {"q": "Apa perbedaan IPM dan IPS serta bagaimana keduanya digunakan untuk menilai kesenjangan sosial antarwilayah Indonesia?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Membandingkan indeks segregasi antarkota tanpa memperhatikan perbedaan skala satuan wilayah.",
+    "Menganggap semua konsentrasi kelompok sebagai ghetto tanpa membedakan paksaan dan pilihan komunitas.",
+    "Membangun indeks komposit tanpa kehati-hatian normalisasi dan bobot sehingga peringkat menyesatkan.",
+    "Mengukur masalah sosial hanya dengan data objektif tanpa menangkap persepsi dan pengalaman warga.",
+    "Mengabaikan lensa gender dan interseksionalitas sehingga analisis ruang hanya mencerminkan pengalaman kelompok dominan."
+  ],
+  "conceptualSummary": "Geografi Sosial membaca ruang sebagai produk relasi sosial dan sekaligus penentu kesempatan hidup. Konsep segregasi yang diukur dengan indeks dissimilarity, pembedaan ghetto dan enklave, serta analisis kelas dan etnis menjelaskan pola ruang residensial kota Indonesia. Geografi kesejahteraan dengan pertanyaan who gets what, where menjadikan indikator seperti IPM dan IPS alat menilai kesenjangan antarwilayah, sementara keadilan ruang menghubungkan analisis dengan klaim etis perencanaan. Lensa gender dan interseksionalitas memperhalus pembacaan pengalaman ruang dari kelompok yang beragam. Keterampilan akhirnya adalah metode: survei, pemetaan partisipatif, indeks segregasi, dan penilaian dampak sosial yang menerjemahkan temuan menjadi praktik perencanaan dan pengembangan komunitas.",
+  "textbooks": [
+    "Knox, P. and Pinch, S. (2010). Urban Social Geography: An Introduction. Routledge.",
+    "Valentine, G. (2001). Social Geographies: Space and Society. Prentice Hall.",
+    "Smith, D. M. (1994). Geography and Social Justice. Blackwell.",
+    "Pain, R., Barke, M., Fuller, D., Giddings, M. and Graham, B. (2001). Introducing Social Geographies. Arnold."
+  ],
+  "software": [
+    "QGIS",
+    "GeoDa",
+    "SPSS",
+    "R",
+    "Excel"
+  ],
+  "competenciesId": [
+    "Mengukur segregasi dan pola sosial",
+    "Memetakan masalah sosial dan kesejahteraan",
+    "Mengevaluasi klaim keadilan ruang",
+    "Melakukan penelitian survei sosial",
+    "Menerapkan temuan pada perencanaan"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis fenomena sosial dalam ruang dengan metode kuantitatif dan kualitatif serta menerjemahkannya menjadi praktik perencanaan yang adil."
+}

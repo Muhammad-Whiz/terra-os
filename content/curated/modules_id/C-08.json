@@ -1,0 +1,195 @@
+{
+  "code": "C-08",
+  "title": "Political Geography",
+  "nameId": "Geografi Politik",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Politik mengkaji organisasi spasial kekuasaan politik, dari negara dan perbatasan hingga sistem pemilu dan imajinasi geopolitik. Mata kuliah ini membahas konsep negara, bangsa, dan negara bangsa; wilayah, kedaulatan, dan pembuatan perbatasan; geopolitik klasik melalui teori heartland Mackinder dan rimland Spykman; serta geografi pemilu dan geopolitik kritis. Materi utama Indonesia mencakup doktrin negara kepulauan dan Wawasan Nusantara, ketentuan UNCLOS 1982, zona maritim dan ZEE, selat strategis, laut Natuna, otonomi daerah sejak UU 22/1999, pemekaran wilayah, serta regionalisme dan penanganan konflik di Aceh dan Papua. Mahasiswa memetakan zona maritim Indonesia, menganalisis hasil pemilu secara spasial, dan mengevaluasi kebijakan desentralisasi. Kompetensi diarahkan pada analisis isu teritorial, perbatasan, dan kekuasaan ruang secara kritis.",
+  "deepIntroduction": "Kekuasaan politik selalu tertulis di peta: batas negara, zona ekonomi, pembagian distrik pemilu, dan hierarki pemerintahan daerah adalah ruang yang dibentuk kekuasaan dan sekaligus membentuk kekuasaan. Geografi Politik membaca ruang ini dengan dua sisi, yaitu tradisi klasik yang menjelaskan strategi negara atas wilayah melalui teori heartland Mackinder, rimland Spykman, dan sea power Mahan, serta tradisi kritis yang menyingkap bagaimana wacana, media, dan peta memproduksi makna geopolitik. Bagi Indonesia, geografi politik bukan abstraksi: status negara kepulauan yang diperjuangkan hingga diterima UNCLOS 1982 menegaskan kedaulatan atas seluruh perairan kepulauan, sementara batas maritim dengan tetangga dan posisi Natuna di Laut Natuna Utara menjadi isu nyata setiap hari. Selat Malaka sebagai jalur pelayaran tersibuk dunia juga menempatkan Indonesia di tengah kepentingan kekuatan besar.\nMata kuliah ini menyusun pemahaman bertingkat: dimulai dari konsep negara, bangsa, kedaulatan, dan bentuk wilayah negara, kemudian masuk ke teknik delimitasi dan demarkasi perbatasan serta rezim batas maritim. Bahasan geopolitik klasik dan kritis diikuti geografi pemilu termasuk manipulasi distrik, lalu fokus besar pada Indonesia: Wawasan Nusantara, zona maritim UNCLOS, Selat Malaka, penanggulangan nelayan ilegal, otonomi daerah, desentralisasi fiskal, pemekaran, serta penanganan konflik Aceh dan Papua. Keterampilan praktis mencakup pemetaan zona maritim dari data UNCLOS, analisis spasial hasil pemilu, dan pengukuran distorsi distrik pemilu. Dengan pendekatan ini mahasiswa mampu membaca politik ruang secara empiris sekaligus kritis.",
+  "objectivesId": [
+    "Menjelaskan konsep negara, bangsa, kedaulatan, dan teritorialitas",
+    "Menganalisis proses pembuatan perbatasan darat dan maritim",
+    "Menerapkan teori geopolitik klasik dan kritis secara kritis",
+    "Memetakan zona maritim Indonesia berdasarkan UNCLOS 1982",
+    "Mengevaluasi otonomi daerah, pemekaran, dan desentralisasi fiskal",
+    "Menganalisis hasil pemilu dan regionalisme secara spasial"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Sistem Pemerintahan Indonesia"
+  ],
+  "conceptsId": [
+    {"term": "Kedaulatan", "en": "Sovereignty", "def": "Kewenangan tertinggi negara untuk mengatur wilayah dan penduduknya tanpa intervensi eksternal, menjadi fondasi sistem negara modern."},
+    {"term": "Teritorial", "en": "Territory", "def": "Ruang yang dikuasai dan dikelola negara melalui batas, hukum, dan administrasi, yang menjadi objek sekaligus instrumen kekuasaan."},
+    {"term": "Negara bangsa", "en": "Nation-state", "def": "Negara yang teritori dan identitas bangsanya mencakup satu komunitas, padahal dalam praktik kebanyakan negara multibangsa seperti Indonesia."},
+    {"term": "Heartland", "en": "Heartland", "def": "Konsep Mackinder bahwa kawasan Eurasia pedalaman yang sulit dijangkau laut menjadi poros kekuatan dunia bagi yang menguasainya."},
+    {"term": "Rimland", "en": "Rimland", "def": "Konsep Spykman bahwa pesisir Eurasia antara daratan dan laut menjadi kawasan penentu keseimbangan kekuatan global, lebih penting daripada heartland."},
+    {"term": "Negara kepulauan", "en": "Archipelagic state", "def": "Status negara yang teritori mencakup seluruh perairan antarpulau, diakui dalam UNCLOS 1982 dan diperjuangkan Indonesia sejak 1957."},
+    {"term": "Zona ekonomi eksklusif", "en": "Exclusive economic zone", "def": "Zona maritim maksimum 200 mil laut dari garis pangkal di mana negara pesisir memiliki hak eksklusif sumber daya ekonomi."},
+    {"term": "Otonomi daerah", "en": "Otonomi daerah", "def": "Pemberian kewenangan luas kepada pemerintah daerah untuk mengatur dan mengurus urusan pemerintahan sendiri sejak UU 22/1999 dan UU 23/2014."},
+    {"term": "Pemekaran wilayah", "en": "Pemekaran wilayah", "def": "Pembentukan provinsi, kabupaten, dan kota baru dari wilayah lama untuk mendekatkan layanan dan politik lokal, dengan efek yang diperdebatkan."},
+    {"term": "Geopolitik", "en": "Geopolitics", "def": "Kajian hubungan antara geografi dan politik internasional, mencakup strategi negara atas ruang serta wacana yang membingkai isu global."}
+  ],
+  "theoriesId": [
+    "Teori Heartland Mackinder",
+    "Teori Rimland Spykman",
+    "Doktrin Negara Kepulauan Wawasan Nusantara",
+    "Kerangka Geopolitik Kritis",
+    "Model Geografi Elektoral"
+  ],
+  "applicationsId": [
+    "Perencanaan pembangunan kawasan perbatasan",
+    "Briefing dan peta zona maritim",
+    "Analisis spasial hasil pemilu",
+    "Evaluasi kebijakan otonomi daerah"
+  ],
+  "indonesiaExamples": [
+    {"title": "Perjuangan status negara kepulauan di UNCLOS 1982", "location": "Nasional dan forum PBB, berakar Deklarasi Djuanda 1957", "detail": "Deklarasi Djuanda 1957 menetapkan seluruh perairan antarpulau Indonesia sebagai laut kedaulatan nasional, lalu Indonesia memperjuangkan status negara kepulauan hingga diterima UNCLOS 1982. Status ini menjadikan garis pangkal kepulauan yang melingkupi seluruh kepulauan sebagai dasar zona maritim nasional."},
+    {"title": "Laut Natuna Utara dan tumpang tindih SCS", "location": "Provinsi Kepulauan Riau, Laut Natuna Utara", "detail": "Bagian ZEE Indonesia di Laut Natuna Utara tumpang tindih dengan klaim sembilan garis putus di Laut China Selatan sehingga kapal asing kerap hadir di sana. Indonesia menegaskan klaim tidak berdasar UNCLOS sambil memperkuat kehadiran pemerintah dan pelabuhan di Natuna."},
+    {"title": "Pemekaran wilayah pasca otonomi daerah", "location": "Nasional, terutama Papua, Maluku, dan Sulawesi", "detail": "Sejak UU 22/1999 puluhan provinsi dan ratusan kabupaten baru terbentuk melalui pemekaran untuk mendekatkan layanan dan memperkuat politik lokal. Studi menunjukkan efeknya beragam: peningkatan layanan di sebagian wilayah dan risiko beban fiskal di sebagian lainnya."},
+    {"title": "Damai Helsinki dan otonomi khusus Aceh serta Papua", "location": "Aceh dan Papua", "detail": "Perjanjian Helsinki 2005 mengakhiri konflik Aceh dengan otonomi khusus dan partai lokal, sedangkan Papua memperoleh otonomi khusus melalui UU 21/2001 dengan pembagian dana otsus. Kasus ini menjadi contoh penyelesaian konflik berbasis penataan ruang politik teritorial."}
+  ],
+  "internationalExample": "Teori heartland Mackinder dan rimland Spykman masih dipakai membaca persaingan kekuatan besar di Eurasia dan kawasan Indo-Pasifik. Pembanding internasional untuk negara kepulauan mencakup Filipina dan Maladewa, sedangkan kasus gerrymandering di Amerika Serikat menjadi contoh klasik manipulasi distrik pemilu yang dibandingkan dengan praktik penggambaran dapil di Indonesia.",
+  "topics": [
+    {
+      "topic_id": "C08-T1",
+      "titleId": "Negara, Bangsa dan Teritori",
+      "introId": "Topik pembuka membedakan negara, bangsa, dan negara bangsa, menjelaskan kedaulatan dan teritorialitas, bentuk dan ukuran negara, enklave dan eksklave, serta perbedaan frontier dan perbatasan.",
+      "subtopics": [
+        {"id": "C08-T1-S1", "titleId": "Perbedaan negara, bangsa, negara bangsa", "explanationId": "Negara adalah entitas politik teritorial dengan kedaulatan, bangsa adalah komunitas identitas bersama, dan negara bangsa adalah negara yang teritorinya cocok dengan bangsanya. Indonesia adalah negara multibangsa yang membangun kebangsaan bersama melalui bahasa nasional dan simbol kebangsaan. Pemisahan konsep ini mencegah kebingungan saat menganalisis konflik identitas dan regionalisme.", "misconception": null},
+        {"id": "C08-T1-S2", "titleId": "Kedaulatan dan teritorialitas", "explanationId": "Kedaulatan memberi negara kewenangan tertinggi atas wilayah dan penduduknya, sedangkan teritorialitas adalah praktik membagi ruang untuk mengendalikan akses, identitas, dan wewenang. Teritorialitas juga beroperasi pada skala lokal seperti pagar dan zona administrasi. Memahami keduanya menjadi dasar membaca tata ruang politik apa pun skalanya.", "misconception": null},
+        {"id": "C08-T1-S3", "titleId": "Bentuk dan ukuran negara", "explanationId": "Bentuk negara memengaruhi kemudahan pemerintahan: negara kompak seperti Polandia lebih mudah dikelola daripada negara memanjang seperti Chili atau kepulauan seperti Indonesia. Enklave dan bentuk terpotong menimbulkan tantangan integrasi dan transportasi. Analisis morfologi negara menjadi cara membaca kerentanan teritorial.", "misconception": null},
+        {"id": "C08-T1-S4", "titleId": "Enklave dan eksklave", "explanationId": "Enklave adalah wilayah yang sepenuhnya dikelilingi negara lain, sedangkan eksklave adalah wilayah negara yang terpisah dari induknya. Contoh klasik adalah Lesotho sebagai enklave dalam Afrika Selatan dan Kaliningrad sebagai eksklave Rusia. Kasus ini menunjukkan bagaimana sejarah perbatasan menghasilkan geometri aneh yang memengaruhi akses dan identitas.", "misconception": null},
+        {"id": "C08-T1-S5", "titleId": "Frontier versus perbatasan", "explanationId": "Frontier adalah zona perbatasan yang belum ditetapkan dan masih menunggu integrasi, sedangkan perbatasan (boundary) adalah garis demarkasi yang telah difinalkan negara. Wilayah perbatasan Indonesia dengan Malaysia di Kalimantan sebagian masih berstatus frontier yang menunggu penataan. Perbedaan ini penting untuk memahami kebijakan pembangunan perbatasan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T2",
+      "titleId": "Perbatasan dan Batas Wilayah",
+      "introId": "Topik ini membahas proses delimitasi, demarkasi, dan administrasi perbatasan, klasifikasi genetik perbatasan, rezim batas maritim, perbatasan Indonesia dengan Malaysia, PNG, dan Timor-Leste, serta kerjasama lintas perbatasan dan penyelundupan.",
+      "subtopics": [
+        {"id": "C08-T2-S1", "titleId": "Delimitasi, demarkasi dan administrasi", "explanationId": "Perbatasan dibuat melalui tahapan delimitasi dalam perjanjian, demarkasi di lapangan dengan patok, dan administrasi pengelolaan sehari-hari. Setiap tahap menentukan kejelasan dan stabilitas perbatasan. Wilayah perbatasan yang baru demarkasi sering memerlukan penataan ulang peta dan administrasi lokal.", "misconception": null},
+        {"id": "C08-T2-S2", "titleId": "Klasifikasi genetik perbatasan", "explanationId": "Perbatasan diklasifikasikan menurut asalnya: perbatasan yang mendahului pemukiman, antecedent; yang mengikuti pemukiman, subsequent; yang dipaksakan pihak luar, superimposed; dan relikt yang sisa dari entitas hilang. Klasifikasi ini menjelaskan karakter konflik dan integrasi perbatasan. Perbatasan kolonial banyak yang bersifat geometris dan dipaksakan.", "misconception": null},
+        {"id": "C08-T2-S3", "titleId": "Rezim batas maritim", "explanationId": "Hukum laut menetapkan zona dari laut teritoral 12 mil laut, zona tambahan, ZEE 200 mil laut, hingga landas kontinen, dengan penentuan garis pangkal sebagai dasar pengukuran. Delimitasi maritim antarnegara pesisir dilakukan melalui perjanjian atau yurisdiksi internasional. Rezim ini menentukan hak sumber daya dan penegakan hukum di laut.", "misconception": null},
+        {"id": "C08-T2-S4", "titleId": "Perbatasan Indonesia: Malaysia, PNG, Timor-Leste", "explanationId": "Perbatasan darat Indonesia-Malaysia di Kalimantan diatur Perjanjian Batas 2005 dengan penataan kelima segmen, perbatasan dengan Papua Nugini dijangkar garis 141 derajat Bujur Timur, dan dengan Timor-Leste di Pulau Timor. Kasus perbatasan menjadi isu pembangunan kawasan, penegakan hukum, dan diplomasi. Wilayah ini juga menjadi kawasan prioritas pembangunan nasional.", "misconception": null},
+        {"id": "C08-T2-S5", "titleId": "Kerjasama lintas perbatasan dan penyelundupan", "explanationId": "Wilayah perbatasan menjadi ruang kerjasama ekonomi seperti Sosek-Malindo dan pengembangan PLBN, sekaligus ruang penyelundupan, perburuan ikan ilegal, dan arus migran tidak resmi. Kebijakan perbatasan menyeimbangkan pengawasan dengan kesejahteraan masyarakat lintas batas. Geografi perbatasan menuntut pembacaan dua sisi: negara dan masyarakat lokal.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T3",
+      "titleId": "Geopolitik Klasik",
+      "introId": "Topik ini memperkenalkan teori heartland Mackinder, kritik rimland Spykman, gagasan sea power Mahan, model dunia geopolitik, serta kritik terhadap geopolitik klasik.",
+      "subtopics": [
+        {"id": "C08-T3-S1", "titleId": "Teori heartland Mackinder", "explanationId": "Mackinder menyatakan siapa menguasai heartland Eurasia pedalaman akan menguasai dunia, karena kawasan itu tidak dapat dijangkau kekuatan laut. Teori ini lahir era penjajahan rel kereta dan tetap dipakai membaca kekuatan darat Rusia dan Tiongkok. Nilai analitisnya pada pembacaan keseimbangan kekuatan darat-laut di Eurasia.", "misconception": null},
+        {"id": "C08-T3-S2", "titleId": "Kritik rimland Spykman", "explanationId": "Spykman membalik teori Mackinder dengan menyatakan rimland, pesisir Eurasia dari Eropa hingga Asia Timur, adalah kawasan penentu keseimbangan dunia. Argumennya menonjolkan kekuatan laut dan jaringan pangkalan di kawasan pesisir. Teori ini relevan membaca strategi kepulauan laut yang menjadi konteks geopolitik Indonesia.", "misconception": null},
+        {"id": "C08-T3-S3", "titleId": "Gagasan sea power Mahan", "explanationId": "Mahan menegaskan kekuatan laut sebagai dasar kekuasaan global melalui armada, pelabuhan, dan jalur dagang. Gagasannya menuntut kekuatan besar menjamin akses ke jalur selat strategis seperti Malaka dan Sunda. Pemikiran ini menjelaskan mengapa Indonesia berada di posisi geopolitik yang sensitif.", "misconception": null},
+        {"id": "C08-T3-S4", "titleId": "Model dunia geopolitik", "explanationId": "Model dunia geopolitik seperti model triad Cohen dan peta blok keseimbangan kekuatan membantu membaca arah konflik internasional dengan skema wilayah dan kekuatan. Model-model ini menyederhanakan kompleksitas dunia untuk analisis strategi. Pemakaiannya harus kritis karena peta dunia terus berubah oleh ekonomi dan teknologi.", "misconception": null},
+        {"id": "C08-T3-S5", "titleId": "Kritik terhadap geopolitik klasik", "explanationId": "Geopolitik klasik dikritik karena deterministik, melayani kepentingan kekuatan besar, dan mengaburkan aktor nonnegara serta politik harian. Tradisi kritis menunjukkan bahwa peta dan wacana geopolitik itu sendiri produk kekuasaan. Kritik ini mendorong pembacaan geopolitik yang reflektif dan berbasis bukti.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T4",
+      "titleId": "Geografi Elektoral dan Geopolitik Kritis",
+      "introId": "Topik ini membahas distrik pemilu dan gerrymandering, pola pemilu dan analisis spasial, geopolitik kritis dan wacana, geopolitik media dan populer, serta geopolitik sumber daya dan energi.",
+      "subtopics": [
+        {"id": "C08-T4-S1", "titleId": "Distrik pemilu dan gerrymandering", "explanationId": "Cara menggambar distrik pemilu memengaruhi hasil: gerrymandering memecah atau menggabungkan pendukung lawan untuk memenangkan kursi. Kasus distrik salamander era Elbridge Gerry di Amerika Serikat menjadi contoh klasik. Di Indonesia, penggambaran dapil diatur KPU dengan prinsip lingkaran wilayah, namun distorsi tetap dapat diukur.", "misconception": null},
+        {"id": "C08-T4-S2", "titleId": "Pola pemilu dan analisis spasial", "explanationId": "Hasil pemilu menunjukkan pola spasial yang mencerminkan etnis, agama, urban-rural, dan basis partai, seperti dominasi partai di Jawa versus Sumatera. Analisis spasial dengan peta choropleth dan statistik membaca pola suara. Latihan praktisnya adalah memetakan hasil pemilu per provinsi atau kabupaten.", "misconception": null},
+        {"id": "C08-T4-S3", "titleId": "Geopolitik kritis dan wacana", "explanationId": "Geopolitik kritis mempelajari bagaimana kekuasaan produksi wacana tentang ruang: label ancaman, tema keamanan, dan peta ancaman membentuk kebijakan. Analisis wacana membaca buku teks, pidato, dan media untuk mengungkap framing geopolitik. Pendekatan ini melengkapi pembacaan strategi negara dengan pembacaan makna.", "misconception": null},
+        {"id": "C08-T4-S4", "titleId": "Geopolitik media dan populer", "explanationId": "Film, berita, dan media sosial menyebarkan geopolitik populer yang membentuk persepsi publik tentang ancaman dan mitra. Topik ini mengaitkan geografi politik dengan studi media dan budaya populer. Contohnya cara wacana China sebagai ancaman dibentuk dari berita, film, dan jejaring sosial.", "misconception": null},
+        {"id": "C08-T4-S5", "titleId": "Geopolitik sumber daya dan energi", "explanationId": "Sumber daya strategis seperti minyak, gas, dan mineral logam membentuk konflik dan aliansi internasional, termasuk ketegangan di Laut China Selatan dan Afrika. Geopolitik energi memengaruhi kebijakan Indonesia tentang nikel dan rantai pasok baterai. Topik ini menghubungkan geografi politik dengan geografi ekonomi sumber daya.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T5",
+      "titleId": "Doktrin Negara Kepulauan",
+      "introId": "Topik utama Indonesia ini membahas Wawasan Nusantara sebagai pandangan geopolitik, prinsip negara kepulauan dalam UNCLOS 1982, garis pangkal dan perairan kepulauan, ZEE dan landas kontinen Indonesia, serta alur laut kepulauan.",
+      "subtopics": [
+        {"id": "C08-T5-S1", "titleId": "Wawasan Nusantara sebagai pandangan geopolitik", "explanationId": "Wawasan Nusantara memandang Indonesia sebagai satu kesatuan politik, ekonomi, sosial-budaya, dan pertahanan-keamanan di atas kepulauan, menjadi dasar negara dan kebijakan nasional. Pandangan ini melahirkan Deklarasi Djuanda 1957 tentang perairan kepulauan. Wawasan ini menjadi konsep kunci geopolitik Indonesia.", "misconception": null},
+        {"id": "C08-T5-S2", "titleId": "Prinsip negara kepulauan dalam UNCLOS 1982", "explanationId": "UNCLOS 1982 mengakui negara kepulauan dapat menarik garis pangkal dari titik terluar pulau sehingga seluruh perairan dalam garis menjadi perairan kepulauan. Indonesia menjadi contoh pertama negara kepulauan yang diterima dalam rezim ini. Prinsip ini memperbesar yurisdiksi maritim Indonesia secara sangat besar.", "misconception": null},
+        {"id": "C08-T5-S3", "titleId": "Garis pangkal dan perairan kepulauan", "explanationId": "Garis pangkal kepulauan Indonesia mengelilingi seluruh kepulauan, membuat perairan di dalamnya menjadi perairan kepulauan dengan kedaulatan penuh dan tanggung jawab transit internasional. Penetapan garis pangkal diatur dalam peraturan pemerintah dan perjanjian dengan tetangga. Pemetaan garis pangkal menjadi keterampilan praktis topik ini.", "misconception": null},
+        {"id": "C08-T5-S4", "titleId": "ZEE dan landas kontinen Indonesia", "explanationId": "ZEE Indonesia membentang 200 mil laut dari garis pangkal yang menjadikan Indonesia negara maritim dengan yurisdiksi sumber daya sangat luas. Delimitasi ZEE dengan tetangga seperti Malaysia, Thailand, dan Australia dilakukan melalui perjanjian bilateral. Landas kontinen Indonesia juga diajukan melampaui 200 mil laut di kawasan tertentu seperti Laut Timor melalui Komisi Batas Landas Kontinen PBB.", "misconception": null},
+        {"id": "C08-T5-S5", "titleId": "Alur laut kepulauan (ALKI)", "explanationId": "Indonesia menetapkan tiga Alur Laut Kepulauan Indonesia, yaitu ALKI I melalui Selat Sunda dan Selat Lombok, ALKI II melalui Selat Lombok, Selat Makassar, dan Selat Sibutu, serta ALKI III melalui kawasan Laut Maluku dan Selat Sulawesi, sebagai jalur transit internasional yang sah di perairan kepulauan. Rezim ini menyeimbangkan kedaulatan dengan hak transit internasional. ALKI menjadi isu keamanan maritim dan pemantauan transit kapal asing.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T6",
+      "titleId": "Geografi Maritim dan Keamanan",
+      "introId": "Topik ini membahas Selat Malaka dan jalur laut, perikanan dan IUU fishing, Natuna dan tumpang tindih Laut China Selatan, keamanan maritim dan pos perbatasan, serta konsep ekonomi biru.",
+      "subtopics": [
+        {"id": "C08-T6-S1", "titleId": "Selat Malaka dan jalur laut", "explanationId": "Selat Malaka menjadi salah satu jalur pelayaran tersibuk dunia yang menghubungkan Laut China Selatan dengan Samudra Hindia, dengan volume perdagangan raksasa setiap tahun. Posisi strategis ini menjadikan Indonesia dan Malaysia sebagai penjaga jalur lintas dunia. Keamanan selat, piracy, dan pelayaran aman menjadi isu geopolitik maritim penting.", "misconception": null},
+        {"id": "C08-T6-S2", "titleId": "Perikanan dan IUU fishing", "explanationId": "Perikanan Indonesia menjadi salah satu dari negara dengan sumber daya ikan terbesar dunia, namun dihadang perburuan ikan ilegal tanpa izin yang merusak ekonomi dan ekologi. Kebijakan moratorium kapal asing dan peletakan pangkalan TNI AL di beberapa lokasi menjadi strategi penegakan hukum. IUU fishing menjadi contoh geografi keamanan maritim yang berdampak ekonomi.", "misconception": null},
+        {"id": "C08-T6-S3", "titleId": "Natuna dan tumpang tindih Laut China Selatan", "explanationId": "ZEE Indonesia di Laut Natuna Utara tumpang tindih dengan klaim sembilan garis putus China di Laut China Selatan, sehingga kapal dan kapal perikanan China kerap hadir. Indonesia menegaskan tidak adanya klaim yang diterima dalam UNCLOS sambil memperkuat pelabuhan Natuna dan kehadiran militer. Kasus ini menjadi isu geopolitik maritim utama Indonesia.", "misconception": null},
+        {"id": "C08-T6-S4", "titleId": "Keamanan maritim dan pos perbatasan", "explanationId": "Keamanan maritim membutuhkan pos pengawasan, pelabuhan, dan jaringan satelit pengawasan di perbatasan laut yang luas. Pembangunan PLBN dan pos TNI AL di perbatasan darat serta laut berupaya mengatasi kelemahan pengawasan. Topik ini menautkan keamanan maritim dengan pembangunan kawasan perbatasan.", "misconception": null},
+        {"id": "C08-T6-S5", "titleId": "Konsep ekonomi biru", "explanationId": "Ekonomi biru menekankan pengembangan perikanan berkelanjutan, pariwisata maritim, energi laut, dan transportasi yang menjaga ekosistem laut. Indonesia menempatkan ekonomi biru sebagai strategi pengembangan maritim. Konsep ini menautkan geografi maritim dengan pembangunan berkelanjutan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T7",
+      "titleId": "Desentralisasi dan Otonomi Daerah",
+      "introId": "Topik ini membahas otonomi daerah sejak UU 22/1999, desentralisasi fiskal dan transfer daerah, pemekaran wilayah dan efeknya, tensi pusat-daerah, serta kewenangan perencanaan ruang daerah.",
+      "subtopics": [
+        {"id": "C08-T7-S1", "titleId": "Otonomi daerah sejak UU 22/1999", "explanationId": "UU 22/1999 mengakhiri era sentralisasi dengan memberi otonomi luas kepada kabupaten dan kota, kemudian diperbarui UU 23/2014 yang menata ulang pembagian urusan. Otonomi mengubah tata pemerintahan Indonesia dari hierarkis menjadi tidak langsung dengan pusat. Pemahaman evolusi regulasi ini penting untuk menilai dinamika politik lokal.", "misconception": null},
+        {"id": "C08-T7-S2", "titleId": "Desentralisasi fiskal dan transfer daerah", "explanationId": "Desentralisasi fiskal mengatur pembagian pajak, Dana Alokasi Umum, Dana Alokasi Khusus, dan dana bagi hasil sebagai instrumen membiayai otonomi. Kapasitas PAD yang rendah membuat banyak daerah bergantung pada transfer pusat. Analisis struktur anggaran daerah menjadi alat menilai kesehatan desentralisasi fiskal.", "misconception": null},
+        {"id": "C08-T7-S3", "titleId": "Pemekaran wilayah dan efeknya", "explanationId": "Pemekaran melahirkan ratusan kabupaten dan puluhan provinsi baru sejak era otonomi, diusulkan untuk mendekatkan layanan dan politik lokal. Bukti menunjukkan efek beragam: peningkatan pelayanan pada sebagian daerah baru, namun juga risiko beban fiskal dan lemahnya kapasitas. Evaluasi pemekaran menjadi kajian penting geografi politik Indonesia.", "misconception": null},
+        {"id": "C08-T7-S4", "titleId": "Tensi pusat-daerah", "explanationId": "Tensi pusat-daerah muncul pada isu kewenangan sumber daya, hutan dan tambang, serta sengketa kewenangan perencanaan dan pengawasan. Kasus Papua memperlihatkan tensi politik yang lebih luas melibatkan otsus dan pemekaran. Analisisnya menuntut pembacaan lembaga, politik, dan ekonomi bersama.", "misconception": null},
+        {"id": "C08-T7-S5", "titleId": "Kewenangan perencanaan ruang daerah", "explanationId": "Otonomi memberi daerah kewenangan menyusun RTRW provinsi dan kabupaten/kota, namun kewenangan fungsional pusat tetap untuk kawasan strategis nasional. Dinamika ini menimbulkan tantangan sinkronisasi antar RTRW. Topik ini menautkan geografi politik dengan tata ruang wilayah.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C08-T8",
+      "titleId": "Regionalisme dan Separatisme",
+      "introId": "Topik penutup membahas etno-regionalisme Indonesia, proses damai Aceh dan Papua, perbandingan gerakan separatisme, irredentisme dan pembangunan bangsa, serta kebijakan integritas teritorial.",
+      "subtopics": [
+        {"id": "C08-T8-S1", "titleId": "Etno-regionalisme di Indonesia", "explanationId": "Etno-regionalisme muncul ketika identitas etnis menjadi basis tuntutan politik teritorial, seperti gerakan Aceh dan Papua pada akhir abad ke-20. Akar kesejarahannya melibatkan kesenjangan pembangunan, penindasan, dan ketimpangan penguasaan sumber daya. Membaca regionalisme menuntut pembacaan geografi identitas dan ekonomi bersama.", "misconception": null},
+        {"id": "C08-T8-S2", "titleId": "Proses damai Aceh dan Papua", "explanationId": "Konflik Aceh berakhir melalui Perjanjian Helsinki 2005 yang memberi otsus dan partai lokal, sedangkan Papua masih menghadapi tensi politik dengan otsus yang belum sepenuhnya efektif. Kasus ini memperlihatkan dua jalur penyelesaian konflik berbeda. Analisisnya melibatkan lembaga otsus, pembangunan, dan keamanan.", "misconception": null},
+        {"id": "C08-T8-S3", "titleId": "Perbandingan gerakan separatisme", "explanationId": "Perbandingan gerakan separatisme seperti Aceh, Papua, Timor-Leste, dan Mindanao mengungkap pola umum: kesenjangan ekonomi, identitas etnis-agama, dan sejarah penindasan. Timor-Leste berhasil merdeka melalui referendum 1999, menjadi kasus unik di kepulauan Indonesia. Perbandingan melatih analisis komparatif geografi politik.", "misconception": null},
+        {"id": "C08-T8-S4", "titleId": "Irredentisme dan pembangunan bangsa", "explanationId": "Irredentisme berupaya menyatukan wilayah yang dianggap milik bangsa namun berada di negara lain, sedangkan pembangunan bangsa berupaya membangun identitas nasional dalam negara yang ada. Di Indonesia, pembangunan bangsa melibatkan bahasa nasional, kurikulum, dan simbol kebangsaan. Topik ini menautkan geografi politik dengan studi nasionalisme.", "misconception": null},
+        {"id": "C08-T8-S5", "titleId": "Kebijakan integritas teritorial", "explanationId": "Kebijakan integritas teritorial Indonesia memadukan pendekatan pembangunan kawasan perbatasan, otsus, dialog, dan penegakan hukum untuk mempertahankan keutuhan wilayah. Kebijakan ini menilai bahwa integrasi hanya kokoh dengan kesejahteraan dan keadilan. Topik ini menutup mata kuliah dengan arah kebijakan geografi politik Indonesia.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Memetakan zona maritim Indonesia", "task": "Gunakan data garis pangkal kepulauan Indonesia untuk menggambar zona maritim, yaitu laut teritoral 12 mil dan ZEE 200 mil, di QGIS dengan alat buffer, lalu hitung perkiraan luas yurisdiksi maritim nasional."},
+    {"title": "Analisis spasial hasil pemilu", "task": "Petakan hasil pemilu legislatif atau presiden per provinsi atau kabupaten dengan peta choropleth, identifikasi pola basis partai, dan jelaskan faktor geografis yang menjelaskan pola tersebut."},
+    {"title": "Peta dan lini masa perbatasan", "task": "Susun peta perbatasan darat Indonesia-Malaysia, PNG, dan Timor-Leste serta lini masa perjanjian batasnya, lalu analisis karakter perbatasan dengan klasifikasi genetik."},
+    {"title": "Mengukur distorsi distrik pemilu", "task": "Diberikan data kursi dan penduduk tiap dapil, hitung ukuran kursi per penduduk dan ukuran distorsi representasi, lalu usulkan alternatif penggambaran dapil yang lebih setara."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan negara, bangsa, dan negara bangsa serta tunjukkan bagaimana Indonesia menempatkan diri dalam konsep tersebut.", "type": "konsep"},
+    {"q": "Hitung luas laut teritoral negara dengan garis pangkal sepanjang 5.000 km yang mencakup 4.000 km garis pantai, dengan asumsi laut teritoral 12 mil laut.", "type": "numerik"},
+    {"q": "Analisislah kepentingan strategis Indonesia atas status negara kepulauan dalam UNCLOS 1982 dan implikasinya bagi ekonomi biru dan keamanan maritim.", "type": "esai"},
+    {"q": "Bandingkan penyelesaian konflik Aceh dan Papua dari sisi kelembagaan otsus dan pembangunan kawasan, serta usulkan strategi integrasi teritorial.", "type": "esai"},
+    {"q": "Apa perbedaan frontier dan boundary serta mengapa status frontier menjadi isu pembangunan kawasan perbatasan Indonesia?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Mencampur konsep negara dengan bangsa sehingga analisis identitas dan teritorial tercampur.",
+    "Menganggap teori geopolitik klasik sebagai kebenaran universal tanpa kritik atas kepentingan dan konteksnya.",
+    "Menggambar zona maritim tanpa memperhatikan garis pangkal yang benar menurut UNCLOS.",
+    "Menganggap pemekaran selalu positif tanpa menimbang kapasitas fiskal dan kelembagaan daerah baru.",
+    "Membaca konflik regional hanya dari sisi keamanan tanpa membaca akar ekonomi dan tenurial."
+  ],
+  "conceptualSummary": "Geografi Politik membaca kekuasaan sebagai praktik ruang: negara membangun teritori, perbatasan, dan zona maritim untuk mengelola kedaulatan. Teori geopolitik klasik dari Mackinder, Spykman, dan Mahan menyediakan kerangka strategi kekuatan besar, sementara geopolitik kritis mengingatkan bahwa wacana dan peta juga alat kekuasaan. Doktrin negara kepulauan Indonesia berakar Wawasan Nusantara dan UNCLOS 1982 yang memberi kedaulatan luas atas perairan kepulauan, ZEE, dan ALKI. Desentralisasi sejak UU 22/1999 dan pemekaran mengubah tata kekuasaan daerah dengan efek yang beragam. Isu regionalisme dan penyelesaian konflik Aceh serta Papua menuntut kebijakan integritas teritorial yang menggabungkan pembangunan, otsus, dan keadilan.",
+  "textbooks": [
+    "Glassner, M. and Fahrer, C. (2004). Political Geography. Wiley.",
+    "Taylor, P. and Flint, C. (2011). Political Geography: World-Economy, Nation-State and Locality. Pearson.",
+    "Flint, C. (2016). Introduction to Geopolitics. Routledge.",
+    "Agnew, J. (2003). Geopolitics: Re-visioning World Politics. Routledge."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS",
+    "Google Earth",
+    "R"
+  ],
+  "competenciesId": [
+    "Menganalisis isu teritorial dan perbatasan",
+    "Memetakan zona maritim dan politik",
+    "Menerapkan teori geopolitik secara kritis",
+    "Mengevaluasi hasil otonomi daerah",
+    "Melakukan analisis spasial elektoral"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis kekuasaan atas ruang, perbatasan, dan kebijakan maritim serta desentralisasi Indonesia dengan teori geopolitik dan data spasial secara kritis."
+}

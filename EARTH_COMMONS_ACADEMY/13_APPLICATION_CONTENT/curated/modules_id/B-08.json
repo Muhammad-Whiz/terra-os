@@ -1,0 +1,390 @@
+{
+  "code": "B-08",
+  "title": "Environmental Physical Processes (Dinamika Fisik Lingkungan)",
+  "nameId": "Dinamika Fisik Lingkungan",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Dinamika fisik lingkungan menganalisis permukaan daratan sebagai sistem respons-proses terintegrasi di mana energi dan material mengalir berantai antara lereng, saluran sungai, pesisir, dan lingkungan aeolik. Mata kuliah menerapkan konsep sistem, yaitu neraca, jalur aliran, waktu tinggal, dan mekanisme umpan balik, pada dinamika geomorfik dengan membahas sistem lereng serta hidraulika saluran sungai termasuk kompetensi dan kapasitas angkutan sedimen serta kurva Hjulstrom. Dinamika pesisir dan aeolik menyusul, disertai tinjauan singkat proses periglasi untuk kelengkapan komparatif. Tema sentral mencakup laju proses, konsep magnitudo-frekuensi, ambang geomorfik dan kesetimbangan, serta percepatan proses fisik oleh manusia melalui perubahan penggunaan lahan. Unit terapan melatih pengukuran proses di lapangan, mulai current meter, jebakan sedimen, patok lereng, hingga plot erosi, dan menunjukkan bagaimana studi proses menjadi dasar penilaian bahaya di dataran tinggi Indonesia, lereng vulkanik, dan wilayah pesisir.",
+  "deepIntroduction": "Lanskap bukanlah benda statis melainkan mesin besar yang mengalirkan energi surya dan tektonik menjadi kerja geomorfik: hujan jatuh, air bergerak menuruni lereng, sedimen terangkut sungai, gelombang menggerus pantai, dan angin mengangkat pasir. Sains permukaan bumi modern membaca seluruh rangkaian ini dengan bahasa sistem: input, output, neraca massa, jalur kaskade, waktu tinggal, dan umpan balik. Dengan bahasa tersebut, fenomena yang tampak berbeda seperti longsor di lereng andesit, sedimentasi di waduk, atau abrasi pantai dapat dianalisis dengan kerangka logika yang sama, sehingga mahasiswa memperoleh kekuatan sintesis lintas domain geomorfologi.\n\nKekuatan kedua mata kuliah ini adalah kuantifikasi lapangan. Konsep magnitudo-frekuensi Wolman dan Miller menjelaskan mengapa peristiwa sedang yang sering justru melakukan sebagian besar pekerjaan geomorfik, konsep ambang Schumm menjelaskan mengapa sistem dapat berubah drastis setelah batas tertentu dilampaui, dan pengukuran nyata seperti kecepatan aliran, konsentrasi sedimen tersuspensi, atau gerakan tanah pada patok lereng mengubah teori menjadi angka. Di Indonesia, di mana erosi dataran tinggi, lahar dan banjir lahar vulkanik, serta dinamika pantai monsun saling bersahutan, kemampuan merancang pengukuran proses menjadi bekal langsung untuk penilaian bahaya, desain konservasi, dan pengelolaan waduk.",
+  "objectivesId": [
+    "Menerapkan konsep sistem pada aliran energi dan material lingkungan.",
+    "Menganalisis sistem lereng dan hidraulika saluran sungai dengan prinsip angkutan sedimen.",
+    "Menjelaskan dinamika pesisir, aeolik, dan periglasi secara komparatif.",
+    "Menggunakan konsep magnitudo-frekuensi, ambang, dan umpan balik dalam interpretasi proses.",
+    "Merancang dan melaksanakan pengukuran proses lapangan untuk keperluan bahaya dan pengelolaan."
+  ],
+  "prerequisitesId": [
+    "Geomorfologi (B-01)",
+    "Hidrologi (B-04)",
+    "Fisika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Sistem terbuka", "en": "Open system", "def": "Sistem yang bertukar energi dan materi dengan lingkungannya, seperti daerah aliran sungai yang menerima presipitasi dan membuang aliran serta sedimen."},
+    {"term": "Aliran kaskade", "en": "Cascading flux", "def": "Aliran materi yang berpindah berantai dari satu subsistem ke subsistem berikutnya, misalnya sedimen dari lereng ke sungai lalu ke pesisir."},
+    {"term": "Tegangan geser", "en": "Shear stress", "def": "Gaya per satuan luas yang diberikan aliran air pada dasar saluran, menjadi pendorong utama pengangkutan sedimen dasar."},
+    {"term": "Kompetensi sedimen", "en": "Sediment competence", "def": "Ukuran butir terbesar yang masih dapat diangkut aliran pada energi tertentu, umumnya diekspresikan melalui kecepatan kritis."},
+    {"term": "Kapasitas sedimen", "en": "Sediment capacity", "def": "Jumlah total sedimen yang dapat diangkut aliran per satuan waktu pada kondisi hidraulik tertentu."},
+    {"term": "Kurva Hjulstrom", "en": "Hjulstrom curve", "def": "Grafik klasik yang menghubungkan kecepatan aliran dengan ukuran butir untuk menentukan ambang erosi, pengangkutan, dan pengendapan."},
+    {"term": "Konsep magnitudo-frekuensi", "en": "Magnitude-frequency concept", "def": "Prinsip Wolman dan Miller bahwa pekerjaan geomorfik total maksimum biasanya dilakukan oleh peristiwa berfrekuensi menengah, bukan peristiwa ekstrem langka."},
+    {"term": "Ambang geomorfik", "en": "Geomorphic threshold", "def": "Batas kondisi yang apabila dilampaui menyebabkan perubahan bentuk lanskap secara cepat dan tak berbalik, misalnya longsoran ketika lereng kehilangan kestabilan."},
+    {"term": "Lingkar umpan balik", "en": "Feedback loop", "def": "Mekanisme ketika output sistem kembali memengaruhi inputnya, baik memperkuat (positif) maupun menstabilkan (negatif) proses yang berlangsung."},
+    {"term": "Waktu tinggal", "en": "Residence time", "def": "Rata-rata lamanya partikel atau materi tersimpan dalam suatu waduk sistem sebelum berpindah, dihitung sebagai cadangan dibagi laju aliran."},
+    {"term": "Sistem respons-proses", "en": "Process-response system", "def": "Kerangka yang menghubungkan proses pengendali (proses) dengan bentuk hasilnya (respons) sehingga bentuk lanskap dapat dijelaskan secara fungsional."}
+  ],
+  "theoriesId": [
+    "Teori sistem umum dalam geomorfologi: lanskap dipandang sebagai himpunan subsistem terbuka yang saling terhubung melalui neraca energi dan massa.",
+    "Konsep magnitudo-frekuensi Wolman dan Miller: gabungan kurva frekuensi peristiwa dengan besaran kerja menghasilkan frekuensi efektif yang mendominasi pembentukan bentuk.",
+    "Kurva erosi Hjulstrom: ambang kecepatan untuk erosi, angkutan, dan pengendapan bergantung nonlinier pada ukuran butir, termasuk kohesi liat.",
+    "Teori ambang Schumm: sistem geomorfik berperilaku stabil sampai ambang intrinsik atau ekstrinsik dilampaui, lalu berganti rezim kestabilan baru.",
+    "Model respons-proses: bentuk lanskap merupakan keluaran terintegrasi dari struktur, proses, dan waktu sehingga dapat diprediksi dari parameter pengendali."
+  ],
+  "applicationsId": [
+    "Estimasi sedimen yield untuk perencanaan waduk dan retensi kapasitas",
+    "Desain pengendalian erosi di dataran tinggi",
+    "Pengelolaan dataran banjir dan saluran sungai",
+    "Pekerjaan stabilisasi lereng",
+    "Penilaian bahaya untuk infrastruktur"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Erosi dan sedimentasi DAS Citanduy",
+      "location": "DAS Citanduy, Jawa Barat",
+      "detail": "DAS Citanduy lama dikenal sebagai salah satu DAS dengan sedimen yield tinggi di Jawa akibat kombinasi lereng curam, tanah vulkanik mudah terlerai, dan ekspansi lahan kering. Sedimen yang diangkut menumpuk di hilir dan memengaruhi muara serta rencana waduk, sehingga DAS ini menjadi kasus klasik pengukuran erosi plot dan neraca sedimen. Mahasiswa mempelajari bagaimana data curah hujan, tutupan lahan, dan pengukuran debit-kekeruhan digabung untuk mengestimasi laju angkutan sedimen."
+    },
+    {
+      "title": "Lahar dan banjir lahar lereng Merapi",
+      "location": "Lereng Gunung Merapi, Jawa Tengah-DI Yogyakarta",
+      "detail": "Material piroklastik 2010 dan endapan sebelumnya menjadi cadangan sedimen raksasa yang diangkut banjir lahar pada sungai-sungai berhulu Merapi seperti Gendol dan Pabelan. Rangkaian sabo dam dibangun untuk memutus kaskade sedimen sebelum mencapai permukiman, memperlihatkan penerapan langsung konsep kapasitas angkutan dan ambang. Kasus ini menjadi laboratorium alam bagi studi proses lereng-saluran pada lanskap vulkanik."
+    },
+    {
+      "title": "Dinamika pantai monsun di Parangtritis",
+      "location": "Pantai Parangtritis, DI Yogyakarta",
+      "detail": "Gelombang barat-musim barat membawa longshore drift kuat yang menyapu pasir sepanjang pantai Parangtritis, sementara musim timur mengembalikan sebagian pasir sehingga pantai menunjukkan siklus erosi-pemulihan musiman. Interaksi pantai-duna di belakangnya menambah kompleksitas karena pasir pesisir bisa terangkut ke gundukan parabolik. Transkrip pengukuran profil pantai musiman menjadi contoh nyata respons badai dan pemulihan."
+    },
+    {
+      "title": "Sedimentasi waduk dan kanalisasi Sungai Ciliwung",
+      "location": "Sungai Ciliwung, DKI Jakarta",
+      "detail": "Regulasi dan kanalisasi Ciliwung mengubah hidraulika aliran sehingga kapasitas angkutan sedimen bergeser dan pola pengendapan berubah di bagian hilir perkotaan. Kombinasi percepatan erosi hulu dengan konsolidasi tanah Jakarta memperlihatkan umpan balik antara proses fisik dan keputusan manusia. Kasus ini melatih mahasiswa membaca pengaruh regulasi sungai terhadap rezim sedimen."
+    }
+  ],
+  "internationalExample": "Sungai Mississippi di Amerika Serikat memperlihatkan magnitudo-frekuensi dan respons manusia secara monumental: banjir besar berfrekuensi rendah mengubah morfologi dalam hitungan hari, tetapi pemeliharaan tanggul dan kanalisasi selama abad ke-20 menahan kaskade sedimen sehingga delta hilir kehilangan pasokan material dan terus menurun. Kasus ini menunjukkan bagaimana intervensi struktur mengubah rezim sedimen jangka panjang lebih daripada peristiwa ekstrem tunggal.",
+  "topics": [
+    {
+      "topic_id": "B08-T1",
+      "titleId": "Sistem fisik terintegrasi",
+      "introId": "Topik pembuka membangun kerangka sistem untuk membaca aliran energi dan materi pada lingkungan fisik.",
+      "subtopics": [
+        {
+          "id": "B08-T1-S1",
+          "titleId": "Konsep sistem: terbuka, tertutup, kaskade",
+          "explanationId": "Sistem terbuka bertukar materi dan energi dengan lingkungan seperti DAS yang menerima hujan dan membuang aliran, sedangkan sistem tertutup ideal hanya menukar energi seperti sistem global bumi secara keseluruhan. Sistem kaskade menghubungkan subsistem berurutan sehingga keluaran satu menjadi masukan subsistem berikutnya, misalnya lereng lalu sungai lalu estuaria. Pemilihan batas sistem (boundary) menjadi keputusan metodologis penting dalam penelitian.",
+          "misconception": "Mahasiswa sering menganggap batas sistem adalah garis fisik alami, padahal batas ditentukan peneliti sesuai skala dan tujuan analisis."
+        },
+        {
+          "id": "B08-T1-S2",
+          "titleId": "Neraca energi dan material",
+          "explanationId": "Neraca menyatakan perubahan cadangan sama dengan masukan dikurangi keluaran, baik untuk air, sedimen, maupun energi. Neraca sedimen sungai menghitung pasokan lereng versus output muara untuk menentukan apakah saluran sedang mengerosi atau mengendapkan. Prinsip konservasi ini menjadi dasar semua model kuantitatif lingkungan.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T1-S3",
+          "titleId": "Penyimpanan, jalur aliran, waktu tinggal",
+          "explanationId": "Setiap sistem memiliki waduk penyimpanan (storage) seperti air tanah, sedimen lembah, atau biomassa, yang dihubungkan jalur aliran (pathway). Waktu tinggal dihitung dengan membagi cadangan dengan laju aliran sehingga memperlihatkan responsif sistem; air atmosfer tinggal hitungan hari, air samudra ribuan tahun. Pemahaman ini menjelaskan mengapa beberapa bentuk lanskap lambat menanggapi perubahan pengendali.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T1-S4",
+          "titleId": "Kopling antarfisfer lingkungan",
+          "explanationId": "Litosfer, hidrosfer, atmosfer, dan biosfer saling berkopling: deforestasi (biosfer) mengubah laju infiltrasi (hidrosfer), mempercepat erosi (litosfer), dan mengubah albedo (atmosfer). Kopling kuat inilah yang membuat sistem permukaan bumi bersifat holistik dan sulit dipisahkan per disiplin. Studi kasus perubahan tutupan lahan menjadi pintu masuk memahami kopling multi-fisfer.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T2",
+      "titleId": "Sistem lereng",
+      "introId": "Mahasiswa menganalisis lereng sebagai unit proses-respons di mana gravitasi berkompetisi dengan daya lekat material.",
+      "subtopics": [
+        {
+          "id": "B08-T2-S1",
+          "titleId": "Hubungan bentuk-proses lereng",
+          "explanationId": "Bentuk lereng (konveks, konkaf, lurus) mencerminkan dominasi proses tertentu: bagian puncak konveks didominasi creep dan luncaran, sedangkan dasar konkaf menjadi zona pengendapan. Laju proses meningkat seiring kemiringan hingga ambang sudut istirahat (angle of repose) material. Interpretasi bentuk lereng menjadi diagnosa proses yang bekerja di sana.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T2-S2",
+          "titleId": "Ambang dan pemicu gerakan massa",
+          "explanationId": "Gerakan massa terjadi ketika tegangan geser melampaui kuat geser material, dipicu oleh penjenuhan air, gempa, pengikisan kaki lereng, atau penggarapan yang membebani. Pemicu (trigger) berbeda dengan penyebab (cause): hujan lebat memicu, tetapi akar masalah sering deforestasi dan jalan tak stabil. Analisis ambang ini melandasi zonasi kerentanan longsor.",
+          "misconception": "Umum keliru menganggap hujan lebat sebagai penyebab tunggal longsor, padahal hujan hanyalah pemicu atas kondisi kestabilan yang sudah rapuh."
+        },
+        {
+          "id": "B08-T2-S3",
+          "titleId": "Keterkaitan hidrologi lereng",
+          "explanationId": "Air hujan yang tidak menginfiltrasi menjadi runoff permukaan, sedangkan infiltrasi meningkatkan tekanan air pori (pore water pressure) yang menurunkan kekuatan geser efektif tanah. Jalur aliran subsurface pada kontak lapisan menjadi pemicu longsor dangkal yang khas daerah tropis. Oleh karena itu desain drainase menjadi komponen utama mitigasi lereng.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T2-S4",
+          "titleId": "Dasar analisis kestabilan lereng",
+          "explanationId": "Analisis kestabilan infinite slope membandingkan gaya penggerak (berat x sin kemiringan) dengan gaya penahan (kohesi dan gesekan tanah) untuk menghasilkan faktor keamanan (factor of safety). Nilai di bawah 1 menandakan ketidakstabilan, dan penjenuhan air memasukkan tekanan air pori ke dalam perhitungan. Mahasiswa berlatih perhitungan sederhana pada data sampel lereng.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T3",
+      "titleId": "Dinamika saluran sungai",
+      "introId": "Topik ini mengkuantifikasi hidraulika aliran dan prinsip angkutan sedimen sebagai jantung geomorfologi fluvial.",
+      "subtopics": [
+        {
+          "id": "B08-T3-S1",
+          "titleId": "Hidraulika: debit, tegangan geser, kecepatan",
+          "explanationId": "Debit (Q) merupakan hasil kali luas penampang dengan kecepatan rata-rata, sementara tegangan geser dasar dihitung dari berat jenis air, kedalaman, dan gradien energi (tau = rho g R S). Kecepatan meningkat dengan kedalaman dan kemiringan menurut persamaan Manning atau Chezy. Ketiga besaran ini menjadi input utama perhitungan angkutan sedimen.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T3-S2",
+          "titleId": "Kompetensi dan kapasitas angkutan sedimen",
+          "explanationId": "Kompetensi menyangkut ukuran butir terbesar yang bisa diangkut dan bergantung pada kecepatan kritis, sedangkan kapasitas menyangkut kuantitas total yang bisa diangkut. Aliran banjir meningkatkan keduanya secara drastis sehingga saluran dapat mengangkut blok batu besar. Perbedaan kompetensi-kapasitas menjelaskan pemilahan ukuran sedimen di sepanjang sungai.",
+          "misconception": "Mahasiswa sering menukar kompetensi dengan kapasitas; kompetensi adalah soal ukuran butir maksimum, kapasitas adalah soal kuantitas total."
+        },
+        {
+          "id": "B08-T3-S3",
+          "titleId": "Kurva Hjulstrom dan ambang erosi",
+          "explanationId": "Kurva Hjulstrom memetakan kecepatan kritis erosi, angkutan, dan pengendapan terhadap diameter butir: pasir sedang paling mudah tererosi, liat butir halus justru membutuhkan kecepatan erosi tinggi karena kohesi. Kurva ini menjelaskan pola deposisi pemilahan di bar, rapids, dan kolam sungai. Interpretasi kurva menjadi latihan wajib dalam praktikum.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T3-S4",
+          "titleId": "Beban dasar, beban tersuspensi, bentuk dasar saluran",
+          "explanationId": "Beban dasar (bedload) berguling dan melompat di dekat dasar sedangkan beban tersuspensi terbawa dalam kolom aliran, dengan rasio keduanya ditentukan energi aliran dan ukuran material. Bentuk dasar saluran berkembang dari ripples ke dunes saat kecepatan naik, dan menurun menjadi flat bed pada energi tinggi. Struktur bentuk dasar memberi indikasi langsung rezim aliran.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T3-S5",
+          "titleId": "Penyesuaian dan respons saluran",
+          "explanationId": "Saluran menyesuaikan geometri, meander, dan tekstur dasar terhadap perubahan debit, sedimen, atau kebiasaan (lane relation) sebagaimana dirumuskan dalam hydraulics geometry Leopold-Maddock. Peningkatan pasokan sedimen menghasilkan aggradasi, peningkatan debit menghasilkan perluasan penampang, dan hambatan seperti bendungan memicu degradasi di hilir. Respons saluran sering tertunda karena penyesuaian berantai saling mengunci.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T4",
+      "titleId": "Dinamika pesisir",
+      "introId": "Mahasiswa mempelajari transportasi sedimen berbasis gelombang dan respons garis pantai terhadap badai serta naiknya muka laut.",
+      "subtopics": [
+        {
+          "id": "B08-T4-S1",
+          "titleId": "Transportasi sedimen berbasis gelombang",
+          "explanationId": "Gelombang pecah menggerakkan sedimen secara tegak lurus (cross-shore) dan sejajar pantai (longshore) melalui longshore current, membentuk arsitektur pantai berupa bar, spit, dan tombolo. Komponen gelombang, arus, dan pasut menentukan laju transportasi sehingga struktur pantai dapat berubah cepat antarmusim. Pemahaman vektor transportasi menjadi dasar desain penangkal abrasi.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T4-S2",
+          "titleId": "Respons badai dan pemulihan",
+          "explanationId": "Badai memotong profil pantai dengan memindahkan pasir dari berm ke bar lepas pantai, lalu kondisi tenang berikutnya mengembalikan pasir secara bertahap (recovery). Durasi pemulihan bervariasi dari minggu hingga tahun bergantung pasokan sedimen dan frekuensi badai berikutnya. Kerangka cut-and-fill ini menjelaskan siklus pantai musiman tropis.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T4-S3",
+          "titleId": "Interaksi pantai dan duna",
+          "explanationId": "Angin onshore mengangkat pasir pantai kering ke duna sehingga duna menjadi cadangan sedimen dan penyangga badai, sedangkan badai besar justru bisa memotong duna dan mengembalikan pasir ke pantai. Vegetasi pantai menstabilkan duna dengan menangkap pasir lewat sistem akar. Dinamika dua arah ini khas pantai berpasir seperti pesisir selatan Jawa.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T4-S4",
+          "titleId": "Respons garis pantai terhadap kenaikan muka laut",
+          "explanationId": "Kenaikan muka laut menggeser profil pantai ke darat melalui mekanisme migrasi bar dan rollover (Bruun rule) sehingga garis pantai mundur jika pasokan sedimen tidak mencukupi. Respons kompleksnya dipengaruhi geologi pantai, pasokan sungai, dan intervensi manusia. Proyeksi mundur garis pantai menjadi dasar perencanaan ruang pesisir adaptif.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T5",
+      "titleId": "Sistem aeolik dan periglasi",
+      "introId": "Topik membandingkan proses angin dan proses daerah beku yang menonjol di luar tropis namun relevan untuk perbandingan analitis.",
+      "subtopics": [
+        {
+          "id": "B08-T5-S1",
+          "titleId": "Erosi angin dan mode angkutan",
+          "explanationId": "Angin mengerosi lewat deflasi dan abrasi, mengangkut partikel dengan tiga mode: saltasi (melompat), kreatisi (menggulingkan partikel kasar), dan suspensi (partikel halus). Ambang kecepatan angin tergantung ukuran dan kohesi permukaan sehingga permukaan kering tak tervegetasi sangat rentan. Perpindahan pasir tropis mengikuti pola saltasi dominan.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T5-S2",
+          "titleId": "Dinamika duna dan loess",
+          "explanationId": "Duna berkembang dari akumulasi pasir di belakang halangan atau belakang sisi leeward dengan tipe barchan, parabolik, linear, dan star sesuai pasokan pasir dan arah angin. Loess adalah endapan debu tersuspensi angin yang menumpuk tebal dan menjadi tanah subur di daerah seperti Cina utara. Kedua endapan ini merekam rezim angin paleo di banyak kawasan.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T5-S3",
+          "titleId": "Proses periglasi secara singkat",
+          "explanationId": "Periglasi mencakup proses beku-menyala seperti frost heave, solifluction, patterned ground, dan permafrost yang bekerja di lingkungan sekitar gletser. Meski Indonesia tidak beriklim dingin, prinsip siklus beku-menyala analog dengan siklus basah-kering pada tanah tropis serta relevant untuk studi paleoklimat. Topik singkat ini memperluas kerangka komparatif mahasiswa.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T5-S4",
+          "titleId": "Relevansi tropis studi aeolik",
+          "explanationId": "Di Indonesia, studi aeolik relevan pada pantai pasir seperti Parangtritis dengan duna parabolik aktif, pada lahan gersang musim kemarau seperti NTT yang rentan debu, serta pada tephra vulkanik yang mudah terangkut angin. Pemahaman proses angin membantu pengelolaan pasir pantai dan mitigasi perpindahan abu. Karena itu meski iklim humid, domain aeolik tetap berperan lokal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T6",
+      "titleId": "Laju proses, magnitudo, dan frekuensi",
+      "introId": "Topik ini memberi alat statistik dan konseptual untuk membaca seberapa sering dan seberapa besar proses geomorfik bekerja.",
+      "subtopics": [
+        {
+          "id": "B08-T6-S1",
+          "titleId": "Analisis magnitudo-frekuensi (Wolman dan Miller)",
+          "explanationId": "Wolman dan Miller menggabungkan kurva frekuensi debit dengan kurva kerja sedimen sehingga muncul frekuensi efektif: pada sungai banyak, debit yang mengangkut sedimen dominan adalah peristiwa menengah yang berulang setiap satu-dua tahun. Temuan ini menggeser fokus geomorfologi dari bencana ekstrem ke proses berdaya kerja tinggi. Konsep ini berlaku luas dari sungai hingga gelombang pantai.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T6-S2",
+          "titleId": "Periode ulang dan probabilitas terlampaui",
+          "explanationId": "Periode ulang (recurrence interval) dihitung dengan urutan peringkat debit T = (n+1)/m, di mana T adalah rata-rata selang antarperistiwa. Debit periode ulang 25 tahun memiliki peluang terlampaui 4 persen tiap tahun (probabilitas 1/T). Mahasiswa berlatih menghitung T dari data seri tahunan dan menafsirkan risikonya untuk desain infrastruktur.",
+          "misconception": "Kesalahan umum mengira banjir periode ulang 50 tahun tidak akan terjadi dua kali dalam 50 tahun, padahal tiap tahun peluangnya independen sebesar 2 persen."
+        },
+        {
+          "id": "B08-T6-S3",
+          "titleId": "Ambang geomorfik (Schumm)",
+          "explanationId": "Schumm membedakan ambang ekstrinsik yang dikendalikan faktor luar seperti iklim dan ambang intrinsik yang muncul dari perkembangan internal sistem seperti penumpukan sedimen hingga melewati kapasitas saluran. Melampaui ambang mengubah sistem dari rezim stabil lama ke rezim baru dengan bentuk berbeda. Kerangka ini menjelaskan perubahan lanskap yang tiba-tiba tanpa perubahan iklim.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T6-S4",
+          "titleId": "Waktu reaksi, relaksasi, dan lag",
+          "explanationId": "Waktu reaksi adalah jeda sebelum sistem mulai merespons perubahan, sedangkan waktu relaksasi adalah durasi penyesuaian menuju kondisi baru; keduanya membentuk lag respons. Contohnya sungai mungkin baru sepenuhnya menyesuaikan geometri bertahun setelah bendungan dibangun. Pemahaman lag penting agar pengukuran jangka pendek tidak salah diartikan sebagai kondisi akhir.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T7",
+      "titleId": "Umpan balik dan dampak manusia",
+      "introId": "Topik ini menyingkap mekanisme umpan balik serta bagaimana aktivitas manusia mempercepat proses fisik lingkungan.",
+      "subtopics": [
+        {
+          "id": "B08-T7-S1",
+          "titleId": "Mekanisme umpan balik positif dan negatif",
+          "explanationId": "Umpan balik positif memperkuat deviasi, misalnya deforestasi menambah runoff yang mengerosi tanah sehingga vegetasi makin sulit tumbuh; umpan balik negatif menstabilkan, misalnya penurunan dasar saluran menurunkan kemiringan sehingga kecepatan aliran turun. Identifikasi lingkar umpan balik menjelaskan mengapa beberapa degradasi berjalan cepat dan sulit dibalik. Analisis umpan balik menjadi kerangka wajib studi lingkungan.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T7-S2",
+          "titleId": "Percepatan manusia pada erosi dan sedimentasi",
+          "explanationId": "Pembukaan lahan, jalan tak stabil, dan pertanian lereng menaikkan laju erosi berkali lipat dibanding laju geologis alami, sebagaimana terdokumentasi pada banyak DAS tropis. Sedimen berlebih kemudian menumpuk di waduk, muara, dan pelabuhan memindahkan masalah dari hulu ke hilir. Perbandingan laju alami dengan laju antropogenik menjadi inti latihan neraca sedimen.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T7-S3",
+          "titleId": "Efek kanalisasi dan regulasi sungai",
+          "explanationId": "Kanalisasi memperbesar kapasitas saluran namun juga mempercepat aliran hilir sehingga puncak banjir lebih tinggi di bawah, sementara bendungan memotong pasokan sedimen dan memicu degradasi dasar serta erosi muara. Tanggul memindahkan bukan menghilangkan risiko banjir. Contoh Ciliwung dan Progo memperlihatkan efek kombinasi regulasi dan pasokan sedimen di Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T7-S4",
+          "titleId": "Perubahan penggunaan lahan dan respons proses",
+          "explanationId": "Perubahan hutan menjadi kebun atau permukiman mengubah infiltrasi, evapotranspirasi, dan pelindung permukaan sehingga debit puncak dan beban sedimen meningkat. Respons bisa cepat (runoff dan erosi) atau tertunda (geometri saluran, kualitas air tanah). Analisis pasangan citra satelit dengan data hidrologi menjadi latihan interpretasi utama topik ini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B08-T8",
+      "titleId": "Studi proses terapan dan pengukuran lapangan",
+      "introId": "Topik penutup melatih perancangan dan pelaksanaan pengukuran proses sebagai dasar penilaian bahaya dan desain pengelolaan.",
+      "subtopics": [
+        {
+          "id": "B08-T8-S1",
+          "titleId": "Studi proses untuk penilaian bahaya",
+          "explanationId": "Pengukuran laju proses mengubah penilaian bahaya dari kualitatif menjadi kuantitatif: laju creep, konsentrasi sedimen, atau retret tebing menjadi angka yang bisa diproyeksikan. Data proses mendukung zonasi bahaya, desain sabo dam, dan penentuan zona penyangga pesisir. Studi proses juga menuntut perhatian pada variabilitas musiman dan tahunan.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T8-S2",
+          "titleId": "Current meter dan pengukuran debit-sedimen",
+          "explanationId": "Debit diukur dengan membagi penampang menjadi beberapa vertikal lalu mengukur kecepatan dengan current meter pada kedalaman standar (0,6 kedalaman untuk aliran dangkal). Konsentrasi sedimen tersuspensi diambil dengan sampler (UDH-59 atau US DH-48) di lokasi profil yang representatif. Kombinasi keduanya menghasilkan laju angkutan sedimen tersuspensi per satuan waktu.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T8-S3",
+          "titleId": "Jebakan sedimen dan sensor turbiditas",
+          "explanationId": "Jebakan sedimen (sediment trap) dipasang pada sungai kecil atau plot untuk menangkap beban yang terangkut selama interval pengukuran. Sensor turbiditas menyediakan rekaman kontinu yang dikalibrasi dengan sampel manual untuk mengestimasi konsentrasi tersuspensi. Gabungan data kontinu dan sampel diskrit menjadi standar modern pemantauan sedimen.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T8-S4",
+          "titleId": "Patok lereng dan plot erosi",
+          "explanationId": "Patok lereng (slope stakes) dipasang sejajar lereng untuk mengukur gerakan permukaan antarpengukuran, sedangkan plot erosi standar memisahkan runoff dan sedimen keluaran pada batas plot yang dikurung. Data plot menjadi basis kalibrasi USLE untuk kondisi lokal. Kedua instrumen murah namun menuntut disiplin pengukuran berkala.",
+          "misconception": null
+        },
+        {
+          "id": "B08-T8-S5",
+          "titleId": "Rancangan daerah tangkapan berinstrumen",
+          "explanationId": "Catchment berinstrumen mengintegrasikan stasiun hujan, pengukur debit kontinu, sampler sedimen, dan plot proses pada satu DAS kecil untuk membangun neraca air dan sedimen lengkap. Rancangan menuntut pemilihan DAS homogen, kalibrasi antarinstrumen, dan protokol data yang konsisten. Model ini menjadi fondasi riset proses modern dan mitigasi berbasis data.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Analisis kurva Hjulstrom dan pemilahan sedimen",
+      "task": "Diberikan sampel sedimen dasar sungai dengan distribusi ukuran butir, petakan butir dominan pada kurva Hjulstrom, tentukan kecepatan kritis erosi dan pengendapannya, lalu jelaskan pola pemilahan sedimen yang diharapkan di sepanjang saluran."
+    },
+    {
+      "title": "Perhitungan periode ulang debit puncak",
+      "task": "Dari seri tahunan debit puncak maksimum (10-15 data tahunan), urutkan dengan metode peringkat, hitung periode ulang setiap debit, gambar kurva frekuensi di kertas log-probabilitas, dan estimasi debit periode ulang 25 tahun beserta peluang terlampaui tahunannya."
+    },
+    {
+      "title": "Kalibrasi turbiditas dan estimasi sedimen tersuspensi",
+      "task": "Buat kalibrasi antara pembacaan turbidimeter dan konsentrasi sedimen tersuspensi dari sampel manual di sungai, terapkan kurva kalibrasi pada data kontinu selama satu hujan, lalu hitung beban sedimen tersuspensi total per kejadian hujan."
+    },
+    {
+      "title": "Rancangan pengukuran proses lereng",
+      "task": "Rancang layout pengukuran proses pada satu lereng rawan longsor: patok lereng, plot erosi mini, dan piezometer dangkal, tentukan frekuensi pengukuran, susun protokol pencatatan, dan jelaskan bagaimana data akan menangani ambang kestabilan."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan kompetensi dan kapasitas angkutan sedimen serta bagaimana keduanya berubah saat banjir besar.", "type": "konsep"},
+    {"q": "Diskusikan mengapa peristiwa berfrekuensi menengah sering melakukan sebagian besar pekerjaan geomorfik menurut konsep Wolman dan Miller, dan berikan contoh penerapannya di sungai Indonesia.", "type": "esai"},
+    {"q": "Debit puncak tahunan pada 12 tahun data menunjukkan peringkat terbesar 320 m3/detik. Hitung periode ulang debit ini dan peluang terlampaui tahunannya.", "type": "numerik"},
+    {"q": "Jelaskan perbedaan ambang ekstrinsik dan intrinsik menurut Schumm beserta masing-masing contoh dalam sistem sungai.", "type": "konsep"},
+    {"q": "Evaluasi bagaimana kanalisasi sungai perkotaan dapat memindahkan risiko banjir dan mengubah rezim sedimen di hilir, kaitkan dengan konsep umpan balik dan lag respons.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menukar kompetensi dengan kapasitas sedimen, padahal kompetensi soal ukuran butir maksimum yang bisa diangkut sedangkan kapasitas soal kuantitas total.",
+    "Menghitung periode ulang tanpa mengurutkan data dengan metode peringkat yang benar atau salah membaca peluang terlampaui tahunan sebagai kebalikan periode ulang tanpa memahami independensi antartahun.",
+    "Mengukur kecepatan aliran hanya di satu titik penampang lalu menggeneralisasi, padahal kecepatan bervariasi vertikal dan lateral sehingga perlu multi-vertikal.",
+    "Menganggap respons sistem lanskap instan, padahal waktu reaksi dan relaksasi membuat kondisi yang diukur bisa masih merekam pengendali lama.",
+    "Menafsirkan pengukuran satu musim sebagai kondisi klimatologis umum, padahal proses tropis sangat bervariasi antara musim hujan dan kemarau."
+  ],
+  "conceptualSummary": "Dinamika fisik lingkungan menyatukan lereng, sungai, pesisir, dan aeolik dalam satu kerangka sistem yang memakai neraca massa-energi, kaskade, waktu tinggal, dan umpan balik. Hidraulika saluran serta kurva Hjulstrom memberi alat kuantitatif untuk memahami kompetensi dan kapasitas angkutan sedimen, sementara magnitudo-frekuensi Wolman dan Miller serta ambang Schumm menjelaskan ritme dan mode perubahan lanskap. Manusia memasuki sistem ini sebagai pengubah laju proses melalui penggunaan lahan, kanalisasi, dan regulasi sungai yang memicu respons cepat maupun tertunda. Pengukuran lapangan dengan current meter, jebakan sedimen, patok lereng, dan plot erosi menjadi jembatan antara teori dan praktik penilaian bahaya. Mahasiswa yang menyelesaikan modul ini mampu membaca lanskap sebagai sistem dinamis yang terukur dan dapat dikelola.",
+  "textbooks": [
+    "Selby, M. J. (1985). Earth's Changing Surface. Clarendon Press.",
+    "Summerfield, M. A. (1991). Global Geomorphology. Longman.",
+    "Holden, J. (2017). An Introduction to Physical Geography and the Environment. Pearson.",
+    "Trudgill, S. T. (1988). Soil and Vegetation Systems. Oxford University Press."
+  ],
+  "software": [
+    "HEC-RAS",
+    "SWMM",
+    "R",
+    "Python",
+    "ArcGIS"
+  ],
+  "competenciesId": [
+    "Memodelkan sistem lingkungan menggunakan neraca dan umpan balik",
+    "Menghitung parameter hidraulika dan angkutan sedimen",
+    "Mengoperasikan instrumen pengukuran proses lapangan standar",
+    "Menafsirkan perilaku magnitudo-frekuensi dan ambang",
+    "Mengaitkan pengukuran proses dengan keputusan bahaya dan desain"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis proses fisik lingkungan secara kuantitatif dan merancang pengukuran lapangan yang menopang penilaian bahaya serta keputusan pengelolaan lanskap Indonesia."
+}

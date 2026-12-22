@@ -1,0 +1,74 @@
+{
+ "generated": "2026-11-22T09:30:10.335511",
+ "files": [
+  {
+   "path": "geo-research/subjects/a_foundation_d_geology.py",
+   "status": "processed",
+   "subjects": 17
+  },
+  {
+   "path": "geo-research/subjects/b_physical.py",
+   "status": "processed",
+   "subjects": 11
+  },
+  {
+   "path": "geo-research/subjects/c_human.py",
+   "status": "processed",
+   "subjects": 15
+  },
+  {
+   "path": "geo-research/subjects/e_carto_f_gis.py",
+   "status": "processed",
+   "subjects": 20
+  },
+  {
+   "path": "geo-research/subjects/g_rs_h_env.py",
+   "status": "processed",
+   "subjects": 23
+  },
+  {
+   "path": "geo-research/subjects/i_regional_j_research.py",
+   "status": "processed",
+   "subjects": 22
+  },
+  {
+   "path": "geo-research/subjects/k_advanced.py",
+   "status": "processed",
+   "subjects": 15
+  },
+  {
+   "path": "geo-research/subjects/indonesia_glossary_biblio.py",
+   "status": "processed",
+   "sections": 16,
+   "cases": 12,
+   "glossary": 149,
+   "bibliography_categories": [
+    "core_international",
+    "indonesian_recommended",
+    "journals",
+    "official_documents"
+   ]
+  },
+  {
+   "path": "geo-research/data/universities.json",
+   "status": "processed"
+  },
+  {
+   "path": "geo-research/data/curricula.json",
+   "status": "processed"
+  },
+  {
+   "path": "geo-research/data/unp_curriculum_parsed.json",
+   "status": "processed"
+  }
+ ],
+ "errors": [],
+ "counts": {
+  "subjects": 123,
+  "topics": 846,
+  "subtopics": 4002,
+  "divisions": 11,
+  "software_rows": 551,
+  "textbook_rows": 555
+ }
+}

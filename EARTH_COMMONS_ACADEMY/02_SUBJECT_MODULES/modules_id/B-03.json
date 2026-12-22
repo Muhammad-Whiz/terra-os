@@ -1,0 +1,155 @@
+{
+  "code": "B-03",
+  "title": "Climatology (Klimatologi)",
+  "nameId": "Klimatologi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "3 SKS",
+  "descriptionId": "Klimatologi menyelidiki perilaku statistik atmosfer dalam bentuk rerata, variabilitas, dan ekstrem, sebagai lawan fokus meteorologi pada cuaca sesaat. Mata kuliah diawali dengan faktor pengendali iklim dan data klimatik, lalu mengkaji sirkulasi global (sel Hadley, Ferrel, dan Polar, ITCZ, serta arus jet) dan sistem monsun yang menggerakkan pembalikan musim angin Indonesia. Sistem klasifikasi seperti Koppen dengan tipe iklim A Indonesia (Af, Am, Aw) dan rezim kelembapan Thornthwaite diterapkan pada wilayah Indonesia. Perhatian khusus diberikan pada ENSO dan Osilasi Dipol Samudra Hindia (IOD) sebagai penggerak utama tahun kekeringan dan banjir di Indonesia, diikuti mikroiklim, iklim kota, neraca air klimatik Thornthwaite-Mather, agrometeorologi, serta deteksi perubahan iklim menggunakan rekaman panjang data hujan dan suhu Indonesia.",
+  "deepIntroduction": "Klimatologi memberi kerangka statistik untuk memahami atmosfer dalam jangka panjang, sehingga menjadi ilmu yang tepat untuk menjawab pertanyaan tentang musim, variabilitas antartahun, dan perubahan iklim. Berbeda dengan meteorologi yang menangani keadaan sesaat, klimatologi mengolah deret panjang pengamatan menjadi normal, anomali, dan ekstrem yang berguna bagi perencanaan. Bidang ini menyatukan pengetahuan tentang sirkulasi global, geografi regional, dan metode statistik, sehingga menuntut kemampuan kuantitatif sekaligus pemahaman proses fisik. Bagi geografi, klimatologi juga menjembatani faktor-faktor pengendali fisik dengan pola penggunaan lahan, pertanian, dan ketahanan air.\n\nKonteks Indonesia sangat khas karena berada di jantung sirkulasi monsun Asia-Australia dan pusat kejadian ENSO serta IOD yang menentukan musim di seluruh kawasan. Ragam rezim hujan Indonesia, dari tipikal ekuatorial dua puncak hingga monsunal dan lokal, menjadikan klasifikasi iklim bukan sekadar latihan akademis tetapi dasar nyata untuk kalender tanam, perencanaan waduk, dan mitigasi kebakaran lahan. Rekaman stasiun BMKG yang panjang memungkinkan deteksi tren pemanasan dan perubahan ekstrem di tingkat lokal. Mata kuliah ini menyiapkan mahasiswa mengolah data iklim, mengklasifikasi iklim Indonesia, dan menerjemahkan analisis iklim menjadi rekomendasi adaptasi yang aplikatif.",
+  "objectivesId": [
+    "Membedakan iklim dari cuaca dan mengolah data iklim, normal, serta uji homogenitas.",
+    "Menjelaskan faktor pengendali iklim dan sirkulasi global termasuk ITCZ dan arus jet.",
+    "Menganalisis sistem monsun dan pembalikan musim angin di Indonesia.",
+    "Mengklasifikasi iklim dengan Koppen dan Thornthwaite serta memetakan tipe iklim Indonesia.",
+    "Menilai dampak ENSO dan IOD serta menerapkan klimatologi pada agrometeorologi, neraca air, dan deteksi perubahan iklim."
+  ],
+  "prerequisitesId": [
+    "Meteorologi (B-02) atau setara",
+    "Pengantar Geografi Fisik",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Normal Iklim", "en": "Climate normal", "def": "Rata-rata elemen iklim selama periode baku 30 tahun menurut konvensi WMO, yang diperbarui perdekade dan dipakai sebagai acuan membandingkan anomali."},
+    {"term": "ITCZ", "en": "Intertropical Convergence Zone", "def": "Pita konvergensi dan konveksi tropis tempat angin pasat dari kedua belahan bumi bertemu, yang migrasi musimannya mengatur musim hujan wilayah ekuatorial termasuk Indonesia."},
+    {"term": "Monsun", "en": "Monsoon", "def": "Sistem angin musiman yang arahnya berbalik antarmusim akibat kontras pemanasan daratan dan lautan, di Indonesia menghasilkan monsun barat yang basah dan monsun timur yang kering."},
+    {"term": "ENSO", "en": "El Nino-Southern Oscillation", "def": "Pola interaksi laut-atmosfer di Pasifik tropis antara fase El Nino dan La Nina beserta Osilasi Selatan, yang dominan memengaruhi kekeringan dan banjir Indonesia."},
+    {"term": "IOD", "en": "Indian Ocean Dipole", "def": "Pola anomali suhu permukaan laut di Samudra Hindia dengan fase positif yang menurunkan hujan Indonesia bagian selatan dan fase negatif yang menaikkannya."},
+    {"term": "Evapotranspirasi Potensial", "en": "Potential evapotranspiration", "def": "Jumlah air yang dapat menguap dan ditranspirasikan bila ketersediaan air tidak dibatasi, menjadi dasar neraca kelembapan dan klasifikasi Thornthwaite."},
+    {"term": "Neraca Air Klimatik", "en": "Climatic water balance", "def": "Perhitungan bulanan antara hujan, evapotranspirasi potensial, simpanan air tanah, surplus, dan defisit untuk menilai ketersediaan air suatu wilayah."},
+    {"term": "Pulau Panas Perkotaan", "en": "Urban heat island", "def": "Fenomena kota yang lebih hangat daripada pedesaan sekitarnya akibat permukaan terbangun, berkurangnya vegetasi, dan panas buangan aktivitas manusia."},
+    {"term": "Tipe Iklim Koppen", "en": "Koppen climate type", "def": "Klasifikasi iklim berbasis ambang suhu dan hujan, dengan tipe A tropis dibagi Af, Am, dan Aw yang semuanya dijumpai di Indonesia."},
+    {"term": "Rezim Hujan", "en": "Rainfall regime", "def": "Pola musiman curah hujan tahunan suatu tempat, misalnya dua puncak tipikal ekuatorial atau satu puncak tipikal monsunal, yang menjadi dasar perencanaan pertanian dan tata air."},
+    {"term": "Telekoneksi", "en": "Teleconnection", "def": "Hubungan anomali iklim antardaerah yang jauh melalui sirkulasi atmosfer dan laut, misalnya pengaruh El Nino di Pasifik terhadap kekeringan di Jawa dan Sumatra."}
+  ],
+  "theoriesId": [
+    "Klasifikasi iklim Koppen: membagi iklim dunia berdasarkan ambang suhu dan hujan sehingga memungkinkan pemetaan tipe iklim yang objektif dan bandingkan antarwilayah.",
+    "Klasifikasi dan model neraca air Thornthwaite: mengklasifikasi iklim berbasis kelembapan dengan menghitung evapotranspirasi potensial serta surplus dan defisit air bulanan.",
+    "Teori sirkulasi sel Hadley: menjelaskan arus naik di ITCZ dan turun di lintang subtropis sebagai penggerak pola tekanan dan angin pasat.",
+    "Hipotesis ENSO Bjerknes: mengaitkan anomali suhu permukaan laut Pasifik dengan pergeseran sirkulasi Walker dan pola hujan Indonesia.",
+    "Zonasi agroiklim Oldeman: membagi Indonesia menurut jumlah bulan basah dan kering sebagai dasar anjuran pola tanam pertanian."
+  ],
+  "applicationsId": [
+    "Kalender tanam terintegrasi dan agrometeorologi",
+    "Perencanaan sumber daya air dan waduk",
+    "Perencanaan adaptasi perubahan iklim nasional",
+    "Desain bangunan dan iklim kota",
+    "Pemetaan kesehatan dan penyakit yang sensitif iklim"
+  ],
+  "indonesiaExamples": [
+    {"title": "El Nino 2015 dan kebakaran lahan gambut", "location": "Sumatra dan Kalimantan", "detail": "Kekeringan panjang saat El Nino kuat tahun 2015 memicu kebakaran lahan gambut luas di Sumatra dan Kalimantan yang menghasilkan kabut asap lintas batas. Peristiwa ini menunjukkan kopling antara anomali samudra Pasifik, musim kemarau Indonesia, dan kebijakan pencegahan kebakaran berbasis prediksi iklim."},
+    {"title": "Kontras tipe iklim A Koppen di Indonesia", "location": "Padang, Jakarta, dan Kupang", "detail": "Padang mewakili iklim Af dengan hujan hampir sepanjang tahun, Jakarta mewakili Am yang monsunal dengan musim kering terpisah jelas, dan Kupang mewakili Aw yang bertipe savana dengan kemarau panjang. Kontras ini membuktikan keragaman iklim tropis Indonesia dalam jarak yang tidak jauh."},
+    {"title": "Monsun dan kalender tanam terintegrasi di Jawa", "location": "Jawa (jaringan BMKG dan Kementerian Pertanian)", "detail": "Datangnya musim hujan pada akhir tahun dan mundurnya pada awal tahun menentukan pola tanam padi dan palawija di Jawa. Kalender tanam terintegrasi menggabungkan prediksi onset monsun dengan kondisi kelembapan tanah sebagai anjuran musim tanam per wilayah."},
+    {"title": "Pulau panas perkotaan Jakarta", "location": "Jakarta dan aglomerasi sekitarnya", "detail": "Konversi ruang terbuka menjadi permukaan terbangun membuat pusat kota Jakarta lebih hangat dibandingkan lingkungan pinggirannya, terutama pada malam hari. Fenomena ini dipelajari melalui jaringan pengamatan BMKG dan menjadi dasar pengembangan ruang hijau kota."}
+  ],
+  "internationalExample": "Monsun India, dengan datangnya hujan di sekitar Kerala pada awal Juni, merupakan contoh sistem monsun yang paling banyak dipelajari di dunia: kontras pemanasan benua Asia dan Samudra Hindia menggerakkan pembalikan angin musiman yang menopang pertanian ratusan juta penduduk dan menjadi kasus rujukan studi onset, break, dan variabilitas monsun.",
+  "topics": [
+    {"topic_id": "B03-T1", "titleId": "Iklim versus Cuaca dan Data Klimatik", "introId": "Topik ini menetapkan definisi statistik iklim dan dasar pengolahan data stasiun yang valid untuk analisis jangka panjang.",
+      "subtopics": [
+        {"id": "B03-T1-S1", "titleId": "Skala waktu dan definisi statistik iklim", "explanationId": "Iklim didefinisikan sebagai statistik keadaan atmosfer dalam periode panjang, lazimnya 30 tahun menurut konvensi WMO, sementara cuaca adalah keadaan sesaat. Pemisahan skala waktu ini mencegah kekeliruan menafsirkan satu musim ekstrem sebagai perubahan iklim.", "misconception": "Menafsirkan satu hari atau satu musim yang dingin sebagai bukti bahwa pemanasan global tidak terjadi."},
+        {"id": "B03-T1-S2", "titleId": "Normal iklim, rata-rata, dan ekstrem", "explanationId": "Normal iklim menyatakan rata-rata 30 tahun yang diperbarui perdekade sebagai acuan membandingkan anomali. Analisis ekstrem melengkapi rata-rata karena dampak bencana lebih terkait kejadian langka daripada nilai rerata.", "misconception": null},
+        {"id": "B03-T1-S3", "titleId": "Uji homogenitas catatan stasiun", "explanationId": "Catatan stasiun harus diuji homogenitasnya karena relokasi alat, perubahan lingkungan sekitar, dan pergantian instrumen dapat menciptakan lompatan data yang palsu. Penyesuaian antarstasiun menjaga validitas tren iklim yang dihitung.", "misconception": null},
+        {"id": "B03-T1-S4", "titleId": "Catatan hujan dan suhu Indonesia", "explanationId": "Indonesia memiliki jaringan stasiun BMKG dengan catatan panjang untuk wilayah khatulistiwa, monsunal, dan lokal. Catatan ini menampilkan keragaman rezim hujan dan menjadi dasar studi perubahan iklim nasional.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T2", "titleId": "Faktor Pengendali Iklim", "introId": "Topik ini mengulas faktor geografis yang menentukan keadaan iklim suatu tempat, dari geometri surya hingga modifikasi manusia.",
+      "subtopics": [
+        {"id": "B03-T2-S1", "titleId": "Lintang dan geometri surya", "explanationId": "Sudut datang matahari dan panjang siang yang ditentukan lintang mengendalikan besarnya energi masuk, sehingga zonasi termal bumi mengikuti garis lintang. Migrasi tahunan matahari menggeser pita hujan dan sel angin mengikuti musim.", "misconception": null},
+        {"id": "B03-T2-S2", "titleId": "Pengaruh ketinggian dan relief", "explanationId": "Ketinggian menurunkan suhu dan relief mengatur curah hujan melalui efek orografik serta bayang hujan. Di Indonesia, lereng angin datang Pegunungan Bukit Barisan jauh lebih basah daripada sisi lee, dan dataran tinggi seperti Dieng memperlihatkan suhu jauh lebih rendah daripada pesisir.", "misconception": null},
+        {"id": "B03-T2-S3", "titleId": "Kontinentalitas dan arus laut", "explanationId": "Jarak dari laut menentukan amplitudo termal, sementara arus laut hangat atau dingin memodifikasi suhu pantai. Arus hangat Gulf Stream menghangatkan Eropa Barat, sedangkan arus dingin Peru (Humboldt) menyokong terbentuknya gurun pesisir di Amerika Selatan.", "misconception": null},
+        {"id": "B03-T2-S4", "titleId": "Tutupan lahan dan modifikasi manusia", "explanationId": "Deforestasi, urbanisasi, dan irigasi mengubah albedo, kelembapan tanah, dan kekasaran permukaan yang memengaruhi iklim lokal. Transformasi tutupan lahan di Indonesia dari hutan menjadi perkebunan berpotensi mengubah rezim hujan dan suhu permukaan wilayah.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T3", "titleId": "Sirkulasi Atmosfer Global", "introId": "Topik ini menjelaskan arsitektur sirkulasi atmosfer planet dan perannya dalam menentukan zona iklim dunia.",
+      "subtopics": [
+        {"id": "B03-T3-S1", "titleId": "Sel Hadley, Ferrel, dan Polar", "explanationId": "Sel Hadley mengangkut panas dari ekuator ke lintang subtropis melalui arus naik di ITCZ dan turun di zona subtropis, disusul sel Ferrel dan Polar di lintang lebih tinggi. Ketiga sel membentuk pola tekanan dan angin dominan dunia.", "misconception": null},
+        {"id": "B03-T3-S2", "titleId": "ITCZ dan migrasi musimannya", "explanationId": "Zona Konvergensi Intertropis adalah pita konveksi yang mengikuti posisi matahari dan melewati wilayah ekuatorial Indonesia sekitar dua kali setahun. Migrasi ini menciptakan pola hujan tipikal ekuatorial dengan dua puncak hujan pada banyak tempat di Kalimantan dan Sumatra.", "misconception": null},
+        {"id": "B03-T3-S3", "titleId": "Sel subtropis dan angin pasat", "explanationId": "Arus turun sel Hadley menghasilkan tekanan tinggi subtropis yang menyokong gurun lintang sedang di sisi barat benua, sedangkan angin pasat timuran mengalir menuju ITCZ. Pasat memikul kelembapan laut dan menjadi pengangkut energi utama zona tropis.", "misconception": null},
+        {"id": "B03-T3-S4", "titleId": "Arus jet dan gelombang Rossby", "explanationId": "Arus jet subtropis dan kutub mengalir cepat di puncak troposfer di tepi sel Hadley dan Ferrel, dengan gelombang Rossby yang berkelok mengatur pertukaran massa udara lintang. Getaran gelombang Rossby dapat menyebabkan gelombang panas dan dingin ekstrem di lintang sedang.", "misconception": null},
+        {"id": "B03-T3-S5", "titleId": "Sirkulasi Walker", "explanationId": "Sirkulasi Walker menghubungkan arus naik di atas maritim Indonesia dengan arus turun di Pasifik timur dalam kondisi normal. Saat El Nino, sirkulasi ini melemah dan pusat konveksinya bergeser ke timur sehingga bagian timur dan tengah Indonesia mengalami kekeringan.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T4", "titleId": "Sistem Monsun", "introId": "Topik ini membedah mekanisme monsun Asia-Australia dan perilaku musim angin di kepulauan Indonesia.",
+      "subtopics": [
+        {"id": "B03-T4-S1", "titleId": "Penggerak monsun Asia dan Australia", "explanationId": "Perbedaan pemanasan benua raksasa Asia dan Australia menetapkan gradien tekanan musiman yang membalik arah angin antarbelahan bumi. Angin yang melintasi laut hangat membawa uap air dalam jumlah besar sehingga monsun Indonesia sangat basah.", "misconception": null},
+        {"id": "B03-T4-S2", "titleId": "Pembalikan monsun di Indonesia", "explanationId": "Indonesia mengalami pembalikan arah angin antara musim monsun barat (Desember-Februari) dan monsun timur (Juni-Agustus) yang menjadi definisi praktis musim hujan dan kemarau. Bulan transisi seperti Maret-April dan September-Oktober menampilkan pola hujan lokal yang berbeda.", "misconception": null},
+        {"id": "B03-T4-S3", "titleId": "Hujan monsun barat (DJF) dan timur (JJA)", "explanationId": "Monsun barat membawa hujan lebat ke sebagian besar wilayah Indonesia, sedangkan monsun timur menghasilkan kemarau di wilayah selatan ekuator seperti Jawa, Bali, dan Nusa Tenggara. Musim kemarau memicu kekeringan pertanian dan risiko kebakaran lahan di wilayah tersebut.", "misconception": null},
+        {"id": "B03-T4-S4", "titleId": "Onset, jeda, dan variasi monsun", "explanationId": "Tanggal datangnya musim hujan (onset) bervariasi antartahun dan dipengaruhi ENSO serta IOD, dengan fase jeda (break) yang menandai henti sementara hujan monsun. Prediksi onset menjadi krusial bagi penentuan mulai tanam petani Indonesia.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T5", "titleId": "Klasifikasi Iklim", "introId": "Topik ini menerapkan sistem klasifikasi iklim utama pada wilayah Indonesia sebagai dasar pemetaan dan perencanaan.",
+      "subtopics": [
+        {"id": "B03-T5-S1", "titleId": "Sistem Koppen dan iklim tipe A Indonesia (Af, Am, Aw)", "explanationId": "Koppen mengklasifikasi iklim menurut ambang suhu dan hujan, dengan tipe A tropis dibagi Af (hutan hujan), Am (monsun), dan Aw (savana). Wilayah seperti Padang mewakili Af, Jakarta mewakili Am, dan Kupang mewakili Aw, menggambarkan ragam tipe A Indonesia.", "misconception": null},
+        {"id": "B03-T5-S2", "titleId": "Klasifikasi Thornthwaite berbasis kelembapan", "explanationId": "Thornthwaite mengklasifikasi iklim menurut neraca kelembapan menggunakan evapotranspirasi potensial sehingga lebih relevan bagi pertanian. Indeks kelembapan dan variabilitas musimannya memetakan daerah basah hingga kering lebih halus daripada Koppen.", "misconception": null},
+        {"id": "B03-T5-S3", "titleId": "Zona agroiklim Oldeman", "explanationId": "Klasifikasi Oldeman membagi Indonesia menurut jumlah bulan basah dan kering menjadi zona agroiklim untuk pertanian, misalnya zona B dan C yang dominan di Jawa. Sistem ini masih dipakai menyusun anjuran pola tanam dan pemilihan komoditas.", "misconception": null},
+        {"id": "B03-T5-S4", "titleId": "Pemetaan wilayah iklim Indonesia", "explanationId": "Peta klasifikasi iklim Indonesia menampilkan kontras wilayah basah di bagian barat dan wilayah kering di bagian timur, dari hutan hujan Sumatra-Kalimantan hingga savana Nusa Tenggara. Peta ini menjadi dasar perencanaan pertanian, kehutanan, dan tata air.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T6", "titleId": "ENSO dan Osilasi Dipol Samudra Hindia", "introId": "Topik ini menjelaskan peristiwa iklim antartahun yang paling berdampak pada Indonesia beserta mekanisme dan implikasinya.",
+      "subtopics": [
+        {"id": "B03-T6-S1", "titleId": "El Nino, La Nina, dan Osilasi Selatan", "explanationId": "El Nino adalah pemanasan anomali perairan Pasifik tengah-timur yang melemahkan sirkulasi Walker dan menurunkan hujan di Indonesia, sedangkan La Nina menguatkan hujan. Osilasi Selatan mengukur pergeseran tekanan udara antara Pasifik dan Indonesia yang menyertai peristiwa ini.", "misconception": null},
+        {"id": "B03-T6-S2", "titleId": "Pergeseran sirkulasi Walker saat peristiwa ENSO", "explanationId": "Pada El Nino, pusat konveksi berpindah ke Pasifik tengah-timur sehingga wilayah timur dan tengah Indonesia mengalami kekeringan panjang dan risiko kebakaran lahan meningkat. Pada La Nina, konveksi menguat dan membawa hujan berkepanjangan pada wilayah barat.", "misconception": null},
+        {"id": "B03-T6-S3", "titleId": "Fase positif dan negatif IOD", "explanationId": "IOD positif menandai perairan di lepas pantai Sumatra dan Jawa lebih dingin dibandingkan sisi barat Samudra Hindia sehingga menurunkan hujan Indonesia bagian selatan, sedangkan IOD negatif membawa hujan lebih banyak. Kombinasi IOD positif dengan El Nino, sebagaimana tahun 2015, memperparah kekeringan dan asap.", "misconception": null},
+        {"id": "B03-T6-S4", "titleId": "Dampak kekeringan, kebakaran, dan banjir di Indonesia", "explanationId": "Peristiwa El Nino kuat seperti 2015 dan 2019 disertai kebakaran lahan gambut luas di Sumatra dan Kalimantan serta kabut asap lintas batas. Sebaliknya fase La Nina yang berkepanjangan memicu banjir besar di berbagai wilayah Jawa dan Sumatra.", "misconception": null},
+        {"id": "B03-T6-S5", "titleId": "Telekoneksi dan prediksi musiman", "explanationId": "Telekoneksi menghubungkan anomali ENSO dan IOD dengan cuaca lokal melalui sirkulasi atmosfer dan laut, menjadi dasar prediksi musiman BMKG. Kalender tanam terintegrasi dan peringatan dini kebakaran memanfaatkan prediksi ini untuk pengambilan keputusan.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T7", "titleId": "Klimatologi Lokal dan Terapan", "introId": "Topik ini memindahkan analisis iklim ke skala mikro dan kebutuhan praktis: pertanian, kota, dan neraca air.",
+      "subtopics": [
+        {"id": "B03-T7-S1", "titleId": "Mikroiklim dan iklim kanopi", "explanationId": "Mikroiklim adalah keadaan atmosfer lapisan permukaan yang dipengaruhi vegetasi, topografi mikro, dan bangunan, dengan perbedaan suhu dan kelembapan yang tajam dalam jarak pendek. Iklim kanopi hutan tropis lebih sejuk dan lembap daripada lahan terbuka di sekitarnya.", "misconception": null},
+        {"id": "B03-T7-S2", "titleId": "Pulau panas kota dan iklim polusi udara", "explanationId": "Urbanisasi menggantikan vegetasi dengan material penyerap panas sehingga kota lebih hangat daripada sekitarnya dan sirkulasi lokal berubah. Jakarta menunjukkan pola ini bersama konsentrasi polutan yang meningkat pada musim kemarau.", "misconception": null},
+        {"id": "B03-T7-S3", "titleId": "Neraca air klimatik Thornthwaite-Mather", "explanationId": "Neraca air klimatik menghitung simpanan air tanah, evapotranspirasi aktual, surplus, dan defisit bulanan dari data hujan dan suhu. Hasilnya dipakai menilai ketersediaan air pertanian, potensi kekeringan, dan perancangan irigasi.", "misconception": null},
+        {"id": "B03-T7-S4", "titleId": "Agrometeorologi dan kalender tanam", "explanationId": "Agrometeorologi menerjemahkan informasi iklim menjadi anjuran tanam, pemilihan varietas, dan pengelolaan risiko gagal panen. Kalender tanam terintegrasi nasional menggabungkan prediksi musiman dengan kondisi kelembapan tanah per wilayah.", "misconception": null}
+      ]},
+    {"topic_id": "B03-T8", "titleId": "Perubahan Iklim dan Analisis Data", "introId": "Topik ini membahas metode deteksi perubahan iklim dari data stasiun dan penerapannya pada perencanaan adaptasi Indonesia.",
+      "subtopics": [
+        {"id": "B03-T8-S1", "titleId": "Deteksi tren dan homogenisasi data", "explanationId": "Deteksi tren jangka panjang memerlukan data yang telah dihomogenisasi agar lompatan instrumental tidak dianggap sinyal iklim. Analisis regresi dan uji statistik digunakan menguji signifikansi tren hujan dan suhu pada stasiun Indonesia.", "misconception": null},
+        {"id": "B03-T8-S2", "titleId": "Indeks iklim dan analisis ekstrem", "explanationId": "Indeks ekstrem seperti jumlah hari hujan berat dan hari terpanas memantau perubahan frekuensi dan intensitas kejadian langka. Kenaikan kejadian hujan ekstrem dan suhu tinggi tercatat pada banyak stasiun sejalan dengan pemanasan global.", "misconception": null},
+        {"id": "B03-T8-S3", "titleId": "Downscaling dan skenario iklim", "explanationId": "Skenario emisi diproyeksikan model global lalu didiskala ke resolusi lokal melalui metode dinamis atau statistik. Hasilnya menjadi masukan perencanaan adaptasi, dari ketahanan pangan hingga tata air di Indonesia.", "misconception": null},
+        {"id": "B03-T8-S4", "titleId": "Rezim hujan ekuatorial, monsunal, dan lokal", "explanationId": "Rezim hujan Indonesia beragam: wilayah seperti Pontianak menampilkan dua puncak tipikal ekuatorial, Jakarta bermusim tunggal dengan puncak pada Januari-Februari, dan wilayah timur bermusim kemarau panjang. Pemetaan rezim membantu pemilihan komoditas dan desain infrastruktur air.", "misconception": null},
+        {"id": "B03-T8-S5", "titleId": "Perencanaan adaptasi iklim Indonesia", "explanationId": "Dokumen adaptasi nasional dan daerah memanfaatkan analisis iklim untuk menetapkan prioritas kerentanan pada sektor pertanian, pesisir, dan kesehatan. Integrasi data iklim ke RTRW dan rencana aksi menjadikan klimatologi ilmu yang sangat terapan.", "misconception": null}
+      ]}
+  ],
+  "practicalExercises": [
+    {"title": "Analisis deret waktu hujan dan suhu", "task": "Mahasiswa mengolah data hujan dan suhu bulanan stasiun BMKG dengan R atau Python, menghitung normal 30 tahun, anomali bulanan, dan menyajikan deret waktu dengan anotasi peristiwa El Nino dan La Nina."},
+    {"title": "Perhitungan neraca air Thornthwaite-Mather", "task": "Dari data hujan dan suhu bulanan satu stasiun, mahasiswa menghitung evapotranspirasi potensial, simpanan air tanah, surplus, dan defisit, lalu menafsirkan hasilnya bagi tanaman padi atau palawija."},
+    {"title": "Pemetaan klasifikasi Koppen Indonesia", "task": "Mahasiswa mengklasifikasikan sekitar sepuluh stasiun Indonesia menurut Koppen, memetakan hasilnya di ArcGIS, dan menguji kesesuaian klasifikasi dengan rezim hujan yang diketahui."},
+    {"title": "Uji tren dan homogenitas data iklim", "task": "Mahasiswa menerapkan uji homogenitas antarstasiun dan uji tren sederhana pada rekaman panjang satu stasiun, lalu menilai apakah lompatan data berasal dari perubahan instrumen atau sinyal iklim."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan iklim dan cuaca serta makna normal iklim periode 30 tahun dalam analisis klimatologis.", "type": "konsep"},
+    {"q": "Dengan data hujan dan suhu bulanan yang diberikan, hitung defisit air pada bulan terkering menggunakan neraca Thornthwaite-Mather dan jelaskan implikasinya bagi jadwal tanam.", "type": "numerik"},
+    {"q": "Analisislah mekanisme El Nino yang menimbulkan kekeringan dan kebakaran lahan di Indonesia beserta peran sirkulasi Walker dan IOD.", "type": "esai"},
+    {"q": "Bandingkan klasifikasi Koppen dan Thornthwaite beserta keunggulan masing-masing untuk keperluan pertanian di Indonesia.", "type": "konsep"},
+    {"q": "Diskusikan peran IOD dalam menentukan variasi musim hujan Indonesia dan bagaimana informasi tersebut sebaiknya dikomunikasikan kepada petani.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menafsirkan satu musim kering atau basah sebagai bukti perubahan iklim tanpa analisis deret panjang.",
+    "Menganggap seluruh Indonesia beriklim sama tipikal hutan hujan, padahal ada tipe Am dan Aw yang bermusim kering jelas.",
+    "Mengira El Nino membawa hujan ke seluruh Indonesia, padahal umumnya menurunkan hujan bagian timur dan tengah.",
+    "Menghitung neraca air tanpa memperhatikan kapasitas simpan air tanah sehingga surplus dan defisit salah.",
+    "Mengabaikan uji homogenitas data saat menghitung tren stasiun sehingga lompatan instrumental dianggap sinyal iklim."
+  ],
+  "conceptualSummary": "Klimatologi mengubah pengamatan atmosfer menjadi pengetahuan statistik tentang rerata, variabilitas, dan ekstrem dalam jangka panjang. Faktor pengendali iklim dan sirkulasi global, dari sel Hadley hingga sirkulasi Walker, menetapkan latar besar yang di Indonesia dimodifikasi oleh pembalikan monsun Asia-Australia. Sistem klasifikasi Koppen, Thornthwaite, dan Oldeman memetakan keragaman iklim Indonesia dari tipikal Af hingga Aw sebagai dasar pertanian dan tata air. Peristiwa ENSO dan IOD menjadi penggerak dominan tahun kekeringan dan banjir, sehingga prediksi musiman memiliki nilai strategis nyata. Pada akhirnya, klimatologi menjadi ilmu kunci bagi adaptasi perubahan iklim, kalender tanam, dan perencanaan sumber daya air Indonesia.",
+  "textbooks": [
+    "Hartmann, D. L. (2016). Global Physical Climatology. Elsevier.",
+    "Critchfield, H. J. (1983). General Climatology. Prentice Hall.",
+    "Trewartha, G. T. and Horn, L. H. (1980). An Introduction to Climate. McGraw-Hill.",
+    "Barry, R. G. and Chorley, R. J. (2016). Atmosphere, Weather and Climate. Routledge."
+  ],
+  "software": ["R", "Python", "CDO", "ArcGIS", "New_LocClim (FAO)"],
+  "competenciesId": [
+    "Mengolah dan memvalidasi data stasiun iklim jangka panjang",
+    "Menghitung dan menafsirkan neraca air klimatik",
+    "Mengklasifikasi dan memetakan tipe iklim termasuk rezim Indonesia",
+    "Mendiagnosis dampak ENSO dan IOD pada iklim lokal",
+    "Menyusun rekomendasi penggunaan lahan yang sensitif iklim"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis data iklim secara statistik, mengklasifikasi iklim Indonesia, dan menerjemahkan analisis ENSO-IOD menjadi rekomendasi agrometeorologi dan adaptasi yang aplikatif."
+}

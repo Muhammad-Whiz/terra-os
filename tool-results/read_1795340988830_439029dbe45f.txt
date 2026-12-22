@@ -1,0 +1,816 @@
+     1→================================================================================
+     2→E-01 | Introduction to Cartography and Map Science (Pengantar Kartografi)
+     3→desc: This introductory subject establishes cartography as both a science and a craft of representing the Earth's surface. Students examine the definition and scope of map science, trace cartographic history from Babylonian clay tablets through Ptolemy, the Age of Exploration, and the modern digital era, and learn to classify maps by purpose, including topographic, thematic, cadastral, nautical, and aer
+     4→ T: Definition and Scope of Cartography
+     5→   - maps as abstraction and models of reality
+     6→   - cartography among geosciences and geomatics
+     7→   - functions of maps: storage, analysis, presentation
+     8→   - map, chart, plan, and diagram distinctions
+     9→   - the mapmaking process from survey to symbolization
+    10→ T: History of Cartography
+    11→   - Babylonian clay tablets and early world views
+    12→   - Ptolemy's Geographia and the coordinate idea
+    13→   - medieval mappae mundi and portolan charts
+    14→   - Age of Exploration and Mercator's 1569 world map
+    15→   - national surveys and VOC-era mapping of the Indonesian archipelago
+    16→ T: Map Types
+    17→   - topographic maps and base mapping
+    18→   - thematic and statistical maps
+    19→   - cadastral maps for land administration
+    20→   - nautical and aeronautical charts
+    21→   - mental and multimedia maps
+    22→ T: Map Elements and Scale
+    23→   - title, legend, north arrow, coordinate grid, source, inset
+    24→   - representative fraction, verbal, and graphic scales
+    25→   - scale conversion and ground distance problems
+    26→   - map accuracy and reliability statements
+    27→   - reading sheet margins of the Indonesian RBI series
+    28→ T: Cartographic Communication and Maps as Models
+    29→   - sender-medium-receiver communication model
+    30→   - encoding, decoding, and map use tasks
+    31→   - simplification, distortion, and deliberate map 'lies'
+    32→   - Monmonier's principles of map abuse
+    33→   - readability and the map language idea
+    34→ T: Geospatial Information Governance in Indonesia
+    35→   - UU No. 4/2011 on Geospatial Information
+    36→   - role of BIG (Badan Informasi Geospasial)
+    37→   - IGN and the JIGN network framework
+    38→   - SINDBAD and SINATAS data standards
+    39→   - map product licensing and Kebijakan Satu Peta
+    40→================================================================================
+    41→E-02 | Map Projections (Proyeksi Peta)
+    42→desc: This subject treats the central geometric problem of cartography: transferring the curved Earth onto a flat map without illusion. Students derive projection families from developable surfaces (cylindrical, conical, azimuthal; tangent and secant cases), compare the properties that projections preserve (conformal, equal-area, equidistant, compromise), and quantify distortion using Tissot's indicatri
+    43→ T: The Projection Problem
+    44→   - flattening the spherical Earth onto a plane
+    45→   - developable surfaces: cylinder, cone, plane
+    46→   - tearing, shearing, and compression of surfaces
+    47→   - impossibility of preserving all properties at once
+    48→   - scale variation across the map sheet
+    49→ T: Projection Families and Cases
+    50→   - cylindrical, conical, and azimuthal families
+    51→   - tangent versus secant cases
+    52→   - normal, transverse, and oblique aspects
+    53→   - standard lines and central meridians
+    54→   - graticule appearance by family
+    55→ T: Preserved Properties
+    56→   - conformal projections and angular fidelity
+    57→   - equal-area projections
+    58→   - equidistant and azimuthal properties
+    59→   - compromise projections
+    60→   - matching property to map purpose
+    61→ T: Distortion Analysis
+    62→   - Tissot indicatrix construction and interpretation
+    63→   - angular and areal distortion measures
+    64→   - principal scale and scale factor
+    65→   - distortion diagrams and tables
+    66→   - evaluating distortion for Indonesia's wide extent
+    67→ T: Major Projections
+    68→   - Mercator and the web Mercator variant
+    69→   - Transverse Mercator and the UTM system
+    70→   - Lambert Conformal Conic and Albers Equal-Area
+    71→   - Stereographic, Orthographic, and Gnomonic azimuthals
+    72→   - Sinusoidal, Mollweide, and Robinson pseudo-cylindricals
+    73→ T: Choosing and Setting Projections
+    74→   - extent, purpose, and property priorities
+    75→   - standard parallels and false easting/northing
+    76→   - projection choice for an equatorial archipelago
+    77→   - project-on-the-fly and CRS pitfalls
+    78→   - documenting projections in metadata
+    79→ T: UTM and Datums for Indonesia
+    80→   - UTM zones 46-54 and their central meridians
+    81→   - six-degree zone width and scale factor 0.9996
+    82→   - zone boundaries and overlap practice
+    83→   - WGS84 and the Indonesian datum DGN95
+    84→   - datum shift errors in field work
+    85→================================================================================
+    86→E-03 | Coordinate Systems and Spatial Reference (Sistem Koordinat dan Referensi Keruangan)
+    87→desc: Every spatial dataset rests on an invisible scaffolding of coordinate reference. This subject builds that scaffolding from first principles: geographic latitude and longitude, the distinction between geodetic and geocentric latitude, ellipsoid and geoid, and the heights that connect them. Students then master datums and transformations, projected systems including UTM, and the Indonesian practice 
+    88→ T: Geographic Coordinates
+    89→   - latitude, longitude, and angular units
+    90→   - great and small circles
+    91→   - meridians, parallels, and the graticule
+    92→   - DMS versus decimal degree notation
+    93→   - locating points on Indonesian map sheets
+    94→ T: Ellipsoid, Geoid, and Heights
+    95→   - reference ellipsoid parameters (a, f)
+    96→   - geoid undulations and the gravity field
+    97→   - geodetic versus geocentric latitude
+    98→   - orthometric and ellipsoidal heights
+    99→   - vertical datums and mean sea level
+   100→ T: Datums and Transformations
+   101→   - local versus geocentric datums
+   102→   - WGS84 and the Indonesian datum DGN95
+   103→   - Helmert seven-parameter transformation
+   104→   - Molodensky abridged method
+   105→   - transformation accuracy and residuals
+   106→ T: Projected Coordinate Systems
+   107→   - plane coordinates and grid systems
+   108→   - UTM structure and coordinate notation
+   109→   - Lambert and conic regional systems
+   110→   - local and municipal grid variants
+   111→   - choosing systems by project extent
+   112→ T: Indonesian Coordinate Practice
+   113→   - DGN95 as national reference frame
+   114→   - TM-3 degree zone projections used by BIG
+   115→   - UTM zones 46-54 in routine use
+   116→   - converting legacy local datums
+   117→   - vertical datum from tide gauge records
+   118→ T: Grid References and GNSS Basics
+   119→   - easting/northing grid references
+   120→   - six and eight figure references
+   121→   - GNSS segments and positioning principle
+   122→   - code versus phase observation accuracy
+   123→   - differential GPS and handheld practice
+   124→ T: Georeferencing and Coordinate Conversion
+   125→   - georeferencing scanned RBI maps
+   126→   - ground control points and affine models
+   127→   - RMS residual assessment
+   128→   - conversion workflows with cs2cs and QGIS
+   129→   - structured conversion exercises between systems
+   130→================================================================================
+   131→E-04 | Map Design and Cartographic Semiotics (Desain Peta dan Semiotika Kartografis)
+   132→desc: Maps succeed or fail through design. This subject develops cartographic design judgment through the theory of signs and the psychology of perception. Students practice visual hierarchy and the classic design principles of clarity, balance, legibility, and contrast; apply Bertin's visual variables (position, size, shape, value, hue, orientation, texture) to different data levels; and select color s
+   133→ T: Visual Hierarchy and Design Principles
+   134→   - figure-ground organization on maps
+   135→   - intellectual levels of map content
+   136→   - clarity, balance, legibility, and contrast
+   137→   - gestalt principles in map reading
+   138→   - the design critique method
+   139→ T: Visual Variables
+   140→   - Bertin's seven visual variables
+   141→   - position, size, shape, value, hue, orientation, texture
+   142→   - matching variables to measurement levels
+   143→   - combining variables for multivariate signs
+   144→   - perceptual limits of each variable
+   145→ T: Color Theory for Maps
+   146→   - color models: RGB, CMYK, HSV
+   147→   - sequential, diverging, and qualitative schemes
+   148→   - ColorBrewer palette selection
+   149→   - color vision deficiency considerations
+   150→   - print versus screen color management
+   151→ T: Typography on Maps
+   152→   - font classes and selection criteria
+   153→   - lettering rules by feature class
+   154→   - label placement problem classes
+   155→   - type as symbol: case, spacing, color
+   156→   - evaluating automated placement results
+   157→ T: Symbolization
+   158→   - point, line, and area symbols
+   159→   - nominal, ordinal, and quantitative symbol design
+   160→   - pictorial and reference symbols
+   161→   - pattern and texture fills
+   162→   - symbol consistency across map series
+   163→ T: Layout and Composition
+   164→   - margins, frame, and title block
+   165→   - legend, scale bar, and inset design
+   166→   - locator maps and source notes
+   167→   - balance, alignment, and grids
+   168→   - output formats and media
+   169→ T: Generalization
+   170→   - selection and elimination
+   171→   - simplification and smoothing
+   172→   - displacement and exaggeration
+   173→   - aggregation and typification
+   174→   - scale-driven generalization sequences
+   175→================================================================================
+   176→E-05 | Thematic Mapping (Pemetaan Tematik)
+   177→desc: Thematic maps translate statistics into geography. Starting from the distinction between thematic and reference maps, students master data classification methods (equal interval, quantile, natural breaks/Jenks, standard deviation, manual) and their strong effects on visible pattern. Core representational techniques follow: choropleth maps with rigorous attention to normalization and the rates-vers
+   178→ T: Thematic versus Reference Maps
+   179→   - purpose and intellectual level
+   180→   - base map and frame roles
+   181→   - audience and use context
+   182→   - examples from atlases and government reports
+   183→ T: Data Classification Methods
+   184→   - equal interval and quantile schemes
+   185→   - natural breaks and Jenks optimization
+   186→   - standard deviation classes
+   187→   - manual and purposeful breaks
+   188→   - class number effects on pattern perception
+   189→ T: Choropleth Mapping and Normalization
+   190→   - enumeration units and area bias
+   191→   - the rates versus counts problem
+   192→   - normalizing by area, population, or households
+   193→   - color scheme and legend design
+   194→   - modifiable areal unit problem (introduction)
+   195→ T: Proportional Symbol Maps
+   196→   - circle scaling: radius versus area perception
+   197→   - Flannery perceptual compensation
+   198→   - range-graded versus true proportional symbols
+   199→   - nested and overlapping symbols
+   200→   - point placement decisions
+   201→ T: Dot, Isoline, and Flow Maps
+   202→   - dot value and placement rules
+   203→   - isohyet, isotherm, and isobath lines
+   204→   - interpolating isoline surfaces
+   205→   - flow width and direction conventions
+   206→   - area and distance cartograms
+   207→ T: Dasymetric and Multivariate Mapping
+   208→   - dasymetric refinement with ancillary data
+   209→   - bivariate choropleth design
+   210→   - small multiples
+   211→   - animated and interactive thematic maps
+   212→   - dashboard mapping
+   213→ T: Mapping Indonesian Census and Survey Data
+   214→   - BPS Sensus Penduduk and SUSENAS structure
+   215→   - desa-level statistics and access routes
+   216→   - mapping poverty and density across Java
+   217→   - data cleaning before choropleth mapping
+   218→   - publishing thematic maps for planners
+   219→================================================================================
+   220→E-06 | Topographic Mapping (Pemetaan Topografi)
+   221→desc: Topographic maps remain the geographer's most durable tool for representing terrain and planimetric detail. This subject examines relief representation methods (contours, hachures, shading, hypsometric tints, 3D views), the properties and interpolation of contours, and the organization of topographic map sheets and indexing systems. A central module studies the Indonesian RBI (Rupabumi Indonesia) 
+   222→ T: Relief Representation Methods
+   223→   - contour lines and contour interval
+   224→   - hachures and historical shading
+   225→   - hill shading and analytical shading
+   226→   - hypsometric tints
+   227→   - 3D terrain views and block diagrams
+   228→ T: Contour Properties and Interpolation
+   229→   - spacing-slope relationship
+   230→   - index and intermediate contours
+   231→   - depression, cliff, and terrace contours
+   232→   - interpolating between spot heights
+   233→   - reading landforms from contours
+   234→ T: Sheet Systems and Indexing
+   235→   - scale series and sheet edges
+   236→   - index maps and sheet naming
+   237→   - graticule versus grid frames
+   238→   - legend and margin information
+   239→   - consistency within a series
+   240→ T: Indonesian RBI Topographic Series
+   241→   - BIG Rupabumi Indonesia program
+   242→   - 1:25,000 to 1:250,000 scale hierarchy
+   243→   - production and revision cycles
+   244→   - access via IGN and InaGeoportal
+   245→   - relation to SINDBAD basic geospatial data
+   246→ T: Map Reading Skills
+   247→   - orienting a map with compass and terrain
+   248→   - distance measurement methods
+   249→   - area calculation by grid and planimeter
+   250→   - slope estimation from contour spacing
+   251→   - bearings and back bearings
+   252→ T: Cross-Section Construction
+   253→   - profile line selection
+   254→   - plotting elevations along a profile
+   255→   - vertical exaggeration calculation
+   256→   - intervisibility checks
+   257→   - interpreting valley and ridge forms
+   258→ T: Field Sketching and Map Updating
+   259→   - sketch map principles
+   260→   - revising outdated sheet content
+   261→   - GPS-aided feature updates
+   262→   - annotating field evidence
+   263→   - topographic base data for spatial planning
+   264→================================================================================
+   265→E-07 | Map and Image Interpretation (Interpretasi Peta dan Citra)
+   266→desc: Maps and images record evidence; interpretation turns that evidence into geographic understanding. Students first sharpen terrain and geomorphological reading of contour maps, recognizing volcanic, karst, fluvial, and coastal forms. Aerial photograph interpretation follows, covering stereoscopy, parallax measurement, relief displacement, and photographic scale. Satellite image interpretation is or
+   267→ T: Map Analysis and Terrain Interpretation
+   268→   - measurement, comparison, and overlay reading
+   269→   - V-shaped contours and valley forms
+   270→   - ridges, spurs, and saddles
+   271→   - slope stability clues on maps
+   272→   - drainage pattern recognition
+   273→ T: Geomorphological Interpretation
+   274→   - volcanic cone and flank features
+   275→   - karst landforms and closed depressions
+   276→   - fluvial terraces and meanders
+   277→   - coastal forms: bars and mangrove fringes
+   278→   - structural control of landforms
+   279→ T: Aerial Photograph Interpretation
+   280→   - vertical photos and scale variation
+   281→   - stereoscopy and three-dimensional viewing
+   282→   - parallax measurement of heights
+   283→   - relief displacement
+   284→   - photo mosaics and orthophotos
+   285→ T: Satellite Image Interpretation Elements
+   286→   - tone, texture, pattern, and shape
+   287→   - size, shadow, site, and association
+   288→   - false-color composites
+   289→   - spatial and spectral resolution effects
+   290→   - enhancement for visual interpretation
+   291→ T: Land Use and Land Cover Interpretation
+   292→   - building interpretation keys
+   293→   - rice paddy recognition signatures
+   294→   - plantation versus natural forest texture
+   295→   - urban morphology patterns
+   296→   - LULC classification schemes
+   297→ T: Interpretation Keys and Evidence Integration
+   298→   - dichotomous key construction
+   299→   - combining map and image evidence
+   300→   - cross-validation of sources
+   301→   - accuracy and confidence statements
+   302→   - reporting interpretation results
+   303→ T: Indonesian Landscape Practicum
+   304→   - sawah terraces of Java and Bali
+   305→   - oil palm and tea plantations
+   306→   - Gunung Sewu karst
+   307→   - volcanic slopes and lahar fans
+   308→   - mangrove coasts and change detection
+   309→================================================================================
+   310→E-08 | Digital Cartography and Map Production (Kartografi Digital)
+   311→desc: Professional cartography today is a digital production discipline. This subject covers digital map data structures, vector and raster production workflows, and digitizing methods from scanning to heads-up capture with topology checking. Students configure automated label placement, manage symbol libraries and style sheets, and confront the differences between print (CMYK prepress, resolution, expo
+   312→ T: Digital Map Data and Structures
+   313→   - vector versus raster production data
+   314→   - layers, feature classes, and topologies
+   315→   - file, database, and service storage
+   316→   - versioning of map editions
+   317→ T: Digitizing Workflows
+   318→   - scanning and georeferencing sources
+   319→   - heads-up (on-screen) digitizing
+   320→   - semi-automatic raster vectorization
+   321→   - topology building and error fixing
+   322→   - attribute capture standards
+   323→ T: Automated Label Placement
+   324→   - placement rules by feature type
+   325→   - optimization and conflict resolution
+   326→   - leader lines and barrier layers
+   327→   - QGIS and ArcGIS labeling engines
+   328→   - evaluating placement quality
+   329→ T: Symbolization Systems
+   330→   - symbol libraries and style sheets
+   331→   - SLD and QGIS (QML) style files
+   332→   - scalable multi-scale symbols
+   333→   - series-wide symbol consistency
+   334→ T: Print versus Screen Cartography
+   335→   - CMYK prepress versus RGB screens
+   336→   - resolution, DPI, and output formats
+   337→   - PDF, GeoTIFF, and SVG exports
+   338→   - interactive and static design constraints
+   339→   - preflight and proofing
+   340→ T: Production Pipelines and National Mapping
+   341→   - layout assembly to export pipeline
+   342→   - quality control: geometry, attributes, completeness
+   343→   - BIG production workflow for the RBI series
+   344→   - digital topographic database maintenance
+   345→   - distribution through IGN and geoportals
+   346→================================================================================
+   347→E-09 | Geovisualization and Interactive Maps (Geovisualisasi)
+   348→desc: Geovisualization shifts maps from fixed messages to interactive instruments for thinking. Students examine MacEachren's map use cube, the move from communication to exploration, and the components of interactive maps: pan, zoom, layer control, popups, queries, and temporal sliders. Hands-on threads cover web mapping libraries (Leaflet, OpenLayers, Mapbox GL/MapLibre), 3D visualization with terrain
+   349→ T: Geovisualization Concept
+   350→   - from communication to exploration
+   351→   - MacEachren's map use cube (cartography cubed)
+   352→   - DiBiase scientific visualization paradigm
+   353→   - the interactivity continuum
+   354→   - public versus private map use
+   355→ T: Interactive Map Components
+   356→   - pan, zoom, and layer control
+   357→   - popups, queries, and attribute tables
+   358→   - temporal sliders and animation
+   359→   - basemap switching
+   360→   - usability and interface design
+   361→ T: Web Mapping Libraries
+   362→   - Leaflet fundamentals
+   363→   - OpenLayers capabilities
+   364→   - Mapbox GL and MapLibre vector styling
+   365→   - tiles and basemaps
+   366→   - minimal JavaScript for geographers
+   367→ T: 3D and Virtual Globes
+   368→   - terrain draping and elevation exaggeration
+   369→   - 3D city and building models
+   370→   - Google Earth tours
+   371→   - Cesium and web 3D globes
+   372→   - analytical uses of 3D views
+   373→ T: Dashboards and Visual Analytics
+   374→   - dashboard layout and KPI cards
+   375→   - linked views and brushing
+   376→   - exploratory data analysis with maps
+   377→   - big geodata: clustering and aggregation
+   378→   - real-time data feeds
+   379→ T: Storytelling, Participation, and Ethics
+   380→   - story map narrative structures
+   381→   - participatory mapping (PPGIS)
+   382→   - displaying community input
+   383→   - privacy and bias in geovisualization
+   384→   - evaluating visualization quality
+   385→================================================================================
+   386→F-01 | Introduction to Geographic Information Systems (Pengantar Sistem Informasi Geografis)
+   387→desc: This gateway subject defines geographic information systems as integrated systems of hardware, software, data, people, and procedures. Students trace GIS history from the Canada Geographic Information System (CGIS) through desktop packages to today's open source and cloud ecosystems, and survey core functions of input, storage, analysis, and output. Application domains are explored with Indonesian
+   388→ T: GIS Definition and Components
+   389→   - system versus science definitions
+   390→   - hardware, software, data, people, procedures
+   391→   - GIS versus CAD, remote sensing, cartography
+   392→   - geographic versus spatial data
+   393→   - the georeferencing requirement
+   394→ T: History of GIS
+   395→   - CGIS and the 1960s origins
+   396→   - overlay experiments and land information systems
+   397→   - the desktop GIS era
+   398→   - rise of open source GIS
+   399→   - geospatial web and cloud era
+   400→ T: Core GIS Functions
+   401→   - data input and encoding
+   402→   - storage and database management
+   403→   - analysis: query, overlay, modeling
+   404→   - output: maps, reports, services
+   405→   - workflow integration
+   406→ T: Application Domains
+   407→   - urban and regional planning
+   408→   - agriculture and land resources
+   409→   - health and spatial epidemiology
+   410→   - disaster management
+   411→   - forestry and marine/fisheries
+   412→ T: GIS Project Lifecycle
+   413→   - problem definition and user needs
+   414→   - data acquisition and evaluation
+   415→   - analysis design
+   416→   - product delivery
+   417→   - maintenance, updating, and costing
+   418→ T: Spatial Data Infrastructure Concept
+   419→   - SDI components: data, metadata, clearinghouse
+   420→   - metadata standards and catalogs
+   421→   - IGN (Informasi Geospasial Nasional)
+   422→   - JIGN network and geoportal nodes
+   423→   - institutional framework of UU No. 4/2011
+   424→ T: Careers and the Indonesian Ecosystem
+   425→   - roles: analyst, technician, developer, manager
+   426→   - career paths in government and industry
+   427→   - professional certification options
+   428→   - InaGeoportal practice for users
+   429→   - local government GIS units
+   430→================================================================================
+   431→F-02 | Spatial Data Models (Model Data Spasial)
+   432→desc: How reality becomes data is the foundational question of GIS. This subject walks the entity-reality abstraction process through conceptual, logical, and physical model levels, contrasting field and object views of geography. Vector structures are treated in depth: points, lines, polygons, and topological organization with arcs, nodes, adjacency, and connectivity. Raster structures follow: cells, r
+   433→ T: Abstraction from Reality
+   434→   - the entity-reality abstraction process
+   435→   - conceptual, logical, physical model levels
+   436→   - scale and resolution choices
+   437→   - field versus object views of geography
+   438→ T: Vector Data Structures
+   439→   - points, lines, and polygons
+   440→   - spaghetti versus topological structures
+   441→   - arcs, nodes, and coordinate lists
+   442→   - topology: adjacency, connectivity, containment
+   443→   - OGC Simple Features standard
+   444→ T: Raster Data Structures
+   445→   - cells, origin, and resolution
+   446→   - georeferencing rasters
+   447→   - run-length encoding and quadtrees
+   448→   - categorical versus continuous rasters
+   449→   - raster-vector trade-offs
+   450→ T: Terrain and 3D Structures
+   451→   - TIN construction and edges
+   452→   - DEM grid structures
+   453→   - contour-based models
+   454→   - voxels and volumetric data
+   455→   - 3D city model basics
+   456→ T: Object-Oriented and Geodatabase Models
+   457→   - feature classes and feature datasets
+   458→   - attributes, domains, subtypes
+   459→   - relationships and topology rules
+   460→   - geodatabase versus PostGIS storage
+   461→   - UML modeling of geo-objects
+   462→ T: Spatiotemporal Data Models
+   463→   - time-stamped snapshots
+   464→   - event-based models
+   465→   - moving objects and trajectories
+   466→   - temporal topology
+   467→   - modeling land use change in Indonesia
+   468→ T: Choosing Models and Standards
+   469→   - model selection by application
+   470→   - SINDBAD national data model standards
+   471→   - OGC standards and interoperability
+   472→   - conversion between models
+   473→   - documenting model decisions
+   474→================================================================================
+   475→F-03 | Spatial Databases (Basis Data Spasial)
+   476→desc: Serious GIS runs on databases. This subject grounds students in relational database concepts (tables, keys, relations, normalization to third normal form) and SQL fundamentals from SELECT and JOIN to GROUP BY aggregates. It then covers spatial extensions, principally PostGIS and SpatiaLite: geometry types, SRIDs, and the core spatial functions ST_Intersects, ST_Buffer, ST_Area, ST_Distance, and sp
+   477→ T: Relational Database Concepts
+   478→   - tables, rows, primary and foreign keys
+   479→   - one-to-many and many-to-many relations
+   480→   - entity-relationship diagrams
+   481→   - normalization to third normal form
+   482→   - data integrity constraints
+   483→ T: SQL Fundamentals
+   484→   - SELECT, WHERE, ORDER BY
+   485→   - JOINs across tables
+   486→   - GROUP BY and aggregate functions
+   487→   - views and subqueries
+   488→   - querying census attribute tables
+   489→ T: Spatial Extensions
+   490→   - PostGIS and SpatiaLite architecture
+   491→   - geometry types and SRIDs
+   492→   - creating spatial tables
+   493→   - loading shapefiles and GeoJSON
+   494→   - desktop connection via QGIS
+   495→ T: Spatial Functions
+   496→   - ST_Intersects, ST_Within, ST_Contains
+   497→   - ST_Buffer and ST_Distance
+   498→   - ST_Area and ST_Length
+   499→   - spatial joins
+   500→   - geometry construction and validation
+   501→ T: Spatial Indexing and Performance
+   502→   - R-tree structure and logic
+   503→   - GiST indexes in PostgreSQL
+   504→   - EXPLAIN and query plans
+   505→   - query optimization strategies
+   506→   - measuring query performance
+   507→ T: Design, Metadata, and Multi-User Practice
+   508→   - geodatabase schema design
+   509→   - ISO 19115 metadata and catalogs
+   510→   - transactions, locking, versioned editing
+   511→   - roles and database security
+   512→   - linking GIS with enterprise systems
+   513→================================================================================
+   514→F-04 | Spatial Analysis (Analisis Spasial)
+   515→desc: Spatial analysis is where GIS earns its keep. Starting from spatial query and measurement, students master buffering and proximity analysis, then vector overlay operations (intersect, union, difference, clip) and raster overlay through map algebra with reclassification. Interpolation is introduced through IDW, splines, and the basic logic of kriging and the semivariogram. Density analysis with ker
+   516→ T: Spatial Query and Measurement
+   517→   - attribute and spatial queries
+   518→   - distance, perimeter, and area measurement
+   519→   - centroid and shape indices
+   520→   - measurement error sources
+   521→ T: Buffering and Proximity
+   522→   - fixed and variable-width buffers
+   523→   - multi-ring buffers
+   524→   - Euclidean versus network proximity
+   525→   - service zone design
+   526→   - buffer-based selection workflows
+   527→ T: Vector Overlay
+   528→   - intersect, union, difference, clip
+   529→   - identity and attribute transfer
+   530→   - sliver polygons and data cleaning
+   531→   - planning multi-step overlay workflows
+   532→ T: Raster Overlay and Map Algebra
+   533→   - local, focal, and zonal operations
+   534→   - reclassification
+   535→   - arithmetic and boolean algebra
+   536→   - weighted raster overlays
+   537→   - cell size and resampling effects
+   538→ T: Spatial Interpolation
+   539→   - sampling design basics
+   540→   - IDW behavior and parameters
+   541→   - spline surfaces
+   542→   - kriging and semivariogram basics
+   543→   - validating interpolated surfaces
+   544→ T: Density and Pattern Analysis
+   545→   - kernel density estimation
+   546→   - bandwidth selection
+   547→   - quadrat and nearest-neighbor introduction
+   548→   - hotspot identification introduction
+   549→ T: Suitability, MCDA, and Statistics Intro
+   550→   - weighted overlay suitability workflow
+   551→   - AHP weighting introduction
+   552→   - Moran's I intuition
+   553→   - analysis design: data, method, validation
+   554→   - documenting analytical decisions
+   555→================================================================================
+   556→F-05 | GIS Programming and Geoprocessing (Geoprocessing dan Pemrograman SIG)
+   557→desc: Automation separates GIS users from GIS professionals. This subject develops geoprocessing thinking through ModelBuilder workflows and then deepens it with Python: arcpy in ArcGIS, the GDAL/OGR toolset, and the open data stack of GeoPandas, Shapely, Fiona, and Rasterio. Students script automation of common tasks (reprojection, clipping, buffering), build batch processing over hundreds of map sheet
+   558→ T: Geoprocessing Concepts
+   559→   - tools, chains, and environments
+   560→   - geoprocessing history in GIS
+   561→   - workflow design principles
+   562→   - parameterization and documentation
+   563→ T: ModelBuilder Workflows
+   564→   - building chained models
+   565→   - model parameters and variables
+   566→   - iteration and batching
+   567→   - sharing and documenting models
+   568→ T: Python for GIS
+   569→   - arcpy fundamentals
+   570→   - GDAL/OGR command-line tools
+   571→   - GeoPandas, Shapely, and Fiona
+   572→   - Rasterio for raster processing
+   573→   - environment and dependency management
+   574→ T: Scripting Automation
+   575→   - batch reprojection and clipping
+   576→   - directory loops over map sheets
+   577→   - error handling and logging
+   578→   - scheduling repeated tasks
+   579→ T: APIs and Data Access
+   580→   - REST API basics
+   581→   - fetching OSM via the Overpass API
+   582→   - GeoJSON handling in scripts
+   583→   - downloading BIG and BPS open data programmatically
+   584→ T: Reproducibility and Tool Building
+   585→   - Git version control basics
+   586→   - Jupyter notebooks for geospatial work
+   587→   - processing scripts as QGIS tools
+   588→   - QGIS plugin structure
+   589→   - sharing to public repositories
+   590→================================================================================
+   591→F-06 | Network Analysis (Analisis Jaringan)
+   592→desc: Movement happens on networks, and this subject teaches students to model and analyze them. It opens with network data structures (edges, nodes, weights), directed graphs, turn restrictions, and the rules for building routable road datasets. Shortest path algorithms (Dijkstra, A*) are studied conceptually and computationally, distinguishing distance and travel-time costs. Core GIS network operation
+   593→ T: Network Data Structures
+   594→   - edges, nodes, and weights
+   595→   - directed versus undirected graphs
+   596→   - connectivity and topology rules
+   597→   - turn restrictions and one-way streets
+   598→   - building routable road datasets
+   599→ T: Shortest Path Algorithms
+   600→   - Dijkstra algorithm intuition
+   601→   - A* and heuristic guidance
+   602→   - cost attributes: distance versus time
+   603→   - algorithm complexity
+   604→   - interpreting path results
+   605→ T: Service Area and Closest Facility
+   606→   - service area polygon generation
+   607→   - closest facility assignment
+   608→   - catchment estimation
+   609→   - impedance cutoffs
+   610→   - emergency response configuration
+   611→ T: OD Matrix and Location-Allocation
+   612→   - origin-destination cost matrices
+   613→   - p-median and coverage formulations
+   614→   - capacity constraints
+   615→   - candidate facility sets
+   616→   - evaluating alternative solutions
+   617→ T: Transportation Network Modeling
+   618→   - speed and capacity attributes
+   619→   - public transport and multimodal networks
+   620→   - traffic data integration
+   621→   - Indonesian road classification data
+   622→   - island and ferry network connections
+   623→ T: Accessibility and Applications
+   624→   - accessibility indices to facilities
+   625→   - equity analysis of service access
+   626→   - inter-island logistics routing
+   627→   - Jakarta congestion and evacuation cases
+   628→   - web routing services: OSRM and Google Directions
+   629→================================================================================
+   630→F-07 | Terrain Analysis (Analisis Terrain)
+   631→desc: Terrain governs water, hazards, land use, and infrastructure across the Indonesian archipelago. This subject begins with digital elevation model sources (SRTM, ASTER GDEM, TanDEM-X, and the Indonesian national DEMNAS from BIG), their resolution, accuracy, and typical artifacts, followed by hydrological conditioning and sink handling. Students compute and interpret the derivative surfaces of slope,
+   632→ T: DEM Sources and Quality
+   633→   - SRTM and ASTER GDEM
+   634→   - TanDEM-X and LiDAR sources
+   635→   - DEMNAS from BIG
+   636→   - resolution and accuracy assessment
+   637→   - artifacts: stripes, pits, and voids
+   638→ T: DEM Conditioning
+   639→   - hydrological conditioning rationale
+   640→   - sink and depression filling
+   641→   - breaching versus filling methods
+   642→   - resampling effects
+   643→   - height reference checks
+   644→ T: Derivative Surfaces
+   645→   - slope computation
+   646→   - aspect and directional measures
+   647→   - plan and profile curvature
+   648→   - interpreting derivative surfaces
+   649→   - resolution sensitivity
+   650→ T: Illumination and Visibility
+   651→   - hillshade and multi-directional shading
+   652→   - viewshed analysis
+   653→   - line-of-sight modeling
+   654→   - observer parameter settings
+   655→   - terrain visualization practice
+   656→ T: Watershed Analysis
+   657→   - flow direction: D8 and D-infinity
+   658→   - flow accumulation
+   659→   - stream ordering (Strahler)
+   660→   - watershed delineation workflow
+   661→   - basin parameter extraction
+   662→ T: Landform Classification and Applications
+   663→   - TPI-based landform classes
+   664→   - geomorphons
+   665→   - landslide susceptibility inputs
+   666→   - flood modeling inputs
+   667→   - 3D terrain visualization and tower siting
+   668→================================================================================
+   669→F-08 | WebGIS and Geospatial Services (WebGIS dan Layanan Geospasial)
+   670→desc: Geographic information is increasingly consumed through the web, and this subject teaches students to provide it as services. It opens with web GIS architecture: client-server models, thin versus thick clients, tile pyramids, caching, and vector tiles. OGC standards (WMS, WFS, WCS, WMTS) are studied and exercised, followed by practical GeoServer administration, publishing layers, and SLD styling. 
+   671→ T: Web GIS Architecture
+   672→   - client-server model
+   673→   - thin versus thick clients
+   674→   - tile pyramids and caching
+   675→   - vector tiles
+   676→   - scalability basics
+   677→ T: OGC Service Standards
+   678→   - WMS, WFS, WCS, WMTS
+   679→   - service requests and capabilities documents
+   680→   - GeoJSON and simple APIs
+   681→   - the OGC API direction
+   682→   - interoperability testing
+   683→ T: Serving and Styling Geodata
+   684→   - GeoServer administration
+   685→   - publishing layers and data stores
+   686→   - SLD styling
+   687→   - XYZ tile endpoints
+   688→   - MapServer as an alternative
+   689→ T: Lightweight Web Mapping
+   690→   - Leaflet basics
+   691→   - MapLibre vector styling
+   692→   - embedding maps and popups
+   693→   - QGIS2Web exports
+   694→   - hosting options
+   695→ T: Cloud GIS and Crowdsourcing
+   696→   - Google Earth Engine concept
+   697→   - ArcGIS Online and QGIS Cloud
+   698→   - data hosting trade-offs
+   699→   - OpenStreetMap data model
+   700→   - OSM Indonesia communities and the Tasking Manager
+   701→ T: Geoportals and Real-Time Dashboards
+   702→   - InaGeoportal and IGN services
+   703→   - provincial and kabupaten geoportals
+   704→   - publishing interactive thematic maps
+   705→   - real-time disaster dashboards
+   706→   - service quality and metadata
+   707→================================================================================
+   708→F-09 | Spatial Modeling and Decision Support (Pemodelan Spasial dan Sistem Pendukung Keputusan)
+   709→desc: Complex spatial problems demand explicit models and structured decisions. This subject introduces modeling concepts (deterministic versus stochastic, calibration and validation, agent-based modeling) and then develops suitability modeling workflows from criteria definition through constraint masks to validation. Multi-criteria evaluation is treated formally: weighted linear combination, Saaty's AH
+   710→ T: Spatial Modeling Concepts
+   711→   - deterministic versus stochastic models
+   712→   - calibration and validation
+   713→   - model scale and aggregation
+   714→   - agent-based modeling introduction
+   715→ T: Suitability Modeling Workflows
+   716→   - criteria definition and constraint masks
+   717→   - standardization and scoring
+   718→   - weighting and aggregation
+   719→   - FAO land evaluation linkage
+   720→   - validating suitability maps
+   721→ T: Multi-Criteria Evaluation
+   722→   - weighted linear combination
+   723→   - AHP pairwise comparison (Saaty)
+   724→   - ordered weighted averaging
+   725→   - weight sensitivity testing
+   726→   - group decision aggregation
+   727→ T: Fuzzy and Uncertainty Methods
+   728→   - fuzzy membership functions
+   729→   - fuzzy overlay operators
+   730→   - error propagation
+   731→   - uncertainty visualization
+   732→   - Monte Carlo introduction
+   733→ T: Cellular Automata Land Use Models
+   734→   - CA states and neighborhood rules
+   735→   - SLEUTH and CLUE concepts
+   736→   - transition potential
+   737→   - scenario definition
+   738→   - calibration basics
+   739→ T: SDSS and Case Applications
+   740→   - SDSS components and design
+   741→   - scenario analysis with stakeholders
+   742→   - conservation planning (Marxan introduction)
+   743→   - hazard zonation practice
+   744→   - Indonesian cases: RTRW, protected areas, landslide zonation
+   745→================================================================================
+   746→F-10 | Open Source GIS and QGIS (GIS Open Source dan QGIS)
+   747→desc: Open source GIS powers much of the world's mapping, from humanitarian crisis response to municipal planning. This subject introduces free and open source software philosophy and licenses (GPL), the OSGeo foundation, and the FOSS4G community, then trains students thoroughly in QGIS: projects, layers, symbology, labeling, and layouts; data management through DB Manager; and the Processing Toolbox wi
+   748→ T: FOSS Philosophy and Licensing
+   749→   - free versus open source definitions
+   750→   - GPL and common geospatial licenses
+   751→   - OSGeo foundation and FOSS4G conferences
+   752→   - community governance
+   753→ T: QGIS Fundamentals
+   754→   - projects and data sources
+   755→   - symbology and labeling
+   756→   - layouts and print composer
+   757→   - processing history
+   758→ T: QGIS Data Management
+   759→   - DB Manager connections
+   760→   - import and export routines
+   761→   - joins, relations, virtual layers
+   762→   - batch processing tools
+   763→ T: Processing Toolbox and Providers
+   764→   - native algorithms
+   765→   - GRASS and SAGA providers
+   766→   - model designer chains
+   767→   - third-party plugins
+   768→ T: Field and Mobile Workflows
+   769→   - QField data collection
+   770→   - offline basemaps and forms
+   771→   - synchronization back to the office
+   772→   - quality checks of field data
+   773→ T: Community, Standards, and Open Geodata
+   774→   - plugin repository and documentation
+   775→   - comparison with commercial GIS
+   776→   - open geodata: OSM, BIG open data, Sentinel, BPS
+   777→   - licensing and quality awareness
+   778→   - Indonesian FOSS4G community practice
+   779→================================================================================
+   780→F-11 | Commercial GIS Platforms (ArcGIS dan Platform Komersial)
+   781→desc: Most Indonesian provincial agencies and enterprises still run on commercial GIS, so graduates must command the Esri ecosystem while judging it critically. This subject covers ArcGIS Pro, ArcGIS Online, and ArcGIS Enterprise: their product tiers and integration. Geodatabase management is treated in depth, including domains, subtypes, and geodatabase topology rules with versioned editing. The analys
+   782→ T: Esri Ecosystem Overview
+   783→   - ArcGIS Pro desktop
+   784→   - ArcGIS Online as SaaS
+   785→   - ArcGIS Enterprise portal
+   786→   - product tiers and naming
+   787→   - ecosystem integration
+   788→ T: Geodatabase Management
+   789→   - file versus enterprise geodatabases
+   790→   - domains, subtypes, attribute rules
+   791→   - geodatabase topology rules
+   792→   - editing workflows and versioning
+   793→ T: Analysis Extensions
+   794→   - Spatial Analyst: map algebra, density, interpolation
+   795→   - 3D Analyst: terrain and visibility
+   796→   - Network Analyst: routing and service areas
+   797→   - choosing extensions by task
+   798→ T: Publishing and Sharing
+   799→   - feature and tile services
+   800→   - web maps and web apps
+   801→   - dashboards
+   802→   - StoryMaps
+   803→   - collaboration and group sharing
+   804→ T: Licensing and Deployment
+   805→   - license types and user levels
+   806→   - cost structures and total cost of ownership
+   807→   - educational licensing
+   808→   - deployment planning
+   809→   - security and administration
+   810→ T: Selection and Indonesian Practice
+   811→   - requirements analysis for organizations
+   812→   - interoperability with open tools
+   813→   - cost-benefit for local governments
+   814→   - capacity building and training
+   815→   - Esri certification paths and provincial GIS unit cases
+   816→

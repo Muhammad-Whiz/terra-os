@@ -1,0 +1,410 @@
+{
+  "code": "I-10",
+  "title": "Indonesian Spatial Planning System (Sistem Perencanaan Ruang Indonesia)",
+  "nameId": "Sistem Perencanaan Ruang Indonesia",
+  "division": "Regional and Development Geography",
+  "divisionId": "Geografi Regional dan Pembangunan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 7-8",
+  "credits": "3 SKS",
+  "descriptionId": "Sistem Perencanaan Ruang Indonesia membekali mahasiswa dengan penguasaan operasional rezim penataan ruang negara kepulauan. Materi mencakup kerangka hukum dari UU 26/2007 sampai revisi melalui UU 6/2023, hierarki RTRWN, RTRW provinsi dan kabupaten/kota, serta RDTR sebagai rencana detail. Dokumen inti berupa struktur ruang dan pola ruang dibahas lengkap dengan kekuatan hukumnya melalui peraturan daerah. Pengendalian pemanfaatan ruang dipelajari melalui KKPR, persetujuan bangunan gedung (PBG), sertifikat laik fungsi (SLF), dan peraturan zonasi. Sistem informasi penataan ruang seperti SIPNTR, SIRP, serta kebijakan satu peta, koordinasi antar instansi, penyelesaian konflik pemanfaatan ruang, dan evaluasi rencana menjadi bagian penutup sebelum studi kasus penerapan hierarki penuh pada satu kabupaten.",
+  "deepIntroduction": "Penataan ruang Indonesia adalah sistem hukum dan administrasi yang menghubungkan keputusan politik, teknis perencanaan, dan pengendalian pemanfaatan ruang di lapangan. Landasan utamanya UU 26/2007 tentang Penataan Ruang, yang kemudian disesuaikan melalui UU 6/2023 (Cipta Kerja) untuk menyederhanakan perizinan dan memperkuat konsistensi antar dokumen. Rencana tersusun berjenjang dari RTRWN pada tingkat nasional, RTRW provinsi dan kabupaten/kota, hingga RDTR yang menerjemahkan pola ruang menjadi zonasi operasional. Kekuatan hukum rencana dijamin dengan penetapan perda, sehingga rencana bukan hanya dokumen teknis melainkan alat kendali yang mengikat.\n\nPraktik penataan ruang Indonesia tidak berhenti pada dokumen. Setiap pemanfaatan ruang diuji dengan KKPR (kesesuaian kegiatan pemanfaatan ruang), kemudian pembangunan gedung diatur melalui PBG dan SLF sebagai pengganti IMB dan SLF lama. Data disatukan melalui SIPNTR, SIRP, dan kebijakan satu peta yang dijalankan BIG agar tidak lagi terjadi perbedaan interpretasi peta antar instansi. Mata kuliah ini menuntut mahasiswa membaca dokumen hukum, membaca peta pola ruang, menjalankan simulasi perizinan, dan menganalisis konflik riil seperti pertentangan antara rencana ruang kabupaten dan aktivitas tambang di kawasan karst Kendeng, Rembang.",
+  "objectivesId": [
+    "Menjelaskan kerangka hukum UU 26/2007 dan konteks revisi UU 6/2023",
+    "Memetakan hierarki RTRWN, RTRW, dan RDTR beserta status hukumnya",
+    "Menafsirkan dokumen struktur ruang dan pola ruang",
+    "Menerapkan mekanisme pengendalian KKPR, PBG, dan zonasi",
+    "Memanfaatkan sistem data SIPNTR dan kebijakan satu peta",
+    "Mengevaluasi rencana tata ruang serta mengelola konflik pemanfaatan ruang"
+  ],
+  "prerequisitesId": [
+    "Perencanaan Wilayah dan Kota",
+    "Tata Guna Lahan",
+    "Dasar SIG"
+  ],
+  "conceptsId": [
+    {
+      "term": "RTRWN",
+      "en": "national spatial plan (Rencana Tata Ruang Wilayah Nasional)",
+      "def": "Rencana tata ruang untuk wilayah nasional yang ditetapkan dengan peraturan pemerintah, antara lain melalui PP 26/2008 sebagaimana diubah PP 13/2017. RTRWN menjadi rujukan RTRW provinsi dan kebijakan nasional penataan ruang."
+    },
+    {
+      "term": "RTRW provinsi dan kabupaten/kota",
+      "en": "provincial and district spatial plan",
+      "def": "Rencana tata ruang wilayah provinsi dan kabupaten/kota yang ditetapkan dengan peraturan daerah. RTRW memuat struktur ruang dan pola ruang wilayah tersebut."
+    },
+    {
+      "term": "RDTR",
+      "en": "detailed spatial plan (Rencana Detail Tata Ruang)",
+      "def": "Rencana detail untuk kawasan perkotaan, pedesaan, atau kawasan strategis prioritas yang menerjemahkan pola ruang menjadi zonasi. Berdasarkan PP 21/2021, RDTR ditetapkan dengan peraturan kepala daerah."
+    },
+    {
+      "term": "struktur ruang",
+      "en": "spatial structure",
+      "def": "Susunan pusat-pusat permukiman penduduk dan pusat-pusat pertumbuhan serta jaringan dan simpul infrastruktur wilayah. Struktur ruang menggambarkan kerangka organisasi ruang seperti hierarki kota dan jaringan jalan."
+    },
+    {
+      "term": "pola ruang",
+      "en": "spatial pattern",
+      "def": "Pembagian ruang wilayah menjadi kawasan lindung dan kawasan budi daya berdasarkan fungsi utama. Pola ruang menjadi dasar peraturan zonasi dan penerbitan KKPR."
+    },
+    {
+      "term": "KKPR",
+      "en": "spatial use activity confirmation (Kesesuaian Kegiatan Pemanfaatan Ruang)",
+      "def": "Dokumen persetujuan bahwa suatu kegiatan sesuai dengan RTRW/RDTR, diterbitkan melalui mekanisme pemanfaatan ruang berskala lokal, tanpa pemanfaatan ruang, atau ketentuan khusus. KKPR menggantikan praktik keterangan tata ruang secara terkontrol."
+    },
+    {
+      "term": "PBG dan SLF",
+      "en": "building approval and certificate of functional feasibility",
+      "def": "Persetujuan Bangunan Gedung (PBG) menggantikan IMB sebagai izin membangun sesuai standar teknis, sedangkan SLF menyatakan bangunan laik difungsikan. Keduanya diatur melalui PP 16/2021 tentang bangunan gedung dan layanannya daring melalui SIMBG."
+    },
+    {
+      "term": "Perda RTRW",
+      "en": "spatial plan regional regulation",
+      "def": "Peraturan daerah yang memberi kekuatan hukum mengikat pada RTRW provinsi atau kabupaten/kota. Dengan perda, pelanggaran pola ruang dapat dikenai sanksi administratif."
+    },
+    {
+      "term": "Kebijakan Satu Peta",
+      "en": "one map policy",
+      "def": "Kebijakan penyelarasan data geospasial tematik antar instansi berbasis data dasar BIG agar keputusan tata ruang memakai satu referensi peta. Kebijakan ini diperkuat dalam UU 6/2023 dan dijalankan melalui Ina-Geoportal."
+    },
+    {
+      "term": "SIPNTR",
+      "en": "National Spatial Planning Information System",
+      "def": "Sistem informasi penataan ruang nasional yang menyimpan dan mempublikasikan dokumen serta peta rencana tata ruang seluruh daerah. SIPNTR menjadi sarana transparansi dan pemantauan penyelenggaraan penataan ruang."
+    },
+    {
+      "term": "peraturan zonasi",
+      "en": "zoning regulation",
+      "def": "Peraturan yang memuat batas zona, kegiatan yang diizinkan dan dilarang, parameter bangunan, serta insentif dan disinsentif di dalam zona. Peraturan zonasi merupakan turunan operasional pola ruang dan RDTR."
+    }
+  ],
+  "theoriesId": [
+    "Performance-based planning (Faludi): keberhasilan rencana dinilai dari kinerja keputusan yang ditimbulkannya, bukan sekadar kesesuaian fisik dokumen, sehingga pengendalian ruang dilihat dari hasil pemanfaatan di lapangan.",
+    "Zoning-based development control: kendali pembangunan dilakukan melalui zonasi yang menetapkan kegiatan dan parameter bangunan per zona, menjadi logika dasar peraturan zonasi dan RDTR di Indonesia.",
+    "Collaborative planning (Healey): rencana yang kokoh dihasilkan dari proses bernegosiasi bersama pemangku kepentingan, menjelaskan pentingnya partisipasi publik dan musrenbang dalam penyusunan RTRW.",
+    "Plan conformance and consistency theory: keberhasilan penataan ruang bergantung pada kesesuaian dokumen antar tingkat pemerintahan (vertikal) dan konsistensi antar dokumen sektor (horizontal), menjadi dasar penelaahan kesesuaian RTRWN ke RTRW dan RDTR."
+  ],
+  "applicationsId": [
+    "Menjalankan simulasi KKPR untuk sebuah petak lahan di suatu kabupaten",
+    "Menyusun draf peraturan zonasi untuk satu zona kegiatan",
+    "Mengaudit konsistensi antar dokumen rencana ruang dan sektor",
+    "Menganalisis kasus konflik antara aktivitas tambang dan pola ruang RTRW",
+    "Membangun inventaris dokumen rencana ala SIRP untuk satu daerah"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "RTRW Jabodetabekpunjur sebagai rencana lintas provinsi",
+      "location": "DKI Jakarta, Jawa Barat, dan Banten (aglomerasi)",
+      "detail": "RTRW kawasan aglomerasi Jabodetabekpunjur ditetapkan dengan peraturan pemerintah melalui PP 54/2017 karena mencakup beberapa provinsi sekaligus. Kasus ini memperlihatkan cara negara menyatukan rencana ruang yang melampaui batas administratif provinsi. Mahasiswa dapat menelaah struktur ruang dan pola ruangnya serta mekanisme koordinasi antar pemerintahan."
+    },
+    {
+      "title": "Konflik rencana ruang karst Kendeng di Kabupaten Rembang",
+      "location": "Jawa Tengah",
+      "detail": "Persoalan aktivitas PT Semen Indonesia di kawasan karst Kendeng menjadi salah satu kasus tata ruang paling terkenal karena menyangkut konsistensi antara izin kegiatan dan pola ruang serta temuan KLHS RTRW kabupaten. Kasus ini memperlihatkan pentingnya peraturan zonasi yang tegas dan akibat izin yang tidak selaras dengan perda RTRW. Kasus ini lazim dijadikan bahan analisis penyelesaian konflik pemanfaatan ruang."
+    },
+    {
+      "title": "Layanan PBG dan SLF daring melalui SIMBG",
+      "location": "Nasional, Kementerian PUPR dan pemda",
+      "detail": "Sejak berlaku PP 16/2021, persetujuan membangun diterbitkan sebagai PBG dengan pelayanan daring melalui Sistem Informasi Manajemen Bangunan Gedung (SIMBG). Kasus ini menunjukkan digitalisasi pengendalian pemanfaatan ruang yang menggantikan IMB dan SLF lama. Mahasiswa dapat menelusuri alur berkas dan standar teknis yang dinilai dalam PBG."
+    },
+    {
+      "title": "Implementasi Kebijakan Satu Peta melalui Ina-Geoportal",
+      "location": "Nasional, dijalankan BIG",
+      "detail": "Kebijakan satu peta menyelaraskan peta tematik antar instansi dengan basis data dasar BIG dan dipublikasikan melalui Ina-Geoportal. Kasus ini menjawab masalah lama berupa perbedaan peta antar kementerian yang menimbulkan sengketa ruang. Mahasiswa dapat mencoba mengakses layanan data geospasial dan mengaitkannya dengan proses KKPR."
+    }
+  ],
+  "internationalExample": "Belanda mengoperasikan sistem perencanaan terintegrasi melalui Omgevingswet yang berlaku sejak 2024, menggabungkan perencanaan ruang, lingkungan, air, dan infrastruktur dalam satu undang-undang dengan perencanaan lingkungan yang fleksibel di tingkat lokal. Kasus ini menjadi pembanding menarik bagi sistem Indonesia yang juga sedang menyederhanakan dokumen dan perizinan melalui UU 6/2023.",
+  "topics": [
+    {
+      "topic_id": "I-10-t1",
+      "titleId": "Kerangka Hukum Penataan Ruang",
+      "introId": "Topik ini menempatkan sistem penataan ruang Indonesia dalam kerangka hukumnya dari undang-undang sampai peraturan teknis. Pemahaman hierarki regulasi menjadi syarat membaca dokumen ruang dengan benar.",
+      "subtopics": [
+        {
+          "id": "I-10-t1-s1",
+          "titleId": "UU 26/2007 tentang Penataan Ruang",
+          "explanationId": "UU 26/2007 menjadi payung hukum utama yang menggantikan UU 24/1992 dengan menekankan proses, hasil, dan dampak penataan ruang. Undang-undang ini mengatur prinsip, wewenang, jenis rencana, pengendalian pemanfaatan ruang, hingga sanksi administratif dan pidana. Prinsip RSU kota minimal 30 persen adalah salah satu ketentuan terkenal dari undang-undang ini.",
+          "misconception": "Menganggap UU Penataan Ruang hanya urusan teknis pemetaan, padahal merupakan hukum yang mengatur hak, kewajiban, dan sanksi atas pemanfaatan ruang."
+        },
+        {
+          "id": "I-10-t1-s2",
+          "titleId": "Konteks revisi UU 6/2023 (Cipta Kerja)",
+          "explanationId": "UU 6/2023 menggantikan UU 11/2020 setelah putusan Mahkamah Konstitusi memerintahkan pembentukan undang-undang baru, dan memodifikasi sejumlah pasal penataan ruang dalam UU 26/2007. Perubahan utama meliputi penyederhanaan perizinan, penguatan kebijakan satu peta, serta perubahan instrumen kendali seperti PBG. Mahasiswa harus membaca dua dokumen ini secara bersamaan karena banyak istilah lama berubah makna.",
+          "misconception": "Menganggap UU 26/2007 tidak berlaku lagi; ia tetap dasarnya, hanya banyak pasalnya diubah oleh UU 6/2023."
+        },
+        {
+          "id": "I-10-t1-s3",
+          "titleId": "Peraturan pemerintah tentang RTRW dan RDTR",
+          "explanationId": "PP 21/2021 tentang Penyelenggaraan Penataan Ruang menggabungkan peraturan pelaksanaan lama dan menjadi rujukan teknis penyusunan RTRW dan RDTR. Peraturan ini menetapkan tahapan, standar dokumen, dan mekanisme persetujuan, termasuk status RDTR sebagai dokumen yang ditetapkan dengan peraturan kepala daerah. Perubahan status ini penting karena mempercepat penetapan rencana detail.",
+          "misconception": "Mengira satu peraturan pemerintah mengatur semuanya secara detail, padahal ketentuan teknis dijabarkan bertingkat pada PP dan peraturan menteri."
+        },
+        {
+          "id": "I-10-t1-s4",
+          "titleId": "Peraturan menteri (Permen ATR/BPN)",
+          "explanationId": "Permen ATR/BPN menurunkan teknis operasional seperti pedoman penyusunan RTRW, zonasi, KKPR, serta PBG dan SLF. Dokumen tingkat menteri inilah yang dipakai staf Bappeda, PUPR, dan ATR/BPN setiap hari ketika menyusun dan menelaah rencana. Mahasiswa dilatih menemukan pasal yang relevan untuk masalah riil, misalnya syarat KKPR untuk kegiatan industri.",
+          "misconception": "Menganggap peraturan menteri hanya panduan opsional, padahal menjadi acuan teknis yang mengikat dalam penyusunan dan evaluasi dokumen tata ruang."
+        },
+        {
+          "id": "I-10-t1-s5",
+          "titleId": "Status hukum rencana tata ruang (perda)",
+          "explanationId": "RTRW provinsi dan kabupaten/kota diikat dengan peraturan daerah sehingga pola ruang mengikat setiap kegiatan dan izin. Konsekuensinya, kegiatan yang menyimpang dari pola ruang dapat dikenai sanksi administratif, dan perubahan rencana harus melalui revisi perda. Kekuatan hukum ini yang membedakan RTRW dari rencana pembangunan seperti RPJMD yang bersifat program.",
+          "misconception": "Mengira RTRW berlaku begitu dokumen disusun, padahal kekuatan mengikatnya baru muncul setelah ditetapkan sebagai peraturan daerah."
+        }
+      ]
+    },
+    {
+      "topic_id": "I-10-t2",
+      "titleId": "Hierarki Dokumen Penataan Ruang",
+      "introId": "Topik ini membedah susunan dokumen dari nasional sampai detail serta dokumen inti berisi struktur dan pola ruang. Konsistensi antar jenjang menjadi tolok ukur mutu sistem.",
+      "subtopics": [
+        {
+          "id": "I-10-t2-s1",
+          "titleId": "RTRWN sebagai rencana nasional",
+          "explanationId": "RTRWN menyusun arah ruang nasional, termasuk pola urbanisasi, kawasan strategis nasional, dan jaringan infrastruktur, serta ditetapkan lewat peraturan pemerintah seperti PP 26/2008 yang diubah PP 13/2017. RTRWN mengikat RTRW di bawahnya sehingga provinsi dan kabupaten wajib menyelaraskan rencananya. Mahasiswa menelaah elemen seperti kawasan strategis nasional yang menjadi pemicu dokumen khusus.",
+          "misconception": "Menganggap RTRWN tidak relevan untuk urusan kabupaten, padahal penugasan ruang nasional di wilayah strategis mengikat keputusan ruang di tingkat lokal."
+        },
+        {
+          "id": "I-10-t2-s2",
+          "titleId": "RTRW Provinsi dan RTRW Kabupaten/Kota",
+          "explanationId": "RTRW provinsi mengatur ruang satu provinsi dan menjadi rujukan RTRW kabupaten/kota, sementara RTRW kabupaten/kota paling menyentuh keputusan tata guna lahan sehari-hari. Keduanya ditetapkan dengan perda dan dijiwai rencana pembangunan jangka menengah. Untuk wilayah antar provinsi seperti aglomerasi Jabodetabekpunjur, rencananya ditetapkan melalui peraturan pemerintah.",
+          "misconception": "Menganggap RTRW provinsi sekadar salinan RTRWN, padahal berfungsi menengahi kebijakan nasional dengan kebutuhan spesifik kabupaten dan kota."
+        },
+        {
+          "id": "I-10-t2-s3",
+          "titleId": "RDTR dan zonasi",
+          "explanationId": "RDTR menerjemahkan pola ruang menjadi zona-zona kegiatan lengkap dengan batas dan parameternya, kemudian dioperasikan lewat peraturan zonasi. Berdasarkan PP 21/2021, RDTR ditetapkan dengan peraturan kepala daerah sehingga lebih cepat dari RTRW yang memakai perda. RDTR dibuat untuk kawasan perkotaan, pedesaan, dan kawasan strategis prioritas.",
+          "misconception": "Menganggap RDTR wajib perda seperti RTRW; sejak PP 21/2021, RDTR cukup ditetapkan dengan peraturan kepala daerah."
+        },
+        {
+          "id": "I-10-t2-s4",
+          "titleId": "Dokumen struktur ruang dan pola ruang",
+          "explanationId": "Struktur ruang memuat pusat pertumbuhan, sistem jaringan infrastruktur, dan simpulnya, sedangkan pola ruang membagi ruang menjadi kawasan lindung dan kawasan budi daya berikut arah pengembangannya. Kedua dokumen ini adalah jantung RTRW karena KKPR dan zonasi merujuk pola ruang. Mahasiswa berlatih membaca peta pola ruang dan mengidentifikasi kawasan lindung di kabupaten pilihan.",
+          "misconception": "Menyamakan struktur ruang dengan pola ruang, padahal struktur mengatur jaringan dan hierarki pusat sedangkan pola mengatur alokasi tata guna lahan."
+        },
+        {
+          "id": "I-10-t2-s5",
+          "titleId": "Konsistensi vertikal dan horizontal rencana",
+          "explanationId": "Konsistensi vertikal berarti RTRW kabupaten harus sesuai RTRW provinsi dan RTRWN, sedangkan horizontal berarti dokumen sektor seperti rencana jalan, hutan, atau pertambangan harus selaras dengan rencana ruang. Masalah sengketa ruang Indonesia banyak berakar pada putusnya konsistensi ini. Penelaahan kesesuaian menjadi tugas formal sebelum rencana disahkan.",
+          "misconception": "Menganggap tiap tingkat pemerintahan bebas menyusun rencana sendiri tanpa kewajiban keselarasan vertikal antar tingkat dan horizontal lintas sektor."
+        }
+      ]
+    },
+    {
+      "topic_id": "I-10-t3",
+      "titleId": "Pengendalian Pemanfaatan Ruang",
+      "introId": "Topik ini membahas instrumen pengendalian dari persetujuan kesesuaian ruang sampai penegakan hukum. Mahasiswa belajar alur perizinan yang benar dari awal kegiatan sampai bangunan laik fungsi.",
+      "subtopics": [
+        {
+          "id": "I-10-t3-s1",
+          "titleId": "Konfirmasi kesesuaian ruang (KKPR)",
+          "explanationId": "KKPR menyatakan sesuai atau tidaknya suatu kegiatan dengan RTRW/RDTR dan diterbitkan melalui jalur pemanfaatan ruang berskala lokal, tanpa pemanfaatan ruang, atau ketentuan khusus. Untuk kegiatan yang belum tercantum di RTRW, pemohon dapat memakai jalur khusus dengan kompensasi ruang lindung. KKPR menjadi pintu masuk semua izin terkait pemanfaatan ruang.",
+          "misconception": "Menganggap KKPR sekadar surat keterangan tata ruang lama; KKPR adalah persetujuan formal dengan jenis, jangka waktu, dan konsekuensi hukum sendiri."
+        },
+        {
+          "id": "I-10-t3-s2",
+          "titleId": "PBG dan SLF sebagai kendali bangunan gedung",
+          "explanationId": "PBG diterbitkan setelah rencana teknis bangunan dinilai terhadap standar teknis seperti bangkaian tahan gempa, sanitasi, dan aksesibilitas, lalu SLF diterbitkan setelah bangunan selesai dan laik difungsikan. Pengurusan berlangsung daring melalui SIMBG sebagaimana diatur PP 16/2021. Sistem ini menggantikan IMB dan SLF lama serta menuntut bangunan dikelola mutu fungsi selama usia pakai.",
+          "misconception": "Menganggap PBG hanya formalitas setelah bangunan berdiri, padahal PBG menguji kesesuaian ruang sebelum pembangunan dan SLF menguji kelaikan bangunan setelahnya."
+        },
+        {
+          "id": "I-10-t3-s3",
+          "titleId": "Isi peraturan zonasi",
+          "explanationId": "Peraturan zonasi memuat peta batas zona, kegiatan yang diizinkan dan dilarang, parameter bangunan seperti KDB, KLB, KoDB dan GSB, serta insentif dan disinsentif. Dokumen ini menerjemahkan pola ruang menjadi aturan yang bisa dipaksakan pada tingkat petak lahan. Mahasiswa berlatih membaca tabel ketentuan zonasi untuk satu zona kegiatan industri.",
+          "misconception": "Mengira zonasi hanya membagi warna di peta, padahal peraturan zonasi memuat ketentuan yang mengizinkan, membatasi, dan melarang kegiatan di tiap zona."
+        },
+        {
+          "id": "I-10-t3-s4",
+          "titleId": "Mekanisme kendali tata guna lahan",
+          "explanationId": "Kendali tata guna lahan dilakukan lewat izin/persetujuan yang bersyarat, pengawasan berkala, penetapan zona, serta instrumen insentif seperti keringanan pajak untuk pengembangan sesuai zona. Perubahan pola kebijakan UU 6/2023 menggeser tekanan dari izin ke pengawasan pasca operasi. Mahasiswa membandingkan kekuatan tiap mekanisme pada kasus alih fungsi lahan di pinggiran kota.",
+          "misconception": "Menganggap kendali pemanfaatan ruang cukup lewat penertiban fisik, padahal bekerja utamanya lewat perizinan, insentif, dan sanksi administratif."
+        },
+        {
+          "id": "I-10-t3-s5",
+          "titleId": "Konversi liar dan penegakan hukum",
+          "explanationId": "Alih fungsi liar seperti pembangunan di kawasan lindung atau sawah yang diubah menjadi hunian merupakan pelanggaran yang ditangani dengan sanksi administratif bertahap mulai teguran, pembekuan, hingga pencabutan persetujuan. Penegakan sering lemah karena kapasitas pengawasan daerah terbatas. Studi kasus penertiban bangunan pada kawasan rawan di kota besar memperlihatkan kerumitan politik dan teknis penegakan.",
+          "misconception": "Menganggap konversi liar semata persoalan warga, padahal berakar pula pada lemahnya pengawasan, konflik data, dan konsekuensi kebijakan pemerintah."
+        }
+      ]
+    },
+    {
+      "topic_id": "I-10-t4",
+      "titleId": "Sistem Informasi Penataan Ruang",
+      "introId": "Topik ini mengeksplorasi portal dan kebijakan data yang membuat sistem penataan ruang transparan dan terintegrasi. Mahasiswa praktik mengakses data riil.",
+      "subtopics": [
+        {
+          "id": "I-10-t4-s1",
+          "titleId": "Portal SIRP dan SIPNTR",
+          "explanationId": "SIRP (Sistem Informasi Rencana Penataan Ruang) dan SIPNTR menjadi kanal publikasi dokumen dan peta rencana tata ruang dari tingkat nasional sampai daerah. Melalui portal ini mahasiswa dapat mengunduh peta pola ruang kabupaten/kota untuk analisis. Kewajiban publikasi menjadikan rencana dapat diaudit masyarakat.",
+          "misconception": "Menganggap portal tata ruang hanya arsip dokumen, padahal menjadi sarana aktif pemantauan, koordinasi data, dan partisipasi publik."
+        },
+        {
+          "id": "I-10-t4-s2",
+          "titleId": "Kebijakan Satu Peta (one map policy)",
+          "explanationId": "Kebijakan satu peta menyelaraskan peta tematik antar instansi terhadap data dasar BIG agar tidak ada lagi perbedaan interpretasi peta antar kementerian, sebagaimana diperkuat dalam UU 6/2023. Implementasinya melibatkan verifikasi peta ruang melalui Ina-Geoportal. Kebijakan ini menjawab akar banyak sengketa ruang seperti peta hutan versus peta kebun.",
+          "misconception": "Menganggap satu peta berarti satu peta tunggal tanpa data tematik; maksudnya adalah satu referensi dasar yang dipakai semua data tematik."
+        },
+        {
+          "id": "I-10-t4-s3",
+          "titleId": "Standar data geospasial BIG",
+          "explanationId": "BIG menyediakan standar data geospasial dasar dan tematik (IGDS) yang mengatur geometri, atribut, dan metadata agar data dari berbagai daerah dapat digabungkan. Data dasar seperti RBI dan DEM menjadi rujukan pengukuran ruang. Penyeragaman standar memungkinkan integrasi nasional yang menjadi syarat satu peta.",
+          "misconception": "Mengira tiap instansi boleh memakai format dan datum sendiri, padahal kebijakan satu peta menuntut standar geospasial yang seragam."
+        },
+        {
+          "id": "I-10-t4-s4",
+          "titleId": "Partisipasi publik dan transparansi",
+          "explanationId": "Penyusunan RTRW dan RDTR wajib menyediakan partisipasi masyarakat berupa pameran publik, dialog, dan akses dokumen, karena rencana memengaruhi hak atas tanah warga. UU 6/2023 menegaskan penguatan partisipasi dan akses informasi. Kasus penolakan masyarakat pada revisi RTRW di beberapa daerah menunjukkan pentingnya proses partisipatif yang jujur.",
+          "misconception": "Menganggap partisipasi selesai lewat pameran rencana sekali jalan, padahal menuntut akses informasi dan mekanisme masukan yang berkelanjutan."
+        },
+        {
+          "id": "I-10-t4-s5",
+          "titleId": "Pemantauan pemanfaatan ruang",
+          "explanationId": "Pemantauan pemanfaatan ruang memakai citra satelit, foto udara, dan data kegiatan untuk mendeteksi ketidaksesuaian dengan pola ruang, misalnya alih fungsi di kawasan lindung. Hasil pemantauan menjadi dasar teguran dan penertiban. Integrasi dengan sistem data nasional membuat pemantauan lintas daerah makin efektif.",
+          "misconception": "Menganggap pemantauan hanya tugas petugas lapangan, padahal citra satelit dan platform digital kini menjadi instrumen utama pemantauan ruang."
+        }
+      ]
+    },
+    {
+      "topic_id": "I-10-t5",
+      "titleId": "Koordinasi dan Penyelesaian Konflik",
+      "introId": "Topik ini menangani persoalan klasik penataan ruang: instansi dan sektor saling tumpang tindih, dan kegiatan saling bersaing di ruang yang sama. Mahasiswa belajar mekanisme penyelesaian yang tersedia.",
+      "subtopics": [
+        {
+          "id": "I-10-t5-s1",
+          "titleId": "Koordinasi antar instansi dan sektor",
+          "explanationId": "Penataan ruang menyangkut banyak pemerintah, dari Bappeda, ATR/BPN, PUPR, KLHK, sampai instansi sektor, sehingga diperlukan forum koordinasi seperti komite penataan ruang. Praktik penyusunan RTRW melibatkan perwakilan lintas instansi sejak identifikasi isu. Kelemahan koordinasi terlihat pada izin yang saling berbenturan antar kementerian.",
+          "misconception": "Menganggap koordinasi cukup lewat pertukaran dokumen; efektivitasnya ditentukan forum keputusan dan peta yang dipakai bersama."
+        },
+        {
+          "id": "I-10-t5-s2",
+          "titleId": "Rencana sektor versus rencana ruang",
+          "explanationId": "Setiap sektor punya rencana sendiri seperti rencana kelistrikan, jalan, atau areal hutan, yang harus selaras dengan rencana ruang menurut UU 26/2007. Konflik muncul ketika rencana sektor lebih dahulu dipatok tanpa penyelarasan peta. Praktik terbaik adalah penyelarasan peta sektor terhadap pola ruang sebelum rencana sektor ditetapkan.",
+          "misconception": "Menganggap rencana jalan, irigasi, atau kelistrikan otomatis mengesahkan pemanfaatan ruang, padahal semua rencana sektor wajib diselaraskan dengan RTRW."
+        },
+        {
+          "id": "I-10-t5-s3",
+          "titleId": "Jenis konflik ruang dan kasus Indonesia",
+          "explanationId": "Konflik ruang Indonesia mencakup pertentangan tambang dan kawasan lindung, kawasan hutan versus kebun masyarakat, serta bangunan pada kawasan rawan bencana. Kasus karst Kendeng di Rembang antara aktivitas Semen Indonesia dan perda RTRW menjadi contoh klasik yang melibatkan KLHS, masyarakat, dan perusahaan. Mahasiswa memetakan aktor, dokumen, dan titik konfliknya.",
+          "misconception": "Menganggap konflik ruang selalu disengaja, padahal banyak lahir dari tumpang tindih data, status lahan tidak jelas, dan koordinasi antarinstansi yang lemah."
+        },
+        {
+          "id": "I-10-t5-s4",
+          "titleId": "Mekanisme penyelesaian konflik",
+          "explanationId": "UU 26/2007 mengatur penyelesaian sengketa ruang melalui musyawarah, penugasan pemerintah kepada pemerintah daerah apabila musyawarah tidak tercapai, dan upaya hukum. Untuk konflik dengan masyarakat, pendekatan mediasi dan penyelesaian terpadu menjadi praktik yang berkembang. Mahasiswa berlatih merancang langkah musyawarah dan penugasan untuk kasus sederhana.",
+          "misconception": "Mengira semua konflik ruang harus berakhir di pengadilan, padahal tersedia jalur mediasi, fasilitasi, dan penyelesaian administratif yang lebih cepat."
+        },
+        {
+          "id": "I-10-t5-s5",
+          "titleId": "Sanksi administratif dan pidana",
+          "explanationId": "Pelanggaran ketentuan ruang dapat dikenai sanksi administratif bertingkat berupa teguran lisan, teguran tertulis, pembekuan, hingga pencabutan persetujuan, di samping sanksi pidana untuk tindakan tertentu. Efektivitas sanksi bergantung pada keberanian daerah menindak pelanggar berpengaruh. Analisis kasus penertiban menunjukkan kesenjangan antara aturan dan praktik.",
+          "misconception": "Menganggap sanksi hanya untuk warga yang melanggar, padahal berlaku pula bagi pejabat yang menerbitkan perizinan bertentangan dengan rencana tata ruang."
+        }
+      ]
+    },
+    {
+      "topic_id": "I-10-t6",
+      "titleId": "Evaluasi Rencana dan Studi Kasus Kabupaten",
+      "introId": "Topik penutup menguji kemampuan mengevaluasi rencana dan menerapkan seluruh hierarki pada satu kabupaten. Studi kasus menjadi capstone mata kuliah.",
+      "subtopics": [
+        {
+          "id": "I-10-t6-s1",
+          "titleId": "Kriteria evaluasi rencana tata ruang",
+          "explanationId": "Evaluasi rencana memeriksa kesesuaian antar jenjang, mutu analisis, keterbacaan dokumen, dan ketercapaian tujuan seperti efektivitas pengendalian pemanfaatan ruang. Indikator praktis mencakup jumlah izin sesuai pola ruang dan luas area terpelihara fungsinya. Mahasiswa menyusun matriks evaluasi sederhana untuk satu perda RTRW.",
+          "misconception": "Menganggap evaluasi hanya soal tercapai atau tidaknya target fisik, padahal mencakup kesesuaian ruang, efektivitas kendali, dan dampak kebijakan."
+        },
+        {
+          "id": "I-10-t6-s2",
+          "titleId": "Siklus revisi dan peninjauan",
+          "explanationId": "RTRW ditinjau sekurang-kurangnya sekali dalam lima tahun dan dapat direvisi lebih cepat jika ada perubahan strategis seperti pembangunan IKN atau koridor baru. Revisi harus mengikuti prosedur perda baru termasuk KLHS dan partisipasi. Praktik revisi yang terlalu sering demi kepentingan investasi menjadi kritik umum terhadap sistem.",
+          "misconception": "Menganggap RTRW sekali dibuat berlaku selamanya, padahal ada siklus peninjauan berkala serta peninjauan atas kondisi strategis yang berubah."
+        },
+        {
+          "id": "I-10-t6-s3",
+          "titleId": "Studi kasus: menerapkan hierarki pada satu kabupaten",
+          "explanationId": "Mahasiswa memilih satu kabupaten, memetakan dokumen dari RTRWN sampai RDTR dan peraturan zonasi yang berlaku, lalu menguji konsistensinya. Pada petak pilihan, mahasiswa menjalankan simulasi KKPR dan menentukan parameter bangunan sesuai zona. Latihan ini menyatukan seluruh materi mata kuliah dalam satu alur nyata.",
+          "misconception": "Menganggap studi kasus hierarki tata ruang hanya latihan deskriptif, padahal melatih penelusuran dokumen yang menjadi rutinitas kerja profesional penataan ruang."
+        },
+        {
+          "id": "I-10-t6-s4",
+          "titleId": "Penyelarasan RPJMN dan RTRW",
+          "explanationId": "UU 26/2007 mengamanatkan dokumen RTRW dijiwai rencana pembangunan jangka menengah sehingga prioritas RPJMN harus terbaca dalam struktur dan pola ruang. Contohnya, agenda pembangunan IKN muncul sebagai kawasan strategis nasional dengan dokumen ruang khusus. Mahasiswa melatih menelusuri jejak prioritas pembangunan ke dalam dokumen ruang.",
+          "misconception": "Menganggap dokumen pembangunan (RPJMN) dan tata ruang dua dunia terpisah, padahal keduanya wajib selaras sebagai satu kebijakan pembangunan wilayah."
+        },
+        {
+          "id": "I-10-t6-s5",
+          "titleId": "Pelajaran dari sengketa rencana",
+          "explanationId": "Kasus-kasus seperti karst Kendeng dan peta hutan versus kebun menunjukkan harga mahal ketika rencana tidak konsisten, data tidak seragam, dan partisipasi lemah. Pelajaran utamanya adalah memperkuat KLHS, satu peta, dan zonasi yang tegas sejak awal. Mahasiswa merumuskan rekomendasi kebijakan berbasis kasus yang dianalisis.",
+          "misconception": "Menganggap sengketa rencana hanya kerugian bagi proyek, padahal menjadi umpan balik berharga untuk memperbaiki proses penyusunan dan partisipasi."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Digitalisasi pola ruang kabupaten",
+      "task": "Ambil peta pola ruang RTRW satu kabupaten/kota dari SIPNTR, digitalisasi batas kawasan lindung dan budi daya di QGIS, lalu hitung proporsi luas tiap fungsi dan bandingkan dengan dokumen perda."
+    },
+    {
+      "title": "Simulasi KKPR satu petak",
+      "task": "Pilih satu petak lahan di kawasan perkotaan, susun berkas KKPR jalur yang tepat, tulis alasan kualifikasi jalurnya, dan hasilkan simulasi penilaian kesesuaian dengan peraturan zonasi."
+    },
+    {
+      "title": "Draf peraturan zonasi satu zona",
+      "task": "Susun draf ketentuan zonasi untuk satu zona kegiatan, memuat batas zona, kegiatan diizinkan dan dilarang, parameter KDB, KLB, KoDB, GSB, serta insentif dan disinsentif."
+    },
+    {
+      "title": "Audit konsistensi dokumen ruang",
+      "task": "Bandingkan peta pola ruang kabupaten dengan peta kawasan hutan dan rencana jalan provinsi, tandai tumpang tindih, lalu tulis memo konsistensi beserta rekomendasi penyelarasan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan hierarki RTRWN, RTRW, dan RDTR beserta instrumen penetapan hukum masing-masing setelah berlakunya PP 21/2021.",
+      "type": "konsep"
+    },
+    {
+      "q": "Analisislah kasus konflik tata ruang karst Kendeng di Kabupaten Rembang dan susun rekomendasi pencegahan konflik serupa berbasis KLHS dan kebijakan satu peta.",
+      "type": "esai"
+    },
+    {
+      "q": "Menurut UU 26/2007 Pasal 29, berapa proporsi minimal kawasan ruang terbuka hijau di kota dan bagaimana komposisi antara RSU publik dan privat?",
+      "type": "numerik"
+    },
+    {
+      "q": "Jelaskan tiga jalur penerbitan KKPR dan kapan masing-masing jalur digunakan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Ujilah klaim berikut: karena hanya RTRW yang ditetapkan dengan perda, seluruh keputusan ruang lain seperti RPJMD tidak dapat menjadi dasar sanksi pemanfaatan ruang. Analisislah kebenaran klaim tersebut dengan contoh.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap RTRW, RPJMD, dan RDTR setara kekuatan hukumnya padahal hanya rencana yang ditetapkan perda yang mengikat sebagai kendali ruang.",
+    "Mencampuradukkan struktur ruang dan pola ruang, padahal satu tentang jaringan dan pusat, satu tentang fungsi kawasan.",
+    "Memperlakukan KKPR sebagai surat keterangan biasa tanpa memperhatikan jenis jalur dan jangka waktunya.",
+    "Mengira UU 26/2007 telah dicabut seluruhnya oleh UU 6/2023 padahal banyak pasal tetap berlaku.",
+    "Menafsirkan peta pola ruang tanpa membaca lampiran perda sehingga batas dan aturan kawasan salah dibaca."
+  ],
+  "conceptualSummary": "Sistem penataan ruang Indonesia berdiri di atas kerangka hukum UU 26/2007 sebagaimana diubah UU 6/2023, dengan dokumen berjenjang dari RTRWN, RTRW, sampai RDTR yang diberi kekuatan mengikat melalui perda atau peraturan kepala daerah. Struktur ruang dan pola ruang menjadi jantung dokumen yang diterjemahkan zonasi menjadi aturan petak. Pengendalian pemanfaatan ruang berjalan melalui KKPR, PBG, SLF, dan pengawasan, sementara data disatukan lewat SIPNTR, SIRP, dan kebijakan satu peta. Kualitas sistem diuji pada konsistensi antar jenjang dan keberanian menegakkan sanksi, sebagaimana tercermin pada kasus karst Kendeng. Perencana yang kompeten mampu menjalankan seluruh alur dari membaca perda sampai menerbitkan simulasi kesesuaian ruang pada satu kabupaten.",
+  "textbooks": [
+    "Adisasmita, S. A. (2006). Pengembangan Wilayah: Konsep dan Teori. Graha Ilmu.",
+    "Daldjoeni, N. (1987). Geografi Kota dan Desa. Alumni.",
+    "Hall, P., & Tewdwr-Jones, M. (2010). Urban and Regional Planning (5th ed.). Routledge.",
+    "UN-Habitat. (2009). Global Report on Human Settlements 2009: Revisiting Urban Planning. Earthscan."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS",
+    "Google Earth",
+    "Microsoft Excel"
+  ],
+  "competenciesId": [
+    "Menjelaskan kerangka hukum penataan ruang beserta revisinya",
+    "Menyusun hierarki RTRWN sampai RDTR untuk satu daerah",
+    "Menafsirkan dokumen struktur ruang dan pola ruang",
+    "Memprosedurkan KKPR, PBG, dan kendali zonasi",
+    "Mengevaluasi rencana ruang dan menyelesaikan konflik pemanfaatan ruang"
+  ],
+  "finalCompetency": "Mahasiswa mampu menerapkan seluruh hierarki hukum, dokumen, dan instrumen pengendalian penataan ruang Indonesia untuk memeriksa kesesuaian, mengelola perizinan, dan menyelesaikan konflik ruang pada satu wilayah kerja."
+}

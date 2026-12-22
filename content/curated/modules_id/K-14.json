@@ -1,0 +1,453 @@
+{
+ "code": "K-14",
+ "title": "Geodesy and Deformation Monitoring (Geodetik dan Pemantauan Deformasi)",
+ "nameId": "Geodetik dan Pemantauan Deformasi",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "3 SKS",
+ "descriptionId": "Mata kuliah ini menyediakan sains dan keterampilan pengolahan geodetik untuk memantau deformasi permukaan bumi pada latar tektonik Indonesia yang dinamis. Mahasiswa bekerja dengan kerangka referensi geodetik (ITRF, DGN95), teori penentuan posisi GNSS (pseudorange, fase gelombang, solusi jaringan), dan geodinamika GNSS kontinu termasuk jejaring CGGN dan InaCORS milik BIG. Alur kerja InSAR yang mencakup coregistrasi, pembentukan interferogram, pembungkusan fase, dan koreksi atmosfer serta analisis deret waktu PSI dipraktikkan pada jalur Sentinel-1 nyata. Modul deformasi menganalisis subsiden lahan di Jakarta, Bandung, dan Semarang, deformasi gunung api, serta perpindahan koseismik Palu 2018; modul pasut dan altimetri mendukung studi permukaan laut, ditutup dengan layanan bahaya geodetik dan integrasi manajemen bencana. Seluruh latihan pengolahan memakai produk data nyata yang tersedia secara bebas.",
+ "deepIntroduction": "Geodetik modern mengukur bentuk dan pergerakan permukaan bumi dengan presisi milimeter pada kerangka referensi global yang konsisten. Dua teknologi menjadi tulang punggung pemantauan deformasi: GNSS kontinu yang menyediakan posisi dan kecepatan stasiun pada jaringan seperti CGGN dan InaCORS milik BIG, serta InSAR yang mengubah fase radar antar akuisisi menjadi peta perpindahan permukaan dengan resolusi meter. Keduanya berdiri di atas teori yang serius: penaksiran kuadrat terkecil untuk penyelesaian jaringan, teori datu dan unifikasi kerangka referensi ITRF, serta teori fase interferometrik dengan koreksi atmosfer. Mahasiswa pascasarjana perlu menguasai baik fisikanya maupun disiplin pengolahan, karena keputusan pada setiap langkah (pemilihan model ionosfer, pembungkusan fase, separasi atmosfer) mengubah interpretasi deformasi.\n\nIndonesia adalah laboratorium geodetik yang berat dan menarik: berada di pertemuan tiga lempeng utama dengan sesar aktif seperti Palu-Koro dan Great Sumatran Fault, gunung api aktif yang dipantau GNSS, dan subsiden urban yang masif di Jakarta, Bandung, serta Semarang. Gempa Palu-Donggala 2018 menunjukkan kegunaan operasional geodetik: perpindahan koseismik terukur oleh stasiun GNSS kontinu dan peta deformasi InSAR membantu tanggap darurat dan kajian sesar. Pada saat yang sama, integrasi pasut, altimetri satelit, dan gerak vertikal lahan menjadi kebutuhan penilaian kenaikan muka laut bagi perencanaan pesisir. Mata kuliah ini melatih mahasiswa menguasai rantai lengkap: dari teori kerangka referensi dan pengolahan GNSS, alur InSAR dan PSI pada data Sentinel-1 nyata, hingga penerjemahan hasil deformasi menjadi layanan bahaya yang terhubung manajemen bencana BIG, BMKG, dan BNPB.",
+ "objectivesId": [
+  "Menjelaskan kerangka referensi geodetik termasuk ITRF dan DGN95",
+  "Mengolah observasi GNSS dari pseudorange hingga solusi jaringan",
+  "Menghasilkan interferogram dan deret waktu PSI dari data SAR",
+  "Menganalisis subsiden lahan, deformasi gunung api, dan perpindahan koseismik",
+  "Mengintegrasikan data pasut dan altimetri untuk studi permukaan laut",
+  "Menghubungkan layanan geodetik dengan operasi manajemen bencana"
+ ],
+ "prerequisitesId": [
+  "Dasar geodesi atau survei",
+  "Penginderaan jauh",
+  "Matematika (kalkulus)"
+ ],
+ "conceptsId": [
+  {
+   "term": "ITRF",
+   "en": "International Terrestrial Reference Frame (ITRF)",
+   "def": "Kerangka referensi bumi global yang direalisasi dari koordinat dan kecepatan jaringan stasiun geodetik internasional. Ia menjadi dasar presisi semua pengukuran posisi geodetik modern."
+  },
+  {
+   "term": "DGN95",
+   "en": "DGN95 (Datum Geodesi Nasional 1995)",
+   "def": "Datu geodesi nasional Indonesia yang mengikat datu lokal WGS84-era Indonesia ke kerangka global dengan titik kunci jaringan nasional. Ia menjadi referensi legal pemetaan dan pekerjaan survei Indonesia."
+  },
+  {
+   "term": "Pseudorange",
+   "en": "pseudorange",
+   "def": "Pengukuran jarak kasar antara penerima dan satelit dari waktu perambanan kode dengan bias jam tak disinkronkan. Observasi ini mendasari penentuan posisi navigasi dan titik awal penyelesaian presisi."
+  },
+  {
+   "term": "Fase gelombang (carrier phase)",
+   "en": "carrier phase",
+   "def": "Pengukuran fase pembawa sinyal satelit dengan presisi milimeter yang mengandung ambiguitas integer yang harus diselesaikan. Ia menjadi basis penentuan posisi geodetik presisi tinggi."
+  },
+  {
+   "term": "Interferogram",
+   "en": "interferogram",
+   "def": "Produk fase selisih antar dua citra SAR yang memuat informasi deformasi permukaan, topografi, atmosfer, dan noise. Pemisahan komponen tersebut menjadi inti pengolahan InSAR."
+  },
+  {
+   "term": "Pembungkusan fase",
+   "en": "phase unwrapping",
+   "def": "Proses memulihkan fase mutlak dari fase terbungkus modulo 2 pi pada interferogram, menggunakan algoritma seperti SNAPHU. Kesalahan unwrapping merusak peta deformasi dan harus didiagnosis."
+  },
+  {
+   "term": "PSI",
+   "en": "Persistent Scatterer Interferometry",
+   "def": "Keluarga teknik analisis deret waktu InSAR yang mengidentifikasi scatterer persisten (bangunan, batu) dan menaksir kecepatan serta deret perpindahan per piksel. Ia menjadi standar pemantauan subsiden perkotaan."
+  },
+  {
+   "term": "Subsiden lahan",
+   "en": "land subsidence",
+   "def": "Penurunan permukaan tanah yang berlangsung bertahap akibat kompresi akifer, beban bangunan, atau geologi, yang diukur GNSS, leveling, dan InSAR. Ia memperparah rob dan kerusakan infrastruktur perkotaan."
+  },
+  {
+   "term": "Perpindahan koseismik",
+   "en": "coseismic displacement",
+   "def": "Perpindahan permukaan yang terjadi seketika pada saat gempa, terukur GNSS berfrekuensi tinggi dan InSAR pasca kejadian. Data ini menjadi masukan pemodelan dislokasi dan tanggap darurat."
+  },
+  {
+   "term": "Medan kecepatan",
+   "en": "velocity field",
+   "def": "Peta vektor kecepatan stasiun yang diestimasi dari deret waktu posisi kontinu, menggambarkan pergerakan blok dan zona deformasi. Ia menjadi dasar geodinamika dan penilaian sesar."
+  },
+  {
+   "term": "CGGN",
+   "en": "Continuous GNSS Network (CGGN)",
+   "def": "Jejaring stasiun GNSS kontinu yang dioperasikan BIG untuk geodinamika dan infrastruktur referensi nasional, bersama layanan CORS InaCORS. Data stasiunnya memasok deret waktu posisi untuk riset deformasi."
+  },
+  {
+   "term": "Gerak vertikal lahan",
+   "en": "vertical land motion",
+   "def": "Komponen naik-turun permukaan darah yang diukur GNSS dan InSAR, menentukan kenaikan muka laut relatif di pesisir. Ia menghubungkan geodesi dengan studi kenaikan permukaan laut."
+  }
+ ],
+ "theoriesId": [
+  "Teori penaksiran kuadrat terkecil dan penyesuaian jaringan: posisi, ambiguitas, dan parameter atmosfer diselesaikan dengan penyesuaian kuadrat terkecil yang menyerahkan ketidakpastian formal dan uji statistik, menjadi fondasi pengolahan geodetik.",
+  "Teori perambanan gelombang dan fase interferometrik: fase radar hasil interaksi perambanan, hamburan, dan perbedaan geometri antar akuisisi, dipahami untuk memisahkan deformasi dari komponen atmosfer dan orbit.",
+  "Tektonik lempeng dan konsep dislokasi elastis: pergerakan blok dan deformasi sesar dipahami melalui model dislokasi elastik yang menghubungkan slip pada kedalaman dengan perpindahan permukaan terukur.",
+  "Teori kerangka referensi dan unifikasi datu: kerangka global yang realisasi ITRF mengikat datu nasional seperti DGN95 melalui transformasi epoch dan kecepatan stasiun, menjaga konsistensi posisi antar sistem.",
+  "Dekomposisi deret waktu sinyal deformasi: tren, musiman, transien koseismik dan postseismik dipisahkan dari deret posisi untuk menafsirkan proses yang mendasari, dengan disiplin terhadap noise merah yang khas geodesi."
+ ],
+ "applicationsId": [
+  "Pemantauan subsiden perkotaan untuk perencanaan Jakarta",
+  "Pengawasan deformasi gunung api dengan GNSS kontinu",
+  "Pemetaan perpindahan pasca gempa untuk tanggap darurat",
+  "Penilaian kenaikan muka laut yang memadukan altimetri dan GNSS"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Perpindahan koseismik gempa Palu-Donggala 2018",
+   "location": "Palu, Donggala, dan Sigi, Sulawesi Tengah",
+   "detail": "Gempa M7.5 Sesar Palu-Koro pada September 2018 menghasilkan perpindahan koseismik horizontal besar yang terukur stasiun GNSS kontinu dan diinterpretasi dari peta InSAR, dengan perpindahan dekat sesar yang mencapai meter pada sebagian lokasi terdokumentasi. Data deformasi menjadi dasar pemodelan dislokasi elastis untuk menaksir slip pada kedalaman dan pemetaan zona rusak untuk tanggap darurat. Kasus ini menampilkan integrasi GNSS, InSAR, dan kebutuhan kemanusiaan yang menjadikan geodetik layanan krisis nyata."
+  },
+  {
+   "title": "Subsiden lahan Jakarta, Bandung, dan Semarang",
+   "location": "Jabodetabek, Bandung Raya, dan Semarang",
+   "detail": "Subsiden perkotaan Indonesia di Jakarta, Bandung, dan Semarang dipantau kombinasi GNSS, leveling, dan InSAR dengan kecepatan penurunan yang sangat berbeda antar wilayah, dikaitkan ekstraksi air tanah, beban bangunan, dan kompaksi aluvial. Di Jakarta, subsiden memperparah rob dan menuntut kebijakan sumber daya air; di Semarang dan Bandung, kajian InSAR PSI menjadi basis zonasi risiko dalam RTRW. Kasus ini menunjukkan bahwa peta kecepatan deformasi adalah input langsung kebijakan tata ruang dan infrastruktur air."
+  },
+  {
+   "title": "Pemantauan deformasi Gunung Merapi dengan GNSS kontinu",
+   "location": "Yogyakarta dan Jawa Tengah (Merapi)",
+   "detail": "Deformasi Gunung Merapi dipantau jejaring GNSS kontinu dan pengukuran berkala yang mengungkap penggelembungan (inflation) sebelum erupsi dan pengempisan sesudahnya, terintegrasi dengan seismic dan gas oleh BPPTKG. Analisis sumber deformasi dengan model tekanan memandu penilaian aktivitas dan kewaspadaan erupsi. Praktik ini menampilkan kerja sama BIG, BMKG, dan mitra lokal yang menjadikan GNSS bagian inti pengawasan gunung api."
+  },
+  {
+   "title": "Jejaring CGGN dan InaCORS BIG sebagai infrastruktur nasional",
+   "location": "Nasional (stasiun di seluruh Indonesia)",
+   "detail": "BIG mengoperasikan jejaring stasiun GNSS kontinu (CGGN dan layanan InaCORS) yang memasok data referensi presisi untuk riset geodinamika, RTK, dan penyediaan posisi nasional. Deret waktu posisi stasiun CGGN digunakan untuk memantau pergerakan blok, deformasi gempa, dan kerangka referensi nasional. Data stasiun ini menjadi bahan praktikum mahasiswa untuk estimasi kecepatan dan analisis anomali koseismik."
+  }
+ ],
+ "internationalExample": "Plate Boundary Observatory (PBO) di Amerika Serikat adalah jejaring GNSS kontinu yang mencakup ratusan stasiun di sepanjang zona deformasi San Andreas dan Cascadia, memasok deret waktu posisi untuk pemodelan sesar, gunung api, dan kenaikan muka laut, serta menjadi standar operasi infrastruktur geodetik nasional. Praktik PBO menjadi referensi internasional yang mahasiswa dapat membandingkan dengan operasi CGGN dan InaCORS BIG di Indonesia.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Kerangka referensi geodetik",
+   "introId": "Topik ini menetapkan dasar semua pengukuran posisi: realisasi ITRF, sejarah DGN95 Indonesia, sistem koordinat dan transformasi, epoch serta kecepatan stasiun, dan relasi datu global-lokal.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Realisasi ITRF dan konsep datu terestrial",
+     "explanationId": "ITRF direalisasi dari koordinat dan kecepatan jaringan stasiun geodetik global yang diukur teknik seperti GNSS, VLBI, dan SLR, menghasilkan kerangka bumi yang konsisten untuk pengukuran presisi. Versi ITRF berbeda menurut epoch (misalnya ITRF2014) dan transformasi antar versi memakai parameter Helmert yang disertai kecepatan. Konsep datu terestrial menuntut keputusan asal, orientasi, skala, dan epoch yang dipegang bersama oleh definisi formal, bukan sekadar konvensi koordinat.",
+     "misconception": "Mahasiswa memperlakukan ITRF sebagai sistem koordinat statis tanpa epoch dan kecepatan, padahal tanpa menyebut epoch, koordinat presisi milimeter tidak bermakna."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "DGN95 dan sejarah datu Indonesia",
+     "explanationId": "DGN95 adalah datu geodesi nasional Indonesia yang dibentuk dari jaringan triangulasi terintegrasi GNSS pada era 1990-an dan menjadi referensi legal pemetaan nasional sebelum transisi menuju datu dinamis. Sejarahnya mencakup datu lokal kota dan jaringan lama yang tidak konsisten antarwilayah, menjelaskan mengapa data lama kadang bergeser terhadap DGN95. Transisi menuju datu dinamis yang mengikuti kecepatan stasiun menjadi arah reformasi geospasial nasional.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Sistem koordinat, proyeksi, dan transformasi",
+     "explanationId": "Geodesi mengoperasikan koordinat geodetik (bujur-lintang-tinggi), geosentris (ECEF), dan proyeksi (UTM dan proyeksi lokal) yang masing-masing memilih penanganan distorsi berbeda, dan transformasi antar datu memakai parameter Helmert atau grid yang presisinya harus dilaporkan. Kesalahan umum praktik adalah mencampur datu tanpa transformasi yang benar sehingga data bergeser puluhan hingga ratusan meter. Praktik baiknya mengikat setiap dataset pada datu dan epoch yang eksplisit.",
+     "misconception": "Kesalahan umum adalah mengasumsikan WGS84 dan DGN95 identik untuk analisis presisi, padahal selisih datu dan epoch menghasilkan pergeseran yang signifikan pada pekerjaan geodetik."
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Epoch, kecepatan stasiun, dan pemeliharaan kerangka",
+     "explanationId": "Kerangka referensi dinamis menyimpan koordinat pada epoch referensi ditambah kecepatan stasiun sehingga posisi pada tanggal lain dapat dihitung; pemeliharaan kerangka memerlukan akuisisi kontinu, pembaruan realisasi, dan uji stabilitas monumen. Untuk Indonesia yang mengalami deformasi besar, pemeliharaan kerangka menuntut strategi khusus seperti datum epoch nasional dan koreksi koseismik setelah gempa besar. Praktiknya menyertakan penilaian stabilitas monumen dan dokumentasi epoch pada metadata.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Relasi datu global dan lokal",
+     "explanationId": "Relasi datu global-lokal ditetapkan melalui stasiun kunci yang diukur di kedua kerangka dan transformasi dengan residu yang dikontrol, memungkinkan data lokal diikat ke ITRF untuk analisis presisi dan data global dinilai pada konteks lokal. Praktik Indonesia melibatkan pengikatan jaringan DGN95 pada ITRF melalui stasiun CGGN. Kejelasan relasi ini mencegah kebingungan antara koordinat proyeksi pekerjaan teknik dan posisi geodetik presisi.",
+     "misconception": "Mahasiswa menganggap datu lokal tidak perlu diikat ke ITRF untuk pekerjaan teknik biasa, padahal tanpa pengikatan yang eksplisit, hasil pengukuran tinggi presisi tidak dapat dibandingkan antar waktu dan tempat."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Sains penentuan posisi GNSS",
+   "introId": "Topik ini menguasai observasi GNSS dari pseudorange dan fase gelombang hingga penentuan posisi relatif, network RTK, sumber kesalahan, dan strategi pengolahan jaringan GNSS.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Observabel pseudorange dan kode",
+     "explanationId": "Pseudorange dihitung dari selisih waktu perambanan kode antara penerima dan satelit dengan bias jam yang belum disinkronkan, menghasilkan persamaan pengamatan yang menyelesaikan posisi, bias jam penerima dan satelit, serta ionosfer. Akurasi pseudorange berkisar meter sehingga cocok untuk navigasi dan titik awal penyelesaian presisi. Pemahaman struktur persamaan pengamatan kode menjadi dasar sebelum masuk ke fase gelombang yang presisi.",
+     "misconception": "Mahasiswa menganggap pseudorange sudah presisi geodetik karena disebut pengukuran jarak, padahal bias jam dan ionosfer membuat akurasinya hanya meter dan presisi geodetik baru dicapai dengan fase gelombang."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Fase gelombang, ambiguitas, dan bias",
+     "explanationId": "Pengukuran fase pembawa presisi milimeter mengandung ambiguitas integer (jumlah gelombang penuh) yang harus diselesaikan dengan strategi seperti LAMBDA dan pencarian dual-frequency. Bias hardware dan delay ionosfer handled dengan kombinasi linier (wide-lane, ionosphere-free) yang didefinisikan jelas. Keberhasilan resolusi ambiguitas menentukan apakah solusi mencapai presisi milimeter atau tetap float.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Penentuan posisi relatif dan network RTK",
+     "explanationId": "Penentuan posisi relatif memanfaatkan selisih observasi antar penerima untuk membatalkan bias yang sama, menghasilkan vektor baseline presisi milimeter pada jarak pendek. Network RTK memperluas konsep ini dengan jejaring stasiun referensi kontinu (CORS) yang memodelkan kesalahan atmosfer dan mengirim koreksi virtual, seperti yang dioperasikan InaCORS. Praktiknya membedakan baseline pendek presisi dengan baseline panjang yang memerlukan model atmosfer yang lebih serius.",
+     "misconception": "Kesalahan umum adalah memakai RTK tanpa memahami ketergantungan jarak dan atmosfer, padahal kualitas solusi RTK turun cepat pada baseline panjang atau kondisi ionosfer aktif."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Sumber kesalahan: ionosfer, troposfer, multipath",
+     "explanationId": "Kesalahan GNSS utama meliputi delay ionosfer yang dipenuhi model dual-frequency, delay troposfer yang diestimasi sebagai parameter di penyesuaian, multipath dari refleksi bangunan yang sulit dimodelkan, serta orbit dan jam satelit yang ditangani produk presisi IGS. Pada penentuan presisi, efek atmosfer adalah sumber kesalahan dominan yang harus diestimasi, bukan diabaikan. Diagnostik residual dan pemilihan stasiun referensi menjadi disiplin praktis.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Strategi pengolahan jaringan GNSS",
+     "explanationId": "Pengolahan jaringan GNSS presisi memilih penerima data RINEX, mengestimasi titik awal dengan solusi kode, menyelesaikan ambiguitas bertahap, menyesuaikan jaringan dengan kuadrat terkecil, dan mengikat hasil ke ITRF melalui stasiun kunci IGS. Strategi berbeda antara pemrosesan pasca (GAMIT/GLOBK, Bernese) dan pengolahan real-time. Praktik yang disiplin mendokumentasikan produk IGS yang dipakai, model atmosfer, dan strategi ambiguitas karena keputusan ini mengubah hasil.",
+     "misconception": "Mahasiswa membandingkan hasil pengolahan yang memakai strategi berbeda tanpa menyadari perbedaan itu berasal dari model ionosfer atau produk orbit, bukan dari pergerakan riil stasiun."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "GNSS kontinu untuk geodinamika",
+   "introId": "Topik ini membahas jejaring CGGN dan InaCORS serta desain stasiun, estimasi deret waktu dan medan kecepatan, gerak blok Sunda, pengawasan gunung api, serta format data dan perangkat lunak pengolahan.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Jejaring CGGN dan InaCORS serta desain stasiun",
+     "explanationId": "BIG mengoperasikan stasiun GNSS kontinu untuk geodinamika (CGGN) dan layanan posisi presisi (InaCORS) yang tersebar di seluruh Indonesia dengan monumen yang dirancang stabil pada batu atau deep-anchored. Desain stasiun menentukan kualitas deret: monumen yang tidak stabil memasukkan noise yang menyerupai deformasi riil, sehingga dokumentasi monumen dan metadata wajib. Praktiknya membedakan tujuan stasiun referensi presisi dari stasiun geodinamika yang kebutuhan stabilitasnya lebih ketat.",
+     "misconception": "Mahasiswa menganggap semua stasiun CORS setara kualitas untuk riset geodinamika, padahal monumen yang tidak dalam atau pada struktur bangunan memasukkan noise besar yang menyangkal sinyal deformasi."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Estimasi deret waktu dan medan kecepatan",
+     "explanationId": "Deret waktu posisi stasiun kontinu dianalisis dengan dekomposisi tren, musiman, transien, dan noise merah yang diestimasi bersama, menghasilkan kecepatan stasiun beserta ketidakpastiannya. Medan kecepatan nasional dirakit dari ribuan tahun-stasiun dan menjadi peta gerak blok yang diperbarui setelah gempa besar. Praktik yang disiplin mengeksklusi outlier, menormalkan antar sensor, dan memisahkan interval sebelum-sesudah gempa pada stasiun yang terdeformasi.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Gerak blok Sunda dan deformasi batas lempeng",
+     "explanationId": "Pulau Jawa dan sebagian Indonesia bergerak sebagai blok Sunda yang relatif stabil ke arah timur-southeast relatif ITRF, sementara zona batas lempeng di Sumatra dan Sulawesi menanggung deformasi besar yang dipantau deret waktu GNSS. Pemahaman blok menjadi kerangka menafsirkan kecepatan stasiun: kecepatan yang menyimpang dari blok menandai deformasi lokal (subsiden, gunung api, sesar). Praktiknya membandingkan kecepatan stasiun dengan model blok sebelum menyimpulkan anomali deformasi.",
+     "misconception": "Kesalahan umum adalah menafsirkan kecepatan stasiun tanpa menyebut kerangka blok yang menjadi referensi, sehingga gerak stabil blok disalahartikan sebagai deformasi lokal."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Pengawasan gunung api dengan GNSS",
+     "explanationId": "GNSS kontinu di gunung api mendeteksi penggelembungan magma dengan perubahan horizontal-vertikal stasiun pada kaki dan puncak gunung, yang dianalisis bersama seismic dan gas sebagai indikator tekanan. Model sumber tekanan (Mogi) mengestimasi volume dan kedalaman sumber deformasi untuk mendukung penetapan status kewaspadaan. Di Merapi, jejaring GNSS menjadi komponen inti pengawasan yang dipadukan seismic oleh mitra BPPTKG.",
+     "misconception": "Mahasiswa menafsirkan perubahan kecil stasiun gunung api tanpa mempertimbangkan noise atmosfer dan stabilitas monumen di terrain curam, sehingga anomali palsu sering muncul dan menyesatkan penilaian aktivitas."
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Format data dan perangkat lunak pengolahan",
+     "explanationId": "Ekosistem pengolahan GNSS memakai format RINEX untuk observasi, produk IGS untuk orbit-jam presisi, dan perangkat lunak seperti GAMIT/GLOBK, Bernese, atau RTKLIB dengan alur berbeda namun prinsip penaksiran sama. Keputusan strategi (produk yang dipakai, model atmosfer, strategi ambiguitas) harus didokumentasi agar hasil dapat direplikasi. Praktik membandingkan hasil dua perangkat lunak pada subgrupo stasiun menjadi uji kesehatan pipeline.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Alur kerja pengolahan InSAR",
+   "introId": "Topik ini melatih alur InSAR lengkap: pairing citra SAR dan coregistrasi, pembentukan interferogram dan komponen fase, algoritma unwrapping, koreksi atmosfer-orbit, serta ekstraksi sinyal deformasi dan geocoding.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Pairing citra SAR dan coregistrasi",
+     "explanationId": "Pairing memilih pasangan citra dengan baseline temporal dan geometris yang memadai untuk menahan decorrelasi, lalu coregistrasi menyelaraskan citra pada subpiksel sebelum interferogram dihitung. Kualitas coregistrasi menentukan kadar fase noise, dan citra dengan penutupan vegetasi tinggi sering decorrelated. Praktik Sentinel-1 memakai kombinasi antara alur SNAP/ISCE dengan pairing otomatis yang tetap memerlukan penilaian manual baseline.",
+     "misconception": "Mahasiswa memilih pasangan citra hanya berdasarkan jarak temporal terdekat tanpa memperhatikan baseline geometris dan musim, menghasilkan interferogram yang noise-dominan dan tidak dapat dipakai."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Pembentukan interferogram dan komponen fase",
+     "explanationId": "Interferogram menyimpan selisih fase yang memuat komponen deformasi, topografi (dihapus dengan DEM), atmosfer, orbit, dan noise, dan pemisahan komponen inilah pekerjaan utama InSAR. Interpretasi fringing dilakukan dengan menyadari bahwa satu fringes bisa berasal dari atmosfer bukan deformasi, terutama di iklim tropis. Praktik yang disiplin menampilkan komponen dan menyandingkan interferogram multi-pasangan untuk mengurangi kesalahan tafsir.",
+     "misconception": "Kesalahan umum adalah menafsirkan fringes langsung sebagai deformasi tanpa memperhitungkan komponen atmosfer dan orbit, yang di iklim tropis bisa dominan dan menyerupai pola deformasi."
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Algoritma pembungkusan fase",
+     "explanationId": "Phase unwrapping memulihkan fase mutlak dari fase terbungkus modulo 2 pi dengan algoritma seperti SNAPHU yang bekerja pada konteks tata prediksi dan topologi, dan kualitasnya menentukan kebenaran peta deformasi. Wilayah decorrelated, steep gradient, dan noise tinggi menghasilkan unwrapping salah yang harus didiagnosis dengan coherence mask. Praktiknya memeriksa konsistensi antar pasangan dan menyandingkan hasil multi-perangkat lunak.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Koreksi kesalahan atmosfer dan orbit",
+     "explanationId": "Kesalahan orbit dipenuhi dengan produk orbit presisi yang tersedia untuk Sentinel-1, sementara delay atmosfer dikoreksi dengan model global (GACOS, ERA5) atau estimasi spasial dari fase yang dianggap atmosfer pada skala besar. Pada iklim tropis Indonesia, delay atmosfer menjadi kendala utama akurasi dan penggunaan multi-acquisition time series menjadi cara mereduksi efeknya. Praktiknya menyandingkan hasil dengan dan tanpa koreksi untuk menilai sensitivitas kesimpulan.",
+     "misconception": "Mahasiswa menganggap koreksi atmosfer opsional pada analisis InSAR kuantitatif, padahal delay atmosfer tropis bisa menyerupai subsiden beberapa cm dan mengubah kesimpulan kebijakan."
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Ekstraksi sinyal deformasi dan geocoding",
+     "explanationId": "Sinyal deformasi diekstraksi dengan menyaring area koheren, mengkalibrasi titik referensi stabil, dan mengubah hasil dari koordinat radar ke koordinat geografis (geocoding) dengan DEM. Komponen deformasi yang terukur adalah los (line-of-sight) sehingga penafsiran arah memerlukan strategi ascending-descending dan integrasi dengan GNSS. Praktiknya menyandingkan los dari dua geometri untuk memisahkan komponen vertikal dan horizontal.",
+     "misconception": "Kesalahan umum adalah menafsirkan perubahan los sebagai penurunan vertikal semata, padahal los memuat komponen horizontal dan arah pandangan yang menentukan kontribusi masing-masing."
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Analisis deret waktu PSI",
+   "introId": "Topik ini melatih analisis deret waktu InSAR persistent scatterer: identifikasi scatterer, estimasi deret perpindahan, separasi atmosfer, validasi dengan GNSS dan leveling, serta pemetaan subsiden perkotaan.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Identifikasi persistent scatterer",
+     "explanationId": "Persistent scatterer adalah piksel dengan respons radar stabil antar akuisisi (bangunan, kerikil, batu) yang ditemukan dari analisis amplitude dispersion dan coherence time series, menjadi titik sampel untuk deret perpindahan. Kualitas PS ditentukan geometri dan stabilitas objek, dan area vegetasi sering tidak menghasilkan PS sehingga area tertentu tak terpantau. Praktiknya memeriksa densitas PS terhadap konteks urban dan menandai area dengan densitas rendah sebagai keterbatasan analisis.",
+     "misconception": "Mahasiswa mengasumsikan peta PSI meliputi seluruh permukaan, padahal PSI hanya menghasilkan pengukuran pada scatterer persisten dan area vegetasi atau rusak berat biasanya tanpa pengukuran."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Estimasi deret waktu perpindahan",
+     "explanationId": "Estimasi deret waktu PSI menaksir perpindahan per PS pada setiap akuisisi dengan model fase antara kecepatan dan residu, resolusi ambiguitas, dan estimasi atmosfer, menghasilkan kecepatan (mm per tahun) beserta deret kejadian. Kualitas estimasi bergantung jumlah akuisisi, stabilitas PS, dan koreksi atmosfer yang benar. Praktiknya menyaring PS dengan residual tinggi dan melaporkan ketidakpastian estimasi per PS.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Separasi atmospheric phase screen",
+     "explanationId": "Atmospheric phase screen (APS) adalah delay atmosfer per akuisisi yang diestimasi dan dipisahkan dari sinyal deformasi dengan asumsi spasial-temporal: APS bervariasi cepat antar akuisisi sementara deformasi berlangsung bertahap. Estimasi APS yang salah dapat menyerap sinyal deformasi riil atau meninggalkan atmosfer yang disalahartikan sebagai kecepatan. Praktiknya memeriksa korelasi APS dengan ketinggian dan kondisi meteorologi, serta menyandingkan hasil dengan koreksi eksternal seperti GACOS.",
+     "misconception": "Kesalahan umum adalah memisahkan APS dengan filter spasial-temporal yang terlalu agresif sehingga sinyal deformasi lokal yang benar terhapus dan kecepatan subsiden diestimasi rendah."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Validasi dengan GNSS dan leveling",
+     "explanationId": "Validasi PSI dilakukan dengan membandingkan kecepatan PS dekat stasiun GNSS kontinu dan benchmark leveling yang tersedia, menghasilkan bias dan skala yang dikoreksi sebelum hasil dipublikasikan. Ketidakcocokan tinggi mengindikasikan masalah atmosfer, referensi, atau noise monumen yang harus didiagnosis. Praktiknya menyandingkan peta PSI dengan medan kecepatan GNSS pada skala sama sebelum kesimpulan kebijakan.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Pemetaan subsiden perkotaan",
+     "explanationId": "Pemetaan subsiden perkotaan dengan PSI menghasilkan peta kecepatan per titik PS yang diinterpolasi hati-hati dan dikaitkan faktor penggerak (ekstraksi air tanah, beban bangunan, geologi aluvial) untuk mendukung kebijakan air dan tata ruang. Pemetaan yang bermakna menyertakan analisis spasial-temporal dan penyandingan dengan data penggunaan lahan serta jaringan pipa air. Praktik yang disiplin menyebut rentang ketidakpastian dan batas cakupan PS agar kebijakan tidak overconfident.",
+     "misconception": "Mahasiswa menginterpolasi poin PSI ke peta kontinu dengan metode yang menimbulkan pola artifisial, padahal praktik baik menampilkan nilai per PS dan menyandingkan garis indikator faktor penggerak."
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Analisis deformasi dan kasus Indonesia",
+   "introId": "Topik ini menganalisis kasus deformasi Indonesia: subsiden Jakarta, Bandung, dan Semarang, inflasi-deflasi Merapi, perpindahan koseismik Palu 2018, relaksasi postseismik dan pemodelan sesar, serta kaitan ekstraksi air tanah.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Subsiden lahan Jakarta, Bandung, dan Semarang",
+     "explanationId": "Kajian subsiden Jakarta, Bandung, dan Semarang dengan GNSS, leveling, dan InSAR PSI memperlihatkan kecepatan penurunan yang tinggi dan tak seragam antar wilayah, dikaitkan ekstraksi air tanah, beban bangunan, dan kompaksi sedimen aluvial. Peta kecepatan menjadi input langsung kebijakan sumber daya air, penanganan rob, dan penapisan proyek infrastruktur. Praktiknya menyandingkan peta subsiden dengan data jaringan pipa air, zona akuifer, dan RTRW untuk menafsirkan penggerak secara kausal yang hati-hati.",
+     "misconception": "Mahasiswa menyimpulkan penyebab subsiden dari korelasi spasial semata tanpa menimbang ketersediaan data hidrogeologi dan jaringan air, sehingga kebijakan yang direkomendasikan salah sasar."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Inflasi dan deflasi gunung api (kasus Merapi)",
+     "explanationId": "Inflasi gunung api terukur GNSS sebagai pergerakan stasiun yang menjauh dari pusat, menandai tekanan magma meningkat, sedangkan deflasi menandakan tekanan menurun atau magma bergerak, dan pola ini dikaitkan seismic serta gas dalam penilaian aktivitas. Pemodelan sumber (Mogi atau sumber elongated) mengestimasi kedalaman dan perubahan volume tekanan. Kasus Merapi memperlihatkan siklus inflasi-deflasi yang menjadi indikator kewaspadaan sebelum erupsi.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Perpindahan koseismik gempa Palu 2018",
+     "explanationId": "Gempa Palu-Donggala 2018 menghasilkan perpindahan koseismik horizontal besar yang terukur stasiun GNSS kontinu dekat sesar Palu-Koro dan diinterpretasi bersama peta InSAR serta observasi lapangan ruptur permukaan. Pemodelan dislokasi elastis menaksir distribusi slip pada kedalaman dan menjadi dasar penilaian bahaya sesar berikutnya. Kasus ini menjadi contoh operasional: data deformasi mempercepat pemetaan zona rusak dan pemulihan.",
+     "misconception": "Kesalahan umum adalah mengasumsikan perpindahan permukaan sama dengan slip pada kedalaman, padahal model dislokasi elastis menyatakan hubungan yang bergantung geometri sesar dan kedalaman."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Relaksasi postseismik dan pemodelan sesar",
+     "explanationId": "Setelah gempa besar, permukaan terus bergerak dengan relaksasi viskoelastik atau creep afterslip yang terukur deret waktu GNSS pasca gempa dan disisikan ke model sesar untuk memisahkan komponen koseismik dan postseismik. Analisis ini menginformasikan penilaian bahaya sisa (aftershock dan strain transfer ke segmen lain) serta koreksi kerangka referensi. Praktiknya memodelkan komponen dengan disiplin dan menyandingkan hasil dengan geometri sesar yang dikenal.",
+     "misconception": "Mahasiswa menafsirkan semua pergerakan pasca gempa sebagai afterslip tanpa mempertimbangkan relaksasi viskoelastik yang memiliki pola waktu berbeda, sehingga model sesar yang dibangun bias."
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Kaitan ekstraksi air tanah",
+     "explanationId": "Ekstraksi air tanah berlebihan menyebabkan kompaksi akuifer dan subsiden yang terukur GNSS serta InSAR, dan kaitannya dibuktikan dengan analisis temporal yang menyandingkan kecepatan subsiden dengan catatan pompa, muka air tanah, dan land use. Kebijakan pengendalian ekstraksi (Izin pompa, jaringan air pipa) membutuhkan bukti kausal yang lebih kuat daripada korelasi spasial semata. Praktiknya memadukan analisis geodetik dengan hidrogeologi dan regulasi pengelolaan air.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Muka laut dan layanan bahaya geodetik",
+   "introId": "Topik penutup membahas jejaring pasut dan pengikatan datu, konsep altimetri satelit, gerak vertikal lahan dan muka laut relatif, layanan bahaya geodetik BIG dan BMKG, serta integrasi dengan manajemen bencana.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Jejaring pasut dan pengikatan datu",
+     "explanationId": "Jejaring stasiun pasut menyediakan pengamatan muka laut relatif terhadap datu lokal yang harus diikat ke datu nasional melalui leveling dan GNSS pada benchmark yang sama. Kualitas studi kenaikan muka laut bergantung stabilitas benchmark dan ketepatan pengikatan datu vertikal yang sering terabaikan. Praktiknya mengintegrasikan GNSS kontinu di stasiun pasut untuk memisahkan gerak vertikal lahan dari kenaikan laut.",
+     "misconception": "Mahasiswa menafsirkan tren pasut langsung sebagai kenaikan laut tanpa memisahkan gerak vertikal lahan di stasiun, padahal subsiden lokal bisa lebih dominan daripada kenaikan laut global."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Konsep altimetri satelit untuk muka laut",
+     "explanationId": "Satelit altimetri mengukur jarak sensor-permukaan dengan presisi sentimeter untuk mengestimasi tinggi laut relatif elipsoid, dan agregasi temporal menghasilkan tren kenaikan muka laut global dan regional. Perpaduan altimetri dengan pasut dan GNSS menyediakan bukti yang komplementer untuk penilaian risiko pesisir. Praktiknya menyadari keterbatasan altimetri di pantai kecil dan regional yang membutuhkan koreksi lokal.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Gerak vertikal lahan dan muka laut relatif",
+     "explanationId": "Kenaikan muka laut relatif di pesisir adalah gabungan kenaikan laut global-regional dan gerak vertikal lahan yang diukur GNSS serta InSAR, dan untuk kota yang subsiden seperti Jakarta, gerak lahan menjadi komponen dominan risiko rob. Analisis yang benar menyiapkan dua komponen secara terpisah lalu menjumlahkan untuk proyeksi banjir pesisir pada horizon tertentu. Praktiknya menyandingkan peta subsiden dengan proyeksi muka laut dalam skenario risiko.",
+     "misconception": "Kesalahan umum adalah memproyeksikan risiko rob hanya dari kenaikan laut global tanpa memperhitungkan subsiden lokal, sehingga horizon risiko dan prioritas kebijakan salah."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Layanan bahaya geodetik BIG dan BMKG",
+     "explanationId": "BIG dan BMKG menyediakan layanan bahaya geodetik: informasi gempa dan tsunami dari BMKG, pemantauan kerangka referensi dan deformasi dari BIG, serta diseminasi peringatan dini tsunami dengan infrastruktur sensor. Integrasi layanan memerlukan interoperabilitas data, standar metadata, dan koordinasi kelembagaan yang jelas. Mahasiswa memahami alur dari observasi geodetik menjadi produk layanan yang dipakai krisis dan perencanaan.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Integrasi dengan manajemen bencana",
+     "explanationId": "Integrasi geodetik dengan manajemen bencana memerlukan terjemahan hasil teknis menjadi produk yang digunakan: peta deformasi cepat pasca gempa, indikator kewaspadaan gunung api, dan peta risiko subsiden untuk perencanaan. Alurnya menyertakan protokol pengiriman data, penilaian cepat, dan komunikasi risiko yang disiplin agar pengguna akhir (BPBD, BNPB, masyarakat) menerima informasi yang dapat dipakai. Praktiknya menyusun kasus Palu 2018 sebagai model alur data geodetik menjadi keputusan tanggap darurat.",
+     "misconception": "Kesalahan umum adalah menyajikan produk geodetik mentah kepada pengguna krisis tanpa terjemahan risiko dan ketidakpastian, sehingga informasi yang tak terbaca tidak dipakai dalam keputusan."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Pengolahan baseline GNSS",
+   "task": "Unduh data RINEX dua stasiun kontinu dari BIG/IGS untuk satu minggu, proses baseline dengan RTKLIB atau GAMIT, lakukan penyesuaian jaringan sederhana, dan laporkan vektor baseline beserta ketidakpastian dan pengikatan ke ITRF melalui stasiun IGS kunci."
+  },
+  {
+   "title": "Pembuatan dan unwrapping interferogram Sentinel-1",
+   "task": "Pilih pasangan Sentinel-1 yang mencakup satu peristiwa deformasi (misalnya sebelum-sesudah gempa di Sulawesi), buat interferogram di SNAP atau ISCE dengan topographic phase removal, jalankan unwrapping SNAPHU dengan coherence mask, dan laporkan pola fringes beserta penilaian koreksi atmosfer."
+  },
+  {
+   "title": "Deret waktu PSI pada jalur perkotaan",
+   "task": "Proses kumpulan akuisisi Sentinel-1 minimal dua tahun pada satu kota (misalnya Semarang atau Jakarta) menggunakan pipeline PSI (StaMPS atau SNAP StaMPS), identifikasi PS, estimasi kecepatan, bandingkan dengan stasiun GNSS terdekat, dan tuliskan pola spasial subsiden dengan rentang ketidakpastian."
+  },
+  {
+   "title": "Estimasi medan kecepatan dari data CGGN",
+   "task": "Ambil deret waktu posisi stasiun CGGN sampel (data publik), lakukan dekomposisi tren dan deteksi anomali, estimasi kecepatan stasiun dengan ketidakpastian, bandingkan dengan gerak blok Sunda, dan tandai stasiun yang menunjukkan anomali deformasi lokal."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan mengapa koordinat geodetik presisi harus disebutkan bersama epoch dan kerangka referensi (misalnya ITRF2014 pada epoch 2015.0) agar bermakna.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan pseudorange dan carrier phase sebagai observabel GNSS, dan mengapa presisi geodetik hanya dapat dicapai dengan fase gelombang?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu stasiun GNSS mengalami perpindahan horizontal koseismik sekitar beberapa meter setelah gempa sesar. Jelaskan bagaimana model dislokasi elastis menghubungkan perpindahan permukaan ini dengan slip pada kedalaman sesar.",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang alur validasi peta kecepatan subsiden PSI untuk satu kota Indonesia yang mempunyai stasiun GNSS kontinu dan data leveling, mencakup pembandingan, diagnosis ketidakcocokan, dan pelaporan ketidakpastian.",
+   "type": "esai"
+  },
+  {
+   "q": "Mengapa tren pasut di stasiun yang berada di area subsiden tidak dapat langsung ditafsirkan sebagai kenaikan muka laut, dan strategi geodetik apa yang tepat untuk memisahkan kedua komponen itu?",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Melaporkan koordinat geodetik presisi tanpa menyebut kerangka referensi dan epoch, sehingga hasil tidak dapat dibandingkan antar waktu dan tempat.",
+  "Menafsirkan fringes interferogram langsung sebagai deformasi tanpa koreksi atmosfer dan orbit, padahal delay tropis tropis bisa dominan.",
+  "Menafsirkan perpindahan los InSAR sebagai penurunan vertikal semata tanpa mempertimbangkan komponen horizontal dan geometri ascending-descending.",
+  "Menafsirkan tren pasut langsung sebagai kenaikan laut tanpa memisahkan gerak vertikal lahan yang diukur GNSS.",
+  "Menafsirkan kecepatan stasiun tanpa kerangka blok yang menjadi referensi sehingga gerak stabil blok disalahartikan sebagai deformasi lokal."
+ ],
+ "conceptualSummary": "Geodetik deformasi berdiri di atas kerangka referensi yang eksplisit (ITRF, DGN95) dan teori penaksiran yang disiplin, sehingga setiap hasil posisi dan kecepatan bermakna hanya bila epoch, datu, dan ketidakpastiannya dilaporkan. GNSS kontinu pada jejaring seperti CGGN dan InaCORS menyediakan deret waktu untuk geodinamika, pengawasan gunung api, dan medan kecepatan nasional, sementara InSAR dan PSI menambah peta spasial rapat untuk subsiden perkotaan dan perpindahan koseismik. Kasus Indonesia (Palu 2018, subsiden Jakarta-Bandung-Semarang, Merapi) memperlihatkan bahwa data geodetik bermakna bila diintegrasikan dengan hidrogeologi, seismologi, dan kebutuhan tanggap darurat. Pada pesisir, kombinasi pasut, altimetri, dan gerak vertikal lahan menjadi dasar penilaian muka laut relatif. Kompetensi intinya adalah mengubah data geodetik menjadi layanan bahaya yang dapat dipakai BIG, BMKG, dan manajemen bencana.",
+ "textbooks": [
+  "Torge, W. (2001). Geodesy (3rd ed.). De Gruyter.",
+  "Hofmann-Wellenhof, B., Lichtenegger, H., & Wasle, E. (2008). GNSS: Global Navigation Satellite Systems. Springer.",
+  "Leick, A., Rapoport, L., & Tatarnikov, D. (2015). GPS Satellite Surveying (4th ed.). Wiley.",
+  "Hanssen, R. F. (2001). Radar Interferometry: Data Interpretation and Error Analysis. Kluwer."
+ ],
+ "software": [
+  "GAMIT/GLOBK",
+  "SNAP or ISCE",
+  "RTKLIB",
+  "QGIS",
+  "Python (NumPy)"
+ ],
+ "competenciesId": [
+  "Mengolah jaringan GNSS untuk posisi dan kecepatan",
+  "Menghasilkan interferogram dan deret waktu PSI",
+  "Menafsirkan deformasi untuk tanggapan bahaya",
+  "Mengikat datu lokal ke kerangka global",
+  "Mendukung layanan geodetik BIG dan BMKG"
+ ],
+ "finalCompetency": "Mahasiswa mampu menguasai rantai geodetik deformasi lengkap, dari teori kerangka referensi dan pengolahan GNSS hingga InSAR dan PSI, untuk menghasilkan layanan informasi deformasi yang mendukung kebijakan dan manajemen bencana Indonesia."
+}

@@ -1,0 +1,152 @@
+{
+ "code": "A-02",
+ "division": "Foundations of Geography",
+ "title": "History and Philosophy of Geographic Thought (Sejarah dan Filsafat Pemikiran Geografi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1-2",
+ "credits": "2-3 SKS",
+ "description": "This course traces the intellectual development of geography from classical antiquity to contemporary critical scholarship. Students examine Greek and Roman foundations in Strabo and Ptolemy, medieval Islamic geography through Al-Idrisi and Ibn Battuta, and the cartographic transformation of the Age of Exploration. The course follows the discipline's modernization through Humboldt and Ritter, Ratzel's anthropogeography, Vidal de la Blache's regional synthesis, Hettner's chorology, the Hartshorne-Schaefer exceptionalism debate, the quantitative revolution, and humanistic, radical, and critical turns. Special attention is given to the institutional development of geography in Indonesia, from colonial surveying of the Indies to the founding of the Faculty of Geography at Universitas Gadjah Mada in 1950 and the discipline's current roles in national planning and disaster studies.",
+ "objectives": [
+  "Trace the development of geographic thought from antiquity to the present",
+  "Compare major philosophical positions within the discipline",
+  "Evaluate the Hartshorne-Schaefer exceptionalism debate",
+  "Explain the impacts of the quantitative and critical turns",
+  "Connect global intellectual history to the development of Indonesian geography"
+ ],
+ "prerequisites": [
+  "Introduction to Geography"
+ ],
+ "topics": [
+  {
+   "title": "Classical Foundations",
+   "subtopics": [
+    "Greek geography from Herodotus to Strabo",
+    "Ptolemy's Geographia and coordinate mapping",
+    "Roman and medieval encyclopedic traditions",
+    "T-O maps and Christian cosmography",
+    "Legacy of classical regional description"
+   ]
+  },
+  {
+   "title": "Islamic Geography",
+   "subtopics": [
+    "Al-Khwarizmi and mathematical geography",
+    "Al-Idrisi's world maps and the Tabula Rogeriana",
+    "Travel geography: Ibn Battuta; Ibn Khaldun's asabiyyah insights",
+    "Trade-route geography of the Malay archipelago",
+    "Transmission into European Renaissance thought"
+   ]
+  },
+  {
+   "title": "Age of Exploration",
+   "subtopics": [
+    "Iberian voyages and the expansion of world maps",
+    "Mercator projection and navigational cartography",
+    "Columbian exchange and global regional knowledge",
+    "Enlightenment encyclopedias and travel accounts",
+    "Varenius and early systematic geography"
+   ]
+  },
+  {
+   "title": "Humboldt, Ritter, and Professionalization",
+   "subtopics": [
+    "Humboldt's physical science, isotherms, and Kosmos",
+    "Ritter's comparative regional geography",
+    "German university institutionalization",
+    "Geographical societies and the exploration era",
+    "Ratzel's anthropogeography and environmental determinism"
+   ]
+  },
+  {
+   "title": "French School and Anglo-American Debates",
+   "subtopics": [
+    "Vidal de la Blache, possibilism, and genres de vie",
+    "Pays studies and regional monographs",
+    "Hettner's chorological conception",
+    "Hartshorne's areal differentiation synthesis",
+    "Schaefer's 1953 critique and the exceptionalism debate"
+   ]
+  },
+  {
+   "title": "Twentieth-Century Transformations",
+   "subtopics": [
+    "Quantitative revolution and spatial science",
+    "Walter Isard and regional science",
+    "Humanistic geography: Tuan, Relph, place",
+    "Radical and Marxist geography: Harvey",
+    "Positivism and its critics"
+   ]
+  },
+  {
+   "title": "Contemporary and Indonesian Development",
+   "subtopics": [
+    "Critical, post-structural, and postcolonial geography",
+    "GIScience and the digital turn",
+    "Colonial topographic surveying of the Indies",
+    "Faculty of Geography UGM founded 1950",
+    "Geography in Indonesian planning and disaster studies"
+   ]
+  }
+ ],
+ "concepts": [
+  "Chorology",
+  "Areal differentiation",
+  "Possibilism",
+  "Environmental determinism",
+  "Landscape (Landschaft)",
+  "Positivism",
+  "Quantitative revolution",
+  "Exceptionalism",
+  "Critical geography",
+  "Paradigm shift"
+ ],
+ "theories": [
+  "Possibilism (Vidal de la Blache)",
+  "Exceptionalism debate (Hartshorne versus Schaefer)",
+  "Positivism and spatial science",
+  "Humanistic geography of place and lifeworld",
+  "Radical and Marxist critique (Harvey)"
+ ],
+ "applications": [
+  "Historical analysis of Indonesian spatial planning doctrine",
+  "Critical review of regional development narratives",
+  "Curriculum design for geography education",
+  "Archival and heritage map research",
+  "Policy discourse analysis"
+ ],
+ "labs": [
+  "Reading primary excerpts (Strabo, Ptolemy, Ibn Battuta)",
+  "Comparative study of historical world maps",
+  "Seminar debate: Hartshorne versus Schaefer",
+  "Timeline construction of geographic thought"
+ ],
+ "fieldwork": [
+  "Visit to a map archive or university map library",
+  "Museum visit on colonial cartography"
+ ],
+ "software": [
+  "David Rumsey Map Collection (online)",
+  "Archive and library databases",
+  "Zotero reference manager",
+  "Presentation and visualization tools"
+ ],
+ "textbooks": [
+  "Martin, G. J. (2005). All Possible Worlds: A History of Geographical Ideas (4th ed.). Oxford University Press.",
+  "Livingstone, D. N. (1992). The Geographical Tradition. Blackwell.",
+  "Johnston, R. J. (1997). Geography and Geographers: Anglo-American Human Geography since 1945 (6th ed.). Arnold.",
+  "Peet, R. (1998). Modern Geographical Thought. Blackwell.",
+  "Hartshorne, R. (1939). The Nature of Geography. Association of American Geographers."
+ ],
+ "competencies": [
+  "Trace major stages of geographic thought",
+  "Compare competing philosophies of the discipline",
+  "Evaluate the exceptionalism debate critically",
+  "Relate global developments to Indonesian geography",
+  "Critically analyze geographic texts and maps"
+ ],
+ "advanced": [
+  "Poststructural and postcolonial geography",
+  "History of cartography",
+  "Historiography of Indonesian science"
+ ]
+}

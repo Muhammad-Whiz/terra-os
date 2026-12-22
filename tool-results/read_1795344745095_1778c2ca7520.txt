@@ -1,0 +1,442 @@
+     1→{
+     2→  "code": "E-02",
+     3→  "title": "Map Projections (Proyeksi Peta)",
+     4→  "nameId": "Proyeksi Peta",
+     5→  "division": "Cartography and Map Science",
+     6→  "divisionId": "Kartografi",
+     7→  "level": "S1 undergraduate core",
+     8→  "semester": "Typically Semester 2",
+     9→  "credits": "2-3 SKS",
+    10→  "descriptionId": "Mata kuliah ini membahas persoalan geometri sentral kartografi, yaitu memindahkan Bumi yang melengkung ke bidang peta datar tanpa ilusi. Mahasiswa membangun keluarga proyeksi dari permukaan yang dapat dibentangkan (silindris, konik, azimutal, kasus tangent dan secant), membandingkan properti yang dipertahankan (konformal, setara-luas, ekuidistan, kompromi), dan mengkuantifikasi distorsi dengan indikatrix Tissot. Proyeksi utama seperti Mercator, Web Mercator, Transverse Mercator dan UTM, Lambert Conformal Conic, Albers, serta pseudosilindris dipelajari dengan kaitannya dengan tujuan peta. Modul khas Indonesia membahas zona UTM 46N sampai 54N, proyeksi TM-3 3 derajat, dan relasi antara proyeksi dengan datum DGN95 dan WGS84. Mahasiswa dituntut mampu menyetel proyeksi dalam proyek SIG dan mengkritisi distorsi peta daring.",
+    11→  "deepIntroduction": "Setiap peta datar adalah hasil negosiasi matematis: permukaan Bumi yang melengkung tidak bisa dibentangkan tanpa regangan, sebagaimana kulit jeruk yang robek ketika dipipihkan. Proyeksi peta adalah aturan matematis yang mengatur regangan itu secara sistematis, sehingga pemeta dapat memilih regangan mana yang dikorbankan dan mana yang dijaga. Tanpa pemahaman proyeksi, mahasiswa akan mengukur jarak, luas, dan arah pada peta secara buta, dan sering kali mengambil keputusan salah yang tampak benar di layar komputer.\n\nBagi Indonesia persoalan ini sangat nyata: wilayah yang membentang dari Sabang sampai Merauke melintasi banyak zona proyeksi, sehingga praktik nasional memakai rangkaian zona TM-3 3 derajat untuk peta RBI dan zona UTM 46N hingga 54N untuk koordinat lapangan, semuanya di atas kerangka referensi DGN95. Mata kuliah ini melatih mahasiswa memahami teori distorsi melalui indikatrix Tissot, mengenali keluarga proyeksi dari bentuk graticule-nya, menyetel parameter proyeksi dalam QGIS atau ArcGIS, serta mengkritisi penggunaan Web Mercator pada peta daring ketika digunakan untuk menghitung luas. Hasil akhirnya adalah keputusan proyeksi yang dapat dipertanggungjawabkan, terdokumentasi, dan sesuai tujuan peta.",
+    12→  "objectivesId": [
+    13→    "Menjelaskan mengapa Bumi tidak dapat diproyeksikan ke bidang tanpa distorsi",
+    14→    "Mengklasifikasikan proyeksi menurut keluarga, kasus, dan properti yang dipertahankan",
+    15→    "Menganalisis distorsi menggunakan indikatrix Tissot dan faktor skala",
+    16→    "Memilih proyeksi yang tepat sesuai bentang wilayah dan tujuan peta",
+    17→    "Menyetel zona UTM 46N-54N dan TM-3 di atas datum DGN95 dalam proyek SIG",
+    18→    "Mengkritisi distorsi Web Mercator pada peta daring"
+    19→  ],
+    20→  "prerequisitesId": [
+    21→    "Pengantar Kartografi",
+    22→    "Matematika Dasar untuk Geografer"
+    23→  ],
+    24→  "conceptsId": [
+    25→    {
+    26→      "term": "Permukaan dapat dibentangkan",
+    27→      "en": "developable surface",
+    28→      "def": "Permukaan geometris yang dapat dibentangkan tanpa robek, berupa silinder, kerucut, dan bidang datar, yang menjadi cetakan dasar keluarga proyeksi."
+    29→    },
+    30→    {
+    31→      "term": "Indikatrix Tissot",
+    32→      "en": "Tissot indicatrix",
+    33→      "def": "Lingkaran kecil imajiner pada permukaan referensi yang pada peta berubah menjadi elips; arah dan rasio sumbunya menampakkan distorsi sudut dan luas secara lokal."
+    34→    },
+    35→    {
+    36→      "term": "Proyeksi konformal",
+    37→      "en": "conformal projection",
+    38→      "def": "Proyeksi yang mempertahankan sudut lokal sehingga bentuk area kecil setia, dengan konsekuensi distorsi luas yang besar menjauh dari garis standar."
+    39→    },
+    40→    {
+    41→      "term": "Proyeksi setara-luas",
+    42→      "en": "equal-area projection",
+    43→      "def": "Proyeksi yang menjaga rasio luas antarwilayah sehingga tepat untuk peta statistik dan tematik, dengan pengorbanan bentuk dan sudut."
+    44→    },
+    45→    {
+    46→      "term": "Proyeksi ekuidistan",
+    47→      "en": "equidistant projection",
+    48→      "def": "Proyeksi yang menjaga jarak sejati dari satu atau dua titik atau garis tertentu, dipakai untuk kebutuhan pengukuran jarak terarah."
+    49→    },
+    50→    {
+    51→      "term": "Zona UTM",
+    52→      "en": "UTM zone",
+    53→      "def": "Bagian Bumi selebar 6 derajat bujur dalam sistem Universal Transverse Mercator, dengan meridian tengah dan faktor skala 0,9996 masing-masing; Indonesia tercakup zona 46N hingga 54N."
+    54→    },
+    55→    {
+    56→      "term": "Meridian tengah",
+    57→      "en": "central meridian",
+    58→      "def": "Meridian pusat zona proyeksi yang menjadi garis simetri dan tempat faktor skala ditetapkan, misalnya 0,9996 pada UTM."
+    59→    },
+    60→    {
+    61→      "term": "Faktor skala",
+    62→      "en": "scale factor",
+    63→      "def": "Rasio skala sejati pada suatu titik terhadap skala utama proyeksi; nilainya bervariasi menurut posisi dan menjadi dasar koreksi pengukuran."
+    64→    },
+    65→    {
+    66→      "term": "Datum geodesi",
+    67→      "en": "geodetic datum",
+    68→      "def": "Kerangka referensi yang menyatukan ellipsoid dengan permukaan Bumi sehingga koordinat memiliki makna posisi nyata, misalnya WGS84 dan DGN95."
+    69→    },
+    70→    {
+    71→      "term": "DGN95",
+    72→      "en": "DGN95",
+    73→      "def": "Datum Geodesi Nasional 1995, kerangka referensi geodesi nasional Indonesia yang menjadi acuan koordinat resmi dan menggantikan datum lokal lama."
+    74→    }
+    75→  ],
+    76→  "theoriesId": [
+    77→    "Teori distorsi Tissot",
+    78→    "Proyeksi konformal ganda Gauss",
+    79→    "Model konstruksi permukaan dapat dibentangkan",
+    80→    "Desain proyeksi kompromi (Robinson)",
+    81→    "Matematika proyeksi pada working manual Snyder"
+    82→  ],
+    83→  "applicationsId": [
+    84→    "Memilih proyeksi untuk peta provinsi dan nasional",
+    85→    "Menyetel zona UTM 46N-54N pada proyek SIG",
+    86→    "Mereproyeksikan data geospasial vektor dan raster dengan benar",
+    87→    "Mengkritisi distorsi Web Mercator pada peta daring"
+    88→  ],
+    89→  "indonesiaExamples": [
+    90→    {
+    91→      "title": "Proyeksi TM-3 pada peta RBI",
+    92→      "location": "Nasional, produksi BIG",
+    93→      "detail": "Seri Rupabumi Indonesia memakai proyeksi Transverse Mercator zona 3 derajat (TM-3) sehingga setiap lembar berada dalam zona berdistorsi rendah. Kasus ini menunjukkan penerapan langsung teori keluarga proyeksi dan garis standar pada produk resmi nasional."
+    94→    },
+    95→    {
+    96→      "title": "Pembagian zona UTM 46N sampai 54N",
+    97→      "location": "Dari Aceh barat hingga Papua timur",
+    98→      "detail": "Koordinat lapangan GNSS di Indonesia rutin dicatat dalam zona UTM 46N sampai 54N sesuai letak proyek. Pada proyek lintas batas zona seperti jalan nasional lintas provinsi, praktik overlap antarzona dipakai agar fitur penting tidak terpotong distorsi tepi zona."
+    99→    },
+   100→    {
+   101→      "title": "Membandingkan luas Indonesia pada Mercator dan Mollweide",
+   102→      "location": "Praktikum kartografi di perguruan tinggi",
+   103→      "detail": "Praktikum umum menggambar wilayah Indonesia pada Mercator, Mollweide, dan Robinson lalu membandingkan bentuk serta luasnya. Latihan ini memperlihatkan langsung perbedaan distorsi antarproyeksi pada wilayah yang sama dan melatih sikap kritis terhadap peta daring."
+   104→    },
+   105→    {
+   106→      "title": "Kebijakan Satu Peta dan penyamaan acuan proyeksi",
+   107→      "location": "Instansi penataan ruang pusat dan daerah",
+   108→      "detail": "Kebijakan Satu Peta mewajibkan data ruang daerah disetel ke acuan koordinat dan zona yang sama, misalnya TM-3 atau zona UTM yang berlaku, sebelum saling dibandingkan. Kasus ini menempatkan proyeksi sebagai persoalan tata kelola data, bukan sekadar matematika."
+   109→    }
+   110→  ],
+   111→  "internationalExample": "National Geographic Society mengadopsi proyeksi kompromi Robinson pada tahun 1988 sebagai proyeksi peta dunia resminya, mencontohkan desain proyeksi yang menyeimbangkan distorsi bentuk dan luas untuk audiens umum sebelum kemudian beralih ke varian Winkel tripel.",
+   112→  "topics": [
+   113→    {
+   114→      "topic_id": "the-projection-problem",
+   115→      "titleId": "Masalah Proyeksi",
+   116→      "introId": "Topik ini meletakkan akar persoalan: Bumi melengkung, peta datar, dan setiap transisi antara keduanya menimbulkan regangan.",
+   117→      "subtopics": [
+   118→        {
+   119→          "id": "flattening-the-spherical-earth-onto-a-plane",
+   120→          "titleId": "Membentangkan Bumi sferis ke bidang",
+   121→          "explanationId": "Permukaan Bumi yang melengkung tidak dapat dibentangkan ke bidang tanpa regangan, sehingga setiap peta datar selalu membawa deformasi tertentu. Proyeksi adalah aturan matematis untuk mengatur deformasi itu secara sistematis dan terukur.",
+   122→          "misconception": "Kesalahan umum menganggap ada peta tanpa distorsi; semua peta datar pasti terdistorsi, hanya letak dan jenisnya yang berbeda."
+   123→        },
+   124→        {
+   125→          "id": "developable-surfaces-cylinder-cone-plane",
+   126→          "titleId": "Permukaan dapat dibentangkan: silinder, kerucut, bidang",
+   127→          "explanationId": "Permukaan yang dapat dibentangkan berupa silinder, kerucut, dan bidang datar menjadi cetakan dasar proyeksi. Dengan menggulung, membungkus, atau menyentuhkan permukaan ini pada model Bumi, perancang memperoleh keluarga proyeksi yang berbeda karakter.",
+   128→          "misconception": null
+   129→        },
+   130→        {
+   131→          "id": "tearing-shearing-and-compression-of-surfaces",
+   132→          "titleId": "Robekan, geseran, dan kompresi permukaan",
+   133→          "explanationId": "Saat permukaan lengkung dipaksa menjadi datar terjadi robekan (tearing), geseran (shearing), atau kompresi. Jenis deformasi inilah yang membentuk pola distorsi khas tiap proyeksi dan menuntun pemilihannya untuk tujuan tertentu.",
+   134→          "misconception": null
+   135→        },
+   136→        {
+   137→          "id": "impossibility-of-preserving-all-properties-at-once",
+   138→          "titleId": "Ketidakmungkinan mempertahankan semua properti",
+   139→          "explanationId": "Tidak ada proyeksi yang sekaligus mempertahankan bentuk, luas, jarak, dan arah dengan benar; memperbaiki satu properti pasti mengorbankan properti lain. Prinsip ini, yang sering diilustrasikan dengan kulit jeruk, menjadi akal sehat dasar kartografi.",
+   140→          "misconception": "Sering disangka ada proyeksi terbaik untuk segala tujuan; kenyataannya proyeksi selalu dipilih sesuai kebutuhan peta."
+   141→        },
+   142→        {
+   143→          "id": "scale-variation-across-the-map-sheet",
+   144→          "titleId": "Variasi skala pada lembar peta",
+   145→          "explanationId": "Skala pada peta proyeksi tidak seragam: hanya sepanjang garis standar skala sesuai penyebut skala utama, di luar itu skala membesar atau mengecil. Pemetaan variasi skala menjadi dasar analisis distorsi yang lebih rinci.",
+   146→          "misconception": null
+   147→        }
+   148→      ]
+   149→    },
+   150→    {
+   151→      "topic_id": "projection-families-and-cases",
+   152→      "titleId": "Keluarga dan Kasus Proyeksi",
+   153→      "introId": "Sistematisasi proyeksi ke dalam keluarga permukaan, kasus tangent-secant, dan aspek orientasi.",
+   154→      "subtopics": [
+   155→        {
+   156→          "id": "cylindrical-conical-and-azimuthal-families",
+   157→          "titleId": "Keluarga silindris, konik, dan azimutal",
+   158→          "explanationId": "Keluarga silindris memproyeksikan graticule ke silinder sehingga meridian menjadi garis lurus sejajar; keluarga konik menghasilkan paralel berupa busur konsentris; keluarga azimutal meratakan proyeksi ke bidang dari satu titik pandang. Bentuk graticule langsung mengisyaratkan watak distorsi tiap keluarga.",
+   159→          "misconception": null
+   160→        },
+   161→        {
+   162→          "id": "tangent-versus-secant-cases",
+   163→          "titleId": "Kasus tangent versus secant",
+   164→          "explanationId": "Pada kasus tangent permukaan proyeksi menyinggung model Bumi di satu garis atau titik standar, sedangkan kasus secant memotongnya di dua garis standar. Kasus secant menyebarkan distorsi lebih merata sehingga banyak dipilih untuk peta regional.",
+   165→          "misconception": null
+   166→        },
+   167→        {
+   168→          "id": "normal-transverse-and-oblique-aspects",
+   169→          "titleId": "Aspek normal, transverse, dan oblique",
+   170→          "explanationId": "Aspek normal menyelaraskan sumbu permukaan proyeksi dengan sumbu Bumi, aspek transverse memutarnya 90 derajat, dan aspek oblique memiringkannya. Pilihan aspek mengatur letak area berdistorsi minim agar sesuai bentuk wilayah yang dipetakan.",
+   171→          "misconception": null
+   172→        },
+   173→        {
+   174→          "id": "standard-lines-and-central-meridians",
+   175→          "titleId": "Garis standar dan meridian tengah",
+   176→          "explanationId": "Garis standar adalah tempat skala sejati terjaga, sedangkan meridian tengah menjadi garis tengah simetri peta. Keduanya merupakan parameter kunci yang harus dilaporkan dalam metadata proyeksi.",
+   177→          "misconception": null
+   178→        },
+   179→        {
+   180→          "id": "graticule-appearance-by-family",
+   181→          "titleId": "Bentuk graticule menurut keluarga",
+   182→          "explanationId": "Meridian dan paralel membentuk pola khas: kotak panjang pada Mercator, kipas pada konik, dan lingkaran konsentris pada azimutal polar. Mengenali pola graticule membantu mengidentifikasi proyeksi pada peta yang tidak mencantumkan labelnya.",
+   183→          "misconception": null
+   184→        }
+   185→      ]
+   186→    },
+   187→    {
+   188→      "topic_id": "preserved-properties",
+   189→      "titleId": "Properti yang Dipertahankan",
+   190→      "introId": "Empat properti utama yang menjadi alasan pemilihan proyeksi, dan cara mencocokkannya dengan tujuan peta.",
+   191→      "subtopics": [
+   192→        {
+   193→          "id": "conformal-projections-and-angular-fidelity",
+   194→          "titleId": "Proyeksi konformal dan kesetiaan sudut",
+   195→          "explanationId": "Proyeksi konformal menjaga sudut lokal sehingga bentuk area kecil tetap setia, cocok untuk navigasi dan pemetaan survei. Konsekuensinya luas terdistorsi kuat menjauh dari garis standar.",
+   196→          "misconception": "Konformal sering disalahartikan sebagai bentuk keseluruhan tetap benar; yang terjaga hanya sudut dan bentuk pada area sangat kecil."
+   197→        },
+   198→        {
+   199→          "id": "equal-area-projections",
+   200→          "titleId": "Proyeksi setara-luas",
+   201→          "explanationId": "Proyeksi setara-luas menjaga rasio luas antarwilayah sehingga tepat untuk peta statistik dan tematik. Bentuk dan sudut menjadi korban distorsi terutama di tepi peta.",
+   202→          "misconception": null
+   203→        },
+   204→        {
+   205→          "id": "equidistant-and-azimuthal-properties",
+   206→          "titleId": "Properti ekuidistan dan azimutal",
+   207→          "explanationId": "Proyeksi ekuidistan mempertahankan jarak sejati dari satu atau dua titik atau garis tertentu, dan proyeksi azimutal menjaga arah dari titik pusat. Sifat ini bermanfaat untuk peta rute penerbangan, peta radio, dan peta kutub.",
+   208→          "misconception": null
+   209→        },
+   210→        {
+   211→          "id": "compromise-projections",
+   212→          "titleId": "Proyeksi kompromi",
+   213→          "explanationId": "Proyeksi kompromi seperti Robinson tidak menjamin satu properti sejati tetapi menyeimbangkan distorsi bentuk dan luas. Peta dunia referensi umum banyak memakainya karena tampilan menyeluruh terlihat wajar bagi pembaca awam.",
+   214→          "misconception": null
+   215→        },
+   216→        {
+   217→          "id": "matching-property-to-map-purpose",
+   218→          "titleId": "Mencocokkan properti dengan tujuan peta",
+   219→          "explanationId": "Pemilihan properti mengikuti tugas peta: setara-luas untuk data statistik, konformal untuk navigasi dan survei, ekuidistan untuk pengukuran terarah. Membaca tujuan lebih dahulu adalah langkah pertama sebelum memilih proyeksi.",
+   220→          "misconception": null
+   221→        }
+   222→      ]
+   223→    },
+   224→    {
+   225→      "topic_id": "distortion-analysis",
+   226→      "titleId": "Analisis Distorsi",
+   227→      "introId": "Perangkat untuk mengukur distorsi, dari elips Tissot hingga tabel distorsi, dan penerapannya pada bentang Indonesia.",
+   228→      "subtopics": [
+   229→        {
+   230→          "id": "tissot-indicatrix-construction-and-interpretation",
+   231→          "titleId": "Konstruksi dan interpretasi indikatrix Tissot",
+   232→          "explanationId": "Indikatrix Tissot menggambar lingkaran kecil imajiner pada permukaan Bumi dan menunjukkan bagaimana lingkaran itu berubah menjadi elips pada peta. Orientasi dan rasio sumbu elips langsung menampakkan distorsi arah dan luas di titik tersebut.",
+   233→          "misconception": null
+   234→        },
+   235→        {
+   236→          "id": "angular-and-areal-distortion-measures",
+   237→          "titleId": "Ukuran distorsi sudut dan luas",
+   238→          "explanationId": "Distorsi sudut diukur dari perubahan bentuk dan orientasi elips Tissot, sedangkan distorsi luas dari rasio luas elips terhadap lingkaran asal. Angka-angka ini memungkinkan perbandingan kuantitatif antarproyeksi.",
+   239→          "misconception": null
+   240→        },
+   241→        {
+   242→          "id": "principal-scale-and-scale-factor",
+   243→          "titleId": "Skala utama dan faktor skala",
+   244→          "explanationId": "Skala utama adalah skala pada model referensi, sedangkan faktor skala lokal adalah rasio skala sejati di titik tertentu terhadap skala utama. Pada UTM faktor skala 0,9996 di meridian tengah menyeimbangkan regangan di tepi zona.",
+   245→          "misconception": "Faktor skala 0,9996 sering disalahpahami berlaku di seluruh zona; nilainya hanya tepat di meridian tengah dan meningkat ke arah tepi zona."
+   246→        },
+   247→        {
+   248→          "id": "distortion-diagrams-and-tables",
+   249→          "titleId": "Diagram dan tabel distorsi",
+   250→          "explanationId": "Diagram dan tabel distorsi memetakan pola regangan pada lembar peta sehingga pengguna tahu area mana yang paling dapat diandalkan. Pola ini menjadi bahan pertimbangan saat memotong wilayah berbentang luas.",
+   251→          "misconception": null
+   252→        },
+   253→        {
+   254→          "id": "evaluating-distortion-for-indonesias-wide-extent",
+   255→          "titleId": "Menilai distorsi untuk bentang luas Indonesia",
+   256→          "explanationId": "Indonesia membentang jauh dari barat ke timur sehingga satu proyeksi tunggal menimbulkan distorsi berbeda di ujung barat dan timur. Praktik nasional menyelesaikannya dengan rangkaian zona TM-3 dan UTM per wilayah, bukan satu proyeksi untuk seluruh nusantara.",
+   257→          "misconception": null
+   258→        }
+   259→      ]
+   260→    },
+   261→    {
+   262→      "topic_id": "major-projections",
+   263→      "titleId": "Proyeksi-Proyeksi Utama",
+   264→      "introId": "Pengenalan proyeksi yang paling sering dijumpai di pekerjaan profesional dan peta publik.",
+   265→      "subtopics": [
+   266→        {
+   267→          "id": "mercator-and-the-web-mercator-variant",
+   268→          "titleId": "Mercator dan varian Web Mercator",
+   269→          "explanationId": "Mercator klasik dipakai untuk navigasi karena setiap garis lurus adalah garis arah konstan, sedangkan varian Web Mercator menjadi standar peta daring karena komputasi petanya cepat dan konsisten. Keduanya membesar-besarkan area di lintang tinggi seperti Greenland.",
+   270→          "misconception": "Web Mercator bukan proyeksi geodetik yang ketat karena dihitung pada bola; penggunaannya untuk hitung luas menghasilkan bias sistematis."
+   271→        },
+   272→        {
+   273→          "id": "transverse-mercator-and-the-utm-system",
+   274→          "titleId": "Transverse Mercator dan sistem UTM",
+   275→          "explanationId": "Transverse Mercator memutar silinder sehingga garis standar mengikuti meridian, menjadi dasar sistem UTM yang membagi Bumi menjadi 60 zona selebar 6 derajat. Sistem ini memberi koordinat bidang yang stabil untuk pemetaan teknis.",
+   276→          "misconception": null
+   277→        },
+   278→        {
+   279→          "id": "lambert-conformal-conic-and-albers-equal-area",
+   280→          "titleId": "Lambert Conformal Conic dan Albers Equal-Area",
+   281→          "explanationId": "Lambert Conformal Conic mempertahankan sudut untuk peta lintang menengah, sedangkan Albers Equal-Area menjaga luas untuk peta statistik regional. Keduanya lazim untuk peta wilayah yang membentang dominan timur-barat.",
+   282→          "misconception": null
+   283→        },
+   284→        {
+   285→          "id": "stereographic-orthographic-and-gnomonic-azimuthals",
+   286→          "titleId": "Azimutal Stereographic, Orthographic, dan Gnomonic",
+   287→          "explanationId": "Proyeksi azimutal stereografis setia sudut, ortografis menyerupai pandangan Bumi dari jauh, dan gnomonic memproyeksikan dari pusat Bumi sehingga busur lingkaran besar menjadi garis lurus. Masing-masing dipilih untuk kebutuhan kutub, ilustrasi globe, dan navigasi lingkaran besar.",
+   288→          "misconception": null
+   289→        },
+   290→        {
+   291→          "id": "sinusoidal-mollweide-and-robinson-pseudo-cylindricals",
+   292→          "titleId": "Pseudosilindris Sinusoidal, Mollweide, dan Robinson",
+   293→          "explanationId": "Pseudosilindris sinusoidal dan Mollweide menekankan kesetiaan luas untuk peta dunia statistik, sedangkan Robinson merupakan kompromi estetis yang pernah dipakai National Geographic. Keluarga ini menunjukkan spektrum antara ketelitian matematis dan keterbacaan umum.",
+   294→          "misconception": null
+   295→        }
+   296→      ]
+   297→    },
+   298→    {
+   299→      "topic_id": "choosing-and-setting-projections",
+   300→      "titleId": "Memilih dan Menyetel Proyeksi",
+   301→      "introId": "Alur keputusan praktis dari analisis kebutuhan hingga parameter dan metadata.",
+   302→      "subtopics": [
+   303→        {
+   304→          "id": "extent-purpose-and-property-priorities",
+   305→          "titleId": "Bentang, tujuan, dan prioritas properti",
+   306→          "explanationId": "Pemilihan proyeksi dimulai dari tiga pertanyaan: seberapa luas wilayah, untuk apa peta dipakai, dan properti mana yang wajib dipertahankan. Jawaban ketiganya menyaring puluhan opsi menjadi satu atau dua kandidat proyeksi.",
+   307→          "misconception": null
+   308→        },
+   309→        {
+   310→          "id": "standard-parallels-and-false-easting-northing",
+   311→          "titleId": "Paralel standar dan false easting/northing",
+   312→          "explanationId": "Parameter garis standar, false easting, dan false northing menggeser asal koordinat agar nilai selalu positif dan distorsi terkendali. Menyalin parameter ini secara salah akan menggeser seluruh data meskipun nama sistem koordinatnya terlihat sama.",
+   313→          "misconception": null
+   314→        },
+   315→        {
+   316→          "id": "projection-choice-for-an-equatorial-archipelago",
+   317→          "titleId": "Pemilihan proyeksi untuk kepulauan khatulistiwa",
+   318→          "explanationId": "Negara maritim di khatulistiwa seperti Indonesia memanfaatkan rangkaian zona memanjang mengikuti meridian (TM-3 dan UTM) sehingga tiap pulau berada dalam zona berdistorsi rendah. Untuk gambaran nasional satu lembar biasanya dipakai proyeksi kompromi atau pseudosilindris.",
+   319→          "misconception": null
+   320→        },
+   321→        {
+   322→          "id": "project-on-the-fly-and-crs-pitfalls",
+   323→          "titleId": "Project-on-the-fly dan jebakan CRS",
+   324→          "explanationId": "Fitur project-on-the-fly membuat lapisan dengan sistem koordinat berbeda tampak sejajar di layar, tetapi pengukuran tetap salah bila lapisan tidak benar-benar direproyeksikan. Kesalahan klasik lain adalah mencampur datum atau lupa mengonversi derajat ke meter.",
+   325→          "misconception": "Tampilan layar yang tampak benar bukan bukti sistem koordinat benar; pengukuran dan metadata harus selalu dicek."
+   326→        },
+   327→        {
+   328→          "id": "documenting-projections-in-metadata",
+   329→          "titleId": "Mendokumentasikan proyeksi dalam metadata",
+   330→          "explanationId": "Proyeksi, datum, dan parameternya harus dicatat dalam metadata agar data dapat dipakai ulang lintas tim dan lintas tahun. Dokumentasi ini juga menjadi bukti kepatuhan pada keterlacakan data geospasial.",
+   331→          "misconception": null
+   332→        }
+   333→      ]
+   334→    },
+   335→    {
+   336→      "topic_id": "utm-and-datums-for-indonesia",
+   337→      "titleId": "UTM dan Datum untuk Indonesia",
+   338→      "introId": "Praktik koordinat nasional: zona UTM Indonesia, desain zona, kerangka DGN95, dan bahaya pergeseran datum di lapangan.",
+   339→      "subtopics": [
+   340→        {
+   341→          "id": "utm-zones-46-54-and-their-central-meridians",
+   342→          "titleId": "Zona UTM 46-54 dan meridian tengahnya",
+   343→          "explanationId": "Wilayah Indonesia tercakup zona UTM 46N hingga 54N dengan meridian tengah tiap 6 derajat bujur, dari perairan barat Sumatra hingga Papua. Menentukan zona dari bujur titik adalah keterampilan dasar kerja lapangan.",
+   344→          "misconception": null
+   345→        },
+   346→        {
+   347→          "id": "six-degree-zone-width-and-scale-factor-0-9996",
+   348→          "titleId": "Lebar zona 6 derajat dan faktor skala 0,9996",
+   349→          "explanationId": "Setiap zona UTM selebar 6 derajat bujur dengan faktor skala 0,9996 pada meridian tengah agar regangan di tepi zona tetap dalam batas. Desain ini menjaga kesalahan relatif tetap kecil pada pemetaan berskala besar.",
+   350→          "misconception": null
+   351→        },
+   352→        {
+   353→          "id": "zone-boundaries-and-overlap-practice",
+   354→          "titleId": "Batas zona dan praktik overlap",
+   355→          "explanationId": "Di dekat batas zona, fitur penting kerap dihitung pada zona tetangga (overlap) agar jarak dan sudut tidak terpotong distorsi tepi zona. Praktik ini lazim pada proyek perbatasan dan jaringan jalan lintas provinsi.",
+   356→          "misconception": null
+   357→        },
+   358→        {
+   359→          "id": "wgs84-and-the-indonesian-datum-dgn95",
+   360→          "titleId": "WGS84 dan datum Indonesia DGN95",
+   361→          "explanationId": "WGS84 menjadi referensi global penerima GNSS, sedangkan DGN95 adalah kerangka referensi geodesi nasional Indonesia yang menyatukan datum lokal lama. Keduanya harus dipahami bersama karena data lapangan dan peta resmi dapat berada pada kerangka berbeda.",
+   362→          "misconception": "DGN95 dan WGS84 sering dianggap identik; keduanya berbeda pada tingkat sentimeter hingga meter tergantung wilayah, sehingga transformasi tetap diperlukan untuk pekerjaan presisi."
+   363→        },
+   364→        {
+   365→          "id": "datum-shift-errors-in-field-work",
+   366→          "titleId": "Kesalahan pergeseran datum di lapangan",
+   367→          "explanationId": "Pergeseran datum yang tidak disetel pada penerima GPS menghasilkan koordinat yang konsisten salah, kadang ratusan meter bila datum lokal lama terlibat. Verifikasi datum dan zona di awal survei adalah disiplin wajib kerja lapangan.",
+   368→          "misconception": null
+   369→        }
+   370→      ]
+   371→    }
+   372→  ],
+   373→  "practicalExercises": [
+   374→    {
+   375→      "title": "Menggambar graticule tiga keluarga",
+   376→      "task": "Gambar graticule proyeksi silindris, konik, dan azimutal pada kertas grid, lalu tandai letak garis standar dan area berdistorsi besar pada masing-masing gambar."
+   377→    },
+   378→    {
+   379→      "title": "Visualisasi elips Tissot di QGIS",
+   380→      "task": "Gunakan plugin atau data titik di QGIS untuk menampilkan elips Tissot pada proyeksi Mercator dan Mollweide, lalu bandingkan arah serta rasio distorsinya."
+   381→    },
+   382→    {
+   383→      "title": "Perbandingan luas Indonesia antarproyeksi",
+   384→      "task": "Hitung dan bandingkan luas wilayah Indonesia pada proyeksi Mercator, Mollweide, dan satu proyeksi setara-luas, kemudian jelaskan penyebab selisihnya secara matematis."
+   385→    },
+   386→    {
+   387→      "title": "Identifikasi zona UTM dari koordinat",
+   388→      "task": "Dari deretan bujur lintang kota-kota Indonesia, tentukan zona UTM dan meridian tengahnya, hitung posisi grid, dan verifikasi hasilnya di QGIS atau receiver GPS."
+   389→    }
+   390→  ],
+   391→  "evaluationQuestions": [
+   392→    {
+   393→      "q": "Mengapa tidak ada proyeksi yang dapat mempertahankan seluruh properti sekaligus, dan apa implikasinya bagi pembuatan peta?",
+   394→      "type": "esai"
+   395→    },
+   396→    {
+   397→      "q": "Definisikan proyeksi konformal dan setara-luas beserta tujuan pemetaan yang paling sesuai untuk masing-masing.",
+   398→      "type": "konsep"
+   399→    },
+   400→    {
+   401→      "q": "Sebuah titik berada pada bujur 117,5 BT di Indonesia. Tentukan zona UTM-nya dan meridian tengah zona tersebut.",
+   402→      "type": "numerik"
+   403→    },
+   404→    {
+   405→      "q": "Jelaskan fungsi indikatrix Tissot dalam menganalisis distorsi sebuah peta.",
+   406→      "type": "konsep"
+   407→    },
+   408→    {
+   409→      "q": "Kritisi penggunaan Web Mercator untuk menghitung luas lahan pada peta daring, dan usulkan alternatif proyeksi yang tepat.",
+   410→      "type": "esai"
+   411→    }
+   412→  ],
+   413→  "commonMistakes": [
+   414→    "Mencari satu proyeksi terbaik tanpa menimbang tujuan peta dan properti yang perlu dipertahankan.",
+   415→    "Mengukur luas atau jarak pada data Web Mercator lalu menganggap hasilnya nilai sejati.",
+   416→    "Menyalin parameter proyeksi seperti garis standar dan false easting tanpa memahami efeknya pada posisi data.",
+   417→    "Menyamakan datum dengan proyeksi sehingga konfigurasi sistem koordinat di perangkat lunak keliru.",
+   418→    "Lupa memeriksa zona UTM saat survei lapangan sehingga seluruh koordinat bergeser secara konsisten."
+   419→  ],
+   420→  "conceptualSummary": "Proyeksi peta adalah solusi matematis atas ketidakmungkinan membentangkan Bumi ke bidang datar tanpa deformasi. Keluarga proyeksi, kasus tangent dan secant, serta properti yang dipertahankan membentuk ruang pilihan yang harus disesuaikan dengan tujuan peta. Analisis distorsi melalui indikatrix Tissot dan faktor skala menjadikan pemilihan proyeksi sebuah keputusan yang terukur, bukan kebiasaan. Indonesia menangani bentang kepulauannya dengan zona TM-3 dan UTM 46N hingga 54N di atas kerangka referensi DGN95. Menguasai logika ini membuat mahasiswa mampu menyetel, mengkritisi, dan mendokumentasikan proyeksi dalam pekerjaan geospasial nyata.",
+   421→  "textbooks": [
+   422→    "Snyder, J. P. (1987). Map Projections: A Working Manual. U.S. Geological Survey Professional Paper 1395.",
+   423→    "Iliffe, J. C., & Lott, R. (2008). Datums and Map Projections for Remote Sensing, GIS and Surveying (2nd ed.). Whittles Publishing.",
+   424→    "Bugayevskiy, L. M., & Snyder, J. P. (1995). Map Projections: A Reference Manual. Taylor & Francis.",
+   425→    "Maling, D. H. (1992). Coordinate Systems and Map Projections (2nd ed.). Pergamon Press.",
+   426→    "Robinson, A. H., et al. (1995). Elements of Cartography (6th ed.). Wiley."
+   427→  ],
+   428→  "software": [
+   429→    "QGIS",
+   430→    "PROJ",
+   431→    "ArcGIS Pro",
+   432→    "GDAL/OGR"
+   433→  ],
+   434→  "competenciesId": [
+   435→    "Mengklasifikasikan proyeksi berdasarkan keluarga, kasus, dan properti",
+   436→    "Menguantifikasi distorsi menggunakan indikatrix Tissot",
+   437→    "Memilih proyeksi yang dapat dipertanggungjawabkan untuk suatu bentang wilayah",
+   438→    "Menyetel konfigurasi koordinat UTM dan DGN95 dalam proyek SIG",
+   439→    "Menjelaskan hubungan datum dan proyeksi kepada pihak non-ahli"
+   440→  ],
+   441→  "finalCompetency": "Mahasiswa mampu memilih, menyetel, dan mempertanggungjawabkan proyeksi peta sesuai tujuan pemetaan pada wilayah Indonesia."
+   442→}

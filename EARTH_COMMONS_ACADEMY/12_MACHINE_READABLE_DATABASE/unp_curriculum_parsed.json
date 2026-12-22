@@ -1,0 +1,486 @@
+{
+ "1": [
+  {
+   "no": 1,
+   "code": "GEO1.62.1001",
+   "name": "Geomorfologi Umum ( Geomorphology )",
+   "sks": 3
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.1002",
+   "name": "Geologi Umum ( Geology )",
+   "sks": 3
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.1003",
+   "name": "Meteorologi/Klimatologi ( Meteorology/ climatology )",
+   "sks": 3
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.1004",
+   "name": "Matematika Dasar ( Basic Mathematics )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.1005",
+   "name": "Fisika Dasar",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.1006",
+   "name": "Pengantar Geografi ( Introduction to Geography )",
+   "sks": 3
+  },
+  {
+   "no": 7,
+   "code": "GEO1.62.1007",
+   "name": "Kartografi ( Cartography )",
+   "sks": 3
+  },
+  {
+   "no": 8,
+   "code": "UNP1.60.1401",
+   "name": "Pendidikan Agama",
+   "sks": 3
+  },
+  {
+   "no": 9,
+   "code": "UNP1.60.1402",
+   "name": "Pendidikan Pancasila",
+   "sks": 2
+  },
+  {
+   "no": 10,
+   "code": "UNP1.60.1403",
+   "name": "Pendidikan Kewarganegaraan",
+   "sks": 2
+  },
+  {
+   "no": 11,
+   "code": "UNP1.60.1404",
+   "name": "Bahasa Indonesia",
+   "sks": 2
+  },
+  {
+   "no": 12,
+   "code": "UNP1.60.1405",
+   "name": "Bahasa Inggris",
+   "sks": 2
+  },
+  {
+   "no": 13,
+   "code": "UNP2.60.1401",
+   "name": "Ilmu Kealaman Dasar",
+   "sks": 2
+  },
+  {
+   "no": 14,
+   "code": "UNP2.60.1402",
+   "name": "Ilmu Sosial Budaya Dasar",
+   "sks": 2
+  }
+ ],
+ "2": [
+  {
+   "no": 2,
+   "code": "FIS2.60.2301",
+   "name": "Pengantar Sejarah Indonesia ( Introduction to Indonesia History )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "UNP2.60.2401",
+   "name": "Sejarah Perjuangan Bangsa Indonesia ( History of Indonesia Struggle )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "UNP2.60.2103",
+   "name": "Pendidikan Multikultural ( Multicultural of Education )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "UNP2.60.2102",
+   "name": "Bahasa Jepang ( Japanese Language )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2013",
+   "name": "Penginderaan Jauh ( Remote Sensing )",
+   "sks": 3
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2012",
+   "name": "Demografi ( Demography )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2011",
+   "name": "Hidrologi ( Hydrology )",
+   "sks": 3
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2009",
+   "name": "Kimia Dasar ( cemistry )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2007",
+   "name": "Klimatologi Regional Indonesia ( Indonesia Climatology Regional )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2004",
+   "name": "Geomorfologi Indonesia ( Indonesia Geomorphology&#160; )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2003",
+   "name": "Geologi Indonesia ( Indonesia Geology&#160; )",
+   "sks": 2
+  },
+  {
+   "no": 2,
+   "code": "GEO1.62.2001",
+   "name": "Handasah ( Handasah )",
+   "sks": 3
+  },
+  {
+   "no": 2,
+   "code": "UNP2.60.2101",
+   "name": "Pendidikan Kebugaran Jasmani ( Health and Fitness Education )",
+   "sks": 2
+  }
+ ],
+ "3": [
+  {
+   "no": 3,
+   "code": "FIS2.60.3302",
+   "name": "Politik Kenegaraan ( Political State )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "UNP2.60.3402",
+   "name": "Teknologi Informasi dan Komunikasi ( Information and communication technology )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "UNP2.60.3401",
+   "name": "Budaya Alam MinangKabau ( Minangkabau Culture )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "UNP1.60.3101",
+   "name": "Kewirausahaan ( Entrepreneurship )",
+   "sks": 3
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3016",
+   "name": "Biogeografi ( Biogeography )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3015",
+   "name": "Geografi Tanah ( Soil Geography )",
+   "sks": 3
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3014",
+   "name": "Geografi Sosial ( Geography Social )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3013",
+   "name": "Geografi Penduduk ( Population geography )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3012",
+   "name": "Statistik Deskriptif ( Descriptive Statistics )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3011",
+   "name": "Hidrogeologi ( Hydrogeology )",
+   "sks": 2
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.4012",
+   "name": "Geografi Regional Indonesia ( Indonesia Regional Geography )",
+   "sks": 3
+  },
+  {
+   "no": 3,
+   "code": "GEO1.62.3002",
+   "name": "Oceanografi ( Oceanography )",
+   "sks": 2
+  }
+ ],
+ "4": [
+  {
+   "no": 4,
+   "code": "FIS2.60.4401",
+   "name": "Komunikasi Publik ( Public Communication )",
+   "sks": 2
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.4015",
+   "name": "Geografi Desa Kota ( Rural Urban Geography )",
+   "sks": 2
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.4014",
+   "name": "Pemetaan kadastral ( Cadastral Mapping )",
+   "sks": 2
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.5007",
+   "name": "Geografi Regional Dunia ( World Regional Geography )",
+   "sks": 3
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.4011",
+   "name": "Statistik Inferensial ( Inferential Statistics )",
+   "sks": 2
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.4008",
+   "name": "Kuliah Kerja Lapangan Fisik dan Pemetaan ( Physical fieldwork studies and mapping )",
+   "sks": 1
+  },
+  {
+   "no": 4,
+   "code": "GEO1.62.4007",
+   "name": "Pengolahan Citra Digital ( Digital Image Processing )",
+   "sks": 3
+  }
+ ],
+ "5": [
+  {
+   "no": 5,
+   "code": "GEO1.62.5013",
+   "name": "Geografi Politik ( Political Geography )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "FIS2.60.5101",
+   "name": "Sejarah Kebudayaan Islam ( History of Islamic Culture )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "FIS1.60.5101",
+   "name": "Studi Masyarakat Indonesia ( Indonesian Society Study )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "UNP1.60.5401",
+   "name": "Kuliah Kerja Nyata (KKN) ( Community Service Program )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.5012",
+   "name": "Geografi Pariwisata ( Tourism Geography )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.5011",
+   "name": "Ilmu Wilayah ( Regional Science )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.5010",
+   "name": "Geografi Ekonomi ( Economic Geography )",
+   "sks": 3
+  },
+  {
+   "no": 5,
+   "code": "GEO2.62.5006",
+   "name": "Geografi Regional Kontemporer ( Regional Geography of Contemporery )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.5009",
+   "name": "Evaluasi Sumberdaya Lahan ( Land Resources Evaluation )",
+   "sks": 3
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.5008",
+   "name": "Metodologi Penelitian Geografi ( Geography Research Methodology )",
+   "sks": 3
+  },
+  {
+   "no": 5,
+   "code": "GEO2.62.5005",
+   "name": "Geografi Industri ( Industry of Geography )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO2.62.5004",
+   "name": "Astronomi ( Astronomy )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO2.62.5003",
+   "name": "Pendidikan Kependudukan dan Lingkungan Hidup ( Population education for living environment )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO2.62.5001",
+   "name": "Pengelolaan Daerah Aliran Sungai ( Watershed management )",
+   "sks": 2
+  },
+  {
+   "no": 5,
+   "code": "GEO1.62.3009",
+   "name": "Sistem Informasi Geografi ( Geographic information system )",
+   "sks": 3
+  }
+ ],
+ "6": [
+  {
+   "no": 6,
+   "code": "GEO1.62.6010",
+   "name": "Geografi Pembangunan ( Development Geography )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.6009",
+   "name": "Geografi Pesisir dan Kelautan ( Coastal and Marine Geography )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO2.62.6006",
+   "name": "Geografi Kesehatan ( Health Geography )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO2.62.6005",
+   "name": "Pengelolaan Daerah Aliran Sungai ( Watershed Management )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO2.62.6004",
+   "name": "Teknik Mitigasi Bencana ( Disaster Management )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO2.62.6003",
+   "name": "Pengelolaan Wilayah Hutan ( Management of Forest Area )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO2.62.6001",
+   "name": "Geografi Pertanian ( Agricultural Geography&#160; )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.6006",
+   "name": "Magang ( Intenship )",
+   "sks": 3
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.6005",
+   "name": "Data Base Management System ( Management System Data Base&#160; )",
+   "sks": 2
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.6004",
+   "name": "Kuliah Kerja Lapangan Sosial ( Social fieldwork studies and mapping )",
+   "sks": 1
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.6001",
+   "name": "Teknik Perencanaan Pengembangan Wilayah ( Regional Development planning Techniques )",
+   "sks": 3
+  },
+  {
+   "no": 6,
+   "code": "GEO1.62.4005",
+   "name": "Aplikasi Sistem Informasi Geografis ( Applied of Geography Information System )",
+   "sks": 3
+  }
+ ],
+ "7": [
+  {
+   "no": 7,
+   "code": "GEO1.62.7007",
+   "name": "Kuliah Kerja Lapangan Tematik ( Tematic Fieldwork Studies )",
+   "sks": 1
+  },
+  {
+   "no": 7,
+   "code": "GEO1.62.7006",
+   "name": "Geografi Bencana dan Mitigasi ( Disaster and Mitigation Geography )",
+   "sks": 3
+  },
+  {
+   "no": 7,
+   "code": "GEO1.62.7005",
+   "name": "Geografi Lingkungan ( Environmental Geography )",
+   "sks": 2
+  },
+  {
+   "no": 7,
+   "code": "GEO1.62.7001",
+   "name": "Perencanaan Penggunaan Lahan Wilayah Rawan Bencana ( Land Use Planning for Disaster Prone Areas )",
+   "sks": 3
+  }
+ ],
+ "8": [
+  {
+   "no": 8,
+   "code": "GEO1.62.8001",
+   "name": "Skripsi ( Thesis/paper/essay )",
+   "sks": 6
+  }
+ ]
+}

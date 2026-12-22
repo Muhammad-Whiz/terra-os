@@ -1,0 +1,87 @@
+{
+  "groups": [
+    {
+      "id": "geographic-thinking",
+      "title": "Berpikir Geografis (Geographic Thinking)",
+      "competencies": [
+        { "id": "gt-spatial-reasoning", "title": "Penalaran Spasial", "desc": "Membaca relasi antar lokasi, pola, dan distribusi; menjelaskan mengapa sesuatu ada di suatu tempat." },
+        { "id": "gt-scales", "title": "Skala Geografis", "desc": "Memilih dan mengaitkan skala lokal, regional, nasional, global dalam satu analisis." },
+        { "id": "gt-inquiry", "title": "Inkuiri Geografis", "desc": "Merumuskan pertanyaan geografis dan merancang proses investigasi." },
+        { "id": "gt-interpretation", "title": "Interpretasi Geografis", "desc": "Menafsirkan pola peta dan citra menjadi penjelasan proses fisik/manusia." }
+      ],
+      "evidence": ["Membaca pelajaran pathway", "Lulus assessment konsep", "Proyek terapan dikumpulkan", "Portofolio analisis dipublikasikan"]
+    },
+    {
+      "id": "cartography",
+      "title": "Kartografi",
+      "competencies": [
+        { "id": "carto-design", "title": "Desain Peta", "desc": "Menyusun komposisi peta yang efektif dan jujur." },
+        { "id": "carto-symbol", "title": "Simbologi", "desc": "Memilih simbol, warna, dan klasifikasi sesuai jenis data." },
+        { "id": "carto-critique", "title": "Kritik Kartografis", "desc": "Menilai peta: elemen lengkap, sumber jelas, tidak menyesatkan." }
+      ],
+      "evidence": ["Lab komposisi peta selesai", "Peta final dikumpulkan dengan elemen lengkap", "Review peta antar mahasiswa"]
+    },
+    {
+      "id": "gis",
+      "title": "GIS (Sistem Informasi Geografis)",
+      "competencies": [
+        { "id": "gis-concepts", "title": "Konsep GIS", "desc": "Menjelaskan komponen, alur kerja, dan keterbatasan GIS." },
+        { "id": "gis-query", "title": "Kueri Spasial", "desc": "Menjalankan kueri atribut dan spasial dengan tujuan analisis jelas." },
+        { "id": "gis-analysis", "title": "Analisis Spasial", "desc": "Buffer, overlay, terrain, dan pemilihan metode yang tepat." }
+      ],
+      "evidence": ["Lab QGIS inti selesai", "Assessment analisis lulus", "Proyek analisis nyata dikumpulkan"]
+    },
+    {
+      "id": "geospatial-data",
+      "title": "Data Geospasial",
+      "competencies": [
+        { "id": "data-crs", "title": "Sistem Koordinat (CRS)", "desc": "Mengidentifikasi datum/CRS dan mencegah kesalahan proyeksi." },
+        { "id": "data-quality", "title": "Kualitas & Metadata", "desc": "Menilai akurasi, kelengkapan, dan membaca metadata standar." },
+        { "id": "data-mgmt", "title": "Manajemen Data", "desc": "Format modern (GeoPackage/GeoJSON), penamaan, dokumentasi, reproduksibilitas." }
+      ],
+      "evidence": ["Lab CRS selesai tanpa kesalahan unit", "Proyek dengan metadata lengkap", "Dataset di Data Explorer dipakai dengan sitasi benar"]
+    },
+    {
+      "id": "remote-sensing",
+      "title": "Penginderaan Jauh",
+      "competencies": [
+        { "id": "rs-spectral", "title": "Konsep Spektral", "desc": "Menjelaskan reflektansi band dan tanda tangan spektral objek." },
+        { "id": "rs-interpret", "title": "Interpretasi Citra", "desc": "Mengenali tutupan lahan dari komposit dan elemen interpretasi." },
+        { "id": "rs-processing", "title": "Pengolahan Dasar", "desc": "Komposit, komposit false color, potong area kajian, statistik band." }
+      ],
+      "evidence": ["Lab raster/komposit selesai", "Assessment penginderaan jauh lulus", "Studi kasus citra Indonesia"]
+    },
+    {
+      "id": "geospatial-programming",
+      "title": "Pemrograman Geospasial",
+      "competencies": [
+        { "id": "prog-python", "title": "Python Geospasial", "desc": "GeoPandas/Rasterio untuk otomasi analisis." },
+        { "id": "prog-sql", "title": "SQL Spasial", "desc": "Kueri data spasial di basis data (PostGIS konsep)." },
+        { "id": "prog-automation", "title": "Otomasi Alur Kerja", "desc": "Menulis skrip reproducible dari data mentah ke produk." }
+      ],
+      "evidence": ["Skrip analisis dikumpulkan dan berjalan", "Proyek dengan pipeline dokumentasi"]
+    },
+    {
+      "id": "fieldwork",
+      "title": "Kerja Lapangan",
+      "competencies": [
+        { "id": "field-gnss", "title": "GNSS dan Pengambilan Titik", "desc": "Merekam koordinat lapangan dengan presisi memadai." },
+        { "id": "field-survey", "title": "Desain Survei", "desc": "Menyusun instrumen observasi dan sampling sederhana." },
+        { "id": "field-validation", "title": "Validasi Data", "desc": "Membandingkan data lapangan dengan citra/peta dan mendokumentasikan perbedaan." }
+      ],
+      "evidence": ["Modul kerja lapangan selesai", "Lembar observasi lapangan terdokumentasi"]
+    },
+    {
+      "id": "webgis",
+      "title": "WebGIS",
+      "competencies": [
+        { "id": "web-mapping", "title": "Peta Web", "desc": "Memahami tile, format web, dan performa peta online." },
+        { "id": "web-data", "title": "Data Web", "desc": "Menyiapkan GeoJSON ringan untuk peta interaktif." },
+        { "id": "web-publish", "title": "Publikasi Peta", "desc": "Membuat dan membagikan peta interaktif sederhana." }
+      ],
+      "evidence": ["Lab MapLibre selesai", "Peta web dikumpulkan dengan link"]
+    }
+  ],
+  "states": ["Belum mulai", "Sedang belajar", "Sudah dipraktikkan", "Sudah dinilai", "Terbukti (demonstrasi)"],
+  "stateRule": "Kompetensi berpindah state hanya lewat bukti nyata: membaca pelajaran = Sedang belajar; menyelesaikan lab = Sudah dipraktikkan; lulus assessment = Sudah dinilai; proyek/portofolio diterima = Terbukti."
+}

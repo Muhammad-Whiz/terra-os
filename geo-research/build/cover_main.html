@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    @page { size: 794px 1123px; margin: 0; }
+    :root {
+      --c-bg: #1c1913;
+      --c-accent: #a48e4b;
+      --c-text: #f4f1e9;
+      --c-muted: #a39d8d;
+    }
+    html, body { margin: 0; padding: 0; width: 794px; height: 1123px; background: var(--c-bg); color: var(--c-text); font-family: 'Inter', sans-serif; }
+    @media screen {
+      html { height: auto; display: flex; justify-content: center; min-height: 100vh; background: var(--c-bg); }
+      body { transform-origin: top center; scale: min(1, calc(100vw / 794), calc(100vh / 1123)); margin: 0 auto; box-shadow: 0 0 60px rgba(0,0,0,0.3); }
+    }
+    .cover { width: 794px; height: 1123px; position: relative; display: flex; flex-direction: column; align-items: center; box-sizing: border-box; border: none; outline: none; box-shadow: none; }
+    .rule-top, .rule-bottom { position: absolute; left: 114px; right: 114px; height: 2px; background: var(--c-accent); }
+    .rule-top { top: 114px; }
+    .rule-bottom { bottom: 114px; }
+    .center-block { position: absolute; top: 160px; bottom: 160px; left: 114px; right: 114px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .label { font-size: 10pt; color: var(--c-accent); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 38px; font-family: 'Inter', sans-serif; }
+    .title { font-size: 31pt; font-weight: 700; line-height: 1.28; font-family: 'Playfair Display', serif; margin-bottom: 26px; max-width: 520px; color: var(--c-text); }
+    .subtitle { font-size: 12.5pt; color: var(--c-muted); margin-bottom: 44px; max-width: 470px; line-height: 1.55; font-weight: 300; }
+    .authors { font-size: 12pt; margin-bottom: 12px; letter-spacing: 1px; color: var(--c-text); }
+    .institution { font-size: 10pt; color: var(--c-muted); line-height: 1.5; max-width: 460px; }
+    .footer { position: absolute; bottom: 57px; left: 114px; right: 114px; text-align: center; font-size: 9pt; color: var(--c-muted); letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <div class="rule-top"></div>
+    <div class="rule-bottom"></div>
+    <div class="center-block">
+      <div class="label">Academic Research Publication</div>
+      <div class="title">The Complete Geography<br>Knowledge &amp;<br>University Curriculum</div>
+      <div class="subtitle">A comprehensive study of Indonesian geography education, university syllabi, academic subjects, topics and subtopics, and advanced geospatial sciences - from first-semester foundations to postgraduate research.</div>
+      <div class="authors">RESEARCH &amp; DOCUMENTATION TEAM</div>
+      <div class="institution">Senior Academic Researcher &middot; Indonesian Curriculum Research Specialist &middot; Geography Professor<br>Physical &amp; Human Geography Specialists &middot; GIS, Remote Sensing &amp; Cartography Specialists<br>Syllabus Analyst &middot; Professional Research Document Designer</div>
+    </div>
+    <div class="footer">123 SUBJECTS &nbsp;&middot;&nbsp; 11 DIVISIONS &nbsp;&middot;&nbsp; 4,002 SUBTOPICS &nbsp;&middot;&nbsp; DECEMBER 2025</div>
+  </div>
+</body>
+</html>

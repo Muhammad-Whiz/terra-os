@@ -1,0 +1,60 @@
+{
+  "challenges": [
+    {
+      "id": "chal-health-access",
+      "title": "Tantangan 1: Akses Fasilitas Kesehatan di Kota Anda",
+      "context": "Kota/kabupaten tempat Anda tinggal atau belajar.",
+      "problem": "Banyak kebijakan fasilitas kesehatan dibuat tanpa peta jarak yang jelas. Buat analisis buffer fasilitas kesehatan dan tunjukkan area yang jauh dari layanan.",
+      "objectives": ["Ekstrak data fasilitas dari OSM", "Buffer dan overlay permukiman", "Peta final dengan interpretasi"],
+      "datasets": ["osm"],
+      "software": ["QGIS"],
+      "methodologySuggestions": ["Buffer 2-3 km pada CRS meter", "Spatial join per kecamatan", "Bandingkan jumlah per kecamatan"],
+      "rules": ["Wajib mencantumkan sumber data dan lisensi ODbL", "Wajib menuliskan keterbatasan (buffer bukan waktu tempuh)", "Karya orisinal, bukan salinan tutorial lain"],
+      "deadline": null,
+      "criteria": ["Kejelasan metode", "Kejujuran keterbatasan", "Mutu kartografis", "Relevansi interpretasi"],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-land-cover",
+      "title": "Tantangan 2: Cerita Tutupan Lahan dari Citra Satelit",
+      "context": "Satu area Indonesia dengan perubahan menonjol (pilihan Anda).",
+      "problem": "Pilih area, bandingkan dua periode citra (Landsat/Sentinel), dan ceritakan perubahan tutupan lahan secara visual dan kritis.",
+      "objectives": ["Dua scene dua tanggal", "Interpretasi visual/komposit", "Peta perbandingan dan narasi"],
+      "datasets": ["landsat", "sentinel2"],
+      "software": ["QGIS"],
+      "methodologySuggestions": ["Komposit warna alami + false color", "Digitasi area perubahan utama", "Validasi dengan basemap"],
+      "rules": ["Wajib atribusi Copernicus/USGS", "Wajib membahas awan dan musim", "Karya orisinal"],
+      "deadline": null,
+      "criteria": ["Kualitas komposit", "Kedalaman interpretasi", "Mutu peta", "Kejujuran"],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-terrain-story",
+      "title": "Tantangan 3: Cerita Relief dari DEMNAS",
+      "context": "Satu DAS atau kawasan gunung pilihan Anda.",
+      "problem": "Buat peta hillshade + slope yang bercerita: bentangalam mana yang menantang pembangunan dan mengapa.",
+      "objectives": ["DEMNAS slope dan hillshade", "Komposisi dua raster", "Interpretasi morfologi"],
+      "datasets": ["big-demnas"],
+      "software": ["QGIS"],
+      "methodologySuggestions": ["Hillshade azimut 315", "Slope 4 kelas", "Inset lokasi"],
+      "rules": ["Atribusi DEMNAS BIG", "CRS meter untuk slope", "Karya orisinal"],
+      "deadline": null,
+      "criteria": ["Kebenaran teknis slope", "Estetika kartografis", "Kedalaman interpretasi", "Kelengkapan elemen"],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-mapping-gap",
+      "title": "Tantangan 4: Audit Kelengkapan OpenStreetMap",
+      "context": "Kota kecil/kabupaten di luar ibu kota provinsi.",
+      "problem": "Uji kelengkapan OSM: berapa banyak fasilitas pendidikan/kesehatan yang tercatat, dan apakah polanya bias ke kota besar?",
+      "objectives": ["Ekstrak kategori fasilitas", "Audit jumlah per kecamatan", "Laporan kelengkapan dan rekomendasi kontribusi"],
+      "datasets": ["osm"],
+      "software": ["QGIS"],
+      "methodologySuggestions": ["Spatial join", "Visualisasi density", "Spot check lapangan 5 titik"],
+      "rules": ["Atribusi OSM", "Tanpa klaim akurasi absolut", "Karya orisinal"],
+      "deadline": null,
+      "criteria": ["Rigor audit", "Kejujuran", "Kontribusi rekomendasi", "Kualitas peta"],
+      "featuredSubmissions": []
+    }
+  ]
+}

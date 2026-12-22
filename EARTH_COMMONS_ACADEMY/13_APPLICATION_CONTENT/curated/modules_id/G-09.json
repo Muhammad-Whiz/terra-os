@@ -1,0 +1,410 @@
+{
+  "code": "G-09",
+  "title": "Change Detection and Time Series (Deteksi Perubahan dan Deret Waktu)",
+  "nameId": "Deteksi Perubahan dan Deret Waktu",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "Postgraduate/advanced",
+  "semester": "Typically Semester 6-7",
+  "credits": "3 SKS",
+  "descriptionId": "Perubahan adalah produk utama observasi Bumi, dan mata kuliah ini membangun kemampuan ketat untuk mendeteksi serta mengatribusinya. Mahasiswa membandingkan pendekatan deteksi perubahan seperti perbandingan pasca klasifikasi, pembedaan dan pembagian citra, serta analisis vektor perubahan spektral, lalu memperluas ke deret waktu padat dari arsip Landsat lebih dari tiga puluh tahun dan arsip Sentinel. Metode tren dan pemutusan (konsep BFAST dan LandTrendr) mengkuantifikasi dinamika mendadak dan bertahap. Aplikasi memakai kasus Indonesia: deforestasi Kalimantan dan Sumatra, perubahan mangrove, serta ekspansi perkotaan Jakarta. Mahasiswa mengkaji sistem pemantauan termasuk konsep PRODES dan pemantauan titik panas kebakaran Indonesia, lalu belajar atribusi perubahan, matriks transisi, dan pelaporan jujur atas ketidakpastian perubahan dengan validasi.",
+  "deepIntroduction": "Mengamati sesuatu sekali menghasilkan potret; mengamatinya berulang menghasilkan cerita. Deteksi perubahan adalah disiplin mengekstrak cerita itu dari arsip citra dengan cara yang statistik dan dapat diulang. Mahasiswa mempelajari keluarga pendekatan bi-temporal: perbandingan pasca klasifikasi yang memberi matriks transisi namun menurunkan mutu kelas antar tanggal, pembedaan dan pembagian citra yang cepat namun menuntut normalisasi radiometrik, serta analisis vektor perubahan spektral (CVA) yang menyimpan arah dan magnitudo perubahan sekaligus. Deret waktu padat dari arsip Landsat sejak 1972 dan Sentinel kemudian menjadi kekuatan baru: komposit tahunan median, best-pixel, dan penanganan gap pada tropis berawan.\n\nMetode dekomposisi musiman-tren seperti BFAST dan segmentasi trajektori LandTrendr memisahkan variasi musiman dari tren jangka panjang serta menetapkan tanggal pemutusan. Kasus Indonesia dihadirkan langsung: front deforestasi Kalimantan dan Sumatra, dinamika hilang dan pemulihan mangrove, serta ekspansi perkotaan Jakarta dan Jabodetabek. Mahasiswa menelusuri sistem operasional dari konsep PRODES Brasil untuk pelaporan tahunan, pemantauan titik panas MODIS dan VIIRS untuk kebakaran Indonesia, hingga peringatan waktu-nyata Global Forest Watch. Kuliah menutup dengan atribusi yang hati-hati: matriks transisi, land account, kesenjangan skala antara penggerak dan piksel, kehati-hatian kausal, serta pelaporan ketidakpastian melalui validasi berstrata dan analisis sensitivitas ambang.",
+  "objectivesId": [
+    "Membandingkan algoritma deteksi perubahan bi-temporal beserta asumsinya",
+    "Membangun dan menganalisis deret waktu Landsat dan Sentinel panjang",
+    "Menerapkan konsep deteksi tren dan pemutusan (BFAST, LandTrendr)",
+    "Mengatribusikan perubahan yang teramati kepada penggerak dengan matriks transisi",
+    "Menilai sistem pemantauan operasional dan data titik panas",
+    "Melaporkan perubahan dengan pernyataan ketidakpastian yang tervalidasi"
+  ],
+  "prerequisitesId": [
+    "Klasifikasi Citra dan Penilaian Akurasi",
+    "Analisis Multispektral dan Indeks Spektral"
+  ],
+  "conceptsId": [
+    {
+      "term": "Analisis vektor perubahan",
+      "en": "Change vector analysis (CVA)",
+      "def": "Metode yang menghitung magnitudo dan arah perubahan spektral antara dua tanggal di ruang fitur sehingga jenis perubahan dapat disimpulkan dari arah vektor."
+    },
+    {
+      "term": "Perbandingan pasca klasifikasi",
+      "en": "Post-classification comparison",
+      "def": "Pendekatan yang mengklasifikasi tiap tanggal lalu membandingkan peta; memberi matriks transisi lengkap namun mencampur kesalahan klasifikasi dengan perubahan nyata."
+    },
+    {
+      "term": "Pembedaan citra",
+      "en": "Image differencing",
+      "def": "Metode bi-temporal yang mengurangi nilai pita atau indeks antar tanggal dan menetapkan ambang perubahan; cepat dan umum dipakai untuk bekas terbakar."
+    },
+    {
+      "term": "Komposit deret waktu",
+      "en": "Time series compositing",
+      "def": "Penyusunan citra sintetis dari banyak tanggal, misalnya median tahunan atau best-pixel, untuk mengatasi awan dan menghasilkan arsip stabil."
+    },
+    {
+      "term": "Deteksi pemutusan",
+      "en": "Break detection",
+      "def": "Pengidentifikasian titik perubahan mendadak dalam trajektori deret waktu beserta tanggalnya, dasar dari algoritma seperti BFAST dan LandTrendr."
+    },
+    {
+      "term": "BFAST",
+      "en": "BFAST",
+      "def": "Algoritma dekomposisi deret waktu menjadi komponen musiman dan tren dengan deteksi pemutusan, memungkinkan pemisahan siklus tahunan dari perubahan struktural."
+    },
+    {
+      "term": "LandTrendr",
+      "en": "LandTrendr",
+      "def": "Kerangka segmentasi trajektori untuk dinamika hutan yang memisahkan gangguan cepat dari pemulihan bertahap pada arsip Landsat."
+    },
+    {
+      "term": "Matriks transisi",
+      "en": "Transition matrix",
+      "def": "Tabel luasan perpindahan antar kelas dari waktu awal ke waktu akhir yang menyimpan pola konversi dan regenerasi secara eksplisit."
+    },
+    {
+      "term": "Atribusi perubahan",
+      "en": "Change attribution",
+      "def": "Upaya menghubungkan perubahan yang teramati dengan penggerak langsung dan mendasarnya; memerlukan data pendukung dan kehati-hatian kausal."
+    },
+    {
+      "term": "Pemantauan titik panas",
+      "en": "Hotspot monitoring",
+      "def": "Deteksi anomali termal dari MODIS dan VIIRS sebagai penanda kemungkinan kebakaran; titik panas bukan konfirmasi kebakaran sehingga perlu verifikasi."
+    },
+    {
+      "term": "Peringatan waktu-nyata",
+      "en": "Near-real-time alerts",
+      "def": "Sistem peringatan gangguan hutan yang dihasilkan dalam hari akuisisi untuk mendukung penegakan dan respons cepat."
+    },
+    {
+      "term": "Ketidakpastian perubahan",
+      "en": "Change uncertainty",
+      "def": "Kerangka mengukur dan melaporkan kemungkinan kesalahan pada peta perubahan melalui validasi berstrata, sensitivitas ambang, dan interval kepercayaan."
+    }
+  ],
+  "theoriesId": [
+    "Teori statistik deteksi perubahan",
+    "Dekomposisi deret waktu (model musiman-tren)",
+    "Teori transisi lahan dan land account",
+    "Teori deteksi sinyal dan ambang",
+    "Teori sampling validasi"
+  ],
+  "applicationsId": [
+    "Pelaporan perubahan hutan nasional dan pemantauan moratorium",
+    "Peringatan titik panas untuk manajemen kebakaran",
+    "Pemantauan perubahan pesisir untuk kebijakan mangrove",
+    "Studi pertumbuhan perkotaan untuk evaluasi rencana"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Deforestasi Kalimantan dan Sumatra dari arsip Landsat",
+      "location": "Kalimantan dan Sumatra",
+      "detail": "Arsip Landsat sejak 1972 memungkinkan rekonstruksi trajektori deforestasi di front Kalimantan dan pesisir timur Sumatra. Komposit tahunan dan analisis BFAST memisahkan gangguan cepat oleh pembukaan kebun dari pemulihan bertahap, hasil yang dipakai juga untuk pemantauan moratorium hutan."
+    },
+    {
+      "title": "Pemantauan titik panas karhutla 2015 dan 2019",
+      "location": "Sumatra, Kalimantan, dan Papua",
+      "detail": "Sistem titik panas MODIS dan VIIRS yang dioperasikan bersama BMKG dan BRIN memicu respons pada episode kebakaran 2015 dan 2019. Deret titik panas dikorelasi dengan pola El Nino dan kelembapan gambut untuk memperbaiki peringatan dini."
+    },
+    {
+      "title": "Ekspansi perkotaan Jakarta dan Jabodetabek",
+      "location": "Jabodetabek",
+      "detail": "Deret Landsat dan Sentinel dua dekade menunjukkan konversi sawah dan lahan terbuka menjadi terbangun di Bekasi, Tangerang, dan Bogor. Matriks transisi mengkuantifikasi laju konversi yang menjadi bahan evaluasi RTRW dan kebijakan pertahanan lahan sawah."
+    },
+    {
+      "title": "Dinamika mangrove delta Mahakam",
+      "location": "Delta Mahakam, Kalimantan Timur",
+      "detail": "Analisis perubahan pada delta Mahakam memetakan perpindahan antara mangrove, tambak, dan air terbuka sepanjang dekade. Pola hilang dan pemulihan mangrove menjadi masukan kebijakan rehabilitasi pesisir."
+    }
+  ],
+  "internationalExample": "Sistem PRODES milik INPE Brasil menghasilkan estimasi deforestasi Amazon tahunan sejak era 1988 dan menjadi acuan dunia sistem pelaporan deforestasi berbasis satelit, sementara Global Forest Watch menyediakan peringatan gangguan hutan waktu-nyata global yang juga memantau Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Fondasi deteksi perubahan",
+      "introId": "Pembandingan dua tanggal yang benar menuntut data yang setara radiometrik dan geometrik.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Normalisasi radiometrik antar tanggal",
+          "explanationId": "Perbedaan sensor, sudut matahari, dan atmosfer membuat nilai antar tanggal tidak setara. Normalisasi invarian radiometrik atau komposit menjaga perbedaan yang terdeteksi benar-benar perubahan lahan.",
+          "misconception": "Melakukan image differencing pada citra mentah tanpa normalisasi menghasilkan perubahan palsu dari atmosfer."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Perbandingan pasca klasifikasi dan transisi",
+          "explanationId": "Mengklasifikasi tiap tanggal lalu membandingkan memberi matriks transisi lengkap dan mudah ditafsirkan. Kelemahannya adalah kesalahan klasifikasi tiap tanggal tercampur dengan perubahan nyata.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Pembedaan dan pembagian citra",
+          "explanationId": "Mengurangi atau membagi pita serta indeks antar tanggal menghasilkan lapisan selisih dengan ambang perubahan. Teknik ini cepat dan efektif untuk bekas terbakar dan banjir.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Analisis vektor perubahan spektral (CVA)",
+          "explanationId": "CVA menghitung panjang dan arah vektor perubahan di ruang pita sehingga magnitudo dan jenis perubahan dapat dipisahkan. Arah vektor membantu mengklasifikasikan jenis konversi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Data deret waktu",
+      "introId": "Deret waktu padat adalah bahan bakar deteksi perubahan modern.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Arsip Landsat sejak 1972 dan grid WRS",
+          "explanationId": "Arsip Landsat menyimpan empat dekade pengamatan pada bingkai path-row tetap. Kontinuitas sensor menjadikannya tulang punggung studi trajektori jangka panjang.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Deret padat Sentinel-1 dan Sentinel-2",
+          "explanationId": "Sentinel-1 dan Sentinel-2 memberi revisita lima hingga dua belas hari dengan mutu radiometrik stabil. Kombinasi radar dan optik mengatasi awan pada tropis Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Komposit: median tahunan dan best-pixel",
+          "explanationId": "Komposit median tahunan dan best-pixel menyusun citra sintetis bebas awan dari banyak tanggal. Aturan pemilihan piksel harus konsisten agar komposit antar tahun setara.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Penanganan gap pada tropis berawan",
+          "explanationId": "Gap akibat awan dan kegagalan akuisisi diisi interpolasi waktu atau diterima dengan penanda ketidakpastian. Keputusan pengisian memengaruhi deteksi perubahan halus.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Deteksi tren dan pemutusan",
+      "introId": "Dekomposisi trajektori memisahkan musiman, tren, dan gangguan dalam satu kerangka statistik.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Dekomposisi musiman-tren BFAST",
+          "explanationId": "BFAST memisahkan komponen musiman dan tren lalu mendeteksi pemutusan tren. Pemisahan ini mencegah siklus musim dibaca sebagai degradasi.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Segmentasi trajektori LandTrendr",
+          "explanationId": "LandTrendr menyegmentasi trajektori menjadi periode gangguan dan pemulihan dengan ambang distorsi. Hasilnya berupa tanggal gangguan, magnitudo, dan laju pemulihan per piksel.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Estimasi tanggal pemutusan dan kepercayaan",
+          "explanationId": "Tanggal pemutusan dapat diperkirakan hingga akurasi beberapa bulan dengan interval kepercayaan. Akurasi tanggal penting untuk penegakan dan atribusi.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Degradasi bertahap versus penebangan mendadak",
+          "explanationId": "Degradasi bertahap seperti penipisan kanopi tampil sebagai tren menurun sedangkan penebangan tampil sebagai pemutusan tajam. Keduanya menuntut metode deteksi berbeda.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Aplikasi perubahan Indonesia",
+      "introId": "Kasus nasional memberikan konteks methodologis dan kebijakan yang konkret.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Deforestasi Kalimantan dan Sumatra",
+          "explanationId": "Analisis deret waktu pada front Kalimantan dan Sumatra mengkuantifikasi konversi hutan menjadi kebun dan lahan terbuka. Hasilnya dipakai pelaporan nasional dan riset penggerak deforestasi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Hilang dan pemulihan mangrove",
+          "explanationId": "Perubahan mangrove terdeteksi dari deret optik dan radar pada pesisir, termasuk konversi ke tambak dan pemulihan pasca rehabilitasi. Pola temporal membedakan gangguan badai dari konversi permanen.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Ekspansi urban Jakarta dan Jabodetabek",
+          "explanationId": "Pertumbuhan terbangun Jabodetabek dikuantifikasi dari komposit tahunan dan matriks transisi. Hasilnya menilai efektivitas rencana tata ruang dalam menahan konversi sawah.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Rotasi perkebunan dan regenerasi",
+          "explanationId": "Rotasi tanam perkebunan dan regenerasi tampil sebagai siklus turun-naik dalam trajektori. Pemisahan siklus dari perubahan permanen penting agar tidak salah hitung deforestasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Atribusi perubahan",
+      "introId": "Menyebutkan mengapa perubahan terjadi memerlukan bukti yang lebih kaya dari citra.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Pemetaan penggerak dan kovariat",
+          "explanationId": "Penggerak seperti jalan, izin, dan pasar dipetakan sebagai kovariat untuk menjelaskan pola perubahan. Kovariat geospasial mendukung model probabilitas konversi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Matriks transisi dan land account",
+          "explanationId": "Matriks transisi dan land account menyimpan pola perpindahan kelas secara numerik. Dokumen ini menjadi bahasa bersama riset dan kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Kesenjangan skala penggerak dan piksel",
+          "explanationId": "Penggerak bekerja pada skala kebijakan dan rumah tangga sedangkan piksel menangkap permukaan fisik. Kesenjangan ini membatasi inferensi kausal dari citra saja.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Kehati-hatian kausal dalam interpretasi",
+          "explanationId": "Korelasi perubahan dengan kovariat bukan kausalitas tanpa desain yang tepat. Interpretasi harus menyatakan mekanisme dan bukti pendukung secara eksplisit.",
+          "misconception": "Menyebut kebun menyebabkan deforestasi hanya dari peta konversi mengabaikan rantai izin dan pasar; atribusi membutuhkan bukti kelembagaan."
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Sistem pemantauan operasional",
+      "introId": "Sistem nyata menunjukkan bagaimana metode penelitian menjadi layanan operasional.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Konsep PRODES dan pelaporan tahunan",
+          "explanationId": "PRODES Brasil menghasilkan estimasi deforestasi tahunan Amazon dari citra dan menjadi standar global transparansi kehutanan. Konsepnya menjadi inspirasi banyak sistem nasional termasuk desain pelaporan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Pemantauan titik panas kebakaran Indonesia (MODIS/VIIRS)",
+          "explanationId": "Data MODIS dan VIIRS menghasilkan titik panas yang diteruskan lembaga ke badan penanggulangan kebakaran. Titik panas dipadukan data kelembapan dan peta gambut untuk prioritisasi.",
+          "misconception": "Titik panas bukan kepastian kebakaran; anomali termal industri dan panas permukaan dapat muncul sebagai titik panas palsu."
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Peringatan waktu-nyata Global Forest Watch",
+          "explanationId": "Global Forest Watch menerbitkan peringatan gangguan hutan global dalam hari akuisisi. Peringatan mendukung investigasi lapangan dan advokasi transparansi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Penggunaan kelembagaan dalam penegakan",
+          "explanationId": "Data pemantauan dipakai untuk penyelidikan, sanksi administratif, dan litigasi. Rantai bukti memerlukan dokumentasi provenansi yang kuat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Ketidakpastian dan validasi",
+      "introId": "Peta perubahan tanpa ketidakpastian adalah klaim tanpa bukti.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Propagasi kesalahan pada peta perubahan",
+          "explanationId": "Kesalahan peta awal dan akhir terakumulasi pada peta perubahan sehingga akurasinya lebih rendah. Perhitungan propagasi menuntun ekspektasi realistis.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Sampling validasi berstrata",
+          "explanationId": "Sampel berstrata berdasarkan kelas perubahan memberi estimasi akurasi yang tidak bias. Referensi dikumpulkan dari citra resolusi tinggi dan lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Pelaporan kepercayaan tren",
+          "explanationId": "Tren perubahan dilaporkan dengan interval kepercayaan dan catatan sumber ketidakpastian. Pelaporan yang jujur menjaga kredibilitas pada penggunaan kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Ambang dan analisis sensitivitas",
+          "explanationId": "Ambang deteksi perubahan memengaruhi luasan hasil sehingga sensitivitasnya diuji. Analisis sensitivitas menampilkan rentang luasan yang wajar.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Deteksi perubahan antar dua scene terkoreksi",
+      "task": "Pilih dua scene Landsat atau Sentinel-2 dari tanggal berbeda, normalisasi radiometrik, jalankan pembedaan dan CVA, lalu bandingkan area perubahan yang terdeteksi dari kedua metode."
+    },
+    {
+      "title": "Komposit median tahunan di Earth Engine",
+      "task": "Bangun komposit median tahunan Sentinel-2 selama lima tahun untuk satu wilayah dengan masker awan, evaluasi konsistensi antar tahun, dan catat artefak yang muncul."
+    },
+    {
+      "title": "Deteksi pemutusan gaya BFAST pada deret NDVI",
+      "task": "Jalankan deteksi pemutusan pada deret NDVI 15-20 tahun untuk poligon hutan dan perkebunan, laporkan tanggal pemutusan, magnitudo, dan sifat pemulihannya."
+    },
+    {
+      "title": "Matriks transisi front deforestasi",
+      "task": "Dari dua peta penutupan lahan tahun awal dan akhir, hitung matriks transisi untuk satu front deforestasi, interpretasi pola konversi dominan, dan kaitkan dengan kovariat jalan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Bandingkan kelebihan dan kelemahan perbandingan pasca klasifikasi dengan pembedaan citra untuk deteksi perubahan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Jelaskan bagaimana BFAST memisahkan komponen musiman dari tren dan mengapa hal itu penting di daerah tropis.",
+      "type": "konsep"
+    },
+    {
+      "q": "Dari matriks transisi sederhana: hutan 100 ribu hektar pada tahun awal menjadi 80 ribu pada tahun akhir dengan 15 ribu menjadi kebun dan 5 ribu lahan terbuka; hitung laju deforestasi tahunan rata-rata.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi perbedaan konsep PRODES Brasil dan peringatan waktu-nyata Global Forest Watch serta relevansi keduanya bagi pemantauan hutan Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang protokol atribusi perubahan untuk satu front perkebunan yang memadukan citra, kovariat geospasial, dan wawancara aktor lokal tanpa melampaui bukti kausal.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Membandingkan citra mentah antar tanggal tanpa normalisasi radiometrik sehingga muncul perubahan palsu.",
+    "Menghitung semua penurunan NDVI sebagai deforestasi tanpa memeriksa siklus musiman dan rotasi tanam.",
+    "Menganggap titik panas sama dengan kebakaran terkonfirmasi tanpa verifikasi citra atau lapangan.",
+    "Melaporkan luasan perubahan tanpa validasi berstrata dan interval kepercayaan.",
+    "Mengklaim kausalitas penggerak hanya dari korelasi spasial tanpa bukti kelembagaan dan mekanisme."
+  ],
+  "conceptualSummary": "Deteksi perubahan mengubah arsip citra menjadi bukti dinamika lahan melalui metode bi-temporal dan deret waktu padat. Normalisasi radiometrik, komposit, dan dekomposisi musiman-tren menjaga bahwa perubahan yang terdeteksi sungguh perubahan permukaan, bukan artefak atmosfer atau siklus musim. Atribusi perubahan menuntut kehati-hatian kausal dengan matriks transisi, kovariat, dan bukti kelembagaan. Sistem operasional dari titik panas karhutla hingga PRODES menunjukkan jalur penelitian menjadi layanan kebijakan. Validasi berstrata dan pelaporan ketidakpastian menjadi standar yang membedakan analisis serius dari klaim sekilas.",
+  "textbooks": [
+    "Lunetta, R. S., & Elvidge, C. D. (Eds.). (1998). Remote Sensing Change Detection: Environmental Monitoring Methods and Applications. Lewis Publishers.",
+    "Wulder, M. A., & Franklin, S. E. (Eds.). (2007). Understanding Forest Disturbance and Spatial Pattern: Remote Sensing and GIS Approaches. CRC Press.",
+    "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing (2nd ed.). CRC Press.",
+    "Jensen, J. R. (2015). Introductory Digital Image Processing: A Remote Sensing Perspective (4th ed.). Pearson.",
+    "Congalton, R. G., & Green, K. (2019). Assessing the Accuracy of Remotely Sensed Data (3rd ed.). CRC Press."
+  ],
+  "software": [
+    "Google Earth Engine",
+    "R (bfast, terra)",
+    "QGIS",
+    "Python"
+  ],
+  "competenciesId": [
+    "Mengimplementasikan algoritma deteksi perubahan yang sesuai",
+    "Membangun dan membersihkan deret waktu citra padat",
+    "Mendeteksi dan menetapkan tanggal pemutusan trajektori",
+    "Mengatribusi perubahan dengan hati-hati dan bukti transparan",
+    "Memvalidasi dan mengomunikasikan perubahan dengan ketidakpastian"
+  ],
+  "finalCompetency": "Mahasiswa mampu mendeteksi, mengatribusikan, dan melaporkan perubahan lahan dari deret waktu citra secara metodologis dan jujur terhadap ketidakpastian."
+}

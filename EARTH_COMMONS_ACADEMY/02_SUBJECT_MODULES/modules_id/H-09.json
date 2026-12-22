@@ -1,0 +1,362 @@
+{
+  "code": "H-09",
+  "title": "Environmental Policy (Kebijakan Lingkungan)",
+  "nameId": "Kebijakan Lingkungan",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 6-7",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini menelaah bagaimana kebijakan lingkungan dirumuskan, diimplementasikan, dan diperebutkan, dengan hukum serta kelembagaan Indonesia sebagai bahan utama. Mahasiswa mempelajari konsep kebijakan dan keluarga instrumen, kemudian kerangka hukum: UU No. 32 Tahun 2009 tentang perlindungan dan pengelolaan lingkungan hidup, UU No. 41 Tahun 1999 tentang kehutanan, serta moratorium konversi hutan alam primer dan lahan gambut. Analisis kelembagaan mencakup KLHK bersama dinas provinsi dan kabupaten dalam konteks desentralisasi. Proses kebijakan, kesenjangan implementasi, dan batas penegakan hukum dinilai bersama instrumen ekonomi seperti pembayaran jasa ekosistem, pajak, dan perizinan, serta penegakan hukum lingkungan termasuk gugatan warga. Hak partisipasi publik, gerakan lingkungan Indonesia, dan perjanjian internasional yang diratifikasi Indonesia melengkapi pendidikan kebijakan yang kritis.",
+  "deepIntroduction": "Kebijakan lingkungan adalah medan pertarungan nilai, kepentingan, dan kekuasaan yang dituangkan menjadi aturan: siapa boleh menggunakan sumber daya, dengan harga apa, dan atas nama pembangunan siapa. Analisisnya menuntut tiga lapis: konsep dan instrumen kebijakan (regulatif, ekonomi, sukarela), kerangka hukum yang berlaku, dan realitas implementasi di lapangan. Indonesia memiliki arsitektur hukum lingkungan yang cukup lengkap di atas kertas, dari UU No. 32 Tahun 2009 yang menetapkan asas perlindungan hingga UU No. 41 Tahun 1999 tentang kehutanan dan instrumen seperti moratorium pembukaan hutan alam primer serta lahan gambut. Namun kesenjangan antara regulasi dan praktik menjadi persoalan klasik: kapasitas penegakan terbatas, kelembagaan saling tumpang tindih akibat desentralisasi, dan kekuatan ekonomi politik yang mendorong pelanggaran.\n\nMata kuliah ini melatih mahasiswa membaca hukum bukan hanya sebagai teks melainkan sebagai praktik: bagaimana artikel UU bekerja di lapangan, bagaimana dinas lingkungan hidup daerah bekerja dengan anggaran dan personel terbatas, bagaimana gugatan hukum lingkungan dijalankan lewat lembaga bantuan hukum dan organisasi lingkungan hidup, serta bagaimana perjanjian internasional yang diratifikasi menjadi bahan perencanaan nasional. Kasus-kasus nyata menjadi bahan belajar: moratorium Inpres, gugatan perdata atas pembakaran gambut Rawa Tripa, gugatan pengujian UU Cipta Kerja oleh WALHI di Mahkamah Konstitusi, hingga ratifikasi Kerangka ASEAN tentang asap lintas batas. Mahasiswa juga belajar menulis policy brief yang akurat untuk pemerintah daerah dan menganalisis pilihan instrumen ekonomi. Pada akhirnya lulusan diharapkan menjadi pembaca kebijakan yang kritis sekaligus kontributor perumusan kebijakan yang berbasis bukti.",
+  "objectivesId": [
+    "Menjelaskan konsep kebijakan lingkungan dan keluarga instrumen",
+    "Merangkum kerangka hukum lingkungan Indonesia",
+    "Menganalisis peran kelembagaan dalam konteks desentralisasi",
+    "Mendiagnosis kesenjangan implementasi dan batas penegakan",
+    "Mengevaluasi instrumen ekonomi dan jalur penegakan hukum",
+    "Menempatkan kebijakan Indonesia dalam perjanjian internasional"
+  ],
+  "prerequisitesId": [
+    "Manajemen Lingkungan (H-02)",
+    "Analisis Dampak Lingkungan Hidup (H-03)"
+  ],
+  "conceptsId": [
+    {"term": "Instrumen kebijakan", "en": "Policy instrument", "def": "Alat kebijakan yang dipilih pemerintah untuk mengubah perilaku, mencakup regulasi, instrumen ekonomi, dan pendekatan sukarela seperti sertifikasi."},
+    {"term": "UU No. 32 Tahun 2009", "en": "Environmental Protection and Management Law", "def": "Payung hukum perlindungan dan pengelolaan lingkungan hidup Indonesia yang menetapkan asas, instrumen, hak, dan sanksi."},
+    {"term": "UU No. 41 Tahun 1999", "en": "Forestry Law", "def": "Hukum kehutanan yang mengatur kawasan hutan, hak kepemilikan, perizinan, dan tata kelola hutan Indonesia."},
+    {"term": "Moratorium hutan", "en": "Forest moratorium", "def": "Instrumen presiden yang menunda pemberian izin baru pada hutan alam primer dan lahan gambut demi menurunkan deforestasi."},
+    {"term": "KLHK", "en": "Ministry of Environment and Forestry", "def": "Kementerian yang memegang mandat perlindungan lingkungan dan kehutanan nasional beserta unit kelembagaan daerahnya."},
+    {"term": "Kesenjangan implementasi", "en": "Implementation gap", "def": "Kesenjangan antara kebijakan yang tertulis dan praktik di lapangan akibat kapasitas, insentif, dan kekuasaan yang tidak sejalan."},
+    {"term": "Penegakan hukum", "en": "Enforcement", "def": "Rangkaian pengawasan, administrasi, perdata, dan pidana yang menegakkan kewajiban lingkungan bagi pelaku usaha dan pemerintah."},
+    {"term": "Pembayaran jasa ekosistem", "en": "Payments for ecosystem services", "def": "Skema kompensasi yang membayar pengelola lahan karena menjaga jasa ekosistem seperti air, karbon, dan biodiversitas."},
+    {"term": "Penegakan hukum lingkungan lewat pengadilan", "en": "Environmental litigation", "def": "Penyelesaian sengketa lingkungan melalui pengadilan termasuk gugatan perdata organisasi lingkungan dan aksi kelompok masyarakat."},
+    {"term": "Partisipasi publik", "en": "Public participation", "def": "Hak masyarakat untuk menyampaikan pendapat atas keputusan lingkungan yang dijamin UU No. 32 Tahun 2009 beserta keterbukaan informasi."},
+    {"term": "Gerakan lingkungan", "en": "Environmental movement", "def": "Jaringan masyarakat sipil yang mendorong agenda lingkungan melalui advokasi, kampanye, dan litigasi."},
+    {"term": "Perjanjian yang diratifikasi", "en": "Ratified agreements", "def": "Konvensi internasional yang telah disetujui Indonesia melalui undang-undang ratifikasi sehingga menjadi kewajiban kebijakan nasional."}
+  ],
+  "theoriesId": [
+    "Teori siklus kebijakan: kebijakan bergerak melalui tahap agenda, perumusan, keputusan, implementasi, dan evaluasi yang saling berkaitan dan bisa meleset di setiap tahap.",
+    "Teori pilihan instrumen: pemilihan instrumen menimbang efektivitas, efisiensi, kemampuan kelembagaan, dan legitimasi politik alih-alih memilih instrumen paling sempurna secara teoretis.",
+    "Teori implementasi (top-down dan bottom-up): keberhasilan kebijakan ditentukan oleh kejelasan arah dari pusat sekaligus kemampuan pelaksana lokal menyesuaikan konteks.",
+    "Wacana modernisasi ekologis: diskursus ini menawarkan kompromi antara pertumbuhan ekonomi dengan perlindungan lingkungan lewat teknologi dan pasar, dan harus dibaca kritis atas asumsi dan batasnya.",
+    "Teori keadilan lingkungan dan partisipasi: distribusi manfaat dan beban lingkungan serta hak partisipasi masyarakat menjadi standar menilai keadilan kebijakan."
+  ],
+  "applicationsId": [
+    "Penyusunan policy brief untuk pemerintah daerah",
+    "Analisis kepatuhan bagi perusahaan dan perizinan",
+    "Dukungan advokasi dan litigasi bagi organisasi lingkungan hidup",
+    "Pelaporan komitmen internasional yang diratifikasi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Moratorium izin baru hutan alam primer dan lahan gambut",
+      "location": "Nasional (dari Inpres No. 10 Tahun 2011 hingga Inpres No. 5 Tahun 2019)",
+      "detail": "Instruksi Presiden yang pertama kali terbit 2011 menunda pemberian izin baru pada hutan alam primer dan lahan gambut, kemudian diperbarui beberapa kali hingga menjadi permanen melalui Inpres No. 5 Tahun 2019 dengan peta indikatif yang diperbarui berkala. Moratorium menjadi contoh instrumen regulatif yang berusaha menahan konversi tanpa menghapus seluruh izin eksisting. Analisisnya menunjukkan efektivitas yang bergantung pada kualitas peta, pengecualian izin, dan pengawasan implementasinya."
+    },
+    {
+      "title": "Gugatan perdata KLHK atas pembakaran gambut Rawa Tripa",
+      "location": "Rawa Tripa, Aceh (kasus PT Kallista Alam)",
+      "detail": "KLHK menuntut perusahaan perkebunan yang membakar lahan gambut di Rawa Tripa melalui gugatan perdata di Pengadilan Negeri Meulaboh yang kemudian menetapkan kewajiban pembayaran atas kerusakan lingkungan dan diperkuat sampai tingkat kasasi. Kasus ini menjadi rujukan penegakan perdata lingkungan Indonesia pada persoalan karhutla. Kasus ini juga menegaskan peran gugatan pemerintah dan organisasi lingkungan hidup dalam menagih tanggung jawab kerusakan."
+    },
+    {
+      "title": "WALHI dan litigasi pengujian UU Cipta Kerja",
+      "location": "Mahkamah Konstitusi, Jakarta (kasus 2021)",
+      "detail": "Wahana Lingkungan Hidup Indonesia (WALHI) yang berdiri sejak 1980 menjadi organisasi lingkungan hidup paling berpengalaman dalam litigasi di Indonesia, dan bersama jaringannya mengajukan pengujian UU Cipta Kerja ke Mahkamah Konstitusi pada 2021. Mahkamah menyatakan UU tersebut cacat formal dan memerintahkan perbaikan dalam batas waktu tertentu, menjadikannya preseden penting bagi kebijakan lingkungan. Kasus ini menunjukkan strategi hukum sebagai instrumen advokasi di samping kampanye publik."
+    },
+    {
+      "title": "Ratifikasi kerangka ASEAN tentang asap lintas batas",
+      "location": "Nasional dan regional ASEAN",
+      "detail": "Indonesia meratifikasi Kerangka Kerja Sama ASEAN tentang Pencemaran Kabut Asap Lintas Batas melalui undang-undang pada pertengahan 2010-an setelah bertahun-tahun tertunda. Ratifikasi ini menautkan komitmen regional dengan kebijakan nasional penanggulangan karhutla yang menjadi sumber asap lintas batas di musim El Nino. Kasus ini memperlihatkan jarak antara komitmen internasional dengan implementasi domestik."
+    }
+  ],
+  "internationalExample": "Protokol Montreal 1987 tentang zat perusak ozon menjadi perjanjian lingkungan paling sukses di dunia karena hampir seluruh negara ikut serta dan produksi zat CFC berkurang drastis dengan mekanisme pengkalaan target dan dukungan dana multilateral. Suksesnya menjadi model pembelajaran bagi rezim lingkungan lain termasuk iklim dan biodiversitas.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Konsep dan instrumen kebijakan",
+      "introId": "Memahami anatomi kebijakan dan pilihan instrumen menjadi dasar menilai desain kebijakan lingkungan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Siklus kebijakan dan tahap perumusan",
+          "explanationId": "Siklus kebijakan memandang proses dari penetapan agenda, perumusan, pengambilan keputusan, implementasi, hingga evaluasi. Setiap tahap bisa menjadi titik kegagalan: isu lingkungan bisa gagal masuk agenda karena kepentingan ekonomi, atau gagal pada implementasi karena kapasitas pelaksana. Analisis kebijakan harus menentukan pada tahap mana persoalan muncul.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Instrumen regulatif, pasar, dan sukarela",
+          "explanationId": "Instrumen regulatif seperti larangan dan perizinan memberi kepastian hukum namun butuh penegakan, instrumen pasar seperti pajak dan perdagangan memakai harga untuk mendorong perubahan, sedangkan instrumen sukarela seperti sertifikasi memandu perbaikan dengan reputasi. Tiap keluarga punya kelembagaan dan kelemahan berbeda. Pemilihan instrumen harus sesuai konteks kapasitas dan perilaku yang diarahkan.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Kriteria pemilihan instrumen",
+          "explanationId": "Pemilihan instrumen menimbang efektivitas mencapai sasaran, efisiensi biaya, kepraktisan implementasi, dan legitimasi politik. Instrumen yang ideal secara teoretis bisa gagal bila kelembagaan tidak mampu menjalankannya atau tidak diterima masyarakat. Analisis instrumen harus menyebut kriteria dan bukti yang dipakai, bukan sekadar preferensi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Koherensi kebijakan antarsektor",
+          "explanationId": "Koherensi kebijakan menuntut keselarasan antar sektor: kebijakan energi yang mendorong batu bara bisa bertabrakan dengan targets iklim, sementara kebijakan agraria bisa bertabrakan dengan konservasi. Kontradiksi antar aturan menjadi sumber kesenjangan implementasi yang sering diabaikan analisis sektoral. Audit koherensi menjadi alat praktis menemukan ketidakselarasan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Kerangka hukum Indonesia",
+      "introId": "Kerangka hukum nasional menjadi fondasi yang menentukan kewajiban, hak, dan instrumen perlindungan lingkungan.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Asas dan ketentuan UU No. 32 Tahun 2009",
+          "explanationId": "UU No. 32 Tahun 2009 menetapkan asas perlindungan, keberlanjutan, harmoni, dan keterbukaan beserta instrumen seperti AMDAL, baku mutu, dan pembayaran jasa lingkungan. UU ini juga mengatur tanggung jawab mutlak atas kerusakan serta hak masyarakat atas lingkungan yang sehat. Memahami struktur pasalnya menjadi kunci membaca kebijakan lingkungan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "UU Kehutanan No. 41 Tahun 1999",
+          "explanationId": "UU No. 41 Tahun 1999 mengatur kedaulatan negara atas kawasan hutan, perizinan kehutanan, dan keterlibatan masyarakat melalui hak pengelolaan. Sebagian ketentuannya menjadi kontroversi karena menyinggung hutan adat sebelum putusan Mahkamah Konstitusi mengakui hutan adat. Pembaruan UU Kehutanan menjadi agenda yang terus dibahas dalam debat tenurial.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Antarmuka hukum tata ruang (UU No. 26 Tahun 2007)",
+          "explanationId": "UU No. 26 Tahun 2007 tentang penataan ruang menautkan keberlanjutan dengan struktur ruang serta kewajiban kawasan rawan bencana dan kelembagaan RTRW. Hubungan antara hukum lingkungan dan tata ruang menjadi kunci karena banyak konflik lahan muncul dari ketidakselarasan perizinan dengan rencana ruang. Integrasi KRB dan fungsi lindung menjadi contoh antarmuka kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Moratorium konversi hutan alam primer dan gambut",
+          "explanationId": "Moratorium yang dimulai lewat Inpres pada 2011 dan menjadi permanen lewat Inpres No. 5 Tahun 2019 menunda pemberian izin baru pada hutan alam primer dan lahan gambut sebagai instrumen menurunkan deforestasi. Peta indikatif dan papan kerja implementasi menjadi kekuatan dan kelemahan utamanya. Analisisnya melatih mahasiswa menilai instrumen yang bekerja lewat penundaan izin alih-alih larangan mutlak.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Kelembagaan",
+      "introId": "Struktur kelembagaan menentukan siapa yang menjalankan kebijakan dan bagaimana wewenang dibagi antara pusat dan daerah.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Mandat dan struktur KLHK",
+          "explanationId": "KLHK memegang mandat perlindungan lingkungan, kehutanan, dan konservasi melalui unit unit seperti Balai Taman Nasional dan unit penegakan hukum. Kementerian ini menjadi titik koordinasi kebijakan lingkungan nasional beserta mitra internasional. Analisisnya menilai kesesuaian mandat dengan kapasitas personel dan anggaran.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Dinas lingkungan hidup provinsi dan kabupaten",
+          "explanationId": "DLH di tingkat provinsi dan kabupaten menjalankan perizinan lingkungan, pengawasan kepatuhan, dan penegakan administratif pada skala daerah. Kapasitasnya sangat bervariasi antardaerah dalam personel, anggaran, dan alat pengukuran. Variasi ini menjelaskan mengapa kepatuhan di suatu daerah jauh lebih baik dari daerah lain.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Desentralisasi dan tumpang tindih wewenang",
+          "explanationId": "Desentralisasi memindahkan wewenang lingkungan ke daerah namun juga menciptakan tumpang tindih wewenang antara provinsi, kabupaten, dan kementerian pada perizinan dan pengawasan. Ketidakjelasan wewenang memicu perizinan ganda dan lemahnya penegakan pada sumber daya yang melintasi batas administratif. Reformasi kelembagaan berusaha mengurangi tumpang tindih melalui regulasi yang lebih jelas.",
+          "misconception": "Kesalahan umum adalah menganggap desentralisasi otomatis memperbaiki pengelolaan lingkungan; tumpang tindih wewenang justru bisa memperlemah penegakan pada sumber daya lintas batas."
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Koordinasi dengan lembaga perencanaan",
+          "explanationId": "Kelembagaan lingkungan harus bekerja dengan lembaga perencanaan seperti Bappenas dan Bappeda agar kebijakan lingkungan masuk ke dokumen perencanaan dan anggaran. Koordinasi yang baik menautkan targets keberlanjutan dengan rencana pembangunan daerah. Tanpa koordinasi ini kebijakan lingkungan berdiri sendiri tanpa dukungan fiskal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Implementasi dan penegakan",
+      "introId": "Kebijakan yang baik berdiri atau jatuh pada tahap implementasi dan penegakan di lapangan.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Kesenjangan kepatuhan dan kapasitas",
+          "explanationId": "Kepatuhan di lapangan terbatas oleh kapasitas kelembagaan dalam personel, anggaran, dan alat ukur sehingga pengawasan tidak menjangkau semua pelaku. Kesenjangan ini diperparah oleh jumlah kegiatan yang banyak dan tersebar geografis. Analisisnya menuntut identifikasi prioritas wilayah dan kegiatan berisiko tinggi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Praktik pengawasan dan sanksi",
+          "explanationId": "Praktik penegakan meliputi pemeriksaan, tindakan administratif, gugatan perdata, dan penuntutan pidana yang dijalankan antar kelembagaan dengan protokol tertentu. Kualitas bukti dan data menjadi penentu keberhasilan perkara, terutama pada kerusakan lingkungan yang butuh penilaian ahli. Sanksi administratif yang tertunda atau terlalu kecil melemahkan efek jera.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Elite capture dan risiko tata kelola",
+          "explanationId": "Elite capture terjadi ketika manfaat kebijakan seperti dana desa atau izin sumber daya ditangkap oleh kelompok penguasa lokal sehingga tujuan kebijakan tergeser. Fenomena ini menjelaskan mengapa program yang dirancang baik bisa meleset di tingkat implementasi. Mitigasinya menuntut transparansi, audit partisipatif, dan kuatnya akuntabilitas publik.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Sistem monitoring dan evaluasi",
+          "explanationId": "Sistem monitoring dan evaluasi mengukur kemajuan kebijakan melalui indikator, pelaporan berkala, dan evaluasi independen. Di lingkungan, data pengukuran seperti mutu air, tutupan hutan, dan emisi menjadi dasar penilaian keberhasilan. Kelemahan sistem monitoring membuat kebijakan sulit diperbaiki karena tidak ada bukti yang terstruktur.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Instrumen ekonomi",
+      "introId": "Instrumen ekonomi menggunakan harga dan insentif untuk mengubah perilaku pelaku terhadap lingkungan.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Pembayaran jasa ekosistem",
+          "explanationId": "Pembayaran jasa ekosistem memberi kompensasi kepada pengelola lahan yang menjaga jasa seperti air bersih, karbon, atau biodiversitas. Di Indonesia kerangka pembayaran jasa lingkungan telah diakomodasi dalam UU No. 32 Tahun 2009 dan dikembangkan pada skema pembayaran jasa air serta karbon di berbagai daerah. Keberhasilan skema bergantung pada kejelasan hak, pengukuran jasa, dan mekanisme pembayaran yang transparan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pajak dan retribusi lingkungan",
+          "explanationId": "Pajak dan retribusi lingkungan seperti pajak daerah atas pemanfaatan air dan pajak kendaraan berbahan bakar fosil pada wilayah tertentu memakai harga untuk menahan eksploitasi. Instrumen ini memberi penerimaan sekaligus sinyal harga namun perlu dirancang agar tidak membebani kelompok lemah. Analisisnya menilai efektivitas sinyal harga dan penggunaan penerimaan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Sistem perizinan dan kuota",
+          "explanationId": "Perizinan dan kuota membatasi jumlah pemanfaatan melalui alokasi seperti kuota tangkapan ikan atau jatah emisi. Sistem perdagangan emisi menambah fleksibilitas dengan memungkinkan perpindahan kuota antar pelaku berbiaya rendah. Desainnya menuntut data dasar yang jujur, kapabilitas pengawasan, dan sanksi atas pelanggaran kuota.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "REDD+ dan pembayaran berbasis hasil",
+          "explanationId": "REDD+ memberi pembayaran berbasis hasil pengurangan emisi dari deforestasi dan degradasi hutan dengan tuntutan MRV yang ketat. Indonesia mengembangkan kerangka REDD+ beserta hasil kerja program nasional seperti PES gambut dan karbon di kawasan tertentu. Pembayaran berbasis hasil menuntut kejujuran baseline dan kelembagaan distribusi manfaat yang adil.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Partisipasi dan litigasi",
+      "introId": "Partisipasi masyarakat dan jalur hukum menjadi instrumen pengawasan kebijakan yang di luar arena birokrasi.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Hak partisipasi publik dalam UU No. 32 Tahun 2009",
+          "explanationId": "UU No. 32 Tahun 2009 menjamin hak masyarakat atas lingkungan yang baik dan sehat, informasi lingkungan, serta kesempatan menyampaikan pendapat dan keberatan. Ketentuan ini menjadi dasar konsultasi publik dalam AMDAL dan perizinan lingkungan. Kualitas partisipasi bergantung pada keterbukaan informasi dan mekanisme keluhan yang direspons secara terdokumentasi.",
+          "misconception": "Kesalahan umum adalah menganggap partisipasi publik sebagai formalitas yang tidak berpengaruh; UU menjamin hak berpendapat yang wajib ditindaklanjuti dalam proses keputusan."
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Litigasi lingkungan dan gugatan warga",
+          "explanationId": "Litigasi lingkungan mencakup gugatan perdata organisasi lingkungan hidup, aksi kelompok masyarakat, dan penuntutan pidana atas pelanggaran berat. Hak gugat organisasi lingkungan diatur dalam UU No. 32 Tahun 2009 dengan syarat kelembagaan tertentu. Pengalaman kasus karhutla seperti Rawa Tripa menunjukkan bahwa jalur perdata dapat menagih kerusakan yang tidak terkejar sanksi administratif.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Akses terhadap informasi dan keadilan",
+          "explanationId": "Akses terhadap informasi lingkungan dan keadilan menjadi prasyarat efektivitas partisipasi dan litigasi, mencakup dokumen perizinan, data pengukuran, dan prosedur keluhan. Prinsip Aarhus internasional menjadi rujukan praktik terbaik meski Indonesia belum menjadi pihaknya. Perbaikan akses menuntut budaya transparansi kelembagaan dan dukungan hukum bagi masyarakat.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Peran organisasi lingkungan hidup",
+          "explanationId": "Organisasi lingkungan hidup menjalankan advokasi kebijakan, kampanye publik, pemantauan kepatuhan, dan litigasi sebagai penjaga mutu kebijakan. Kapasitas organisasi menentukan efektivitas pengawasan terhadap kebijakan yang sering tertinggal di arena birokrasi. Relasi organisasi dengan negara dinamis dari kerja sama hingga konfrontasi hukum.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Gerakan dan arena internasional",
+      "introId": "Kebijakan lingkungan nasional dibentuk juga oleh gerakan sipil dan perjanjian internasional yang diratifikasi.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Sejarah gerakan lingkungan Indonesia",
+          "explanationId": "Gerakan lingkungan Indonesia berkembang sejak awal 1980-an dengan pendirian jaringan organisasi seperti WALHI, memperluas agenda dari konservasi menuju keadilan lingkungan dan tenurial. Gerakan berperan pada debat AMDAL, kehutanan, dan konflik lahan melalui advokasi dan litigasi. Memahami sejarahnya membantu mahasiswa membaca politik lingkungan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Perjanjian yang diratifikasi: CBD, UNFCCC, Ramsar, CITES",
+          "explanationId": "Indonesia menjadi pihak pada konvensi biodiversitas (CBD), kerangka kerja iklim (UNFCCC), lahan basah (Ramsar), dan perdagangan spesies (CITES) melalui proses ratifikasi undang-undang. Ratifikasi menuntut penerjemahan komitmen menjadi kebijakan nasional seperti strategi biodiversitas dan targets iklim. Analisisnya menilai jarak antara komitmen internasional dengan implementasi domestik.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Kerja sama asap lintas batas (ASEAN)",
+          "explanationId": "Pencemaran asap lintas batas menjadi agenda kerja sama ASEAN melalui kerangka kerja sama yang diratifikasi Indonesia pada pertengahan 2010-an. Kerja sama mencakup sistem peringatan, bantuan pemadam lintas negara, dan pertukaran data. Pembaruan terhadap mekanisme kerja sama terus didorong setiap musim kebakaran besar.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Difusi kebijakan global ke hukum nasional",
+          "explanationId": "Difusi kebijakan menelusuri bagaimana gagasan global seperti pembangunan berkelanjutan, ekonomi sirkular, atau perdagangan karbon masuk ke regulasi nasional melalui ratifikasi, kebijakan adaptasi, dan program pembangunan. Difusi tidak netral karena negara memilih, menerjemahkan, dan menyesuaikan instrumen dengan konteks domestik. Analisisnya menilai kecocokan instrumen global dengan kapasitas dan kebutuhan lokal.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menelusuri satu pasal UU No. 32 Tahun 2009 ke praktik",
+      "task": "Pilih satu pasal (misalnya tentang partisipasi publik atau tanggung jawab mutlak), telusuri bagaimana pasal dijalankan pada praktik perizinan dan penegakan berdasarkan regulasi turunan serta literatur, lalu tulis analisis kesenjangan implementasinya."
+    },
+    {
+      "title": "Membandingkan desain instrumen proteksi gambut",
+      "task": "Bandingkan tiga pilihan instrumen untuk proteksi lahan gambut: larangan regulatif, pembayaran jasa ekosistem, dan pembayaran berbasis hasil REDD+, tulis matriks evaluasi berdasar efektivitas, biaya, dan kelembagaan, lalu rekomendasikan kombinasi terbaik."
+    },
+    {
+      "title": "Menganalisis kasus pengadilan lingkungan",
+      "task": "Pilih satu putusan perdata lingkungan yang dipublikasikan, identifikasi dasar hukum, argumentasi pembuktiannya, dan besaran tanggung jawab, lalu tulis analisis mengapa jalur perdata dipilih dibanding sanksi administratif."
+    },
+    {
+      "title": "Menyusun policy brief mutu udara lokal",
+      "task": "Untuk satu kota Indonesia dengan isu pencemaran udara, susun policy brief dua halaman yang memuat diagnosis masalah, opsi instrumen kebijakan, dan rekomendasi untuk pemerintah daerah, dengan sumber data yang dicantumkan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan instrumen kebijakan regulatif, pasar, dan sukarela beserta kondisi kelembagaan yang cocok untuk masing-masing.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa kesenjangan implementasi dalam kebijakan lingkungan Indonesia dan mengapa kebijakan yang lengkap di atas kertas tidak otomatis efektif di lapangan?",
+      "type": "konsep"
+    },
+    {
+      "q": "Sebuah pabrik menghadapi biaya kepatuhan Rp 1 miliar per tahun. Bila probabilitas pemeriksaan 20 persen per tahun dan denda maksimum Rp 2 miliar, hitung denda yang diharapkan (expected fine) dan jelaskan implikasi desain penegakan untuk efek jera.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi efektivitas moratorium izin baru hutan alam primer dan lahan gambut sebagai instrumen regulatif, termasuk kekuatan peta indikatif dan batas kelembagaannya.",
+      "type": "esai"
+    },
+    {
+      "q": "Kaji peran organisasi lingkungan hidup seperti WALHI dalam membentuk kebijakan lingkungan Indonesia melalui advokasi dan litigasi, serta batas dan peluang pendekatan hukum sebagai instrumen perubahan.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Membaca hukum lingkungan hanya sebagai teks normatif tanpa menganalisis implementasi dan kekuasaan di lapangan.",
+    "Menilai kebijakan hanya dari kelengkapan regulasi tanpa menilai kapasitas kelembagaan penegaknya.",
+    "Menganggap desentralisasi otomatis memperbaiki pengelolaan lingkungan tanpa memeriksa tumpang tindih wewenang.",
+    "Menyamakan komitmen ratifikasi perjanjian internasional dengan implementasi domestik yang nyata.",
+    "Memperlakukan partisipasi publik sebagai formalitas administratif padahal UU menjamin hak masyarakat yang harus ditindaklanjuti."
+  ],
+  "conceptualSummary": "Kebijakan lingkungan Indonesia berdiri di atas kerangka hukum yang relatif lengkap namun menghadapi kesenjangan implementasi yang lahir dari kapasitas kelembagaan, tumpang tindih wewenang, dan kekuatan ekonomi politik. Analisis kebijakan menuntut kemampuan membaca instrumen dari regulatif hingga ekonomi berserta konteks kelembagaannya, bukan menilai desain di atas kertas semata. Litigasi lingkungan, partisipasi publik, dan gerakan masyarakat sipil menjadi saluran pengawasan yang melengkapi birokrasi, sebagaimana terbukti pada kasus-kasus pengadilan dan pengujian undang-undang. Perjanjian internasional yang diratifikasi menambah lapisan kewajiban yang harus diterjemahkan menjadi kebijakan domestik yang dapat diukur. Keterampilan inti lulusan adalah mendiagnosis kesenjangan dan merancang perbaikan kebijakan yang realistis dengan bukti.",
+  "textbooks": [
+    "Carter, N. (2018). The Politics of the Environment: Ideas, Activism, Policy (3rd ed.). Cambridge University Press.",
+    "Dryzek, J. S. (2013). The Politics of the Earth: Environmental Discourses (3rd ed.). Oxford University Press.",
+    "Conca, K., & Dabelko, G. D. (Eds.). (2010). Green Planet Blues: Four Decades of Global Environmental Politics (4th ed.). Westview Press.",
+    "Republic of Indonesia (2009). Law No. 32/2009 on Environmental Protection and Management. State Gazette of Indonesia.",
+    "Republic of Indonesia (1999). Law No. 41/1999 on Forestry. State Gazette of Indonesia."
+  ],
+  "software": [
+    "Document analysis tools",
+    "QGIS",
+    "Excel",
+    "Legal databases"
+  ],
+  "competenciesId": [
+    "Memetakan kerangka hukum lingkungan Indonesia secara akurat",
+    "Menerapkan analisis kebijakan pada instrumen nyata",
+    "Mendiagnosis kegagalan implementasi dan penegakan",
+    "Menilai instrumen ekonomi dan jalur litigasi",
+    "Mengaitkan kebijakan nasional dengan komitmen internasional"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis pembentukan, implementasi, dan penegakan kebijakan lingkungan Indonesia dengan alat analisis kebijakan yang kritis dan berbasis bukti."
+}

@@ -1,0 +1,205 @@
+     1→{
+     2→  "moduleId": "gdm-m1",
+     3→  "lessons": [
+     4→    {
+     5→      "id": "gdm-m1-l1",
+     6→      "title": "Basis Data Relasional dan Ekstensi PostGIS",
+     7→      "minutes": 30,
+     8→      "objectives": [
+     9→        "Menjelaskan mengapa basis data relasional menggantikan kumpulan berkas dalam pengelolaan data geospasial berskala besar.",
+    10→        "Menguraikan peran PostgreSQL dan ekstensi PostGIS beserta standar Simple Features SQL.",
+    11→        "Mengidentifikasi tipe geometri PostGIS dan makna SRID pada setiap geometri.",
+    12→        "Menjelaskan cara kerja indeks GiST dan alasannya dibutuhkan untuk kueri spasial.",
+    13→        "Membedakan tipe geometry dan geography serta memilih yang tepat untuk kebutuhan pengukuran."
+    14→      ],
+    15→      "prerequisites": [
+    16→        "Menyelesaikan Modul 3 jalur Dasar-dasar GIS (Sistem Koordinat)",
+    17→        "Memahami format GeoPackage berbasis SQLite dari gisf-m6-l1"
+    18→      ],
+    19→      "keyConcepts": [
+    20→        {
+    21→          "term": "Basis data relasional",
+    22→          "definition": "Kumpulan tabel yang saling terhubung melalui kunci; integritas dan akses bersama dikelola oleh sistem manajemen basis data (DBMS)."
+    23→        },
+    24→        {
+    25→          "term": "PostgreSQL",
+    26→          "definition": "DBMS relasional objek open source yang tangguh untuk beban berat; menyimpan data dalam satu klaster yang dikelola server."
+    27→        },
+    28→        {
+    29→          "term": "PostGIS",
+    30→          "definition": "Ekstensi PostgreSQL yang menambah tipe geometri, ratusan fungsi spasial berawalan ST_, dan dukungan indeks GiST sesuai standar OGC Simple Features SQL."
+    31→        },
+    32→        {
+    33→          "term": "Tipe geometri",
+    34→          "definition": "Bentuk geometri PostGIS: POINT, LINESTRING, POLYGON, varian MULTI, dan GEOMETRYCOLLECTION beserta dimensi M/Z opsional."
+    35→        },
+    36→        {
+    37→          "term": "SRID",
+    38→          "definition": "Pengenal sistem referensi spasial yang tersimpan bersama geometri; koordinat tanpa SRID yang benar tidak bermakna lokasi."
+    39→        },
+    40→        {
+    41→          "term": "Indeks GiST",
+    42→          "definition": "Struktur indeks berbasis bounding box yang membuat pencarian spasial tidak memeriksa seluruh baris tabel."
+    43→        },
+    44→        {
+    45→          "term": "Tipe geography",
+    46→          "definition": "Tipe PostGIS yang menghitung pada permukaan lengkung sferoid dengan keluaran meter, cocok untuk pengukuran lintas wilayah luas."
+    47→        }
+    48→      ],
+    49→      "sections": [
+    50→        {
+    51→          "id": "s1",
+    52→          "heading": "Mengapa Berkas Tidak Cukup",
+    53→          "level": 1,
+    54→          "contentMd": "Mengelola data geospasial dalam berkas (shapefile, GeoJSON) nyaman untuk proyek kecil, tetapi menabrak tiga dinding saat data membesar. Pertama, akses bersama: dua orang menyunting satu berkas secara bersamaan mudah saling menimpa. Kedua, integritas: DBMS menegakkan aturan (kunci primer, kunci asing, NOT NULL, CHECK) sehingga baris ganda dan kode wilayah hampa tidak lolos masuk. Ketiga, kueri: SQL menyediakan gabung, agregasi, dan transaksi yang jauh melampaui filter berkas.\n\nBasis data relasional menata data dalam tabel: baris menyimpan entitas, kolom menyimpan atribut dengan tipe tetap, kunci primer mengidentifikasi baris, dan kunci asing menautkan tabel, misalnya tabel kecamatan menautkan tabel provinsi. Relasi ini menuntut desain yang sadar (normalisasi) sehingga data tidak terduplikasi di banyak tempat dan setiap fakta hidup di satu rumah.\n\nPostgreSQL adalah DBMS relasional objek open source yang dipakai luas untuk beban berat, dari aplikasi web hingga data nasional. Data tersimpan dalam satu klaster yang dikelola server (proses postgres), aksesnya dikontrol pengguna dan hak akses (GRANT), dan setiap perubahan terekam dalam log transaksi (WAL) yang menopang pemulihan saat gangguan.\n\nKaitan Indonesia: arsip Peta RBI, pertanahan, dan tata ruang yang dipakai banyak instansi bersamaan lebih aman di basis data daripada berkas yang disalin bolak balik. UU RI No. 4 Tahun 2011 menata kelembagaan informasi geospasial nasional yang menuntut pengelolaan data yang sahih, terdokumentasi, dan dapat dipertukarkan; basis data adalah instrumen teknis untuk memenuhi tuntutan itu."
+    55→        },
+    56→        {
+    57→          "id": "s2",
+    58→          "heading": "PostgreSQL dan Ekstensi PostGIS",
+    59→          "level": 1,
+    60→          "contentMd": "PostgreSQL menyimpan data apa pun dalam tabel biasa; ia tidak tahu apa itu geometri sampai ekstensi PostGIS dipasang. Ekstensi menambah tipe data geometry, ratusan fungsi berawalan ST_, operator spasial, dan dukungan indeks GiST, sesuai standar OGC Simple Features SQL.\n\nMengaktifkan PostGIS dilakukan sekali per basis data:\n\n```sql\nCREATE EXTENSION postgis;\n```\n\nSetelah itu tabel dapat memiliki kolom geometri dengan kontrak ganda:\n\n```sql\nCREATE TABLE kecamatan (\n  id serial PRIMARY KEY,\n  nama text,\n  geom geometry(Polygon, 4326)\n);\n```\n\nKonstruksi geometry(Polygon, 4326) menetapkan dua aturan sekaligus: hanya poligon boleh masuk, dan semua geometri wajib ber-SRID 4326. Pelanggaran kontrak ditolak di pintu, bukan ditemukan belakangan.\n\nPostGIS bukan perangkat lunak peta; ia adalah mesin penyimpanan dan analisis. Perhitungan seperti irisan, buffer, dan jarak dijalankan di sisi server pada data besar tanpa menarik seluruh lapisan ke komputer klien. QGIS, GeoServer, dan skrip Python menghubungi PostgreSQL melalui koneksi (host, port, basis data, pengguna), sehingga satu sumber data melayani banyak alat sekaligus.\n\nPrinsip kunci: satu salinan data yang baik di server lebih mudah dikelola daripada puluhan salinan berkas yang versinya kabur. Basis data menjadi titik kebenaran tunggal, dan berkas hanya berperan sebagai sarana pertukaran."
+    61→        },
+    62→        {
+    63→          "id": "s3",
+    64→          "heading": "Tipe Geometri dan SRID",
+    65→          "level": 2,
+    66→          "contentMd": "PostGIS mengikuti model geometri OGC Simple Features: POINT untuk objek tanpa dimensi, LINESTRING untuk rangkaian segmen, POLYGON untuk areal yang dapat berlubang (interior ring), varian MULTI (MULTIPOINT, MULTILINESTRING, MULTIPOLYGON) yang menampung banyak potongan dalam satu baris, dan GEOMETRYCOLLECTION untuk gabungan campuran. Pilihan tipe menyerupai pemilihan geometri vektor pada gisf-m4-l1: batas kecamatan poligon, sungai garis, titik fasilitas point atau multipoint.\n\nSRID menautkan setiap geometri ke sistem referensi koordinat. Kolom geometry(Polygon, 4326) berarti setiap baris ber-SRID 4326; memasukkan geometri dengan SRID lain akan ditolak. Dua geometri hanya dapat dibandingkan secara akurat bila SRID-nya cocok; bila berbeda, gunakan ST_Transform(geom, 4326) yang menghitung ulang koordinat antar CRS di sisi server, bukan sekadar menempel label baru.\n\nDalam praktik Indonesia, satu basis data kerap menampung lapisan dengan SRID campuran: WGS84 (4326) untuk peta web, zona UTM (misalnya EPSG:32748 untuk UTM zona 48S) untuk perhitungan meter, serta proyeksi nasional di atas datum DGN95. Konsistensi didokumentasikan langsung di basis data:\n\n```sql\nCOMMENT ON COLUMN kecamatan.geom IS 'Batas kecamatan, EPSG:32748, meter';\n```\n\nBahaya klasik: geometri dengan SRID 0 (tidak didefinisikan). Ia dapat disimpan tanpa protes, tetapi perbandingan dan transformasi menjadi tidak dapat dipertanggungjawabkan karena mesin tidak tahu di mana koordinat itu berada. Aturan kerjanya tegas: definisikan SRID sejak kolom dibuat, dan tolak geometri tanpa identitas referensi."
+    67→        },
+    68→        {
+    69→          "id": "s4",
+    70→          "heading": "Indeks GiST: Jantung Kinerja Kueri Spasial",
+    71→          "level": 2,
+    72→          "contentMd": "Kueri berbandingan biasa (=, <, >) dipenuhi indeks pohon-B yang bekerja atas nilai terurut. Namun relasi spasial seperti bertumpang tindih atau berada di dalam tidak terurut pada satu garis bilangan, sehingga pohon-B tidak membantu. PostGIS memakai GiST (Generalized Search Tree) yang bekerja atas bounding box: setiap geometri direpresentasikan kotak pembatasnya, dan pohon menyusun kotak tersebut berjenjang.\n\nAkibatnya, kueri cari semua desa di dalam poligon ini tidak memeriksa ribuan baris satu per satu. Mesin menyaring cepat melalui kotak (disebut filter utama), lalu menguji geometri sebenarnya hanya pada kandidat yang lolos (filter kedua). Indeks dibuat sekali:\n\n```sql\nCREATE INDEX kecamatan_gix ON kecamatan USING GIST (geom);\n```\n\nAturan praktis: beri indeks GiST pada setiap kolom geometri yang akan dikueri, terutama tabel besar. Flag -I pada shp2pgsql dan opsi indeks pada ogr2ogr membuat indeks ini otomatis saat muat. Setelah impor data besar, jalankan ANALYZE kecamatan; agar perencana kueri (planner) memiliki statistik terkini dan memilih rencana terbaik.\n\nCara menguji: EXPLAIN di depan kueri menampilkan rencana eksekusi. Bila muncul Index Scan using kecamatan_gix, indeks dipakai; bila Seq Scan, seluruh tabel dipindai. Kinerja buruk pada tabel besar hampir selalu berarti indeks belum ada, ANALYZE belum dijalankan, atau geometri dibungkus fungsi yang melumpuhkan penggunaan indeks."
+    73→        },
+    74→        {
+    75→          "id": "s5",
+    76→          "heading": "Tipe geometry dan geography",
+    77→          "level": 3,
+    78→          "contentMd": "Kolom geometry menghitung pada bidang datar proyeksi: jarak dan luas dihitung dengan geometri euklides dalam satuan proyeksi. Bila proyeksinya meter (misalnya UTM), ST_Area mengembalikan meter persegi; bila proyeksinya derajat (4326), hasilnya derajat kuadrat yang tak bermakna fisik. Maka pola kerja yang benar: transformasikan ke CRS proyeksi yang cocok (zona UTM) sebelum menghitung, atau gunakan tipe geography.\n\nKolom geography menghitung pada permukaan lengkung sferoid: ST_Distance dan ST_Area pada tipe ini mengembalikan meter dan meter persegi sejak awal, tanpa reproyeksi. Komprominya: kumpulan fungsi lebih sedikit dan perhitungan lebih lambat, karena rumus geodesik lebih mahal daripada geometri bidang datar.\n\nKapan memakai yang mana? Untuk pengukuran lintas wilayah luas pada 4326 (jarak antar kota, luas provinsi), geography memberi jawaban yang layak tanpa harus memilih zona. Untuk analisis teknis padat perhitungan pada area lokal (overlay, buffer, pengukuran bidang), geometry pada proyeksi meter lebih cepat dan lengkap fungsinya. Banyak basis data profesional menyimpan master dalam 4326 lalu membuat view proyeksi UTM untuk kebutuhan analisis.\n\nKunci pertanggungjawaban: satuan hasil harus selalu bisa Anda sebut dengan pasti. Kueri yang menghasilkan angka 0,05 tanpa diketahui derajat atau meter adalah kueri yang gagal secara metodologi, sekecil apa pun angkanya. Laporan yang baik menyebut CRS dan satuan di sebelah setiap angka yang dikeluarkan mesin."
+    79→        },
+    80→        {
+    81→          "id": "s6",
+    82→          "heading": "Basis Data Spasial dalam Tata Kelola Data Indonesia",
+    83→          "level": 4,
+    84→          "contentMd": "Kekuatan sesungguhnya basis data spasial bukan pada kecepatan semata, melainkan pada kelembagaan data. Satu basis data PostgreSQL menjadi titik kebenaran tunggal yang diakses QGIS untuk menyunting, GeoServer untuk menyajikan, dan skrip Python untuk analisis, sehingga tidak ada lagi salinan lapisan yang versinya berbeda antar instansi.\n\nKontrol akses menjadi presisi: peran (role) dibuat per tugas, dan hak diberikan selaras: GRANT SELECT untuk pembaca, GRANT INSERT, UPDATE untuk penyunting. Integritas ditegakkan mesin: kunci asing menautkan kecamatan ke provinsi, CHECK menolak luas negatif, dan UNIQUE menolak kode wilayah ganda. Semua itu mustahil ditegakkan pada kumpulan shapefile yang berpindah tangan.\n\nDalam kerangka hukum Indonesia, penyelenggaraan informasi geospasial diatur oleh UU RI No. 4 Tahun 2011 yang menuntut data yang sahih, terdokumentasi, dan dapat dipertukarkan antar produsen. Basis data spasial adalah instrumen teknis untuk memenuhi tuntutan itu: metadata, sumber, dan tanggal muat dapat disimpan sebagai tabel pendamping, dan pertukaran antar lembaga dilayani langsung dari satu sumber tanpa menyalin berkas.\n\nSikap profesional yang dihasilkan pelajaran ini: pindahkan data kerja bersama ke basis data sejak proyek membesar; biarkan berkas untuk arsip dan pertukaran titik-ke-titik; dan perlakukan skema (struktur tabel, kendala, indeks) sebagai bagian dari metodologi yang didokumentasikan, bukan detail teknis yang disembunyikan."
+    85→        }
+    86→      ],
+    87→      "exercise": {
+    88→        "title": "Latihan: Merancang Tabel dan Indeks Spasial Pertama",
+    89→        "prompt": "Pada PostgreSQL dengan PostGIS yang sudah terpasang: (a) buat basis data latihan dan aktifkan ekstensi PostGIS; (b) buat tabel kabupaten dengan kolom id, nama, kode_bps (teks 4 karakter), dan kolom geometri poligon ber-SRID 4326; (c) tambahkan kendala integritas yang menolak nama kosong dan kode ganda; (d) buat indeks GiST pada kolom geometri; (e) jelaskan apa yang terjadi bila seseorang mencoba memasukkan poligon ber-SRID 32748 ke kolom itu, dan tindakan apa yang benar untuk memperbaikinya.",
+    90→        "hints": [
+    91→          "Kendala integritas memakai NOT NULL, UNIQUE, dan CHECK pada tingkat kolom atau tabel.",
+    92→          "Kontras yang diuji: menetapkan label SRID (ST_SetSRID) versus menghitung ulang koordinat (ST_Transform)."
+    93→        ],
+    94→        "solution": "Langkah (a): CREATE DATABASE latihan; lalu terhubung ke latihan dan jalankan CREATE EXTENSION postgis;. Langkah (b) dan (c) sekali pernyataan: CREATE TABLE kabupaten (id serial PRIMARY KEY, nama text NOT NULL, kode_bps varchar(4) NOT NULL UNIQUE, geom geometry(Polygon, 4326) NOT NULL);. NOT NULL menolak nama kosong dan UNIQUE menolak kode ganda. Langkah (d): CREATE INDEX kabupaten_gix ON kabupaten USING GIST (geom); kemudian ANALYZE kabupaten; agar planner memakai indeks. Langkah (e): INSERT geometri SRID 32748 akan ditolak karena kontrak kolom menetapkan 4326. Bila koordinatnya memang proyeksi UTM yang benar, tindakan yang benar adalah menghitung ulang koordinatnya ke 4326 dengan ST_Transform (atau menyimpannya di kolom lain dengan SRID yang tepat), bukan memaksakan label dengan ST_SetSRID: menempel label tanpa mengubah koordinat memindahkan posisi geometri secara diam dan merusak analisis."
+    95→      },
+    96→      "references": [
+    97→        "PostGIS Project. PostGIS Manual dan dokumentasi resmi: postgis.net.",
+    98→        "PostgreSQL Global Development Group. PostgreSQL Documentation: postgresql.org.",
+    99→        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+   100→        "Undang-Undang Republik Indonesia Nomor 4 Tahun 2011 tentang Informasi Geospasial.",
+   101→        "Badan Informasi Geospasial. Portal Tanah Air Indonesia: tanahair.indonesia.go.id."
+   102→      ]
+   103→    },
+   104→    {
+   105→      "id": "gdm-m1-l2",
+   106→      "title": "Muat, Kueri, dan Jaga: Data Spasial di Basis Data",
+   107→      "minutes": 35,
+   108→      "objectives": [
+   109→        "Memuat lapisan shapefile dan GeoPackage ke PostgreSQL menggunakan shp2pgsql dan ogr2ogr.",
+   110→        "Menyusun kueri SQL spasial dengan ST_Area, ST_DWithin, ST_Intersects, dan ST_Within.",
+   111→        "Melakukan spatial join dan agregasi dengan GROUP BY untuk statistik per wilayah.",
+   112→        "Menyusun kendala integritas, komentar metadata, dan pencadangan dengan pg_dump.",
+   113→        "Menerbitkan lapisan basis data melalui GeoServer tanpa menduplikasi berkas."
+   114→      ],
+   115→      "prerequisites": [
+   116→        "Menyelesaikan gdm-m1-l1 (Basis Data Relasional dan Ekstensi PostGIS)",
+   117→        "Menguasai format data dari gisf-m6-l1 dan kueri dasar dari gisf-m7-l1"
+   118→      ],
+   119→      "keyConcepts": [
+   120→        {
+   121→          "term": "shp2pgsql",
+   122→          "definition": "Pemuat shapefile ke PostgreSQL yang bekerja sebagai penghasil skrip SQL; opsi -s menetapkan SRID dan opsi -I membuat indeks GiST."
+   123→        },
+   124→        {
+   125→          "term": "ogr2ogr",
+   126→          "definition": "Konverter data vektor multiformat dari pustaka GDAL/OGR; opsi -f PostgreSQL menyalin lapisan dari berbagai format ke basis data."
+   127→        },
+   128→        {
+   129→          "term": "ST_DWithin",
+   130→          "definition": "Fungsi PostGIS yang menguji apakah dua geometri berjarak kurang dari ambang tertentu dalam satuan CRS, mendukung indeks sehingga cepat pada data besar."
+   131→        },
+   132→        {
+   133→          "term": "Spatial join SQL",
+   134→          "definition": "Gabungan tabel berdasarkan predikat spasial (ST_Within, ST_Intersects) yang diikuti agregasi GROUP BY untuk statistik per wilayah."
+   135→        },
+   136→        {
+   137→          "term": "COMMENT ON",
+   138→          "definition": "Perintah PostgreSQL untuk menyimpan metadata singkat pada tabel dan kolom langsung di dalam basis data."
+   139→        },
+   140→        {
+   141→          "term": "pg_dump",
+   142→          "definition": "Utilitas pencadangan PostgreSQL yang menuliskan basis data sebagai skrip SQL atau arsip biner untuk keperluan pemulihan."
+   143→        },
+   144→        {
+   145→          "term": "GeoServer",
+   146→          "definition": "Server yang menerbitkan lapisan dari basis data sebagai layanan WMS dan WFS sehingga banyak klien membaca satu sumber yang sama."
+   147→        }
+   148→      ],
+   149→      "sections": [
+   150→        {
+   151→          "id": "s1",
+   152→          "heading": "Memuat Data: shp2pgsql dan ogr2ogr",
+   153→          "level": 1,
+   154→          "contentMd": "Dua jalur memuat data vektor ke PostgreSQL menjadi standar praktik. shp2pgsql khusus shapefile: ia bukan pengimpor biasa, melainkan penghasil skrip SQL yang dijalankan psql.\n\n```bash\nshp2pgsql -s 32748 -I batas_kecamatan.shp public.kecamatan | psql -d latihan -U mahasiswa\n```\n\nFlag -s 32748 menetapkan SRID, -I membuat indeks GiST sekaligus, dan hasilnya dialirkan ke psql untuk dieksekusi. Varian -a menambah baris ke tabel yang sudah ada, -d mengganti isi tabel, dan -p hanya membuat struktur tanpa data.\n\nogr2ogr dari GDAL lebih umum: ia membaca shapefile, GeoPackage, GeoJSON, dan puluhan format lain, lalu menulis ke PostgreSQL:\n\n```bash\nogr2ogr -f PostgreSQL PG:'dbname=latihan user=mahasiswa' data_bersih.gpkg -nln kecamatan -lco GEOMETRY_NAME=geom -nlt PROMOTE_TO_MULTI -makevalid\n```\n\nOpsi -nln menamai tabel tujuan, -lco mengatur kolom geometri, PROMOTE_TO_MULTI menghindari galat campuran poligon tunggal dan multipoligon yang sering muncul pada data resmi, dan -makevalid memperbaiki geometri invalid saat muat.\n\nSetelah muat, verifikasi selalu:\n\n```sql\nSELECT ST_SRID(geom), COUNT(*) FROM kecamatan GROUP BY ST_SRID(geom);\n```\n\nJumlah baris yang tidak sesuai dan SRID yang tercampur adalah dua penyakit yang paling sering diselundupkan oleh berkas buruk; pemeriksaan dua baris ini menangkapnya sebelum analisis dimulai."
+   155→        },
+   156→        {
+   157→          "id": "s2",
+   158→          "heading": "Kueri SQL Spasial Dasar",
+   159→          "level": 2,
+   160→          "contentMd": "Kueri spasial PostGIS memakai fungsi berawalan ST_ di dalam SQL biasa. Menghitung luas pada CRS meter:\n\n```sql\nSELECT nama, ST_Area(geom)::numeric AS luas_m2\nFROM kecamatan WHERE ST_Area(geom) > 0;\n```\n\nPola terpenting untuk pertanyaan dalam radius adalah ST_DWithin, bukan jangan memakai ST_Distance di WHERE. Perbedaannya kinerja: ST_Distance menghitung jarak semua baris tanpa bantuan indeks, sedangkan ST_DWithin memanfaatkan indeks GiST:\n\n```sql\nSELECT nama FROM puskesmas\nWHERE ST_DWithin(geom, ST_SetSRID(ST_MakePoint(107.61, -6.91), 4326)::geography, 2000);\n```\n\nPada tipe geography ambang 2000 berarti 2.000 meter. Pada tipe geometry, kedua geometri harus berada dalam CRS proyeksi meter sehingga angka ambangnya bermakna fisik.\n\nPredikat topologi: ST_Intersects bernilai benar untuk irisan sekecil apa pun; ST_Within menuntut berada penuh di dalam; ST_Contains adalah kebalikannya; ST_Covers dan ST_CoveredBy lebih toleran terhadap geometri yang bersentuhan tepat di batas. Untuk memotong, ST_Intersection(a.geom, b.geom) mengembalikan geometri baru yang selalu dicek dengan ST_IsEmpty dan ST_Area agar irisan kosong tidak lolos sebagai temuan.\n\nKunci kejujuran metodologi: sebutkan SRID dan satuan pada setiap angka yang dilaporkan. Luas 12.000 tanpa diketahui meter persegi atau hektare adalah temuan yang tidak dapat dipakai, sekalipun perhitungannya benar."
+   161→        },
+   162→        {
+   163→          "id": "s3",
+   164→          "heading": "Spatial Join dan Agregasi per Wilayah",
+   165→          "level": 3,
+   166→          "contentMd": "Pertanyaan statistik wilayah (berapa puskesmas per kecamatan, berapa luas sawah per desa) dijawab dengan spatial join SQL: gabung dua tabel melalui predikat spasial, lalu agregasi GROUP BY.\n\n```sql\nSELECT k.nama, COUNT(p.id) AS jumlah_puskesmas\nFROM kecamatan k\nLEFT JOIN puskesmas p ON ST_Within(p.geom, k.geom)\nGROUP BY k.nama\nORDER BY jumlah_puskesmas DESC;\n```\n\nLEFT JOIN dipilih agar kecamatan tanpa puskesmas tetap muncul dengan hitung 0; INNER JOIN diam-diam menghapus kecamatan kosong, kesalahan yang nanti menyesatkan peta choropleth karena wilayah tanpa layanan justru hilang dari peta. Bila titik tepat di garis batas, ST_Within bisa gagal; ST_CoveredBy menjadi pilihan yang lebih toleran, dan keputusan predikat dinyatakan di laporan.\n\nAgregasi geometri juga mungkin: ST_Union menggabungkan poligon (dipakai bersama GROUP BY untuk membuat satu geometri per wilayah induk), sedangkan ST_Collect mengumpulkan geometri tanpa menyatukan batasnya. Untuk tabel besar, hitung union wilayah induk sekali lalu simpan dan indeks GiST, alih-alih menghitung union pada setiap permintaan.\n\nKontras dengan gisf-m7-l2: di QGIS spatial join dieksekusi per lapisan melalui alat; di basis data pola yang sama tertulis sebagai SQL yang dapat disimpan sebagai view, diuji ulang siapa pun, dan menjadi bagian dokumen metode. Reproduksibilitas yang ditanam sejak gisf-m5-l1 kini berbentuk teks SQL yang tidak dapat tercecer."
+   167→        },
+   168→        {
+   169→          "id": "s4",
+   170→          "heading": "Kualitas, Metadata, dan Dokumentasi di Dalam Basis Data",
+   171→          "level": 4,
+   172→          "contentMd": "Basis data bukan hanya penyimpan geometri, tetapi tempat mutu data ditegakkan. Kendala integritas: NOT NULL untuk kolom wajib, UNIQUE untuk kode wilayah, CHECK (luas_km2 > 0) untuk logika bisnis, dan kunci asing untuk hierarki administrasi (kecamatan menaut provinsi_id ke tabel provinsi). Kendala membuat data buruk ditolak di pintu masuk, bukan ditemukan setelah analisis selesai.\n\nMetadata hidup di dalam basis data. Cara minimal:\n\n```sql\nCOMMENT ON TABLE kecamatan IS 'Sumber: RBI BIG 2023, diunduh 20240715';\nCOMMENT ON COLUMN kecamatan.geom IS 'EPSG:32748, meter';\n```\n\nCara lengkap: tabel meta_lapisan berisi nama tabel, sumber, tanggal unduh, CRS, lisensi, dan petugas muat; tabel log_impor mencatat setiap batch (berkas asal, jumlah baris, galat). Log inilah yang menjawab pertanyaan enam bulan kemudian: angka ini berasal dari unduhan mana.\n\nPemeriksaan kualitas spasial pun SQL: geometri invalid dideteksi ST_IsValid dan diperbaiki ST_MakeValid, geometri kosong dengan ST_IsEmpty, dan duplikat geometri dengan ST_Equals. Banyak data publik Indonesia memuat invalid geometry hasil suntingan manual; membersihkannya di basis data membuat pembersihan itu menjadi skrip yang dapat diulang, bukan klik yang dilupakan.\n\nPrinsip penutup: apa yang tidak terekam di basis data akan hilang dari ingatan tim. Komentar dan log adalah README yang tidak bisa tercecer, dan keduanya ditulis saat memuat, bukan saat sudah lupa."
+   173→        },
+   174→        {
+   175→          "id": "s5",
+   176→          "heading": "Pencadangan dan Keandalan dengan pg_dump",
+   177→          "level": 5,
+   178→          "contentMd": "Kehilangan basis data adalah bencana proyek yang paling mudah dicegah. pg_dump menuliskan satu basis data menjadi berkas:\n\n```bash\npg_dump -U mahasiswa -F c -f backup_latihan.dump latihan\n```\n\nFormat -F c (custom) terkompresi dan fleksibel untuk pemulihan parsial. Pemulihan memakai pg_restore:\n\n```bash\npg_restore -U mahasiswa -d latihan_baru backup_latihan.dump\n```\n\nUntuk seluruh klaster, pg_dumpall memindahkan juga peran dan hak akses, bukan hanya data. Jadwal pencadangan menyesuaikan skala kerja: proyek aktif dicadangkan harian, arsip mingguan. Berkas cadangan diuji pulih sesekali; cadangan yang tak pernah diujicobakan adalah dugaan, bukan jaminan, karena kerusakan berkas cadangan baru terasa saat dipulihkan. Simpan salinan di media terpisah, bukan hanya di mesin yang sama dengan server.\n\nKeandalan juga berarti hak akses yang rapi: buat peran pembaca (GRANT CONNECT, GRANT USAGE ON SCHEMA public, GRANT SELECT ON ALL TABLES) untuk klien peta dan analis, pisahkan dari peran penyunting. Kredensial aplikasi web disimpan di konfigurasi server yang tidak masuk repositori publik, bukan ditanam di kode yang dibagikan.\n\nTerakhir, catat versi skema: kolom ditambah dan tipe diganti sepanjang proyek; tabel skema_versi berisi tanggal dan isi perubahan membuat pemulihan dari cadangan lama tetap dapat dipahami dan disesuaikan, bukan hanya dikembalikan mentah."
+   179→        },
+   180→        {
+   181→          "id": "s6",
+   182→          "heading": "Menyajikan Basis Data melalui GeoServer",
+   183→          "level": 6,
+   184→          "contentMd": "Basis data yang baik berhak dipakai banyak konsumen, dan GeoServer adalah jembatan standar untuk itu. GeoServer terhubung ke PostgreSQL sebagai store (New Data Source, PostGIS Database), membaca tabel dan view yang berkolom geometri, lalu menerbitkannya sebagai layer dengan layanan WMS (gambar peta) dan WFS (data fitur). Klien QGIS, peta web, dan instansi lain membaca satu sumber yang sama tanpa salinan berkas yang bisa beda versi.\n\nView SQL menjadi lapisan siap pakai: hitung kepadatan, gabungkan atribut, atau filter wilayah di basis data, lalu terbitkan view-nya. Dengan begitu logika analisis hidup di server data (dapat diaudit, dapat diuji ulang), dan GeoServer hanya menyajikan. Indeks GiST yang dibuat sejak muat membuat permintaan WFS dengan filter spasial tetap cepat pada tabel besar.\n\nKeamanan sejak koneksi: buat peran khusus GeoServer yang hanya SELECT pada schema tertentu; jangan memakai peran superuser untuk layanan publik. Konfigurasi CORS dan cache tiles dibahas pada modul Arsitektur Peta Web; di sini cukup diingat bahwa basis data yang sehat (indeks terpasang, statistik ANALYZE terkini, tabel tidak membengkak) adalah fondasi layanan peta yang cepat.\n\nTake-away: alur profesional yang lazim berbunyi: data mentah diarsip apa adanya, data kerja di PostgreSQL, data dipublikasi lewat GeoServer, dan berkas hanya untuk pertukaran titik-ke-titik. Rangkaian itu menjaga satu sumber kebenaran dari muat sampai saji."
+   185→        }
+   186→      ],
+   187→      "exercise": {
+   188→        "title": "Latihan: Muat, Kueri, dan Laporkan dengan Satuan yang Jelas",
+   189→        "prompt": "Anda menerima batas_kecamatan.shp (proyeksi UTM 48S, EPSG:32748) dan puskesmas.geojson (WGS84). Tugas: (a) muat keduanya ke basis data latihan dengan alat yang tepat, buat indeks, dan cek SRID; (b) tulis kueri luas tiap kecamatan dalam hektare; (c) tulis kueri jumlah puskesmas per kecamatan dengan LEFT JOIN spasial; (d) tulis kueri kecamatan yang memiliki puskesmas dalam radius 3 km dari titik tertentu, jelaskan pilihan ST_DWithin dan satuan ambangnya; (e) tulis perintah pencadangan dan jelaskan kenapa cadangan harus diuji pulih.",
+   190→        "hints": [
+   191→          "Data dua CRS harus dipertemukan: transformasikan salah satu dengan ST_Transform sebelum dibandingkan.",
+   192→          "Hektare = meter persegi dibagi 10.000; tulis konversi di dalam SQL, bukan di kepala."
+   193→        ],
+   194→        "solution": "(a) shp2pgsql -s 32748 -I batas_kecamatan.shp public.kecamatan | psql -d latihan; untuk puskesmas: ogr2ogr -f PostgreSQL PG:'dbname=latihan' puskesmas.geojson -nln puskesmas -lco GEOMETRY_NAME=geom; lalu samakan CRS: UPDATE puskesmas SET geom = ST_Transform(geom, 32748); dan verifikasi: SELECT ST_SRID(geom), COUNT(*) FROM puskesmas GROUP BY ST_SRID(geom); pastikan indeks GiST terpasang pada kedua tabel. (b) SELECT nama, ROUND(ST_Area(geom)/10000.0, 2) AS hektare FROM kecamatan;: kolom ber-SRID 32748 sehingga ST_AArea memberi meter persegi. (c) SELECT k.nama, COUNT(p.id) AS jumlah FROM kecamatan k LEFT JOIN puskesmas p ON ST_Within(p.geom, k.geom) GROUP BY k.nama ORDER BY jumlah DESC; LEFT JOIN menjaga kecamatan tanpa puskesmas muncul dengan jumlah 0. (d) SELECT k.nama FROM kecamatan k WHERE EXISTS (SELECT 1 FROM puskesmas p WHERE ST_DWithin(p.geom, ST_SetSRID(ST_MakePoint(107.60, -6.90), 32748), 3000));: ST_DWithin dipilih karena memakai indeks GiST, dan ambang 3000 berarti 3.000 meter karena kedua geometri ber-SRID 32748 (meter). (e) pg_dump -U mahasiswa -F c -f backup_latihan.dump latihan; cadangan diuji pulih karena cadangan yang tak teruji bisa saja korup atau tidak lengkap, dan keandalan diukur dari kemampuan memulihkan, bukan dari adanya berkas cadangan."
+   195→      },
+   196→      "references": [
+   197→        "PostGIS Project. PostGIS Manual dan dokumentasi resmi: postgis.net.",
+   198→        "PostgreSQL Global Development Group. PostgreSQL Documentation (pg_dump, pg_restore): postgresql.org.",
+   199→        "GeoServer Project. GeoServer User Manual: geoserver.org.",
+   200→        "GDAL/OGR. GDAL Documentation (ogr2ogr): gdal.org.",
+   201→        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+   202→      ]
+   203→    }
+   204→  ]
+   205→}

@@ -1,0 +1,1119 @@
+{
+ "summary": {
+  "subjects_total": 123,
+  "subjects_with_module": 123,
+  "subtopics_total_source": 4002,
+  "subtopics_explained": 4002,
+  "coverage_pct": 100.0,
+  "json_all_valid": true
+ },
+ "rows": [
+  {
+   "subject": "A-01",
+   "division": "Foundations of Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-02",
+   "division": "Foundations of Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-03",
+   "division": "Foundations of Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-04",
+   "division": "Foundations of Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-05",
+   "division": "Foundations of Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-06",
+   "division": "Foundations of Geography",
+   "src_subtopics": 31,
+   "module": "yes",
+   "subtopics": 31,
+   "explained": 31,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "A-07",
+   "division": "Foundations of Geography",
+   "src_subtopics": 34,
+   "module": "yes",
+   "subtopics": 34,
+   "explained": 34,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-01",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-02",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 31,
+   "module": "yes",
+   "subtopics": 31,
+   "explained": 31,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-03",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-04",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-05",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-06",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 31,
+   "module": "yes",
+   "subtopics": 31,
+   "explained": 31,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-07",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 36,
+   "module": "yes",
+   "subtopics": 36,
+   "explained": 36,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-08",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-09",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "D-10",
+   "division": "Geology and Earth Sciences",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-01",
+   "division": "Physical Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-02",
+   "division": "Physical Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-03",
+   "division": "Physical Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-04",
+   "division": "Physical Geography",
+   "src_subtopics": 33,
+   "module": "yes",
+   "subtopics": 33,
+   "explained": 33,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-05",
+   "division": "Physical Geography",
+   "src_subtopics": 32,
+   "module": "yes",
+   "subtopics": 32,
+   "explained": 32,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-06",
+   "division": "Physical Geography",
+   "src_subtopics": 32,
+   "module": "yes",
+   "subtopics": 32,
+   "explained": 32,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-07",
+   "division": "Physical Geography",
+   "src_subtopics": 36,
+   "module": "yes",
+   "subtopics": 36,
+   "explained": 36,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-08",
+   "division": "Physical Geography",
+   "src_subtopics": 34,
+   "module": "yes",
+   "subtopics": 34,
+   "explained": 34,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-09",
+   "division": "Physical Geography",
+   "src_subtopics": 33,
+   "module": "yes",
+   "subtopics": 33,
+   "explained": 33,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-10",
+   "division": "Physical Geography",
+   "src_subtopics": 32,
+   "module": "yes",
+   "subtopics": 32,
+   "explained": 32,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "B-11",
+   "division": "Physical Geography",
+   "src_subtopics": 33,
+   "module": "yes",
+   "subtopics": 33,
+   "explained": 33,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-01",
+   "division": "Human Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-02",
+   "division": "Human Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-03",
+   "division": "Human Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-04",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-05",
+   "division": "Human Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-06",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-07",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-08",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-09",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-10",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-11",
+   "division": "Human Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-12",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-13",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-14",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "C-15",
+   "division": "Human Geography",
+   "src_subtopics": 40,
+   "module": "yes",
+   "subtopics": 40,
+   "explained": 40,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-01",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-02",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-03",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-04",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-05",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 34,
+   "module": "yes",
+   "subtopics": 34,
+   "explained": 34,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-06",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-07",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-08",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "E-09",
+   "division": "Cartography and Map Science",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-01",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-02",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 34,
+   "module": "yes",
+   "subtopics": 34,
+   "explained": 34,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-03",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-04",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 32,
+   "module": "yes",
+   "subtopics": 32,
+   "explained": 32,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-05",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 26,
+   "module": "yes",
+   "subtopics": 26,
+   "explained": 26,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-06",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-07",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-08",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-09",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 29,
+   "module": "yes",
+   "subtopics": 29,
+   "explained": 29,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-10",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 25,
+   "module": "yes",
+   "subtopics": 25,
+   "explained": 25,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "F-11",
+   "division": "GIS and Geospatial Technology",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-01",
+   "division": "Remote Sensing",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-02",
+   "division": "Remote Sensing",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-03",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-04",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-05",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-06",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-07",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-08",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-09",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-10",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-11",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "G-12",
+   "division": "Remote Sensing",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-01",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-02",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-03",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-04",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-05",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-06",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-07",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-08",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-09",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-10",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "H-11",
+   "division": "Environmental Geography",
+   "src_subtopics": 28,
+   "module": "yes",
+   "subtopics": 28,
+   "explained": 28,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-01",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-02",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-03",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-04",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-05",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-06",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-07",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-08",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-09",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "I-10",
+   "division": "Regional and Development Geography",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-01",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-02",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-03",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-04",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-05",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-06",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-07",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-08",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-09",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-10",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-11",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "J-12",
+   "division": "Research and Professional Methods",
+   "src_subtopics": 30,
+   "module": "yes",
+   "subtopics": 30,
+   "explained": 30,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-01",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-02",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-03",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-04",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-05",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-06",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-07",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-08",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-09",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-10",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-11",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-12",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-13",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-14",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  },
+  {
+   "subject": "K-15",
+   "division": "Advanced Geography",
+   "src_subtopics": 35,
+   "module": "yes",
+   "subtopics": 35,
+   "explained": 35,
+   "coverage_pct": 100.0
+  }
+ ]
+}

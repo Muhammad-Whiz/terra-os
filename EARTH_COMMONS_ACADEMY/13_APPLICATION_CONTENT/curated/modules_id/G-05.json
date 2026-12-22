@@ -1,0 +1,404 @@
+{
+  "code": "G-05",
+  "title": "Satellite Image Interpretation (Interpretasi Citra)",
+  "nameId": "Interpretasi Citra Satelit",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2 SKS",
+  "descriptionId": "Interpretasi visual tetap menjadi keterampilan profesional inti untuk pemantauan lahan Indonesia, dan mata kuliah ini melatih mahasiswa membaca citra satelit secara sistematis. Elemen interpretasi berupa bentuk, ukuran, pola, nada, tekstur, bayangan, situs, dan asosiasi diterapkan pada komposit warna asli dan semu serta kombinasi pita terpilih. Alur kerja mencakup stratifikasi scene, desain sampling, kunci interpretasi, dan konstruksi legenda untuk penggunaan lahan dan penutupan lahan. Aplikasi mengikuti praktik Indonesia seperti tahapan fenologi padi pada sawah irigasi, tipe hutan, tekstur perkotaan, lineamen geologi, dan fitur pesisir seperti mangrove serta tambak. Kuliah ditutup dengan perancangan verifikasi lapangan, sumber kesalahan, bias interpreter, dan konsep akurasi yang dituntut interpretasi profesional.",
+  "deepIntroduction": "Membaca citra adalah keahlian yang tumbuh dari kerangka berpikir, bukan sekadar penglihatan. Elemen interpretasi, yaitu bentuk, ukuran, pola, nada, tekstur, bayangan, situs, dan asosiasi, memberi struktur bagi penganalisis untuk mengubah warna dan tekstur piksel menjadi kelas penutupan lahan yang bermakna. Mahasiswa belajar memilih kombinasi pita yang tepat: warna asli untuk konteks manusia, inframerah semu untuk vegetasi, dan resep pita khusus untuk air atau geologi. Setiap pilihan disertai alasan fisiknya sehingga keputusan interpretasi dapat dipertanggungjawabkan.\n\nKuliah ini memakai lanskap Indonesia sebagai laboratorium. Sawah irigasi Jawa menampilkan fenologi padi dari banjir, tanaman muda, hingga pematangan yang membentuk mosaik dinamis; hutan mangrove dan tambak membentuk pola pesisir yang khas; fabrik perkotaan Jabodetabek menampilkan pola atap dan jalan; dan bentang karst Gunung Sewu mengungkap lineamen serta pola drainase. Mahasiswa menyusun kunci interpretasi, merancang stratifikasi dan sampling, mendigitasi unit terinterpretasi, lalu memverifikasinya di lapangan dengan protokol dokumentasi. Penutupnya adalah pemahaman jujur tentang bias interpreter, piksel campuran, dan pelaporan akurasi yang menjadi standar kerja profesional.",
+  "objectivesId": [
+    "Menerapkan elemen interpretasi pada citra satelit",
+    "Menyusun dan menilai komposit warna asli dan semu serta kombinasi pita",
+    "Merancang alur interpretasi visual dengan stratifikasi dan sampling",
+    "Mengembangkan kunci interpretasi dan legenda untuk penggunaan serta penutupan lahan",
+    "Menafsirkan fitur pertanian, hutan, perkotaan, geologi, dan pesisir",
+    "Merencanakan verifikasi lapangan dan menilai akurasi serta sumber kesalahan"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Kartografi Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Elemen interpretasi",
+      "en": "Interpretation elements",
+      "def": "Sifat citra yang digunakan penganalisis untuk mengenali objek, meliputi bentuk, ukuran, pola, nada, tekstur, bayangan, situs, dan asosiasi."
+    },
+    {
+      "term": "Nada dan tekstur",
+      "en": "Tone and texture",
+      "def": "Nada adalah tingkat kecerahan atau warna piksel yang mencerminkan pantulan, sedangkan tekstur adalah variasi spasial nada yang terlihat halus atau kasar bergantung objek."
+    },
+    {
+      "term": "Komposit warna semu",
+      "en": "False colour composite",
+      "def": "Kombinasi pita yang menempatkan NIR ke kanal merah sehingga vegetasi tampak merah terang, mempermudah evaluasi tumbuhan dan perbedaan tipe kanopi."
+    },
+    {
+      "term": "Kombinasi pita",
+      "en": "Band combination",
+      "def": "Pilihan pita yang ditetapkan ke kanal merah, hijau, dan biru penampil untuk memunculkan fitur tertentu sesuai tujuan interpretasi."
+    },
+    {
+      "term": "Kunci interpretasi",
+      "en": "Interpretation key",
+      "def": "Dokumen panduan berisi deskripsi ciri tiap kelas beserta contoh citra dan foto lapangan yang menuntun keputusan klasifikasi visual yang konsisten."
+    },
+    {
+      "term": "Stratifikasi",
+      "en": "Stratification",
+      "def": "Pembagian scene menjadi strata homogen berdasarkan iklim, topografi, atau pola lahan agar interpretasi dan sampling lebih efisien dan akurat."
+    },
+    {
+      "term": "Verifikasi lapangan",
+      "en": "Ground truthing",
+      "def": "Pengumpulan data lapangan untuk memastikan, mengoreksi, atau melengkapi interpretasi citra dengan koordinat, foto, dan deskripsi terstruktur."
+    },
+    {
+      "term": "Piksel campuran",
+      "en": "Mixed pixel",
+      "def": "Piksel yang mencakup lebih dari satu penutupan lahan sehingga nilai spektralnya gabungan dan menjadi sumber kesalahan utama pada resolusi kasar."
+    },
+    {
+      "term": "Penggunaan lahan versus penutupan lahan",
+      "en": "Land use versus land cover",
+      "def": "Penutupan lahan menggambarkan bentuk fisik permukaan yang teramati citra, sedangkan penggunaan lahan menggambarkan fungsi manusia atasnya yang kadang hanya dapat ditebak dari citra."
+    },
+    {
+      "term": "Kelas legenda",
+      "en": "Legend class",
+      "def": "Definisi operasional tiap kategori peta beserta kriteria yang dapat diverifikasi, sehingga hasil interpretasi konsisten antar interpreter."
+    },
+    {
+      "term": "Bias interpreter",
+      "en": "Interpreter bias",
+      "def": "Kecenderungan penganalisis mengklasifikasikan area tertentu secara konsisten salah akibat pengalaman, ekspektasi, atau kelelahan, yang diukur dengan interpretasi antar interpreter."
+    }
+  ],
+  "theoriesId": [
+    "Prinsip Gestalt pengenalan pola visual",
+    "Hierarki petunjuk fotointerpretasi dalam membaca citra",
+    "Teori sampling untuk desain verifikasi",
+    "Teori skema klasifikasi untuk konstruksi legenda"
+  ],
+  "applicationsId": [
+    "Pemetaan kalender tanam padi untuk statistik pangan",
+    "Pemantauan hutan dan mangrove untuk pelaporan KLHK",
+    "Pemetaan ekspansi perkotaan untuk penelaahan rencana tata ruang",
+    "Pemetaan lineamen dan pesisir untuk studi bahaya"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Fenologi padi sawah irigasi",
+      "location": "Kabupaten Sragen dan dataran padi Jawa Tengah",
+      "detail": "Pada sawah irigasi Jawa, tahapan padi dari pembajakan basah, banjir yang memantulkan kuat, kanopi hijau dengan NIR tinggi, hingga pematangan kuning membentuk mosaik yang dapat dibaca pada citra Sentinel-2. Interpretasi visual berurutan waktu memungkinkan pemetaan musim tanam pertama dan kedua untuk mendukung statistik dan antisipasi gagal panen."
+    },
+    {
+      "title": "Mangrove dan tambak pesisir",
+      "location": "Segara Anakan, Cilacap, Jawa Tengah",
+      "detail": "Laguna Segara Anakan memperlihatkan kontras khas antara kanopi mangrove ber-NIR tinggi dan pola geometris tambak berbentuk kotak yang mudah dikenali dari tekstur dan asosiasinya. Interpretasi visual mendampingi pemantauan konversi mangrove dan rehabilitasi pesisir."
+    },
+    {
+      "title": "Bentang karst Gunung Sewu",
+      "location": "Gunung Sewu, Yogyakarta-Gunungkidul-Pacitan",
+      "detail": "Kawasan karst Gunung Sewu yang menjadi UNESCO Global Geopark menampilkan gunung karst berbentuk kerucut, dolin, dan lineamen yang terbaca jelas pada citra berbayangan. Interpretasi bentang membantu pemetaan morfologi karst untuk kelola air dan ekowisata."
+    },
+    {
+      "title": "Fabrik perkotaan Jabodetabek",
+      "location": "Jakarta dan wilayah satelitnya",
+      "detail": "Pola atap padat, jaringan jalan, kompleks industri, dan lahan kosong di Jabodetabek dapat didiferensiasi melalui tekstur, pola, dan asosiasi. Interpretasi visual memainkan peran penting dalam penelaahan kesesuaian pemanfaatan ruang terhadap RTRW."
+    }
+  ],
+  "internationalExample": "Survei hutan global menggunakan interpretasi visual terstruktur; contoh terbaik adalah kumpulan plot interpretasi visual global (Global Interpretation Sample) yang dipakai banyak peneliti untuk memvalidasi peta deforestasi dunia dari data Landsat dan Sentinel, menunjukkan bahwa interpretasi manusia yang terstruktur tetap acuan emas untuk verifikasi peta digital.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Elemen interpretasi",
+      "introId": "Elemen interpretasi adalah kosakata dasar yang membuat pembacaan citra sistematis dan dapat diaudit.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Pengenalan bentuk, ukuran, dan pola",
+          "explanationId": "Bentuk dan ukuran mengenali objek tunggal seperti stadion atau kolam, sedangkan pola mengenali susunan berulang seperti grid jalan atau blok sawah. Kombinasi keduanya sangat efektif untuk membedakan kelas manusia versus alami.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Nada dan warna sebagai petunjuk pantulan",
+          "explanationId": "Nada pada pita tunggal dan warna pada komposit mencerminkan pantulan objek. Pergeseran warna yang tidak wajar biasanya menandakan kelembapan, bayangan, atau kekeruhan.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Tekstur, bayangan, dan petunjuk topografi",
+          "explanationId": "Tekstur membedakan kanopi kasar dari rumput halus, sementara bayangan mengungkap tinggi objek dan bentuk topografi. Membaca bayangan menuntut pemahaman arah akuisisi dan sudut matahari.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Situs dan asosiasi dalam konteks",
+          "explanationId": "Situs adalah posisi objek terhadap lingkungannya, asosiasi adalah kemunculan bersama objek lain. Contohnya tambak selalu berdekatan dengan garis pantai sehingga kelasnya dipastikan lewat asosiasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Komposit dan kombinasi pita",
+      "introId": "Pemilihan kombinasi pita menentukan fitur apa yang paling mudah dibaca pada citra.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Warna asli dan keterbatasan haze",
+          "explanationId": "Komposit warna asli menampilkan dunia seperti matahari manusia dan cocok untuk konteks perencanaan, namun mudah terpengaruh haze dan keruh. Pemutihan warna pada musim hujan perlu diwaspadai.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Inframerah semu untuk vegetasi",
+          "explanationId": "Menempatkan NIR ke kanal merah membuat vegetasi sehat tampak merah terang dan area terbakar tampak gelap. Komposit ini menjadi standar pemetaan kehutanan dan pertanian.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Resep kombinasi Landsat dan Sentinel-2",
+          "explanationId": "Resep populer seperti SWIR-NIR-merah memperjelas kebakaran dan perkebunan, sedangkan pita pantai untuk perairan dangkal. Mahasiswa menyusun resep sendiri sesuai objek kajian.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Memilih kombinasi sesuai tujuan",
+          "explanationId": "Tujuan interpretasi menentukan pita: air memilih pita biru dan SWIR, vegetasi memilih NIR, urban memilih SWIR dan pan. Alasan fisik selalu menyertai pilihan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Alur kerja interpretasi",
+      "introId": "Interpretasi profesional dijalankan sebagai proses terstruktur yang dapat diaudit.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Stratifikasi scene dan sampling sistematis",
+          "explanationId": "Scene dibagi menjadi strata berdasarkan ekoregion, topografi, atau pola lahan, lalu area interpretasi dipilih sistematis. Strategi ini memangkas beban kerja tanpa mengorbankan cakupan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Kunci interpretasi dan logika keputusan",
+          "explanationId": "Kunci interpretasi menyusun pertanyaan berurutan berdasarkan elemen interpretasi hingga kelas ditetapkan. Dokumen ini menjaga konsistensi antar interpreter dan antar periode.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Desain legenda dan definisi kelas",
+          "explanationId": "Legenda disusun dengan definisi operasional yang dapat diverifikasi lapangan, mengikuti skema nasional bila ada. Ambang antar kelas yang ambigu dihindari sedini mungkin.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Digitasi dan anotasi unit terinterpretasi",
+          "explanationId": "Unit terinterpretasi didigitasi di SIG dengan atribut kelas, sumber keputusan, dan catatan ketidakpastian. Anotasi memudahkan review dan revisi oleh interpreter kedua.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Kunci pertanian dan penutupan lahan",
+      "introId": "Lanskap pertanian Indonesia menuntut pemahaman fenologi dan pola pemilik kecil.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Fenologi padi: tahap banjir, gundul, hijau",
+          "explanationId": "Tahap banjir tampak gelap kebiruan karena pantulan air, lahan terolah tampak gundul, dan kanopi hijau menaikkan NIR. Urutan waktu tiga tahap ini menjadi identitas sawah pada citra.",
+          "misconception": "Kolam ikan atau rawa banjir dapat salah dibaca sebagai sawah fase banjir; asosiasi dan pola petak menjadi kunci pembeda."
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Tanaman lahan kering dan pola perkebunan",
+          "explanationId": "Tanaman lahan kering menampilkan pola tidak seragam sesuai musim, sedangkan perkebunan besar tampak pola grid maturitas seragam. Perbedaan pola membantu memisahkan swakelola dan korporasi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Kelas hutan, semak, dan padang rumput",
+          "explanationId": "Hutan primer dan sekunder dibedakan dari tekstur kanopi dan ketinggian, semak menampilkan kanopi terputus, padang rumput halus dan merata. Konteks iklim dan intensitas gangguan membantu keputusan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Mosaik lanskap pemilik kecil",
+          "explanationId": "Lanskap petani kecil di Indonesia membentuk mosaik halus bercampur sawah, kebun, pekarangan, dan tegalan. Piksel campuran menjadi tantangan utama sehingga interpretasi visual unggul di sini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Interpretasi perkotaan, geologi, pesisir",
+      "introId": "Kelas perkotaan, geologi, dan pesisir memakai petunjuk yang berbeda dari pertanian.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Fabrik perkotaan, jalan, pola permukiman",
+          "explanationId": "Fabrik perkotaan tampak sebagai tekstur kasar campuran atap, jalan, dan vegetasi taman, dengan pola grid atau organik. Struktur jalan ar tengah menjadi petunjuk kuat identifikasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Lineamen, bentang vulkanik, drainase",
+          "explanationId": "Lineamen tampak sebagai garis lurus buatan struktur geologi, bentuk kerucut dan kaldera mengungkap vulkanisme, dan pola drainase mengikuti struktur batuan. Analisis ini mendukung studi bahaya geologi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Mangrove, tambak, perubahan garis pantai",
+          "explanationId": "Mangrove tampak kanopi kasar ber-NIR tinggi di zona intertidal, tambak berbentuk geometris, dan perubahan garis pantai terungkap dari citra multi-tanggal. Ketiganya menjadi indikator utama dinamika pesisir.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Tanda tambang dan penggalian",
+          "explanationId": "Area tambang tampak terang tergali dengan tekstur berundak dan jalan haual khusus, ditambah kolam sedimen. Identifikasi dilengkapi data izin untuk memisahkan legal dan ilegal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Desain verifikasi lapangan",
+      "introId": "Verifikasi lapangan mengubah interpretasi menjadi produk yang dapat dipertanggungjawabkan.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Verifikasi purposif versus acak",
+          "explanationId": "Verifikasi purposif memprioritaskan titik kontroversial dan batas kelas, verifikasi acak memberi estimasi akurasi statistik. Proyek serius memakai kombinasi keduanya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Strategi transek dan titik",
+          "explanationId": "Transek melintasi batas kelas memperlihatkan perubahan berurutan, titik sampling acak memberi validasi menyebar. Pilihan strategi mengikuti tujuan dan anggaran.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Protokol dokumentasi fotografi",
+          "explanationId": "Setiap titik didokumentasikan koordinat, foto horizontal, foto vertikal, dan deskripsi kelas. Standar dokumentasi memastikan data dapat dipakai ulang oleh tim lain.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Penentuan waktu sesuai musim tanam dan monsun",
+          "explanationId": "Verifikasi dijadwalkan sesuai fase tanam dan musim karena penutupan lahan tropis berubah cepat. Data lapangan yang salah musim dapat memicu kesalahan kelas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Akurasi dan kesalahan",
+      "introId": "Kesadaran akurasi membedakan interpretasi profesional dari sekadar menampakkan peta.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Bias interpreter dan efek pengalaman",
+          "explanationId": "Interpreter berbeda dapat memberi hasil berbeda pada area sama, sehingga uji antar interpreter penting. Pelatihan dan kunci interpretasi menekan bias ini.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Skala, resolusi, dan piksel campuran",
+          "explanationId": "Resolusi menentukan objek terkecil yang dapat diandalkan, piksel campuran menimbulkan ketidakpastian pada lanskap halus. Keterbatasan ini dinyatakan dalam pelaporan produk.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Sumber kesalahan awan dan haze tropis",
+          "explanationId": "Awan dan haze mengaburkan warna sehingga keputusan salah terutama pada pita tampak. Pemilihan tanggal dan komposit menjadi mitigasi utama.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Konsep akurasi dan standar pelaporan",
+          "explanationId": "Akurasi dilaporkan dengan sampel independen dan matriks konfusi, terpisah dari data pelatihan. Standar pelaporan mencantumkan desain sampel dan ketidakpastian.",
+          "misconception": "Menghitung akurasi dengan titik pelatihan yang sama adalah kesalahan fatal; verifikasi harus memakai sampel independen."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Interpretasi dataran padi Jawa lintasan musim tanam",
+      "task": "Pilih scene Sentinel-2 di dataran padi Jawa untuk tiga tanggal berbeda dalam satu musim, interpretasi tahap padi tiap tanggal, dan susun peta kalender tanam sederhana dengan legenda."
+    },
+    {
+      "title": "Perbandingan kombinasi pita untuk scene hutan-pesisir",
+      "task": "Pada scene yang memuat hutan dan pesisir, bandingkan komposit warna asli, inframerah semu, dan SWIR-NIR-merah, lalu tuliskan kelas mana yang paling mudah dibaca di tiap komposit."
+    },
+    {
+      "title": "Menyusun kunci interpretasi penutupan lokal",
+      "task": "Susun kunci interpretasi untuk 6-8 kelas penutupan lahan lokal lengkap dengan deskripsi elemen interpretasi, contoh potongan citra, dan foto lapangan bila tersedia."
+    },
+    {
+      "title": "Digitasi peta penggunaan lahan dari Sentinel-2",
+      "task": "Digitasi peta penggunaan lahan skala desa dari citra Sentinel-2 mengikuti kunci interpretasi, lalu verifikasi 15-20 titik secara purposif dan laporkan kelas yang paling sering salah."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Sebutkan delapan elemen interpretasi dan berikan contoh penerapannya pada citra sawah irigasi Jawa.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa komposit inframerah semu lebih efektif daripada warna asli untuk memetakan vegetasi dan bekas kebakaran?",
+      "type": "konsep"
+    },
+    {
+      "q": "Citra beresolusi 10 m memiliki 100 piksel per hektar; jika objek minimal harus menutup 25 piksel agar andal terdeteksi, hitung luas minimum objek tersebut dalam hektar.",
+      "type": "numerik"
+    },
+    {
+      "q": "Rancang alur kerja interpretasi visual lengkap untuk memetakan mangrove dan tambak di satu pesisir, mencakup stratifikasi, kunci, legenda, verifikasi, dan pelaporan akurasi.",
+      "type": "esai"
+    },
+    {
+      "q": "Diskusikan sumber bias pada interpretasi visual dan strategi menguranginya dalam tim interpreter yang bekerja pada lanskap mosaik kecil.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menginterpretasi tanpa kunci interpretasi sehingga keputusan kelas berubah-ubah antar sesi kerja.",
+    "Mengira warna pada komposit semu mencerminkan warna asli objek sehingga salah membaca vegetasi dan terbakar.",
+    "Mengabaikan arah bayangan dan efek topografi saat menafsirkan kelas pada lereng.",
+    "Memverifikasi hasil interpretasi dengan titik yang sama dengan data yang dipakai untuk membangun kunci.",
+    "Memetakan penggunaan lahan (fungsi) secara langsung dari penutupan lahan (bentuk fisik) tanpa dukungan informasi lapangan."
+  ],
+  "conceptualSummary": "Interpretasi citra adalah keterampilan membaca struktur visual berbekal elemen bentuk, ukuran, pola, nada, tekstur, bayangan, situs, dan asosiasi. Pemilihan kombinasi pita yang berlandaskan fisika membuat fitur kunci lebih mudah dibaca, sementara stratifikasi dan kunci interpretasi menjaga konsistensi. Lanskap Indonesia menawarkan kasus kaya dari fenologi padi, mangrove dan tambak, fabrik perkotaan, hingga karst. Verifikasi lapangan yang dirancang baik mengubah interpretasi menjadi peta yang dapat dipertanggungjawabkan. Kesadaran akurasi, bias interpreter, dan piksel campuran menjadi pembatas jujur atas kemampuan interpretasi visual.",
+  "textbooks": [
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Campbell, J. B., & Wynne, R. H. (2011). Introduction to Remote Sensing (5th ed.). Guilford Press.",
+    "Avery, T. E., & Berlin, G. L. (1992). Fundamentals of Remote Sensing and Airphoto Interpretation (5th ed.). Macmillan.",
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson.",
+    "Sabins, F. F., & Ellis, J. M. (2020). Remote Sensing: Principles, Interpretation, and Applications (4th ed.). Waveland Press."
+  ],
+  "software": [
+    "QGIS",
+    "Google Earth Pro",
+    "ERDAS Imagine",
+    "ENVI"
+  ],
+  "competenciesId": [
+    "Membaca citra dengan lancar menggunakan seluruh elemen interpretasi",
+    "Memilih kombinasi pita yang sesuai tujuan",
+    "Menyusun kunci interpretasi dan legenda yang dapat dipertahankan",
+    "Merancang dan melaksanakan kampanye verifikasi lapangan",
+    "Mengomunikasikan hasil interpretasi dengan kesadaran kesalahan"
+  ],
+  "finalCompetency": "Mahasiswa mampu menafsirkan citra satelit secara sistematis dan menghasilkan peta tematik yang terverifikasi lapangan dengan akurasi terdokumentasi."
+}

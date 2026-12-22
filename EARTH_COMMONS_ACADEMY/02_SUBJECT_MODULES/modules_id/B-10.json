@@ -1,0 +1,378 @@
+{
+  "code": "B-10",
+  "title": "Natural Hazards (Kebencanaan)",
+  "nameId": "Kebencanaan",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "Kebencanaan mengkaji proses fisik yang mengancam masyarakat serta sistem manusia yang memperbesar atau mengurangi dampaknya. Mata kuliah menetapkan definisi presisi mengenai bahaya, kerentanan, paparan, risiko, resiliensi, dan kapasitas, kemudian mengklasifikasikan bahaya geologis, hidrometeorologis, dan biologis. Metode penilaian mencakup pemetaan kerentanan (susceptibility), bahaya, kerentanan (vulnerability), dan risiko dengan pemodelan skenario. Indonesia, kepulauan paling rawan bencana di dunia pada Cincin Api Pasifik, menjadi basis kasus: tsunami Aceh 2004, gempa dan likuefaksi Palu-Donggala 2018, erupsi Merapi 2010 dan Sinabung, Krakatau 1883 serta tsunami Selat Sunda 2018, banjir Jakarta, dan kebakaran gambut serta asap lintas batas. Siklus penanggulangan bencana, sistem kelembagaan Indonesia (BNPB, UU No. 24/2007), pengurangan risiko berbasis masyarakat, dan perencanaan ruang peka bencana menutup mata kuliah.",
+  "deepIntroduction": "Bencana bukanlah acara alami semata: gempa, erupsi, atau hujan lebat hanya menjadi bencana ketika bertemu masyarakat yang rentan dan terpapar. Oleh sebab itu kebencanaan modern berdiri di persimpangan sains fisik dan sains sosial. Mahasiswa pertama-tama dilatih membedakan istilah yang sering tertukar: bahaya (hazard) adalah fenomena berpotensi merusak, paparan (exposure) adalah aset dan manusia yang berada di jalurnya, kerentanan (vulnerability) adalah kerapuhan kondisi sosial-ekonomi-fisik, dan risiko lahir dari persilangan ketiganya. Dengan kerangka ini, dua kejadian fisik identik dapat menghasilkan korban yang sangat berbeda, sebagaimana terbukti pada gempa yang sama di negara berbeda kebijakan bangunannya.\n\nKonteks Indonesia menjadikan mata kuliah ini nyaris seperti studi kasus berjalan. Negara kita berada pada pertemuan Cincin Api Pasifik dan gempa Sunda-Makassar, dengan subduksi aktif yang menghasilkan gempa besar dan tsunami seperti Aceh 2004 serta Palu 2018, sekitar 130 gunung berapi aktif yang merenggang dari Sumatra hingga Maluku, banjir perkotaan yang diperparah turunnya permukaan tanah Jakarta, dan kebakaran gambut yang asapnya melintasi perbatasan. Di sisi kelembagaan, UU No. 24/2007 dan struktur BNPB-BPBD, sistem peringatan dini InaTEWS, aplikasi InaSAFE, serta kerangka Sendai menyediakan instrumen nyata yang dianalisis dan diuji dalam kelas. Mahasiswa dituntut menguasai analisis kuantitatif pemetaan risiko sekaligus berpikir kritis tentang pemerataan dan tata kelola.",
+  "objectivesId": [
+    "Mendefinisikan bahaya, kerentanan, paparan, risiko, resiliensi, dan kapasitas secara presisi.",
+    "Mengklasifikasikan bahaya geologis, hidrometeorologis, dan biologis.",
+    "Menerapkan metode pemetaan susceptibility, bahaya, kerentanan, dan risiko.",
+    "Menganalisis kasus bencana besar Indonesia beserta pendorong fisik dan sosialnya.",
+    "Mengevaluasi siklus penanggulangan bencana, sistem BNPB, CBDRM, dan instrumen perencanaan ruang."
+  ],
+  "prerequisitesId": [
+    "Geomorfologi (B-01)",
+    "Meteorologi (B-02) atau Hidrologi (B-04)",
+    "Dasar SIG"
+  ],
+  "conceptsId": [
+    {"term": "Bahaya", "en": "Hazard", "def": "Fenomena atau proses fisik berpotensi menyebabkan kerugian jiwa, kerusakan aset, atau gangguan aktivitas pada wilayah dan periode tertentu."},
+    {"term": "Kerentanan", "en": "Vulnerability", "def": "Kondisi yang ditentukan faktor fisik, sosial, ekonomi, dan lingkungan yang membuat masyarakat atau aset mudah terdampak suatu bahaya."},
+    {"term": "Paparan", "en": "Exposure", "def": "Keberadaan manusia, properti, dan infrastruktur di wilayah yang dapat dilanda bahaya; tanpa paparan, bahaya tak menghasilkan kerugian."},
+    {"term": "Risiko", "en": "Risk", "def": "Kemungkinan kerugian yang dihasilkan persilangan bahaya, kerentanan, dan paparan, sering dinyatakan sebagai harapan kerugian per periode."},
+    {"term": "Resiliensi", "en": "Resilience", "def": "Kemampuan masyarakat atau sistem untuk menyerap dampak bencana, pulih, dan beradaptasi sehingga tidak jatuh ke tingkat kerugian yang sama."},
+    {"term": "Kapasitas penanggulangan", "en": "Coping capacity", "def": "Kemampuan menggunakan sumber daya dan keterampilan yang tersedia untuk menghadapi serta memulihkan diri dari dampak bencana."},
+    {"term": "Peta susceptibility", "en": "Susceptibility map", "def": "Peta yang memetakan kerentanan wilayah secara spasial terhadap jenis bahaya berdasarkan kondisi pengendali seperti lereng, litologi, atau drainase."},
+    {"term": "Siklus penanggulangan bencana", "en": "Disaster management cycle", "def": "Rangkaian tahap mitigasi, kesiapsiagaan, tanggap darurat, dan pemulihan yang berputar sebelum, saat, dan sesudah bencana."},
+    {"term": "Run-up tsunami", "en": "Tsunami run-up", "def": "Ketinggian maksimum air tsunami di daratan diukur dari muka laut normal, menjadi parameter utama zonasi bahaya tsunami."},
+    {"term": "Lahar", "en": "Lahar", "def": "Aliran material vulkanik dan air yang mengalir menuruni lereng gunung berapi, bahaya sekunder yang kerap terjadi lama setelah erupsi."},
+    {"term": "Magnitudo versus intensitas", "en": "Magnitude versus intensity", "def": "Magnitudo mengukur energi sumber gempa (satu nilai per gempa), intensitas mengukur getaran dirasakan di permukaan (bervariasi menurut lokasi)."},
+    {"term": "Asap lintas batas", "en": "Transboundary haze", "def": "Kabut asap kebakaran lahan dan hutan yang menyebar melewati batas negara, menjadi persoalan lingkungan regional di Asia Tenggara."}
+  ],
+  "theoriesId": [
+    "Model tekanan dan pelepasan (PAR) Wisner dkk.: bencana dihasilkan progresi kerentanan akar (akses terbatas, ideologi, sistem makro) yang bertemu bahaya sehingga risiko dapat dikurangi dengan melepaskan tekanan sosial.",
+    "Kerangka risiko = bahaya x kerentanan x paparan: risiko merupakan fungsi interaktif tiga komponen sehingga pengurangan bisa dilakukan dari sisi sosial maupun fisik.",
+    "Model siklus penanggulangan bencana: kegiatan mitigasi, kesiapsiagaan, tanggap darurat, dan pemulihan membentuk lingkar yang menekan kembali risiko setiap putaran.",
+    "Teori resiliensi: sistem yang tangguh memiliki kemampuan menyerap, pulih, dan belajar sehingga bencana berikutnya tidak menimbulkan tingkat kerugian yang sama."
+  ],
+  "applicationsId": [
+    "Penilaian risiko BNPB dan BPBD",
+    "Perencanaan jalur evakuasi dan tempat penampungan",
+    "Perencanaan ruang berbasis bahaya",
+    "Peringatan dini tsunami (InaTEWS)",
+    "Program pencegahan kebakaran gambut"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Tsunami Samudra Hindia di Aceh 2004",
+      "location": "Banda Aceh dan pantai barat Sumatra",
+      "detail": "Gempa megathrust M9.1 pada 26 Desember 2004 di lepas pantai Sumatra memicu tsunami yang meluluhlantakkan Banda Aceh dan pantai barat, menjadi bencana paling mematikan dalam sejarah Indonesia. Peristiwa ini melahirkan sistem peringatan dini InaTEWS dan memperkuat pengetahuan zonasi bahaya tsunami berbasis run-up historis. Mahasiswa mempelajari hubungan subduksi, gempa megathrust, dan run-up dari kasus ini."
+    },
+    {
+      "title": "Gempa dan likuefaksi Palu-Donggala 2018",
+      "location": "Palu dan Donggala, Sulawesi Tengah",
+      "detail": "Gempa strike-slip pada sistem Sesar Palu-Koro M7.4 menimbulkan getaran kuat plus tsunami sempit di Teluk Palu, namun yang paling mematikan adalah likuefaksi dan aliran debris di Petobo dan Balaroa yang meluluhkan permukiman. Kasus ini menunjukkan pentingnya mikrozonasi geoteknik di luar pemetaan gempa klasik. Pelajarannya adalah bahwa bahaya sekunder dapat melebihi bahaya primer."
+    },
+    {
+      "title": "Erupsi Merapi 2010 dan lahar",
+      "location": "Gunung Merapi, Jawa Tengah-DI Yogyakarta",
+      "detail": "Erupsi 2010 menghasilkan piroklastik yang menjangkau desa di selatan puncak dan memindahkan lebih dari ratusan ribu warga setelah eskalasi aktivitas yang dipantau intensif oleh BPPTKG. Setelahnya, banjir lahar pada sungai berhulu Merapi menjadi bahaya sekunder berkepanjangan yang ditangani dengan jaringan sabo. Kasus ini menjadi model integrasi pemantauan, zonasi KRB (Kawasan Rawan Bencana), dan evakuasi."
+    },
+    {
+      "title": "Kebakaran gambut dan kabut asap lintas batas",
+      "location": "Kawasan gambut Kalimantan dan Sumatra, dampak asap hingga Singapura dan Malaysia",
+      "detail": "Kebakaran lahan gambut terdegradasi pada musim kering menghasilkan asap pekat yang melintasi perbatasan dan menjadi persoalan regional Asia Tenggara. Asap lintas batas menuntut kerja sama ASEAN serta program pembasahan dan restorasi gambut nasional. Kasus ini mengajarkan bahaya hidrometeorologis-antropogenik dengan dimensi kebijakan lintas negara."
+    }
+  ],
+  "internationalExample": "Gempa Tohoku M9.0 dan tsunami 2011 di pesisir Sendai, Jepang, menunjukkan disiplin mitigasi yang mature: tanggul tinggi, desain evakuasi vertikal, dan budaya kesiapsiagaan menyelamatkan banyak jiwa meski tsunami melampaui ketinggian tanggul yang dirancang. Peristiwa ini memicu revisi analisis bahaya probabilistik Jepang dan pelajaran universal bahwa mitigasi harus mengantisipasi kejadian yang melampaui rekam historis.",
+  "topics": [
+    {
+      "topic_id": "B10-T1",
+      "titleId": "Konsep dan terminologi kebencanaan",
+      "introId": "Topik pembuka menetapkan bahasa baku kebencanaan agar analisis risiko tidak terjebak ambiguitas istilah.",
+      "subtopics": [
+        {
+          "id": "B10-T1-S1",
+          "titleId": "Definisi bahaya, kerentanan, paparan",
+          "explanationId": "Bahaya adalah proses fisik berpotensi merugikan, paparan adalah manusia dan aset di jalur bahaya, sedangkan kerentanan adalah kerapuhan kondisi yang menentukan seberapa parah dampaknya. Ketiga istilah berbeda peran: bahaya fisik bisa identik di dua tempat, tetapi kerentanan dan paparan menghasilkan dampak berbeda. Penguasaan definisi ini menjadi prasyarat semua pemetaan risiko.",
+          "misconception": "Umum keliru menyamakan bahaya (hazard) dengan bencana (disaster); bencana hanya terjadi bila bahaya bertemu kerentanan dan paparan melebihi kapasitas penanggulangan."
+        },
+        {
+          "id": "B10-T1-S2",
+          "titleId": "Persamaan risiko: bahaya x kerentanan x paparan",
+          "explanationId": "Risiko dinyatakan sebagai hasil kali tiga komponen sehingga nol di salah satu faktornya menghapus risiko: wilayah tanpa paparan tidak rugi, dan bahaya tanpa kerentanan sosial tak menjadi bencana. Rumus ini memandu strategi mitigasi, baik mengurangi bahaya fisik (pelindung) maupun menurunkan kerentanan (kebijakan sosial). Dalam praktik, tiap komponen dipetakan lalu diintegrasikan dalam peta risiko.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T1-S3",
+          "titleId": "Resiliensi dan kapasitas penanggulangan",
+          "explanationId": "Kapasitas penanggulangan (coping capacity) berbicara sumber daya untuk bertahan saat bencana, sedangkan resiliensi menjangkau kemampuan pulih dan belajar jangka panjang. Masyarakat dengan kapasitas tinggi dapat menghadapi bencana yang sama dengan kerugian lebih kecil. Pengukurannya mencakup infrastruktur, kelembagaan, ekonomi, dan modal sosial.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T1-S4",
+          "titleId": "Bencana versus keadaan darurat",
+          "explanationId": "Keadaan darurat (emergency) adalah situasi yang bisa ditangani sumber daya normal, sedangkan bencana melampaui kapasitas lokal sehingga membutuhkan bantuan eksternal dan penetapan status khusus. Perbedaan ini menentukan aktifasi kelembagaan dari BPBD hingga BNPB dan kebijakan dana darurat. Mahasiswa berlatih mengklasifikasikan kejadian pada spektrum ini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T2",
+      "titleId": "Klasifikasi bahaya",
+      "introId": "Mahasiswa memetakan taksonomi bahaya dari geologis hingga kompleks agar penilaian bisa sesuai jenis prosesnya.",
+      "subtopics": [
+        {
+          "id": "B10-T2-S1",
+          "titleId": "Geologis: gempa, vulkanik, longsor, amblesan",
+          "explanationId": "Bahaya geologis bersumber dinamika bumi: gempa tektonik, erupsi vulkanik, longsor, dan amblesan tanah. Di Indonesia, subduksi menghasilkan gempa megathrust, busur vulkanik aktif melintang Sumatra-Jawa-Nusa Tenggara, dan lereng curam tropis melahirkan longsor. Bahaya geologis diciri kejadian jarang namun berdampak besar sehingga penilaian bergantung data paleoseismik dan rekam historis.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T2-S2",
+          "titleId": "Hidrometeorologis: banjir, kekeringan, gelombang badai, tornado, kebakaran hutan dan gambut",
+          "explanationId": "Bahaya hidrometeorologis berakar atmosfer-hidrosfer dan paling sering terjadi di Indonesia: banjir sungai dan rob, kekeringan, gelombang badai, tornado lokal, serta kebakaran hutan dan gambut. Frekuensinya tinggi dan polanya musiman sehingga mitigasi berbasis prakiraan dan pengelolaan lahan sangat efektif. Statistik BNPB tahunan menempatkan hidrometeorologi sebagai kategori terbanyak kejadian.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T2-S3",
+          "titleId": "Biologis: epidemik dan pandemik",
+          "explanationId": "Bahaya biologis mencakup wabah penyakit menular dari skala lokal hingga pandemik, yang dalam kerangka Sendai masuk ranah kebencanaan. Pencemaran air pasca bencana dan penyebaran penyakit pada penampungan menjadi risiko lanjutan yang harus dikelola. Geografi berkontribusi memetakan hubungan lingkungan-populasi dan jalur penyebaran.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T2-S4",
+          "titleId": "Bahaya kompleks dan teknologi",
+          "explanationId": "Bahaya kompleks menggabungkan beberapa proses sekaligus, misalnya kebakaran gambut yang diperparah kekeringan ENSO, sementara bahaya teknologi berupa kecelakaan industri seperti limbah atau ledakan pabrik. Risiko natech muncul saat bencana alami memicu kegagalan teknologi, misalnya gempa merusak tangki bahan berbahaya. Klasifikasi kompleks menuntut analisis kaskade dan interaksi antarbahaya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T3",
+      "titleId": "Bahaya gempa dan tsunami",
+      "introId": "Topik ini menelusuri mekanisme tektonik subduksi, pengukuran gempa, pembangkitan tsunami, dan kasus besar Indonesia.",
+      "subtopics": [
+        {
+          "id": "B10-T3-S1",
+          "titleId": "Tektonik subduksi dan seismisitas Indonesia",
+          "explanationId": "Indonesia berada di pertemuan tiga lempeng besar: Indo-Australia, Pasifik, dan Eurasia, dengan zona subduksi Sunda dan busur aktif yang menghasilkan gempa dangkal kuat. Sesar besar seperti Palu-Koro dan Semangko menyimpan potensi gempa strike-slip. Pemahaman mekanisme ini melandasi pemetaan zona gempa nasional dan desain bangunan tahan gempa.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T3-S2",
+          "titleId": "Magnitudo, intensitas (MMI), dan getaran permukaan",
+          "explanationId": "Magnitudo (misal skala momen Mw) mengukur energi sumber gempa, sedangkan intensitas Modified Mercalli (MMI) menggambarkan getaran yang dirasakan di tiap lokasi. Getaran permukaan diperkuat tanah lunak (site amplification) dan arah sesar, sehingga kerusakan tidak merata menurut jarak. Pemetaan intensitas memandu perencanaan bangunan dan penilaian cepat pasca gempa.",
+          "misconception": "Kesalahan umum menganggap satu gempa memiliki satu nilai intensitas yang sama di semua tempat, padahal intensitas bervariasi menurut jarak, geologi lokal, dan kondisi bangunan."
+        },
+        {
+          "id": "B10-T3-S3",
+          "titleId": "Pembangkitan dan run-up tsunami",
+          "explanationId": "Tsunami utamanya dibangkitkan deformasi dasar laut saat gempa megathrust, merambat sebagai gelombang panjang dengan kecepatan naik di perairan dangkal, dan mencapai darat dengan run-up yang diukur dari bukti jejak air. Tinggi run-up dipengaruhi bentuk pantai, lepas pantai, dan bathimetri. Zonasi bahaya tsunami mengintegrasikan pemodelan numerik dengan bukti historis dan paleotsunami.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T3-S4",
+          "titleId": "Kasus Aceh 2004, Palu-Donggala 2018, Selat Sunda 2018",
+          "explanationId": "Aceh 2004 (M9.1) memicu tsunami antarbenua yang mengubah kebijakan kebencanaan Indonesia dan melahirkan InaTEWS. Palu 2018 (M7.4) menampilkan tsunami teluk, gempa strike-slip, dan likuefaksi masif. Tsunami Anak Krakatau Selat Sunda 2018 dibangkitkan runtuhnya lereng vulkanik tanpa gempa besar yang terasa sehingga tak ada peringatan, menunjukkan bahaya vulkanik-marine yang tak terduga.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T4",
+      "titleId": "Bahaya vulkanik",
+      "introId": "Mahasiswa mempelajari spektrum bahaya vulkanik, zonasi KRB, dan pemantauan gunung berapi Indonesia.",
+      "subtopics": [
+        {
+          "id": "B10-T4-S1",
+          "titleId": "Piroklastik, lahar, dan tephra fall",
+          "explanationId": "Piroklastik berupa aliran panjang campuran gas-abu-blok dengan kecepatan ratusan km per jam menjadi bahaya paling mematikan di dekat puncak; lahar menjadi bahaya sekunder di sungai berhulu vulkanik; tephra fall mengganggu atap, penerbangan, dan air bersih dalam radius luas. Tiap bahaya memiliki radius risiko berbeda sehingga zonasi harus terpisah per jenis. Peta KRB (Kawasan Rawan Bencana) PVMBG menetapkan zona berdasarkan skenario erupsi terbesar.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T4-S2",
+          "titleId": "Erupsi Merapi 2010 dan Sinabung",
+          "explanationId": "Merapi 2010 adalah contoh sukses pemantauan intensif dan evakuasi besar menjelang erupsi ekslosif yang menghasilkan piroklastik jauh melewati batas biasa. Sinabung menampilkan erupsi bergelombang panjang yang menahan puluhan ribu pengungsi dalam periodisasi bertahun, menyoroti beban pemulihan jangka panjang. Keduanya menjadi kasus belajar pengambilan keputusan di tengah ketidakpastian.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T4-S3",
+          "titleId": "Zonasi bahaya vulkanik dan pemantauan",
+          "explanationId": "Zonasi KRB membagi lereng menjadi zona berbahaya berdasarkan riwayat piroklastik dan lahar plus simetri topografi, sementara pemantauan memakai seismisitas, deformasi (tiltmeter, GPS), gas SO2, dan termal. BPPTKG di Merapi dan observatorium PVMBG lainnya mengoperasikan tingkat aktivitas dengan rekomendasi. Integrasi zonasi statis dengan pemantauan dinamis menentukan keputusan evakuasi.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T4-S4",
+          "titleId": "Krakatau 1883 dan runtuhnya Anak Krakatau",
+          "explanationId": "Erupsi Krakatau 1883 menghasilkan letusan kolosal yang suaranya terdengar ribuan kilometer dan tsunami yang memusnahkan pesisir Sunda, menjadi acuan studi vulkanologi global. Runtuhnya lereng Anak Krakatau pada 2018 menimbulkan tsunami Selat Sunda yang terjadi tanpa gempa besar terasa, memperlihatkan bahaya runtuhnya flank pada gunung berapi pulau. Kasus ini menuntut pemantauan geomorfologi bawah laut juga.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T5",
+      "titleId": "Banjir, kekeringan, dan gerakan massa",
+      "introId": "Topik ini membahas bahaya hidrometeorologis dan longsor yang paling sering melanda wilayah Indonesia.",
+      "subtopics": [
+        {
+          "id": "B10-T5-S1",
+          "titleId": "Banjir Jakarta dan turunnya permukaan tanah pesisir",
+          "explanationId": "Banjir Jakarta diperparah kombinasi konservasi tanah rendah di Ciliwung, penggunaan lahan hulu, rob pesisir, dan turunnya permukaan tanah (land subsidence) di bagian utara kota akibat penambahan air tanah. Perencanaan menjawabnya dengan proyek normalisasi, waduk, kolam retensi, dan pengendalian ekstraksi air tanah. Kasus ini memperlihatkan bahaya antropogenik yang menumpuk pada bahaya alami.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T5-S2",
+          "titleId": "Kerentanan longsor di dataran tinggi Indonesia",
+          "explanationId": "Longsor dangkal terjadi pada lereng curam tanah vulkanik tebal saat hujan intensif menembus ambang jenuhan, terutama pada lahan garapan dan jalan tak stabil. Pemetaan susceptibility memakai kombinasi kemiringan, litologi, penggunaan lahan, dan jarak sesar dengan analisis overlay berbobot atau model statistik. BPBD menggunakan peta ini untuk peringatan dini dan pengalihan pembangunan.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T5-S3",
+          "titleId": "Kekeringan, kebakaran gambut, dan kabut asap",
+          "explanationId": "Kekeringan musiman yang diperparah ENSO mengeringkan gambut terdrainase sehingga mudah terbakar dan menghasilkan kabut asap lintas batas. Pengelolaan mencakup pembasahan kanal, restorasi hidrologi, moratorium konversi, dan kelembagaan karhutla. Kasus 2015 menjadi titik belajar utama riset kebakaran gambut Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T5-S4",
+          "titleId": "Bahaya amblesan karst",
+          "explanationId": "Amblesan dan sinkhole pada kawasan karst terjadi saat bawah permukaan gugur karena air menurunkan perekat sedimen di atas rongga batu gamping. Pengembangan permukiman di atas karst aktif memperbesar risiko, seperti terdokumentasi pada kawasan karst Jawa. Pemetaan bahaya karst memakai data geofisika, hidrologi, dan inventaris sinkhole historis.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T6",
+      "titleId": "Metode penilaian bahaya dan risiko",
+      "introId": "Mahasiswa belajar teknik pemetaan susceptibility hingga risiko serta model probabilistik dan partisipatif.",
+      "subtopics": [
+        {
+          "id": "B10-T6-S1",
+          "titleId": "Pemetaan susceptibility, bahaya, kerentanan, risiko",
+          "explanationId": "Susceptibility memetakan kerentanan wilayah berdasarkan kondisi pengendali tanpa melihat waktu, peta bahaya menambahkan probabilitas dan intensitas per periode ulang, peta kerentanan menyusun indikator sosial-ekonomi-fisik, dan peta risiko mengintegrasikan semuanya. Rangkaian ini menjadi alur standar penilaian yang dipakai BNPB dan BPBD. Tiap lapisan punya sumber data dan validasi tersendiri.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T6-S2",
+          "titleId": "Pemodelan skenario dan probabilistik",
+          "explanationId": "Analisis skenario menghitung dampak kejadian spesifik (misal tsunami M9.0) untuk perencanaan evakuasi, sedangkan analisis probabilistik mengintegrasikan seluruh distribusi kejadian menjadi kurva exceedance kerugian tahunan. PSHA untuk gempa dan pemodelan Monte Carlo untuk banjir-tsunami adalah contoh standar. Kedua pendekatan saling melengkapi dalam perencanaan infrastruktur dan asuransi.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T6-S3",
+          "titleId": "Mikrozonasi dan basis data paparan",
+          "explanationId": "Mikrozonasi menurunkan skala analisis ke level kota atau kelurahan dengan memasukkan kondisi tanah lokal, likuefaksi, dan amplifikasi, seperti dilakukan untuk Jakarta dan Palu. Basis data paparan memuat inventaris bangunan, penduduk, dan infrastruktur dengan atribut kerentanan yang menjadi bahan perhitungan risiko kuantitatif. Kualitas data paparan sering menjadi penghambat utama akurasi risiko.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T6-S4",
+          "titleId": "InaSAFE dan penilaian partisipatif",
+          "explanationId": "InaSAFE adalah plugin QGIS sumber terbuka yang menghitung dampak skenario bencana dengan memadukan peta bahaya dan data paparan, dikembangkan dari kolaborasi Indonesia-Australia. Penilaian partisipatif melibatkan masyarakat memetakan riwayat bencana, kapasitas, dan kebutuhan sehingga menghasilkan pengetahuan lokal yang tidak tampak di data formal. Kombinasi keduanya menaikkan keandalan dan legitimasi peta risiko.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T7",
+      "titleId": "Siklus penanggulangan bencana dan kelembagaan",
+      "introId": "Topik ini memetakan kelembagaan dan instrumen penanggulangan bencana Indonesia beserta kerangka internasional.",
+      "subtopics": [
+        {
+          "id": "B10-T7-S1",
+          "titleId": "Mitigasi, kesiapsiagaan, tanggap, pemulihan",
+          "explanationId": "Mitigasi mengurangi dampak melalui kerja fisik dan kebijakan, kesiapsiagaan menyiapkan kapasitas tanggap, tanggap darurat menyelamatkan jiwa saat kejadian, dan pemulihan membangun kembali lebih baik. Investasi mitigasi biasanya jauh lebih hemat daripada biaya pemulihan, sehingga kebijakan modern menekan porsi tanggap darurat. Siklus berputar dan tiap tahap mengisi kapasitas tahap berikutnya.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T7-S2",
+          "titleId": "UU No. 24/2007 dan struktur BNPB-BPBD",
+          "explanationId": "Undang-Undang No. 24 Tahun 2007 tentang Penanggulangan Bencana menjadi payung hukum yang membentuk BNPB di pusat dan BPBD di daerah, menggantikan rezim kebakaran-kurangyame lama. Struktur ini menetapkan kewenangan pra-bencana, saat bencana, dan pascabencana termasuk penetapan status bencana. Mahasiswa menganalisis efektivitas kelembagaan pada kasus nyata seperti tanggap Palu 2018.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T7-S3",
+          "titleId": "Sistem peringatan dini (InaTEWS)",
+          "explanationId": "InaTEWS (Indonesian Tsunami Early Warning System) menggabungkan sensor seismik, buoy, tide gauge, dan GPS geodesi untuk mendeteksi gempa potensi tsunami dan menyiarkan peringatan melalui BMKG ke BPBD dan masyarakat. Sistem menjadi belajar dari tsunami Aceh 2004 yang menelan puluhan ribu korban tanpa peringatan. Efektivitas akhirnya bergantung rantai peringatan terakhir: siren, komunikasi, dan perilaku evakuasi masyarakat.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T7-S4",
+          "titleId": "Kerangka internasional (Sendai)",
+          "explanationId": "Kerangka Sendai untuk Pengurangan Risiko Bencana 2015-2030 menetapkan empat prioritas: memahami risiko, memperkuat tata kelola, berinvestasi pada resiliensi, dan memperbaiki kesiapsiagaan-pemulihan. Indonesia mengintegrasikan Sendai ke dalam kebijakan nasional dan targetnya terukur pada indikator risiko global. Mahasiswa menilai keselarasan program Indonesia dengan prioritas Sendai.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B10-T8",
+      "titleId": "DRM berbasis masyarakat dan perencanaan ruang",
+      "introId": "Topik penutup membahas keterlibatan masyarakat dan integrasi bahaya ke perencanaan ruang sebagai instrumen pengurangan risiko jangka panjang.",
+      "subtopics": [
+        {
+          "id": "B10-T8-S1",
+          "titleId": "Pengurangan risiko berbasis masyarakat (CBDRM)",
+          "explanationId": "CBDRM menempatkan masyarakat sebagai aktor utama yang memetakan bahaya lokal, mengidentifikasi kapasitas, dan menyusun rencana aksi berbasis pengetahuan lokal. Pendekatan ini menghasilkan kepatuhan lebih tinggi daripada program top-down karena rencananya lahir dari masyarakat itu sendiri. Pengalaman pasca-tsunami Aceh dan Karangasem Bali menjadi rujukan CBDRM Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T8-S2",
+          "titleId": "Perencanaan evakuasi dan simulasi",
+          "explanationId": "Perencanaan evakuasi menetapkan jalur, titik kumpul, dan estimasi waktu tempuh berdasarkan pemodelan bahaya dan demografi, lalu diuji melalui simulasi berkala. Simulasi seperti tsunami drill di pesisir Padang dan Sidemen Palu mengekspos celah kelembagaan sebelum kejadian nyata. Perawatan sarana evakuasi dan pendidikan berkelanjutan menjadi penentu keberhasilan.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T8-S3",
+          "titleId": "Perencanaan ruang peka bahaya (RTRW)",
+          "explanationId": "RTRW mengintegrasikan peta bahaya ke pola ruang: zona rawan bencana ditetapkan sebagai kawasan lindung atau tertentu, menolak pembangunan baru di zona bahaya tinggi dan mengatur pembangunan di zona bahaya sedang. Kebijakan ini menekan paparan dalam jangka panjang sebelum kejadian berikutnya. Mahasiswa menganalisis kesesuaian pola ruang terhadap peta bahaya pada satu kasus RTRW kota pesisir.",
+          "misconception": null
+        },
+        {
+          "id": "B10-T8-S4",
+          "titleId": "Build back better dan resiliensi",
+          "explanationId": "Build back better memandu pemulihan pasca bencana untuk membangun kembali lebih aman, lebih efisien, dan lebih adil daripada sebelumnya, seperti relokasi Palu ke zona aman dan pembangunan kembali Aceh dengan standar tsunami-ready. Pemulihan gagal bila hanya mengembalikan kerentanan lama di lokasi bahaya sama. Indikator keberhasilan mencakup mutu bangunan, kapasitas sosial, dan tata kelola yang lebih baik.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pemetaan susceptibility longsor dengan overlay berbobot",
+      "task": "Kumpulkan lapisan kemiringan, litologi, penggunaan lahan, dan jarak sesar di satu wilayah dataran tinggi, tetapkan bobot berdasar literatur, jalankan weighted overlay di QGIS atau ArcGIS, validasi hasil dengan lokasi longsor historis, lalu tulis laporan metode dan keterbatasan."
+    },
+    {
+      "title": "Pemodelan inundasi banjir sungai",
+      "task": "Buat model banjir 1D-2D sederhana dengan HEC-RAS untuk satu sungai berdata debit periode ulang 25 tahun, petakan luas inundasi, lalu padukan dengan data bangunan untuk menghitung paparan dan jumlah bangunan berpotensi terdampak."
+    },
+    {
+      "title": "Analisis dampak skenario dengan InaSAFE",
+      "task": "Gunakan peta bahaya tsunami (atau banjir) dan data OSM bangunan-penduduk untuk menjalankan analisis dampak InaSAFE, interpretasikan hasil per kelurahan, dan usulkan prioritas rencana evakuasi berbasis hasil analisis."
+    },
+    {
+      "title": "Audit jalur evakuasi masyarakat",
+      "task": "Di satu kelurahan pesisir atau lereng, audit jalur evakuasi: panjang, hambatan, titik kumpul, kapasitas penampungan, dan kesadaran warga, lalu susun rencana aksi perbaikan bersama masyarakat dan presentasikan ke BPBD lokal."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan bahaya, kerentanan, dan paparan, lalu tunjukkan mengapa wilayah dengan bahaya tinggi belum tentu berisiko tinggi.", "type": "konsep"},
+    {"q": "Analisis kasus likuefaksi Palu-Donggala 2018: bandingkan peran proses fisik (gempa, tanah, likuefaksi) dengan faktor sosial (pemukiman, kelembagaan) dalam menentukan korban jiwa.", "type": "esai"},
+    {"q": "Sebuah sungai memiliki debit periode ulang 25 tahun sebesar 480 m3/detik. Hitung peluang terlampaui tahunannya dan peluang tidak terlampaui dalam 5 tahun berturut-turut.", "type": "numerik"},
+    {"q": "Jelaskan perbedaan magnitudo dan intensitas gempa serta mengapa pemetaan intensitas lebih relevan untuk perencanaan bangunan daripada magnitudo.", "type": "konsep"},
+    {"q": "Evaluasi efektivitas sistem peringatan dini InaTEWS pada tsunami Anak Krakatau 2018 dan susun rekomendasi perbaikan rantai peringatan dari sensor hingga perilaku masyarakat.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Mencampuradukkan istilah bahaya (hazard) dan bencana (disaster), padahal bencana baru terjadi bila bahaya bertemu kerentanan dan paparan.",
+    "Menganggap satu gempa memiliki satu nilai intensitas di semua lokasi, padahal intensitas bervariasi menurut jarak, geologi, dan kondisi bangunan.",
+    "Menyusun peta risiko hanya dari peta bahaya tanpa mengintegrasikan data paparan dan kerentanan sosial.",
+    "Menggunakan peta susceptibility sebagai peta bahaya, padahal susceptibility tidak menyertakan probabilitas dan periode ulang.",
+    "Mengukur efektivitas peringatan dini hanya dari kinerja sensor, padahal kegagalan biasanya ada di rantai terakhir: komunikasi dan perilaku evakuasi masyarakat."
+  ],
+  "conceptualSummary": "Kebencanaan membaca bencana sebagai hasil persilangan bahaya fisik, kerentanan sosial, dan paparan, sehingga pengurangan risiko bisa dilakukan dari sisi sains maupun kebijakan. Klasifikasi bahaya geologis, hidrometeorologis, dan biologis memandu pemilihan metode penilaian yang tepat, dari pemetaan susceptibility hingga analisis probabilistik dan mikrozonasi. Kasus Indonesia seperti tsunami Aceh 2004, likuefaksi Palu 2018, erupsi Merapi 2010, dan kebakaran gambut lintas batas menyediakan basis empiris yang kaya untuk menguji kerangka teori. Siklus penanggulangan bencana, kelembagaan BNPB-BPBD berdasarkan UU No. 24/2007, sistem InaTEWS, dan kerangka Sendai menyusun arsitektur tata kelola. Pada akhirnya, integrasi bahaya ke perencanaan ruang dan CBDRM menjadi kunci menekan risiko jangka panjang sebelum bencana berikutnya terjadi.",
+  "textbooks": [
+    "Smith, K. and Petley, D. N. (2009). Environmental Hazards: Assessing Risk and Reducing Disaster. Routledge.",
+    "Wisner, B., Blaikie, P., Cannon, T. and Davis, I. (2004). At Risk: Natural Hazards, People's Vulnerability and Disasters. Routledge.",
+    "Bryant, E. (2005). Natural Hazards. Cambridge University Press.",
+    "Cutter, S. L. (1993). Living with Risk: The Geography of Technological Hazards. Edward Arnold."
+  ],
+  "software": [
+    "ArcGIS",
+    "QGIS",
+    "InaSAFE",
+    "HEC-RAS",
+    "R"
+  ],
+  "competenciesId": [
+    "Membedakan bahaya, kerentanan, paparan, dan risiko secara operasional",
+    "Memproduksi peta susceptibility dan risiko dengan SIG",
+    "Menafsirkan kejadian bencana Indonesia secara ilmiah",
+    "Merancang tindakan pengurangan risiko berbasis masyarakat",
+    "Mengintegrasikan pengetahuan bahaya ke perencanaan ruang"
+  ],
+  "finalCompetency": "Mahasiswa mampu menilai dan memetakan risiko bencana secara kuantitatif serta merumuskan strategi pengurangan risiko yang terintegrasi ke kelembagaan dan perencanaan ruang Indonesia."
+}

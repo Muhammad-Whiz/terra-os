@@ -1,0 +1,197 @@
+{
+  "code": "C-07",
+  "title": "Agricultural Geography",
+  "nameId": "Geografi Pertanian",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Pertanian mengkaji sistem pertanian, relasi agraria, dan lanskap pertanian. Mata kuliah ini menggunakan klasifikasi Whittlesey untuk menempatkan sistem Indonesia seperti sawah dengan irigasi subak Bali, ladang berpindah, dan kompleks perkebunan kecil-besar. Bahasan mencakup relasi agraria dan UUPA 1960, sistem sawah dan irigasi, pertanian berpindah, perkebunan sawit dan kakao, modernisasi dan revolusi hijau, alih fungsi lahan sawah, serta kebijakan ketahanan pangan dan kesesuaian lahan FAO. Mahasiswa berlatih klasifikasi kapabilitas lahan, pemetaan kalender tanam berbasis NDVI, dan analisis kesesuaian lahan. Kompetensi diarahkan pada kemampuan membaca sistem pertanian secara spasial, menilai isu agraria dan konversi lahan, serta mengevaluasi kebijakan pertanian Indonesia.",
+  "deepIntroduction": "Pertanian adalah lanskap terbesar yang manusia bentuk: hampir separuh permukaan daratan yang digunakan manusia dialokasikan untuk pertanian, dan di Indonesia sawah, kebun, dan ladang membentuk wajah pedesaan dari Sabang sampai Papua. Geografi Pertanian membaca lanskap ini sebagai hasil interaksi sistem teknis, relasi agraria, dan pasar. Klasifikasi Whittlesey menempatkan Indonesia pada persimpangan sistem yang kaya: sawah intensif dengan irigasi subak di Bali yang diakui UNESCO, ladang berpindah di Kalimantan dan Sumatera, dan kompleks perkebunan sawit yang menjadi penyumbang ekspor terbesar. Setiap sistem membawa logika berbeda tentang waktu, tenurial, dan lingkungan, sehingga membaca sistem pertanian berarti membaca masyarakat yang hidup di dalamnya.\nMata kuliah ini berangkat dari klasifikasi sistem dunia, lalu masuk ke relasi agraria Indonesia melalui UUPA 1960 dan dualisme petani kecil dengan perkebunan besar. Teknis pengelolaan sawah, subak, dan irigasi dipelajari bersama dinamika ladang berpindah dan isu karhutla, kemudian modernisasi revolusi hijau dan mekanisasi dibahas dengan data intensifikasi tanam. Bagian akhir menyentuh persoalan paling urgen: alih fungsi lahan sawah di pinggiran kota, kebijakan LP2B, food estate, peran Bulog, dan adaptasi iklim. Keterampilan praktis mencakup klasifikasi kapabilitas lahan, kerangka evaluasi kesesuaian FAO, dan pemetaan musim tanam dengan NDVI, sehingga mahasiswa siap berkontribusi pada perencanaan pertanian dan ketahanan pangan.",
+  "objectivesId": [
+    "Mengklasifikasikan sistem pertanian dunia dan menempatkan sistem Indonesia",
+    "Menganalisis relasi agraria dan dualisme petani kecil dengan perkebunan",
+    "Menjelaskan sistem sawah, subak, irigasi, dan ladang berpindah",
+    "Menilai dampak modernisasi dan revolusi hijau terhadap lanskap pertanian",
+    "Memantau alih fungsi lahan dan menerapkan kebijakan LP2B",
+    "Menerapkan analisis kapabilitas dan kesesuaian lahan FAO untuk perencanaan"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Dasar-Dasar Geografi Fisik"
+  ],
+  "conceptsId": [
+    {"term": "Pertanian berpindah", "en": "Swidden agriculture", "def": "Sistem bertani dengan membuka lahan, membakar, menanam beberapa musim, lalu meninggalkan lahan untuk pemulihan hutan dalam masa bera jangka panjang."},
+    {"term": "Sawah", "en": "Sawah", "def": "Sistem budidaya padi di lahan tergenang terkelola dengan pembibitan, penanaman, dan pengaturan air, menjadi tulang punggung pangan Indonesia."},
+    {"term": "Subak", "en": "Subak", "def": "Sistem irigasi dan organisasi petani Bali yang mengelola pembagian air dan kalender tanam secara komunal, diakui UNESCO sebagai lanskap budaya."},
+    {"term": "Intensitas tanam", "en": "Cropping intensity", "def": "Rasio jumlah panen per tahun terhadap luas lahan yang menunjukkan seberapa intensif lahan dimanfaatkan, misalnya IP100 hingga IP300."},
+    {"term": "Alih fungsi lahan", "en": "Alih fungsi lahan", "def": "Perubahan penggunaan lahan sawah menjadi hunian, industri, atau infrastruktur yang mengurangi basis lahan pangan nasional."},
+    {"term": "Skema plasma", "en": "Plasma scheme", "def": "Skema kemitraan di mana perkebunan inti menyediakan kebun dan pendampingan bagi petani plasma di sekitar konsesinya, diwajibkan dalam UU Perkebunan."},
+    {"term": "Kapabilitas lahan", "en": "Land capability", "def": "Penilaian kesesuaian lahan untuk penggunaan umum berdasarkan batasan fisik seperti kemiringan, erosi, dan drainase, dikelas-kan dari I hingga VIII."},
+    {"term": "Kesesuaian lahan", "en": "Land suitability", "def": "Kerangka FAO yang menilai lahan terhadap kebutuhan komoditas tertentu dengan kelas kesesuaian S1 hingga N untuk membahas penempatan tanaman."},
+    {"term": "Ketahanan pangan", "en": "Food security", "def": "Kondisi tersedianya pangan yang cukup, aman, dan terjangkau bagi seluruh penduduk sepanjang waktu, meliputi aspek produksi, distribusi, dan konsumsi."},
+    {"term": "Revolusi hijau", "en": "Green Revolution", "def": "Program intensifikasi pertanian dengan varietas unggul, pupuk, dan irigasi yang menaikkan produksi padi sejak 1960-an, di Indonesia dikenal sebagai programme BIMAS."}
+  ],
+  "theoriesId": [
+    "Klasifikasi Wilayah Pertanian Whittlesey",
+    "Hipotesis Intensifikasi Boserup",
+    "Teori Lokasi von Thunen",
+    "Involusi Pertanian (Geertz)",
+    "Kerangka Evaluasi Lahan FAO"
+  ],
+  "applicationsId": [
+    "Pemetaan kesesuaian lahan tanaman",
+    "Pemantauan alih fungsi lahan untuk kebijakan",
+    "Peringatan dini ketahanan pangan",
+    "Analisis konsesi perkebunan"
+  ],
+  "indonesiaExamples": [
+    {"title": "Subak Bali diakui UNESCO", "location": "Kabupaten Tabanan dan Badung, Bali", "detail": "Lanskap budaya subak dengan irigasi terasering di Jatiluwih ditetapkan UNESCO sebagai Warisan Dunia tahun 2012 karena menggabungkan filosofi Tri Hita Karana, irigasi komunal, dan kalender tanam yang diatur masyarakat. Subak menjadi contoh terbaik pengelolaan air berbasis kelembagaan lokal di Indonesia."},
+    {"title": "Ekspansi sawit di Riau dan Kalimantan", "location": "Riau, Kalimantan Tengah, Kalimantan Barat", "detail": "Ekspansi sawit menjadikan Indonesia produsen terbesar dunia dengan jutaan hektare konsesi dan kebun rakyat, mengubah lanskap hutan tropis menjadi mosaik perkebunan. Kasus ini dipakai membaca dualisme perkebunan inti-plasma dan dampak sosial-ekologis."},
+    {"title": "Alih fungsi sawah di pinggiran kota", "location": "Antara lain di Kabupaten Bandung, Sleman, dan Bekasi", "detail": "Sawah di pinggiran kota besar berubah menjadi perumahan dan kawasan industri secara cepat, mengurangi lahan pangan dekat pasar. Kebijakan LP2B menetapkan sawah lestari untuk mengendalikan konversi, dengan keberhasilan bervariasi antardaerah."},
+    {"title": "Ladang berpindah di Kalimantan", "location": "Kabupaten Kapuas Hulu dan wilayah pedalaman Kalimantan", "detail": "Masyarakat Dayak mengelola ladang berpindah dengan siklus bera panjang dan pengetahuan ekologis lokal yang menjaga pemulihan hutan sekunder. Kasus ini mengajarkan logika swidden sebagai sistem adaptif, bukan sekadar deforestasi."}
+  ],
+  "internationalExample": "Revolusi hijau di India dan Meksiko dengan varietas padi dan gandum unggul menjadi pembanding klasik program intensifikasi yang di Indonesia diadaptasi melalui BIMAS. Kasus sistem sawah terasering di Filipina Utara (terracet Igorot) dan ladang berpindah di Asia Tenggara daratan sering dipakai untuk membandingkan sistem intensif dan ekstensif.",
+  "topics": [
+    {
+      "topic_id": "C07-T1",
+      "titleId": "Klasifikasi Sistem Pertanian",
+      "introId": "Topik pembuka memperkenalkan wilayah pertanian dunia Whittlesey, sistem intensif versus ekstensif, subsisten versus komersial, penempatan sistem Indonesia dalam tipologi global, serta perubahan dan intensifikasi sistem.",
+      "subtopics": [
+        {"id": "C07-T1-S1", "titleId": "Wilayah pertanian dunia Whittlesey", "explanationId": "Whittlesey membagi dunia menjadi wilayah pertanian seperti sawah Asia, ladang berpindah tropis, perkebunan, pertanian komersial besar, dan ternak nomadis. Peta klasik ini menempatkan Indonesia pada wilayah sawah basah, ladang berpindah, dan perkebunan tropis. Klasifikasi ini menjadi kerangka awal membandingkan sistem lintas negara.", "misconception": null},
+        {"id": "C07-T1-S2", "titleId": "Sistem intensif versus ekstensif", "explanationId": "Sistem intensif mengalokasikan input kerja dan modal besar per hektare seperti sawah dua-tiga tanam, sedangkan sistem ekstensif memanfaatkan lahan luas dengan input rendah seperti ladang bera dan ternak grazin. Pilihan sistem diwarnai kepadatan penduduk, pasar, dan agroekologi. Perbandingan ini menjelaskan variasi produktivitas lahan antardaerah.", "misconception": null},
+        {"id": "C07-T1-S3", "titleId": "Sistem subsisten versus komersial", "explanationId": "Sistem subsisten berorientasi konsumsi keluarga dengan sedikit kelebihan untuk pasar lokal, sedangkan sistem komersial berorientasi pasar luas dengan input modern. Banyak rumah tangga Indonesia memadukan keduanya dalam pola semikomersial. Pergeseran menuju komersialisasi menjadi salah satu arus utama perubahan pertanian.", "misconception": null},
+        {"id": "C07-T1-S4", "titleId": "Sistem Indonesia dalam tipologi global", "explanationId": "Sistem pertanian Indonesia memadukan sawah intensif di Jawa dan Bali, ladang berpindah di Kalimantan dan Papua, perkebunan sawit dan karet di Sumatera, serta hortikultura dataran tinggi di Jawa Barat dan Sumatera. Keberagaman ini mencerminkan agroekologi kepulauan dan sejarah kolonial. Topik ini melatih mahasiswa menempatkan sistem lokal dalam peta global yang tepat.", "misconception": null},
+        {"id": "C07-T1-S5", "titleId": "Perubahan sistem dan intensifikasi", "explanationId": "Sistem pertanian berubah seiring tekanan penduduk dan pasar: dari ekstensif menuju intensif sesuai hipotesis Boserup, atau sebaliknya berpindah saat pasar memungkinkan. Intensifikasi di Indonesia terekam dari BIMAS hingga intensifikasi tanam tiga kali setahun di daerah irigasi baik. Perubahan sistem selalu menyertai perubahan sosial dan lingkungan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T2",
+      "titleId": "Relasi Agraria",
+      "introId": "Topik ini membahas rejim tenurial dan akses lahan, prinsip UUPA 1960, dualisme petani kecil dan perkebunan, penggarapan dan paroan, serta kasus konflik agraria.",
+      "subtopics": [
+        {"id": "C07-T2-S1", "titleId": "Rejim tenurial dan akses lahan", "explanationId": "Akses petani atas lahan beragam dari kepemilikan bersertifikat, penggarapan informal, sewa, hingga akses komunal adat. Struktur tenurial menentukan motivasi berinvestasi dan akses kredit petani. Analisis tenurial menjadi pintu masuk memahami produktivitas dan kemiskinan pertanian.", "misconception": null},
+        {"id": "C07-T2-S2", "titleId": "Prinsip UUPA 1960", "explanationId": "UUPA 1960 menetapkan tanah memiliki fungsi sosial, melarang sewa tanah pertanian seumur hidup, membatasi luas kepemilikan, dan mengakui hak ulayat masyarakat adat. Undang-undang ini menjadi fondasi hukum agraria Indonesia hingga kini. Implementasinya berjalan tak merata sehingga terus menjadi agenda reforma agraria.", "misconception": null},
+        {"id": "C07-T2-S3", "titleId": "Dualisme petani kecil dan perkebunan", "explanationId": "Geografi pertanian Indonesia menampilkan dualisme antara petani kecil dengan lahan sempit dan perkebunan besar korporat yang menguasai pasar dan teknologi. Dualisme ini melahirkan skema plasma sebagai bentuk kemitraan sekaligus sumber relasi tidak setara. Membaca dualisme ini penting untuk menilai kebijakan perkebunan.", "misconception": null},
+        {"id": "C07-T2-S4", "titleId": "Penggarapan dan paroan", "explanationId": "Relasi penggarapan dan paroan seperti maro membagi hasil antara pemilik lahan dan penggarap dengan rasio tertentu, menjadi mekanisme akses lahan bagi petani tanah sempit. Relasi ini menyeimbangkan keamanan pemilik dan akses penggarap namun sering menekan insentif penggarap. Praktik ini menunjukkan kompleksitas tenurial di luar sertifikat formal.", "misconception": null},
+        {"id": "C07-T2-S5", "titleId": "Kasus konflik agraria", "explanationId": "Konflik agraria di sektor pertanian muncul dari tumpang tindih konsesi perkebunan dengan kebun rakyat dan wilayah adat, sebagaimana tercatat konsorsium pemantauan agraria setiap tahun. Kasus sawit di Riau dan pemulihan kebun rakyat menunjukkan benturan konsesi dan hak lokal. Analisis spasial tenurial menjadi alat untuk memahami dan memediasi konflik.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T3",
+      "titleId": "Sawah dan Irigasi",
+      "introId": "Topik ini menjelaskan sistem budidaya sawah basah, subak Bali dan pengakuan UNESCO, irigasi dan asosiasi petani pengguna air, terasering dan sawah rawa pasang surut, serta kalender tanam dan intensitas.",
+      "subtopics": [
+        {"id": "C07-T3-S1", "titleId": "Sistem budidaya sawah basah", "explanationId": "Budidaya sawah melibatkan pembajakan tergenang, pembibitan, penanaman jajar, pengaturan air, dan panen yang menuntut kerja kooperatif. Sistem ini menghasilkan produktivitas lahan tinggi namun menuntut infrastruktur air yang baik. Sawah menjadi inti geografi pangan Indonesia dan budaya agrarisnya.", "misconception": null},
+        {"id": "C07-T3-S2", "titleId": "Subak Bali dan pengakuan UNESCO", "explanationId": "Subak mengorganisasi petani dalam asosiasi komunal yang mengatur pembagian air, kalender tanam, dan ritual yang menyatukan sawah dengan kuil dan masyarakat. Lanskap subak di Bali diakui UNESCO tahun 2012 sebagai warisan dunia kategori lanskap budaya. Kasus ini menunjukkan irigasi sebagai sistem sosial-budaya, bukan hanya teknis.", "misconception": null},
+        {"id": "C07-T3-S3", "titleId": "Irigasi dan asosiasi petani pengguna air", "explanationId": "Sistem irigasi teknis Indonesia dikelola bersama asosiasi petani pengguna air yang mengatur distribusi air, pemeliharaan, dan kontribusi biaya. Keberhasilan irigasi sangat bergantung pada kelembagaan ini, bukan hanya jaringan fisik. Topik ini menautkan geografi pertanian dengan tata kelola sumber daya air.", "misconception": null},
+        {"id": "C07-T3-S4", "titleId": "Terasering dan sawah rawa pasang surut", "explanationId": "Terasering di lereng vulkanik Bali dan Jawa mengendalikan erosi sekaligus memaksimalkan lahan, sementara sawah rawa pasang surut di Sumatera Selatan dan Kalimantan mengandalkan pengaturan air rawa. Kedua sistem menunjukkan adaptasi sawah terhadap lingkungan berbeda. Keberlanjutannya menantang dengan perubahan iklim dan penurunan kualitas lahan.", "misconception": null},
+        {"id": "C07-T3-S5", "titleId": "Kalender tanam dan intensitas tanam", "explanationId": "Kalender tanam mengikuti pola musim hujan dan ketersediaan irigasi, memungkinkan intensitas tanam IP100 hingga IP300 di daerah irigasi baik. Peningkatan intensitas adalah strategi utama menambah produksi tanpa membuka lahan baru. Analisis NDVI dan pola musiman menjadi alat memantau intensitas tanam dari satelit.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T4",
+      "titleId": "Pertanian Berpindah",
+      "introId": "Topik ini membahas logika ladang berpindah dan bera, sistem bera panjang di Kalimantan dan Sumatera, ladang dan bera tradisional masyarakat adat, penggunaan api dan isu kabut, serta kebijakan menetapkan petani berpindah.",
+      "subtopics": [
+        {"id": "C07-T4-S1", "titleId": "Logika ladang berpindah dan bera", "explanationId": "Pertanian berpindah membangun kesuburan dari hutan sekunder melalui siklus tebang-bakar, tanam dua-tiga musim, lalu bera bertahun-tahun. Logikanya bukan kehancuran lahan melainkan pemulihan kesuburan alami saat bera panjang. Memahami logika ini melawan persepsi umum bahwa swidden selalu merusak lingkungan.", "misconception": "Swidden sering disamakan dengan deforestasi semata; padahal pada siklus bera panjang sistem ini memelihara hutan sekunder dan keragaman hayati."},
+        {"id": "C07-T4-S2", "titleId": "Sistem bera panjang di Kalimantan dan Sumatera", "explanationId": "Masyarakat Dayak dan Melayu mengelola ladang dengan siklus bera belasan tahun sehingga hutan sekunder pulih dan keragaman hayati terjaga. Pengetahuan lokal mengatur pemilihan lahan, api terkendali, dan hasil sekunder hutan. Sistem ini menjadi model adaptasi rendah input di hutan tropis.", "misconception": null},
+        {"id": "C07-T4-S3", "titleId": "Ladang dan bera tradisional masyarakat adat", "explanationId": "Ladang menjadi pusat kehidupan sosial masyarakat adat dengan ritual panen, hak komunal atas lahan, dan pembagian kerja gotong royong. Bera tradisional menghasilkan hasil sekunder seperti rotan dan damar yang menjadi nafkah tambahan. Kasus ini menghubungkan pertanian dengan masyarakat hukum adat.", "misconception": null},
+        {"id": "C07-T4-S4", "titleId": "Penggunaan api dan isu kabut", "explanationId": "Penggunaan api terkendali pada siklus bera konvensional berbeda drastis dengan pembukaan lahan sawit yang membakar gambut besar di musim kering. Kebakaran lahan dan karhutla menyebabkan kabut transnasional yang mengganggu kesehatan jutaan orang di Singapura dan Malaysia. Pembedaan kedua praktik api ini penting untuk kebijakan penanggulangan yang adil.", "misconception": null},
+        {"id": "C07-T4-S5", "titleId": "Kebijakan menetapkan petani berpindah", "explanationId": "Kebijakan pemerintah lama berupaya menetapkan petani berpindah dengan program intensifikasi dan pemukiman tetap, dengan hasil bervariasi karena menuntut lahan dan pasar yang memadai. Pendekatan kontemporer lebih menekankan agroleser dan perbaikan siklus bera. Topik ini mengajarkan kritik terhadap kebijakan yang mengabaikan sistem pengetahuan lokal.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T5",
+      "titleId": "Pertanian Perkebunan",
+      "introId": "Topik ini membahas ekspansi sawit dan pasar dunia, sistem karet, kopi, kakao, dan teh, skema inti-plasma perkebunan, rantai pasok korporat dan sertifikasi, serta dampak sosial-ekologis perkebunan.",
+      "subtopics": [
+        {"id": "C07-T5-S1", "titleId": "Ekspansi sawit dan pasar dunia", "explanationId": "Ekspansi sawit Indonesia menjadikan negara ini produsen CPO terbesar dunia yang menyalurkan produk ke India, Tiongkok, dan Eropa. Ekspansi mengikuti harga global dan permintaan biofuel, membentuk lanskap baru di Sumatera dan Kalimantan. Kasus ini memperlihatkan kekuatan pasar dunia atas geografi pertanian nasional.", "misconception": null},
+        {"id": "C07-T5-S2", "titleId": "Sistem karet, kopi, kakao dan teh", "explanationId": "Kebun karet kecil di Sumatera, kopi Gayo dan Toraja, kakao Sulawesi, dan teh dataran tinggi Jawa Barat membentuk geografi perkebunan beragam. Setiap komoditas memiliki struktur pasar, siklus harga, dan lokasi agroekologis spesifik. Pembandingan komoditas melatih analisis sistem perkebunan lintas wilayah.", "misconception": null},
+        {"id": "C07-T5-S3", "titleId": "Skema inti-plasma perkebunan", "explanationId": "Skema inti-plasma membagi konsesi menjadi kebun inti korporat dan kebun plasma petani yang didampingi, dengan kontrak serah hasil sesuai UU Perkebunan. Skema ini menjanjikan kemitraan namun sering ditengarai relasi harga tidak setara. Evaluasi skema menuntut membaca kontrak, distribusi hasil, dan kelembagaan petani plasma.", "misconception": null},
+        {"id": "C07-T5-S4", "titleId": "Rantai pasok korporat dan sertifikasi", "explanationId": "Rantai pasok sawit dan kakao kini dituntut sertifikasi seperti RSPO dan ISPO yang menandakan pengelolaan berkelanjutan dan bebas deforestasi. Sertifikasi membuka pasar premium namun menimbulkan biaya bagi petani kecil. Topik ini menghubungkan pertanian lokal dengan tata kelola pasar global.", "misconception": null},
+        {"id": "C07-T5-S5", "titleId": "Dampak sosial-ekologis perkebunan", "explanationId": "Ekspansi perkebunan membawa pertumbuhan ekonomi lokal namun juga deforestasi, konflik tenurial, dan tergusurnya nafkah tradisional. Konsesi sawit di gambut meningkatkan emisi dan risiko kebakaran. Analisisnya menuntut pembacaan dua sisi: manfaat ekonomi dan biaya lingkungan-sosial.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T6",
+      "titleId": "Modernisasi dan Revolusi Hijau",
+      "introId": "Topik ini membandingkan intensifikasi dan ekstensifikasi, revolusi hijau dengan padi varietas unggul dan input, mekanisasi dan pertanian presisi, hortikultura dan sayuran dataran tinggi, serta integrasi peternakan.",
+      "subtopics": [
+        {"id": "C07-T6-S1", "titleId": "Intensifikasi versus ekstensifikasi", "explanationId": "Intensifikasi menaikkan produksi per hektare melalui varietas, input, dan irigasi, sedangkan ekstensifikasi membuka lahan baru yang lebih murah namun berisiko lingkungan. Hipotesis Boserup menjelaskan intensifikasi sebagai respons tekanan penduduk. Pilihan jalur ini menentukan bentuk geografi pertanian nasional.", "misconception": null},
+        {"id": "C07-T6-S2", "titleId": "Revolusi hijau: padi varietas unggul dan input", "explanationId": "Program BIMAS sejak akhir 1960-an memperkenalkan padi varietas unggul IR8, pupuk, dan pestisida yang menaikkan produksi padi Indonesia secara signifikan hingga mampu swasembada pada 1984. Revolusi hijau menimbulkan ketergantungan input dan menekan keragaman varietas lokal. Evaluasinya menuntut pembacaan capaian produksi beserta biaya agroekologisnya.", "misconception": null},
+        {"id": "C07-T6-S3", "titleId": "Mekanisasi dan pertanian presisi", "explanationId": "Mekanisasi seperti traktor dan rice transplanter menurunkan kebutuhan tenaga kerja panen sementara pertanian presisi memakai data satelit dan drone untuk mengelola input. Mekanisasi mengubah struktur pekerjaan agraria di desa. Pertanian presisi menjadi arah modernisasi yang menuntut keterampilan geospasial baru.", "misconception": null},
+        {"id": "C07-T6-S4", "titleId": "Hortikultura dan sayuran dataran tinggi", "explanationId": "Hortikultura seperti sayuran, bunga, dan buah berkembang di dataran tinggi Lembang, Dieng, dan Berastagi mengikuti iklim sejuk dan akses pasar. Nilai produksi per hektare tinggi namun menuntut input besar dan logistik cepat. Pola ini memperkuat relevansi teori von Thunen pada konteks Indonesia.", "misconception": null},
+        {"id": "C07-T6-S5", "titleId": "Integrasi peternakan", "explanationId": "Integrasi ternak seperti sapi dan bebek dengan sawah menghasilkan input pupuk organik dan tambahan nafkah rumah tangga. Sistem integrasi meningkatkan efisiensi nutrisi dan ketahanan rumah tangga. Topik ini memperluas pandangan pertanian melampaui tanaman semata.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T7",
+      "titleId": "Alih Fungsi Lahan Pertanian",
+      "introId": "Topik ini membahas alih fungsi sawah, tekanan urbanisasi pada lahan pertanian, bertahan pertanian peri-urban, kebijakan sawah lestari LP2B, serta pemantauan konversi dengan penginderaan jauh.",
+      "subtopics": [
+        {"id": "C07-T7-S1", "titleId": "Alih fungsi lahan sawah", "explanationId": "Alih fungsi sawah menjadi hunian, industri, dan infrastruktur berlangsung cepat di pinggiran kota karena nilai lahan nonpertanian jauh lebih tinggi. Konversi mengurangi basis lahan pangan nasional yang sudah sempit. Kebijakan menata alih fungsi menjadi persoalan pangan dan perencanaan ruang sekaligus.", "misconception": null},
+        {"id": "C07-T7-S2", "titleId": "Tekanan urbanisasi pada lahan pertanian", "explanationId": "Pertumbuhan kota menekan lahan sawah dengan permintaan hunian, permintaan pasar lahan spekulatif, dan infrastruktur. Petani menjual lahan secara bertahap sehingga sawah berpecah-pecah. Kasus pinggiran Jakarta, Bandung, dan Surabaya memperlihatkan skala tekanan ini.", "misconception": null},
+        {"id": "C07-T7-S3", "titleId": "Bertahan pertanian peri-urban", "explanationId": "Pertanian peri-urban tetap bertahan dengan produk bernilai tinggi seperti sayuran segar, peternakan kecil, dan agrowisata yang menguntungkan dari dekatnya pasar. Bentuk bertahan ini menunjukkan bahwa tekanan kota juga membuka peluang pasar. Analisisnya menautkan geografi pertanian dengan geografi perkotaan.", "misconception": null},
+        {"id": "C07-T7-S4", "titleId": "Kebijakan sawah lestari (LP2B)", "explanationId": "UUPA dan peraturan pemerintah menetapkan sawah lestari LP2B sebagai lahan sawah yang harus dipertahankan minimal sekitar 10 persen luas kabupaten/kota sesuai kondisi daerah. Penetapan LP2B dalam RTRW membatasi konversi namun implementasinya bervariasi. Evaluasi LP2B menuntut pemetaan sawah aktual dan tata kelembagaan penegakan.", "misconception": null},
+        {"id": "C07-T7-S5", "titleId": "Pemantauan konversi dengan penginderaan jauh", "explanationId": "Penginderaan jauh memungkinkan pemantauan alih fungsi sawah secara rutin dengan mendeteksi perubahan pola reflektansi musiman dan konversi permukaan. Analisis NDVI multitemporal dan klasifikasi citra menjadi alat utama pemantauan. Data ini menjadi bukti untuk kebijakan penataan dan penegakan LP2B.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C07-T8",
+      "titleId": "Kebijakan, Ketahanan Pangan dan Kesesuaian",
+      "introId": "Topik penutup membahas pemetaan kapabilitas lahan, kerangka kesesuaian lahan FAO, ketahanan pangan dan program food estate, kebijakan pembelian beras Bulog, serta adaptasi iklim dalam pertanian.",
+      "subtopics": [
+        {"id": "C07-T8-S1", "titleId": "Pemetaan kapabilitas lahan", "explanationId": "Klasifikasi kapabilitas lahan membagi lahan dari kelas I yang sangat baik hingga kelas VIII yang hanya cocok hutan berdasarkan kemiringan, erosi, drainase, dan batasan fisik lain. Peta kapabilitas menjadi dasar menempatkan penggunaan lahan yang berkelanjutan. Latihan klasifikasi menjadi keterampilan dasar geografi pertanian terapan.", "misconception": null},
+        {"id": "C07-T8-S2", "titleId": "Kerangka kesesuaian lahan FAO", "explanationId": "Kerangka FAO menilai lahan terhadap kebutuhan komoditas tertentu dengan kelas S1 sangat sesuai hingga N tidak sesuai, mencakup faktor iklim, tanah, dan topografi. Metode overlay dan scoring dipakai untuk menyusun peta kesesuaian. Aplikasi ini menjadi standar perencanaan penempatan tanaman di Indonesia.", "misconception": null},
+        {"id": "C07-T8-S3", "titleId": "Ketahanan pangan dan food estate", "explanationId": "Ketahanan pangan Indonesia ditopang produksi sawah, cadangan Bulog, dan program program kawasan pangan baru seperti food estate di Kalimantan dan Papua. Program food estate menghadapi tantangan agroekologi dan tenurial di lahan baru. Evaluasi program menuntut analisis kesesuaian lahan dan dampak sosial secara cermat.", "misconception": null},
+        {"id": "C07-T8-S4", "titleId": "Bulog dan kebijakan pembelian beras", "explanationId": "Bulog menyelenggarakan cadangan pangan nasional dengan membeli beras pada panen dan menyalurkan pada kelaparan harga untuk menstabilkan pasar. Kebijakan harga rata-rata dan importasi memengaruhi pendapatan petani dan konsumen. Topik ini menautkan geografi pertanian dengan kebijakan ekonomi pangan nasional.", "misconception": null},
+        {"id": "C07-T8-S5", "titleId": "Adaptasi iklim dalam pertanian", "explanationId": "Perubahan iklim menggeser kalender tanam, meningkatkan risiko kekeringan dan banjir, sehingga petani mengadaptasi varietas toleran, pengaturan air, dan diversifikasi. Adaptasi iklim menjadi komponen kebijakan ketahanan pangan nasional. Pemetaan risiko iklim berbasis data spasial menjadi alat perencanaan adaptasi.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Klasifikasi kapabilitas lahan", "task": "Diberikan data tanah, kemiringan, dan drainase sebuah wilayah, klasifikasikan kapabilitas lahan menurut sistem kelas I-VIII, buat peta di QGIS, dan rekomendasikan penggunaan lahan tiap kelas."},
+    {"title": "Pemetaan kalender tanam dengan NDVI", "task": "Unduh seri waktu NDVI Landsat atau Sentinel untuk satu kawasan sawah, identifikasi siklus tanam dan panen, hitung intensitas tanam, dan bandingkan dengan kalender tanam resmi BPS."},
+    {"title": "Analisis kesesuaian lahan FAO", "task": "Gunakan overlay faktor iklim, tanah, dan topografi untuk menyusun peta kesesuaian satu komoditas pilihan di sebuah kabupaten dengan kelas S1-N menurut kerangka FAO, dan tulis rekomendasi penempatan."},
+    {"title": "Observasi subak atau irigasi desa", "task": "Kunjungi sistem irigasi komunal lokal, wawancara anggota asosiasi pengguna air tentang pembagian air dan kalender tanam, dan bandingkan struktur kelembagaannya dengan subak Bali."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan logika cincin von Thunen dan tunjukkan bagaimana hortikultura dataran tinggi atau pinggiran kota Indonesia dapat dijelaskan dengan model tersebut.", "type": "konsep"},
+    {"q": "Sebuah lahan memiliki kemiringan 20 persen, erosi sedang, dan drainase buruk. Tentukan kelas kapabilitas lahan yang masuk akal beserta rekomendasi penggunaannya.", "type": "numerik"},
+    {"q": "Analisislah dualisme petani kecil dan perkebunan besar dalam ekspansi sawit Indonesia beserta isu skema plasma dan sertifikasi.", "type": "esai"},
+    {"q": "Mengapa pertanian berpindah dengan siklus bera panjang tidak dapat disamakan dengan deforestasi akibat pembukaan perkebunan? Jelaskan dengan logika ekologis sistem swidden.", "type": "konsep"},
+    {"q": "Evaluasilah kebijakan LP2B dalam mengendalikan alih fungsi sawah dan usulkan perbaikan pemantauan berbasis penginderaan jauh.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menyamakan seluruh ladang berpindah dengan deforestasi tanpa memahami peran siklus bera dalam pemulihan hutan.",
+    "Menganggap intensitas tanam dapat meningkat tanpa memeriksa ketersediaan air irigasi dan kalender tanam.",
+    "Menerapkan kerangka kesesuaian FAO tanpa data tanah dan iklim yang memadai sehingga hasil peta menyesatkan.",
+    "Mengabaikan struktur tenurial saat menganalisis produktivitas dan kemiskinan petani.",
+    "Menganggap alih fungsi lahan semata persoalan teknis tanpa membaca tekanan pasar lahan dan perencanaan ruang."
+  ],
+  "conceptualSummary": "Geografi Pertanian membaca lanskap pertanian sebagai hasil interaksi agroekologi, relasi agraria, dan pasar. Klasifikasi Whittlesey menempatkan Indonesia pada sawah intensif, ladang berpindah, dan perkebunan tropis, sementara UUPA 1960 dan dualisme kecil-besar menandai struktur tenurialnya. Sistem sawah dan subak Bali memperlihatkan irigasi sebagai kelembagaan sosial, sementara revolusi hijau mengubah produktivitas beserta biaya agroekologisnya. Persoalan kontemporer berfokus pada alih fungsi sawah, kebijakan LP2B, ketahanan pangan, dan adaptasi iklim. Keterampilan kunci adalah membaca sistem pertanian secara spasial dengan analisis kapabilitas, kesesuaian FAO, dan penginderaan jauh untuk mendukung kebijakan pangan yang berkelanjutan.",
+  "textbooks": [
+    "Grigg, D. (1974). The Agricultural Systems of the World. Cambridge University Press.",
+    "Bray, F. (1986). The Rice Economies: Technology and Development in Asian Societies. Blackwell.",
+    "Ilbery, B. (ed.) (1998). The Geography of Rural Change. Longman.",
+    "Geertz, C. (1963). Agricultural Involution: The Processes of Ecological Change in Indonesia. University of California Press.",
+    "Booth, A. (1988). Agricultural Development in Indonesia. Allen and Unwin."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS",
+    "Google Earth Engine",
+    "Excel",
+    "R"
+  ],
+  "competenciesId": [
+    "Mengklasifikasi sistem pertanian secara spasial",
+    "Menganalisis isu agraria dan tenurial",
+    "Memetakan kapabilitas dan kesesuaian lahan",
+    "Menilai konversi lahan dan ketahanan pangan",
+    "Mengevaluasi kebijakan pertanian"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis sistem, relasi, dan lanskap pertanian Indonesia serta menerapkan analisis kesesuaian lahan dan kebijakan pangan secara berkelanjutan."
+}

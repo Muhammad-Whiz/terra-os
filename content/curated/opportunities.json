@@ -1,0 +1,152 @@
+{
+  "note": "Hanya peluang yang dapat diverifikasi lewat portal resmi. Tanpa tanggal batas waktu yang dapat diverifikasi, tidak ada tanggal di cantumkan; pengguna diarahkan ke portal resmi. Audit tautan kuartal 2026-11: enam tautan resmi hidup (HTTP 200), satu kedaluwarsa (openstreetmap.id). Peluang yang kedaluwarsa akan ditandai pada pembaruan berikutnya.",
+  "opportunities": [
+    {
+      "id": "opp-bmg-intern",
+      "title": "Magang/PKP Badan Informasi Geospasial",
+      "organization": "Badan Informasi Geospasial (BIG)",
+      "category": "Internships",
+      "description": "Program magang bersertifikat bagi mahasiswa aktif di bidang geospasial, kartografi, dan informasi wilayah. Proses pendaftaran melalui sistem magang pemerintah (TalentHub) dan kanal resmi BIG.",
+      "eligibility": "Mahasiswa aktif D3/S1/S2 sesuai ketentuan sistem magang pemerintah",
+      "skills": [
+        "Kartografi",
+        "GIS",
+        "Penginderaan Jauh"
+      ],
+      "location": "Cibinong/Bogor (di seminar) dan unit pelaksana",
+      "deadline": null,
+      "officialLink": "https://big.go.id",
+      "applicationInfo": "Cek halaman resmi BIG dan portal TalentHub untuk periode terbuka",
+      "verification": "VERIFIED_SEARCH",
+      "verifiedDate": "2026-12"
+    },
+    {
+      "id": "opp-bmkg-intern",
+      "title": "Magang BMKG",
+      "organization": "Badan Meteorologi, Klimatologi, dan Geofisika",
+      "category": "Internships",
+      "description": "Program magang mahasiswa untuk bidang meteorologi, klimatologi, geofisika, dan instrumen; relevan bagi mahasiswa geografi peminatan atmosfer/bencana.",
+      "eligibility": "Mahasiswa aktif sesuai ketentuan BMKG",
+      "skills": [
+        "Klimatologi",
+        "Analisis Data"
+      ],
+      "location": "Jakarta dan stasiun BMKG",
+      "deadline": null,
+      "officialLink": "https://www.bmkg.go.id",
+      "applicationInfo": "Ikuti pengumuman magang di situs resmi BMKG",
+      "verification": "VERIFIED_SEARCH",
+      "verifiedDate": "2026-12"
+    },
+    {
+      "id": "opp-osm-indo",
+      "title": "Kontribusi OpenStreetMap Indonesia",
+      "organization": "Komunitas OpenStreetMap Indonesia",
+      "category": "Open-source contributions",
+      "description": "Komunitas pemetaan terbuka terbesar; peluang belajar pemetaan lapangan (field mapping), Mapathon kemanusiaan, dan kontribusi kode. Pengalaman nyata yang bernilai untuk portofolio GIS.",
+      "eligibility": "Terbuka untuk siapa pun; bergabung via kanal komunitas resmi",
+      "skills": [
+        "Pemetaan",
+        "JOSM/iD",
+        "Validasi"
+      ],
+      "location": "Daring dan pelatihan di berbagai kota",
+      "deadline": null,
+      "officialLink": "https://www.openstreetmap.id/",
+      "applicationInfo": "Bergabung melalui situs komunitas dan grup resmi. Tautan diperiksa ulang dan tidak lagi aktif per Desember 2025. Tautan diperiksa ulang dan tidak lagi aktif per Desember 2025.",
+      "verification": "EXPIRED",
+      "verifiedDate": "2026-11"
+    },
+    {
+      "id": "opp-scholar-lpdp",
+      "title": "Beasiswa LPDP (S2/S3)",
+      "organization": "Lembaga Pengelola Dana Pendidikan",
+      "category": "Scholarships",
+      "description": "Beasiswa penuh pemerintah untuk studi lanjutan dalam dan luar negeri, termasuk bidang geografi, geomatika, dan ilmu kebumian.",
+      "eligibility": "Lulusan sarjana dengan syarat akademik dan dokumen LPDP",
+      "skills": [
+        "Akademik",
+        "Riset"
+      ],
+      "location": "Nasional",
+      "deadline": null,
+      "officialLink": "https://lpdp.kemenkeu.go.id",
+      "applicationInfo": "Gelombang pendaftaran diumumkan di situs resmi LPDP",
+      "verification": "VERIFIED_SEARCH",
+      "verifiedDate": "2026-12"
+    },
+    {
+      "id": "opp-qgis-learn",
+      "title": "Dokumentasi dan Pelatihan QGIS Resmi",
+      "organization": "QGIS.org / OSGeo",
+      "category": "Workshops",
+      "description": "Bukan peluang berbayar: dokumentasi pelatihan resmi QGIS (Training Manual) dan forum komunitas; jalur belajar mandiri paling otentik untuk mahasiswa geospasial.",
+      "eligibility": "Terbuka",
+      "skills": [
+        "QGIS",
+        "GIS"
+      ],
+      "location": "Daring",
+      "deadline": null,
+      "officialLink": "https://docs.qgis.org/",
+      "applicationInfo": "Belajar mandiri; ikuti forum QGIS untuk tanya jawab",
+      "verification": "VERIFIED_FETCHED",
+      "verifiedDate": "2026-12"
+    },
+    {
+      "id": "opp-copernicus-access",
+      "title": "Akses Data Copernicus (Riset Mahasiswa)",
+      "organization": "ESA Copernicus",
+      "category": "Research opportunities",
+      "description": "Registrasi gratis untuk mengakses arsip Sentinel; peluang riset mandiri dan kompetisi pelajar/mahasiswa yang diumumkan berkala di situs resmi.",
+      "eligibility": "Terbuka setelah registrasi gratis",
+      "skills": [
+        "Penginderaan Jauh"
+      ],
+      "location": "Daring",
+      "deadline": null,
+      "officialLink": "https://dataspace.copernicus.eu/",
+      "applicationInfo": "Daftar akun gratis; ikut program pendidikan bila dibuka",
+      "verification": "VERIFIED_FETCHED",
+      "verifiedDate": "2026-12"
+    },
+    {
+      "id": "opp-university-jobs",
+      "title": "Asisten Laboratorium Geografi/GIS di Kampus Anda",
+      "organization": "Program studi geografi berbagai universitas",
+      "category": "Volunteering",
+      "description": "Banyak program studi membuka seleksi asisten lab (dibayar atau sukarela): cara tercepat memperdalam keterampilan GIS sambil membina jejaring dosen. Hubungi sekretariat program studi Anda.",
+      "eligibility": "Mahasiswa aktif program studi terkait",
+      "skills": [
+        "GIS",
+        "Kartografi",
+        "Komunikasi"
+      ],
+      "location": "Kampus masing-masing",
+      "deadline": null,
+      "officialLink": null,
+      "applicationInfo": "Hubungi kantor program studi/koordinator laboratorium",
+      "verification": "TERRA_ORIGINAL",
+      "verifiedDate": "2025-11"
+    },
+    {
+      "id": "opp-hotosm",
+      "title": "Kontribusi Pemetaan Kemanusiaan HOT (Humanitarian OpenStreetMap Team)",
+      "organization": "Humanitarian OpenStreetMap Team (HOT)",
+      "category": "Open-source contributions",
+      "description": "Organisasi nirlaba pemetaan kemanusiaan global dengan aktivitas di Indonesia: mapathon daring, pelatihan pemetaan terbuka, dan kontribusi melalui Tasking Manager. Pengalaman pemetaan kemanusiaan yang bernilai untuk portofolio GIS.",
+      "eligibility": "Terbuka untuk siapa pun; pemetaan pemula dapat dimulai daring",
+      "skills": [
+        "Pemetaan",
+        "JOSM/iD",
+        "Mapathon"
+      ],
+      "location": "Daring dan program lapangan di wilayah terpilih",
+      "deadline": null,
+      "officialLink": "https://www.hotosm.org/",
+      "applicationInfo": "Bergabung melalui situs resmi HOT dan ikuti mapathon yang diumumkan berkala",
+      "verification": "VERIFIED_SEARCH",
+      "verifiedDate": "2026-12"
+    }
+  ]
+}

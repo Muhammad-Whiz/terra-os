@@ -1,0 +1,155 @@
+{
+ "code": "D-07",
+ "division": "Geology and Earth Sciences",
+ "title": "Earth History (Sejarah Bumi)",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 5-6",
+ "credits": "2-3 SKS",
+ "description": "Earth History reconstructs the physical and biological evolution of the planet across deep time. The course proceeds through the Precambrian - Archean crust formation, banded iron formations, the Great Oxidation Event, and stromatolites - the Paleozoic Cambrian explosion and coal forests, the Mesozoic age of dinosaurs with Pangaea breakup, and the Cenozoic mammalian and climatic radiation into the Quaternary ice ages. Mass extinctions, especially the end-Permian and end-Cretaceous events, receive focused treatment. The course then assembles the regional story: Gondwana and Laurasia, Tethyan paleogeography, and the stepwise Cenozoic formation of the Indonesian archipelago from the drifting of the Sunda block, arc volcanism, and the Australia-Timor collision. The Quaternary closes the sequence with sea-level change, Sunda Shelf exposure, and the fossil hominins of Sangiran and Flores.",
+ "objectives": [
+  "Sequence major events of Earth history",
+  "Interpret fossil, isotopic, and paleogeographic evidence",
+  "Explain causes and effects of mass extinctions",
+  "Reconstruct the formation of the Indonesian archipelago",
+  "Apply deep-time reasoning to Quaternary and present change"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Stratigraphy"
+ ],
+ "topics": [
+  {
+   "title": "Precambrian Earth",
+   "subtopics": [
+    "Archean crust and cratons",
+    "Banded iron formations",
+    "Great Oxidation Event",
+    "Proterozoic supercontinents (Rodinia)",
+    "Earliest fossils and stromatolites"
+   ]
+  },
+  {
+   "title": "Paleozoic Life and Climates",
+   "subtopics": [
+    "Cambrian explosion",
+    "Ordovician-Silurian glaciation",
+    "Devonian plants and fishes",
+    "Carboniferous coal forests",
+    "End-Permian mass extinction"
+   ]
+  },
+  {
+   "title": "Mesozoic World",
+   "subtopics": [
+    "Triassic recovery and Pangaea",
+    "Jurassic seas and ammonites",
+    "Cretaceous greenhouse climates",
+    "K-Pg extinction and the impact hypothesis",
+    "Gondwana fragmentation begins"
+   ]
+  },
+  {
+   "title": "Cenozoic and Quaternary",
+   "subtopics": [
+    "Mammalian radiation",
+    "Paleogene-Neogene cooling",
+    "Quaternary ice ages and isotope records",
+    "Holocene climate stability",
+    "Human evolution context"
+   ]
+  },
+  {
+   "title": "Mass Extinctions",
+   "subtopics": [
+    "The Big Five overview",
+    "End-Permian causes and evidence",
+    "End-Cretaceous impact evidence",
+    "Recovery intervals",
+    "Extinction selectivity"
+   ]
+  },
+  {
+   "title": "Gondwana, Laurasia, and Tethys",
+   "subtopics": [
+    "Supercontinent assembly and breakup",
+    "Gondwana fragments in Southeast Asia",
+    "Tethyan paleogeography",
+    "Derivation of the Sunda block",
+    "Biogeographic consequences: Wallace's Line"
+   ]
+  },
+  {
+   "title": "Formation of the Indonesian Archipelago",
+   "subtopics": [
+    "Paleozoic-Mesozoic terrane assembly",
+    "Neogene arc volcanism and rifting",
+    "Australia-Timor collision timing",
+    "Quaternary sea levels and Sunda Shelf exposure",
+    "Fossil hominins: Sangiran and Flores",
+    "Present-day active geodynamics"
+   ]
+  }
+ ],
+ "concepts": [
+  "Deep time",
+  "Stromatolite",
+  "Cambrian explosion",
+  "Mass extinction",
+  "Gondwana",
+  "Laurasia",
+  "Tethys",
+  "Quaternary",
+  "Index fossil",
+  "Sunda block",
+  "Wallace's Line"
+ ],
+ "theories": [
+  "Plate tectonics as historical framework",
+  "Supercontinent cycle",
+  "Mass extinction causation models",
+  "Isotope-based paleoclimate reconstruction",
+  "Uniformitarianism and actualism"
+ ],
+ "applications": [
+  "Source rock evaluation for fossil fuels",
+  "Paleoclimate analogs for future change",
+  "UNESCO geopark and geoheritage development",
+  "Quaternary sea-level context for coastal planning"
+ ],
+ "labs": [
+  "Geologic time scale construction",
+  "Fossil identification exercise",
+  "Oxygen isotope curve interpretation",
+  "Paleogeographic map reconstruction"
+ ],
+ "fieldwork": [
+  "Fossil site visit (e.g., Sangiran or local outcrops)",
+  "Quaternary terrace and coastal evidence survey"
+ ],
+ "software": [
+  "TimeScale Creator (TSCreator)",
+  "Paleobiology Database navigator",
+  "GPlates",
+  "QGIS",
+  "Google Earth Pro"
+ ],
+ "textbooks": [
+  "Stanley, S. M., & Luczaj, J. A. (2015). Earth System History (4th ed.). W. H. Freeman.",
+  "Prothero, D. R. (2013). Bringing Fossils to Life: An Introduction to Paleobiology (2nd ed.). Columbia University Press.",
+  "Levin, H. L. (2013). The Earth Through Time (10th ed.). Wiley.",
+  "Wicander, R., & Monroe, J. S. (2016). Historical Geology (8th ed.). Cengage Learning.",
+  "Gradstein, F. M., Ogg, J. G., Schmitz, M. D., & Ogg, G. M. (2012). The Geologic Time Scale 2012. Elsevier."
+ ],
+ "competencies": [
+  "Sequence major events in Earth history",
+  "Interpret fossil and isotope evidence",
+  "Explain mass extinction mechanisms",
+  "Reconstruct Indonesian archipelago evolution",
+  "Apply deep-time reasoning to modern change"
+ ],
+ "advanced": [
+  "Paleobiology and macroevolution",
+  "Paleoclimatology and proxy analysis",
+  "Tectonostratigraphic evolution of Southeast Asia"
+ ]
+}

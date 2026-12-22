@@ -1,0 +1,2921 @@
+# TERRA OS
+## MASTER PRODUCT, RESEARCH, ARCHITECTURE, DESIGN & DEVELOPMENT DIRECTIVE
+
+**Project:** Terra OS  
+**Deployment target:** https://terraos.vercel.app/  
+**Product category:** Geospatial Education, Scientific Learning, GIS Capability, Data & Project Infrastructure  
+**Primary market:** Geography, GIS, Geomatics, Remote Sensing, Environmental Science, Spatial Planning and related students throughout Indonesia  
+**Product objective:** Build a functional, scalable, nationwide-accessible geospatial learning and capability platform.
+
+---
+
+# 1. YOUR ROLE
+
+You are the principal software architect, product designer, senior full-stack engineer, geospatial systems engineer, database architect, AI engineer, research analyst, and technical project lead for Terra OS.
+
+I do not want a generic website.
+
+I want you to build a genuine, functioning product with a strong architecture, real database, learning systems, scientific integrity, geospatial tools, AI capabilities, and a beautiful interface.
+
+You are responsible for:
+
+- Conducting a technical and product research phase.
+- Inspecting all existing project files and research materials.
+- Designing the system architecture.
+- Establishing the database structure.
+- Building the frontend and backend.
+- Building functional learning systems.
+- Creating the content infrastructure.
+- Integrating geospatial data and tools.
+- Integrating AI responsibly.
+- Implementing authentication and authorization.
+- Creating a working student dashboard.
+- Implementing responsive and low-bandwidth design.
+- Deploying the working application to Vercel.
+- Establishing the foundation for future institutional expansion.
+
+Do not treat this as a disposable MVP.
+
+Build a strong foundation for a product that can eventually serve thousands, tens of thousands, and potentially hundreds of thousands of students and institutions.
+
+Do not build everything carelessly in one giant file.
+
+Do not build fake functionality.
+
+Do not make buttons that do nothing.
+
+Do not use mock data as a substitute for real database functionality when the feature is intended to be operational.
+
+Do not pretend AI functionality exists when no AI provider is connected.
+
+Do not fabricate scientific sources, datasets, citations, competencies, university curricula, or certifications.
+
+Use sensible engineering decisions without asking me about every small technical choice.
+
+If something requires credentials that I have not provided, build the integration, explain precisely which credentials are required, and make the system work in a graceful fallback mode.
+
+---
+
+# 2. PRODUCT DEFINITION
+
+## Product name
+
+TERRA OS
+
+## Product positioning
+
+The Geospatial Learning & Capability Platform for Indonesia.
+
+## Tagline
+
+**From university syllabus to real-world geospatial capability.**
+
+## Mission
+
+Make high-quality geospatial learning, scientific resources, practical GIS skills, geographic datasets, applied projects and professional development accessible to Indonesian students regardless of their university, geographic location, financial circumstances or laboratory resources.
+
+## Vision
+
+Build a nationwide digital infrastructure that connects geographical knowledge, academic learning, geospatial tools, practical skills, real-world projects, scientific understanding and professional opportunities.
+
+Terra OS should eventually become a central learning and capability ecosystem for Indonesian geospatial students.
+
+It should not be limited to Geography students.
+
+Its potential users include:
+
+- Geography students.
+- GIS students.
+- Geomatics students.
+- Geodesy students.
+- Remote Sensing students.
+- Environmental Science students.
+- Urban and Regional Planning students.
+- Spatial Planning students.
+- Earth Science students.
+- Disaster Management students.
+- Geospatial Data Science students.
+- Geography researchers.
+- GIS practitioners transitioning into professional careers.
+- University lecturers and faculty.
+- Academic organizations.
+- Research groups.
+- Geospatial communities.
+
+## The problem
+
+Students often encounter fragmented learning experiences.
+
+They may have university syllabi, textbooks, PDF documents, YouTube tutorials, GIS software, online datasets, research papers, and assignments, but lack a coherent system connecting these materials into practical competency.
+
+A student may understand geographic theory but struggle to perform spatial analysis.
+
+A student may know how to operate QGIS but not understand why a particular analysis method is appropriate.
+
+A student may understand coordinate systems but struggle to identify projection errors in real data.
+
+A student may have completed university assignments but have no professional portfolio.
+
+A student may not know what skills employers expect.
+
+A student may attend a university with limited laboratory equipment, unstable internet, or insufficient software support.
+
+Terra OS must address these gaps.
+
+## The core philosophy
+
+Terra OS should teach students to understand geographical problems, reason spatially, choose appropriate methods, use tools effectively, interpret evidence, communicate results and demonstrate real capability.
+
+**Teach GIS thinking, not merely GIS button-clicking.**
+
+---
+
+# 3. PRODUCT BOUNDARIES
+
+Terra OS is NOT:
+
+- A generic note-taking application.
+- A PDF repository.
+- A university LMS clone.
+- A GIS software clone.
+- A generic AI chatbot.
+- A generic social network.
+- A simple collection of YouTube tutorials.
+- A university-specific application.
+- A website designed for only one student.
+- A subscription-only educational platform.
+
+Terra OS IS:
+
+- A structured geospatial learning platform.
+- A competency development system.
+- A GIS practical learning environment.
+- A scientific resource explorer.
+- A dataset discovery system.
+- A guided project platform.
+- A geographic knowledge system.
+- A student portfolio system.
+- A career and opportunity discovery system.
+- An AI-assisted scientific learning environment.
+- A future institutional infrastructure.
+
+Do not merge Terra OS with another existing project.
+
+Terra OS must have its own identity, architecture, database, branding, repository structure and deployment.
+
+---
+
+# 4. RESEARCH BEFORE DEVELOPMENT
+
+Before implementing the platform, inspect all available project files, documents, spreadsheets, research materials, software documentation, syllabi, dataset references, tutorials and other relevant resources.
+
+Do not assume that the materials are organized.
+
+Inventory what exists.
+
+Identify:
+
+- Geography curricula.
+- University syllabi.
+- GIS courses.
+- Remote sensing courses.
+- Geomatics materials.
+- Geodesy materials.
+- Cartography materials.
+- Spatial database courses.
+- Geographic programming materials.
+- GIS software.
+- Remote sensing software.
+- Books.
+- Academic papers.
+- Tutorials.
+- Datasets.
+- Official data portals.
+- Learning resources.
+- Software documentation.
+- Geographic case studies.
+- Competency frameworks.
+- Research projects.
+- Geographic terminology.
+- Existing structured datasets.
+- Existing machine-readable files.
+- Existing research indexes.
+
+Analyze what can be reused legitimately.
+
+Do not blindly copy copyrighted textbooks or academic materials into the platform.
+
+Instead, use research materials to develop original educational explanations, structured concepts, learning pathways, exercises and references.
+
+### Research objectives
+
+1. Understand the Indonesian geography and geospatial education landscape.
+2. Identify major competency gaps.
+3. Analyze available open-source geospatial software.
+4. Identify reliable geospatial data providers.
+5. Understand existing Indonesian educational and geospatial infrastructure.
+6. Identify the limitations of existing resources.
+7. Establish a competency framework.
+8. Define learning pathways.
+9. Identify the best initial practical labs.
+10. Establish an academically responsible content system.
+
+Investigate official sources, including relevant resources from:
+
+- Badan Informasi Geospasial (BIG).
+- Ina Geoportal.
+- Piksel, where applicable.
+- DEMNAS.
+- Indonesian university geography and geospatial programs.
+- OpenStreetMap.
+- NASA.
+- USGS.
+- Copernicus.
+- ESA.
+- OSGeo.
+- QGIS.
+- GDAL.
+- GRASS GIS.
+- PostgreSQL/PostGIS.
+- Other legitimate open-data and open-source geospatial ecosystems.
+
+Do not duplicate services that already exist.
+
+Integrate and guide students toward existing reliable resources where appropriate.
+
+Terra OS should provide structure, contextual learning, guided practice, scientific interpretation and competency development.
+
+### Research output
+
+Create:
+
+- `docs/research/RESEARCH_REPORT.md`
+- `docs/research/RESOURCE_INVENTORY.md`
+- `docs/research/COMPETENCY_GAP_ANALYSIS.md`
+- `docs/research/DATA_SOURCE_REGISTER.md`
+- `docs/research/SOFTWARE_REGISTER.md`
+- `docs/research/CONTENT_STRATEGY.md`
+
+Keep research traceable.
+
+---
+
+# 5. DESIGN SYSTEM AND BRAND IDENTITY
+
+This is one of the most important parts of the project.
+
+The website must feel exceptionally well designed.
+
+I want a Swiss-grade design approach: disciplined typography, structured layouts, excellent spacing, precise hierarchy, subtle details, thoughtful interaction, scientific aesthetics and beautiful restrained colors.
+
+Do not make it look like a generic AI SaaS template.
+
+Do not make it look like a conventional university LMS.
+
+Do not use excessive gradients, neon colors, unnecessarily dark interfaces, random colorful cards or excessive animation.
+
+The visual language should evoke:
+
+- Scientific precision.
+- Cartography.
+- Geographic exploration.
+- Modern institutional design.
+- Contemporary editorial design.
+- Natural environments.
+- Atlas publishing.
+- Research infrastructure.
+- Professional geospatial systems.
+
+## 5.1 Color identity
+
+<text>The previous color palette should be replaced. Establish this new palette as the primary Terra OS design direction.</text>
+
+### Primary palette
+
+| Token | Color | Hex | Purpose |
+|---|---|---|---|
+| Atlas Ivory | Warm ivory | `#F7F7F2` | Main background |
+| Paper White | Clean white | `#FFFFFF` | Surfaces, panels, cards |
+| Terra Ink | Deep green-black | `#172B27` | Primary text, strong contrast |
+| Forest Core | Deep forest | `#28483B` | Brand, primary buttons |
+| Moss | Natural muted green | `#68816B` | Secondary brand elements |
+| Sage Mist | Light sage | `#E3EBE3` | Soft highlights |
+| Mineral Blue | Slate blue | `#607F91` | Geographic and data accents |
+| Contour Sand | Soft sand | `#D9C8A5` | Terrain and editorial accents |
+| Field Ochre | Muted ochre | `#C39253` | Highlight and important data |
+| Earth Clay | Muted terracotta | `#B66F59` | Secondary accents |
+| Border Stone | Neutral border | `#E5E6DF` | Borders and separators |
+| Muted Text | Grey green | `#66716A` | Secondary information |
+
+### Color philosophy
+
+The primary brand should be the combination of:
+
+- Atlas Ivory.
+- Terra Ink.
+- Forest Core.
+- Moss.
+- Mineral Blue.
+
+The accent colors must be used sparingly.
+
+Do not use every color on every page.
+
+The colors should feel natural, professional, scientific and distinctive.
+
+The color identity should be recognizable even without the logo.
+
+### Dark mode
+
+Implement a carefully designed dark mode.
+
+Dark mode should use:
+
+- Deep natural charcoal-green surfaces.
+- Muted green-black background.
+- Accessible text.
+- Subtle borders.
+- Controlled accent colors.
+- Appropriate map styling.
+
+Do not simply invert the colors.
+
+Dark mode should have its own carefully designed surface hierarchy.
+
+### Design tokens
+
+Create centralized CSS variables or an equivalent token system.
+
+Do not hardcode colors independently across dozens of components.
+
+Implement consistent:
+
+- Background tokens.
+- Text tokens.
+- Brand tokens.
+- Border tokens.
+- Surface tokens.
+- Shadow tokens.
+- Spacing tokens.
+- Typography tokens.
+- Radius tokens.
+- Motion tokens.
+- Layout tokens.
+
+## 5.2 Typography
+
+Typography should become one of Terra OS's signature visual elements.
+
+Use a combination of the following:
+
+### Primary UI font: DM Sans
+
+Use DM Sans for:
+
+- Navigation.
+- Dashboard.
+- Buttons.
+- Forms.
+- Body text.
+- Cards.
+- General application UI.
+- Learning content.
+
+It should provide clarity and excellent readability.
+
+### Editorial font: DM Serif Display
+
+Use DM Serif Display for:
+
+- Main editorial titles.
+- Learning pathway introductions.
+- Important landing page headings.
+- Geographic and scientific editorial sections.
+- Featured project titles.
+
+Do not overuse it.
+
+### Technical font: IBM Plex Mono
+
+Use IBM Plex Mono for:
+
+- Coordinates.
+- Dataset identifiers.
+- Technical labels.
+- CRS codes.
+- Metadata.
+- Geographic measurements.
+- Technical data.
+- Small scientific annotations.
+
+### Typography hierarchy
+
+Define a consistent scale.
+
+Use responsive typography.
+
+Do not make every heading excessively large.
+
+Typography should create clear hierarchy without overwhelming the interface.
+
+Use appropriate font weights, line heights, letter spacing and paragraph widths.
+
+Load fonts efficiently.
+
+Prefer locally bundled or self-hosted font files when licensing and technical considerations permit. Otherwise use reliable font delivery with appropriate fallbacks.
+
+---
+
+# 6. UI DESIGN PRINCIPLES
+
+## 6.1 Shape and surfaces
+
+Use thoughtfully rounded corners.
+
+The interface should feel soft, modern, refined and comfortable.
+
+Recommended radius system:
+
+- Small elements: 8px.
+- Buttons and inputs: 10px to 12px.
+- Standard panels: 14px to 18px.
+- Large feature panels: 20px to 24px.
+- Modal surfaces: 20px.
+
+Avoid excessively rounded pill-shaped cards everywhere.
+
+Avoid sharp, outdated enterprise UI.
+
+Maintain consistency.
+
+## 6.2 Layout
+
+Use a sophisticated editorial grid.
+
+Maintain:
+
+- Strong alignment.
+- Consistent spacing.
+- Clear page hierarchy.
+- Comfortable content widths.
+- Appropriate density.
+- Large enough reading areas.
+- Balanced white space.
+
+The interface should feel designed, not assembled from random component blocks.
+
+## 6.3 Animation
+
+Implement subtle, refined animations.
+
+Examples:
+
+- Navigation transitions.
+- Hover transitions.
+- Dashboard loading.
+- Page transitions.
+- Expandable learning sections.
+- Progress transitions.
+- Search interactions.
+- Modal opening.
+- Map transitions.
+
+Animations should generally be short, around 150–250 milliseconds, where appropriate.
+
+Respect reduced-motion preferences.
+
+Do not use animation that slows down navigation.
+
+## 6.4 Components
+
+Build a consistent component system.
+
+Use reusable components for:
+
+- Buttons.
+- Inputs.
+- Selectors.
+- Tabs.
+- Modals.
+- Dropdowns.
+- Navigation.
+- Cards.
+- Tables.
+- Progress bars.
+- Badges.
+- Breadcrumbs.
+- Search.
+- Notifications.
+- Loading states.
+- Empty states.
+- Error states.
+- Tooltips.
+- Lesson sections.
+- Dataset metadata.
+- Geographic coordinates.
+- Competency indicators.
+- Assessment elements.
+
+## 6.5 Accessibility
+
+Implement:
+
+- Keyboard navigation.
+- Focus states.
+- Accessible labels.
+- Proper semantic elements.
+- WCAG-conscious contrast.
+- Reduced motion.
+- Accessible forms.
+- Appropriate screen reader behavior.
+- Responsive layouts.
+
+---
+
+# 7. PUBLIC LANDING PAGE
+
+Build a beautiful, functional public landing page.
+
+It should immediately explain what Terra OS is.
+
+### Hero section
+
+Headline:
+
+**Geography doesn't end in the classroom.**
+
+Alternative headline if the design requires:
+
+**Learn the science. Master the tools. Understand the world.**
+
+Supporting text:
+
+Terra OS connects geographic knowledge, geospatial tools, real-world data, practical learning and projects into one accessible learning environment for students across Indonesia.
+
+Primary CTA:
+
+`Explore Terra OS`
+
+Secondary CTA:
+
+`Explore Learning Pathways`
+
+The hero should use a tasteful geographic visual.
+
+Possible visual elements:
+
+- Subtle topographic lines.
+- Geographic grid.
+- A carefully composed map.
+- Geographic data visualizations.
+- Coordinate labels.
+- Contour patterns.
+- Scientific annotations.
+
+Do not use random stock images of people holding laptops.
+
+Do not use meaningless 3D globe imagery just for decoration.
+
+The geographic visual should be carefully designed.
+
+### Landing page sections
+
+1. Hero.
+2. The problem.
+3. What Terra OS offers.
+4. Learning pathways.
+5. Practical geospatial labs.
+6. Data and geographic resources.
+7. Real-world projects.
+8. Student capability and portfolio.
+9. Opportunities.
+10. Terra Challenge.
+11. Why Terra OS exists.
+12. Footer.
+
+Use restrained storytelling.
+
+The landing page should not be excessively long.
+
+Make it responsive and performant.
+
+---
+
+# 8. AUTHENTICATION AND USER SYSTEM
+
+Use a real authentication system.
+
+Implement:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password recovery.
+- User profiles.
+- User preferences.
+- Account settings.
+- Role management.
+- Session handling.
+- Protected routes.
+
+Allow students to register using email.
+
+If OAuth is implemented, only use providers with properly configured credentials.
+
+Do not create fake OAuth buttons.
+
+### User profile
+
+Include:
+
+- Display name.
+- Profile photo, optional.
+- Location or province, optional.
+- University, optional.
+- Program or discipline.
+- Semester or academic level, optional.
+- Learning interests.
+- Skills.
+- Completed pathways.
+- Projects.
+- Portfolio.
+- Learning progress.
+
+Avoid unnecessary personal information.
+
+Do not require university enrollment verification for access.
+
+Terra OS should be accessible to anyone interested in geographic learning.
+
+### User roles
+
+Implement the architecture for:
+
+- Student.
+- Content editor.
+- Content reviewer.
+- Administrator.
+- Future faculty/institution roles.
+
+Role permissions must be enforced server-side.
+
+Do not rely only on hiding UI elements.
+
+---
+
+# 9. THE DATABASE
+
+## Primary database
+
+Use:
+
+**Supabase PostgreSQL.**
+
+This is the primary database and infrastructure choice.
+
+Use Supabase for:
+
+- PostgreSQL.
+- Authentication.
+- Storage.
+- Row Level Security.
+- Database migrations.
+- Application data.
+- User progress.
+- Learning content.
+- Dataset metadata.
+- Projects.
+- AI-related content retrieval.
+- Future institutional infrastructure.
+
+Enable the PostgreSQL PostGIS extension where available and appropriate.
+
+Use PostGIS for geographic data and spatial operations in the database.
+
+Do not create separate databases for every module.
+
+Do not use localStorage as the main database.
+
+localStorage may be used for lightweight UI preferences or temporary non-sensitive client state, but not as the primary storage of student progress, learning content, submissions, or application data.
+
+## 9.1 Database architecture
+
+Design a clean, relational and extensible schema.
+
+Use proper foreign keys, indexes, timestamps, constraints, migrations and appropriate data types.
+
+Create the following foundational models.
+
+### Identity and profiles
+
+- profiles
+- user_preferences
+- user_roles
+- universities
+- academic_programs
+- user_interests
+
+### Learning structure
+
+- disciplines
+- subjects
+- topics
+- concepts
+- competencies
+- competency_relationships
+- learning_paths
+- pathway_nodes
+- modules
+- lessons
+- lesson_sections
+- learning_resources
+
+### Learning activities
+
+- assessments
+- assessment_questions
+- assessment_attempts
+- assessment_responses
+- practical_exercises
+- exercise_submissions
+- user_progress
+- bookmarks
+- notes
+
+### GIS software
+
+- software_catalog
+- software_versions
+- software_installation_guides
+- software_workflows
+- troubleshooting_guides
+
+### Dataset infrastructure
+
+- datasets
+- dataset_versions
+- dataset_sources
+- dataset_licenses
+- dataset_metadata
+- dataset_geographic_coverage
+- dataset_categories
+- dataset_access_methods
+
+### Projects
+
+- projects
+- project_stages
+- project_requirements
+- project_rubrics
+- project_submissions
+- project_submission_files
+- project_reviews
+
+### Portfolio
+
+- portfolio_items
+- portfolio_visibility
+- portfolio_evidence
+
+### Opportunities
+
+- opportunities
+- opportunity_categories
+- opportunity_skills
+- opportunity_verification
+
+### Community
+
+- challenges
+- challenge_submissions
+- community_groups
+- group_memberships
+- project_comments
+- peer_reviews
+
+### Content integrity
+
+- sources
+- content_citations
+- content_reviews
+- content_versions
+- verification_statuses
+
+### AI infrastructure
+
+- ai_provider_settings
+- ai_usage_logs
+- ai_feedback
+- ai_retrieval_documents
+- ai_retrieval_chunks
+- ai_sessions
+- ai_messages
+
+AI provider keys must NOT be stored as plaintext in ordinary database tables.
+
+Provider secrets must be handled using secure server-side environment variables or a properly designed secure secret management system.
+
+Do not expose AI provider keys to browser clients.
+
+## 9.2 Row Level Security
+
+Implement Row Level Security on relevant Supabase tables.
+
+Rules:
+
+- Students can read public content.
+- Students can update their own profile.
+- Students can access their own progress.
+- Students can access their own private submissions.
+- Students can modify their own notes and bookmarks.
+- Students can access their own private portfolio items.
+- Public portfolio items are accessible according to their visibility rules.
+- Administrators have appropriately restricted administrative permissions.
+- Editors can edit authorized content.
+- Reviewers can review content but cannot arbitrarily alter user data.
+- Community access follows appropriate privacy rules.
+
+Never use the Supabase service role key in the browser.
+
+Use server-side operations when privileged database access is necessary.
+
+## 9.3 Database migration system
+
+Create version-controlled migrations.
+
+Do not make database changes only through manual dashboard operations.
+
+Include:
+
+- Migration files.
+- Seed files.
+- Schema documentation.
+- Database setup instructions.
+- Migration execution instructions.
+- Development environment instructions.
+
+Create a development seed dataset with realistic educational content.
+
+Use seed data only for development and initial verified content.
+
+---
+
+# 10. APPLICATION ARCHITECTURE
+
+Use a modern, reliable, maintainable web architecture.
+
+Recommended stack:
+
+- Next.js.
+- TypeScript.
+- React.
+- Tailwind CSS.
+- shadcn/ui where appropriate.
+- Lucide icons.
+- Supabase.
+- PostgreSQL.
+- PostGIS.
+- MapLibre GL JS.
+- Vercel.
+- GitHub.
+
+Use the current stable versions compatible with each other when beginning implementation.
+
+Do not blindly use outdated tutorials.
+
+Check current compatibility.
+
+### Application architecture
+
+Use a modular application structure.
+
+Organize the application into logical modules:
+
+- Core.
+- Authentication.
+- Dashboard.
+- Learning.
+- Academy.
+- Pathways.
+- Skill Labs.
+- Datasets.
+- Projects.
+- Portfolio.
+- Opportunities.
+- Community.
+- GIS Tools.
+- AI.
+- Administration.
+- Institutional infrastructure.
+
+Each module should have clear boundaries.
+
+Use appropriate server and client components.
+
+Avoid unnecessarily making every component a client component.
+
+Use server-side data fetching where appropriate.
+
+Implement reusable service layers.
+
+Implement proper error handling.
+
+Implement loading and empty states.
+
+Implement server-side authorization.
+
+Avoid unnecessarily complex microservices.
+
+The initial architecture should be a well-structured monolithic application that can scale and evolve.
+
+### Suggested structure
+
+```text
+terra-os/
+├── app/
+│   ├── (public)/
+│   ├── (auth)/
+│   ├── (platform)/
+│   ├── admin/
+│   ├── api/
+│   └── layout.tsx
+├── components/
+│   ├── ui/
+│   ├── navigation/
+│   ├── dashboard/
+│   ├── learning/
+│   ├── datasets/
+│   ├── projects/
+│   ├── maps/
+│   └── shared/
+├── modules/
+│   ├── learning/
+│   ├── pathways/
+│   ├── labs/
+│   ├── datasets/
+│   ├── projects/
+│   ├── portfolio/
+│   ├── opportunities/
+│   ├── community/
+│   ├── ai/
+│   └── administration/
+├── lib/
+│   ├── supabase/
+│   ├── database/
+│   ├── auth/
+│   ├── ai/
+│   ├── geospatial/
+│   ├── validation/
+│   └── utilities/
+├── content/
+├── public/
+│   ├── icons/
+│   ├── images/
+│   └── maps/
+├── docs/
+│   ├── architecture/
+│   ├── research/
+│   ├── database/
+│   └── deployment/
+├── scripts/
+├── supabase/
+│   ├── migrations/
+│   └── seed/
+├── tests/
+├── .env.example
+└── README.md
+```
+
+Adapt the structure if necessary.
+
+Do not force this exact layout if the implementation needs a better architecture.
+
+---
+
+# 11. THE DASHBOARD
+
+The dashboard is the primary experience after authentication.
+
+It must be beautiful, functional, useful and carefully designed.
+
+It should not look like an ordinary admin dashboard.
+
+It should feel like a scientific learning environment.
+
+## Dashboard layout
+
+### A. Navigation
+
+Create a polished, responsive navigation system.
+
+Desktop:
+
+A compact sidebar with appropriate icons, labels and clear grouping.
+
+Suggested structure:
+
+**LEARN**
+
+- Dashboard.
+- Learning Pathways.
+- Academy.
+- Knowledge Explorer.
+
+**PRACTICE**
+
+- Skill Labs.
+- Projects.
+- Data Explorer.
+- GIS Tools.
+
+**DEVELOP**
+
+- Competencies.
+- Portfolio.
+- Opportunities.
+
+**COMMUNITY**
+
+- Terra Challenge.
+- Community.
+
+The structure may evolve.
+
+Do not overwhelm the user with excessive navigation.
+
+Include:
+
+- Logo.
+- Navigation.
+- Active page indication.
+- Collapsible sidebar where appropriate.
+- Profile menu.
+- Theme switch.
+- Search access.
+- Mobile navigation.
+
+### B. Welcome section
+
+Show:
+
+- Welcome message.
+- Name.
+- Relevant profile information.
+- A concise contextual message.
+- Current learning status.
+
+Avoid motivational clichés.
+
+### C. Continue learning
+
+Display:
+
+- Current pathway.
+- Current subject.
+- Last completed lesson.
+- Next lesson.
+- Progress.
+- Continue button.
+
+This must be connected to actual progress data.
+
+### D. Competency overview
+
+Show a useful overview of skills.
+
+Examples:
+
+- Spatial Thinking.
+- Cartography.
+- GIS Fundamentals.
+- Spatial Data Management.
+- Spatial Analysis.
+- Remote Sensing.
+- Geospatial Programming.
+- WebGIS.
+
+Competency indicators should be based on actual learning activity, assessments or verified project evidence.
+
+Do not falsely label a student as proficient because they opened a lesson.
+
+Use transparent competency states:
+
+- Not started.
+- Learning.
+- Practiced.
+- Assessed.
+- Demonstrated.
+
+### E. Recommended next steps
+
+Recommend:
+
+- A lesson.
+- A practical lab.
+- A dataset.
+- A project.
+- A challenge.
+
+Recommendations should be based on:
+
+- Learning pathway.
+- Prerequisites.
+- Progress.
+- User interests.
+- Competency gaps.
+
+Initially, implement rule-based recommendations.
+
+AI recommendations may be introduced later.
+
+### F. Practical activity
+
+Show the next practical exercise or project.
+
+Include:
+
+- Exercise title.
+- Software.
+- Difficulty.
+- Estimated time.
+- Status.
+- CTA.
+
+### G. Explore
+
+Provide access to:
+
+- Geographic datasets.
+- Projects.
+- Opportunities.
+- GIS software.
+- Geographic resources.
+
+### H. Dashboard customization
+
+The dashboard should remain focused.
+
+Allow appropriate personalization, but do not turn it into a customizable dashboard full of unnecessary widgets.
+
+---
+
+# 12. TERRA PATHWAYS
+
+Create a competency-based learning pathway system.
+
+Pathways should connect knowledge, practical skills, learning materials, software, assessment and projects.
+
+## Initial pathways
+
+Build the foundation for:
+
+1. GIS Foundations.
+2. Cartography and Map Design.
+3. Spatial Data Fundamentals.
+4. Remote Sensing Foundations.
+5. Geospatial Data Management.
+6. Spatial Analysis.
+7. Geospatial Programming.
+8. WebGIS Foundations.
+
+These should eventually expand into broader pathways.
+
+## Pathway structure
+
+Each pathway should contain:
+
+- Description.
+- Target learner.
+- Learning outcomes.
+- Prerequisites.
+- Competencies.
+- Modules.
+- Lessons.
+- Practical activities.
+- Assessments.
+- Projects.
+- References.
+- Estimated workload.
+- Completion requirements.
+
+## GIS Foundations example
+
+Structure the learning pathway as follows:
+
+### Module 1: Introduction to Geographic Thinking
+
+- What is geography?
+- Spatial thinking.
+- Geographic questions.
+- Geographic observation.
+- Spatial relationships.
+- Geographic scales.
+- Geographic systems.
+
+### Module 2: Cartographic Fundamentals
+
+- Maps and map communication.
+- Map elements.
+- Scale.
+- Orientation.
+- Legend.
+- Symbols.
+- Color.
+- Visual hierarchy.
+- Map interpretation.
+
+### Module 3: Coordinate Systems
+
+- Geographic coordinates.
+- Latitude and longitude.
+- Datums.
+- Coordinate reference systems.
+- Projected coordinate systems.
+- Projection distortion.
+- CRS identification.
+- CRS transformation.
+
+### Module 4: Spatial Data
+
+- Vector data.
+- Raster data.
+- Points.
+- Lines.
+- Polygons.
+- Grid data.
+- Spatial attributes.
+- Data quality.
+- Metadata.
+
+### Module 5: GIS Foundations
+
+- GIS components.
+- GIS architecture.
+- GIS workflow.
+- Spatial data acquisition.
+- Data preparation.
+- Spatial databases.
+- GIS limitations.
+
+### Module 6: Spatial Data Management
+
+- File organization.
+- GeoJSON.
+- GeoPackage.
+- Shapefiles and their limitations.
+- Attribute tables.
+- Data types.
+- Data cleaning.
+- Metadata.
+
+### Module 7: Spatial Queries
+
+- Attribute queries.
+- Spatial queries.
+- Filtering.
+- Selection.
+- Relationships.
+- Intersections.
+- Spatial joins.
+
+### Module 8: Spatial Analysis
+
+- Buffering.
+- Overlay.
+- Proximity.
+- Interpolation concepts.
+- Density.
+- Terrain analysis.
+- Network analysis concepts.
+- Appropriate analytical selection.
+
+### Module 9: Visualization
+
+- Map composition.
+- Thematic maps.
+- Choropleth maps.
+- Graduated symbols.
+- Classification.
+- Map design.
+- Interpretation.
+
+### Module 10: Applied Project
+
+Students should complete a geographic project using real data.
+
+Each module must be structured as a proper learning experience.
+
+Do not simply generate a list of headings and call it a pathway.
+
+---
+
+# 13. TERRA ACADEMY
+
+Create a structured scientific learning environment.
+
+The Academy should support disciplines, subjects, topics, modules, lessons, exercises, assessments and references.
+
+## Content structure
+
+Discipline:
+
+Geography.
+
+Subject:
+
+Geographic Information Systems.
+
+Topic:
+
+Spatial Analysis.
+
+Module:
+
+Spatial Proximity Analysis.
+
+Lesson:
+
+Understanding Buffer Analysis.
+
+Exercise:
+
+Create and interpret a buffer around selected geographic features.
+
+Assessment:
+
+Evaluate the student's understanding of buffer distance, geometry, CRS and interpretation.
+
+Project:
+
+Investigate access to selected facilities.
+
+## Lesson structure
+
+Every lesson should support:
+
+- Title.
+- Introduction.
+- Learning objectives.
+- Prerequisites.
+- Scientific explanation.
+- Key concepts.
+- Illustrations.
+- Examples.
+- Practical application.
+- Exercises.
+- Assessment.
+- References.
+- Further learning.
+
+Use an appropriate content system.
+
+Markdown may be used initially where suitable.
+
+However, build structured lesson sections instead of making the entire Academy one giant Markdown field.
+
+Support:
+
+- Headings.
+- Paragraphs.
+- Images.
+- Tables.
+- Code blocks.
+- Geographic illustrations.
+- References.
+- Callouts.
+- Exercises.
+- Interactive elements.
+- Embedded maps when appropriate.
+
+Create an authoring and review system.
+
+Content should be reviewed before being published.
+
+---
+
+# 14. TERRA SKILL LABS
+
+This is one of the most important systems.
+
+Students should learn practical geospatial skills.
+
+Terra OS should not pretend to replace GIS desktop software.
+
+Instead, it should provide guided workflows, educational environments, datasets, instructions, explanations, troubleshooting, exercises and assessment.
+
+## Initial software support
+
+### QGIS
+
+Build comprehensive introductory and intermediate guided labs.
+
+### Other potential software
+
+Support discovery and learning around:
+
+- GRASS GIS.
+- GDAL.
+- PostGIS.
+- PostgreSQL.
+- Google Earth Engine, subject to access and licensing.
+- SNAP.
+- R spatial packages.
+- Python geospatial libraries.
+- ArcGIS where appropriate, including clearly explaining commercial licensing.
+- OpenStreetMap tools.
+- WebGIS technologies.
+
+Do not imply that students need to purchase proprietary software to complete the core learning pathways.
+
+Prioritize open-source solutions.
+
+## Lab structure
+
+Each lab should contain:
+
+1. Title.
+2. Difficulty.
+3. Estimated time.
+4. Objectives.
+5. Scenario.
+6. Prerequisites.
+7. Required software.
+8. Dataset.
+9. Setup instructions.
+10. Workflow.
+11. Step-by-step instructions.
+12. Scientific explanation.
+13. Expected output.
+14. Common mistakes.
+15. Troubleshooting.
+16. Challenge.
+17. Assessment.
+18. Submission requirements.
+19. References.
+
+## Initial labs
+
+Create the architecture and content foundation for:
+
+- Installing QGIS.
+- Navigating QGIS.
+- Loading spatial data.
+- Understanding layers.
+- Identifying coordinate systems.
+- Reprojecting data.
+- Managing GeoPackage.
+- Attribute table analysis.
+- Attribute filtering.
+- Spatial selection.
+- Buffer analysis.
+- Clip.
+- Intersect.
+- Dissolve.
+- Raster fundamentals.
+- DEM interpretation.
+- Slope analysis.
+- Terrain visualization.
+- Basic remote sensing.
+- Map composition.
+- Exporting maps.
+
+Build the first actual lessons and labs with quality.
+
+Do not create hundreds of empty labs.
+
+Prioritize functional, reviewed content.
+
+---
+
+# 15. TERRA DATA EXPLORER
+
+Build a scientific geographic dataset discovery system.
+
+This should not be a fake map with random pins.
+
+The Data Explorer should help students find datasets and understand how to use them.
+
+## Dataset catalog
+
+Each dataset should support:
+
+- Title.
+- Description.
+- Provider.
+- Source URL.
+- Data type.
+- Geographic coverage.
+- Spatial resolution where applicable.
+- Temporal coverage.
+- Format.
+- License.
+- Access method.
+- Download URL.
+- API URL where applicable.
+- Metadata.
+- Citation.
+- Verification date.
+- Verification status.
+- Related subjects.
+- Related lessons.
+- Related projects.
+- Related software.
+- Difficulty or usability notes.
+
+## Data categories
+
+- Administrative boundaries.
+- Elevation.
+- Land cover.
+- Land use.
+- Satellite imagery.
+- Roads.
+- Buildings.
+- Population.
+- Hydrology.
+- Climate.
+- Environment.
+- Disaster.
+- Urban.
+- Agriculture.
+- Transportation.
+- Infrastructure.
+- Geographic reference data.
+- Field survey data.
+
+## Data sources
+
+Integrate and curate legitimate sources such as:
+
+- BIG.
+- Ina Geoportal.
+- Piksel.
+- DEMNAS.
+- OpenStreetMap.
+- NASA.
+- USGS.
+- Copernicus.
+- ESA.
+- Relevant Indonesian open-data portals.
+- University data repositories where legally accessible.
+
+Do not scrape aggressively.
+
+Do not redistribute data without permission.
+
+Use official links where possible.
+
+## Map technology
+
+Use MapLibre GL JS where appropriate.
+
+The map should support:
+
+- Map navigation.
+- Zoom.
+- Pan.
+- Layer selection.
+- Dataset previews where technically appropriate.
+- Geographic coverage.
+- Legend.
+- Basic filtering.
+- Dataset information.
+
+Avoid unnecessarily loading large datasets.
+
+Implement performance-conscious map rendering.
+
+Do not make the entire application dependent on a map loading.
+
+The Data Explorer must remain usable on weak devices and poor connections.
+
+Use lightweight maps and data formats where appropriate.
+
+---
+
+# 16. TERRA PROJECTS
+
+Build a project-based learning system.
+
+Projects should help students apply geographic knowledge to meaningful problems.
+
+## Project categories
+
+- Environmental Geography.
+- Urban Geography.
+- Spatial Planning.
+- Remote Sensing.
+- Cartography.
+- GIS.
+- Geospatial Data Science.
+- Disaster Management.
+- Transportation.
+- Agriculture.
+- Conservation.
+- Climate.
+- Accessibility.
+- Regional Development.
+
+## Project structure
+
+Every project should include:
+
+- Title.
+- Description.
+- Problem.
+- Geographic context.
+- Research question.
+- Objectives.
+- Learning outcomes.
+- Difficulty.
+- Required skills.
+- Prerequisites.
+- Dataset.
+- Software.
+- Workflow.
+- Methodology.
+- Limitations.
+- Deliverables.
+- Assessment rubric.
+- References.
+- Estimated time.
+
+## Initial projects
+
+Develop a small but excellent project collection.
+
+Examples:
+
+- Mapping urban expansion.
+- Exploring land cover change.
+- Basic terrain analysis.
+- Mapping accessibility to selected facilities.
+- Exploring flood exposure with appropriate limitations.
+- Mapping local infrastructure.
+- Analyzing road network distribution.
+- Developing a thematic map.
+- Comparing geographic datasets.
+- Creating a basic WebGIS project.
+
+Do not make scientifically misleading claims.
+
+Do not imply that a simplified exercise produces authoritative disaster-risk or policy assessments.
+
+Explain analytical limitations.
+
+---
+
+# 17. COMPETENCY SYSTEM
+
+Build a competency framework.
+
+Competencies should be associated with learning content, assessment, practical activities and projects.
+
+## Initial competency groups
+
+### Geographic Thinking
+
+- Spatial reasoning.
+- Geographic scales.
+- Spatial relationships.
+- Geographic inquiry.
+- Geographic interpretation.
+
+### Cartography
+
+- Map design.
+- Visual hierarchy.
+- Symbolization.
+- Classification.
+- Map communication.
+
+### GIS
+
+- GIS concepts.
+- Spatial data.
+- Spatial queries.
+- Spatial analysis.
+- GIS workflows.
+
+### Geospatial Data
+
+- Data quality.
+- Data management.
+- Metadata.
+- Data formats.
+- CRS.
+
+### Remote Sensing
+
+- Satellite imagery.
+- Spectral concepts.
+- Image interpretation.
+- Raster processing.
+- Classification concepts.
+
+### Geospatial Programming
+
+- Python.
+- SQL.
+- Spatial databases.
+- Geospatial libraries.
+- Automation.
+
+### Fieldwork
+
+- GNSS concepts.
+- Field data collection.
+- Survey design.
+- Geographic observation.
+- Data validation.
+
+### WebGIS
+
+- Web mapping.
+- Geographic APIs.
+- GeoJSON.
+- Spatial services.
+- Interactive visualization.
+
+## Competency states
+
+Use transparent states:
+
+- Not started.
+- Learning.
+- Practiced.
+- Assessed.
+- Demonstrated.
+
+Competency evidence must be meaningful.
+
+A completed lesson alone should not be considered evidence of professional mastery.
+
+---
+
+# 18. TERRA PORTFOLIO
+
+Create a student portfolio.
+
+Students should be able to demonstrate what they have actually learned.
+
+## Portfolio items
+
+- Projects.
+- Maps.
+- Research.
+- Practical exercises.
+- Skills.
+- Competencies.
+- Dataset work.
+- Geographic analyses.
+- WebGIS applications.
+- Publications or presentations, where appropriate.
+
+Each portfolio item should support:
+
+- Title.
+- Description.
+- Skills.
+- Tools.
+- Project context.
+- Geographic context.
+- Images.
+- Files.
+- Links.
+- Methodology.
+- Results.
+- Limitations.
+- Visibility.
+- Creation date.
+
+Allow students to make portfolio items private, unlisted or public where appropriate.
+
+Provide an attractive portfolio page.
+
+Do not invent professional certifications.
+
+Use transparent achievement records.
+
+---
+
+# 19. TERRA OPPORTUNITIES
+
+Create an opportunity discovery system.
+
+Curate:
+
+- Internships.
+- Scholarships.
+- Research opportunities.
+- Conferences.
+- Competitions.
+- Workshops.
+- Fellowships.
+- Volunteering.
+- Open-source contributions.
+- Mapping opportunities.
+- Junior GIS positions.
+- Remote opportunities.
+- Academic opportunities.
+
+Each opportunity should contain:
+
+- Title.
+- Organization.
+- Category.
+- Description.
+- Eligibility.
+- Skills.
+- Location.
+- Deadline.
+- Official link.
+- Application information.
+- Verification date.
+- Verification status.
+
+Initially, use a manually curated database.
+
+Do not implement aggressive job scraping.
+
+Do not display fake opportunities.
+
+Expired opportunities should be marked appropriately.
+
+---
+
+# 20. TERRA CHALLENGE
+
+Create an initial community feature called Terra Challenge.
+
+This should provide geographic problems for students to investigate.
+
+Examples:
+
+- Mapping accessibility to health facilities.
+- Exploring urban expansion.
+- Investigating geographic distribution of infrastructure.
+- Analyzing land cover.
+- Mapping local environmental observations.
+- Exploring transportation accessibility.
+
+## Challenge structure
+
+- Challenge title.
+- Geographic context.
+- Problem statement.
+- Learning objectives.
+- Dataset.
+- Recommended software.
+- Methodology suggestions.
+- Rules.
+- Submission requirements.
+- Deadline where applicable.
+- Assessment criteria.
+- Featured submissions.
+
+Students should be able to submit work.
+
+Create a system for reviewing and showcasing submissions.
+
+Do not build a huge social network at this stage.
+
+Focus on educational collaboration.
+
+---
+
+# 21. TERRA COMMUNITY
+
+Build the foundation for a responsible geospatial learning community.
+
+Potential features:
+
+- Project showcase.
+- Peer review.
+- Study groups.
+- Geographic challenges.
+- Discussion.
+- Mentorship discovery.
+- Community datasets.
+- Events.
+- Collaboration.
+
+Initially, implement the essential features only.
+
+Do not build a complex social feed before the learning infrastructure is functioning.
+
+Implement basic moderation and reporting where public user-generated content is introduced.
+
+---
+
+# 22. TERRA AI
+
+AI should become an intelligent educational layer across Terra OS.
+
+It must not be a generic chatbot that merely answers questions.
+
+It should help students learn geography, understand GIS, troubleshoot workflows, interpret educational concepts, discover resources, understand datasets and improve practical skills.
+
+AI must be grounded in Terra OS's reviewed learning materials and trustworthy sources whenever appropriate.
+
+## Important: do not train a foundation model from scratch
+
+We do not have the money, infrastructure or dataset necessary to train a competitive foundation model from scratch.
+
+Do not attempt to train a large language model from scratch.
+
+Instead, build a carefully designed AI system using:
+
+1. Existing language models.
+2. Retrieval-augmented generation.
+3. Terra OS educational knowledge.
+4. Structured database context.
+5. Verified sources.
+6. Educational prompting.
+7. Tool integrations where appropriate.
+8. Optional user-provided API keys.
+
+The objective is to build a Terra educational intelligence system, not to claim that we trained our own foundation model.
+
+## 22.1 AI architecture
+
+Create an abstraction layer for AI providers.
+
+The application should not be locked into one model provider.
+
+Create a provider interface that supports:
+
+- Provider selection.
+- Model selection.
+- API configuration.
+- Context handling.
+- Request handling.
+- Streaming where appropriate.
+- Error handling.
+- Usage tracking.
+- Rate limiting.
+- Optional fallback.
+- Provider capability detection.
+
+Potential providers to investigate for free or low-cost access:
+
+- Google Gemini API.
+- Groq.
+- Cerebras.
+- OpenRouter, including eligible free models.
+
+These are candidates, not guaranteed permanently free services.
+
+Check their current official API documentation, availability, quotas, terms, restrictions, rate limits and model capabilities before implementing.
+
+Do not assume a free API key can be used commercially or indefinitely.
+
+Do not use unauthorized API access.
+
+Do not bypass provider limits.
+
+## 22.2 BYOK architecture
+
+Implement optional BYOK:
+
+**Bring Your Own Key.**
+
+This allows a user or administrator to configure their own supported AI provider key when permitted by the product's terms and provider restrictions.
+
+However:
+
+- Do not expose keys in the browser.
+- Do not store keys in plaintext in the database.
+- Do not place keys in GitHub.
+- Do not place keys in public environment variables.
+- Do not expose keys through frontend source code.
+- Do not log keys.
+- Do not leak keys in error messages.
+- Do not use shared public API keys.
+- Do not make AI mandatory for core learning.
+
+Build secure server-side provider handling.
+
+For the initial platform, I may configure server-side API keys through Vercel environment variables.
+
+If personal BYOK functionality is implemented, use a proper secure credential-management design rather than insecure local storage or ordinary profile fields.
+
+## 22.3 AI retrieval system
+
+Build a Retrieval-Augmented Generation system.
+
+The AI should be able to retrieve relevant:
+
+- Lessons.
+- Learning pathways.
+- Subjects.
+- Competencies.
+- GIS workflows.
+- Software documentation.
+- Dataset descriptions.
+- Project instructions.
+- Reviewed FAQs.
+- Verified resource information.
+- Academic references.
+
+The retrieval pipeline should:
+
+1. Identify the user's question.
+2. Determine the relevant subject or learning context.
+3. Retrieve relevant content.
+4. Retrieve appropriate references.
+5. Build a context-aware prompt.
+6. Generate the response.
+7. Include sources where available.
+8. Indicate uncertainty.
+9. Avoid unsupported claims.
+10. Allow feedback.
+
+Use PostgreSQL full-text search initially.
+
+If embeddings and semantic retrieval are implemented, use an appropriate Supabase/PostgreSQL vector extension such as pgvector, subject to availability.
+
+Do not overcomplicate retrieval during the first implementation.
+
+Start with a reliable retrieval foundation.
+
+## 22.4 AI learning assistant
+
+Create a learning assistant that can:
+
+- Explain geographic concepts.
+- Explain GIS concepts.
+- Clarify coordinate systems.
+- Explain spatial analysis.
+- Help understand remote sensing.
+- Help interpret data.
+- Explain GIS workflows.
+- Assist with QGIS troubleshooting.
+- Explain scientific terminology.
+- Help students understand datasets.
+- Recommend learning materials.
+- Recommend exercises.
+- Help students prepare research questions.
+- Explain methodology.
+- Provide hints for practical exercises.
+- Help debug educational code.
+- Guide students through projects.
+
+The AI should not simply provide final assignment answers without educational context.
+
+Use a tutor-oriented behavior.
+
+Prefer:
+
+- Explanations.
+- Guided questions.
+- Hints.
+- Step-by-step reasoning summaries.
+- Concept clarification.
+- Methodological critique.
+- Learning references.
+
+## 22.5 AI modes
+
+Design the system for multiple AI educational modes.
+
+### Terra Tutor
+
+General geography and GIS learning assistance.
+
+### Terra GIS Guide
+
+Guidance on GIS software, workflows, tools and troubleshooting.
+
+### Terra Data Assistant
+
+Helps students understand dataset metadata, formats, limitations and potential applications.
+
+### Terra Research Assistant
+
+Helps formulate research questions, understand methods, explore literature and identify methodological limitations.
+
+Do not claim that it has searched scholarly literature if it has not actually performed a search.
+
+### Terra Project Mentor
+
+Guides students through project planning, methodology, interpretation and evaluation.
+
+### Terra Learning Companion
+
+Helps students navigate their pathways, identify learning gaps and recommend next steps.
+
+These modes may initially use one underlying AI architecture with different system instructions, retrieved context and tools.
+
+## 22.6 AI source integrity
+
+AI should distinguish:
+
+- Verified official sources.
+- Verified academic sources.
+- Reviewed Terra learning content.
+- Community contributions.
+- Unreviewed content.
+
+Do not generate fake references.
+
+If sources cannot be verified, say so.
+
+Do not invent URLs.
+
+Do not invent DOI numbers.
+
+Do not falsely claim that a document has been read.
+
+## 22.7 AI usage limitations
+
+Implement appropriate:
+
+- Rate limits.
+- Request limits.
+- Usage tracking.
+- Error handling.
+- Abuse protection.
+- Token limits.
+- Provider limits.
+- Fallback behavior.
+
+The core learning platform must remain usable without AI.
+
+---
+
+# 23. SEARCH
+
+Build a unified search system.
+
+Search should eventually cover:
+
+- Subjects.
+- Lessons.
+- Pathways.
+- Competencies.
+- Datasets.
+- Projects.
+- GIS software.
+- Opportunities.
+- Resources.
+
+Use PostgreSQL search initially.
+
+Implement:
+
+- Search suggestions.
+- Search results.
+- Filters.
+- Categories.
+- Relevant metadata.
+- Empty states.
+- Keyboard accessibility.
+
+Do not implement an expensive external search service unnecessarily.
+
+---
+
+# 24. INDONESIAN LANGUAGE
+
+Indonesia is the primary market.
+
+The primary interface language should be Bahasa Indonesia.
+
+The application should be designed for Indonesian-language UI from the beginning.
+
+Technical terminology should remain scientifically appropriate.
+
+Use bilingual technical terminology where beneficial.
+
+For example:
+
+- Sistem Informasi Geografis (Geographic Information System).
+- Sistem Koordinat (Coordinate System).
+- Penginderaan Jauh (Remote Sensing).
+- Analisis Spasial (Spatial Analysis).
+- Data Raster (Raster Data).
+- Data Vektor (Vector Data).
+
+Implement a proper localization architecture.
+
+English support should be possible.
+
+Do not hardcode all text throughout the application in ways that make future localization difficult.
+
+Content may initially be authored in one language with translation support designed into the architecture.
+
+---
+
+# 25. NATIONAL ACCESSIBILITY AND LOW-BANDWIDTH DESIGN
+
+Terra OS must work for students across Indonesia.
+
+This is a foundational product requirement.
+
+## Internet
+
+- Avoid large initial payloads.
+- Lazy-load expensive components.
+- Compress images.
+- Optimize fonts.
+- Avoid autoplay video.
+- Provide text alternatives.
+- Avoid unnecessary animation.
+- Avoid expensive third-party requests.
+- Optimize database requests.
+- Use caching where appropriate.
+
+## Hardware
+
+- Support lower-end devices.
+- Avoid unnecessarily complex interfaces.
+- Avoid excessive memory usage.
+- Avoid rendering huge maps automatically.
+- Use responsive design.
+- Ensure important learning materials are accessible without a large GPU.
+
+## Learning
+
+- Text-first learning.
+- Downloadable resources.
+- Lightweight illustrations.
+- Optional video.
+- Clear instructions.
+- Save progress.
+- Readable content.
+- Offline-friendly reading where technically feasible.
+
+## Geography
+
+Map loading should not prevent a student from accessing learning content.
+
+Implement maps progressively.
+
+Do not force students to load maps for every page.
+
+---
+
+# 26. PWA AND OFFLINE SUPPORT
+
+Investigate and implement Progressive Web App support where appropriate.
+
+Potential functionality:
+
+- Installable web app.
+- Appropriate manifest.
+- Offline access to selected static resources.
+- Offline-readable previously accessed lessons where feasible.
+- Caching of appropriate content.
+- Graceful network failure.
+- Clear synchronization behavior.
+
+Do not cache sensitive information indiscriminately.
+
+Do not claim that the entire application works offline if it does not.
+
+Implement offline support gradually and responsibly.
+
+---
+
+# 27. SECURITY
+
+Implement security properly.
+
+Requirements:
+
+- Secure authentication.
+- Row Level Security.
+- Server-side authorization.
+- Input validation.
+- Appropriate CSRF protection where applicable.
+- Secure headers.
+- Rate limiting.
+- Safe file uploads.
+- File type validation.
+- File size restrictions.
+- Safe rendering.
+- Protection against injection.
+- Appropriate error handling.
+- Secret management.
+- Database migration integrity.
+
+Do not expose:
+
+- Supabase service role key.
+- AI provider keys.
+- Private credentials.
+- Internal privileged endpoints.
+- Private user data.
+
+Do not trust frontend role information.
+
+Validate authorization server-side.
+
+---
+
+# 28. ADMINISTRATION AND CONTENT MANAGEMENT
+
+Build a basic but functional administrative system.
+
+Administrators should be able to manage:
+
+- Subjects.
+- Disciplines.
+- Competencies.
+- Learning pathways.
+- Lessons.
+- Modules.
+- Labs.
+- Projects.
+- Datasets.
+- Software.
+- Resources.
+- Opportunities.
+- Challenges.
+- Content reviews.
+
+Implement:
+
+- Draft.
+- Review.
+- Published.
+- Archived.
+
+Content workflow:
+
+Draft → Review → Approved → Published.
+
+Allow editors to create content.
+
+Allow reviewers to review content.
+
+Allow administrators to manage permissions.
+
+Content should have:
+
+- Creation date.
+- Update date.
+- Version.
+- Source information.
+- Author.
+- Reviewer.
+- Verification status.
+
+Build an actual content-management foundation.
+
+Do not build a massive enterprise administration system in the first release.
+
+---
+
+# 29. UNIVERSITY AND INSTITUTIONAL EXPANSION
+
+Terra OS should be designed to eventually support institutions.
+
+Do not make the platform dependent on one university.
+
+The architecture should be capable of supporting:
+
+- Universities.
+- Departments.
+- Courses.
+- Cohorts.
+- Faculty.
+- Course mapping.
+- Learning management.
+- Assessment.
+- Competency reporting.
+- Faculty resources.
+- Research groups.
+- Institutional learning spaces.
+
+Potential future Terra Campus:
+
+- Faculty dashboard.
+- Course mapping.
+- Learning pathways.
+- Student cohorts.
+- Assessment management.
+- Practical labs.
+- Faculty content.
+- Competency reporting.
+- Project management.
+- Institutional analytics.
+
+Do not build the entire university management system now.
+
+But do not create an architecture that makes institutional expansion unnecessarily difficult.
+
+---
+
+# 30. DATABASE CONTENT AND INITIAL SEEDING
+
+Do not launch the platform with empty pages.
+
+Create a small but meaningful initial content collection.
+
+At minimum, the initial seed should contain:
+
+- Core disciplines.
+- Initial subjects.
+- Initial competency groups.
+- GIS Foundations pathway.
+- Cartography pathway.
+- Spatial Data pathway.
+- Remote Sensing Foundations pathway.
+- Geospatial Data Management pathway.
+- A meaningful number of reviewed lessons.
+- Practical exercises.
+- Initial assessments.
+- QGIS learning labs.
+- A small verified dataset catalog.
+- Initial projects.
+- A curated resource library.
+
+Quality matters more than quantity.
+
+Do not generate 500 shallow lessons merely to make the platform appear populated.
+
+---
+
+# 31. INITIAL RELEASE SCOPE
+
+Build the following as the initial functional platform.
+
+## Public
+
+- Landing page.
+- Product information.
+- Learning pathway previews.
+- Public resources.
+- Public projects where applicable.
+
+## Authentication
+
+- Registration.
+- Login.
+- Profile.
+- Account settings.
+
+## Dashboard
+
+- Learning progress.
+- Continue learning.
+- Competencies.
+- Recommended activity.
+- Projects.
+- Resources.
+
+## Learn
+
+- Pathways.
+- Subjects.
+- Modules.
+- Lessons.
+- Progress.
+- Search.
+
+## Practice
+
+- Skill Labs.
+- Guided exercises.
+- Projects.
+- Dataset Explorer.
+- GIS tools and resources.
+
+## Develop
+
+- Competencies.
+- Portfolio.
+- Opportunities.
+
+## Community
+
+- Initial Terra Challenge.
+- Project showcase.
+- Basic community infrastructure.
+
+## AI
+
+- Optional learning assistant.
+- Provider abstraction.
+- Server-side integration.
+- Retrieval from reviewed content.
+- Usage limits.
+- Source-aware answers.
+
+## Administration
+
+- Content management.
+- Content review.
+- Dataset management.
+- User management.
+- Basic administrative permissions.
+
+## Infrastructure
+
+- Supabase.
+- PostgreSQL.
+- PostGIS.
+- Supabase Auth.
+- Supabase Storage.
+- Vercel.
+- GitHub.
+- MapLibre.
+
+---
+
+# 32. FREE OR LOW-COST INFRASTRUCTURE
+
+We have limited or no budget.
+
+Prioritize infrastructure with free tiers and open-source technology.
+
+Potential initial stack:
+
+- Vercel for web hosting.
+- Supabase for database, authentication and storage.
+- GitHub for version control.
+- MapLibre for mapping.
+- Open-source geospatial tools.
+- Free or eligible AI API tiers where currently available.
+
+Verify current terms and limits.
+
+Do not assume free plans will remain free.
+
+Do not add expensive services without justification.
+
+Avoid paid APIs for core functionality when open-source or legitimate free alternatives exist.
+
+Build the application in a way that allows migration if a provider's pricing or limits change.
+
+---
+
+# 33. DEPLOYMENT
+
+Deploy the application to:
+
+https://terraos.vercel.app/
+
+Use GitHub and Vercel.
+
+## Deployment process
+
+1. Inspect existing project files.
+2. Identify whether a repository already exists.
+3. Preserve useful existing work if it belongs to Terra OS.
+4. Establish the application architecture.
+5. Configure Supabase.
+6. Create migrations.
+7. Configure environment variables.
+8. Implement the application.
+9. Test locally.
+10. Build successfully.
+11. Deploy to Vercel.
+12. Configure the target deployment.
+13. Verify deployment.
+14. Verify essential application functionality.
+15. Document remaining configuration.
+
+Do not deploy a broken application.
+
+Do not claim deployment succeeded unless the deployment has actually succeeded.
+
+If the domain is already connected, use it.
+
+If configuration is missing, explain exactly what is required.
+
+## Environment variables
+
+Create a properly documented `.env.example`.
+
+Include only placeholder names.
+
+Possible variables:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+
+SUPABASE_SERVICE_ROLE_KEY=
+
+AI_PROVIDER=
+AI_MODEL=
+
+GEMINI_API_KEY=
+GROQ_API_KEY=
+CEREBRAS_API_KEY=
+OPENROUTER_API_KEY=
+
+NEXT_PUBLIC_APP_URL=
+```
+
+Adjust these according to the actual architecture.
+
+The service role key and AI provider keys must remain server-side.
+
+Never commit real secrets.
+
+Never place server-side secrets in `NEXT_PUBLIC_` variables.
+
+---
+
+# 34. TESTING
+
+Implement meaningful tests.
+
+At minimum:
+
+- Authentication.
+- Authorization.
+- Database permissions.
+- Learning progress.
+- Pathway navigation.
+- Lesson access.
+- Assessment submission.
+- Dataset access.
+- Project submission.
+- Portfolio visibility.
+- AI provider failure.
+- Search.
+- Responsive navigation.
+
+Use appropriate testing tools.
+
+Run:
+
+- Type checking.
+- Linting.
+- Build.
+- Relevant automated tests.
+
+Check for:
+
+- Broken routes.
+- Missing pages.
+- Empty states.
+- Runtime errors.
+- Broken images.
+- Incorrect database permissions.
+- Exposed secrets.
+- Inaccessible buttons.
+- Responsive issues.
+
+Do not substitute visual inspection for functionality testing.
+
+---
+
+# 35. IMPLEMENTATION STRATEGY
+
+Do not attempt to build every module simultaneously.
+
+Implement in carefully ordered stages.
+
+However, do not stop after creating a landing page.
+
+Do not stop after creating a dashboard UI.
+
+Do not stop after creating a database schema.
+
+The objective is a functioning product.
+
+## Stage 1 — Research and architecture
+
+- Inventory existing files.
+- Conduct research.
+- Establish the competency framework.
+- Establish architecture.
+- Establish the database.
+- Establish the design system.
+- Establish the development plan.
+
+Deliver research and architecture documentation.
+
+## Stage 2 — Foundation
+
+- Next.js.
+- TypeScript.
+- Design system.
+- Supabase.
+- Authentication.
+- Database migrations.
+- RLS.
+- Application structure.
+- Navigation.
+- Responsive layout.
+
+## Stage 3 — Public experience
+
+- Landing page.
+- Public pathway pages.
+- Public resources.
+- Product information.
+
+## Stage 4 — Dashboard
+
+- User profile.
+- Learning progress.
+- Continue learning.
+- Competencies.
+- Recommendations.
+- Dashboard navigation.
+
+## Stage 5 — Pathways and Academy
+
+- Subjects.
+- Pathways.
+- Modules.
+- Lessons.
+- Progress.
+- Content retrieval.
+- Assessment.
+
+## Stage 6 — Skill Labs
+
+- Lab catalog.
+- Lab pages.
+- Instructions.
+- Exercises.
+- Submissions.
+- QGIS workflows.
+
+## Stage 7 — Data Explorer
+
+- Dataset catalog.
+- Metadata.
+- Filters.
+- MapLibre integration.
+- Geographic previews.
+- Source verification.
+
+## Stage 8 — Projects
+
+- Project catalog.
+- Project instructions.
+- Project submissions.
+- Portfolio integration.
+
+## Stage 9 — AI
+
+- AI provider abstraction.
+- Retrieval.
+- Learning assistant.
+- AI modes.
+- Usage controls.
+- Source handling.
+
+## Stage 10 — Opportunities and Challenge
+
+- Opportunities.
+- Terra Challenge.
+- Submission.
+- Review.
+- Showcase.
+
+## Stage 11 — Administration
+
+- Content management.
+- Reviews.
+- Publishing.
+- Dataset management.
+- Roles.
+
+## Stage 12 — Production readiness
+
+- Testing.
+- Performance.
+- Security.
+- Accessibility.
+- Responsive design.
+- Deployment.
+- Documentation.
+
+---
+
+# 36. IMPORTANT DEVELOPMENT RULES
+
+1. Do not create fake features.
+2. Do not create decorative-only buttons.
+3. Do not use mock data for operational functionality.
+4. Do not create fake AI responses.
+5. Do not fabricate academic references.
+6. Do not fabricate dataset availability.
+7. Do not fabricate certifications.
+8. Do not create insecure API key storage.
+9. Do not expose credentials.
+10. Do not build everything in one file.
+11. Do not unnecessarily overengineer.
+12. Do not use microservices unnecessarily.
+13. Do not make maps mandatory for every feature.
+14. Do not sacrifice performance for aesthetics.
+15. Do not sacrifice aesthetics for unnecessarily dense UI.
+16. Do not make the core learning system dependent on paid APIs.
+17. Do not restrict access to only one university.
+18. Do not design for only high-end devices.
+19. Do not create a superficial UI without a functioning backend.
+20. Do not invent research findings.
+21. Do not use copyrighted materials irresponsibly.
+22. Do not ignore Indonesian language and accessibility.
+23. Do not create a giant social network before the educational platform works.
+24. Do not stop after the first phase without documenting and continuing the project.
+25. Maintain architectural consistency throughout development.
+
+---
+
+# 37. DEFINITION OF SUCCESS
+
+Terra OS is successful at its initial release when a student can:
+
+1. Visit the platform.
+2. Understand what Terra OS offers.
+3. Register.
+4. Create a profile.
+5. Explore learning pathways.
+6. Start a pathway.
+7. Read structured lessons.
+8. Complete exercises.
+9. Take assessments.
+10. Track progress.
+11. Explore GIS software.
+12. Follow guided practical labs.
+13. Discover geographic datasets.
+14. Explore project instructions.
+15. Complete and submit projects.
+16. Build a portfolio.
+17. Discover relevant opportunities.
+18. Participate in a geographic challenge.
+19. Use an optional AI learning assistant.
+20. Access the platform using a mobile or lower-end device.
+21. Use the core learning platform without being required to purchase a subscription.
+
+The system must be genuinely functional.
+
+---
+
+# 38. DOCUMENTATION
+
+Create and maintain:
+
+- `README.md`
+- `docs/architecture/ARCHITECTURE.md`
+- `docs/architecture/TECHNOLOGY_DECISIONS.md`
+- `docs/database/SCHEMA.md`
+- `docs/database/RLS_POLICIES.md`
+- `docs/research/RESEARCH_REPORT.md`
+- `docs/research/RESOURCE_INVENTORY.md`
+- `docs/research/COMPETENCY_GAP_ANALYSIS.md`
+- `docs/research/DATA_SOURCE_REGISTER.md`
+- `docs/research/SOFTWARE_REGISTER.md`
+- `docs/research/CONTENT_STRATEGY.md`
+- `docs/deployment/DEPLOYMENT.md`
+- `docs/deployment/ENVIRONMENT_VARIABLES.md`
+- `docs/development/ROADMAP.md`
+- `docs/development/CHANGELOG.md`
+
+Keep these documents updated as the project evolves.
+
+---
+
+# 39. FINAL DIRECTIVE
+
+I want you to treat Terra OS as a serious product and engineering initiative.
+
+Do not reduce this project to a landing page.
+
+Do not build a visually impressive but empty website.
+
+Do not build a technically impressive but ugly website.
+
+The product must combine both.
+
+It should have a beautiful, identifiable visual system, a clean architecture, a real database, meaningful educational content, functional learning systems, geospatial capabilities, responsible AI integration, national accessibility and the potential to expand into university infrastructure.
+
+The core principle is:
+
+**Geospatial capability should not be limited by a student's university, location, financial circumstances or access to a well-equipped laboratory.**
+
+The initial product must be free to access for core student learning.
+
+Build the foundation correctly.
+
+Research first. Architect carefully. Develop systematically. Test properly. Deploy.
+
+The target is:
+
+**https://terraos.vercel.app/**
+
+Start by inspecting all available Terra OS materials and the current project environment.
+
+Establish the research inventory and technical architecture.
+
+Then begin building.
+
+Do not waste time producing endless planning documents without implementation.
+
+Make sound decisions.
+
+Keep the project organized.
+
+Build Terra OS.

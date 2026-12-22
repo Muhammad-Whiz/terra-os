@@ -1,0 +1,153 @@
+{
+ "code": "A-05",
+ "division": "Foundations of Geography",
+ "title": "Geographic Data and Information (Data dan Informasi Geografis)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 2-3",
+ "credits": "2-3 SKS",
+ "description": "Geographic Data and Information introduces the data foundations of modern geographic practice. The course distinguishes spatial (geometric) data from attribute data, surveys acquisition channels including census and survey statistics, field observation, topographic and thematic mapping, remote sensing, and volunteered geographic information, and examines measurement scales (nominal, ordinal, interval, ratio) that condition mapping and analysis. Students learn georeferencing fundamentals - coordinate systems, datums including the Indonesian DGN-95, map projections - and standards for metadata, interoperability, and quality (accuracy, precision, completeness, currency, consistency). The course reviews big geodata streams and Indonesia's national geospatial information infrastructure (IGN) managed by BIG, the One Map Policy, INA-Geoportal services, and BPS statistical products, showing how reliable geographic data underpin evidence-based spatial planning and disaster management in Indonesia.",
+ "objectives": [
+  "Classify spatial and attribute data and their sources",
+  "Apply measurement scales to geographic variables",
+  "Georeference datasets using national datums and projections",
+  "Document metadata and evaluate data quality",
+  "Use Indonesian geospatial infrastructure and BPS data services"
+ ],
+ "prerequisites": [
+  "Introduction to Geography",
+  "Basic statistics"
+ ],
+ "topics": [
+  {
+   "title": "Nature of Geographic Data",
+   "subtopics": [
+    "Spatial data: geometry and topology",
+    "Attribute data: themes and indicators",
+    "Raster versus vector representations",
+    "Data models and structures",
+    "Spatial reference and coordinates"
+   ]
+  },
+  {
+   "title": "Data Sources",
+   "subtopics": [
+    "Census and population data (BPS Sensus Penduduk)",
+    "Survey data: Susenas, Podes",
+    "Topographic and thematic maps",
+    "Remote sensing imagery products (Landsat, Sentinel)",
+    "Volunteered and social-sensing data"
+   ]
+  },
+  {
+   "title": "Scales of Measurement",
+   "subtopics": [
+    "Nominal and categorical data",
+    "Ordinal ranking data",
+    "Interval data",
+    "Ratio data",
+    "Implications for mapping and statistics"
+   ]
+  },
+  {
+   "title": "Georeferencing Fundamentals",
+   "subtopics": [
+    "Coordinate systems and datums",
+    "DGN-95 Indonesian national geodetic datum",
+    "Map projections and distortions",
+    "Geocoding and address matching",
+    "Transformation and image registration"
+   ]
+  },
+  {
+   "title": "Metadata and Data Quality",
+   "subtopics": [
+    "Metadata standards (ISO 19115)",
+    "Positional and attribute accuracy",
+    "Completeness, currency, consistency",
+    "Lineage and provenance",
+    "Error propagation awareness"
+   ]
+  },
+  {
+   "title": "Big Geodata",
+   "subtopics": [
+    "GPS traces and mobility data",
+    "Social media geosensing",
+    "Satellite big data and cloud analytics",
+    "Data mining challenges",
+    "Privacy and research ethics"
+   ]
+  },
+  {
+   "title": "Indonesian Geospatial Infrastructure",
+   "subtopics": [
+    "IGN: Informasi Geospasial Nasional (BIG)",
+    "One Map Policy (Kebijakan Satu Peta)",
+    "Thematic geospatial information standards",
+    "INA-Geoportal and open data services",
+    "Institutional roles: BIG, BPS, line ministries"
+   ]
+  }
+ ],
+ "concepts": [
+  "Spatial versus attribute data",
+  "Vector and raster",
+  "Datum and projection",
+  "Metadata",
+  "Data quality",
+  "Scale of measurement",
+  "Georeferencing",
+  "Geocoding",
+  "Big geodata",
+  "IGN (Informasi Geospasial Nasional)",
+  "One Map Policy"
+ ],
+ "theories": [
+  "Data-information-knowledge hierarchy (DIKW)",
+  "ISO geographic information standards model",
+  "FAIR data principles",
+  "Tobler's First Law as an analytic assumption"
+ ],
+ "applications": [
+  "Statistical mapping support for BPS products",
+  "Disaster data services for BNPB and BPBD",
+  "Land administration under the One Map Policy",
+  "Environmental monitoring with satellite imagery"
+ ],
+ "labs": [
+  "Downloading and documenting BPS district data",
+  "Georeferencing a scanned topographic map",
+  "Building metadata for a dataset",
+  "Raster-vector conversion exercise"
+ ],
+ "fieldwork": [
+  "Field data collection with GPS",
+  "Ground-truthing satellite imagery locally"
+ ],
+ "software": [
+  "QGIS",
+  "ArcGIS Pro",
+  "Google Earth Engine",
+  "PostgreSQL/PostGIS",
+  "Microsoft Excel"
+ ],
+ "textbooks": [
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+  "DeMers, M. N. (2009). Fundamentals of Geographic Information Systems (4th ed.). Wiley.",
+  "Lo, C. P., & Yeung, A. K. W. (2007). Concepts and Techniques of Geographic Information Systems (2nd ed.). Prentice Hall.",
+  "Kitchin, R. (2014). The Data Revolution: Big Data, Open Data, Data Infrastructures and Their Consequences. Sage.",
+  "Kraak, M.-J., & Ormeling, F. (2010). Cartography: Visualization of Spatial Data (3rd ed.). Guilford Press."
+ ],
+ "competencies": [
+  "Classify geographic data types and sources",
+  "Apply measurement scales to geographic variables",
+  "Georeference data using Indonesian datums",
+  "Document metadata and evaluate quality",
+  "Access national geospatial infrastructure services"
+ ],
+ "advanced": [
+  "Spatial databases and data engineering",
+  "Satellite image analytics pipelines",
+  "Geospatial data governance and law"
+ ]
+}

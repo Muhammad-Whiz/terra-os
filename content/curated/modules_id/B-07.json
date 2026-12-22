@@ -1,0 +1,405 @@
+{
+  "code": "B-07",
+  "title": "Soil Geography (Geografi Tanah)",
+  "nameId": "Geografi Tanah",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi tanah mempelajari tanah sebagai badan alami yang terdistribusi spasial dan terbentuk oleh faktor pembentuk yang saling berinteraksi: bahan induk, iklim, organisme, relief, dan waktu. Mata kuliah ini menguraikan profil tanah dan horizon utama (O, A, E, B, C, R), kemudian menganalisis sifat fisik (tekstur, struktur, porositas, konsistensi), sifat kimia (pH, kapasitas tukar kation, kejenuhan basa, bahan organik), serta rezim air tanah. Klasifikasi tanah membandingkan USDA Soil Taxonomy yang menekankan Oxisols, Ultisols, dan Andisols yang dominan di Indonesia dengan World Reference Base dan sistem klasifikasi warisan Indonesia. Geografi tanah Indonesia menjadi sorotan utama: andosol vulkanik di Jawa, dataran aluvial, kubah gambut di Kalimantan dan Sumatra, serta dataran tinggi lateritik. Unit akhir mencakup survei dan pemetaan tanah, erosi dengan USLE, pengelolaan kesuburan, evaluasi lahan menurut kerangka FAO, dan degradasi tanah.",
+  "deepIntroduction": "Tanah merupakan kulit hidup yang menghubungkan litosfer, atmosfer, hidrosfer, dan biosfer; ia tumbuh perlahan dari pelapukan batuan yang dimodifikasi oleh iklim, organisme, relief, dan waktu. Karena faktor-faktor tersebut bervariasi dari tempat ke tempat, tanah bukanlah materi seragam melainkan continuum spasial yang mengikuti pola geomorfologi, iklim, dan vegetasi. Geografi tanah menempatkan pedologi dalam kerangka keruangan: mahasiswa belajar membaca profil tanah sebagaimana geomorfolog membaca profil lereng, yakni sebagai arsip proses yang bekerja di lokasi tersebut. Pemahaman ini menjadi fondasi bagi survei tanah, evaluasi kesuburan, dan perencanaan penggunaan lahan.\n\nBagi Indonesia, ilmu ini memiliki urgensi langsung. Lahan vulkanik muda di Jawa menghasilkan andosol subur yang menopang hortikultura intensif, sementara dataran rendah timur Kalimantan dan Sumatra menyimpan kubah gambut tropis yang sangat rentan terhadap pembakaran dan penurunan permukaan apabila dikeringkan. Masalah erosi di daerah aliran sungai, asam sulfat pada reklamasi pantai, dan kejenuhan aluminium pada tanah merah tropis adalah persoalan nyata yang dijawab dengan kuantifikasi melalui USLE, analisis kimia tanah, dan kerangka evaluasi lahan FAO. Mata kuliah ini memadukan praktikum laboratorium, deskripsi profil di lapangan, dan pemetaan digital sehingga mahasiswa mampu menghasilkan peta tanah dan rekomendasi pengelolaan yang dapat dipertanggungjawabkan.",
+  "objectivesId": [
+    "Menjelaskan pembentukan tanah melalui lima faktor pembentuk dan proses pedogenik.",
+    "Mendeskripsikan dan menginterpretasikan profil tanah, horizon, dan sifat tanah di lapangan.",
+    "Menganalisis sifat fisik, kimia, dan kapasitas menahan air tanah.",
+    "Mengklasifikasikan tanah menggunakan USDA Soil Taxonomy, WRB, dan sistem Indonesia.",
+    "Melaksanakan survei tanah, menerapkan USLE untuk erosi, dan melakukan evaluasi lahan FAO.",
+    "Menilai degradasi tanah dan merumuskan strategi pengelolaan kesuburan yang berkelanjutan."
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi Fisik",
+    "Kimia Dasar",
+    "Geomorfologi (B-01, direkomendasikan)"
+  ],
+  "conceptsId": [
+    {"term": "Pedogenesis", "en": "Pedogenesis", "def": "Proses pembentukan dan perkembangan tanah dari bahan induk melalui aksi faktor pembentuk yang berlangsung puluhan hingga ribuan tahun."},
+    {"term": "Horizon utama", "en": "Master horizon", "def": "Lapisan vertikal dalam profil tanah (O, A, E, B, C, R) yang dibedakan berdasarkan warna, tekstur, struktur, dan akumulasi atau kehilangan materi."},
+    {"term": "Tekstur tanah", "en": "Soil texture", "def": "Komposisi proporsi pasir, debu (silt), dan liat yang menentukan perilaku air serta kemudahan pengolahan tanah."},
+    {"term": "Kapasitas tukar kation", "en": "Cation exchange capacity", "def": "Kemampuan koloid tanah (liat dan humus) untuk menahan dan menukar kation seperti Ca, Mg, K, dan Al, sebagai indikator kesuburan."},
+    {"term": "Kejenuhan basa", "en": "Base saturation", "def": "Persentase situs tukar kation yang terisi basa (Ca, Mg, K, Na) dibandingkan total kapasitas tukar kation, sering menjadi kriteria taksonomi."},
+    {"term": "Kapasitas lapang", "en": "Field capacity", "def": "Kandungan air tanah setelah air gravitasi mengalir keluar, menjadi batas atas air tersedia bagi tanaman."},
+    {"term": "Oxisol", "en": "Oxisol", "def": "Tanah mineral tropis sangat tercuci yang kaya oksida besi dan aluminium dengan horizon oksik, dominan pada dataran tinggi tua humid tropics."},
+    {"term": "Andisol", "en": "Andisol", "def": "Tanah yang berkembang dari material vulkanik dengan mineral amorf dan allofan, bertekstur ringan, subur, dan menahan air tinggi."},
+    {"term": "Histosol", "en": "Histosol", "def": "Tanah organik yang didominasi material gambut atau muck tebal pada kondisi tergenang, misalnya kubah gambut di pesisir Kalimantan."},
+    {"term": "Universal Soil Loss Equation", "en": "Universal Soil Loss Equation", "def": "Persamaan empiris A = R K LS C P untuk memperkirakan kehilangan tanah rata-rata tahunan akibat erosi permukaan."},
+    {"term": "Evaluasi lahan", "en": "Land evaluation", "def": "Penilaian kinerja lahan untuk penggunaan tertentu dengan membandingkan persyaratan penggunaan terhadap karakteristik dan kualitas lahan menurut kerangka FAO."},
+    {"term": "Subsiden gambut", "en": "Peat subsidence", "def": "Penurunan permukaan tanah gambut akibat konsolidasi, kompaksi, dan oksidasi bahan organik setelah kawasan gambut dikeringkan."}
+  ],
+  "theoriesId": [
+    "Model faktor keadaan Jenny (CLORPT): tanah merupakan fungsi iklim, organisme, relief, bahan induk, dan waktu sehingga variasi tanah dapat diprediksi dari gradien faktor.",
+    "USDA Soil Taxonomy: taksonomi diagnostik bertingkat dari ordo hingga seri yang memakai horizon diagnostik dan rezim kelembapan-suhu sebagai kriteria kunci.",
+    "World Reference Base (WRB): kerangka klasifikasi internasional dua tingkat berbasis reference soil groups dan qualifier yang memudahkan korelasi antarnegara.",
+    "USLE (Wischmeier dan Smith): model empiris yang menguraikan erosi menjadi faktor erosivitas hujan, erodibilitas tanah, panjang-kemiringan lereng, penutup, dan praktik konservasi.",
+    "Kerangka evaluasi lahan FAO (1976): prosedur memadankan kualitas lahan dengan persyaratan jenis penggunaan lahan untuk menghasilkan kelas kesesuaian."
+  ],
+  "applicationsId": [
+    "Pemetaan kesesuaian lahan pertanian untuk perencanaan wilayah dan RTRW.",
+    "Restorasi dan pembasahan kembali (rewetting) lahan gambut terdegradasi.",
+    "Perencanaan pengendalian erosi di daerah aliran sungai (DAS).",
+    "Dukungan survei tanah bagi perencanaan spasial dan lembaga seperti Badan Informasi Geospasial.",
+    "Rekomendasi pupuk dan amelioran berdasarkan analisis kesuburan tanah."
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Andosol lereng vulkanik Jawa",
+      "location": "Lereng Gunung Merapi (Jawa Tengah-DI Yogyakarta) dan Dieng",
+      "detail": "Tanah pada lereng vulkanik aktif Jawa berkembang dari abu dan piroklastik muda sehingga menghasilkan andosol dengan mineral amorf (allofan) yang gembur, menahan air baik, dan kaya hara. Subak-lingkungan hortikultura sayuran dataran tinggi Dieng dan pertanian intensif lereng Merapi bergantung pada kesuburan tanah ini. Mahasiswa mempelajari profil andosol melalui deskripsi parit profil di sekitar lereng gunung berapi."
+    },
+    {
+      "title": "Kubah gambut tropis Kalimantan",
+      "location": "Kawasan gambut Sungai Sebangau, Kalimantan Tengah",
+      "detail": "Rawa gambut Sebangau membentuk kubah gambut dalam yang berkembang pada dataran pesisir tergenang dengan vegetasi hutan gambut. Pembukaan kanal dan kebakaran mengubah hidrologi sehingga memicu subsiden dan emisi, menjadikan kawasan ini laboratorium nyata untuk topik histosol dan restorasi gambut. Pengukuran kedalaman gambut dengan tongkat perunut biasa dijadikan latihan lapangan."
+    },
+    {
+      "title": "Tanah aluvial dataran pantai utara Jawa",
+      "location": "Dataran aluvial delta DAS Brantas, Jawa Timur",
+      "detail": "Sedimen yang diendapkan Sungai Brantas dan jaringan sungainya membentuk dataran aluvial muda dengan tanah bertekstur halus dan subur, menjadi basis sawah irigasi. Karena bahan induk masih muda, perkembangan horizon lemah sehingga tanahnya tergolong entisol dan inceptisol. Kasus ini mengajarkan hubungan bahan induk-tanah serta risiko asam sulfat pada lahan reklamasi pantai."
+    },
+    {
+      "title": "Tanah tipis lahan karst Gunung Sewu",
+      "location": "Gunung Kidul, DI Yogyakarta",
+      "detail": "Di atas kapur formasi Wonosari, pelapukan menghasilkan tanah tipis bertipe rendzina yang menumpuk di celah dan lembah dolina. Keterbatasan tanah ini menjelaskan vegetasi kering karst dan pola penggunaan lahan rakyat yang menyesuaikan diri dengan musim kering panjang. Gunung Sewu memperlihatkan hubungan langsung bahan induk karbonat dengan sifat tanah."
+    }
+  ],
+  "internationalExample": "Lereng dataran tinggi Amazon di Brasil didominasi oxisol tua yang sangat tercuci, di mana kesuburan justru bertahan pada lapisan serasah tipis yang cepat terurai dan didaur ulang oleh akar serta mikoriza sebelum hara tercuci ke bawah. Ketika hutan dibabarkan untuk ladang, cadangan hara cepat habis dalam beberapa musim tanam, memperlihatkan bahwa kesuburan tropis sering bersifat biologi, bukan kimia tanah itu sendiri.",
+  "topics": [
+    {
+      "topic_id": "B07-T1",
+      "titleId": "Pembentukan tanah dan pedogenesis",
+      "introId": "Topik pembuka menjelaskan bagaimana tanah lahir dari interaksi lima faktor pembentuk dan proses kimia-biologis pelapukan.",
+      "subtopics": [
+        {
+          "id": "B07-T1-S1",
+          "titleId": "Lima faktor pembentuk: iklim, organisme, relief, bahan induk, waktu",
+          "explanationId": "Hans Jenny merumuskan tanah sebagai fungsi CLORPT: iklim, organisme, relief, bahan induk, dan waktu. Dua faktor dapat bersifat aktif (iklim dan organisme) atau pasif (relief dan bahan induk) tergantung konteks, sedangkan waktu menentukan derajat perkembangan solum. Mahasiswa dilatih memprediksi perubahan tanah sepanjang gradien, misalnya dari puncak ke dataran banjir (toposekuensi).",
+          "misconception": "Banyak mahasiswa menganggap semua faktor bekerja sama kuat di semua tempat, padahal sering ada satu faktor dominan yang paling menentukan karakter tanah lokal."
+        },
+        {
+          "id": "B07-T1-S2",
+          "titleId": "Pelapukan dan transformasi mineral",
+          "explanationId": "Pelapukan fisik memecah batuan, sedangkan pelapukan kimia seperti hidrolisis, oksidasi, dan karbonasi mengubah mineral primer menjadi mineral sekunder. Feldspar terhidrolisis menjadi kaolinit, mika menjadi illit, dan mineral ferromagnesia menjadi oksida besi. Keluaran pelapukan ini menjadi bahan koloid yang menentukan sifat kimia dan fisik tanah dewasa.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T1-S3",
+          "titleId": "Podzolisasi, laterisasi, kalsifikasi",
+          "explanationId": "Podzolisasi mencuci oksida besi-aluminium dan humus dari horizon atas ke bawah sehingga terbentuk horizon spodik berwarna terang, khas tanah dingin berkayu pinus. Laterisasi pada iklim tropis basah mencuci silika dan meninggalkan oksida besi-aluminium membentuk laterit, sedangkan kalsifikasi pada daerah kering mengakumulasi kalsium karbonat. Ketiga proses ini menjelaskan pola tanah lintas iklim global.",
+          "misconception": "Umum keliru menganggap laterit selalu subur karena kaya besi, padahal tanah lateritik justru miskin hara karena tercuci intensif."
+        },
+        {
+          "id": "B07-T1-S4",
+          "titleId": "Pelapukan abu vulkanik menjadi Andisols",
+          "explanationId": "Abu vulkanik basaltik-andesitik yang kaca dan bermineral amorf melapuk cepat menghasilkan allofan dan kompleks humus-aluminium, ciri andic pada Soil Taxonomy. Tanah ini gelap, ringan, bertekstur halus lembung, dan menahan air tinggi. Perkembangan cepat ini menjelaskan dominasi andosol pada lanskap vulkanik aktif Jawa.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T2",
+      "titleId": "Profil tanah dan horizon",
+      "introId": "Mahasiswa belajar membaca profil tanah secara vertikal sebagai rekaman proses eluviasi-illuviasi dan membedakan horizon utama.",
+      "subtopics": [
+        {
+          "id": "B07-T2-S1",
+          "titleId": "Horizon utama O, A, E, B, C, R",
+          "explanationId": "Horizon O berisi serasah organik, A merupakan lapisan mineral atas kaya humus gelap, E adalah zona tercuci berwarna terang, B menjadi zona akumulasi (illuvial), C bahan induk lunak, dan R batuan induk utuh. Urutan dan tebal tiap horizon menjadi kunci identifikasi ordo tanah. Latihan deskripsi profil di lapangan memakai lubang parit profil dan notasi standar.",
+          "misconception": "Mahasiswa sering mengira horizon B selalu lebih subur daripada A, padahal horizon A justru pusat bahan organik dan aktivitas biologi."
+        },
+        {
+          "id": "B07-T2-S2",
+          "titleId": "Eluviasi dan illuviasi",
+          "explanationId": "Eluviasi adalah pemindahan material (liat, oksida, humus) keluar dari horizon atas oleh air perkolasi, sedangkan illuviasi adalah pengendapan material tersebut di horizon bawah. Proses berlawanan arah ini menciptakan pasangan E-B pada tanah berkembang lanjut seperti alfisol dan ultisol. Intensitasnya dipengaruhi rezim kelembapan dan tekstur.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T2-S3",
+          "titleId": "Profil pada bahan induk vulkanik dan aluvial",
+          "explanationId": "Tanah muda di atas abu vulkanik menampilkan horizon A-C lemah dengan solum tipis namun kaya mineral amorf, khas andosol muda. Sebaliknya profil aluvial dataran banjir sering berlapis-lapis (stratifikasi) mengikuti riwayat pengendapan sehingga tidak mengikuti model profil zonasi klasik. Perbandingan ini menegaskan pengaruh bahan induk dan waktu terhadap morfologi profil.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T2-S4",
+          "titleId": "Warna Munsell dan deskripsi profil",
+          "explanationId": "Sistem warna Munsell mencatat hue, value, dan chroma sehingga warna tanah terdokumentasi baku dan dapat dibandingkan antarlokasi. Warna gelap mengindikasikan bahan organik, merah-oranye menunjukkan oksida besi pada kondisi aerobik, sedangkan abu-abu kebiruan (gley) menandakan kejenuhan permanen. Deskripsi profil yang baik memadukan warna, tekstur, struktur, konsistensi, akar, dan batas antarlapisan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T3",
+      "titleId": "Sifat fisik tanah",
+      "introId": "Topik ini membahas komposisi dan organisasi fase padat tanah yang mengendalikan pergerakan air, udara, dan akar.",
+      "subtopics": [
+        {
+          "id": "B07-T3-S1",
+          "titleId": "Tekstur dan segitiga USDA",
+          "explanationId": "Tekstur ditentukan proporsi fraksi pasir (2-0,05 mm), debu (0,05-0,002 mm), dan liat (<0,002 mm) yang dipetakan pada segitiga tekstur USDA menjadi 12 kelas. Tekstur liat menahan air dan hara tinggi tetapi sulit diolah, sedangkan tekstur pasir mengalirkan air cepat namun miskin cadangan hara. Analisis laboratorium memakai metode pipet atau hidrometer, dan di lapangan dipakai uji raba (texture by feel).",
+          "misconception": "Banyak mahasiswa menyamakan tekstur dengan struktur, padahal tekstur adalah proporsi fraksi ukuran partikel sedangkan struktur adalah susunan agregatnya."
+        },
+        {
+          "id": "B07-T3-S2",
+          "titleId": "Tipe struktur dan agregat",
+          "explanationId": "Struktur tanah dibedakan menjadi granular, blok angular dan subangular, prisma, kolom, plat, serta tanpa struktur (masif). Agregat granular stabil pada lapisan A tanah berumput yang kaya bahan organik, sementara struktur prisma muncul pada liat yang mengembang-mengempis. Struktur yang baik menjaga pori makro untuk aerasi dan penetrasi akar.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T3-S3",
+          "titleId": "Berat isi, porositas, konsistensi",
+          "explanationId": "Berat isi (bulk density) menghubungkan berat kering dengan volume total tanah; nilai sekitar 1,0-1,4 g per cm3 lazim pada tanah mineral olahan, dan lebih tinggi menandakan kompaksi. Porositas total dihitung dari berat isi dan berat jenis partikel (biasanya 2,65 g per cm3). Konsistensi menggambarkan sifat lekat, plastis, atau gembur yang berubah dengan kadar air.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T3-S4",
+          "titleId": "Suhu dan aerasi tanah",
+          "explanationId": "Suhu tanah mengatur laju pelapukan, aktivitas mikroba, dan penyerapan hara, dipengaruhi warna permukaan, penutup vegetasi, dan kadar air. Aerasi bergantung pada proporsi pori makro yang terisi udara; kejenuhan air mengurangi oksigen dan memicu proses reduksi seperti pembentukan gley dan gas metana. Pengelolaan mulsa dan pengolahan tanah minimum menjaga rezim termal-aerasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T4",
+      "titleId": "Sifat kimia tanah dan air tanah",
+      "introId": "Mahasiswa memahami kimia koloid, rezim asam-basa, dan dinamika air yang menentukan ketersediaan hara bagi tanaman.",
+      "subtopics": [
+        {
+          "id": "B07-T4-S1",
+          "titleId": "pH dan penyanggaan (buffering)",
+          "explanationId": "pH tanah mengendalikan kelarutan hara dan toksisitas; di bawah pH 5,5 aluminium menjadi toksik sementara di atas pH 8,5 mikronutrien seperti Fe dan Zn terkunci. Kapasitas penyangga ditentukan kandungan liat, bahan organik, dan karbonat sehingga perubahan pH membutuhkan kapur atau sulfur dalam jumlah berbeda. Pengukuran dilakukan pada larutan tanah-air atau tanah-KCl.",
+          "misconception": "Sering muncul anggapan pH tanah sama untuk semua kedalaman dan waktu, padahal pH dapat berbeda tajam antarhorizon dan musim."
+        },
+        {
+          "id": "B07-T4-S2",
+          "titleId": "Kapasitas tukar kation dan kejenuhan basa",
+          "explanationId": "CEC dinyatakan dalam cmol (+) per kg dan berasal dari permukaan liat (montmorillonit tinggi, kaolinit rendah) serta humus. Kejenuhan basa (BS) adalah persentase situs tukar yang diisi Ca, Mg, K, dan Na; nilai rendah menandakan tanah tercuci masif seperti ultisol dan oxisol. BS menjadi kriteria diagnostik penting untuk ordo alfisol (tinggi) versus ultisol (rendah).",
+          "misconception": null
+        },
+        {
+          "id": "B07-T4-S3",
+          "titleId": "Bahan organik dan humus",
+          "explanationId": "Bahan organik beriklan dari serasah yang didekomposisi menjadi humus stabil melalui proses humifikasi; ia memperbaiki agregat, menambah CEC, dan menyimpan air. Rasio C:N serasah menentukan kecepatan dekomposisi dan immobilisasi nitrogen. Pengelolaan bahan organik melalui kompos, mulsa, dan pupuk hijau adalah tulang punggung kesuburan berkelanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T4-S4",
+          "titleId": "Tanah asam sulfat dan salin",
+          "explanationId": "Tanah asam sulfat berkembang dari sedimen maritim berjeruji pirita yang bila teroksidasi menghasilkan asam sulfur sehingga pH sangat rendah dan merilis aluminium serta besi, umum pada reklamasi pantai. Tanah salin menumpuk garam terlarut pada iklim kering atau pesisir yang diirigasi buruk, menghambat penyerapan air oleh tanaman. Identifikasi awal dan manajemen air menjadi kunci pencegahan.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T4-S5",
+          "titleId": "Kapasitas lapang, titik layu, air tersedia",
+          "explanationId": "Kapasitas lapang adalah kandungan air setelah drainase gravitasi berhenti, sedangkan titik layu permanen adalah kadar air saat tekanan tanah menyedot air pada potensi sekitar -1500 kPa sehingga akar tak dapat menyerap. Selisih keduanya dikenal sebagai air tersedia (available water capacity) yang bervariasi menurut tekstur. Kurva retensi air tanah menghubungkan potensi matrik dengan kadar air untuk perhitungan irigasi.",
+          "misconception": "Mahasiswa kerap mengira tanah basah selalu baik untuk tanaman, padahal kejenuhan berkepanjangan memicu anaerobiosis dan busuk akar."
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T5",
+      "titleId": "Klasifikasi tanah",
+      "introId": "Topik ini memperkenalkan taksonomi diagnostik internasional dan nasional sebagai bahasa bersama ilmu tanah.",
+      "subtopics": [
+        {
+          "id": "B07-T5-S1",
+          "titleId": "Ordo USDA Soil Taxonomy",
+          "explanationId": "Soil Taxonomy mengelompokkan tanah dalam 12 ordo berbasis horizon diagnostik (mollic, umbric, oxic, argillic, spodic, dan lainnya) serta rezim suhu-kelembapan. Urutan kategorinya dari ordo, subordo, besar-grup, subgrup, keluarga, hingga seri. Mahasiswa berlatih memakai Keys to Soil Taxonomy untuk mengklasifikasikan data profil lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T5-S2",
+          "titleId": "Oxisols, Ultisols, dan Andisols di Indonesia",
+          "explanationId": "Tiga ordo mendominasi tanah mineral Indonesia: oxisol pada permukaan tua stabil, ultisol pada lahan berlereng yang tercuci masif dengan argillic dan BS rendah, serta andisol pada lanskap vulkanik muda. Oxisol dan ultisol berpotensi asam dengan aluminium tinggi sehingga memerlukan ameliorasi, sementara andisol sangat potensial untuk pertanian intensif. Distribusinya mengikuti sejarah tektonik-paleoklimat kepulauan.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T5-S3",
+          "titleId": "Entisols, Inceptisols, Histosols, Spodosols",
+          "explanationId": "Entisol adalah tanah tanpa perkembangan profil berarti pada sedimen muda atau erosi aktif, sedangkan inceptisol menunjukkan perkembangan awal (kambic) dan meluas di Indonesia. Histosol adalah tanah organik gambut pada rawa tergenang, dan spodosol terbentuk lewat podzolisasi pada bahan pasir di bawah hutan tertentu. Pengenalan keempat ordo ini melengkapi peta keragaman tanah nasional.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T5-S4",
+          "titleId": "Kelompok World Reference Base",
+          "explanationId": "WRB memakai 32 Reference Soil Groups dengan qualifier yang disusun berdasarkan diagnostik bahan dan horizon; contohnya Ferralsols (padanan oxisol), Acrisols (ultisol), Andosols, dan Histosols. Struktur dua tingkatnya lebih fleksibel untuk korelasi antarnegara dibanding taksonomi hierarki penuh. Mahasiswa dilatih menerjemahkan sebutan USDA ke sebutan WRB pada studi kasus profil.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T5-S5",
+          "titleId": "Klasifikasi warisan Indonesia (PPMK)",
+          "explanationId": "Sistem klasifikasi tanah Indonesia warisan Pusat Penelitian dan Konsultasi Kebutaniikan (dikenal PPK-Melangking) membagi tanah dalam iklim basah, agroklimat, dan kering, dengan sebutan seperti andosol, latosol, podzolik merah-kuning, grumusol, dan alluvial. Sebutan ini masih dominan pada peta tanah skala 1:50.000 dan dokumen perencanaan nasional. Kemampuan mengonversi sebutan lama ke Soil Taxonomy atau WRB menjadi keterampilan profesional penting.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T6",
+      "titleId": "Geografi tanah Indonesia",
+      "introId": "Topik ini menelusuri pola spasial tanah utama Indonesia beserta implikasi penggunaan lahan dan risiko degradasinya.",
+      "subtopics": [
+        {
+          "id": "B07-T6-S1",
+          "titleId": "Dataran tinggi lateritik podzolik merah-kuning",
+          "explanationId": "Permukaan melengkung tua seperti di Kalimantan dan Sumatra bagian dalam didominasi tanah podzolik merah-kuning (ultisol) yang asam, liat, dan BS rendah. Kesuburannya bertumpu pada siklus serasah hutan sehingga pertanian tanpa ameliorasi cepat merosot. Perkebunan karet dan kelapa sawit mengelola lahan ini dengan kapur dolomit dan pupuk khusus.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T6-S2",
+          "titleId": "Andosol Jawa vulkanik",
+          "explanationId": "Jawa yang berjajar gunung berapi memperlihatkan bahan induk abu muda yang melapuk menjadi andosol subur di dataran tinggi seperti Dieng, lereng Semeru, dan Merapi. Tanah ini menopang hortikultura sayur, teh, dan kopi karena tekstur ringan, CEC kompleks amorf baik, dan retensi air tinggi. Risiko utamanya adalah erosi pada lereng curam dan lapisan abu segar saat erupsi.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T6-S3",
+          "titleId": "Sedimen aluvial dan maritim dataran pantai",
+          "explanationId": "Dataran pantai utara Jawa, pesisir timur Sumatra, dan delta Kalimantan terbentuk dari aluvial sungai plus sedimen maritim yang membentuk tanah muda entisol-inceptisol serta tanah sulfat dan salin di belakangnya. Tanah ini menjadi poros sawah irigasi nasional namun rentan intrusi air laut dan asam sulfat bila dikeringkan terlalu dalam. Manajemen muka air menjadi kunci pengelolaan.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T6-S4",
+          "titleId": "Kubah gambut Kalimantan dan Sumatra",
+          "explanationId": "Kubah gambut berkembang pada dataran pesisir tergenang hutan gambut dengan akumulasi sisa vegetasi ratusan hingga ribuan tahun sehingga kedalaman dapat melampaui beberapa meter. Hidrologi kubah berpusat di puncak (domed) dengan aliran radial keluar, sehingga kanal drainase merusak rezim air kawasan luas. Degradasi gambut memicu kebakaran bawah permukaan, subsiden, dan emisi karbon.",
+          "misconception": "Banyak orang mengira gambut selalu basah permanen, padahal pada musim kering kubah gambut terdegradasi dapat mengering dan terbakar di bawah permukaan."
+        },
+        {
+          "id": "B07-T6-S5",
+          "titleId": "Tanah karst dan rendzina",
+          "explanationId": "Pada batuan kapur seperti formasi Wonosari di Gunung Sewu dan karst Maros-Pangkep, pelapukan karbonat menghasilkan tanah tipis rendzina dengan bahan organik tinggi tetapi kedalaman sangat terbatas. Tanah menumpuk di dolina dan lembah berbentuk polje sementara lereng batu gundul nyaris tanpa solum. Pola tanah ini mengikuti tektonik topografi karst dan menentukan ketahanan air daerah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T7",
+      "titleId": "Survei dan pemetaan tanah",
+      "introId": "Mahasiswa belajar prosedur standar survei lapangan, satuan pemetaan, dan dukungan teknologi digital dalam kartografi tanah.",
+      "subtopics": [
+        {
+          "id": "B07-T7-S1",
+          "titleId": "Metode survei dan satuan pemetaan",
+          "explanationId": "Survei tanah menggabungkan observasi profil, bor auger, transeksi, dan deskripsi lapangan baku untuk memetakan polypedon menjadi satuan pemetaan. Jenis survei berkisar dari rekones (low intensity) hingga survei detail (high intensity) dengan densitas observasi berbeda. Satuan pemetaan bisa berupa consociation (satu jenis dominan) atau asosiasi-kompleks (campuran pola tanah).",
+          "misconception": null
+        },
+        {
+          "id": "B07-T7-S2",
+          "titleId": "Skala peta dan legenda",
+          "explanationId": "Skala peta menentukan rincian: skala kecil (misal 1:1.000.000) memakai ordo-besar grup, sedangkan skala besar (1:25.000) dapat memetakan sampai seri tanah. Legenda disusun hierarkis dan konsisten dengan sistem klasifikasi yang dipakai. Kesalahan mencocokkan skala dengan tingkat taksonomi adalah kegagalan klasik kartografi tanah.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T7-S3",
+          "titleId": "Dukungan penginderaan jauh untuk pemetaan tanah",
+          "explanationId": "Citra satelit dan DEM membantu memperkirakan tanah secara tidak langsung melalui kombinasi geomorfologi, vegetasi, dan pola penggunaan lahan, karena tanah sendiri sering tertutup kanopi. Citra tanah terbuka (bare soil composite) dan data radar membantu mendeteksi kelembapan serta tekstur permukaan. Hasil interpretasi tetap harus divalidasi dengan observasi lapangan dan analisis laboratorium.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T7-S4",
+          "titleId": "Tren pemetaan tanah digital",
+          "explanationId": "Digital soil mapping memakai model hubungan tanah-lingkungan (scorpan) yang memadukan kovariat DEM, iklim, organisme, bahan induk, dan waktu dengan machine learning untuk memprediksi properti tanah per piksel. Pendekatan ini menghasilkan peta properti kontinu dengan peta ketidakpastian, mendukung spesifikasi presisi. Indonesia memanfaatkannya untuk pemetaan gambut dan aset karbon.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B07-T8",
+      "titleId": "Erosi, kesuburan, dan evaluasi lahan",
+      "introId": "Topik penutup menerapkan ilmu tanah pada manajemen erosi, kesuburan, evaluasi kesesuaian, dan restorasi lahan terdegradasi.",
+      "subtopics": [
+        {
+          "id": "B07-T8-S1",
+          "titleId": "Faktor USLE: R, K, LS, C, P",
+          "explanationId": "USLE menghitung kehilangan tanah A (ton per hektar per tahun) dari erosivitas hujan R (indeks EI30), erodibilitas tanah K, faktor panjang-kemiringan lereng LS, faktor pengelolaan tanaman C, dan praktik konservasi P. Mahasiswa berlatih menghitung A pada skenario lereng sawah dan kebun sehingga dapat menentukan prioritas konservasi. Batas toleransi kehilangan tanah biasanya dipegang pada laju pembentukan tanah.",
+          "misconception": "Kesalahan umum adalah memperlakukan USLE sebagai prediktor erosi seluruh jenis (termasuk gully), padahal USLE dirancang untuk erosi permukaan (sheet dan rill) pada lahan pertanian."
+        },
+        {
+          "id": "B07-T8-S2",
+          "titleId": "Penilaian dan pengelolaan kesuburan tanah",
+          "explanationId": "Kesuburan dinilai dari kandungan N, P, K, C-organik, pH, CEC, dan BS yang dianalisis laboratorium kemudian ditafsirkan menurut kriteria tanah (soil criteria). Pengelolaan memadukan pupuk organik-anorganik berkebutuhan tanaman, ameliorasi kapur untuk asam, dan rotasi tanaman. Pendekatan presisi memakai peta kesuburan per satuan pemetaan untuk efisiensi input.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T8-S3",
+          "titleId": "Kerangka evaluasi lahan FAO",
+          "explanationId": "Kerangka FAO (1976) memadankan persyaratan jenis penggunaan lahan (LUT) terhadap karakteristik dan kualitas lahan melalui pemadanan (matching), menghasilkan kelas kesesuaian S1, S2, S3, N1, N2 dengan atau tanpa perbaikan. Prosedurnya berbentuk berbingkai dua arah (two-way): mengevaluasi satu lahan untuk banyak penggunaan atau satu penggunaan untuk banyak lahan. Kerangka ini menjadi dasar RTRW dan rekomendasi komoditas.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T8-S4",
+          "titleId": "Degradasi: asidifikasi, subsiden, kompaksi",
+          "explanationId": "Degradasi kimia mencakup asidifikasi oleh pupuk amonium dan pelindian basa, sedangkan degradasi fisik mencakup kompaksi oleh alat berat dan pengolahan basah berulang, serta subsiden pada gambut terkeringkan. Indikator pemantauan mencakup pH, BS, berat isi, dan kadar C-organik yang dibandingkan antarwaktu. Rehabilitasi menuntut kombinasi amelioran, bahan organik, dan pengolahan konservasi.",
+          "misconception": null
+        },
+        {
+          "id": "B07-T8-S5",
+          "titleId": "Tantangan restorasi lahan gambut",
+          "explanationId": "Restorasi gambut menuntut rehidrasi hidrologi (menutup kanal, membangun blok kanal dan bak pengendali) sebelum revegetasi species lokal seperti jelutung dan gerunggang, karena tanpa basah lahan gambut tetap rentan terbakar. Pemantauan memakai puncak air tanah (water table), subsiden, dan emisi; partisipasi masyarakat menentukan keberlanjutan. Kasus Kalimantan Tengah menjadi rujukan pembelajaran program restorasi nasional.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Deskripsi profil tanah dan klasifikasi",
+      "task": "Gali parit profil 1 meter di satu lokasi, deskripsikan horizon berdasarkan warna Munsell, tekstur raba, struktur, konsistensi, dan batas lapisan, lalu klasifikasikan tanah tersebut dengan Keys to Soil Taxonomy dan sebutkan padanannya pada WRB serta sebutan warisan Indonesia."
+    },
+    {
+      "title": "Analisis tekstur dan air tersedia",
+      "task": "Tentukan tekstur sampel tanah dengan metode hidrometer, petakan hasilnya pada segitiga USDA, hitung berat isi dan porositas, lalu perkirakan air tersedia (available water capacity) dari kelas tekstur dan jelaskan implikasi irigasinya."
+    },
+    {
+      "title": "Perhitungan erosi USLE",
+      "task": "Diberikan data curah hujan tahunan, jenis tanah, panjang dan kemiringan lereng, serta pola penggunaan lahan pada satu sub-DAS, hitung kehilangan tanah A dengan USLE, buat peta risiko erosi di QGIS, dan usulkan tindakan konservasi pada sel yang melampaui batas toleransi."
+    },
+    {
+      "title": "Evaluasi kesesuaian lahan FAO",
+      "task": "Pilih dua jenis penggunaan lahan (misalnya padi sawah dan kopi) untuk satu satuan pemetaan tanah, buat matriks pemadanan persyaratan penggunaan terhadap kualitas lahan, lalu berikan kelas kesesuaian S1-S3/N beserta perbaikan (improvement) yang diperlukan."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan lima faktor pembentuk tanah menurut Jenny dan berikan contoh bagaimana bahan induk vulkanik menghasilkan andosol di lereng gunung berapi Jawa.", "type": "konsep"},
+    {"q": "Bandingkan proses podzolisasi dan laterisasi ditinjau dari iklim, arah pencucian material, dan tanah yang dihasilkannya.", "type": "esai"},
+    {"q": "Sebuah lereng memiliki erosivitas hujan R = 1500, faktor erodibilitas K = 0,25, LS = 2,0, faktor C = 0,4, dan faktor P = 0,7. Hitung kehilangan tanah tahunan A menurut USLE dalam ton per hektar per tahun.", "type": "numerik"},
+    {"q": "Jelaskan perbedaan kapasitas lapang, titik layu permanen, dan air tersedia, serta mengapa tekstur tanah menentukan besarnya air tersedia.", "type": "konsep"},
+    {"q": "Analisis mengapa konversi kubah gambut menjadi lahan drainase menyebabkan subsiden dan kebakaran bawah permukaan, lalu evaluasi urutan langkah restorasi yang tepat menurut Anda.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap tekstur tanah dapat diubah dengan cepat oleh petani, padahal tekstur ditentukan proporsi fraksi mineral yang praktis stabil dan yang dapat diperbaiki adalah struktur serta bahan organik.",
+    "Menuang hasil pengukuran pH tanah tanpa menyebut metode (air, KCl, atau kalsium klorida) sehingga nilai tidak dapat dibandingkan antarstudi.",
+    "Menerapkan USLE pada erosi alur besar (gully) atau longsoran padahal persamaan hanya dirancang untuk erosi permukaan dan alur kecil.",
+    "Mengira tanah merah tropis subur karena warnanya kaya besi, padahal warna merah justru menandai pencucian basa yang intensif dan kejenuhan aluminium tinggi.",
+    "Salah mencocokkan skala peta dengan tingkat taksonomi, misalnya memetakan seri tanah pada skala 1:250.000 yang hanya mampu memuat ordo atau besar-grup."
+  ],
+  "conceptualSummary": "Geografi tanah memandang tanah sebagai badan alami berdimensi ruang dan waktu yang dibentuk lima faktor pembentuk dan tercatat dalam profil serta horizon. Sifat fisik dan kimia tanah, dari tekstur hingga CEC dan rezim air, menentukan fungsi ekologis serta potensi produksinya, dan disusun secara sistematis oleh taksonomi diagnostik seperti USDA Soil Taxonomy, WRB, dan sistem warisan Indonesia. Pemetaan tanah, baik konvensional maupun digital, menerjemahkan pengetahuan profil menjadi peta satuan pemetaan yang dapat dipakai untuk perencanaan. Aplikasinya mencakup perhitungan erosi USLE, manajemen kesuburan, evaluasi kesesuaian lahan FAO, hingga restorasi gambut. Menguasai modul ini berarti mampu membaca tanah di lapangan, mengklasifikasikannya, memetakannya, dan merekomendasikan pengelolaannya secara berkelanjutan.",
+  "textbooks": [
+    "Brady, N. C. and Weil, R. R. (2016). The Nature and Properties of Soils. Pearson.",
+    "Jenny, H. (1994). The Soil Resource: Origin and Behavior. Springer.",
+    "Birkeland, P. W. (1999). Soils and Geomorphology. Oxford University Press.",
+    "Soil Survey Staff (2014). Keys to Soil Taxonomy. USDA Natural Resources Conservation Service.",
+    "FAO (1976). A Framework for Land Evaluation. FAO Soils Bulletin 32."
+  ],
+  "software": [
+    "ArcGIS Pro",
+    "QGIS",
+    "R",
+    "SAGA GIS",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Mendeskripsikan profil dan horizon tanah secara akurat di lapangan",
+    "Menentukan sifat fisik dan kimia tanah yang kunci",
+    "Mengklasifikasikan tanah dengan istilah Soil Taxonomy dan WRB",
+    "Memetakan tanah dan mengestimasi laju erosi dengan USLE",
+    "Mengevaluasi kesesuaian lahan menggunakan kerangka FAO"
+  ],
+  "finalCompetency": "Mahasiswa mampu mendeskripsikan, mengklasifikasikan, memetakan, dan mengevaluasi tanah secara ilmiah sehingga dapat menghasilkan rekomendasi pengelolaan lahan dan konservasi yang sahih bagi konteks Indonesia."
+}

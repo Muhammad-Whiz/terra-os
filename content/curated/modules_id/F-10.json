@@ -1,0 +1,321 @@
+{
+  "code": "F-10",
+  "title": "Open Source GIS and QGIS (GIS Open Source dan QGIS)",
+  "nameId": "GIS Open Source dan QGIS",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "3 SKS",
+  "descriptionId": "GIS open source menggerakkan banyak pemetaan dunia, dari respons krisis kemanusiaan hingga perencanaan kota. Mata kuliah ini memperkenalkan filosofi perangkat lunak bebas dan sumber terbuka serta lisensinya (GPL), yayasan OSGeo, dan komunitas FOSS4G, kemudian melatih mahasiswa secara menyeluruh pada QGIS: proyek, layer, simbologi, pelabelan, dan layout; pengelolaan data melalui DB Manager; serta Processing Toolbox dengan penyedia GRASS dan SAGA. Alur kerja mobile memakai QField untuk pengumpulan data lapangan dengan peta dasar luring dan formulir. Dimensi komunitas mencakup ekosistem plugin, dokumentasi, dan perbandingan yang jujur dengan GIS komersial. Modul penutup memandukan data geospasial terbuka untuk Indonesia: OpenStreetMap, data terbuka BIG, citra Sentinel, dan statistik BPS, termasuk kesadaran lisensi dan mutu untuk proyek praktis.",
+  "deepIntroduction": "Perangkat lunak bebas dan sumber terbuka bukan sekadar perangkat gratis, melainkan filosofi kebebasan menggunakan, mempelajari, mengubah, dan mendistribusikan kembali, yang diwujudkan melalui lisensi seperti GPL. Ekosistem geospasial terbuka berkumpul di bawah yayasan OSGeo yang menaungi proyek seperti QGIS, GRASS GIS, PostGIS, dan GeoServer, serta dipertemukan tahunan dalam konferensi FOSS4G. QGIS menjadi gerbang utama mahasiswa karena antarmukanya ramah, kemampuannya menyatu dengan GRASS dan SAGA untuk analisis ilmiah, dan komunitas penggunanya besar termasuk di Indonesia. Mata kuliah ini melatih QGIS hingga level mandiri: menyusun proyek multi sumber, menata simbologi dan pelabelan berbasis aturan, menyusun layout, mengelola data lewat DB Manager, dan merangkai alur analisis di Processing Toolbox serta Model Designer.\n\nKekhasan mata kuliah ini adalah alur kerja lapangan dan komunitas. Mahasiswa merancang formulir QField dengan peta dasar luring, mengumpulkan data fasilitas di sekitar kampus, melakukan kontrol mutu, lalu menyinkronkan hasil kembali ke kantor, pola yang dipakai nyata pada program pemetaan desa dan pemetaan kemanusiaan di Indonesia. Perbandingan dengan GIS komersial dilakukan jujur pada kriteria kemampuan, dukungan, ekosistem, dan biaya total kepemilikan, bukan slogan. Modul penutup menuntun penggunaan data terbuka Indonesia secara sah dan kritis: OpenStreetMap untuk data komunitas, portal data BIG untuk data rujukan, citra Sentinel yang bebas untuk pemantauan, dan statistik BPS untuk dimensi sosial, semuanya dengan paham lisensi dan kutipan yang benar. Lulusan membawa kemandirian teknologi yang berharga bagi kampus, LSM, dan pemerintah daerah dengan anggaran terbatas.",
+  "objectivesId": [
+    "Menjelaskan filosofi FOSS, GPL, dan ekosistem OSGeo",
+    "Mengoperasikan QGIS untuk proyek SIG desktop yang lengkap",
+    "Memperluas QGIS dengan penyedia GRASS, SAGA, dan plugin",
+    "Menjalankan alur kerja lapangan mobile dengan QField",
+    "Memakai sumber data geospasial terbuka untuk aplikasi Indonesia"
+  ],
+  "prerequisitesId": [
+    "Pengantar SIG (Introduction to GIS)",
+    "Model Data Spasial (Spatial Data Models)"
+  ],
+  "conceptsId": [
+    {"term": "Lisensi GPL", "en": "GPL license", "def": "Lisensi perangkat lunak bebas yang menjamin kebebasan penggunaan, modifikasi, dan distribusi dengan kewajiban meneruskan kebebasan yang sama pada karya turunan."},
+    {"term": "OSGeo", "en": "OSGeo (Open Source Geospatial Foundation)", "def": "Yayasan yang menaungi proyek geospasial sumber terbuka seperti QGIS, GRASS, dan PostGIS serta menumbuhkan komunitas globalnya."},
+    {"term": "FOSS4G", "en": "FOSS4G", "def": "Konferensi dan komunitas perangkat lunak bebas untuk geospasial yang menjadi forum pertukaran praktik dunia, termasuk komunitas daerah di Indonesia."},
+    {"term": "Berkas proyek QGIS", "en": "QGIS project file", "def": "Berkas yang menyimpan susunan layer, simbologi, proyeksi, dan koneksi data sehingga pekerjaan dapat dibuka ulang persis oleh anggota tim."},
+    {"term": "Penyedia processing", "en": "processing provider", "def": "Modul yang membawa algoritme dari mesin seperti GRASS, SAGA, atau skrip Python ke dalam Processing Toolbox QGIS."},
+    {"term": "Plugin", "en": "plugin", "def": "Perluasan yang menambah kemampuan QGIS, dari alat analisis khusus hingga integrasi layanan, yang dipasang dari repositori resmi."},
+    {"term": "QField", "en": "QField", "def": "Aplikasi mobile berbasis mesin QGIS untuk pengumpulan data lapangan dengan formulir, GPS, dan peta dasar luring."},
+    {"term": "Lisensi data terbuka", "en": "open data licensing", "def": "Ketentuan penggunaan data terbuka seperti atribusi dan lisensi bersama yang wajib dipahami sebelum data dipublikasikan ulang."},
+    {"term": "Model designer", "en": "Model Designer", "def": "Perangkat visual QGIS untuk merangkai algoritme menjadi model alur kerja yang dapat diparameterkan dan dijalankan ulang."},
+    {"term": "Layer virtual", "en": "virtual layer", "def": "Layer yang menyimpan kueri SQL atas layer lain sehingga hasil penggabungan dan penyaringan dapat dihitung dinamis tanpa duplikasi data."}
+  ],
+  "theoriesId": [
+    "Model pengembangan sumber terbuka (pasar versus katedral): koordinasi komunitas terbuka dapat menghasilkan perangkat yang kokoh dan inovatif seperti QGIS.",
+    "Inovasi yang digerakkan komunitas: kebutuhan pengguna nyata di berbagai negara mengalir menjadi fitur melalui kontribusi sukarela dan pendanaan bersama.",
+    "Interoperabilitas melalui standar terbuka: kebebasan perangkat berarti utuh ketika data berpindah bebas antar sistem berkat standar OGC dan format terbuka.",
+    "Keberlanjutan perangkat lunak: proyek terbuka dipelihara melalui kombinasi komunitas, sponsor, dan kelembagaan agar tetap hidup melampaui penciptanya."
+  ],
+  "applicationsId": [
+    "Laboratorium SIG kampus dengan biaya rendah",
+    "Alur kerja pemetaan bencana pada LSM",
+    "Program pemetaan desa (desa) berbasis komunitas",
+    "Pemantauan hutan oleh komunitas",
+    "Lingkungan pengajaran tanpa biaya lisensi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "QGIS sebagai standar pengajaran di kampus Indonesia",
+      "location": "Program studi geografi dan geomatika di berbagai universitas",
+      "detail": "Banyak program studi geografi, perencanaan wilayah, dan geomatika di Indonesia menjadikan QGIS alat utama praktikum karena terpasang bebas di seluruh komputer lab dan laptop mahasiswa tanpa lisensi. Perangkat yang sama dipakai mahasiswa saat PKL dan tugas akhir sehingga keterampilan tidak terputus. Kasus ini menunjukkan nilai keberlanjutan pendidikan dari perangkat terbuka."
+    },
+    {
+      "title": "Alur kerja pemetaan kemanusiaan HOT Indonesia",
+      "location": "Komunitas HOT Indonesia dan wilayah terdampak bencana",
+      "detail": "Tim pemetaan kemanusiaan di Indonesia merangkai QGIS, JOSM, dan QField untuk menyiapkan data, memetakan citra, dan memverifikasi lapangan pada respons bencana serta program kesiapsiagaan. Perangkat terbuka memungkinkan seluruh sukarelawan memakai alat yang sama tanpa hambatan lisensi. Alur ini menjadi contoh nyata kerja kolaboratif terbuka."
+    },
+    {
+      "title": "Program pemetaan partisipatif desa",
+      "location": "Desa-desa di berbagai provinsi bersama komunitas pemetaan",
+      "detail": "Program pemetaan partisipatif desa di Indonesia memanfaatkan QField dan QGIS untuk mencatat aset, batas, dan infrastruktur desa bersama warga. Peta dasar luring menjadi kunci karena banyak wilayah desa terbatas konektivitas internetnya. Hasil pemetaan mendukung pelayanan desa dan perencanaan tingkat bawah."
+    },
+    {
+      "title": "Memanfaatkan citra Sentinel dan data terbuka BIG",
+      "location": "Nasional, akses melalui portal Copernicus dan portal data BIG",
+      "detail": "Citra Sentinel bebas dipakai mahasiswa dan instansi Indonesia untuk pemantauan tutupan lahan dan kejadian bencana, diproses di QGIS dengan algoritme GRASS dan SAGA. Data rujukan dari portal data BIG melengkapi kerangka wilayah dan dasar peta. Kombinasi ini membuktikan alur kerja terbuka yang lengkap tanpa biaya data."
+    }
+  ],
+  "internationalExample": "Konferensi FOSS4G tahunan yang diselenggarakan yayasan OSGeo berkumpul di kota-kota berbeda di dunia dan menyatukan pengembang serta pengguna perangkat geospasial terbuka, dari QGIS hingga PostGIS. Komunitas ini telah mengubah praktik geospasial global, di mana lembaga kecil dengan anggaran terbatas dapat memakai teknologi yang sama dengan lembaga besar.",
+  "topics": [
+    {
+      "topic_id": "foss-philosophy-and-licensing",
+      "titleId": "Filosofi FOSS dan Lisensi",
+      "introId": "Pemahaman filosofi dan lisensi melindungi mahasiswa dari kesalahan hukum dan memperluas cara pandang teknologi.",
+      "subtopics": [
+        {
+          "id": "free-versus-open-source-definitions",
+          "titleId": "Definisi bebas versus sumber terbuka",
+          "explanationId": "Definisi perangkat bebas menekankan empat kebebasan penggunaan, studi, modifikasi, dan distribusi, sedangkan definisi sumber terbuka menekankan kriteria pengembangan dan redistribusi. Keduanya tumpang tindih praktis namun berbeda penekanan ideologis. Pemahaman ini mencegah klaim keliru tentang hak penggunaan perangkat dan data.",
+          "misconception": "Umum menyamakan gratis dengan bebas padahal lisensi mengatur kebebasan dan kewajiban yang bisa berbeda dari harga."
+        },
+        {
+          "id": "gpl-and-common-geospatial-licenses",
+          "titleId": "GPL dan lisensi geospasial umum",
+          "explanationId": "GPL mewajibkan karya turunan meneruskan kebebasan yang sama, sedangkan lisensi permisif seperti MIT dan BSD lebih longgar, dan lisensi data seperti ODbL mengatur kontribusi komunitas. Perbedaan lisensi menentukan cara memakai serta membagikan hasil kerja. Mahasiswa belajar membaca ketentuan lisensi QGIS, GRASS, dan data OSM.",
+          "misconception": "Umum menganggap semua lisensi terbuka identik padahal lisensi copyleft dan permisif berdampak hukum berbeda pada produk turunan."
+        },
+        {
+          "id": "osgeo-foundation-and-foss4g-conferences",
+          "titleId": "Yayasan OSGeo dan konferensi FOSS4G",
+          "explanationId": "OSGeo menaungi proyek inkubasi hingga penuh, menjaga mutu dan keberlanjutan, sementara konferensi FOSS4G menjadi forum pertukaran dunia. Komunitas daerah mengadakan pertemuan lokal yang mempercepat adopsi di Indonesia. Memahami struktur komunitas membantu mahasiswa berpartisipasi dan mencari bantuan.",
+          "misconception": null
+        },
+        {
+          "id": "community-governance",
+          "titleId": "Tata kelola komunitas",
+          "explanationId": "Proyek terbuka diputuskan melalui komite, proses rilis, dan forum yang terbuka, dengan kontributor dinilai dari mutu kontribusi bukan jabatan. Tata kelola yang transparan menjaga kepercayaan pengguna institusi. Pemahaman ini membuka jalur kontribusi mahasiswa mulai dari dokumentasi hingga kode.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "qgis-fundamentals",
+      "titleId": "Dasar-Dasar QGIS",
+      "introId": "Penguasaan dasar QGIS menjadi modal seluruh alur kerja lanjutan mata kuliah.",
+      "subtopics": [
+        {
+          "id": "projects-and-data-sources",
+          "titleId": "Proyek dan sumber data",
+          "explanationId": "Proyek QGIS menyimpan referensi layer dari berkas, basis data, dan layanan web beserta pengaturan proyeksi dan simbologi. Penataan sumber data yang rapi membuat proyek portabel dan mudah dibagikan. Mahasiswa menyusun proyek multi sumber dari data resmi dan layanan WMS nasional.",
+          "misconception": "Umum menyimpan path absolut pada proyek sehingga berkas pindah komputer langsung putus; gunakan path relatif."
+        },
+        {
+          "id": "symbology-and-labeling",
+          "titleId": "Simbologi dan pelabelan",
+          "explanationId": "Simbologi QGIS mendukung klasifikasi, aturan, dan simbol gradasi yang mengikuti atribut, sedangkan pelabelan menyediakan penempatan cerdas dan prioritas konflik. Kedua perangkat ini menentukan keterbacaan peta tematik. Praktik menyusun peta tematik desa dengan aturan simbologi dan label yang tertata.",
+          "misconception": null
+        },
+        {
+          "id": "layouts-and-print-composer",
+          "titleId": "Layout dan print composer",
+          "explanationId": "Layout menyusun peta cetak dengan elemen judul, legenda, skala, utara, dan atlas otomatis per wilayah. Fitur atlas memungkinkan pembangkitan ratusan lembar peta dari satu desain. Mahasiswa membangun layout atlas untuk satu wilayah administrasi uji.",
+          "misconception": "Umum menyetel semua elemen manual padahal atlas dan variabel proyek mengotomatiskan lembar berulang."
+        },
+        {
+          "id": "processing-history",
+          "titleId": "Riwayat processing",
+          "explanationId": "Panel riwayat processing mencatat setiap algoritme dengan parameter yang dipakai sehingga alur pekerjaan dapat diulang dan diubah menjadi skrip. Kebiasaan memakai riwayat menaikkan reproduksibilitas pekerjaan. Praktik mengekspor riwayat menjadi skrip Python sederhana.",
+          "misconception": "Umum mengulang pekerjaan manual padahal riwayat processing menyimpan seluruh urutan parameter yang dipakai."
+        }
+      ]
+    },
+    {
+      "topic_id": "qgis-data-management",
+      "titleId": "Pengelolaan Data QGIS",
+      "introId": "Manajemen data yang tertata menjaga mutu dan kecepatan proyek jangka panjang.",
+      "subtopics": [
+        {
+          "id": "db-manager-connections",
+          "titleId": "Koneksi DB Manager",
+          "explanationId": "DB Manager menghubungkan QGIS ke PostgreSQL/PostGIS, SpatiaLite, dan basis data lain untuk menjelajah skema, menjalankan kueri, dan memuat hasil sebagai layer. Koneksi yang tertata menjadikan basis data sebagai pusat data organisasi. Praktik menyambung ke PostGIS lab dan menjalankan kueri spasial sederhana.",
+          "misconception": null
+        },
+        {
+          "id": "import-and-export-routines",
+          "titleId": "Rutinitas impor dan ekspor",
+          "explanationId": "Rutinitas impor ekspor mencakup konversi format dengan GDAL, transfer antara berkas dan basis data, serta penyesuaian CRS saat pindah. Disiplin penamaan dan metadata pada rutinitas menjaga kejelasan arsip. Praktik mengimpor data lapangan QField ke basis data PostGIS.",
+          "misconception": "Umum melakukan konversi berulang tanpa catatan CRS sehingga data bergeser tanpa terdeteksi."
+        },
+        {
+          "id": "joins-relations-virtual-layers",
+          "titleId": "Join, relasi, dan virtual layer",
+          "explanationId": "Join atribut menempelkan tabel eksternal ke layer, relasi menghubungkan tabel induk-anak, dan virtual layer menyimpan kueri SQL yang dihitung dinamis. Ketiganya menyatukan data statistik dan geometri tanpa menyalin data. Praktik menggabungkan statistik BPS dengan poligon wilayah melalui virtual layer.",
+          "misconception": "Umum menyalin hasil join menjadi layer baru setiap kali data sumber berubah padahal virtual layer selalu mengikuti sumber."
+        },
+        {
+          "id": "batch-processing-tools",
+          "titleId": "Peralatan batch processing",
+          "explanationId": "Mode batch menjalankan satu algoritme atas daftar input dengan parameter per baris, memotong pekerjaan berulang seperti reproyeksi banyak berkas. Kombinasi batch dan model membangun alur kerja berskala besar. Praktik menjalankan reproyeksi batch atas sepuluh berkas uji.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "processing-toolbox-and-providers",
+      "titleId": "Processing Toolbox dan Penyedia",
+      "introId": "Processing Toolbox adalah jantung analisis QGIS yang menyatukan algoritme dari banyak mesin.",
+      "subtopics": [
+        {
+          "id": "native-algorithms",
+          "titleId": "Algoritme natif",
+          "explanationId": "Algoritme natif QGIS menaungi operasi dasar seperti buffer, overlay, geometri, dan statistik zonal dengan antarmuka yang seragam. Penguasaan algoritme natif membuat mahasiswa mandiri untuk tugas umum. Praktik menjalankan rangkaian operasi pada satu dataset uji.",
+          "misconception": null
+        },
+        {
+          "id": "grass-and-saga-providers",
+          "titleId": "Penyedia GRASS dan SAGA",
+          "explanationId": "Penyedia GRASS dan SAGA membawa ratusan algoritme ilmiah seperti interpolasi, hidrologi, dan geomorphometry ke dalam QGIS. Integrasi ini membuat satu antarmuka menaungi perangkat penelitian kelas dunia. Praktik menjalankan analisis terrain SAGA dan penentuan DAS GRASS pada wilayah uji.",
+          "misconception": "Umum menganggap QGIS dan GRASS dua hal terpisah padahal keduanya menyatu sebagai penyedia di Processing Toolbox."
+        },
+        {
+          "id": "model-designer-chains",
+          "titleId": "Rantai Model Designer",
+          "explanationId": "Model Designer menyusun algoritme menjadi rantai visual dengan input parameter dan output antara, yang dapat disimpan, dibagikan, dan dieksekusi ulang. Model adalah jembatan dari pekerjaan manual ke otomatisasi. Praktik membangun model alur kesesuaian sederhana dengan tiga algoritme.",
+          "misconception": null
+        },
+        {
+          "id": "third-party-plugins",
+          "titleId": "Plugin pihak ketiga",
+          "explanationId": "Repositori plugin menyediakan ratusan perluasan komunitas dari alat kartografi hingga integrasi layanan, dengan penilaian pengguna sebagai panduan mutu. Pemilihan plugin perlu memeriksa pemeliharaan dan kompatibilitas versi. Praktik memasang dan menilai tiga plugin yang relevan.",
+          "misconception": "Umum memasang plugin berlebihan tanpa menilai pemeliharaannya sehingga proyek rapuh saat QGIS diperbarui."
+        }
+      ]
+    },
+    {
+      "topic_id": "field-and-mobile-workflows",
+      "titleId": "Alur Kerja Lapangan dan Mobile",
+      "introId": "Pengumpulan data lapangan yang tertata menyatukan realitas tanah dengan basis data kantor.",
+      "subtopics": [
+        {
+          "id": "qfield-data-collection",
+          "titleId": "Pengumpulan data QField",
+          "explanationId": "QField membuka proyek QGIS di perangkat mobile dengan GPS, formulir yang dirancang di QGIS, dan kamera untuk bukti foto. Desain formulir yang benar menekan kesalahan entri sejak lapangan. Praktik merancang proyek survei fasilitas kampus lalu mengumpulkan data nyata.",
+          "misconception": "Umum menyiapkan formulir bebas tanpa domain nilai padahal kontrol nilai sejak awal menyelamatkan mutu data lapangan."
+        },
+        {
+          "id": "offline-basemaps-and-forms",
+          "titleId": "Peta dasar luring dan formulir",
+          "explanationId": "Wilayah dengan konektivitas rendah menuntut peta dasar luring yang diekspor dari QGIS beserta tile peta dasar yang diunduh lebih dulu. Formulir luring tetap memvalidasi nilai tanpa jaringan. Pola ini nyata pada pemetaan desa di wilayah terpencil Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "synchronization-back-to-the-office",
+          "titleId": "Sinkronisasi kembali ke kantor",
+          "explanationId": "Hasil lapangan disinkronkan melalui layanan berbagi proyek atau ekspor berkas, lalu digabung ke basis data kantor dengan pencatatan versi. Alur dua arah yang tertata menjaga kebaruan data tanpa salin-tempel liar. Praktik menggabungkan hasil dua tim lapangan ke satu PostGIS.",
+          "misconception": "Umum menggabungkan hasil tim dengan salin-tempel manual sehingga versi ganda dan konflik sulit dilacak."
+        },
+        {
+          "id": "quality-checks-of-field-data",
+          "titleId": "Pemeriksaan mutu data lapangan",
+          "explanationId": "Kontrol mutu mencakup verifikasi posisi, kelengkapan atribut, validitas geometri, dan konsistensi bukti foto. Sampel dicek ulang di lapangan untuk menilai mutu keseluruhan. Praktik menyusun lembar pemeriksaan mutu dan menerapkannya pada hasil survei kelas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "community-standards-and-open-geodata",
+      "titleId": "Komunitas, Standar, dan Geodata Terbuka",
+      "introId": "Topik penutup menyatukan komunitas, standar, dan penggunaan data terbuka yang sah untuk proyek Indonesia.",
+      "subtopics": [
+        {
+          "id": "plugin-repository-and-documentation",
+          "titleId": "Repositori plugin dan dokumentasi",
+          "explanationId": "Repositori plugin, dokumentasi resmi, forum, dan kanal komunitas menjadi sistem dukungan QGIS yang hidup. Kemampuan mencari jawaban di dokumentasi membedakan pengguna mandiri. Praktik menelusuri dokumentasi untuk menyelesaikan satu persoalan tanpa bantuan dosen.",
+          "misconception": null
+        },
+        {
+          "id": "comparison-with-commercial-gis",
+          "titleId": "Perbandingan dengan GIS komersial",
+          "explanationId": "Perbandingan jujur mencakup kemampuan analisis, integrasi, dukungan resmi, ekosistem, dan biaya total kepemilikan, dengan pengakuan area kuat masing-masing. ArcGIS unggul pada paket terintegrasi dan dukungan vendor, sementara QGIS unggul pada kebebasan, ekstensibilitas, dan biaya. Pemahaman ini menyiapkan mahasiswa memilih sesuai konteks organisasi.",
+          "misconception": "Umum menganggap satu perangkat unggul mutlak padahal pilihan yang tepat bergantung kebutuhan, anggaran, dan dukungan organisasi."
+        },
+        {
+          "id": "open-geodata-osm-big-open-data-sentinel-bps",
+          "titleId": "Geodata terbuka: OSM, data terbuka BIG, Sentinel, BPS",
+          "explanationId": "Empat sumber membentuk fondasi proyek terbuka Indonesia: OSM untuk data komunitas, portal data BIG untuk rujukan resmi, citra Sentinel untuk pemantauan bebas, dan BPS untuk statistik wilayah. Mahasiswa memetakan kekuatan dan batasan tiap sumber pada satu tabel referensi. Tabel ini menjadi pegangan proyek tugas akhir.",
+          "misconception": "Umum memperlakukan semua sumber sama padahal mutu, kelengkapan, dan ketentuan tiap sumber berbeda nyata."
+        },
+        {
+          "id": "licensing-and-quality-awareness",
+          "titleId": "Kesadaran lisensi dan mutu",
+          "explanationId": "Penggunaan data terbuka menuntut kepatuhan atribusi, pemahaman lisensi bersama, dan pemeriksaan mutu sebelum data masuk analisis. Kebiasaan mengutip sumber dengan benar melindungi proyek dan pengarang data. Praktik menyusun blok kredit data untuk satu peta publikasi.",
+          "misconception": "Umum mempublikasikan hasil tanpa kredit sumber padahal lisensi terbuka justru mewajibkan atribusi tertentu."
+        },
+        {
+          "id": "indonesian-foss4g-community-practice",
+          "titleId": "Praktik komunitas FOSS4G Indonesia",
+          "explanationId": "Komunitas geospasial terbuka Indonesia aktif menggelar pertemuan, pelatihan, dan kolaborasi proyek seperti pemetaan kemanusiaan dan partisipatif. Keterlibatan komunitas mempercepat belajar dan membuka jejaring karier. Tugas menuntut partisipasi nyata pada satu kegiatan komunitas atau kontribusi dokumentasi.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Proyek QGIS lengkap dengan analisis GRASS/SAGA",
+      "task": "Bangun satu proyek QGIS yang menyatukan data resmi dan layanan WMS nasional, jalankan analisis terrain SAGA dan satu algoritme GRASS pada wilayah uji, susun layout atlas satu provinsi/kabupaten, dan simpan proyek dengan path relatif untuk dikumpulkan bersama laporan."
+    },
+    {
+      "title": "Memasang dan menerapkan plugin kunci",
+      "task": "Pasang tiga plugin relevan (misalnya alat topologi, ekspor web, dan alat basis data), gunakan masing-masing pada tugas nyata yang diberikan, tulis penilaian singkat kemampuan, pemeliharaan, dan kompatibilitas setiap plugin."
+    },
+    {
+      "title": "Rancangan dan uji lapangan QField",
+      "task": "Rancang proyek QField dengan formulir berdomain untuk survei fasilitas di sekitar kampus, siapkan peta dasar luring, kumpulkan minimal 15 fitur di lapangan, kontrol mutu hasil, sinkronkan ke basis data kantor, dan laporkan kendala serta perbaikan formulir."
+    },
+    {
+      "title": "Menulis dan membagikan processing script",
+      "task": "Tulis satu processing script QGIS untuk alur kerja pilihan (misalnya pembersihan geometri lalu klasifikasi), uji dengan data uji resmi, dokumentasikan parameter, dan bagikan melalui repositori publik dengan README berisi sumber data yang dipakai beserta atribusinya."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan bebas dan gratis dalam konteks FOSS serta implikasi lisensi copyleft seperti GPL bagi karya turunan.", "type": "konsep"},
+    {"q": "Uraikan alur kerja lapangan QField dari desain formulir, peta dasar luring, hingga sinkronisasi dan kontrol mutu.", "type": "esai"},
+    {"q": "Laboratorium memasang QGIS pada 40 komputer dengan berkas pemasangan 450 MB per komputer. Berapa total unduhan dalam GB?", "type": "numerik"},
+    {"q": "Bandingkan QGIS dengan GIS komersial secara jujur pada kemampuan, dukungan, dan biaya total kepemilikan.", "type": "esai"},
+    {"q": "Sebutkan empat sumber geodata terbuka untuk Indonesia dan kewajiban lisensi yang menyertai masing-masing.", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Menyimpan proyek QGIS dengan path absolut sehingga proyek putus saat pindah komputer.",
+    "Membuat formulir lapangan tanpa domain nilai sehingga mutu data entri buruk.",
+    "Menganggap semua lisensi terbuka identik dan mempublikasikan karya tanpa atribusi yang diwajibkan.",
+    "Memasang plugin berlebihan tanpa menilai pemeliharaan sehingga proyek rapuh saat pembaruan.",
+    "Mencampur data dengan CRS berbeda dalam satu proyek tanpa transformasi yang benar."
+  ],
+  "conceptualSummary": "GIS open source menghadirkan kebebasan teknologi nyata: filosofi FOSS dan lisensi seperti GPL menjaga kebebasan penggunaan dan berbagi, sementara OSGeo dan FOSS4G menaungi ekosistem yang menjadikan perangkat kelas dunia tersedia bagi siapa pun. QGIS menjadi pusat keterampilan mahasiswa, dari dasar proyek, simbologi, dan layout, pengelolaan data via DB Manager, hingga Processing Toolbox yang menyatukan GRASS dan SAGA. Alur kerja QField menyambungkan lapangan dengan kantor melalui formulir, peta dasar luring, dan sinkronisasi tertata, pola yang nyata pada pemetaan desa dan kemanusiaan di Indonesia. Perbandingan jujur dengan GIS komersial dan penguasaan data terbuka OSM, BIG, Sentinel, serta BPS menyiapkan mahasiswa memilih teknologi sesuai konteks organisasi. Lulusan membawa kemandirian teknologi dan etika penggunaan data terbuka yang berharga bagi lembaga dengan anggaran apa pun.",
+  "textbooks": [
+    "Neteler, M., & Mitasova, H. (2008). Open Source GIS: A GRASS GIS Approach (3rd ed.). Springer.",
+    "Sherman, G. (2008). Desktop GIS: Mapping the Planet with Open Source Tools. O'Reilly Media.",
+    "Lawhead, J. (2015). Learning Geospatial Analysis with Python (2nd ed.). Packt Publishing.",
+    "Westra, E. (2016). Python Geospatial Development (3rd ed.). Packt Publishing.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+  ],
+  "software": [
+    "QGIS",
+    "GRASS GIS",
+    "SAGA GIS",
+    "QField",
+    "GDAL/OGR",
+    "JOSM"
+  ],
+  "competenciesId": [
+    "Menjalankan alur kerja penuh di QGIS secara mandiri",
+    "Mengintegrasikan pemrosesan GRASS dan SAGA",
+    "Mengumpulkan data lapangan dengan QField",
+    "Menilai solusi FOSS terhadap kebutuhan",
+    "Memakai dan mengutip geodata terbuka secara sah"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengoperasikan ekosistem GIS terbuka QGIS secara mandiri dari desktop hingga lapangan sambil memakai dan mengutip data terbuka Indonesia secara sah."
+}

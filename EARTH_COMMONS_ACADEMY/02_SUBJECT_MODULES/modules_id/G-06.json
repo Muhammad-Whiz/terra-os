@@ -1,0 +1,412 @@
+{
+  "code": "G-06",
+  "title": "Digital Image Processing (Pengolahan Citra Digital)",
+  "nameId": "Pengolahan Citra Digital",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini mengubah data satelit mentah menjadi citra siap analisis melalui pengolahan digital yang disiplin. Mahasiswa memulai dari struktur citra digital berupa piksel, nilai digital, dan format, lalu menjalankan koreksi radiometrik dari kalibrasi sensor hingga penyesuaian atmosfer dan topografi, serta koreksi geometrik termasuk orthorektifikasi terhadap model elevasi DEMNAS Indonesia. Peningkatan citra mencakup peregangan kontras, perataan histogram, dan penyaringan spasial untuk penghalusan serta deteksi tepi. Fusi citra dan pan-sharpening, mozaik, serta masking awan-bayangan melengkapi rantai pengolahan, bersama perhitungan indeks spektral. Praktik menekankan alur kerja terbuka pada QGIS, SNAP, dan Google Earth Engine bersama ERDAS dan ENVI, dengan pembangunan rantai pemrosesan yang dapat diulang dan terdokumentasi untuk transparansi ilmiah.",
+  "deepIntroduction": "Nilai piksel pada citra mentah bukanlah informasi, melainkan hasil pengukuran yang menyimpan jejak sensor, atmosfer, geometri orbit, dan permukaan. Pengolahan citra digital bertugas melepas jejak-jejak tersebut secara bertahap dan terdokumentasi. Mahasiswa mulai dari struktur citra digital: piksel, nilai digital, kedalaman bit, dan format seperti GeoTIFF, HDF, dan JP2, lalu menjalankan kalibrasi dari DN ke radiansi menuju pantulan puncak atmosfer (TOA) dan koreksi atmosfer penuh. Koreksi geometrik menuntut pemilihan titik kontrol, evaluasi RMS, dan resampling yang benar, sementara orthorektifikasi memakai DEMNAS untuk menghilangkan distorsi relief pada citra pegunungan Indonesia.\n\nBagian kedua memberi mahasiswa kotak alat peningkatan dan integrasi. Peregangan kontras dan perataan histogram membuat citra mudah dibaca, penyaringan low-pass dan high-pass menghaluskan atau menajamkan fitur, detektor tepi seperti Sobel dan Laplacian mengungkap garis dan lineamen, dan transformasi PCA menyederhanakan korelasi antar pita. Fusi pan-sharpening menyatukan warna multispektral dengan detail pankromatik, mozaik menyatukan scene dengan garis sambung dan penyeimbangan radiometrik, serta masking awan dan bayangan menghasilkan komposit tahunan bebas awan. Mata kuliah menekankan keterulangan: setiap langkah dicatat sebagai rantai pemrosesan berprovenansi sehingga produk dapat diaudit dan direproduksi oleh pihak lain.",
+  "objectivesId": [
+    "Menjelaskan struktur citra digital, kuantisasi DN, dan format data",
+    "Mengkalibrasi data sensor dan menerapkan koreksi atmosfer serta topografi",
+    "Melakukan georeferensi dan orthorektifikasi dengan resampling yang tepat",
+    "Menerapkan peningkatan citra berupa peregangan, perataan, dan penyaringan spasial",
+    "Melakukan fusi, mozaik, dan masking citra menjadi produk siap analisis",
+    "Membangun rantai pemrosesan yang dapat direproduksi pada perangkat lunak terbuka dan komersial"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Radiasi Elektromagnetik",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Nilai digital",
+      "en": "Digital number (DN)",
+      "def": "Nilai integer yang disimpan per piksel oleh sensor sebelum dikalibrasi; nilai ini belum memiliki makna fisik langsung dan memerlukan gain serta offset."
+    },
+    {
+      "term": "Kalibrasi radiometrik",
+      "en": "Radiometric calibration",
+      "def": "Konversi DN menjadi radiansi atau pantulan menggunakan koefisien gain dan offset sehingga nilai piksel berarti fisik dan dapat dibandingkan antar sensor."
+    },
+    {
+      "term": "Pantulan puncak atmosfer",
+      "en": "Top-of-atmosphere reflectance",
+      "def": "Pantulan yang dihitung di atas atmosfer sebelum koreksi atmosfer; nilai ini menghilangkan variasi sudut matahari namun masih mengandung efek atmosfer."
+    },
+    {
+      "term": "Koreksi atmosfer",
+      "en": "Atmospheric correction",
+      "def": "Prosedur menghilangkan kontribusi hamburan dan penyerapan atmosfer agar nilai piksel mendekati pantulan permukaan yang sebenarnya."
+    },
+    {
+      "term": "Orthorektifikasi",
+      "en": "Orthorectification",
+      "def": "Koreksi geometrik yang menggunakan model elevasi untuk menghilangkan distorsi relief dan proyeksi sentral sehingga citra dapat dipakai seperti peta."
+    },
+    {
+      "term": "Resampling",
+      "en": "Resampling",
+      "def": "Metode mengisi nilai piksel pada grid baru saat transformasi geometrik, dengan pilihan tetangga terdekat, bilinear, atau kubik yang berdampak berbeda pada mutu data."
+    },
+    {
+      "term": "Peregangan kontras",
+      "en": "Contrast stretch",
+      "def": "Pemetaan ulang rentang nilai piksel ke rentang tampilan penuh untuk menaikkan keterbacaan citra tanpa mengubah struktur data asli."
+    },
+    {
+      "term": "Penyaringan spasial",
+      "en": "Spatial filtering",
+      "def": "Operasi kernel bergerak yang menghaluskan noise (low-pass), menajamkan detail (high-pass), atau mendeteksi tepi seperti pada filter Sobel dan Laplacian."
+    },
+    {
+      "term": "Pan-sharpening",
+      "en": "Pan-sharpening",
+      "def": "Fusi citra pankromatik resolusi tinggi dengan citra multispektral untuk menghasilkan citra berwarna berdetail tinggi, misalnya metode Brovey, HSV, dan Gram-Schmidt."
+    },
+    {
+      "term": "Masking awan",
+      "en": "Cloud masking",
+      "def": "Pengidentifikasian dan pengeliminasian piksel awan, bayangan awan, serta salju menggunakan algoritma seperti Fmask agar komposit dan statistik tidak terkontaminasi."
+    },
+    {
+      "term": "Indeks spektral",
+      "en": "Spectral index",
+      "def": "Rumus rasio atau selisih ternormalisasi antara pita untuk menonjolkan sifat tertentu seperti vegetasi, air, kelembapan, atau bekas terbakar."
+    },
+    {
+      "term": "Provenansi pemrosesan",
+      "en": "Processing provenance",
+      "def": "Dokumentasi lengkap input, parameter, dan algoritma setiap langkah pemrosesan sehingga produk dapat diaudit dan direproduksi."
+    }
+  ],
+  "theoriesId": [
+    "Teori sampling dan kuantisasi citra digital",
+    "Dasar transfer radiasi untuk koreksi atmosfer",
+    "Teori proyeksi geometrik dan matematika resampling",
+    "Teori penyaringan linear dan konvolusi",
+    "Analisis Fourier frekuensi spasial"
+  ],
+  "applicationsId": [
+    "Arsip Landsat dan Sentinel siap analisis untuk pemantauan",
+    "Citra orthorektifikasi untuk perencanaan dan pertanahan",
+    "Mozaik bebas awan provinsi-provinsi Indonesia",
+    "Produk tersaring untuk deteksi lineamen"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Orthorektifikasi dengan DEMNAS di wilayah bergunung",
+      "location": "Pegunungan Papua dan Jawa Tengah",
+      "detail": "Citra mentah di wilayah bergunung seperti Papua mengalami pergeseran geometris besar akibat relief. Orthorektifikasi terhadap DEMNAS yang diproduksi BIG menghilangkan distorsi tersebut sehingga citra dapat dihimpun dengan peta dan data GNSS secara konsisten."
+    },
+    {
+      "title": "Komposit median tahunan Sentinel-2 di Earth Engine",
+      "location": "Pulau Jawa",
+      "detail": "Karena tutupan awan tinggi, komposit median tahunan dari deret Sentinel-2 di Google Earth Engine menjadi pendekatan standar menghasilkan mosaik bebas awan untuk klasifikasi penutupan lahan Jawa. Masking bayangan awan mencegah piksel gelap salah dibaca sebagai lahan terbuka."
+    },
+    {
+      "title": "Koreksi atmosfer citra musim karhutla",
+      "location": "Kalimantan dan Sumatra",
+      "detail": "Pada musim kebakaran, kabut aerosol membuat citra tampak pudar dan nilai pantulan terpencong. Koreksi atmosfer dan normalisasi lintasan diperlukan sebelum citra lintas tanggal dapat dibandingkan untuk analisis bekas terbakar."
+    },
+    {
+      "title": "Penyaringan tepi untuk lineamen",
+      "location": "Pegunungan Selatan Jawa dan Papua",
+      "detail": "Filter high-pass dan detektor tepi mempertajam lineamen struktur geologi pada citra Landsat dan Sentinel-2, membantu pemetaan struktur patahan untuk studi bahaya gempa dan eksplorasi sumber daya."
+    }
+  ],
+  "internationalExample": "Koleksi Analysis Ready Data (ARD) Landsat Collection 2 yang dikelola USGS menyajikan citra yang telah dikalibrasi permukaan, dilengkapi masker awan, dan dibingkai grid tetap, menjadi contoh global bagaimana rantai pengolahan radiometrik dan geometrik diproduksi secara massal dan terdokumentasi untuk seluruh arsip tanpa biaya.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Struktur citra digital",
+      "introId": "Memahami bagaimana data tersimpan adalah awal dari pengolahan yang benar.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Piksel, nilai digital, tingkat kuantisasi",
+          "explanationId": "Citra digital tersusun dari piksel bernilai integer dengan kedalaman bit tertentu, misalnya 8 bit atau 12 bit. Kedalaman bit menentukan jumlah tingkat kecerahan yang tersedia sebelum informasi hilang.",
+          "misconception": "Nilai DN 255 dan 4095 tidak dapat dibandingkan langsung antar sensor karena berbeda kuantisasi dan kalibrasi."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Larik multi-pita dan format (GeoTIFF, HDF, JP2)",
+          "explanationId": "Sensor modern menghasilkan larik multi-pita dengan format berbeda menyertakan struktur berbeda. GeoTIFF menyimpan referensi spasial, HDF memuat banyak layer produk, dan JP2 menghemat ruang untuk data besar.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Metadata, header, dan provenansi",
+          "explanationId": "Metadata memuat koefisien kalibrasi, tanggal, sudut, dan tutupan awan yang dibutuhkan seluruh proses downstream. Kebiasaan membaca metadata sejak awal mencegah kesalahan fatal.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Ukuran file dan strategi penyimpanan",
+          "explanationId": "Data citra terkompresi dan berformat cerdas menjaga ruang penyimpanan. Strategi tiling dan pyramiding mempercepat akses pada data besar.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Koreksi radiometrik",
+      "introId": "Rantai kalibrasi menjadikan nilai piksel berarti fisik dan setara antar sensor serta tanggal.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Konversi DN ke radiansi ke pantulan TOA",
+          "explanationId": "Prosedur standar mengalikan DN dengan gain dan menambahkan offset untuk radiansi, lalu menormalisasi dengan irradiansi matahari menjadi pantulan TOA. Urutan ini membuat data antar sensor setara.",
+          "misconception": "Lupa membagi dengan sin sudut matahari saat konversi ke pantulan TOA adalah kesalahan klasik yang membuat perbandingan antar tanggal bias."
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Dark object subtraction dan model 6S/FLAASH",
+          "explanationId": "Dark object subtraction menggunakan piksel gelap sebagai estimasi hamburan atmosfer, sementara model seperti 6S dan FLAASH memodelkan transfer radiasi lebih fisik. Pilihan metode bergantung tujuan dan ketersediaan parameter.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Koreksi topografi dengan DEMNAS",
+          "explanationId": "Lereng menerima irradiansi berbeda sehingga nilai pantulan terbias terhadap sudut matahari. Koreksi topografi menggunakan DEMNAS menyeragamkan efek ini pada citra pegunungan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "BRDF dan normalisasi sudut",
+          "explanationId": "Pantulan bergantung arah pandang dan matahari sesuai BRDF, sehingga komposit multi-sensor perlu normalisasi sudut. Tanpa normalisasi, perbedaan lintasan dapat salah dibaca sebagai perubahan lahan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Koreksi geometrik",
+      "introId": "Geometri yang benar membuat citra dapat digabung dengan data spasial lain.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Pemilihan titik kontrol dan evaluasi RMS",
+          "explanationId": "Titik kontrol diambil dari peta, GNSS, atau citra referensi dengan distribusi merata dan residu RMS rendah. RMS yang terlalu tinggi menandakan kesalahan identifikasi atau model transformasi.",
+          "misconception": "Menyebarkan titik kontrol hanya di satu sudut citra membuat model transformasi distorsi besar di area lain."
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Orthorektifikasi dengan model elevasi",
+          "explanationId": "Koreksi polinomial tidak cukup di area berrelief; orthorektifikasi dengan DEM mengoreksi perpindahan relief secara fisik. DEMNAS menjadi referensi nasional untuk wilayah Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Resampling: nearest, bilinear, kubik",
+          "explanationId": "Nearest neighbor mempertahankan nilai asli dan cocok untuk data tematik, bilinear dan kubik menghaluskan namun mengubah nilai sehingga cocok untuk data kontinu. Pilihan resampling harus disesuaikan jenis data.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Manajemen datum dan proyeksi (zona UTM)",
+          "explanationId": "Indonesia membentang lebih dari sembilan zona UTM sehingga manajemen datum dan proyeksi menjadi kritis. Kesalahan zona membuat citra bergeser puluhan kilometer.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Peningkatan citra",
+      "introId": "Peningkatan membuat informasi lebih mudah dibaca tanpa mengubah substansi data.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Peregangan kontras dan perataan histogram",
+          "explanationId": "Peregangan linear dan non-linear memetakan nilai ke rentang tampilan penuh, perataan histogram menyamaratakan distribusi. Keduanya meningkatkan keterbacaan untuk interpretasi visual.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Penghalusan low-pass dan penajaman high-pass",
+          "explanationId": "Filter low-pass meratakan noise piksel tunggal, filter high-pass menonjolkan tepi dan detail halus. Pemilihan kernel memengaruhi besar efeknya pada fitur linier.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Filter deteksi tepi (Sobel, Laplacian)",
+          "explanationId": "Operator Sobel dan Laplacian menghitung gradien nilai piksel untuk memunculkan garis tepi. Teknik ini banyak dipakai untuk lineamen geologi dan batas fitur antropogenik.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Komponen utama sebagai dekorrelasi",
+          "explanationId": "Transformasi PCA menyederhanakan korelasi antar pita menjadi komponen independen. Komponen pertama menangkap mayoritas variansi, komponen lain memunculkan anomali.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Fusi dan mozaik",
+      "introId": "Menggabungkan data dari banyak sumber menuntut perhatian radiometrik dan geometrik.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Pan-sharpening: Brovey, HSV, Gram-Schmidt",
+          "explanationId": "Metode fusi menggabungkan detail pankromatik dengan warna multispektral dengan cara berbeda. Mutu hasil diukur dari kesetiaan spektral dan ketajaman spasial.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Garis sambung mozaik dan penyeimbangan radiometrik",
+          "explanationId": "Mozaik antar scene memerlukan penyeimbangan histogram dan pemilihan garis sambung cerdas agar tidak tampak belahan. Tanpa penyeimbangan, mozaik menampakkan pola blok.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Masking awan dan bayangan (kelas Fmask)",
+          "explanationId": "Algoritma seperti Fmask mengklasifikasi piksel awan, bayangan awan, dan salju berbasis fisik dan uji statistik. Masker ini menjadi input wajib komposit dan klasifikasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Pengisian gap dan kompositing",
+          "explanationId": "Gap akibat kegagalan sensor atau awan diisi dengan interpolasi atau data pengganti, sementara komposit memilih piksel terbaik dari banyak tanggal. Teknik ini menjaga kontinuitas arsip.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Indeks dan rantai pemrosesan",
+      "introId": "Indeks spektral dan otomatisasi menjadikan pengolahan dapat diulang pada skala arsip.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Perhitungan rasio dan indeks ternormalisasi",
+          "explanationId": "Rasio pita dan selisih ternormalisasi memanfaatkan korrelasi antar pita untuk menekan efek iluminasi. Rumus indeks dipilih sesuai target vegetasi, air, atau kelembapan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Masker indeks untuk air, vegetasi, bekas terbakar",
+          "explanationId": "Indeks dapat dijadikan masker cepat, misalnya NDWI untuk air, NDVI untuk vegetasi, dan NBR untuk bekas terbakar. Ambang harus dikalibrasi untuk kondisi lokal.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Pemrosesan batch lintas scene",
+          "explanationId": "Rantai pemrosesan dijalankan otomatis pada ratusan scene menggunakan skrip atau alat batch. Otomatisasi menjamin konsistensi parameter antar scene.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Dokumentasi provenansi pemrosesan",
+          "explanationId": "Setiap langkah dicatat berupa input, versi perangkat lunak, dan parameter. Dokumentasi ini menjadi syarat reproduksibilitas dan audit produk.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Lingkungan perangkat lunak",
+      "introId": "Pemilihan lingkungan kerja menentukan fleksibilitas dan keterulangan alur kerja.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Kotak alat pemrosesan QGIS",
+          "explanationId": "QGIS menyediakan alat koreksi, peningkatan, dan analisis melalui antarmuka dan skrip Python. Ekosistem plugin-nya memperluas kemampuan secara gratis.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "SNAP untuk misi Sentinel",
+          "explanationId": "SNAP menjadi lingkungan resmi ESA untuk Sentinel-1 dan Sentinel-2 dengan alat koreksi, indeks, dan interferometri. Format produk dan parameter sudah terintegrasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Kemampuan ERDAS Imagine dan ENVI",
+          "explanationId": "ERDAS dan ENVI menawarkan alat fotogrametri, klasifikasi, dan spektroskopi yang matang. Lisensi komersial menjadi pertimbangan dalam proyek.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Alur kerja cloud Google Earth Engine",
+          "explanationId": "Earth Engine memproses arsip planet di server sehingga komposit dan deret waktu dapat dihitung tanpa unduhan besar. Model pemrograman berbeda dari perangkat desktop dan menuntut pola pikir koleksi.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Kalibrasi scene Landsat ke pantulan permukaan",
+      "task": "Konversi DN scene Landsat ke radiansi, lalu ke pantulan TOA dan pantulan permukaan dengan koreksi atmosfer sederhana; laporkan setiap langkah beserta koefisien yang dipakai."
+    },
+    {
+      "title": "Georeferensi foto udara pindai dan penilaian RMS",
+      "task": "Georeferensi satu foto udara terpindai menggunakan 6-10 titik kontrol, uji residu RMS, bandingkan transformasi polinomial 1 dan 2, lalu bahas efek pemilihan titik."
+    },
+    {
+      "title": "Perancangan filter untuk penajaman dan penghalusan",
+      "task": "Terapkan filter low-pass, high-pass, Sobel, dan Laplacian pada satu scene, bandingkan hasil pada fitur linier dan tepi, lalu tuliskan kegunaan masing-masing untuk kasus lineamen."
+    },
+    {
+      "title": "Komposit tahunan bebas awan di Earth Engine",
+      "task": "Bangun komposit median tahunan Sentinel-2 dengan masker awan dan bayangan di Google Earth Engine untuk satu provinsi, lalu evaluasi sisa artefak awan dan bayangan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan koreksi radiometrik dan koreksi geometrik beserta urutan yang lazim dalam rantai pemrosesan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa metode resampling harus dipilih sesuai jenis data dan apa konsekuensi pemilihan yang salah?",
+      "type": "konsep"
+    },
+    {
+      "q": "Citra 12 bit memiliki berapa tingkat kecerahan maksimum, dan berapa kali lebih banyak dibanding citra 8 bit? Jelaskan implikasi radiometriknya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan rantai pemrosesan lengkap dari DN hingga komposit tahunan bebas awan untuk Sentinel-2 di wilayah tropis, sertakan alasan setiap langkah.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi pentingnya dokumentasi provenansi dalam proyek pengolahan citra dan dampak absennya terhadap reproduksibilitas ilmiah.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Mengolah DN mentah langsung untuk analisis kuantitatif tanpa kalibrasi radiometrik.",
+    "Memakai resampling kubik pada data tematik sehingga nilai kelas tercampur.",
+    "Lupa memperhitungkan sudut matahari pada konversi pantulan TOA.",
+    "Menyusun mozaik tanpa penyeimbangan radiometrik sehingga produk tampak patchy.",
+    "Menghitung indeks atau klasifikasi dari citra yang belum dimasker awan dan bayangan."
+  ],
+  "conceptualSummary": "Pengolahan citra digital mengubah data mentah menjadi produk siap analisis melalui rantai kalibrasi radiometrik, koreksi geometrik, peningkatan, dan integrasi. Setiap langkah memiliki dasar teori dari sampling, transfer radiasi, hingga konvolusi, dan setiap keputusan seperti resampling berdampak pada mutu hasil akhir. Fusi pan-sharpening, mozaik, dan masking awan menjadikan arsip tropis dapat dipakai secara konsisten. Keterampilan inti lulusan adalah menjalankan rantai ini secara keterulangan dengan dokumentasi provenansi. Penguasaan lingkungan terbuka seperti QGIS, SNAP, dan Earth Engine memperluas kemampuan dari satu scene hingga skala nasional.",
+  "textbooks": [
+    "Richards, J. A. (2013). Remote Sensing Digital Image Analysis (5th ed.). Springer.",
+    "Mather, P. M., & Koch, M. (2011). Computer Processing of Remotely-Sensed Images: An Introduction (4th ed.). Wiley.",
+    "Jensen, J. R. (2015). Introductory Digital Image Processing: A Remote Sensing Perspective (4th ed.). Pearson.",
+    "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing (2nd ed.). CRC Press.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley."
+  ],
+  "software": [
+    "QGIS",
+    "SNAP",
+    "ERDAS Imagine",
+    "ENVI",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menjalankan rantai koreksi radiometrik dan geometrik secara lengkap",
+    "Membenarkan pilihan resampling dan koreksi sesuai tujuan",
+    "Menerapkan peningkatan dan fusi untuk mutu interpretasi",
+    "Mengotomatisasi alur kerja pemrosesan yang dapat direproduksi",
+    "Mendokumentasikan provenansi agar produk tetap dapat diaudit"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengubah citra mentah menjadi produk siap analisis dengan koreksi yang tepat dan rantai pemrosesan yang terdokumentasi."
+}

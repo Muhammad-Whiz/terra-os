@@ -1,0 +1,381 @@
+{
+  "code": "F-02",
+  "title": "Spatial Data Models (Model Data Spasial)",
+  "nameId": "Model Data Spasial",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini menjawab pertanyaan fondasional SIG: bagaimana realitas dunia berubah menjadi data. Mahasiswa menelusuri proses abstraksi entitas-realistik melalui tingkat model konseptual, logis, dan fisik, serta mengontraskan pandangan lapangan (field) dan pandangan objek (object) dalam geografi. Struktur vektor dibahas mendalam meliputi titik, garis, poligon, dan organisasi topologis dengan arc, node, keberdekatan, serta konektivitas. Struktur raster disusul dengan pembahasan sel, resolusi, grid kategorial versus kontinu, dan kompresi seperti run-length encoding serta quadtree. Struktur terrain dan tiga dimensi (TIN, DEM, voxel), model geodatabase berorientasi objek dengan kelas fitur, serta model data spasial-temporal memperluas pemanduan materi, dan mata kuliah ditutup dengan kriteria pemilihan model serta standar model data nasional Indonesia, khususnya kepatuhan SINDBAD untuk dataset yang diserahkan kepada BIG.",
+  "deepIntroduction": "Setiap analisis SIG berdiri di atas satu keputusan yang jarang terlihat: bagaimana dunia dimodelkan sebagai data. Sungai nyata yang berkelok bisa menjadi garis sederhana, jaringan arc-node yang terhubung, atau grid aliran yang dihitung; hasil analisis banjir dan aksesibilitas akan berbeda mengikuti pilihan model itu. Mata kuliah ini menuntun mahasiswa melalui tangga abstraksi dari realitas ke entitas, dari entitas ke model konseptual, logis, dan fisik, dengan dua pandangan besar sebagai kerangka: pandangan lapangan yang memodelkan fenomena sebagai fungsi kontinu atas ruang, dan pandangan objek yang memodelkan dunia sebagai kumpulan entitas diskrit beridentitas. Di atas kerangka itu, struktur vektor (spaghetti versus topologis), struktur raster (grid, kompresi), struktur terrain dan 3D, serta model geodatabase berorientasi objek dipelajari secara sistematis dengan implikasi praktisnya.\n\nKonteks Indonesia menuntut pemahaman model data yang kuat karena nasionalisasi data geospasial berjalan melalui standar resmi: dataset yang diserahkan kepada BIG wajib memenuhi standar SINDBAD, sedangkan DEM Nasional (DEMNAS) yang terbit sebagai produk resmi memperlihatkan struktur grid terrain dalam resolusi sekitar 8 meter untuk seluruh wilayah. Peta Rupabumi Indonesia (RBI) hadir dalam bentuk vektor dan raster, OpenStreetMap Indonesia menyediakan model objek berbasis tag yang hidup dari komunitas, dan pemantauan perubahan tutupan lahan oleh kementerian terkait menunjukkan model spasial-temporal dalam praktik. Mahasiswa akan berlatih memeriksa topologi di QGIS, mengonversi vektor-raster, menyusun TIN dari titik tinggi, merancang skema geodatabase, dan menulis keputusan pemodelan secara terdokumentasi agar dataset yang dihasilkan layak lintas platform dan standar.",
+  "objectivesId": [
+    "Menjelaskan proses abstraksi dari realitas ke entitas spasial",
+    "Mengontraskan struktur vektor topologis dengan struktur raster",
+    "Mendeskripsikan struktur data TIN, DEM, voxel, dan 3D",
+    "Merancang kelas fitur geodatabase berorientasi objek",
+    "Menerapkan standar SINDBAD dan OGC dalam pemilihan model",
+    "Mendokumentasikan keputusan pemodelan data secara teknis"
+  ],
+  "prerequisitesId": [
+    "Pengantar SIG (Introduction to GIS)",
+    "Pengantar Basis Data (Introduction to Databases)"
+  ],
+  "conceptsId": [
+    {"term": "Topologi", "en": "topology", "def": "Himpunan aturan spasial yang menyatakan hubungan geometris seperti keberdekatan, konektivitas, dan keterungan tanpa bergantung pada koordinat persis."},
+    {"term": "Struktur arc-node", "en": "arc-node structure", "def": "Penyusunan data vektor di mana garis disimpan sebagai arc yang bertemu pada node, sehingga poligon terbentuk dari batas dan hubungan antar fitur eksplisit."},
+    {"term": "TIN", "en": "Triangulated Irregular Network", "def": "Model permukaan berupa jejaring segitiga tak beraturan yang dibangun dari titik tinggi sampel dan menaungi titik-titik terpenting dengan efisien."},
+    {"term": "DEM", "en": "Digital Elevation Model", "def": "Model elevasi berupa grid sel yang menyimpan ketinggian permukaan per sel, menjadi input standar analisis terrain dan pemodelan hidrologi."},
+    {"term": "Voxel", "en": "voxel", "def": "Unit volume tiga dimensi padanan sel raster 2D, dipakai untuk memodelkan ruang seperti bawah tanah, atmosfer, atau bangunan volumetrik."},
+    {"term": "Geodatabase", "en": "geodatabase", "def": "Penyimpanan data spasial berorientasi objek yang menaungi kelas fitur, domain atribut, relasi, dan aturan topologi dalam satu kerangka terstruktur."},
+    {"term": "Kelas fitur", "en": "feature class", "def": "Kumpulan fitur homogen dengan geometri dan skema atribut yang sama, misalnya lapisan titik bangunan atau poligon blok sensus."},
+    {"term": "Quadtree", "en": "quadtree", "def": "Struktur kompresi raster yang membagi grid berulang menjadi kuadran sehingga wilayah homogen tersimpan lebih hemat."},
+    {"term": "Pandangan lapangan versus objek", "en": "field versus object view", "def": "Dua konseptualisasi geografi: fenomena sebagai fungsi kontinu atas lokasi (field) atau sebagai entitas diskrit beridentitas (object), yang menentukan pilihan struktur data."},
+    {"term": "Simple Features", "en": "OGC Simple Features", "def": "Standar OGC yang menetapkan geometri dasar, struktur, dan operasi untuk data vektor agar interoperabel antar perangkat lunak."}
+  ],
+  "theoriesId": [
+    "Tangga abstraksi entitas-realistik: pemodelan data bergerak bertahap dari realitas, konseptualisasi, model konseptual, model logis, hingga implementasi fisik.",
+    "Pemodelan data relasional dan berorientasi objek: struktur data spasial dapat dinyatakan sebagai tabel relasional atau objek dengan perilaku dan warisan kelas.",
+    "Teori konsistensi topologis: dataset vektor yang benar harus memenuhi aturan hubungan spasial seperti tanpa celah dan tanpa tumpang tindih.",
+    "Konseptualisasi field-object Couclelis: pilihan antara memodelkan dunia sebagai lapangan kontinu atau objek diskrit adalah keputusan epistemik yang mengikuti pertanyaan riset."
+  ],
+  "applicationsId": [
+    "Desain geodatabase penggunaan lahan tingkat desa",
+    "Pembangunan topologi jaringan jalan untuk analisis rute",
+    "Persiapan DEM untuk pemodelan banjir",
+    "Penyerahan dataset yang memenuhi standar SINDBAD kepada BIG",
+    "Pemetaan dan pemantauan perubahan tutupan lahan multi waktu"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Peta RBI dalam bentuk vektor dan raster",
+      "location": "Nasional, terbitan BIG",
+      "detail": "Peta Rupabumi Indonesia terbit sebagai data vektor bertopologi untuk analisis dan sebagai raster untuk tampilan cepat. Perbedaan struktur menentukan cara lapisan diolah: vektor memungkinkan kueri atribut dan topologi, raster menuntut perhatian pada resolusi dan sel. Contoh ini nyata dalam penggunaan harian instansi geospasial Indonesia."
+    },
+    {
+      "title": "DEM Nasional (DEMNAS) sebagai model grid",
+      "location": "Nasional, produksi BIG",
+      "detail": "DEMNAS menyediakan model elevasi grid resolusi sekitar 8 meter untuk seluruh wilayah Indonesia, dihasilkan dari penginderaan jauh radar. Produk ini menjadi contoh struktur raster kontinu dan menjadi input standar analisis terrain, pemodelan banjir, dan penataan ruang. Nilai elevasi per sel memperlihatkan langsung konsep grid kontinu yang dipelajari di kelas."
+    },
+    {
+      "title": "OpenStreetMap Indonesia sebagai model objek",
+      "location": "Komunitas OSM Indonesia, cakupan nasional",
+      "detail": "Data OSM menyusun dunia sebagai objek dengan geometri dan tag, misalnya garis jalan dengan nama dan kelas jalan. Komunitas OSM Indonesia memetakan jalan, bangunan, dan fasilitas desa untuk kebutuhan krisis dan pelayanan. Contoh ini menunjukkan model berorientasi objek yang hidup dan diperbarui secara sukarela."
+    },
+    {
+      "title": "Dataset RTRW yang diserahkan kepada BIG",
+      "location": "Kementerian/badan terkait tata ruang dan BIG",
+      "detail": "Dataset rencana tata ruang (RTRW) yang diserahkan untuk disertakan dalam IGN wajib mengikuti standar SINDBAD meliputi struktur atribut, klasifikasi, dan metadata. Kepatuhan ini memastikan data tata ruang dari berbagai daerah dapat digabungkan secara konsisten. Kasus ini memperlihatkan konsekuensi nyata keputusan model data pada tata negara."
+    }
+  ],
+  "internationalExample": "Basis data TIGER/Line milik United States Census Bureau adalah contoh nyata struktur vektor bertopologi: batas sensus, jalan, dan sungai disimpan dengan hubungan antar fitur yang eksplisit sehingga agregasi statistik antar wilayah administratif tetap konsisten. Arsitektur ini mempengaruhi banyak sistem data administratif modern, termasuk praktik pembagian wilayah statistik di banyak negara.",
+  "topics": [
+    {
+      "topic_id": "abstraction-from-reality",
+      "titleId": "Abstraksi dari Realitas",
+      "introId": "Topik pembuka membahas bagaimana dunia nyata direduksi menjadi model data melalui tahapan yang disiplin.",
+      "subtopics": [
+        {
+          "id": "the-entity-reality-abstraction-process",
+          "titleId": "Proses abstraksi entitas-realitas",
+          "explanationId": "Pemodelan dimulai dari realitas yang tak hingga, dipilih menjadi entitas yang relevan bagi pertanyaan, lalu disederhanakan menjadi objek atau lapangan data. Setiap tahap melepas detail dan menambah asumsi, sehingga pengetahuan tentang asal model sangat menentukan tafsiran hasil analisis.",
+          "misconception": "Sering dianggap data spasial adalah potret realitas, padahal data adalah abstraksi yang melepas detail dan menyandikan asumsi pembuatnya."
+        },
+        {
+          "id": "conceptual-logical-physical-model-levels",
+          "titleId": "Tingkat model konseptual, logis, dan fisik",
+          "explanationId": "Model konseptual menangkap maksud dan entitas, model logis menetapkan struktur seperti tabel dan relasi, sedangkan model fisik menentukan penyimpanan nyata di perangkat. Pemisahan tingkat ini membuat desain dapat ditinjau sebelum implementasi mahal dilakukan. Mahasiswa dilatih menulis ketiga tingkat untuk satu studi kasus.",
+          "misconception": null
+        },
+        {
+          "id": "scale-and-resolution-choices",
+          "titleId": "Pilihan skala dan resolusi",
+          "explanationId": "Skala menentukan tingkat generalisasi fitur vektor, sedangkan resolusi menentukan ukuran sel raster; keduanya mengikat analisis yang mungkin dilakukan. Data yang terlalu kasar menyembunyikan pola, data yang terlalu halus menaikkan biaya tanpa nilai tambah. Keputusan harus ditautkan ke kebutuhan pengguna akhir.",
+          "misconception": "Umum dianggap resolusi terbaik selalu yang paling halus, padahal resolusi optimal ditentukan oleh tujuan analisis dan mutu data sumber."
+        },
+        {
+          "id": "field-versus-object-views-of-geography",
+          "titleId": "Pandangan lapangan versus objek dalam geografi",
+          "explanationId": "Pandangan lapangan memodelkan fenomena sebagai fungsi nilai atas setiap lokasi, cocok untuk elevasi, suhu, dan polusi. Pandangan objek memodelkan entitas diskrit beridentitas, cocok untuk bangunan, jalan, dan batas administrasi. Banyak aplikasi nyata menggabungkan keduanya pada proyek yang sama.",
+          "misconception": "Kesalahan umum adalah memaksakan semua fenomena menjadi poligon padahal fenomena kontinu lebih tepat sebagai grid atau permukaan."
+        }
+      ]
+    },
+    {
+      "topic_id": "vector-data-structures",
+      "titleId": "Struktur Data Vektor",
+      "introId": "Struktur vektor adalah tulang punggung data administratif dan infrastruktur; pembahasan menekankan topologi.",
+      "subtopics": [
+        {
+          "id": "points-lines-and-polygons",
+          "titleId": "Titik, garis, dan poligon",
+          "explanationId": "Titik mewakili lokasi tanpa ekstensi, garis mewakili fitur linier, dan poligon mewakili wilayah tertutup; masing-masing menyimpan koordinat dan atribut. Pemilihan geometri bukan trivial karena menentukan operasi analisis yang tersedia. Satu fitur dapat direpresentasikan berbeda tergantung skala dan tujuan.",
+          "misconception": "Pemula sering menganggap representasi geometri satu-satunya, padahal kota bisa titik pada peta nasional dan poligon pada peta rinci."
+        },
+        {
+          "id": "spaghetti-versus-topological-structures",
+          "titleId": "Struktur spaghetti versus topologis",
+          "explanationId": "Struktur spaghetti menyimpan setiap fitur mandiri sehingga batas bersama tercatat dua kali dan mudah menciptakan celah. Struktur topologis menyimpan hubungan antar fitur sehingga data lebih hemat dan konsisten. Pilihan struktur berdampak langsung pada mutu analisis jaringan dan wilayah.",
+          "misconception": null
+        },
+        {
+          "id": "arcs-nodes-and-coordinate-lists",
+          "titleId": "Arc, node, dan daftar koordinat",
+          "explanationId": "Dalam struktur topologis, garis disimpan sebagai arc dengan daftar koordinat, ujung arc bertemu pada node, dan poligon terbentuk dari daftar arc pembatasnya. Penyusunan ini menghindari duplikasi geometri dan mempercepat pencarian hubungan. Format lama seperti coverages mengajarkan desain dengan jelas.",
+          "misconception": null
+        },
+        {
+          "id": "topology-adjacency-connectivity-containment",
+          "titleId": "Topologi: keberdekatan, konektivitas, keterungan",
+          "explanationId": "Keberdekatan menyatakan poligon bertetangga, konektivitas menyatakan jaringan yang terhubung, dan keterungan menyatakan objek di dalam wilayah. Aturan topologi dinyatakan eksplisit pada geodatabase modern dan diperiksa otomatis. Data topologi yang bersih adalah prasyarat analisis jaringan, agregasi, dan tata ruang.",
+          "misconception": "Sering disangka topologi hanya masalah tampilan visual, padahal kesalahan topologi mengubah hasil analisis seperti luas wilayah dan rute terpendek."
+        },
+        {
+          "id": "ogc-simple-features-standard",
+          "titleId": "Standar OGC Simple Features",
+          "explanationId": "Standar OGC Simple Features menetapkan jenis geometri, struktur biner dan teks (WKB/WKT), serta fungsi spasial dasar yang disepakati lintas perangkat lunak. Kepatuhan standar membuat data berpindah mulus antar sistem dari PostGIS hingga QGIS. Mahasiswa dilatih mengenali geometri standar saat mengimpor ekspor data.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "raster-data-structures",
+      "titleId": "Struktur Data Raster",
+      "introId": "Raster menyatakan ruang sebagai grid; topik ini menuntun pemahaman sel, georeferensi, dan kompresi.",
+      "subtopics": [
+        {
+          "id": "cells-origin-and-resolution",
+          "titleId": "Sel, titik asal, dan resolusi",
+          "explanationId": "Raster disusun dari sel berukuran sama yang diatur baris dan kolom dengan titik asal dan resolusi sebagai kunci georeferensi. Nilai sel menyimpan atribut seperti ketinggian, kelas tutupan lahan, atau temperatur. Resolusi menentukan detail yang tertangkap dan biaya penyimpanan.",
+          "misconception": "Kesalahan umum adalah mencampur raster resolusi berbeda tanpa penyesuaian sehingga perhitungan overlay menjadi keliru."
+        },
+        {
+          "id": "georeferencing-rasters",
+          "titleId": "Georeferensi raster",
+          "explanationId": "Raster diletakkan pada bumi melalui transformasi afinitas yang menyatakan titik asal, ukuran sel, dan rotasi, umumnya disimpan sebagai world file atau metadata. Citra hasil pemindaian peta lama perlu digeoreferensi dengan titik kendala sebelum bisa ditumpang susun. Akurasi georeferensi menentukan kebenaran analisis gabungan.",
+          "misconception": "Sering dianggap raster otomatis sejajar dengan vektor, padahal tanpa transformasi yang benar raster bisa bergeser puluhan meter."
+        },
+        {
+          "id": "run-length-encoding-and-quadtrees",
+          "titleId": "Run-length encoding dan quadtree",
+          "explanationId": "Run-length encoding menyimpan urutan sel bernilai sama sebagai pasangan nilai dan panjang, sangat efisien untuk grid kategorial. Quadtree membagi grid secara rekursif menjadi kuadran dan menyimpan wilayah homogen dalam satu simpul. Kedua teknik memperlihatkan bagaimana struktur data mengikuti sifat data.",
+          "misconception": null
+        },
+        {
+          "id": "categorical-versus-continuous-rasters",
+          "titleId": "Raster kategorial versus kontinu",
+          "explanationId": "Raster kategorial menyimpan kode kelas seperti tutupan lahan, sedangkan raster kontinu menyimpan kuantitas seperti elevasi dan suhu. Operasi analisis berbeda: kategorial cocok untuk tabulasi silang, kontinu untuk gradien dan interpolasi. Kesalahan klasifikasi menyebabkan analisis seperti rerata elevasi dari kode kelas yang tak bermakna.",
+          "misconception": "Umum menghitung statistik seperti rerata atau simpangan pada raster kategorial padahal kode kelas bukan bilangan yang bermakna."
+        },
+        {
+          "id": "raster-vector-trade-offs",
+          "titleId": "Kompromi raster-vektor",
+          "explanationId": "Raster unggul pada data kontinu, operasi grid yang cepat, dan citra; vektor unggul pada presisi geometri, atribut kaya, dan topologi. Konversi antar keduanya selalu berbiaya: rasterisasi mengorbankan presisi, vektorisasi menghasilkan tangga kasar. Pemilihan dilakukan per kebutuhan analisis, bukan selera.",
+          "misconception": "Sering dianggap salah satu format lebih unggul secara mutlak, padahal keduanya saling melengkapi sesuai jenis fenomena."
+        }
+      ]
+    },
+    {
+      "topic_id": "terrain-and-3d-structures",
+      "titleId": "Struktur Terrain dan 3D",
+      "introId": "Permukaan bumi dan ruang tiga dimensi menuntut struktur data khusus yang dibahas di topik ini.",
+      "subtopics": [
+        {
+          "id": "tin-construction-and-edges",
+          "titleId": "Konstruksi TIN dan sisi segitiga",
+          "explanationId": "TIN dibangun dari titik tinggi sampel yang dihubungkan menjadi segitiga tak tumpang tindih, umumnya dengan aturan Delaunay yang menghindari segitiga ramping. Verteks menyimpan elevasi sehingga permukaan dapat diinterpolasi presisi lokal. TIN efisien di daerah relief kompleks karena titik dipadatkan hanya di tempat berubah cepat.",
+          "misconception": "Sering dianggap TIN lebih akurat dari DEM secara mutlak, padahal mutu bergantung pada distribusi titik sampel dan metode pembangunannya."
+        },
+        {
+          "id": "dem-grid-structures",
+          "titleId": "Struktur grid DEM",
+          "explanationId": "DEM menyimpan ketinggian per sel dalam grid teratur sehingga operasi seperti kemiringan, aspek, dan limpasan dapat dihitung cepat dan konsisten. DEMNAS Indonesia dengan resolusi sekitar 8 meter menjadi contoh nyata struktur ini untuk seluruh negara. Pemilihan resolusi DEM menentukan skala analisis yang sah.",
+          "misconception": null
+        },
+        {
+          "id": "contour-based-models",
+          "titleId": "Model berbasis kontur",
+          "explanationId": "Kontur adalah garis ketinggian sama yang menjadi bentuk penyajian terrain paling klasik pada peta topografi RBI. Sebagai model data, kontur ringkas namun perlu interpolasi untuk menghasilkan permukaan. Konversi kontur ke DEM berisiko artefak bila interval kontur besar dibanding topografi nyata.",
+          "misconception": "Kesalahan umum adalah menganggap kontur adalah data elevasi presisi tinggi padahal kontur hasil generalisasi dan memerlukan interpolasi hati-hati."
+        },
+        {
+          "id": "voxels-and-volumetric-data",
+          "titleId": "Voxel dan data volumetrik",
+          "explanationId": "Voxel memperluas sel raster ke tiga dimensi sehingga dapat memodelkan volume seperti bawah permukaan tanah, kolom udara, atau polusi ruang. Data volumetrik digunakan pada hidrogeologi, meteorologi, dan perencanaan bawah tanah. Biaya penyimpanan tumbuh kubik sehingga struktur kompresi diperlukan.",
+          "misconception": null
+        },
+        {
+          "id": "3d-city-model-basics",
+          "titleId": "Dasar model kota 3D",
+          "explanationId": "Model kota 3D menyusun bangunan dan ruang kota sebagai objek bertingkat dari foot print, dinding, hingga atap, dengan standar seperti CityGML. Model ini menopang simulasi angin, cahaya matahari, dan kebisingan. Pada Indonesia, model 3D mulai dipakai untuk perencanaan kota besar dan simulasi bencana.",
+          "misconception": "Sering disangka model 3D sama dengan foto udara bertekstur, padahal model data 3D menuntut struktur geometri dan semantik yang eksplisit."
+        }
+      ]
+    },
+    {
+      "topic_id": "object-oriented-and-geodatabase-models",
+      "titleId": "Model Berorientasi Objek dan Geodatabase",
+      "introId": "Geodatabase modern menggabungkan geometri, atribut, perilaku, dan aturan dalam satu kerangka berorientasi objek.",
+      "subtopics": [
+        {
+          "id": "feature-classes-and-feature-datasets",
+          "titleId": "Kelas fitur dan dataset fitur",
+          "explanationId": "Kelas fitur menyimpan fitur sejenis dengan skema yang sama, sedangkan dataset fitur menaungi kelas-kelas yang berbagi sistem koordinat dan topologi bersama. Penataan ini memudahkan pemeriksaan aturan seperti poligon tak boleh tumpang tindih. Struktur meniru prinsip pemrograman berorientasi objek.",
+          "misconception": "Umum meletakkan semua lapisan tanpa struktur padahal pengelompokan dataset fitur menuntun mutu topologi dan pemeliharaan."
+        },
+        {
+          "id": "attributes-domains-subtypes",
+          "titleId": "Atribut, domain, dan subtipe",
+          "explanationId": "Domain membatasi nilai atribut yang sah, misalnya daftar klasifikasi ruang resmi, sehingga data tetap konsisten saat diinput banyak petugas. Subtipe memungkinkan satu kelas fitur berperilaku berbeda per kelompok, misalnya jalan kelas utama dan lingkungan. Kontrol ini menurunkan kesalahan entri secara sistemik.",
+          "misconception": null
+        },
+        {
+          "id": "relationships-and-topology-rules",
+          "titleId": "Relasi dan aturan topologi",
+          "explanationId": "Relasi menghubungkan fitur dengan tabel lain seperti parcela dengan pemilik, sedangkan aturan topologi menyatakan hubungan geometris yang wajib dipenuhi. Pelanggaran dilaporkan sebagai kesalahan yang diperbaiki sebelum data dipakai analisis. Praktik ini mengubah mutu data dari pengecekan manual menjadi terkendali otomatis.",
+          "misconception": "Sering dianggap aturan topologi menghambat kerja, padahal justru menyelamatkan hasil analisis dari kesalahan geometri senyap."
+        },
+        {
+          "id": "geodatabase-versus-postgis-storage",
+          "titleId": "Penyimpanan geodatabase versus PostGIS",
+          "explanationId": "Geodatabase komersial menyediakan perilaku dan topologi terkelola, sementara PostGIS menyimpan geometri standar OGC dalam basis data PostgreSQL yang terbuka dan kuat untuk kueri. Keduanya dapat dipakai bersama dalam alur kerja modern. Mahasiswa membandingkan kemampuan keduanya pada studi kasus yang sama.",
+          "misconception": null
+        },
+        {
+          "id": "uml-modeling-of-geo-objects",
+          "titleId": "Pemodelan UML untuk objek geo",
+          "explanationId": "UML digunakan untuk merancang kelas objek geografis beserta atribut, operasi, dan asosiasi sebelum implementasi. Diagram kelas untuk objek seperti jalan, parcela, dan bangunan memperjelas tanggung jawab setiap tabel. Standar model data internasional banyak dituliskan dengan UML sehingga keterampilan ini transferabel.",
+          "misconception": "Umum menganggap UML hanya urusan perangkat lunak, padahal diagram yang sama menjadi kontrak desain antara perancang data dan pembangun aplikasi."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatiotemporal-data-models",
+      "titleId": "Model Data Spasial-Temporal",
+      "introId": "Fenomena berubah sepanjang waktu; topik ini membahas cara waktu dimasukkan ke model data.",
+      "subtopics": [
+        {
+          "id": "time-stamped-snapshots",
+          "titleId": "Snapshot bertanda waktu",
+          "explanationId": "Cara paling sederhana menyimpan perubahan adalah snapshot pada tanggal tertentu, misalnya peta tutupan lahan 2015 dan 2020. Perubahan dihitung dengan membandingkan dua snapshot, namun antar waktu tidak tercatat. Pendekatan ini mudah namun menyimpan banyak redundansi.",
+          "misconception": "Umum dianggap membandingkan dua peta sudah merupakan analisis perubahan penuh padahal dinamika antar waktu tidak terekam."
+        },
+        {
+          "id": "event-based-models",
+          "titleId": "Model berbasis peristiwa",
+          "explanationId": "Model peristiwa mencatat kejadian spasial-temporal seperti kebakaran hutan, perubahan zonasi, atau pembangunan jalan baru sebagai entitas berwaktu. Dari daftar peristiwa dapat direkonstruksi keadaan pada titik waktu mana pun. Model ini menopang kebijakan yang menuntut jejak perubahan.",
+          "misconception": null
+        },
+        {
+          "id": "moving-objects-and-trajectories",
+          "titleId": "Objek bergerak dan trajektori",
+          "explanationId": "Objek bergerak seperti kendaraan, kapal, dan hewan bermigrasi direpresentasikan sebagai trajektori berupa rangkaian posisi dan waktu. Analisis trajektori menghitung kecepatan, pola rute, dan kelompok pergerakan. Data GPS dan AIS menyediakan contoh besar pada sektor logistik dan maritim.",
+          "misconception": null
+        },
+        {
+          "id": "temporal-topology",
+          "titleId": "Topologi temporal",
+          "explanationId": "Analogi topologi spasial berlaku pada waktu: peristiwa dapat berurutan, bertumpang tindih, atau beririsan, dan relasi ini harus konsisten. Pemodelan interval memastikan kronologi data sah sebelum analisis gabungan dilakukan. Kesalahan urutan waktu dapat membalikkan tafsir kausalitas.",
+          "misconception": "Sering dianggap tanggal pada atribut cukup untuk analisis waktu padahal konsistensi urutan dan interval perlu diperiksa eksplisit."
+        },
+        {
+          "id": "modeling-land-use-change-in-indonesia",
+          "titleId": "Pemodelan perubahan penggunaan lahan di Indonesia",
+          "explanationId": "Sistem pemantauan tutupan lahan yang dikelola kementerian kehutanan dan lingkungan hidup menyusun data multi waktu untuk menghitung deforestasi dan konversi lahan. Model spasial-temporal juga dipakai pada pemantauan sawah dan ekspansi kawasan perkotaan. Kasus Indonesia menuntut penanganan musim dan pemutihan awan yang khas iklim tropis.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "choosing-models-and-standards",
+      "titleId": "Memilih Model dan Standar",
+      "introId": "Topik penutup menyatukan seluruh materi menjadi keputusan pemodelan yang terdokumentasi dan patuh standar.",
+      "subtopics": [
+        {
+          "id": "model-selection-by-application",
+          "titleId": "Pemilihan model menurut aplikasi",
+          "explanationId": "Pemilihan model dimulai dari pertanyaan analisis: jaringan menuntut vektor bertopologi, analisis hidrologi menuntut DEM, administrasi wilayah menuntut poligon konsisten. Kriteria mencakup mutu data yang tersedia, keterampilan tim, dan kebutuhan interoperabilitas. Keputusan yang baik adalah kompromi yang terbukti dengan uji sensitivitas.",
+          "misconception": "Kesalahan umum memilih model karena kebiasaan tim, bukan karena kecocokan dengan pertanyaan analisis."
+        },
+        {
+          "id": "sindbad-national-data-model-standards",
+          "titleId": "Standar model data nasional SINDBAD",
+          "explanationId": "Standar SINDBAD menyatukan model data geospasial dasar dan tematik agar dataset antar lembaga konsisten dan dapat digabung. Dataset yang diserahkan kepada BIG harus memenuhi struktur atribut, klasifikasi, dan metadata standar ini. Praktiknya melatih mahasiswa membaca spesifikasi dan menyesuaikan skema data.",
+          "misconception": null
+        },
+        {
+          "id": "ogc-standards-and-interoperability",
+          "titleId": "Standar OGC dan interoperabilitas",
+          "explanationId": "Di luar model data, standar OGC untuk layanan dan encoding seperti Simple Features, WMS, dan WFS menjamin data berpindah lintas sistem. Kepatuhan standar menurunkan biaya integrasi jangka panjang. Mahasiswa menghubungkan pilihan model dengan rantai standar yang dipakai pada distribusi data.",
+          "misconception": "Sering dianggap format seadanya cukup karena bisa dikonversi, padahal konversi tanpa standar menurunkan mutu dan menumpuk kesalahan."
+        },
+        {
+          "id": "conversion-between-models",
+          "titleId": "Konversi antar model",
+          "explanationId": "Konversi vektor-raster, poligon-TIN, atau snapshot-seri waktu selalu kehilangan informasi tertentu dan menambah artefak. Praktik yang baik mendokumentasikan parameter konversi seperti resolusi dan toleransi, serta menilai dampaknya pada hasil. Uji ulang pada sampel wilayah mengurangi risiko kesalahan senyap.",
+          "misconception": null
+        },
+        {
+          "id": "documenting-model-decisions",
+          "titleId": "Mendokumentasikan keputusan model",
+          "explanationId": "Keputusan pemodelan dituliskan pada dokumen desain atau metadata meliputi alasan, parameter, dan batasan. Dokumentasi membuat dataset dapat dinilai, diperbaiki, dan dipakai orang lain dengan benar. Tanpa dokumentasi, proyek bergantung penuh pada ingatan petugas yang akan pergi.",
+          "misconception": "Umum mengabaikan dokumentasi karena waktu padahal biaya tertinggi justru muncul saat dataset harus dibongkar ulang tanpa catatan."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pemeriksaan dan perbaikan topologi di QGIS",
+      "task": "Unduh satu subset data jalan dan poligon wilayah dari sumber resmi, jalankan plugin pemeriksa topologi di QGIS, daftar semua kesalahan (celah, tumpang tindih, simpul berulang), perbaiki kesalahan tersebut, lalu tulis laporan singkat dampak perbaikan terhadap luas wilayah yang dihitung."
+    },
+    {
+      "title": "Konversi dan perbandingan vektor-raster",
+      "task": "Konversikan satu poligon tutupan lahan menjadi raster pada tiga resolusi berbeda, bandingkan luas per kelas hasil konversi dengan luas aslinya, buat tabel perbedaan, dan jelaskan pengaruh resolusi terhadap artefak dalam maksimal satu halaman."
+    },
+    {
+      "title": "Membangun TIN dari titik tinggi",
+      "task": "Dari data titik tinggi yang diberikan, bangun TIN dan DEM di QGIS atau GRASS GIS, hasilkan kemiringan dan potongan melintang yang sama dari kedua model, bandingkan hasilnya secara visual dan numerik, serta tulis kesimpulan kapan TIN lebih tepat."
+    },
+    {
+      "title": "Merancang skema geodatabase desa",
+      "task": "Rancang skema geodatabase penggunaan lahan tingkat desa: daftar kelas fitur, atribut, domain nilai yang sah, dan minimal tiga aturan topologi; nyatakan rancangan sebagai diagram dan tabel; cocokkan klasifikasi atribut dengan standar klasifikasi data tematik nasional SINDBAD."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan tangga abstraksi dari realitas ke model fisik data dan berikan satu contoh nyata untuk fenomena penggunaan lahan.", "type": "esai"},
+    {"q": "Apa perbedaan struktur spaghetti dan topologis, serta mengapa topologi penting untuk data administratif dan jaringan?", "type": "konsep"},
+    {"q": "Bandingkan TIN dan DEM sebagai model permukaan, mencakup pembentukan, efisiensi, dan kecocokan aplikasi.", "type": "esai"},
+    {"q": "Sebuah raster sel 10 m menyimpan wilayah seluas 25 km persegi. Berapa jumlah baris dan kolom bila grid berbentuk persegi?", "type": "numerik"},
+    {"q": "Mengapa dataset yang diserahkan kepada BIG wajib memenuhi standar SINDBAD, dan apa konsekuensi bila tidak?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Memperlakukan data spasial sebagai potret realitas tanpa menyadari asumsi dan generalisasi yang terkandung.",
+    "Mengabaikan topologi sehingga dataset penuh celah dan tumpang tindih yang merusak hasil analisis.",
+    "Menghitung statistik kuantitatif pada raster kategorial yang kode kelasnya tak bermakna secara numerik.",
+    "Mencampur data dengan sistem koordinat dan resolusi berbeda tanpa penyesuaian terlebih dahulu.",
+    "Melakukan konversi antar model tanpa dokumentasi parameter sehingga artefak tak terlacak."
+  ],
+  "conceptualSummary": "Model data spasial adalah jembatan antara dunia nyata dan komputasi, dan kualitasnya menentukan batas sah dari setiap analisis. Pandangan lapangan dan objek menyediakan kerangka konseptual, sementara struktur vektor topologis, raster, terrain 3D, dan geodatabase berorientasi objek menyediakan wujud implementasinya. Model spasial-temporal memperluas kerangka itu untuk fenomena yang berubah, yang sangat relevan bagi pemantauan lahan di Indonesia. Kepatuhan pada standar nasional SINDBAD dan standar OGC memastikan dataset dapat bergabung lintas lembaga dan lintas sistem. Mahasiswa yang terlatih memilih, membangun, dan mendokumentasikan model data akan menghindari kesalahan senyap yang paling mahal dalam praktik SIG.",
+  "textbooks": [
+    "Worboys, M. F., & Duckham, M. (2004). GIS: A Computing Perspective (2nd ed.). CRC Press.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "Burrough, P. A., & McDonnell, R. A. (1998). Principles of Geographical Information Systems. Oxford University Press.",
+    "DeMers, M. N. (2009). Fundamentals of Geographic Information Systems (4th ed.). Wiley.",
+    "Heywood, I., Cornelius, S., & Carver, S. (2011). An Introduction to Geographical Information Systems (4th ed.). Pearson."
+  ],
+  "software": [
+    "QGIS",
+    "PostGIS",
+    "ArcGIS Pro",
+    "GRASS GIS"
+  ],
+  "competenciesId": [
+    "Memilih model data yang tepat untuk tugas analisis",
+    "Membangun dataset vektor dengan topologi bersih",
+    "Menata raster dengan resolusi yang benar",
+    "Merancang kelas fitur geodatabase",
+    "Menyelaraskan dataset dengan standar SINDBAD"
+  ],
+  "finalCompetency": "Mahasiswa mampu merancang, membangun, dan mematuhi standar model data spasial yang tepat untuk kebutuhan analisis dan tata kelola data nasional."
+}

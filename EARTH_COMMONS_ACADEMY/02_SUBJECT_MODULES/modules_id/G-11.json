@@ -1,0 +1,411 @@
+{
+  "code": "G-11",
+  "title": "LiDAR and 3D Data (LiDAR dan Data Tiga Dimensi)",
+  "nameId": "LiDAR dan Data Tiga Dimensi",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "Postgraduate/advanced",
+  "semester": "Typically Semester 6-7",
+  "credits": "2-3 SKS",
+  "descriptionId": "LiDAR menyediakan pengukuran tiga dimensi langsung, dan mata kuliah ini membahas teknologinya beserta rantai pemrosesannya. Mahasiswa mempelajari prinsip ranging laser, integrasi GNSS dan IMU, sistem discrete return versus waveform, serta struktur awan titik. Keluarga platform mencakup udara (ALS), terestrial (TLS), mobile dan UAV, ditambah misi luar angkasa ICESat-2 dan GEDI. Pemrosesan mencakup klasifikasi awan titik, ground filtering, pembuatan DSM dan DTM, serta model tinggi kanopi, yang menyubuki parameter struktur hutan dan estimasi biomassa untuk hutan tropis Indonesia. Modul tambahan membahas LiDAR batimetri untuk perairan pesisir dangkal, ekstraksi bangunan, dan fusi dengan citra optik. Praktik pemrosesan memakai LAStools, CloudCompare, PDAL, dan FUSION pada awan titik udara dan UAV.",
+  "deepIntroduction": "LiDAR berbeda dari semua sensor lain dalam satu hal: ia mengukur jarak secara langsung dari waktu tempuh pulsa laser, ratusan ribu kali per detik. Dikombinasikan dengan posisi GNSS dan orientasi IMU pesawat, setiap titik yang kembali menjadi koordinat tiga dimensi presisi. Mahasiswa membedakan sistem discrete return yang mencatat beberapa kembalian per pulsa dengan sistem waveform yang merekam seluruh bentuk gelombang, lalu mengenal properti awan titik: kepadatan titik, footprint, dan intensitas. Keluarga platform dari airborne scanning, terrestrial laser scanning, mobile dan UAV LiDAR, hingga satelit photon counting ICESat-2 dan misi canopy GEDI membentuk spektrum cakupan dari pohon tunggal hingga bumi kawasan hutan.\n\nNilai LiDAR bagi Indonesia terletak pada struktur yang tidak terbaca dari citra optik: tinggi kanopi hutan gambut, kelompok pohon di mangrove, volume lahar dan badan banjir. Rantai pemrosesan mencakup klasifikasi awan titik, ground filtering, pembuatan DTM dan DSM, model tinggi kanopi, serta metrik struktur hutan yang dikalibrasi dengan plot lapangan menuju biomassa untuk MRV REDD+. Modul khusus menghadirkan LiDAR batimetri untuk terumbu dangkal, ekstraksi bangunan dan model kota, serta fusi dengan citra optik. Praktik langsung pada LAStools, CloudCompare, PDAL, dan FUSION membangun keterampilan pemrosesan dari awan titik mentah hingga produk ketinggian nasional yang menyandingkan dengan DEMNAS.",
+  "objectivesId": [
+    "Menjelaskan prinsip ranging laser dan pembentukan awan titik",
+    "Membandingkan LiDAR udara, terestrial, mobile, UAV, dan luar angkasa",
+    "Mengklasifikasi awan titik dan menghasilkan produk DTM, DSM, CHM",
+    "Menurunkan parameter struktur hutan dan biomassa dari LiDAR",
+    "Menerapkan metode batimetri dan ekstraksi 3D perkotaan",
+    "Mengfusikan LiDAR dengan data optik untuk pemetaan yang ditingkatkan"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Pengolahan Citra Digital",
+    "Fotogrametri dan Foto Udara"
+  ],
+  "conceptsId": [
+    {
+      "term": "Awan titik",
+      "en": "Point cloud",
+      "def": "Kumpulan koordinat tiga dimensi yang dihasilkan LiDAR beserta atribut seperti intensitas dan nomor kembalian; menjadi bahan mentah seluruh produk ketinggian."
+    },
+    {
+      "term": "Discrete return",
+      "en": "Discrete return",
+      "def": "Sistem LiDAR yang mencatat beberapa titik kembalian per pulsa seperti kembalian pertama, antara, dan terakhir; umum pada LiDAR udara."
+    },
+    {
+      "term": "Full waveform",
+      "en": "Full waveform",
+      "def": "Sistem LiDAR yang merekam bentuk sinyal kembalian lengkap sehingga struktur vertikal kanopi dapat direkonstruksi lebih kaya daripada titik diskret."
+    },
+    {
+      "term": "Ground filtering",
+      "en": "Ground filtering",
+      "def": "Algoritma pemisahan titik tanah dari titik non-tanah sebagai langkah kunci pembuatan DTM; pilihan algoritma memengaruhi mutu DTM di bawah kanopi rapat."
+    },
+    {
+      "term": "DTM",
+      "en": "Digital terrain model",
+      "def": "Model permukaan tanah tanpa vegetasi dan bangunan yang dibangun dari titik ground; dasar analisis hidrologi dan geomorfologi."
+    },
+    {
+      "term": "DSM",
+      "en": "Digital surface model",
+      "def": "Model permukaan tertinggi termasuk pohon dan bangunan yang dibangun dari seluruh titik; dasar analisis struktur dan penghalusan visual."
+    },
+    {
+      "term": "Model tinggi kanopi",
+      "en": "Canopy height model",
+      "def": "Selisih DSM dan DTM yang menghasilkan tinggi vegetasi per piksel, menjadi dasar inventarisasi tegakan dan estimasi biomassa."
+    },
+    {
+      "term": "Kepadatan titik",
+      "en": "Point density",
+      "def": "Jumlah titik per satuan luas yang menentukan detail struktur yang dapat dikenali, dari beberapa titik per meter persegi pada ALS hingga ratusan pada UAV LiDAR."
+    },
+    {
+      "term": "Intensitas",
+      "en": "Intensity",
+      "def": "Kekuatan sinyal kembalian laser yang dipengaruhi material dan jarak; atribut tambahan yang membantu klasifikasi permukaan."
+    },
+    {
+      "term": "LiDAR batimetri",
+      "en": "Bathymetric LiDAR",
+      "def": "LiDAR berpita hijau yang menembus air jernih dangkal untuk mengukur kedalaman dasar perairan, cocok untuk terumbu dan laguna pesisir."
+    },
+    {
+      "term": "Photon counting",
+      "en": "Photon counting",
+      "def": "Teknik ICESat-2 yang mendeteksi foton tunggal per pulsa sehingga sensitif namun menghasilkan noise; memungkinkan pengukuran dari orbit."
+    },
+    {
+      "term": "Pemetaan wall-to-wall",
+      "en": "Wall-to-wall mapping",
+      "def": "Pendekatan memperluas estimasi dari plot lapangan ke seluruh area dengan LiDAR atau model terkalibrasi plot sehingga tidak ada area tidak diukur."
+    }
+  ],
+  "theoriesId": [
+    "Teori ranging waktu-tempuh",
+    "Klasifikasi titik Bayesian",
+    "Teori skala allometrik untuk biomassa",
+    "Teori fusi data multi-sensor"
+  ],
+  "applicationsId": [
+    "Dukungan DEM nasional dan pemetaan dataran banjir",
+    "Estimasi biomassa hutan untuk MRV REDD+",
+    "Survei 3D terumbu pesisir dan mangrove",
+    "Inventarisasi bangunan dan infrastruktur"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "DEMNAS dan pemetaan dataran banjir",
+      "location": "Seluruh Indonesia (produksi BIG)",
+      "detail": "DEMNAS yang diproduksi BIG menyatukan data IFSAR, fotogrametri stereo, dan LiDAR untuk model elevasi nasional resolusi halus. Produk ini menjadi dasar pemetaan dataran banjir dan rob di pesisir Jawa serta perencanaan mitigasi bencana."
+    },
+    {
+      "title": "GEDI untuk struktur hutan tropis Indonesia",
+      "location": "Hutan Kalimantan, Sumatra, dan Papua",
+      "detail": "Sensor GEDI di Stasiun Antariksa Internasional merekam profil tinggi kanopi hutan tropis Indonesia menggunakan laser full waveform. Profilnya digunakan untuk mengestimasi tinggi dan biomassa tegakan gambut serta memvalidasi peta biomassa nasional."
+    },
+    {
+      "title": "Pemetaan 3D mangrove dengan UAV",
+      "location": "Estuary Perancak, Jembrana, Bali",
+      "detail": "Survei UAV fotogrametri dan LiDAR pada mangrove Perancak menghasilkan model tinggi kanopi per kelompok pohon untuk estimasi biomassa mangrove. Pendekatan ini mempercepat inventarisasi mangrove yang sulit diakses dari tanah."
+    },
+    {
+      "title": "Volume lahar dan topografi Merapi",
+      "location": "Gunung Merapi, Jawa Tengah-Yogyakarta",
+      "detail": "LiDAR udara dan TLS digunakan untuk mengukur volume material lahar dan perubahan bentuk keruh Merapi pascaerupsi. Selisih DEM antar waktu memberi angka volume yang memandu mitigasi bahaya lahar hulu."
+    }
+  ],
+  "internationalExample": "Misi ICESat-2 NASA dengan teknik photon counting mengukur profil elevasi global termasuk tinggi kanopi hutan dunia, sementara GEDI menargetkan struktur hutan tropis; keduanya menjadi contoh internasional bagaimana LiDAR orbital mengubah kemampuan inventarisasi hutan planet.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Prinsip LiDAR",
+      "introId": "Pemahaman fisik sistem laser menentukan kualitas interpretasi datanya.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Ranging laser dan time-of-flight",
+          "explanationId": "LiDAR menghitung jarak dari waktu tempuh pulsa laser ke target dan kembali. Presisi waktu nanodetik menghasilkan akurasi jarak sentimeter pada platform udara.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Integrasi platform GNSS dan IMU",
+          "explanationId": "Posisi sensor dari GNSS dan orientasi dari IMU mentransformasikan titik ke sistem koordinat dunia. Mutu integrasi kedua sensor menentukan akurasi geografis awan titik.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Sistem discrete return versus waveform",
+          "explanationId": "Discrete return mencatat beberapa kembalian puncak per pulsa sedangkan waveform merekam bentuk sinyal penuh. Waveform memperkaya analisis struktur kanopi namun menuntut pemrosesan lebih berat.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Kepadatan titik, footprint, intensitas",
+          "explanationId": "Tiga properti ini menggambarkan mutu akuisisi: kepadatan menentukan detail, footprint menentukan area deteksi, intensitas membantu identifikasi material. Semuanya tercantum pada metadata akuisisi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Platform LiDAR",
+      "introId": "Pemilihan platform menyeimbangkan cakupan, kepadatan, dan biaya.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Pemindaian udara (ALS)",
+          "explanationId": "Airborne scanning menyapu corridor luas dengan kepadatan menengah hingga tinggi. ALS menjadi standar pemetaan hutan dan kota skala regional.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Terrestrial laser scanning (TLS)",
+          "explanationId": "TLS dipasang di tanah dan memindai panoramik dari stasiun tetap dengan kepadatan sangat tinggi. Teknik ini ideal untuk kalibrasi biomassa dan struktur pohon individual.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "LiDAR mobile dan UAV",
+          "explanationId": "Mobile LiDAR pada kendaraan memetakan jalan dan korban, UAV LiDAR menghadirkan kepadatan tinggi dengan fleksibilitas tinggi untuk area kecil. Keduanya mengisi celah antara TLS dan ALS.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Luar angkasa ICESat-2 dan GEDI",
+          "explanationId": "ICESat-2 menggunakan photon counting untuk profil elevasi global sedangkan GEDI mengukur struktur kanopi tropis. Keduanya membawa LiDAR ke skala planet dengan sampling.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Pemrosesan awan titik",
+      "introId": "Awan titik mentah harus dibersihkan, diklasifikasi, dan ditata sebelum menjadi produk.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Alur kerja klasifikasi awan titik",
+          "explanationId": "Klasifikasi menetapkan kelas setiap titik seperti ground, vegetasi, bangunan, dan noise. Hasil klasifikasi menentukan seluruh produk turunan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Algoritma ground filtering",
+          "explanationId": "Ground filtering memisahkan titik tanah di bawah kanopi menggunakan kriteria kemiringan atau interpolasi bertahap. Pada hutan gambut rapat, mutu filtering menentukan akurasi DTM.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Penghapusan noise dan outlier",
+          "explanationId": "Titik dari burung, partikel udara, dan refleksi aneh dihapus dengan uji statistik. Pembersihan mencegah spike palsu pada DEM.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Tiling dan format LAS/LAZ",
+          "explanationId": "Awan titik dibagi tile dan disimpan dalam format LAS atau kompresi LAZ untuk efisiensi. Standar format menjaga interoperabilitas antar perangkat lunak.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Produk elevasi",
+      "introId": "Produk ketinggian adalah output utama LiDAR bagi pemetaan dan hidrologi.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Pembuatan DTM dan uji mutu",
+          "explanationId": "DTM dibangun dari titik ground melalui interpolasi dan diuji dengan titik kontrol lapangan. Uji mutu mencakup akurasi vertikal dan artefak interpolasi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "DSM dan model tinggi kanopi",
+          "explanationId": "DSM menyimpan permukaan tertinggi sementara selisihnya dengan DTM menghasilkan CHM. CHM menjadi produk bintang untuk ekologi hutan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Penilaian akurasi vertikal",
+          "explanationId": "Akurasi vertikal diukur dari residu pada titik kontrol independen dan dilaporkan RMSE. Standar pelaporan mencantumkan kondisi penutupan saat pengujian.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Integrasi dengan DEM nasional DEMNAS",
+          "explanationId": "Produk LiDAR lokal disandingkan dan digabungkan dengan DEMNAS untuk kebutuhan nasional. Konsistensi datum dan resolusi menjadi kunci integrasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Struktur hutan dan biomassa",
+      "introId": "Struktur tiga dimensi adalah nilai strategis LiDAR bagi ekologi dan karbon.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Metrik tinggi dan tutupan kanopi",
+          "explanationId": "Persentil tinggi, rata-rata tinggi, dan persen tutupan dihitung per plot dari titik kembalian. Metrik ini berkorelasi kuat dengan variabel tegakan lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Delineasi tajuk pohon individual",
+          "explanationId": "Algoritma mengenali puncak dan batas tajuk individual pada CHM resolusi tinggi. Inventarisasi pohon tunggal mendukung perencanaan urban dan hutan kota.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Allometri biomassa hutan tropis",
+          "explanationId": "Biomassa diperkirakan dari relasi allometrik antara metrik LiDAR dan pengukuran destroktif plot. Kalibrasi lokal penting karena sifat spesies tropis bervariasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Skala plot ke wall-to-wall",
+          "explanationId": "Estimasi plot diperluas ke seluruh area melalui model antara metrik LiDAR dan variabel plot. Validasi independen menjaga keandalan peta biomassa akhir.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Aplikasi pesisir dan terbangun",
+      "introId": "LiDAR memecahkan masalah 3D di lingkungan yang sulit diukur konvensional.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "LiDAR batimetri untuk terumbu dangkal",
+          "explanationId": "Pita hijau menembus air jernih dan merekam dasar perairan dangkal hingga puluhan meter. Teknik ini memetakan terumbu dan laguna lebih cepat daripada sondir kapal.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Ekstraksi bangunan dan model kota",
+          "explanationId": "Bangunan dipisahkan dari titik non-ground lalu bentuk dan tingginya dibangun menjadi model kota 3D. Hasilnya dipakai untuk simulasi banjir, sinyal, dan energi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Dataran banjir dan volume lahar",
+          "explanationId": "Selisih DEM antar akuisisi menghitung volume material lahar dan sedimen banjir. Pemetaan dataran banjir dari DTM memandu zonasi mitigasi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Arkeologi dan mikrotopografi",
+          "explanationId": "Filter tanah pada kanopi tipis mengungkap struktur arkeologis dan mikrorelief. Teknik ini mengubah pemahaman situs budaya yang tertutup vegetasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Fusi dan perangkat lunak",
+      "introId": "Kombinasi LiDAR dengan data lain dan otomatisasi alur menjadi kunci efisiensi.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Fusi data LiDAR-optik",
+          "explanationId": "Citra optik menyumbang informasi spektral sedangkan LiDAR menyumbang tinggi; fusi keduanya menaikkan akurasi klasifikasi dan biomassa. Registrasi yang tepat menjadi prasyarat.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pipeline LAStools dan CloudCompare",
+          "explanationId": "LAStools menyediakan pipeline klasifikasi dan produk cepat, CloudCompare unggul pada manipulasi dan visualisasi interaktif. Kombinasi keduanya menjadi alur standar praktik.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Otomatisasi PDAL dan metrik FUSION",
+          "explanationId": "PDAL mengotomatisasi rantai pemrosesan besar melalui pipeline JSON, FUSION menghitung metrik hutan per grid. Otomatisasi menjaga konsistensi parameter.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Deliverables dan standar",
+          "explanationId": "Deliverables mencakup LAS/LAZ terklasifikasi, DTM, DSM, CHM, dan laporan akurasi sesuai standar. Standar yang jelas memudahkan serah terima proyek.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Klasifikasi ground dan non-ground di LAStools",
+      "task": "Klasifikasi titik ground dan non-ground pada satu tile LAS menggunakan LAStools atau PDAL, evaluasi hasil di area kanopi rapat dan jalan, lalu laporkan parameter yang dipilih."
+    },
+    {
+      "title": "Menghasilkan DTM, DSM, dan CHM",
+      "task": "Bangun DTM, DSM, dan CHM dari awan titik terklasifikasi, bandingkan mutu DTM di bawah kanopi dengan titik kontrol GNSS, dan jelaskan sumber kesalahan."
+    },
+    {
+      "title": "Menghitung metrik hutan di FUSION",
+      "task": "Hitung persentil tinggi, tutupan kanopi, dan kepadatan titik per grid di FUSION, kaitkan dengan plot lapangan hipotesis, dan interpretasi pola struktur tegakan."
+    },
+    {
+      "title": "Menjelajahi profil GEDI dan ICESat-2",
+      "task": "Unduh sampel footprint GEDI dan profil ICESat-2 untuk area hutan Indonesia, bandingkan tinggi kanopi yang dilaporkan dengan CHM lokal, dan diskusikan keterbatasan sampling orbital."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan sistem discrete return dan full waveform serta implikasinya untuk analisis struktur hutan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa mutu ground filtering sangat menentukan akurasi DTM di hutan gambut tropis?",
+      "type": "konsep"
+    },
+    {
+      "q": "Sebuah tile awan titik UAV memiliki kepadatan 100 titik per meter persegi; hitung jumlah titik total untuk area 1 hektar.",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan rantai dari plot lapangan, kalibrasi LiDAR, hingga peta biomassa wall-to-wall untuk mendukung MRV REDD+ Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi peluang dan keterbatasan LiDAR orbital (ICESat-2 dan GEDI) dibandingkan LiDAR udara untuk inventarisasi hutan nasional.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menggunakan DSM sebagai DTM untuk analisis hidrologi sehingga aliran air salah total.",
+    "Mengabaikan uji akurasi vertikal dan hanya mempercayai interpolasi visual yang tampak mulus.",
+    "Menerapkan ground filtering bawaan tanpa menyetel parameter untuk kanopi tropis rapat.",
+    "Menghitung biomassa dengan relasi allometrik dari ekosistem berbeda tanpa kalibrasi lokal.",
+    "Mencampur datum atau resolusi saat mengintegrasikan produk LiDAR lokal dengan DEMNAS."
+  ],
+  "conceptualSummary": "LiDAR mengukur jarak secara langsung dan menghasilkan awan titik tiga dimensi yang menjadi sumber presisi bagi pemetaan modern. Platform udara, terestrial, mobile, UAV, hingga orbital menutup spektrum cakupan dari pohon tunggal hingga hutan planet. Rantai pemrosesan yang benar dari klasifikasi, ground filtering, hingga DTM, DSM, dan CHM menentukan mutu semua produk turunan. Struktur hutan dan biomassa untuk MRV REDD+ adalah nilai strategisnya bagi Indonesia, bersama aplikasi batimetri, model kota, dan volume lahar. Fusi dengan data optik dan otomatisasi alur memastikan LiDAR berintegrasi ke dalam ekosistem geospasial nasional.",
+  "textbooks": [
+    "Shan, J., & Toth, C. K. (Eds.). (2018). Topographic Laser Ranging and Scanning: Principles and Processing (2nd ed.). CRC Press.",
+    "Vosselman, G., & Maas, H.-G. (Eds.). (2010). Airborne and Terrestrial Laser Scanning. Whittles Publishing.",
+    "Dong, P., & Chen, J. (2018). LiDAR Remote Sensing and Applications. CRC Press.",
+    "Wolf, P. R., Dewitt, B. A., & Wilkinson, B. E. (2014). Elements of Photogrammetry with Air Photography and LiDAR (4th ed.). McGraw-Hill.",
+    "Jensen, J. R. (2015). Remote Sensing of the Environment: An Earth Resource Perspective (3rd ed.). Pearson."
+  ],
+  "software": [
+    "LAStools",
+    "CloudCompare",
+    "PDAL",
+    "FUSION",
+    "QGIS"
+  ],
+  "competenciesId": [
+    "Menjelaskan desain sistem LiDAR dan geometri data",
+    "Memproses awan titik menjadi produk elevasi terklasifikasi",
+    "Menurunkan metrik hutan dan estimasi biomassa",
+    "Menerapkan LiDAR pada masalah 3D pesisir dan perkotaan",
+    "Mengfusikan LiDAR dengan citra optik secara koheren"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengolah awan titik LiDAR menjadi produk tiga dimensi yang akurat dan menerapkannya pada masalah struktural hutan, pesisir, dan perkotaan Indonesia."
+}

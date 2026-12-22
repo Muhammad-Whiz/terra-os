@@ -1,0 +1,411 @@
+{
+  "code": "G-12",
+  "title": "UAV and Drone Mapping (Pemetaan UAV/Drone)",
+  "nameId": "Pemetaan UAV/Drone",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Sistem UAV telah mengubah pemetaan resolusi tinggi yang terjangkau di Indonesia, dan mata kuliah ini mencakup dari platform hingga deliverables. Mahasiswa membandingkan desain multirotor, fixed-wing, dan VTOL beserta payload sensor RGB, multispektral, termal, dan LiDAR. Perencanaan penerbangan menangani perangkat lunak misi, tumpang tindih, ground sampling distance, dan keselamatan; georeferensi mencakup ground control point dan penentuan posisi RTK/PPK dengan penilaian akurasi. Fotogrametri structure from motion diikuti dari tie points melalui dense matching menuju orthomosaic, DEM, awan titik, dan mesh 3D. Pengetahuan regulasi mencakup aturan penerbangan drone Indonesia dan proses izin. Aplikasi melatih pemetaan desa, pertanian presisi, pemetaan cepat pasca bencana gempa, gunung api, dan lahar, pemantauan perkebunan, serta arkeologi, dengan integrasi alur kerja SIG.",
+  "deepIntroduction": "Drone membawa kapasitas akuisisi penginderaan jauh ke tangan peneliti, pemerintah desa, dan pengelola bencana. Mahasiswa memahami pilihan platform: multirotor yang lincah namun terbatas daya tahan, fixed-wing yang efisien untuk cakupan luas, dan hibrida VTOL yang menyatukan keduanya. Payload menentukan hasil: kamera RGB untuk ortofoto, multispektral untuk indeks vegetasi, termal untuk panas permukaan, dan miniatur LiDAR untuk struktur 3D. Perencanaan penerbangan menghitung GSD dari ketinggian dan sensor, menetapkan tumpang tindih, serta mengelola keselamatan lalu lintas udara, medan, dan cuaca. Georeferensi dilakukan melalui GCP yang disurvei atau RTK/PPK, dengan penilaian akurasi berbasis checkpoint yang independen.\n\nInti tekniknya adalah fotogrametri structure from motion: dari tie points dan penyesuaian bundle, kalibrasi kamera otomatis, dense matching menghasilkan awan titik jutaan titik, lalu mesh, DEM, dan orthomosaic. Kuliah menanamkan disiplin regulasi dan operasi: pendaftaran drone dan aturan penerbangan Indonesia, izin dekat bandara dan area sensitif, manajemen data serta privasi, dan budaya keselamatan dengan log penerbangan. Aplikasi Indonesia dihadirkan dari pemetaan desa dan dukungan kadastral, pertanian presisi perkebunan, pemetaan cepat pasca gempa dan erupsi, hingga dokumentasi arkeologi. Seluruh produk diintegrasikan ke alur kerja SIG sehingga drone menjadi satu node dalam ekosistem geospasial, bukan alat berdiri sendiri.",
+  "objectivesId": [
+    "Memilih platform UAV dan sensor sesuai tujuan pemetaan",
+    "Merencanakan penerbangan dengan tumpang tindih, GSD, dan keselamatan yang benar",
+    "Melaksanakan georeferensi GCP dan RTK/PPK dengan pemeriksaan akurasi",
+    "Memproses structure from motion menuju orthomosaic, DEM, dan mesh",
+    "Menerapkan pemetaan UAV untuk bencana, pertanian, dan kadastral",
+    "Mengintegrasikan produk UAV ke SIG dan kepatuhan regulasi"
+  ],
+  "prerequisitesId": [
+    "Fotogrametri dan Foto Udara",
+    "Pengolahan Citra Digital",
+    "SIG Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Multirotor",
+      "en": "Multirotor",
+      "def": "Platform UAV dengan beberapa rotor yang mampu melayang dan bermanuver lincah namun daya tahannya terbatas 20-40 menit; ideal untuk area kecil."
+    },
+    {
+      "term": "VTOL",
+      "en": "VTOL",
+      "def": "Platform hibrida yang lepas landas dan mendarat vertikal lalu terbang seperti pesawat, menyatukan fleksibilitas multirotor dengan efisiensi cakupan fixed-wing."
+    },
+    {
+      "term": "Ground sampling distance",
+      "en": "Ground sampling distance (GSD)",
+      "def": "Ukuran luas permukaan yang terekam satu piksel citra, ditentukan ketinggian terbang dan sensor; nilai ini menetapkan objek terkecil yang dapat diandalkan."
+    },
+    {
+      "term": "Tumpang tindih",
+      "en": "Overlap",
+      "def": "Proporsi gambar yang berulang antar ekspose sepanjang jalur dan antar jalur, umumnya 70-80 persen dan 60-70 persen untuk keberhasilan SfM."
+    },
+    {
+      "term": "Ground control point",
+      "en": "Ground control point",
+      "def": "Titik berkoordinat presisi yang terlihat pada citra untuk menempatkan blok UAV ke sistem koordinat dunia dan mengoreksi error akumulatif."
+    },
+    {
+      "term": "RTK/PPK",
+      "en": "RTK/PPK",
+      "def": "Teknik penentuan posisi kinematik waktu-nyata atau pasca proses yang menyempurnakan koordinat drone hingga sentimeter sehingga mengurangi kebutuhan GCP."
+    },
+    {
+      "term": "Structure from motion",
+      "en": "Structure from motion (SfM)",
+      "def": "Teknik rekonstruksi 3D dari banyak foto bertumpang tindih tanpa posisi kamera awal, melalui pencocokan fitur, penyesuaian bundle, dan kalibrasi kamera otomatis."
+    },
+    {
+      "term": "Orthomosaic",
+      "en": "Orthomosaic",
+      "def": "Gabungan citra yang telah dikoreksi geometri dan dipotong sekat menjadi satu mosaik berwarna yang dapat diukur seperti peta."
+    },
+    {
+      "term": "Awan titik padat",
+      "en": "Dense point cloud",
+      "def": "Hasil dense matching yang menghasilkan jutaan titik 3D dari foto SfM dengan kepadatan sangat tinggi untuk area kecil."
+    },
+    {
+      "term": "Mesh 3D",
+      "en": "3D mesh",
+      "def": "Permukaan segitiga yang dibangun dari awan titik untuk visualisasi 3D realistis objek dan lanskap, berguna untuk dokumentasi dan arkeologi."
+    },
+    {
+      "term": "Pemetaan cepat (rapid mapping)",
+      "en": "Rapid mapping",
+      "def": "Akuisisi dan pemrosesan cepat pasca bencana untuk menghasilkan ortofoto dan kerusakan dalam jam-hari, mendukung keputusan tanggap darurat."
+    },
+    {
+      "term": "Regulasi drone",
+      "en": "Drone regulation",
+      "def": "Aturan penerbangan yang mengatur pendaftaran, wilayah terbang, ketinggian maksimum, dan izin operasi UAV di Indonesia untuk keselamatan lalu lintas udara."
+    }
+  ],
+  "theoriesId": [
+    "Teori structure from motion dan multiview stereo",
+    "Kalibrasi kamera otomatis dan penyesuaian bundle",
+    "Propagasi error pada georeferensi langsung",
+    "Teori optimasi perencanaan misi"
+  ],
+  "applicationsId": [
+    "Pemetaan basis skala desa di wilayah minim cakupan udara",
+    "Penilaian kerusakan cepat pasca gempa dan erupsi",
+    "Pemantauan perkebunan dan tanaman pemilik kecil",
+    "Pemantauan volume tambang, kuari, dan konstruksi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Pemetaan cepat pasca bencana Palu 2018",
+      "location": "Palu dan Donggala, Sulawesi Tengah",
+      "detail": "Setelah gempa, likuefaksi, dan tsunami Palu 2018, tim nasional dan universitas menerbangkan drone untuk menghasilkan ortofoto dan model permukaan area Balaroa dan Petobo. Produk cepat ini membantu mengukur kerusakan, memverifikasi area terdampak, dan memandu relokasi."
+    },
+    {
+      "title": "Dukungan UAV pada pendaftaran tanah PTSL",
+      "location": "Kabupaten-kabupaten program PTSL",
+      "detail": "Program Pendaftaran Tanah Sistematis Lengkap di berbagai daerah memanfaatkan foto drone dan orthomosaic untuk mempercepat pengukuran bidang tanah dalam pembuatan sertipikat. Pendekatan ini menurunkan biaya survei perparcel secara signifikan dibanding pengukuran manual."
+    },
+    {
+      "title": "Dokumentasi karst Gunung Sewu",
+      "location": "Gunung Sewu, Gunungkidul-Yogyakarta",
+      "detail": "Drone digunakan untuk memetakan bentang karst kerucut, dolin, dan gua di Gunung Sewu yang menjadi UNESCO Global Geopark. Ortofoto resolusi sentimeter membantu pendataan sumber air, jalur wisata, dan pemantauan perubahan lahan karst."
+    },
+    {
+      "title": "Pertanian presisi perkebunan sawit rakyat",
+      "location": "Riau dan Kalimantan Barat",
+      "detail": "UAV multispektral dipakai peneliti dan pengelola untuk memetakan kondisi kebun sawit rakyat, menghitung kepadatan tanaman, dan mengidentifikasi blok kurang sehat dari indeks vegetasi. Hasilnya menjadi dasar pupuk terarah dan rehabilitasi blok."
+    }
+  ],
+  "internationalExample": "Komunitas Humanitarian OpenStreetMap dan UAV mapping pasca bencana di Nepal setelah gempa 2015 menjadi contoh internasional pemetaan drone berbasis komunitas yang melatih relawan lokal, model yang kini diadopsi berbagai negara termasuk praktik pemetaan cepat di Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Platform UAV",
+      "introId": "Pemilihan platform menyeimbangkan lincah, cakupan, dan daya tahan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Ketangkasan multirotor dan batas daya tahan",
+          "explanationId": "Multirotor dapat melayang, bermanuver di ruang sempit, dan lepas landas di mana saja, namun baterainya terbatas sekitar 20-40 menit. Platform ini ideal untuk area kecil seperti desa atau lokasi bencana.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Efisiensi cakupan fixed-wing",
+          "explanationId": "Fixed-wing terbang lebih cepat dan hemat energi sehingga mencakup area luas per sortie. Keterbatasannya adalah butuh landasan lepas dan sulit menghentikan posisi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Hibrida VTOL dan trade-off",
+          "explanationId": "VTOL menyatukan lepas landas vertikal dengan cruising efisien, namun bobot struktur hibrida memangkas payload. Pilihan bergantung area dan kondisi lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Pertimbangan payload, baterai, dan angin",
+          "explanationId": "Berat payload memangkas daya tahan, sedangkan angin kencang mengganggu kestabilan dan mutu citra. Perencanaan harus menghitung ketiganya sebelum sortie.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Payload sensor",
+      "introId": "Sensor menentukan jenis produk yang mungkin dihasilkan dari satu misi.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Kamera RGB dan sinkronisasi shutter",
+          "explanationId": "Kamera RGB dengan global shutter menghindari distorsi rolling shutter saat pesawat bergerak. Sinkronisasi shutter dengan GPS menjaga posisi ekspose akurat.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Sensor multispektral dan termal",
+          "explanationId": "Sensor multispektral merekam pita NIR dan red edge untuk indeks vegetasi, sensor termal merekam suhu permukaan untuk audit energi atau kebakaran. Kalibrasi antar pita menjadi prasyarat analisis kuantitatif.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "LiDAR miniatur",
+          "explanationId": "LiDAR UAV miniatur memberikan struktur 3D dengan kepadatan ratusan titik per meter persegi. Bobot dan biayanya lebih tinggi namun menghasilkan DTM di bawah kanopi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Kalibrasi dan isu radiometrik",
+          "explanationId": "Mutu citra UAV dipengaruhi pencahayaan yang berubah sehingga target radiometrik atau blending lampiran dipakai. Konsistensi radiometrik penting untuk perbandingan antar tanggal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Perencanaan penerbangan",
+      "introId": "Misi yang direncanakan baik menghasilkan data yang bisa diproses dan operasi yang aman.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Perangkat lunak perencanaan misi",
+          "explanationId": "Aplikasi misi menyusun waypoint, ketinggian, kecepatan, dan interval kamera otomatis. Parameter diuji simulasi sebelum sortie nyata.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Perhitungan tumpang tindih, ketinggian, GSD",
+          "explanationId": "GSD ditentukan ketinggian dan sensor, tumpang tindih memastikan keberhasilan SfM. Perhitungan keduanya menjadi dasar jumlah foto dan durasi misi.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Terrain following dan keselamatan obstacle",
+          "explanationId": "Mengikuti medan menjaga GSD seragam di area berbukit sementara buffer obstacle mencegah tabrakan dengan menara dan pohon. Penilaian lapangan sebelum terbang wajib.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Ruang udara, cuaca, penjadwalan",
+          "explanationId": "Penerbangan dijadwalkan menghindari angin kencang, hujan, dan jam sibuk lalu lintas udara. Kepatuhan ruang udara dilakukan lewat pemeriksaan area terlarang.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Georeferensi dan akurasi",
+      "introId": "Akurasi geografis produk UAV dibangun sejak lapangan, bukan saat pemrosesan.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Tata letak dan survei GCP",
+          "explanationId": "GCP didistribusikan merata termasuk tepi blok dan dilapisi target kontras tinggi. Survei GNSS presisi memberi koordinat yang menahan error blok.",
+          "misconception": "Mengabaikan GCP di tepi blok menyebabkan warp besar di area tersebut meskipun pusat blok tampak akurat."
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Penentuan posisi RTK dan PPK",
+          "explanationId": "RTK mengoreksi posisi drone waktu nyata dari base station, PPK mengoreksi pasca terbang dengan data log. Keduanya menurunkan kebutuhan GCP namun checkpoint tetap diperlukan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Batas georeferensi langsung",
+          "explanationId": "Georeferensi langsung bergantung mutu IMU dan satelit sehingga di area tertutup pohon atau tebing akurasinya turun. Pemahaman limitasi menjaga ekspektasi produk.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Penilaian akurasi berbasis checkpoint",
+          "explanationId": "Checkpoint independen diukur dan dibandingkan dengan produk akhir untuk melaporkan RMSE. Pelaporan akurasi menjadi syarat produk dipakai untuk pengukuran resmi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Pemrosesan SfM",
+      "introId": "Structure from motion mengubah foto menjadi produk 3D dan mosaik terukur.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Pipeline structure from motion",
+          "explanationId": "SfM mendeteksi fitur, mencocokkan antar foto, dan menyusun posisi kamera beserta awan titik sparse. Mutu tumpang tindih menentukan keberhasilan rekonstruksi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Tie points, penyesuaian bundle, kalibrasi kamera",
+          "explanationId": "Penyesuaian bundle menyempurnakan posisi kamera dan parameter intrinsik seperti fokus dan distorsi. Kalibrasi otomatis menyerap distorsi lensa yang tidak diketahui.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Dense matching menuju awan titik dan DEM",
+          "explanationId": "Dense matching menghasilkan jutaan titik per foto yang diubah menjadi DEM permukaan. Awan padat menjadi dasar analisis volume dan struktur.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Produk orthomosaic dan mesh 3D",
+          "explanationId": "Orthomosaic menyatukan citra terkoreksi menjadi mosaik berukur, mesh menyusun permukaan 3D untuk visualisasi. Keduanya dilengkapi metadata akurasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Regulasi dan operasi",
+      "introId": "Operasi drone yang legal dan aman adalah bagian dari kompetensi profesional.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Aturan penerbangan dan pendaftaran drone Indonesia",
+          "explanationId": "Regulasi penerbangan Indonesia mengatur pendaftaran, identifikasi drone, ketinggian maksimum, dan zona terlarang. Kepatuhan menjaga keselamatan lalu lintas udara dan masa depan industri.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Izin dekat bandara dan area sensitif",
+          "explanationId": "Penerbangan dekat bandara, instalasi militer, dan area sensitif memerlukan izin khusus dari otoritas terkait. Persiapan izin harus dijalankan jauh sebelum misi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Manajemen data dan privasi",
+          "explanationId": "Data pemetaan mencakup properti warga sehingga penyimpanan dan penggunaannya harus menjaga privasi. Protokol penyimpanan dan izin penggunaan data disusun sejak awal.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Budaya keselamatan dan log penerbangan",
+          "explanationId": "Checklist pra-terbang, prosedur darurat, dan log penerbangan membentuk budaya keselamatan. Dokumentasi operasi juga menjadi bukti kepatuhan regulasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Aplikasi",
+      "introId": "Aplikasi nyata menunjukkan posisi drone dalam ekosistem pemetaan Indonesia.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Pemetaan desa dan dukungan kadastral",
+          "explanationId": "Ortofoto desa menjadi peta dasar untuk perencanaan, BUMDes, dan dukungan pendaftaran tanah seperti program PTSL. Skala desa adalah jangkauan ideal UAV konsumen dan prosumer.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pertanian presisi dan perkebunan",
+          "explanationId": "Citra multispektral UAV memetakan kesehatan tanaman, kepadatan, dan blok bermasalah untuk tindakan terarah. Kombinasi dengan sampling lapangan memperkuat rekomendasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Pemetaan cepat pasca gempa, gunung api, lahar",
+          "explanationId": "UAV menjadi alat utama pemetaan cepat area bencana seperti Palu 2018 karena cepat, murah, dan aman. Produknya membantu pencarian, penilaian kerusakan, dan rencana relokasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Arkeologi dan dokumentasi warisan",
+          "explanationId": "Drone mendokumentasikan situs arkeologi dan warisan budaya dalam bentuk mesh 3D yang akurat. Dokumentasi ini menjadi arsip konservasi jangka panjang.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Merencanakan dan menerbangkan misi pemetaan kampus",
+      "task": "Rancang misi pemetaan area kampus dengan perhitungan GSD dan tumpang tindih, laksanakan sesuai checklist keselamatan, dan log semua parameter penerbangan."
+    },
+    {
+      "title": "Memproses SfM menuju orthomosaic dan DEM",
+      "task": "Proses foto misi menggunakan Agisoft Metashape, Pix4D, atau OpenDroneMap sampai orthomosaic dan DEM, dokumentasikan parameter dan waktu pemrosesan."
+    },
+    {
+      "title": "Menilai akurasi peta terhadap checkpoint RTK",
+      "task": "Ukur 8-10 checkpoint dengan GNSS, bandingkan dengan produk orthomosaic dan DEM, hitung RMSE, dan laporkan akurasi sesuai standar produk."
+    },
+    {
+      "title": "Membandingkan indeks UAV multispektral dengan NDVI satelit",
+      "task": "Hitung NDVI dari citra UAV multispektral dan bandingkan dengan NDVI Sentinel-2 pada tanggal dekat, evaluasi perbedaan skala dan radiometrik serta kapan UAV lebih tepat."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Bandingkan multirotor, fixed-wing, dan VTOL untuk misi pemetaan desa 200 hektar dan jelaskan pilihan Anda.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa GCP yang tersebar merata hingga tepi blok penting meskipun drone telah memakai RTK/PPK?",
+      "type": "konsep"
+    },
+    {
+      "q": "Misi terbang pada ketinggian 120 m menghasilkan GSD 3 cm; berapa luas permukaan yang terekam satu piksel dalam sentimeter persegi, dan berapa jumlah piksel untuk area 1 meter persegi?",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan pipeline structure from motion dari foto mentah hingga orthomosaic dan jelaskan peran penyesuaian bundle serta kalibrasi kamera.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi peran UAV dalam tanggap bencana Indonesia dengan mengacu pada pemetaan cepat pasca Palu 2018, termasuk batasan regulasi dan etika data.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Terbang dengan tumpang tindih terlalu rendah sehingga SfM gagal atau hasilnya warp.",
+    "Meletakkan GCP hanya di area mudah dijangkau sehingga tepi blok terdistorsi besar.",
+    "Mengabaikan checklist keselamatan dan zona terlarang sehingga operasi melanggar regulasi.",
+    "Melaporkan produk tanpa penilaian akurasi checkpoint padahal akan dipakai untuk pengukuran resmi.",
+    "Membandingkan indeks UAV dengan satelit tanpa menyelaraskan tanggal, radiometrik, dan skala."
+  ],
+  "conceptualSummary": "UAV mendemokratisasi pemetaan resolusi sentimeter dengan platform, sensor, dan perangkat lunak yang kini terjangkau. Keberhasilan misi ditentukan oleh perencanaan GSD dan tumpang tindih, georeferensi GCP dan RTK/PPK, serta pemrosesan structure from motion yang disiplin. Produk utamanya berupa orthomosaic, DEM, awan titik padat, dan mesh 3D yang harus disertai penilaian akurasi. Regulasi, keselamatan, dan etika data menjadi bagian tak terpisahkan dari operasi profesional di Indonesia. Aplikasi dari desa, pertanian presisi, tanggap bencana, hingga arkeologi menempatkan drone sebagai node penting dalam ekosistem geospasial nasional.",
+  "textbooks": [
+    "Aber, J. S., Marzolff, I., & Ries, J. B. (2019). Small-Format Aerial Photography and UAS Imagery: Principles, Techniques and Geoscience Applications (2nd ed.). Elsevier.",
+    "Carrivick, J. L., Smith, M. W., & Quincey, D. J. (2016). Structure from Motion in the Geosciences. Wiley.",
+    "Wolf, P. R., Dewitt, B. A., & Wilkinson, B. E. (2014). Elements of Photogrammetry with Air Photography and LiDAR (4th ed.). McGraw-Hill.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Shan, J., & Toth, C. K. (Eds.). (2018). Topographic Laser Ranging and Scanning (2nd ed.). CRC Press."
+  ],
+  "software": [
+    "Agisoft Metashape",
+    "Pix4D",
+    "OpenDroneMap",
+    "QGIS",
+    "Mission planning apps"
+  ],
+  "competenciesId": [
+    "Merencanakan dan melaksanakan misi UAV yang patuh regulasi",
+    "Mengeoreferensi citra dengan akurasi terkuantifikasi",
+    "Menghasilkan orthomosaic, DEM, dan mesh secara mandiri",
+    "Menempatkan UAV pada peran pemetaan cepat bencana",
+    "Mengintegrasikan produk UAV ke dalam analisis SIG"
+  ],
+  "finalCompetency": "Mahasiswa mampu menjalankan proyek pemetaan UAV end-to-end yang aman, patuh regulasi, dan terukur akurasinya untuk kebutuhan Indonesia."
+}

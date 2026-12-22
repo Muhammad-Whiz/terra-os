@@ -1,0 +1,198 @@
+{
+  "code": "C-04",
+  "title": "Urban Geography",
+  "nameId": "Geografi Perkotaan",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Geografi Perkotaan mengkaji pertumbuhan, struktur, dan kehidupan sosial kota. Mata kuliah ini membahas urbanisasi dan urbanisme sebagai cara hidup, sistem dan hierarki perkotaan, teori tempat pusat, aturan rank-size serta pola kota primat dengan Jakarta sebagai kasus utama Indonesia. Model penggunaan lahan klasik Burgess, Hoyt, dan Harris-Ullman diajarkan bersama adaptasi model kota Asia Tenggara. Mahasiswa menganalisis morfologi CBD, kampung kota, pinggiran kota, dan kawasan baru, kemudian menelaah segregasi sosial, gentrifikasi, ekonomi informal, dan sprawl. Topik juga mencakup megakota dan wilayah metropolitan seperti Jabodetabek, tata kelola metropolitan, serta masalah kota dan instrumen perencanaan RTRW dan RDTR. Kompetensi diarahkan pada kemampuan menerapkan teori perkotaan pada kota nyata dan menghasilkan laporan berorientasi perencanaan.",
+  "deepIntroduction": "Kota adalah bentuk ruang yang paling kompleks dalam geografi manusia karena di dalamnya bertemu ekonomi, sosial, politik, dan lingkungan dalam skala padat. Indonesia telah melewati titik balik urbanisasi: lebih dari separuh penduduknya kini tinggal di wilayah perkotaan dan megakota Jakarta dengan wilayah metropolitan Jabodetabek termasuk yang terbesar di dunia. Geografi Perkotaan memberi kerangka untuk membaca fenomena ini: mengapa Jakarta menjadi kota primat yang mendominasi sistem kota nasional, bagaimana CBD dan kampung kota hidup berdampingan, dan mengapa kota menyebar dalam bentuk sprawl ke kabupaten sekitarnya. Teori klasik dari Christaller hingga model kota Asia Tenggara McGee menjadi alat baca yang diuji langsung terhadap kota-kota Indonesia.\nMata kuliah ini menyeimbangkan teori dan praktik lapangan. Mahasiswa mempelajari model penggunaan lahan, analisis rank-size, dan ekologi faktorial, lalu mengujinya dengan data sensus dan pemetaan transek kota. Isu-isu kontemporer seperti pembangunan kota baru, perkampungan kota yang terkungkung menara apartemen, gentrifikasi di kawasan tua, banjir dan penurunan muka tanah Jakarta, serta kemacetan Jabodetabek dibahas dengan instrumen perencanaan seperti RTRW dan RDTR. Dengan pendekatan ini, mahasiswa tidak hanya mampu menghafal model, tetapi mampu mengkritisi relevansinya, mengumpulkan bukti spasial, dan menyusun analisis yang berguna bagi perencana kota.",
+  "objectivesId": [
+    "Menjelaskan konsep urbanisasi, urbanisme, dan transisi perkotaan Indonesia",
+    "Menganalisis sistem kota nasional dengan teori tempat pusat dan aturan rank-size",
+    "Menerapkan model penggunaan lahan klasik dan model kota Asia Tenggara",
+    "Memetakan morfologi kota, kawasan sosial, dan dinamika kampung kota",
+    "Mengevaluasi masalah metropolitan seperti sprawl, kemacetan, dan banjir",
+    "Menghubungkan analisis perkotaan dengan instrumen perencanaan RTRW dan RDTR"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Urbanisasi", "en": "Urbanization", "def": "Proses meningkatnya proporsi penduduk yang tinggal di wilayah perkotaan melalui migrasi desa-kota, pertumbuhan alami, dan rekategorisasi wilayah."},
+    {"term": "Urbanisme", "en": "Urbanism", "def": "Pola kehidupan sosial dan perilaku yang khas lingkungan kota, seperti anonimitas, heterogenitas, dan ritme hidup yang cepat."},
+    {"term": "Kota primat", "en": "Primate city", "def": "Kota terbesar yang dominannya jauh melebihi kota kedua dalam satu sistem kota nasional, biasanya menjadi pusat ekonomi dan politik sekaligus."},
+    {"term": "Aturan rank-size", "en": "Rank-size rule", "def": "Regularitas statistik yang menyatakan kota ke-n dalam sistem kota berukuran sebanding dengan kota terbesar dibagi n; penyimpangan menunjukkan dominasi kota primat."},
+    {"term": "Tempat pusat", "en": "Central place", "def": "Pemukiman yang menyediakan barang dan layanan bagi wilayah sekitarnya menurut teori Christaller, dengan hierarki yang teratur secara spasial."},
+    {"term": "CBD", "en": "Central Business District", "def": "Kawasan inti kota dengan kepadatan nilai lahan dan aktivitas komersial tertinggi, biasanya titik konvergensi transportasi kota."},
+    {"term": "Zona transisi", "en": "Zone of transition", "def": "Cincin di sekitar CBD yang bercampur fungsi lama dan baru, ditandai kampung kota, bangunan tua, dan tekanan konversi lahan."},
+    {"term": "Kampung kota", "en": "Urban kampung", "def": "Permukiman padat spontan di dalam kota dengan gang sempit dan kehidupan komunitas kuat, yang di Indonesia menyediakan sebagian besar hunian kota."},
+    {"term": "Sprawl perkotaan", "en": "Urban sprawl", "def": "Perluasan kota yang tidak terkendali ke pinggiran dalam bentuk hunian rendah dan perkembangan memanjang di sepanjang jalan."},
+    {"term": "Gentrifikasi", "en": "Gentrification", "def": "Proses masuknya investasi dan kelompok berpendapatan tinggi ke kawasan lama yang menaikkan nilai lahan dan kerap menggeser penghuni lama."},
+    {"term": "Konurbasi", "en": "Conurbation", "def": "Penggabungan beberapa kota dan daerah sekitarnya menjadi kawasan metropolitan yang menyatu secara fungsional, seperti Jabodetabek."}
+  ],
+  "theoriesId": [
+    "Teori Tempat Pusat Christaller",
+    "Model Zona Konsentris Burgess",
+    "Model Sektor Hoyt",
+    "Model Multi Inti Harris-Ullman",
+    "Urbanisme sebagai Cara Hidup Wirth",
+    "Bid-rent dan Ekonomi Urban Baru"
+  ],
+  "applicationsId": [
+    "Masukan untuk rencana induk kota (RTRW)",
+    "Pemetaan peningkatan kampung kota",
+    "Analisis permintaan transportasi dan penggunaan lahan",
+    "Pemantauan pertumbuhan wilayah metropolitan"
+  ],
+  "indonesiaExamples": [
+    {"title": "Jakarta sebagai kota primat dan Jabodetabek", "location": "DKI Jakarta dan wilayah metropolitan Jabodetabek", "detail": "Jakarta mendominasi sistem kota Indonesia dengan penduduk wilayah metropolitan Jabodetabek puluhan juta jiwa, jauh melebihi kota kedua nasional. Domination ini memunculkan isu kemacetan, banjir, penurunan muka tanah, dan pembicaraan pemindahan fungsi ibu kota ke IKN di Kalimantan Timur."},
+    {"title": "Kampung kota di sela gedung Jakarta", "location": "Jakarta, misalnya kawasan kampung di sekitar Sudirman dan Menteng", "detail": "Kampung kota hidup bersebelahan dengan gedung perkantoran modern, memperlihatkan kontras model kota Asia Tenggara antara inti modern dan permukiman padat. Kampung menyediakan hunian murah dan jasa jaringan informal bagi ekonomi kota."},
+    {"title": "Kota baru dan new town Jabodetabek", "location": "Antara lain Bumi Serpong Damai, Lippo Karawaci, Citra Raya", "detail": "New town besar di Tangerang, Bekasi, dan Bogor berkembang sebagai kota tertutup dengan fasilitas lengkap, menjadi bentuk sprawl yang terencana. Kasus ini memperlihatkan dinamika suburbanisasi kelas menengah dan pola kota ganda (dual city) di pinggiran Jakarta."},
+    {"title": "Banjir dan penurunan muka tanah Jakarta", "location": "Jakarta Utara dan bagian pesisir DKI Jakarta", "detail": "Sebagian Jakarta Utara mengalami penurunan muka tanah yang signifikan sehingga memperparah rob dan banjir. Kasus ini menjadi contoh klasik interaksi urbanisasi, ekstraksi air tanah, dan risiko lingkungan dalam geografi perkotaan."}
+  ],
+  "internationalExample": "Model kota Asia Tenggara McGee menggabungkan CBD modern dengan kampung, sering dibandingkan dengan model klasik Amerika: zona konsentris Burgess di Chicago, model sektor Hoyt, dan multi inti Harris-Ullman. Kasus Tokyo sebagai megakota dengan sistem kereta massal menjadi pembanding tata kelola metropolitan yang berhasil mengendalikan ketergantungan mobil pribadi.",
+  "topics": [
+    {
+      "topic_id": "C04-T1",
+      "titleId": "Urbanisasi dan Urbanisme",
+      "introId": "Topik pembuka membedakan urbanisasi, urbanisme, dan urbanitas, memperkenalkan perspektif cara hidup Wirth, sejarah asal kota, statistik dan tren urbanisasi Indonesia, serta transisi perkotaan kepulauan nusantara.",
+      "subtopics": [
+        {"id": "C04-T1-S1", "titleId": "Perbedaan urbanisasi, urbanisme dan urbanitas", "explanationId": "Urbanisasi adalah proses bertambahnya proporsi penduduk kota, urbanisme adalah cara hidup khas kota, dan urbanitas merujuk kualitas ruang dan pengalaman kota. Ketiganya sering dicampur padahal merujuk fenomena yang berbeda. Pemisahan konsep ini penting karena kota bisa cepat tumbuh secara demografis namun lambat mengembangkan layanan dan budaya kota yang baik.", "misconception": null},
+        {"id": "C04-T1-S2", "titleId": "Perspektif cara hidup Wirth", "explanationId": "Wirth mengartikan urbanisme sebagai cara hidup yang ditandai ukuran besar, kepadatan, dan heterogenitas penduduk, yang menghasilkan relasi sekunder dan anonimitas. Kritik kemudian menunjukkan bahwa kampung kota Indonesia justru menampilkan kehidupan komunitas yang intim di tengah kota besar. Perdebatan ini melatih mahasiswa menguji teori universal terhadap konteks lokal.", "misconception": null},
+        {"id": "C04-T1-S3", "titleId": "Asal kota dan pertumbuhan perkotaan awal", "explanationId": "Kota pertama muncul di kawasan pertanian produktif seperti Mesopotamia dan Lembah Nil dengan fungsi keagamaan, administrasi, dan pertahanan. Dalam Nusantara, kota-kota pelabuhan seperti Palembang dan Demak tumbuh dari kerajaan maritim. Memahami asal-usul ini menjelaskan bahwa kota selalu lahir dari keunggulan lokasi yang spesifik.", "misconception": null},
+        {"id": "C04-T1-S4", "titleId": "Statistik dan tren urbanisasi Indonesia", "explanationId": "Indonesia sudah lebih dari separuh penduduknya tinggal di kawasan perkotaan menurut data BPS, dengan laju urbanisasi yang berlanjut terutama di Jawa dan pantai timur Sumatera. Pertumbuhan kota dipicu migrasi desa-kota, pertumbuhan alami, dan pelebaran definisi wilayah kota. Tren ini menuntut perencanaan hunian, transportasi, dan layanan skala besar.", "misconception": null},
+        {"id": "C04-T1-S5", "titleId": "Transisi perkotaan kepulauan nusantara", "explanationId": "Transisi perkotaan Indonesia bergerak dari masyarakat agraris berdesa menuju masyarakat metropolitan yang ditandai konurbasi Jabodetabek, Bandung Raya, dan kawasan kota lain. Proses ini menciptakan desa perkotaan yang padat namun berstatus administrasi desa. Mahasiswa belajar membaca gradien desa-kota yang kabur sebagai ciri khas urbanisasi Asia Tenggara.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T2",
+      "titleId": "Sistem Kota dan Hierarki",
+      "introId": "Topik ini membahas teori tempat pusat Christaller, aturan rank-size dan penyimpangannya, fenomena kota primat dengan kasus Jakarta, sistem kota nasional Indonesia, serta jaringan kota dunia.",
+      "subtopics": [
+        {"id": "C04-T2-S1", "titleId": "Teori tempat pusat (Christaller)", "explanationId": "Christaller menjelaskan distribusi kota melalui range dan threshold layanan sehingga terbentuk hierarki heksagonal tempat pusat. Model ini mengasumsikan dataran homogen yang jarang terwujud namun tetap berguna untuk membaca hierarki layanan. Aplikasinya terlihat pada penempatan pasar, rumah sakit, dan pusat layanan teritorial di Indonesia.", "misconception": null},
+        {"id": "C04-T2-S2", "titleId": "Aturan rank-size dan penyimpangan", "explanationId": "Aturan rank-size memprediksi kota kedua berukuran sekitar separuh kota pertama, kota ketiga sepertiga, dan seterusnya. Penyimpangan besar menandakan dominasi kota primat atau sistem kota yang belum matang. Mahasiswa menghitung distribusi rank-size kota-kota Indonesia untuk melihat seberapa jauh Jakarta menyimpang dari pola ideal.", "misconception": null},
+        {"id": "C04-T2-S3", "titleId": "Kota primat: kasus Jakarta", "explanationId": "Jakarta adalah contoh kota primat karena menghimpun pusat pemerintahan, keuangan, dan industri yang membuatnya jauh melampaui kota kedua nasional. Dominasi ini menyerap investasi dan migrasi sehingga memperlebar kesenjangan dengan kota lain. Kebijakan seperti pembangunan IKN dan pemerataan ekonomi dirancang untuk mengurangi efek primat ini.", "misconception": null},
+        {"id": "C04-T2-S4", "titleId": "Sistem kota nasional Indonesia", "explanationId": "Sistem kota Indonesia terbentang dari Jakarta, Surabaya, dan Bandung di Jawa hingga Medan, Makassar, dan Palembang sebagai pusat regional luar Jawa. Pembangunan kawasan metropolitan seperti Kediri dan Bali menjadi bagian skema sistem kota nasional. Analisisnya membantu menilai pemerataan fungsi kota antarwilayah.", "misconception": null},
+        {"id": "C04-T2-S5", "titleId": "Jaringan kota dunia", "explanationId": "Jaringan kota dunia memosisikan Jakarta sebagai kota global kelas dua yang terhubung dengan Singapore dan kota finansial Asia melalui arus modal, perusahaan multinasional, dan jasa produser. Konsep world city network mengukur keterhubungan ini dari kehadiran perusahaan global. Topik ini menghubungkan geografi kota dengan globalisasi ekonomi.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T3",
+      "titleId": "Model Penggunaan Lahan Kota",
+      "introId": "Topik ini mengajarkan tiga model penggunaan lahan klasik dari Burgess, Hoyt, dan Harris-Ullman, adaptasi model kota Asia Tenggara, serta pengujian model-model tersebut pada kota-kota Indonesia.",
+      "subtopics": [
+        {"id": "C04-T3-S1", "titleId": "Model zona konsentris (Burgess)", "explanationId": "Model Burgess menggambarkan kota sebagai cincin konsentris dari CBD, zona transisi, rumah pekerja, rumah kelas menengah hingga komuter. Model lahir dari Chicago era 1920-an dan menjadi titik awal analisis struktur kota. Di Indonesia, cincin transisi sering berwujud kampung kota di sekitar inti kota tua.", "misconception": null},
+        {"id": "C04-T3-S2", "titleId": "Model sektor (Hoyt)", "explanationId": "Model Hoyt memperkenalkan sektor-sektor yang memanjang dari pusat mengikuti jalur transportasi, misalnya kawasan kaya di sepanjang jalan utama. Konsep ini lebih realistis untuk kota yang tumbuh di sepanjang koridor seperti Jakarta dengan koridor Sudirman-Thamrin. Sektor juga menjelaskan mengapa kawasan kaya dan kumuh bisa berdampingan dalam satu kota.", "misconception": null},
+        {"id": "C04-T3-S3", "titleId": "Model multi inti (Harris-Ullman)", "explanationId": "Model Harris-Ullman menggambarkan kota modern yang memiliki beberapa inti aktivitas seperti CBD, sub-CBD, kawasan industri, dan kampus. Model ini sesuai untuk kota besar Indonesia yang berkembang polisentris dengan pusat-pusat baru seperti di pinggiran kota. Konsep ini menjadi dasar membaca kota metropolitan yang kompleks.", "misconception": null},
+        {"id": "C04-T3-S4", "titleId": "Adaptasi model kota Asia Tenggara", "explanationId": "Model kota Asia Tenggara McGee menempatkan kampung padat berdampingan dengan CBD modern, dengan pasar, kampung kota, dan kawasan barat menyatu dalam struktur campuran. Model ini menjelaskan kota Indonesia yang tidak mengikuti pola segregasi Amerika. Verifikasi model dengan transek kota Jakarta atau Semarang menjadi latihan klasik mata kuliah ini.", "misconception": null},
+        {"id": "C04-T3-S5", "titleId": "Menguji model di kota Indonesia", "explanationId": "Pengujian model dilakukan dengan memetakan penggunaan lahan dan nilai lahan di sepanjang transek dari CBD ke pinggir, lalu mencocokkannya dengan pola konsentris, sektor, atau campuran. Hasilnya biasanya menunjukkan kombinasi model karena sejarah kolonial, pasar, dan kota baru menghasilkan struktur campuran. Latihan ini mengajarkan sikap empiris terhadap teori kota.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T4",
+      "titleId": "Morfologi Kota",
+      "introId": "Topik ini membedah struktur fisik kota: dinamika CBD, zona transisi dan kumuh, kontras pinggiran dan kampung kota, rencana kota kolonial Indonesia, serta lanskap megaprojek dan kota baru.",
+      "subtopics": [
+        {"id": "C04-T4-S1", "titleId": "Struktur dan dinamika CBD", "explanationId": "CBD ditandai nilai lahan tertinggi, konsentrasi perkantoran, retail, dan jasa, serta konvergensi transportasi. Kota Indonesia menunjukkan CBD lama seperti Kota Tua Jakarta dan CBD baru seperti SCBD yang berkembang sebagai inti ke-2. Dinamika CBD memperlihatkan evolusi kota yang bergeser mengikuti rencana besar dan investasi.", "misconception": null},
+        {"id": "C04-T4-S2", "titleId": "Zona transisi dan kawasan kumuh", "explanationId": "Zona transisi di sekitar CBD ditandai bangunan tua, kampung padat, dan tekanan konversi menjadi komersial. Kawasan ini sering menjadi wilayah slum yang diupayakan diperbaiki melalui program peningkatan lingkungan. Konsep zona transisi menghubungkan model Burgess dengan realitas kampung kota di kota-kota Indonesia.", "misconception": null},
+        {"id": "C04-T4-S3", "titleId": "Pinggiran kota dan kontras kampung kota", "explanationId": "Pinggiran kota modern dengan perumahan terencana, mall, dan cluster berkembang berdampingan dengan kampung kota yang padat dan informal. Kontras ini menciptakan kota ganda yang mencerminkan kesenjangan ekonomi ruang kota. Mahasiswa mempelajari keduanya sebagai bagian struktur yang saling tergantung secara fungsional.", "misconception": null},
+        {"id": "C04-T4-S4", "titleId": "Rencana kota kolonial Indonesia", "explanationId": "Kota-kota Indonesia menyimpan rencana kolonial seperti Kota Tua Batavia dengan kanal, kawasan Eropa dan kampung terpisah, serta pembagian etnis-kelas yang khas. Jejak ini membentuk morfologi kota hingga kini. Pembacaan morfologi kolonial menjadi bagian dari analisis struktur kota Indonesia.", "misconception": null},
+        {"id": "C04-T4-S5", "titleId": "Lanskap megaprojek dan kota baru", "explanationId": "Megaproject perkotaan seperti pembangunan kota baru, CBD baru, dan perumahan besar mengubah lanskap kota dalam skala besar. Kasus seperti SCBD, Kota Baru pada pinggiran kota, dan proyek IKN menjadi contoh. Topik ini menautkan morfologi kota dengan kebijakan dan investasi besar.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T5",
+      "titleId": "Geografi Sosial Kota",
+      "introId": "Topik ini menelaah pola segregasi residensial, gentrifikasi dan penggusuran, analisis kawasan sosial dan ekologi faktorial, gated community di Jakarta, serta kampung etnis dan masyarakat kampung.",
+      "subtopics": [
+        {"id": "C04-T5-S1", "titleId": "Pola segregasi residensial", "explanationId": "Segregasi residensial menggambarkan terpisahnya kelompok sosial berdasarkan pendapatan, etnis, atau agama dalam ruang kota. Di Jakarta segregasi terlihat pada pemisahan kawasan kaya seperti Pondok Indah dan kampung padat di sekitarnya. Pengukurannya menggunakan indeks segregasi dari data sensus per tingkat kewilayahan.", "misconception": null},
+        {"id": "C04-T5-S2", "titleId": "Gentrifikasi dan penggusuran", "explanationId": "Gentrifikasi terjadi saat investasi baru menaikkan nilai lahan di kawasan tua sehingga penghuni lama tergeser. Kasus urbanisasi Kota Tua Jakarta dan kampung yang diubah menjadi kawasan wisata memperlihatkan proses ini. Topik ini menantang mahasiswa menimbang manfaat revitalisasi dengan biaya sosial penggusuran.", "misconception": null},
+        {"id": "C04-T5-S3", "titleId": "Kawasan sosial dan ekologi faktorial", "explanationId": "Analisis kawasan sosial dan ekologi faktorial menggunakan statistik multivariat untuk mengelompokkan wilayah kota berdasarkan status sosial, urbanisasi, dan segregasi. Teknik Shevky-Bell menjadi dasar klasik yang dikembangkan dengan analisis faktor modern. Mahasiswa berlatih menganalisis kawasan sosial Jakarta dari data sensus.", "misconception": null},
+        {"id": "C04-T5-S4", "titleId": "Gated community di Jakarta", "explanationId": "Gated community seperti cluster besar di Bumi Serpong Damai dan kawasan tertutup lain menghasilkan ruang privat dengan pengawasan dan fasilitas eksklusif. Fenomena ini memperlebar segregasi sosial-ruang dan mengubah gaya hidup pinggiran kota. Analisisnya menghubungkan geografi sosial dengan konsumsi dan identitas kelas menengah.", "misconception": null},
+        {"id": "C04-T5-S5", "titleId": "Kampung etnis dan masyarakat kampung", "explanationId": "Kota Indonesia memiliki kampung etnis seperti Pecinan Glodok dan kampung Arab di berbagai kota, yang mengakar sejarah perdagangan dan kolonial. Masyarakat kampung memiliki organisasi sosial kuat melalui RT, RW, dan kegiatan komunitas. Keduanya menunjukkan bahwa kota Asia Tenggara menggabungkan jaringan komunitas dalam struktur kota modern.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T6",
+      "titleId": "Ekonomi Kota dan Sprawl",
+      "introId": "Topik ini membahas analisis basis ekonomi dan multiplikator, suburbanisasi dan sprawl, kota baru dan kota satelit, ekonomi informal kota Indonesia, serta pasar lahan dan pasokan perumahan.",
+      "subtopics": [
+        {"id": "C04-T6-S1", "titleId": "Analisis basis ekonomi dan multiplikator", "explanationId": "Analisis basis ekonomi memisahkan sektor dasar yang menjual ke luar kota dan sektor non-dasar yang melayani lokal, lalu menghitung multiplikator dampaknya. Metode ini membantu memahami mengapa kota industri seperti Karawang tumbuh berbeda dari kota jasa seperti Jakarta. Mahasiswa berlatih menghitung location quotient sebagai ukuran basis ekonomi kota.", "misconception": null},
+        {"id": "C04-T6-S2", "titleId": "Suburbanisasi dan sprawl kota", "explanationId": "Suburbanisasi menggeser penduduk dan aktivitas ke pinggiran kota yang lebih murah, melahirkan sprawl yang menjalar memakan lahan pertanian. Kasus Jabodetabek dengan perluasan hunian ke Bekasi, Tangerang, dan Bogor menjadi contoh utama. Sprawl menimbulkan biaya infrastruktur, kemacetan, dan kehilangan lahan subur yang harus dikendalikan perencanaan ruang.", "misconception": null},
+        {"id": "C04-T6-S3", "titleId": "Kota baru dan kota satelit", "explanationId": "Kota baru seperti Bumi Serpong Damai dan Lippo Karawaci dirancang lengkap dengan hunian, mall, sekolah, dan kawasan bisnis untuk melayani penduduk pinggiran Jakarta. Konsep kota satelit sering berubah menjadi kota tempat tidur yang bergantung pada kota inti. Analisisnya menunjukkan kesenjangan antara rencana mandiri dan realitas fungsional.", "misconception": null},
+        {"id": "C04-T6-S4", "titleId": "Ekonomi informal di kota", "explanationId": "Ekonomi informal mencakup pedagang kaki lima, angkot, jasa kecil, dan usaha rumahan yang menopang sebagian besar penduduk kota Indonesia. Sektor ini menyediakan lapangan kerja luas namun kerap dihadang kebijakan formalisasi. Membaca ekonomi informal penting agar analisis perkotaan tidak terjebak pada sektor formal semata.", "misconception": null},
+        {"id": "C04-T6-S5", "titleId": "Pasar lahan dan pasokan perumahan", "explanationId": "Pasar lahan kota Indonesia dipengaruhi spekulasi, mono-spatial pricing, dan harga yang naik jauh di atas kemampuan rumah tangga menengah rendah. Kebijakan seperti rumah susun dan subsidi hunian berupaya memperbaiki pasokan. Topik ini menghubungkan analisis nilai lahan dengan kebijakan perumahan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T7",
+      "titleId": "Megakota dan Wilayah Metropolitan",
+      "introId": "Topik ini mengkaji megakota Jakarta dan Jabodetabek, tantangan tata kelola metropolitan, komuting dan sistem kota harian, pertumbuhan Bandung, Surabaya, dan Medan, serta perbandingan megakota global.",
+      "subtopics": [
+        {"id": "C04-T7-S1", "titleId": "Megakota Jakarta dan Jabodetabek", "explanationId": "Jabodetabek adalah konurbasi raksasa yang mencakup Jakarta, Bogor, Depok, Tangerang, dan Bekasi dengan penduduk puluhan juta jiwa. Wilayah ini menjadi pusat ekonomi nasional sekaligus sumber masalah kemacetan, banjir, dan kepadatan. Jabodetabek menjadi laboratorium utama studi metropolitan di Indonesia.", "misconception": null},
+        {"id": "C04-T7-S2", "titleId": "Tantangan tata kelola metropolitan", "explanationId": "Tata kelola metropolitan sulit karena Jabodetabek melintasi banyak pemerintahan daerah yang berbeda kepentingan dan peraturan. BPTJ berupaya mengoordinasi transportasi namun kewenangannya terbatas. Kasus ini memperlihatkan bahwa masalah metropolitan tidak selesai hanya dengan perencanaan fisik tetapi menuntut kelembagaan lintas daerah.", "misconception": null},
+        {"id": "C04-T7-S3", "titleId": "Komuting dan sistem kota harian", "explanationId": "Komuting harian dari Bogor, Depok, Tangerang, dan Bekasi ke Jakarta membentuk sistem kota harian dengan jutaan pergerakan setiap hari. Arus komuter ini memicu kemacetan dan menuntut transportasi massal seperti KRL, MRT, dan LRT. Analisis komuting menjadi data penting untuk perencanaan transportasi dan hunian.", "misconception": null},
+        {"id": "C04-T7-S4", "titleId": "Pertumbuhan Bandung, Surabaya dan Medan", "explanationId": "Bandung, Surabaya, dan Medan tumbuh sebagai pusat regional dengan wilayah pengaruh luas dan dinamika metropolitan masing-masing, seperti Bandung Raya dan kawasan Surabaya dengan kota-kota satelitnya. Pertumbuhan kawasan pinggiran kota menciptakan struktur metropolitan serupa namun skala lebih kecil daripada Jakarta. Perbandingan antarkota mengajarkan variasi jalan metropolitan di Indonesia.", "misconception": null},
+        {"id": "C04-T7-S5", "titleId": "Perbandingan megakota global", "explanationId": "Megakota global seperti Tokyo, Delhi, dan Shanghai menunjukkan cara berbeda menangani skala metropolitan: kereta massal dalam jumlah besar, tata kelola tunggal, atau pengembangan kota kedua. Perbandingan memberi pelajaran kebijakan untuk Jabodetabek. Topik ini menempatkan pengalaman Indonesia dalam konteks urbanisasi global.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C04-T8",
+      "titleId": "Masalah Kota dan Perencanaan",
+      "introId": "Topik penutup membahas peningkatan kampung kota, kemacetan dan stres transportasi, banjir dan penurunan muka tanah Jakarta, instrumen perencanaan ruang RTRW dan RDTR, serta perencanaan kota baru dan kota cerdas.",
+      "subtopics": [
+        {"id": "C04-T8-S1", "titleId": "Peningkatan kampung kota", "explanationId": "Program peningkatan kampung kota seperti KIP dan Rusunawa mengupayakan perbaikan lingkungan, rumah susun, dan fasilitas sosial bagi penduduk berpendapatan rendah. Pendekatan di tempat dipilih agar penghuni tidak tergusur. Topik ini menghubungkan geografi sosial kota dengan kebijakan perumahan.", "misconception": null},
+        {"id": "C04-T8-S2", "titleId": "Kemacetan dan stres transportasi", "explanationId": "Kemacetan Jabodetabek muncul dari dominasi kendaraan pribadi, lahan parkir yang meluas, dan keterlambatan transportasi massal. Stres transportasi menurunkan produktivitas dan kualitas udara. Analisis kemacetan menuntut data arus, aksesibilitas, dan kebijakan seperti limitasi ganjil-genap serta pengembangan MRT dan LRT.", "misconception": null},
+        {"id": "C04-T8-S3", "titleId": "Banjir dan penurunan muka tanah Jakarta", "explanationId": "Banjir Jakarta dipicu curah hujan tinggi, sungai tercemar, dan penurunan muka tanah akibat ekstraksi air tanah berlebih di Jakarta Utara. Penurunan ini memperparah rob sehingga menuntut kebijakan pipanisasi air bersih dan penanganan pesisir. Kasus ini menjadi contoh risiko lingkungan perkotaan yang menuntut solusi lintas sektor.", "misconception": null},
+        {"id": "C04-T8-S4", "titleId": "Instrumen perencanaan ruang (RTRW, RDTR)", "explanationId": "RTRW mengatur pola ruang dalam skala kota dan kabupaten, sedangkan RDTR memetakan zona kebijakan yang lebih rinci untuk penerbitan izin. Keduanya menjadi instrumen hukum pengendalian penggunaan lahan kota. Mahasiswa belajar membaca zona RDTR dan menilai kesesuaian penggunaan lahan aktual dengan rencana.", "misconception": null},
+        {"id": "C04-T8-S5", "titleId": "Perencanaan kota baru dan kota cerdas", "explanationId": "Perencanaan kota baru seperti IKN Nusantara dan konsep kota cerdas menjanjikan kota dengan infrastruktur digital dan pengelolaan berbasis data. Pengalaman global menunjukkan bahwa keberhasilan kota baru menuntut penghuni, pekerjaan, dan konektivitas, bukan hanya bangunan. Topik ini menutup mata kuliah dengan melihat arah masa depan kota Indonesia.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Pemetaan penggunaan lahan transek kota", "task": "Pilih satu transek dari CBD ke pinggiran kota, petakan penggunaan lahan dari observasi lapangan dan citra satelit, buat diagram transek, dan cocokkan hasilnya dengan model Burgess, Hoyt, atau model kota Asia Tenggara."},
+    {"title": "Analisis rank-size kota Indonesia", "task": "Ambil data penduduk 20 kota terbesar Indonesia dari BPS, hitung rasio tiap kota terhadap kota peringkat pertama, buat grafik log rank-size, dan jelaskan seberapa jauh sistem kota Indonesia menyimpang dari aturan rank-size."},
+    {"title": "Analisis kawasan sosial dengan data sensus", "task": "Gunakan data sensus tingkat kecamatan untuk menghitung indikator pendidikan, pekerjaan, dan hunian, lakukan pengelompokan kawasan sosial, dan buat peta kawasan sosial kota pilihan beserta interpretasinya."},
+    {"title": "Survei komuter Jabodetabek", "task": "Rancang survei singkat komuter di satu stasiun atau terminal, kumpulkan data asal-tujuan, moda, dan waktu tempuh, lalu analisis pola komuting dan usulkan perbaikan layanan transportasi."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan urbanisasi dan urbanisme serta berikan contoh kota Indonesia yang urbanisasi cepat namun urbanisme masih berkembang.", "type": "konsep"},
+    {"q": "Hitung rasio rank-size untuk kota kedua yang penduduknya 3 juta jiwa sedangkan kota pertama 10 juta jiwa, lalu jelaskan implikasinya terhadap dominasi kota primat.", "type": "numerik"},
+    {"q": "Bandingkan model zona konsentris Burgess dengan model kota Asia Tenggara dan uji relevansi keduanya terhadap struktur kota Jakarta.", "type": "esai"},
+    {"q": "Analisislah penyebab dan dampak sprawl perkotaan di Jabodetabek serta usulkan kebijakan pengendalian yang realistis.", "type": "esai"},
+    {"q": "Apa fungsi RDTR dalam sistem perencanaan ruang kota dan bagaimana hubungannya dengan RTRW?", "type": "konsep"}
+  ],
+  "commonMistakes": [
+    "Menghafal model kota klasik tanpa mengujinya terhadap bukti lapangan dan menganggapnya berlaku universal.",
+    "Mencampur konsep urbanisasi, urbanisme, dan urbanitas dalam satu makna.",
+    "Menganggap rank-size rule sebagai hukum pasti tanpa mempertimbangkan sejarah dan kebijakan sistem kota.",
+    "Mengabaikan ekonomi informal dalam analisis ekonomi kota sehingga gambaran kota tidak lengkap.",
+    "Mengusulkan kebijakan perkotaan tanpa membaca instrumen perencanaan seperti RTRW dan RDTR yang berlaku."
+  ],
+  "conceptualSummary": "Geografi Perkotaan membaca kota sebagai sistem yang terbentuk dari lokasi, ekonomi, dan masyarakat. Teori tempat pusat dan rank-size menjelaskan hierarki kota dengan Jakarta sebagai kota primat yang dominan, sementara model Burgess, Hoyt, dan Harris-Ullman beserta adaptasi Asia Tenggara membantu membaca struktur dalam kota. Morfologi kota Indonesia mencerminkan sejarah kolonial, kampung kota, dan megaproject baru yang menciptakan kota ganda. Dinamika metropolitan Jabodetabek menunjukkan tantangan sprawl, komuting, tata kelola lintas daerah, dan risiko lingkungan seperti banjir serta penurunan muka tanah. Keterampilan akhirnya adalah menerapkan teori secara empiris dan menerjemahkan analisis ke dalam instrumen perencanaan ruang yang berlaku.",
+  "textbooks": [
+    "Pacione, M. (2009). Urban Geography: A Global Perspective. Routledge.",
+    "Kaplan, D., Wheeler, J. and Holloway, S. (2009). Urban Geography. Wiley.",
+    "Knox, P. and McCarthy, L. (2012). Urbanization: An Introduction to Urban Geography. Pearson.",
+    "Hall, P. (2014). Cities of Tomorrow. Wiley-Blackwell."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS",
+    "Google Earth Engine",
+    "SPSS",
+    "GeoDa"
+  ],
+  "competenciesId": [
+    "Menerapkan teori perkotaan pada kota nyata",
+    "Memetakan penggunaan lahan dan kawasan sosial kota",
+    "Menganalisis dinamika pertumbuhan metropolitan",
+    "Mengevaluasi masalah kota dan kebijakannya",
+    "Menyusun laporan berorientasi perencanaan kota"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis struktur, dinamika, dan masalah kota Indonesia dengan teori perkotaan dan data spasial, serta menerjemahkannya menjadi masukan perencanaan ruang."
+}

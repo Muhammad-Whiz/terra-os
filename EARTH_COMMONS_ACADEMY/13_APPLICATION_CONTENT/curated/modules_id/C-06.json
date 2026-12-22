@@ -1,0 +1,197 @@
+{
+  "code": "C-06",
+  "title": "Economic Geography",
+  "nameId": "Geografi Ekonomi",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Geografi Ekonomi menganalisis lokasi, organisasi, dan globalisasi aktivitas ekonomi. Mata kuliah ini memperkenalkan faktor lokasi dan sistem ekonomi, lalu membahas teori lokasi klasik von Thunen, Weber, Losch, dan Hotelling, ekonomi aglomerasi dan distrik industri, serta rantai komoditas global. Bahasan dilanjutkan dengan ekonomi pertanian dan sumber daya, geografi industri Indonesia dengan kawasan industri Karawang dan Batam, jasa dan informalitas, hingga disparitas regional termasuk kesenjangan Barat-Timur Indonesia dan kawasan ekonomi khusus. Mahasiswa menghitung location quotient, mensimulasikan cincin sewa von Thunen, memetakan rantai komoditas, dan menguraikan ketimpangan regional. Kompetensi diarahkan pada kemampuan menerapkan teori lokasi pada industri nyata dan menilai kebijakan industri serta perdagangan.",
+  "deepIntroduction": "Ekonomi selalu memiliki alamat: setiap pabrik, sawah, pasar, dan pusat data berdiri di lokasi tertentu karena kalkulasi biaya, pasar, tenaga kerja, dan kebijakan. Geografi Ekonomi membedah kalkulasi tersebut mulai dari teori lokasi klasik, di mana von Thunen menjelaskan cincin penggunaan lahan di sekitar pasar dengan biaya transportasi, Weber menelusuri lokasi industri paling murah, dan Losch serta Hotelling membawa pasar dan kompetisi ke dalam model. Pada skala global, pergeseran manufaktur ke Asia membentuk pembagian kerja spasial yang menjadikan Indonesia bagian dari rantai komoditas kelapa sawit, nikel, dan garmen. Memahami logika ini berarti mampu menjelaskan mengapa kawasan industri menumpuk di pantai utara Jawa dan Batam, mengapa sawit tumbuh di Kalimantan, dan mengapa ekonomi kreatif tumbuh di kota-kota besar.\nMata kuliah ini menggabungkan teori lokasi dengan ekonomi aglomerasi Marshall dan Jacob, pendekatan jaringan produksi global, serta analisis disparitas regional. Mahasiswa berlatih menghitung location quotient dari data ekonomi provinsi, mensimulasikan cincin sewa von Thunen, memetakan kawasan industri Indonesia, dan menganalisis ketimpangan Barat-Timur dengan indeks ketimpangan. Kasus Indonesia yang kaya, mulai dari kawasan industri Jabotabek dan Kepulauan Riau, politik beras dan ketahanan pangan, hingga kebijakan kawasan ekonomi khusus dan poros pembangunan, membuat setiap teori dapat diuji pada bukti nyata. Sasaran akhirnya adalah kemampuan menilai kebijakan industri, perdagangan, dan pemerataan dengan kerangka ekonomi-geografi yang solid.",
+  "objectivesId": [
+    "Menjelaskan faktor lokasi dan struktur sektor ekonomi dari primer hingga kuarter",
+    "Menerapkan teori lokasi klasik von Thunen, Weber, Losch, dan Hotelling",
+    "Menganalisis ekonomi aglomerasi, distrik industri, dan kebijakan klaster",
+    "Memetakan rantai komoditas global dan posisi Indonesia di dalamnya",
+    "Mengukur struktur ekonomi regional dengan location quotient dan indeks ketimpangan",
+    "Mengevaluasi kebijakan industri, kawasan ekonomi khusus, dan pemerataan wilayah"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Ekonomi Dasar"
+  ],
+  "conceptsId": [
+    {"term": "Location quotient", "en": "Location quotient", "def": "Rasio yang membandingkan konsentrasi sektor suatu wilayah terhadap konsentrasi nasional untuk mengidentifikasi spesialisasi dan basis ekonomi regional."},
+    {"term": "Ekonomi aglomerasi", "en": "Agglomeration economy", "def": "Manfaat yang muncul dari konsentrasi aktivitas ekonomi di satu lokasi, seperti pasar tenaga kerja besar, berbagi infrastruktur, dan penyebaran pengetahuan."},
+    {"term": "Rantai komoditas", "en": "Commodity chain", "def": "Rangkaian proses dari bahan mentah hingga produk akhir yang menghubungkan produksi di berbagai negara dengan distribusi konsumsi global."},
+    {"term": "Bid-rent", "en": "Bid-rent", "def": "Kemauan pengguna lahan untuk membayar sewa pada jarak tertentu dari pusat, yang menjelaskan gradien penggunaan lahan kota dan pedesaan."},
+    {"term": "Industri footloose", "en": "Footloose industry", "def": "Industri yang lokasinya tidak terikat biaya transportasi atau bahan mentah, misalnya jasa digital dan industri elektronik ringan, sehingga sangat responsif terhadap insentif."},
+    {"term": "Sektor informal", "en": "Informal sector", "def": "Sektor ekonomi yang beroperasi di luar registrasi dan perlindungan formal, mendominasi pekerjaan kota di negara berkembang termasuk Indonesia."},
+    {"term": "Ekonomi kreatif", "en": "Creative economy", "def": "Sektor yang mengandalkan ide, keterampilan, dan budaya untuk menghasilkan nilai ekonomi, seperti kerajinan, fesyen, film, dan aplikasi digital."},
+    {"term": "Pembagian kerja spasial", "en": "Spatial division of labour", "def": "Pemecahan proses produksi ke berbagai wilayah sesuai keunggulan biaya, tenaga kerja, dan regulasi, menghasilkan fungsionalisasi ruang ekonomi."},
+    {"term": "Kawasan industri", "en": "Industrial estate", "def": "Kawasan terencana dengan infrastruktur dan layanan bersama untuk menghimpun pabrik, seperti KIIC Karawang dan kawasan Batam."},
+    {"term": "Kawasan ekonomi khusus", "en": "Special economic zone", "def": "Kawasan dengan insentif fiskal dan regulasi khusus untuk menarik investasi, seperti KEK Sei Mangkei, KEK Mandalika, dan KEK Galang Batang."}
+  ],
+  "theoriesId": [
+    "Negara Terisolasi von Thunen",
+    "Teori Lokasi Biaya Terendah Weber",
+    "Teori Wilayah Pasar Losch",
+    "Model Pasar Linear Hotelling",
+    "Teori Pola Pertumbuhan Perroux",
+    "Pendekatan Jaringan Produksi Global"
+  ],
+  "applicationsId": [
+    "Studi basis ekonomi regional",
+    "Analisis kelayakan lokasi industri",
+    "Pemetaan rantai komoditas",
+    "Diagnostik ketimpangan ekonomi provinsi"
+  ],
+  "indonesiaExamples": [
+    {"title": "Kawasan industri Karawang dan Batam", "location": "Karawang (Jawa Barat) dan Batam (Kepulauan Riau)", "detail": "Karawang menjadi kawasan manufaktur besar di koridor pantai utara Jawa dengan pabrik otomotif dan komponen, sementara Batam berkembang sebagai kawasan industri bebas fiskal yang terhubung dengan Singapura. Keduanya memperlihatkan strategi lokasi industri yang menumpu pada akses pasar dan logistik."},
+    {"title": "Rantai komoditas kelapa sawit", "location": "Sumatera dan Kalimantan, terutama Riau", "detail": "Indonesia menjadi produsen minyak sawit terbesar dunia dengan rantai dari petani plasma dan swadaya hingga pabrik CPO dan ekspor ke pasar Asia, Afrika, dan Eropa. Kasus ini menjadi contoh rantai komoditas lengkap beserta isu sertifikasi dan dampak lingkungan."},
+    {"title": "Kawasan ekonomi khusus (KEK)", "location": "Antara lain KEK Sei Mangkei (Sumatera Utara), KEK Mandalika (NTB), KEK Galang Batang (Riau)", "detail": "KEK dirancang dengan insentif fiskal dan regulasi khusus untuk menarik investasi ke luar Jawa. KEK Sei Mangkei menumpu industri kelapa sawit, Mandalika pada pariwisata, dan Galang Batang pada pengolahan pasir besi nikel."},
+    {"title": "Ketimpangan ekonomi Barat-Timur Indonesia", "location": "Jawa versus wilayah timur Indonesia", "detail": "Kontribusi Jawa terhadap PDB nasional jauh melebihi wilayah timur, memperlihatkan kesenjangan ekonomi antarwilayah yang menjadi dasar kebijakan poros pembangunan dan pemerataan. Analisis location quotient dan indeks ketimpangan dipakai untuk memantau dinamika ini."}
+  ],
+  "internationalExample": "Perpindahan manufaktur dunia dari Amerika Serikat dan Jepang ke negara-negara Asia seperti Tiongkok, Vietnam, dan Bangladesh pada dekade terakhir memperlihatkan global shift dalam pembagian kerja spasial. Kasus rantai nilai elektronik Asia Timur, di mana komponen diproduksi di banyak negara lalu dirakit di Vietnam dan Tiongkok, menjadi contoh klasik jaringan produksi global.",
+  "topics": [
+    {
+      "topic_id": "C06-T1",
+      "titleId": "Ruang Lingkup dan Pendekatan",
+      "introId": "Topik pembuka menjelaskan geografi ekonomi sebagai ekonomi spasial, faktor lokasi aktivitas ekonomi, sistem ekonomi dan tingkat pembangunan, klasifikasi sektor primer hingga kuarter, serta pendekatan perilaku dan kelembagaan.",
+      "subtopics": [
+        {"id": "C06-T1-S1", "titleId": "Geografi ekonomi sebagai ekonomi spasial", "explanationId": "Geografi ekonomi menanyakan di mana aktivitas ekonomi terjadi, mengapa di sana, dan bagaimana keterkaitannya antarwilayah. Pendekatannya memandang ekonomi sebagai proses yang tertanam dalam ruang dan masyarakat, bukan matematika murni. Kerangka ini menjadi dasar seluruh teori lokasi yang dipelajari kemudian.", "misconception": null},
+        {"id": "C06-T1-S2", "titleId": "Faktor lokasi aktivitas ekonomi", "explanationId": "Faktor lokasi mencakup bahan mentah, tenaga kerja, pasar, transportasi, modal, teknologi, dan kebijakan pemerintah. Bobot faktor berbeda menurut jenis industri, misalnya industri berat mengikuti bahan mentah sementara industri teknologi mengikuti talenta. Analisis faktor lokasi menjadi alat untuk menjelaskan dan memprediksi pemilihan lokasi usaha.", "misconception": null},
+        {"id": "C06-T1-S3", "titleId": "Sistem ekonomi dan tingkat pembangunan", "explanationId": "Sistem ekonomi pasar, komando, dan campuran mengatur cara alokasi sumber daya, sementara tingkat pembangunan menentukan struktur ekonomi suatu wilayah. Wilayah dengan ekonomi agraris memiliki pola lokasi berbeda daripada wilayah berbasis jasa. Pemahaman konteks ini penting agar teori lokasi dipakai sesuai kondisi wilayah.", "misconception": null},
+        {"id": "C06-T1-S4", "titleId": "Sektor primer, sekunder, tersier, kuarter", "explanationId": "Klasifikasi sektor membagi ekonomi menjadi ekstraksi sumber daya, manufaktur, jasa, dan pengetahuan informasi. Struktur sektor berubah seiring pembangunan: porsi pertanian menurun dan jasa meningkat. Di Indonesia struktur ini terlihat dari kontribusi sektor ke PDB tiap provinsi yang menjadi bahan latihan location quotient.", "misconception": null},
+        {"id": "C06-T1-S5", "titleId": "Pendekatan perilaku dan kelembagaan", "explanationId": "Pendekatan perilaku menekankan bahwa keputusan lokasi dipengaruhi informasi terbatas dan preferensi pengambil keputusan, bukan kalkulasi rasional penuh. Pendekatan kelembagaan menambahkan peran budaya, jaringan, dan regulasi dalam membentuk peta ekonomi. Kedua pendekatan melengkapi teori klasik yang terlalu abstrak untuk realitas Indonesia.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T2",
+      "titleId": "Teori Lokasi Klasik",
+      "introId": "Topik inti ini mengajarkan cincin pertanian von Thunen, lokasi industri Weber dengan isodapan, analisis wilayah pasar Losch, kompetisi spasial Hotelling, serta perluasan bid-rent Alonso.",
+      "subtopics": [
+        {"id": "C06-T2-S1", "titleId": "Cincin pertanian von Thunen", "explanationId": "von Thunen menjelaskan pola penggunaan lahan di sekitar pasar terpusat melalui biaya transportasi dan intensitas produk: produk mudah rusak dan intensif berada dekat pasar, sementara tanaman ekstensif berada jauh. Modelnya menghasilkan cincin konsentris yang dapat disimulasikan. Meskipun idealis, logika bid-rent-nya terlihat nyata pada pola hortikultura pinggiran kota Indonesia.", "misconception": null},
+        {"id": "C06-T2-S2", "titleId": "Lokasi industri Weber dan isodapan", "explanationId": "Weber mencari titik lokasi industri biaya terendah dengan memimbangkan biaya transportasi bahan mentah dan produk, lalu menambah faktor tenaga kerja dan aglomerasi melalui isodapan. Konsep material index menjelaskan industri berorientasi bahan mentah atau pasar. Model ini berguna untuk industri berat seperti pengolahan nikel di Sulawesi yang mengikuti lokasi tambang.", "misconception": null},
+        {"id": "C06-T2-S3", "titleId": "Analisis wilayah pasar Losch", "explanationId": "Losch membangun teori lokasi dari sisi permintaan dengan wilayah pasar heksagonal yang saling menumpuk membentuk jaringan ekonomi. Pendekatannya menunjukkan bahwa ukuran pasar menentukan viabilitas lokasi usaha. Logika ini memperkaya teori tempat pusat dan relevan untuk membaca distribusi pasar di wilayah pedesaan Indonesia.", "misconception": null},
+        {"id": "C06-T2-S4", "titleId": "Kompetisi spasial Hotelling", "explanationId": "Model Hotelling menunjukkan dua penjual pada garis pasar akan saling bergerak mendekat untuk membagi pasar, menjelaskan kecenderungan konsentrasi kompetitor. Fenomena ini terlihat pada gerai waralaba yang berdampingan di jalan yang sama. Model ini menjadi dasar ekonomi lokasi kompetitif dan perencanaan retail.", "misconception": null},
+        {"id": "C06-T2-S5", "titleId": "Perluasan bid-rent Alonso", "explanationId": "Alonso memperluas bid-rent ke wilayah perkotaan dengan menunjukkan bahwa kegunaan yang menghasilkan keuntungan tertinggi akan memenangkan kompetisi lahan dekat pusat. Hasilnya adalah gradien kepadatan dan harga lahan dari CBD ke pinggiran. Model ini menghubungkan teori ekonomi lokasi dengan geografi perkotaan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T3",
+      "titleId": "Aglomerasi dan Distrik Industri",
+      "introId": "Topik ini membahas ekonomi aglomerasi Marshall dan Jacob, distrik industri dan klaster, ruang industri baru, kawasan industri Indonesia, serta kebijakan klaster di Indonesia.",
+      "subtopics": [
+        {"id": "C06-T3-S1", "titleId": "Ekonomi aglomerasi Marshall dan Jacob", "explanationId": "Ekonomi aglomerasi Marshall muncul dari spesialisasi dalam satu industri melalui pool tenaga kerja dan pemasok, sedangkan Jacob menekankan keberagaman industri lintas sektor yang memicu inovasi. Kedua logika ini menjelaskan mengapa aktivitas menumpuk di lokasi tertentu. Distrik industri seperti di Jepara dan Tegal menunjukkan aglomerasi spesialisasi di Indonesia.", "misconception": null},
+        {"id": "C06-T3-S2", "titleId": "Distrik industri dan klaster", "explanationId": "Distrik industri adalah konsentrasi usaha kecil dan menengah yang saling terkait dalam satu rantai produksi dan budaya kerja lokal. Klaster menjadi konsep kebijakan untuk memperkuat keterkaitan, inovasi, dan daya saing distrik. Analisisnya menghubungkan ekonomi lokal dengan strategi pengembangan regional.", "misconception": null},
+        {"id": "C06-T3-S3", "titleId": "Ruang industri baru", "explanationId": "Ruang industri baru merujuk konsentrasi produksi fleksibel pascaindustri seperti kawasan teknologi dan industrial park yang menuntut jaringan inovasi. Formasi ini berbeda dari pabrik Fordis yang monolitik. Contohnya terlihat pada kawasan teknologi informasi di kota-kota besar dan kawasan elektronik Asia Timur.", "misconception": null},
+        {"id": "C06-T3-S4", "titleId": "Kawasan industri Indonesia", "explanationId": "Kawasan industri Indonesia tersebar dari Jabotabek dan Karawang hingga Batam, Morowali, dan Cilegon, dengan dukungan infrastruktur dan insentif dari pemerintah. Penempatan mengikuti logika pasar, pelabuhan, dan sumber daya. Kasus kawasan pengolahan nikel Morowali memperlihatkan aglomerasi berbasis sumber daya yang menarik investasi Tiongkok.", "misconception": null},
+        {"id": "C06-T3-S5", "titleId": "Kebijakan klaster Indonesia", "explanationId": "Kebijakan klaster di Indonesia berupaya memperkuat keterkaitan industri kecil-menengah dengan industri besar melalui penyediaan infrastruktur, akses pembiayaan, dan konsolidasi pasar. Contohnya klaster meubel Jepara dan tekstil Pekalongan. Evaluasi kebijakan menuntut analisis keterkaitan riil antaraktor, bukan sekadar promosi.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T4",
+      "titleId": "Globalisasi dan Rantai Komoditas",
+      "introId": "Topik ini membahas global shift manufaktur, analisis rantai komoditas dan GVC, jaringan produksi global, peran Indonesia pada sawit, nikel, dan garmen, serta blok perdagangan dan logistik.",
+      "subtopics": [
+        {"id": "C06-T4-S1", "titleId": "Global shift manufaktur", "explanationId": "Global shift merujuk pergeseran pusat manufaktur dunia dari Amerika Utara dan Eropa ke Asia Timur dan Asia Tenggara sejak 1970-an, didorong biaya tenaga kerja dan liberalisasi. Pergeseran ini mengubah peta ekonomi dunia dan menjadikan Indonesia bagian dari produksi global. Memahaminya penting untuk menilai peluang dan risiko integrasi ekonomi Indonesia.", "misconception": null},
+        {"id": "C06-T4-S2", "titleId": "Analisis rantai komoditas dan GVC", "explanationId": "Rantai komoditas dan global value chain memetakan tahapan produksi dari bahan mentah hingga retail beserta pembagian nilai pada tiap tahap. Analisisnya mengungkap siapa memegang nilai tambah tertinggi, biasanya di jaringan desain dan merek. Metode ini menjadi alat utama memahami posisi negara berkembang dalam ekonomi global.", "misconception": null},
+        {"id": "C06-T4-S3", "titleId": "Jaringan produksi global", "explanationId": "Pendekatan global production networks memperkaya analisis GVC dengan menelusuri hubungan kelembagaan, pembelajaran, dan pemindahan nilai antaraktor di berbagai negara. Pendekatan ini melihat jaringan sebagai sosial, bukan hanya rantai teknis. Aplikasinya penting untuk memahami bagaimana lokasi naik kelas di rantai global.", "misconception": null},
+        {"id": "C06-T4-S4", "titleId": "Peran Indonesia: sawit, nikel, garmen", "explanationId": "Indonesia berada di rantai global sebagai produsen bahan utama sawit dan nikel dengan nilai tambah domestik yang masih bisa ditingkatkan, serta sebagai basis manufaktur garmen untuk pasar global. Kebijakan downstream nikel menjadi upaya naik kelas di rantai nilai. Kasus ini mengajarkan perbedaan posisi sebagai penyedia bahan versus pengolahan.", "misconception": null},
+        {"id": "C06-T4-S5", "titleId": "Blok perdagangan dan logistik", "explanationId": "Blok perdagangan seperti ASEAN, RCEP, dan CPTPP membentuk arus barang dan investasi dengan menurunkan hambatan tarif, sementara infrastruktur logistik menentukan biaya akses pasar. Integrasi ASEAN membuka pasar besar bagi produk Indonesia namun juga meningkatkan kompetisi. Analisis logistik menautkan geografi ekonomi dengan geografi transportasi.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T5",
+      "titleId": "Pertanian dan Ekonomi Sumber Daya",
+      "introId": "Topik ini membahas ekonomi perkebunan Indonesia, ketahanan pangan dan politik beras, frontir tambang dan sumber daya, produksi kecil versus perkebunan besar, serta perubahan agraria dalam ekonomi global.",
+      "subtopics": [
+        {"id": "C06-T5-S1", "titleId": "Ekonomi perkebunan Indonesia", "explanationId": "Perkebunan menjadi tulang punggung ekspor Indonesia sejak era kolonial dengan produk sawit, karet, kopi, dan kakao yang menghubungkan Sumatera dan Kalimantan dengan pasar global. Struktur perkebunan membentuk geografi wilayah seperti Sumatera Timur. Analisisnya menghubungkan sejarah kolonial dengan ekonomi global saat ini.", "misconception": null},
+        {"id": "C06-T5-S2", "titleId": "Ketahanan pangan dan politik beras", "explanationId": "Politik beras Indonesia melibatkan target swasembada, harga rata-rata, cadangan Bulog, dan subsidi input yang memengaruhi pola tanam dan pasar. Ketahanan pangan menjadi isu nasional yang menjadikan geografi produksi sawah sangat strategis. Kasus ini memperlihatkan bagaimana kebijakan membentuk lokasi dan intensifikasi pertanian.", "misconception": null},
+        {"id": "C06-T5-S3", "titleId": "Frontir tambang dan sumber daya", "explanationId": "Ekspansi tambang batu bara di Kalimantan dan nikel di Sulawesi membentuk frontir sumber daya dengan infrastruktur, ekspatriat, dan konflik lahan. Kasus Morowali dan Halmahera menunjukkan pola lokasi industri pengolahan mengikuti tambang. Frontir ini menghadirkan pertumbuhan ekonomi sekaligus isu lingkungan dan tenurial.", "misconception": null},
+        {"id": "C06-T5-S4", "titleId": "Produksi kecil versus perkebunan besar", "explanationId": "Geografi pertanian Indonesia memperlihatkan dualisme antara petani kecil swadaya dan perkebunan besar korporat, baik di sawit, karet, maupun kopi. Kedua bentuk produksi memiliki akses pasar, teknologi, dan nilai tambah yang berbeda. Analisisnya mengungkap ketimpangan distribusi manfaat di dalam rantai komoditas.", "misconception": null},
+        {"id": "C06-T5-S5", "titleId": "Perubahan agraria dalam ekonomi global", "explanationId": "Integrasi ekonomi global mengubah agraria Indonesia melalui lahan investasi, kontrak produksi, dan sertifikasi seperti ISPO dan RSPO. Perubahan ini membawa pedagang global ke dalam relasi lokal petani. Topik ini menautkan geografi ekonomi dengan geografi pertanian dan politik lingkungan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T6",
+      "titleId": "Geografi Industri Indonesia",
+      "introId": "Topik ini membedah koridor manufaktur Jawa, kawasan industri Karawang dan Batam, industri padat karya dan berat, debat deindustrialisasi, serta pola investasi asing di Indonesia.",
+      "subtopics": [
+        {"id": "C06-T6-S1", "titleId": "Koridor manufaktur Jawa", "explanationId": "Koridor pantai utara Jawa dari Jabotabek hingga Cikampek menjadi jantung manufaktur Indonesia dengan akses pasar besar, pelabuhan Tanjung Priok, dan jalan tol. Konsentrasi ini menciptakan ekonomi aglomerasi namun juga ketimpangan antarwilayah. Analisisnya memperlihatkan keunggulan dan biaya konsentrasi di satu wilayah.", "misconception": null},
+        {"id": "C06-T6-S2", "titleId": "Kawasan industri: Karawang, Batam", "explanationId": "KIIC Karawang menampung pabrik otomotif dan komponen dengan jaringan pemasok padat, sedangkan Batam berkembang sebagai kawasan bebas fiskal yang terhubung dengan Singapura untuk elektronik dan galangan. Keduanya menunjukkan dua model kawasan industri berbeda berbasis pasar domestik dan integrasi regional.", "misconception": null},
+        {"id": "C06-T6-S3", "titleId": "Industri padat karya dan industri berat", "explanationId": "Industri padat karya seperti garmen dan sepatu menyerap tenaga kerja besar namun tergesa kompetisi negara Asia lain, sementara industri berat seperti baja dan smelter nikel menuntut modal besar dan infrastruktur. Struktur keduanya menentukan pola lokasi dan dampak tenaga kerja berbeda. Pemahaman ini penting untuk menilai kebijakan industrialisasi Indonesia.", "misconception": null},
+        {"id": "C06-T6-S4", "titleId": "Debat deindustrialisasi", "explanationId": "Debat deindustrialisasi Indonesia menyentuh fenomena porsi manufaktur terhadap PDB yang menurun lebih awal daripada negara yang sukses industrialisasi, dipicu lemahnya industri padat karya dan dominasi komoditas. Perdebatan ini menantang mahasiswa menimbang bukti statistik dan kebijakan naik kelas industri. Kasus ini menjadikan geografi industri terhubung dengan pembangunan nasional.", "misconception": null},
+        {"id": "C06-T6-S5", "titleId": "Pola investasi asing", "explanationId": "Investasi asing langsung ke Indonesia terkonsentrasi di manufaktur Jawa dan sektor sumber daya di Sulawesi serta Kalimantan, dengan Tiongkok, Singapura, dan Jepang sebagai sumber utama. Pola ini mengikuti logika lokasi: pasar, sumber daya, dan insentif. Analisisnya menghubungkan geografi ekonomi dengan kebijakan investasi.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T7",
+      "titleId": "Jasa dan Informalitas",
+      "introId": "Topik ini membahas jasa produser dan ritel, e-commerce dan geografi logistik, sektor informal kota Indonesia, pengembangan ekonomi kreatif, serta pariwisata sebagai ekspor jasa.",
+      "subtopics": [
+        {"id": "C06-T7-S1", "titleId": "Jasa produser dan ritel", "explanationId": "Jasa produser seperti keuangan, hukum, dan desain menopang ekonomi modern dan terkonsentrasi di kota besar, sementara ritel tersebar mengikuti pasar konsumsi. Struktur ini menciptakan hierarki pusat jasa antarkota, dengan Jakarta sebagai pusat jasa produser nasional. Analisisnya menautkan geografi ekonomi dengan sistem kota.", "misconception": null},
+        {"id": "C06-T7-S2", "titleId": "E-commerce dan geografi logistik", "explanationId": "E-commerce mengubah geografi ritel dengan menghubungkan konsumen ke gudang dan kurir, memunculkan ekonomi logistik gigien seperti marketplace dan ekspedisi lokal. Pergeseran ini mengubah kebutuhan lahan gudang dan aksesibilitas kota kecil. Kasusnya memperlihatkan transformasi jasa di era digital yang berdampak pada lapangan kerja dan ruang.", "misconception": null},
+        {"id": "C06-T7-S3", "titleId": "Sektor informal kota Indonesia", "explanationId": "Sektor informal seperti pedagang kaki lima, angkot, jasa kecil, dan usaha rumahan menyumbang pekerjaan besar di kota-kota Indonesia. Aktivitas ini menyediakan nafkah luas namun sering tidak terlindungi regulasi. Analisisnya menuntut pengakuan bahwa ekonomi kota Indonesia dibangun di atas lapisan informal yang kuat.", "misconception": null},
+        {"id": "C06-T7-S4", "titleId": "Pengembangan ekonomi kreatif", "explanationId": "Ekonomi kreatif Indonesia mencakup fesyen, kerajinan, film, musik, dan aplikasi digital dengan pusat di kota besar dan kota budaya seperti Bandung. Pendukungnya bergantung pada talenta, komunitas, dan akses pasar digital. Kebijakan ekonomi kreatif menautkan geografi ekonomi dengan budaya dan kota.", "misconception": null},
+        {"id": "C06-T7-S5", "titleId": "Pariwisata sebagai ekspor jasa", "explanationId": "Pariwisata merupakan ekspor jasa yang menghasilkan devisa dengan menghadirkan konsumen ke lokasi produksi, berbeda dari ekspor barang yang berpindah. Bali dan Labuan Bajo memperlihatkan cara pariwisata menjadi motor ekonomi lokal. Topik ini menjembatani geografi ekonomi dengan geografi pariwisata.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C06-T8",
+      "titleId": "Disparitas Regional",
+      "introId": "Topik penutup membahas kesenjangan Barat-Timur Indonesia, debat konvergensi dan divergensi, pengukuran ketimpangan regional, kebijakan poros pembangunan wilayah, serta kawasan ekonomi khusus.",
+      "subtopics": [
+        {"id": "C06-T8-S1", "titleId": "Kesenjangan ekonomi Barat-Timur Indonesia", "explanationId": "Kesenjangan ekonomi antara Jawa-Sumatera dan wilayah timur Indonesia dipicu konsentrasi infrastruktur, industri, dan penduduk di barat. Kebijakan poros pembangunan dan IKN berupaya menggeser gravitasi ekonomi. Kasus ini menjadi bahan aplikasi utama analisis disparitas regional.", "misconception": null},
+        {"id": "C06-T8-S2", "titleId": "Debat konvergensi dan divergensi", "explanationId": "Debat konvergensi menyatakan wilayah miskin tumbuh lebih cepat sehingga mendekati wilayah kaya, sedangkan divergensi menunjukkan justru pemimpin semakin unggul melalui efek aglomerasi. Bukti empiris Indonesia bercampur: beberapa provinsi mengejar, konsentrasi Jabotabek tetap kuat. Memahami debat ini penting untuk menilai kebijakan pemerataan secara kritis.", "misconception": null},
+        {"id": "C06-T8-S3", "titleId": "Pengukuran ketimpangan regional", "explanationId": "Ketimpangan regional diukur dengan koefisien Gini antarwilayah, indeks Williamson, rasio PDB per kapita provinsi, dan dekomposisi Theil. Metode ini mengungkap sumber ketimpangan antarwilayah atau antarsektor. Mahasiswa berlatih menghitung dan membaca indeks ini dari data ekonomi provinsi.", "misconception": null},
+        {"id": "C06-T8-S4", "titleId": "Kebijakan poros pembangunan wilayah", "explanationId": "Kebijakan poros pembangunan dan kawasan industri berupaya menciptakan pusat pertumbuhan di luar Jawa dengan membangun infrastruktur strategis dan kawasan ekonomi khusus. Contohnya poros Sumatera, Kalimantan, Sulawesi, dan Papua dalam perencanaan nasional. Evaluasi kebijakan menuntut pembacaan keterkaitan nyata antarpusat pertumbuhan.", "misconception": null},
+        {"id": "C06-T8-S5", "titleId": "Kawasan ekonomi khusus", "explanationId": "Kawasan ekonomi khusus menawarkan insentif fiskal, regulasi khusus, dan infrastruktur untuk menarik investasi di lokasi strategis luar Jawa. Contoh KEK Sei Mangkei, Mandalika, dan Galang Batang menunjukkan pendekatan berbasis sektor. Evaluasi KEK menuntut penilaian capaian investasi riil dan dampak lokalnya.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Menghitung location quotient provinsi", "task": "Gunakan data PDRB provinsi dari BPS untuk menghitung location quotient tiap sektor di dua provinsi, identifikasi sektor basis masing-masing, dan jelaskan implikasi spesialisasi ekonomi tersebut bagi kebijakan daerah."},
+    {"title": "Simulasi cincin sewa von Thunen", "task": "Bangun simulasi cincin penggunaan lahan di spreadsheet dengan asumsi harga pasar, biaya transportasi, dan intensitas produk, lalu ubah biaya transportasi dan lihat bagaimana cincin bergeser serta hubungkan dengan pola hortikultura pinggiran kota Indonesia."},
+    {"title": "Memetakan kawasan industri Indonesia", "task": "Petakan lokasi kawasan industri utama Indonesia di QGIS bersama pelabuhan dan jalan tol, analisis pola penempatannya, dan evaluasi kesesuaian dengan teori lokasi Weber."},
+    {"title": "Dekomposisi ketimpangan regional", "task": "Hitung rasio PDB per kapita provinsi dan indeks Williamson dari data BPS untuk satu periode, dekomposisi ketimpangan antarwilayah, dan diskusikan sumber utama disparitas nasional."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan logika cincin sewa von Thunen dan berikan contoh pola penggunaan lahan di Indonesia yang dapat dijelaskan dengan model tersebut.", "type": "konsep"},
+    {"q": "Sebuah sektor menyumbang 25 persen PDRB provinsi sedangkan rasio nasionalnya 10 persen. Hitung location quotient-nya dan jelaskan artinya bagi basis ekonomi provinsi.", "type": "numerik"},
+    {"q": "Analisislah posisi Indonesia dalam rantai nilai global sawit dan nikel beserta strategi naik kelas yang dapat ditempuhnya.", "type": "esai"},
+    {"q": "Bandingkan logika aglomerasi Marshall dengan Jacob dan tunjukkan contoh klaster Indonesia yang mencerminkan masing-masing logika.", "type": "konsep"},
+    {"q": "Evaluasilah kebijakan kawasan ekonomi khusus sebagai instrumen pemerataan ekonomi luar Jawa dari sisi capaian dan risikonya.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menerapkan teori lokasi klasik tanpa mengadaptasi asumsi pasar dan transportasi terhadap konteks Indonesia.",
+    "Menghitung location quotient dengan denominasi yang salah sehingga sektor basis teridentifikasi keliru.",
+    "Menganggap rantai komoditas berhenti di produksi mentah tanpa melihat tahapan naik kelas pengolahan.",
+    "Mengukur ketimpangan regional hanya dengan rasio kasar tanpa indeks yang mempertimbangkan populasi.",
+    "Menganggap kawasan industri dan KEK otomatis menyebar pembangunan tanpa memeriksa keterkaitan lokal."
+  ],
+  "conceptualSummary": "Geografi Ekonomi menjelaskan bahwa setiap aktivitas ekonomi memiliki logika lokasi yang dapat dianalisis secara sistematis. Teori von Thunen, Weber, Losch, dan Hotelling menyediakan kerangka biaya, pasar, dan kompetisi, sementara ekonomi aglomerasi menjelaskan konsentrasi dan klaster industri. Globalisasi menghubungkan lokasi lokal ke rantai nilai global, dengan Indonesia berperan besar pada sawit, nikel, dan manufaktur garmen namun berhadapan dengan tantangan naik kelas. Struktur ekonomi regional dapat diukur dengan location quotient dan indeks ketimpangan yang mengungkap kesenjangan Barat-Timur Indonesia. Kebijakan industri dan pemerataan, dari kawasan industri hingga KEK, harus dinilai dengan bukti keterkaitan riil, bukan hanya insentif di atas kertas.",
+  "textbooks": [
+    "Coe, N., Kelly, P. and Yeung, H. (2013). Economic Geography: A Contemporary Introduction. Wiley-Blackwell.",
+    "Knox, P. and Agnew, J. with McCarthy, L. (2014). The Geography of the World Economy. Routledge.",
+    "Dicken, P. (2015). Global Shift: Mapping the Changing Contours of the World Economy. Guilford Press.",
+    "Massey, D. (1995). Spatial Divisions of Labour. Macmillan.",
+    "Hill, H. (1996). The Indonesian Economy Since Independence. Oxford University Press."
+  ],
+  "software": [
+    "QGIS",
+    "Excel",
+    "R",
+    "GeoDa"
+  ],
+  "competenciesId": [
+    "Menerapkan teori lokasi pada industri nyata",
+    "Mengkuantifikasi struktur ekonomi regional",
+    "Memetakan keterkaitan ekonomi global-lokal",
+    "Mendiagnosis disparitas wilayah",
+    "Menilai kebijakan industri dan perdagangan"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis lokasi dan organisasi aktivitas ekonomi dengan teori lokasi dan data regional, serta menilai kebijakan industri, komoditas, dan pemerataan wilayah secara kritis."
+}

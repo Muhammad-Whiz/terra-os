@@ -1,0 +1,405 @@
+{
+  "code": "F-08",
+  "title": "WebGIS and Geospatial Services (WebGIS dan Layanan Geospasial)",
+  "nameId": "WebGIS dan Layanan Geospasial",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 6-7",
+  "credits": "3 SKS",
+  "descriptionId": "Informasi geografis kini semakin banyak dikonsumsi melalui web, dan mata kuliah ini mengajarkan penyajiannya sebagai layanan. Materi dibuka dengan arsitektur web GIS: model client-server, client tipis versus tebal, piramida tile, caching, dan vector tiles. Standar OGC (WMS, WFS, WCS, WMTS) dipelajari dan dipraktikkan, disusul administrasi GeoServer yang praktis, publikasi layer, dan penataan gaya dengan SLD. Pemetaan web ringan dengan Leaflet dan MapLibre dibangun dari data Indonesia nyata, disusul panduan platform GIS awan seperti Google Earth Engine, ArcGIS Online, dan QGIS Cloud. Data geospasial crowdsourcing diteliti melalui OpenStreetMap, komunitas pemetaan Indonesia, dan Tasking Manager. Mata kuliah ditutup dengan geoportal pemerintah (InaGeoportal dan portal daerah) serta dasbor geospasial waktu nyata.",
+  "deepIntroduction": "Era desktop telah bergeser ke era layanan: pengguna tidak lagi menyimpan berkas shapefile, melainkan memuat lapisan dari URL yang selalu mutakhir. Mata kuliah ini membangun pemahaman arsitektur yang menopang pergeseran itu, dari model client-server dan pembagian kerja antara client tipis yang menyajikan dan server yang menghitung, hingga piramida tile dan vector tiles yang membuat peta web terasa cepat di jaringan Indonesia yang bervariasi. Standar OGC diposisikan sebagai bahasa bersama: WMS untuk gambar peta, WFS untuk fitur, WCS untuk cakupan raster, dan WMTS untuk tile terkatalogkan, semuanya dapat diuji interoperabilitasnya dengan klien apa pun termasuk QGIS.\n\nPraktik berjalan berlapis: mahasiswa mengelola GeoServer, menerbitkan layer dari basis data PostGIS, menata gaya dengan SLD, lalu membangun peta web ringan dengan Leaflet dan MapLibre dari data resmi seperti statistik desa BPS dan data kelembagaan daerah. Konteks kemanusiaan dan komunitas dimasukkan melalui OpenStreetMap, komunitas pemetaan Indonesia, dan Tasking Manager yang mengoordinasikan ribuan mapper sukarelawan saat bencana. Perbandingan platform awan, termasuk konsep Google Earth Engine untuk komputasi raster global, ArcGIS Online, dan QGIS Cloud, dilengkapi pertimbangan biaya dan kedaulatan data. Puncaknya adalah memahami geoportal sebagai wajah publik SDI: InaGeoportal di tingkat nasional, portal daerah di tingkat provinsi dan kabupaten, serta dasbor waktu nyata seperti yang dipakai pemantauan bencana, dengan mutu layanan dan metadata sebagai standar penerimaan.",
+  "objectivesId": [
+    "Menjelaskan arsitektur web GIS dan penyajian berbasis tile",
+    "Menerbitkan dan mengonsumsi layanan OGC (WMS, WFS, WMTS)",
+    "Mengelola GeoServer dan menata gaya layanan dengan SLD",
+    "Membangun peta web ringan dengan Leaflet/MapLibre",
+    "Menilai mutu data crowdsourcing OSM dan geoportal nasional"
+  ],
+  "prerequisitesId": [
+    "Dasar Pemrograman Web (Web Programming Basics)",
+    "Pengantar SIG (Introduction to GIS)"
+  ],
+  "conceptsId": [
+    {
+      "term": "Arsitektur client-server",
+      "en": "client-server architecture",
+      "def": "Pola pembagian kerja web GIS di mana client meminta dan menyajikan, sedangkan server menyimpan, mengolah, dan melayani data spasial."
+    },
+    {
+      "term": "Piramida tile",
+      "en": "tile pyramid",
+      "def": "Susunan tile peta pada level zoom yang menggandakan jumlah tile per level sehingga peta web dapat dimuat cepat per wilayah yang terlihat."
+    },
+    {
+      "term": "WMS/WFS/WMTS",
+      "en": "WMS/WFS/WMTS",
+      "def": "Standar layanan OGC: WMS menyajikan gambar peta, WFS menyajikan fitur vektor yang dapat diolah, WMTS menyajikan tile peta yang dikatalogkan."
+    },
+    {
+      "term": "SLD",
+      "en": "Styled Layer Descriptor",
+      "def": "Standar OGC untuk menyatakan simbologi layer dalam XML sehingga gaya peta dapat dipindahkan antar server dan klien."
+    },
+    {
+      "term": "Vector tile",
+      "en": "vector tile",
+      "def": "Format tile berisi geometri dan atribut yang digambar di sisi client sehingga peta lebih ringan, responsif, dan mudah ditata ulang."
+    },
+    {
+      "term": "Informasi geografis sukarela",
+      "en": "volunteered geographic information (VGI)",
+      "def": "Data geografis yang dihasilkan sukarelawan seperti OpenStreetMap, dengan peluang cakupan besar sekaligus tantangan mutu."
+    },
+    {
+      "term": "GeoServer",
+      "en": "GeoServer",
+      "def": "Server peta sumber terbuka yang menerbitkan data dari berbagai sumber sebagai layanan OGC dengan dukungan SLD dan tile."
+    },
+    {
+      "term": "GIS awan",
+      "en": "cloud GIS",
+      "def": "Penyajian penyimpanan, komputasi, dan layanan geospasial pada infrastruktur awan dengan skala elastis dan akses daring."
+    },
+    {
+      "term": "Tasking Manager",
+      "en": "Tasking Manager",
+      "def": "Perangkat HOT OSM yang memecah wilayah pemetaan menjadi tugas kecil agar ribuan sukarelawan dapat memetakan tanpa tumpang tindih."
+    },
+    {
+      "term": "Geoportal",
+      "en": "geoportal",
+      "def": "Pintu masuk web yang menyatukan pencarian metadata dan akses layanan data geospasial dari banyak penyedia, seperti InaGeoportal."
+    }
+  ],
+  "theoriesId": [
+    "Teori sistem terdistribusi dan SDI: layanan geospasial dibangun atas pembagian peran node, standar antarmuka, dan kelembagaan yang menjamin pertukaran data.",
+    "Teori VGI Goodchild: warga sebagai sensor yang menghasilkan informasi geografis sukarela dengan dinamika mutu, motivasi, dan kelembagaan tersendiri.",
+    "Model rendering web bertile: peta web disajikan sebagai piramida tile yang diprakalkulkan dan disimpan cache untuk menjawab banyak permintaan dengan cepat.",
+    "Kerangka interoperabilitas: standar terbuka menjadikan sistem heterogen dapat bekerja bersama, dan kepatuhan diuji secara teknis bukan hanya diklaim."
+  ],
+  "applicationsId": [
+    "Layanan peta tata ruang kabupaten untuk publik dan pengembang aplikasi",
+    "Dasbor banjir waktu nyata untuk pemantauan kota",
+    "Pemetaan kemanusiaan OSM pascabencana",
+    "Peta web pariwisata daerah",
+    "Portal fasilitas sekolah untuk layanan pendidikan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "InaGeoportal dan layanan IGN",
+      "location": "Nasional, dikelola BIG",
+      "detail": "InaGeoportal menyatukan metadata dan layanan data dari simpul-simpul JIGN sehingga pengguna dapat menemukan serta memuat data resmi langsung ke QGIS atau aplikasi web. Layanan IGN seperti data dasar dan tematik menjadi contoh konsumsi standar OGC pada skala nasional. Mahasiswa memakainya sebagai sumber data lab dan objek penilaian mutu layanan."
+    },
+    {
+      "title": "Geoportal provinsi dan kabupaten",
+      "location": "Berbagai provinsi dan kabupaten, misalnya geoportal DKI Jakarta dan provinsi lain",
+      "detail": "Sejumlah pemerintah daerah membangun geoportal sendiri untuk menampilkan data perencanaan, infrastruktur, dan layanan publik wilayahnya. Portal daerah memperlihatkan variasi mutu metadata dan layanan yang menjadi bahan diskusi tata kelola. Mahasiswa mengevaluasi satu portal daerah sebagai tugas penilaian kegunaan."
+    },
+    {
+      "title": "Pemetaan kemanusiaan OSM pascabencana di Indonesia",
+      "location": "Komunitas OSM dan HOT Indonesia, wilayah terdampak bencana",
+      "detail": "Setelah bencana besar di Indonesia seperti gempa Palu dan Lombok, komunitas pemetaan kemanusiaan mengoordinasikan ribuan sukarelawan melalui Tasking Manager untuk memetakan bangunan dan jalan terdampak dari citra satelit. Data hasilnya dipakai tim respons lapangan dan masyarakat. Kasus ini memperlihatkan kekuatan crowdsourcing terorganisir."
+    },
+    {
+      "title": "Dasbor banjir waktu nyata PetaBencana.id",
+      "location": "Jakarta dan kota-kota besar lain, inisiatif PetaBencana.id",
+      "detail": "PetaBencana.id menyatukan laporan resmi dan laporan warga untuk menampilkan status banjir pada peta waktu nyata yang dapat diakses publik. Inisiatif ini berakar dari penelitian peta banjir Jakarta berbasis media sosial dan kini beroperasi lintas kota. Contoh nyata dasbor geospasial waktu nyata yang memadukan crowdsourcing dan layanan peta."
+    }
+  ],
+  "internationalExample": "OpenStreetMap global menyediakan data peta dunia yang disunting jutaan kontributor dan disajikan melalui ekosistem layanan web terbuka, dari tile standar hingga mesin perutean OSRM. Infrastruktur ini membuktikan bahwa model layanan web bertile dan komunitas sukarelawan dapat melayani kebutuhan pemetaan global dengan kualitas yang terus membaik.",
+  "topics": [
+    {
+      "topic_id": "web-gis-architecture",
+      "titleId": "Arsitektur Web GIS",
+      "introId": "Arsitektur yang benar menentukan kecepatan, biaya, dan keterpeliharaan layanan peta.",
+      "subtopics": [
+        {
+          "id": "client-server-model",
+          "titleId": "Model client-server",
+          "explanationId": "Web GIS memisahkan sisi klien yang berinteraksi dengan pengguna dan sisi server yang menyimpan serta melayani data melalui HTTP. Kontrak antara keduanya dinyatakan sebagai API dan standar layanan. Pemahaman model ini menjadi dasar setiap keputusan teknis berikutnya.",
+          "misconception": "Umum menganggap semua pekerjaan dilakukan server padahal pembagian kerja yang tepat antara klien dan server menentukan kinerja."
+        },
+        {
+          "id": "thin-versus-thick-clients",
+          "titleId": "Client tipis versus tebal",
+          "explanationId": "Client tipis hanya menyajikan gambar peta dari server, sedangkan client tebal membawa analisis dan pengolahan di peramban atau aplikasi desktop. Pilihan mengikuti kebutuhan pengguna dan kapasitas jaringan. QGIS sebagai client tebal dan peta web Leaflet sebagai client tipis menjadi pembanding praktik.",
+          "misconception": null
+        },
+        {
+          "id": "tile-pyramids-and-caching",
+          "titleId": "Piramida tile dan caching",
+          "explanationId": "Peta disajikan sebagai tile per level zoom yang disusun piramida, dengan cache menyimpan tile hasil render agar permintaan berikutnya terjawab instan. Strategi cache mempengaruhi mutu dan biaya layanan besar seperti data nasional. Mahasiswa memahami mengapa peta web terasa cepat berkat desain ini.",
+          "misconception": "Umum menganggap peta web merender seluruh dunia setiap kali dibuka padahal hanya tile wilayah terlihat yang dimuat dari cache."
+        },
+        {
+          "id": "vector-tiles",
+          "titleId": "Vector tiles",
+          "explanationId": "Vector tile mengirim geometri dan atribut untuk digambar di sisi klien sehingga peta lebih ringan, gaya dapat diubah on the fly, dan data tetap hidup. Format seperti Mapbox Vector Tiles menjadi standar de facto industri. Perbedaan dengan tile raster dibahas dengan contoh konsumsi MapLibre.",
+          "misconception": null
+        },
+        {
+          "id": "scalability-basics",
+          "titleId": "Dasar skalabilitas",
+          "explanationId": "Layanan yang dipakai banyak orang sekaligus membutuhkan cache, replikasi, dan pemantauan beban agar tetap responsif. Desain tile yang tepat mengurangi beban render server secara drastis. Diskusi memakai kasus layanan nasional yang melayani jutaan pengguna saat bencana.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "ogc-service-standards",
+      "titleId": "Standar Layanan OGC",
+      "introId": "Standar OGC adalah bahasa bersama yang membuat data peta dapat dikonsumsi lintas perangkat lunak.",
+      "subtopics": [
+        {
+          "id": "wms-wfs-wcs-wmts",
+          "titleId": "WMS, WFS, WCS, WMTS",
+          "explanationId": "WMS mengirim gambar peta jadi, WFS mengirim fitur vektor yang dapat diolah dan disunting, WCS mengirim isi raster, sedangkan WMTS mengirim tile yang dikatalogkan. Pemilihan layanan mengikuti kebutuhan: tampilan, pengolahan, atau kecepatan. Mahasiswa memanggil keempat layanan dari QGIS pada lab.",
+          "misconception": "Umum memakai WMS untuk semua kebutuhan padahal tanpa WFS data tidak dapat diolah, disunting, atau diquery fitur demi fitur."
+        },
+        {
+          "id": "service-requests-and-capabilities-documents",
+          "titleId": "Permintaan layanan dan dokumen capabilities",
+          "explanationId": "Layanan OGC merespons permintaan URL dengan parameter seperti bbox, layer, dan format, sementara dokumen GetCapabilities mendeskripsikan seluruh kemampuan layanan. Kemampuan membaca capabilities menjadi kunci menemukan layer yang tersedia. Praktik menyusun URL permintaan manual memperkuat pemahaman.",
+          "misconception": "Kesalahan umum menyalin URL layanan tanpa memeriksa capabilities sehingga nama layer dan format yang diminta tidak tersedia."
+        },
+        {
+          "id": "geojson-and-simple-apis",
+          "titleId": "GeoJSON dan API sederhana",
+          "explanationId": "Di luar standar OGC formal, banyak layanan modern menyediakan GeoJSON dan API ringan yang mudah dipakai klien web. GeoJSON menjadi format pertukaran favorit peta web karena native pada JavaScript. Mahasiswa memanggil endpoint GeoJSON dan menampilkan hasilnya di Leaflet.",
+          "misconception": null
+        },
+        {
+          "id": "the-ogc-api-direction",
+          "titleId": "Arah OGC API",
+          "explanationId": "OGC API menggantikan gaya URL klasik dengan desain REST yang bersih dan terdokumentasi OpenAPI, mulai dari OGC API Features hingga Tiles. Arah ini memudahkan pengembang web modern mengonsumsi data geografis. Pemahaman tren membantu mahasiswa siap pada infrastruktur berikutnya.",
+          "misconception": null
+        },
+        {
+          "id": "interoperability-testing",
+          "titleId": "Pengujian interoperabilitas",
+          "explanationId": "Layanan diuji dengan klien berbeda seperti QGIS, Leaflet, dan peralatan validasi agar klaim kepatuhan standar terbukti, bukan sekadar dilabeli. Pengujian mencakup metadata, format, sistem koordinat, dan perilaku galat. Lab menguji layanan milik sendiri dengan tiga klien berbeda.",
+          "misconception": "Umum menganggap layanan yang terbuka di browser pasti interoperabel padahal klien lain bisa menemukan masalah format dan metadata."
+        }
+      ]
+    },
+    {
+      "topic_id": "serving-and-styling-geodata",
+      "titleId": "Menyajikan dan Menata Gaya Geodata",
+      "introId": "Topik ini melatih pekerjaan harian administrator layanan peta: menerbitkan dan menata gaya data.",
+      "subtopics": [
+        {
+          "id": "geoserver-administration",
+          "titleId": "Administrasi GeoServer",
+          "explanationId": "Administrasi mencakup manajemen workspace, keamanan akses, log, dan pemantauan layanan. Penataan workspace yang rapi membuat layanan mudah dipelihara lintas proyek. Mahasiswa mengelola instansi GeoServer pribadi sepanjang semester.",
+          "misconception": "Umum menumpuk semua data di satu workspace tanpa struktur sehingga layanan sulit dipelihara saat tim bertambah."
+        },
+        {
+          "id": "publishing-layers-and-data-stores",
+          "titleId": "Menerbitkan layer dan data store",
+          "explanationId": "GeoServer terhubung ke data store seperti PostGIS, shapefile, dan GeoTIFF, lalu menerbitkan layer dengan CRS yang benar dan kotak batas yang dihitung. Publikasi yang benar mencakup pengaturan transparansi dan referensi waktu bila ada. Praktik menerbitkan data desa dari PostGIS ke WMS dan WFS.",
+          "misconception": null
+        },
+        {
+          "id": "sld-styling",
+          "titleId": "Penataan gaya SLD",
+          "explanationId": "SLD menyatakan simbologi berbasis aturan, misalnya warna kelas penggunaan lahan dan ketebalan garis per skala zoom. Gaya dapat diedit langsung XML atau melalui antarmuka, lalu diterapkan ke layer. Praktik menata gaya peta tematik desa agar terbaca baik di web.",
+          "misconception": "Umum menyunting gaya dari antarmuka tanpa membaca XML sehingga sulit mendiagnosis hasil yang tidak sesuai."
+        },
+        {
+          "id": "xyz-tile-endpoints",
+          "titleId": "Endpoint tile XYZ",
+          "explanationId": "Endpoint XYZ menyajikan tile dengan pola URL sederhana berdasar level zoom dan koordinat tile, menjadi format de facto latar peta web. GeoServer dapat mengekspos layer sebagai XYZ untuk konsumsi cepat klien mana pun. Mahasiswa menambahkan endpoint XYZ buatannya ke Leaflet dan QGIS.",
+          "misconception": null
+        },
+        {
+          "id": "mapserver-as-an-alternative",
+          "titleId": "MapServer sebagai alternatif",
+          "explanationId": "MapServer adalah server peta sumber terbuka lain dengan kekuatan render dan konfigurasi berkas yang efisien. Perbandingan dengan GeoServer membahas kemudahan administrasi, kinerja, dan ekosistem. Kesadaran alternatif membuat pilihan teknologi mengikuti kebutuhan, bukan kebiasaan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "lightweight-web-mapping",
+      "titleId": "Pemetaan Web Ringan",
+      "introId": "Peta web ringan membawa data geografis ke publik dengan cepat tanpa infrastruktur berat.",
+      "subtopics": [
+        {
+          "id": "leaflet-basics",
+          "titleId": "Dasar Leaflet",
+          "explanationId": "Leaflet menyediakan kerangka JavaScript ringan untuk peta: menambahkan latar tile, layer GeoJSON dan WMS, popup, serta kontrol interaksi. API yang sederhana menjadikannya pilihan utama pemula peta web. Mahasiswa membangun peta pertama dari data statistik desa BPS yang diberikan.",
+          "misconception": "Umum menumpuk ribuan fitur langsung di klien padahal data besar lebih baik disajikan sebagai layanan server atau tile."
+        },
+        {
+          "id": "maplibre-vector-styling",
+          "titleId": "Penataan vektor MapLibre",
+          "explanationId": "MapLibre memakai vector tile dengan gaya yang dinyatakan sebagai JSON sehingga peta dapat ditata ulang tanpa menyentuh server. Kemampuan ini mendukung peta interaktif dengan simbologi dinamis. Praktik menata ulang gaya peta dasar menjadi peta tematik sederhana.",
+          "misconception": null
+        },
+        {
+          "id": "embedding-maps-and-popups",
+          "titleId": "Menyematkan peta dan popup",
+          "explanationId": "Peta disematkan ke halaman web institusi dengan popup berisi atribut, foto, dan tautan detail. Perancangan popup yang informatif sering lebih menentukan kegunaan daripada teknologinya. Praktik menyusun popup fasilitas kesehatan dengan data atribut nyata.",
+          "misconception": "Umum memasukkan seluruh atribut ke popup sehingga kacau; pilih field yang relevan bagi pengguna akhir."
+        },
+        {
+          "id": "qgis2web-exports",
+          "titleId": "Ekspor QGIS2Web",
+          "explanationId": "Plugin QGIS2Web mengekspor proyek QGIS menjadi halaman web Leaflet atau MapLibre lengkap dengan simbologi dan popup otomatis. Jalur ini cepat untuk publikasi sederhana namun butuh penyesuaian untuk hasil profesional. Mahasiswa mengekspor layout peta tematik dan menyempurnakan hasilnya.",
+          "misconception": "Umum mengira ekspor otomatis siap produksi padahal ukuran data dan simbologi perlu diuji ulang di web."
+        },
+        {
+          "id": "hosting-options",
+          "titleId": "Opsi hosting",
+          "explanationId": "Peta web dapat dihosting di hosting statis murah, server institusi, atau layanan awan, dengan pertimbangan biaya, kedaulatan data, dan lalu lintas. Data milik pemerintah daerah sering tunduk pada kebijakan penempatan data. Diskusi membandingkan tiga opsi untuk kasus portal desa.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "cloud-gis-and-crowdsourcing",
+      "titleId": "GIS Awan dan Crowdsourcing",
+      "introId": "Awan dan komunitas mengubah skala serta kecepatan pengolahan data geospasial modern.",
+      "subtopics": [
+        {
+          "id": "google-earth-engine-concept",
+          "titleId": "Konsep Google Earth Engine",
+          "explanationId": "Google Earth Engine menghadirkan katalog citra planet dan komputasi di dekat data sehingga analisis multi tahun dapat dijalankan tanpa mengunduh petabyte. Konsep compute-near-data inilah inti revolusi komputasi geospasial awan. Lab menjalankan perhitungan NDVI sederhana pada wilayah Indonesia.",
+          "misconception": "Umum menganggap GEE penyimpanan biasa padahal nilai utamanya adalah komputasi paralel langsung pada katalog citra."
+        },
+        {
+          "id": "arcgis-online-and-qgis-cloud",
+          "titleId": "ArcGIS Online dan QGIS Cloud",
+          "explanationId": "ArcGIS Online menyediakan ekosistem berlangganan lengkap dari hosting hingga dasbor, sedangkan QGIS Cloud menawarkan jalur terbuka untuk menerbitkan proyek QGIS ke web. Perbandingan mencakup biaya, fitur, dan ketergantungan vendor. Mahasiswa menerbitkan satu proyek sederhana pada jalur terbuka.",
+          "misconception": null
+        },
+        {
+          "id": "data-hosting-trade-offs",
+          "titleId": "Trade-off hosting data",
+          "explanationId": "Hosting awan menawarkan kenyamanan dan skala dengan konsekuensi biaya berjalan dan pertimbangan kedaulatan data, sementara hosting sendiri menuntut pemeliharaan. Keputusan harus melibatkan kebijakan lembaga bukan hanya teknologi. Studi kasus portal daerah memeriksa keputusan hosting yang diambil.",
+          "misconception": "Umum menilai hosting hanya dari harga awal padahal biaya berjalan dan pemeliharaan jangka panjang lebih menentukan."
+        },
+        {
+          "id": "openstreetmap-data-model",
+          "titleId": "Model data OpenStreetMap",
+          "explanationId": "OSM menyusun data sebagai node, way, dan relation dengan tag bebas berpasangan kunci-nilai yang dikembangkan komunitas. Model ini fleksibel namun menuntut disiplin tag yang konsisten. Mahasiswa membaca data OSM wilayah Indonesia dan mengidentifikasi tag utama fasilitas.",
+          "misconception": "Umum menganggap tag OSM bebas tanpa konvensi padahal konsensus komunitas menentukan keterpaksaan data lintas aplikasi."
+        },
+        {
+          "id": "osm-indonesia-communities-and-the-tasking-manager",
+          "titleId": "Komunitas OSM Indonesia dan Tasking Manager",
+          "explanationId": "Komunitas OSM Indonesia dan tim pemetaan kemanusiaan menjalankan proyek pemetaan terkoordinasi melalui Tasking Manager yang membagi wilayah menjadi tugas kecil. Pola ini terbukti efektif pada respons bencana dan pemetaan desa. Mahasiswa berkontribusi pada satu proyek pemetaan nyata sebagai praktik lapangan.",
+          "misconception": "Umum menganggap crowdsourcing tanpa koordinasi padahal Tasking Manager justru menegakkan pembagian tugas dan mutu."
+        }
+      ]
+    },
+    {
+      "topic_id": "geoportals-and-real-time-dashboards",
+      "titleId": "Geoportal dan Dasbor Waktu Nyata",
+      "introId": "Topik penutup melihat geoportal sebagai wajah publik SDI dan dasbor sebagai wajah operasional.",
+      "subtopics": [
+        {
+          "id": "inageoportal-and-ign-services",
+          "titleId": "InaGeoportal dan layanan IGN",
+          "explanationId": "InaGeoportal menyatukan pencarian metadata dan akses layanan dari simpul JIGN nasional, menjadikan IGN tersedia bagi publik dan aplikasi. Kinerja portal mencakup kelengkapan metadata dan mutu layanan di baliknya. Mahasiswa mengevaluasi ketersediaan layanan satu dataset nasional secara teknis.",
+          "misconception": "Umum menganggap geoportal hanya katalog gambar padahal inti layanannya adalah metadata dan layanan data yang dapat dikonsumsi programatis."
+        },
+        {
+          "id": "provincial-and-kabupaten-geoportals",
+          "titleId": "Geoportal provinsi dan kabupaten",
+          "explanationId": "Portal daerah menghadirkan data perencanaan dan layanan wilayah sesuai peran sebagai simpul JIGN, dengan variasi mutu antar daerah. Evaluasi kegunaan portal memakai skenario pengguna nyata seperti mencari data RTRW. Tugas menilai satu portal daerah dengan rubrik yang diberikan.",
+          "misconception": null
+        },
+        {
+          "id": "publishing-interactive-thematic-maps",
+          "titleId": "Menerbitkan peta tematik interaktif",
+          "explanationId": "Peta tematik interaktif menyatukan simbologi yang benar, popup informatif, dan kontrol layer yang mudah dipahami pengguna awam. Publikasi resmi membutuhkan verifikasi data, pemberitahuan sumber, dan tanggal pemutakhiran. Praktik menerbitkan peta tematik desa dari data statistik yang diberikan.",
+          "misconception": "Umum menerbitkan peta tanpa catatan sumber dan tanggal sehingga pengguna sulit menilai mutu informasi."
+        },
+        {
+          "id": "real-time-disaster-dashboards",
+          "titleId": "Dasbor bencana waktu nyata",
+          "explanationId": "Dasbor bencana menyatukan sumber data otomatis, laporan warga, dan layer resmi dalam peta yang diperbarui terus-menerus. Arsitekturnya menuntut pembaruan data, penanganan kegagalan, dan kejelasan status tiap informasi. Kasus PetaBencana.id menjadi rujukan pembahasan desain dan kepercayaan data.",
+          "misconception": "Umum menganggap semua info di dasbor sama sahihnya padahal status verifikasi tiap sumber harus tampil jelas."
+        },
+        {
+          "id": "service-quality-and-metadata",
+          "titleId": "Mutu layanan dan metadata",
+          "explanationId": "Mutu layanan diukur dari ketersediaan, waktu respons, kesahihan metadata, dan konsistensi pemutakhiran. Metadata yang kaya membuat layanan dipercaya dan mudah dipakai lintas lembaga. Mahasiswa menyusun rekaman metadata ISO 19115 untuk layanan yang diterbitkan sendiri di lab.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menerbitkan layer dengan GeoServer",
+      "task": "Terbitkan tiga layer dari PostGIS atau shapefile yang diberikan ke GeoServer, pastikan CRS dan bbox benar, buat dua gaya SLD (satu klasifikasi warna, satu berbasis skala zoom), uji ketersediaan WMS/WFS dari QGIS dan tulis URL capabilities sebagai bukti."
+    },
+    {
+      "title": "Peta Leaflet data desa BPS",
+      "task": "Bangun halaman web dengan Leaflet yang menampilkan latar peta dasar, layer WMS dari GeoServer sendiri, dan GeoJSON statistik desa dengan peta choropleth serta popup informatif. Host halaman pada hosting statis atau server lab, lalu serahkan tautan dan kode sumber."
+    },
+    {
+      "title": "Menyunting di proyek Tasking Manager",
+      "task": "Daftar dan selesaikan minimal tiga tugas pada proyek pemetaan aktif di Tasking Manager menggunakan JOSM, ikuti konvensi tag yang diminta proyek, lalu tulis refleksi singkat tentang alur koordinasi dan tantangan mutu yang diamati."
+    },
+    {
+      "title": "Latihan NDVI di Google Earth Engine",
+      "task": "Di Google Earth Engine, pilih satu wilayah Indonesia, hitung NDVI dari koleksi citra pada dua musim berbeda, ekspor gambar hasil ke Drive, dan tulis catatan singkat perbedaan pola vegetasi antar waktu beserta batasan penafsirannya."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan WMS dan WFS beserta konsekuensinya bagi pengguna yang ingin mengolah data, bukan hanya melihat peta.",
+      "type": "konsep"
+    },
+    {
+      "q": "Uraikan cara kerja piramida tile dan caching serta mengapa desain ini membuat peta web cepat pada jaringan terbatas.",
+      "type": "esai"
+    },
+    {
+      "q": "Pada grid tile berbasis piramida standar, jumlah tile per baris dan kolom pada level zoom n adalah 2^n. Berapa total jumlah tile pada zoom level 8?",
+      "type": "numerik"
+    },
+    {
+      "q": "Bandingkan model data OpenStreetMap dengan model data SIG tradisional dan jelaskan peran Tasking Manager pada pemetaan bencana.",
+      "type": "esai"
+    },
+    {
+      "q": "Apa indikator mutu layanan geoportal dan bagaimana Anda mengevaluasi satu portal daerah secara sistematis?",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Memakai WMS untuk kebutuhan pengolahan data padahal WFS yang diperlukan.",
+    "Mengunggah ribuan fitur mentah ke klien web tanpa menyajikan via layanan atau tile.",
+    "Menerbitkan layer tanpa memeriksa CRS dan bbox sehingga layanan menggambar data bergeser atau kosong.",
+    "Menerbitkan peta publik tanpa catatan sumber, tanggal, dan metadata.",
+    "Menganggap semua informasi dasbor sama sahihnya tanpa menampilkan status verifikasi sumber."
+  ],
+  "conceptualSummary": "WebGIS mengubah informasi geografis dari berkas yang disalin menjadi layanan yang selalu mutakhir dan dapat dikonsumsi lintas perangkat. Arsitektur client-server dengan piramida tile serta vector tiles menyediakan kinerja yang memadai, sementara standar OGC menjamin interoperabilitas antar sistem. Administrasi GeoServer dengan SLD, peta web ringan Leaflet dan MapLibre, serta platform awan memberi mahasiswa spektrum teknologi dari terbuka hingga komersial. Crowdsourcing OpenStreetMap dengan komunitas Indonesia dan Tasking Manager menunjukkan kekuatan data komunitas terkoordinasi, sekaligus tantangan mutunya. Geoportal nasional dan daerah menjadi wajah SDI yang harus dinilai dari mutu layanan dan metadata, sedangkan dasbor waktu nyata seperti PetaBencana.id menunjukkan wajah operasionalnya pada saat bencana.",
+  "textbooks": [
+    "Fu, P., & Sun, J. (2011). Web GIS: Principles and Applications. Esri Press.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "Sherman, G. (2008). Desktop GIS: Mapping the Planet with Open Source Tools. O'Reilly Media.",
+    "Kraak, M. J., & Ormeling, F. (2010). Cartography: Visualization of Spatial Data (3rd ed.). Guilford Press."
+  ],
+  "software": [
+    "GeoServer",
+    "Leaflet",
+    "MapLibre",
+    "QGIS2Web",
+    "JOSM",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menyebarkan layanan peta yang patuh OGC",
+    "Menata gaya dan menerbitkan layer di GeoServer",
+    "Membangun peta web Leaflet/MapLibre",
+    "Menilai mutu data crowdsourcing",
+    "Menyiapkan dasbor geospasial waktu nyata"
+  ],
+  "finalCompetency": "Mahasiswa mampu menyajikan data geografis sebagai layanan web yang standar, menata peta publik yang informatif, dan menilai ekosistem geoportal serta data komunitas secara kritis."
+}

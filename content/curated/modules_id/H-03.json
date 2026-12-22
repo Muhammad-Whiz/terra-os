@@ -1,0 +1,360 @@
+{
+  "code": "H-03",
+  "title": "Environmental Impact Assessment (AMDAL)",
+  "nameId": "Analisis Dampak Lingkungan Hidup (AMDAL)",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Analisis Dampak Lingkungan Hidup (AMDAL) adalah instrumen pencegahan pencemaran dan kerusakan lingkungan yang diwajibkan bagi setiap rencana kegiatan yang berdampak penting. Mata kuliah ini menelaah kerangka hukum AMDAL dalam UU No. 32 Tahun 2009 beserta peraturan pelaksananya, termasuk pembedaan antara AMDAL penuh dan UKL-UPL untuk kegiatan berskala lebih kecil. Mahasiswa mengikuti alur proses tahap demi tahap: skrining, pembahasan ruang lingkup, penelitian dampak, penelaahan oleh komisi penelaah AMDAL, hingga pemantauan pascaoperasi. Metode identifikasi dampak seperti daftar periksa, matriks Leopold, diagram jaringan sebab-akibat, dan overlay GIS dipraktikkan pada tipe proyek yang umum di Indonesia. Studi baseline, prediksi dampak, penilaian kepentingan (significance), hierarki mitigasi, dan partisipasi publik dibahas mendalam bersama audit lingkungan. Mata kuliah ditutup dengan perbandingan praktik EIA internasional serta kritik dan wacana pembaruan AMDAL di Indonesia.",
+  "deepIntroduction": "Kegagalan pengelolaan lingkungan paling mahal biasanya lahir dari keputusan lokasi dan desain proyek yang salah sejak awal, karena itu sistem EIA dirancang sebagai gerbang keputusan sebelum izin terbit. Di Indonesia, UU No. 32 Tahun 2009 menempatkan AMDAL sebagai instrumen pencegahan yang menilai dampak penting sebelum kegiatan dimulai, kemudian PP No. 22 Tahun 2021 memperinci kriteria dampak penting dan menautkan dokumen lingkungan dengan persetujuan perizinan berusaha. Satu kesatuan dokumen ANDAL, RKL, dan RPL mengharuskan pelaku usaha meneliti kondisi awal lingkungan, memprediksi dampak, menilai kepentingannya, lalu menjanjikan program pengelolaan dan pemantauan yang terukur. Komisi penelaah AMDAL yang menghimpun pakar, pemerintah daerah, dan perwakilan masyarakat menjadi arena teknis tempat kualitas kajian diuji, sementara konsultasi publik memastikan suara komunitas terdampak masuk sejak penyusunan kerangka acuan.\n\nBagi geografer, AMDAL adalah titik temu antara analisis spasial dan hukum lingkungan: studi baseline menuntut kemampuan survei lapangan, pemetaan, dan penginderaan jauh; overlay GIS membantu skrining wilayah rawan seperti lahan gambut, daerah resapan air, atau habitat lindung; prediksi dampak menuntut pemahaman proses fisik dan sosial yang saling terkait. Tekanan pembangunan di Indonesia, dari jalan tol melintasi rawa hingga kawasan industri nikel di Sulawesi Tengah, memperlihatkan betapa pentingnya kualitas proses AMDAL, bukan sekadar kelengkapan dokumen. Mahasiswa juga perlu membaca kritis kelembagaannya: independensi penelaah, kekuatan partisipasi masyarakat, integritas mitigasi pascaizin, serta perubahan aturan pada era UU Cipta Kerja yang memicu debat tentang arah pembaruan AMDAL. Dengan bekal ini mahasiswa siap berperan sebagai penyusun kajian, penelaah, maupun pihak yang mengawasi kepatuhan lingkungan.",
+  "objectivesId": [
+    "Menjelaskan kerangka hukum AMDAL dan struktur jenis dokumen lingkungan",
+    "Mengikuti tahapan proses EIA dari skrining hingga pemantauan",
+    "Menerapkan metode identifikasi dampak: daftar periksa, matriks Leopold, dan jaringan sebab-akibat",
+    "Merancang studi baseline dan memprediksi dampak proyek dengan kesadaran ketidakpastian",
+    "Menilai kepentingan dampak dan menyusun hierarki mitigasi beserta program RKL-RPL",
+    "Mengevaluasi partisipasi publik, audit lingkungan, dan membandingkan praktik EIA internasional"
+  ],
+  "prerequisitesId": [
+    "Manajemen Lingkungan (H-02)",
+    "Sistem Lingkungan (H-01)"
+  ],
+  "conceptsId": [
+    {"term": "AMDAL", "en": "Environmental Impact Assessment (EIA)", "def": "Kajian menyeluruh atas dampak penting suatu rencana kegiatan yang wajib dilakukan sebelum keputusan perizinan diterbitkan."},
+    {"term": "UKL-UPL", "en": "Environmental Management and Monitoring Efforts", "def": "Dokumen pengelolaan dan pemantauan lingkungan yang lebih ringkas bagi kegiatan yang dampaknya tidak termasuk kriteria penting."},
+    {"term": "ANDAL", "en": "Environmental Impact Analysis Document", "def": "Dokumen inti AMDAL berisi studi baseline, identifikasi, prediksi, dan penilaian kepentingan dampak."},
+    {"term": "RKL-RPL", "en": "Environmental Management and Monitoring Plan", "def": "Rencana pengelolaan dan rencana pemantauan lingkungan yang menerjemahkan temuan ANDAL menjadi program kerja terukur selama operasi."},
+    {"term": "Skrining", "en": "Screening", "def": "Tahap awal penentuan apakah suatu rencana kegiatan wajib AMDAL, UKL-UPL, atau tidak wajib dokumen lingkungan."},
+    {"term": "Pembahasan ruang lingkup", "en": "Scoping", "def": "Proses penentuan batas kajian, parameter penting, metode, dan pihak yang dilibatkan yang menghasilkan kerangka acuan."},
+    {"term": "Matriks Leopold", "en": "Leopold matrix", "def": "Matriks interaksi antara 100 aksi proyek dan 88 komponen lingkungan yang dinilai magnitudo dan kepentingannya."},
+    {"term": "Penilaian kepentingan", "en": "Significance evaluation", "def": "Penetapan apakah suatu dampak layak menjadi dasar keputusan dengan mempertimbangkan magnitudo, keberlanjutan, dan sensitivitas wilayah."},
+    {"term": "Hierarki mitigasi", "en": "Mitigation hierarchy", "def": "Urutan prioritas penanganan dampak: menghindari, mengurangi, memulihkan, lalu mengganti kerugian lingkungan yang tersisa."},
+    {"term": "Dampak kumulatif", "en": "Cumulative impact", "def": "Perubahan lingkungan yang lahir dari penjumlahan dan interaksi beberapa kegiatan dalam satu wilayah, bukan hanya dari satu proyek."},
+    {"term": "Audit lingkungan", "en": "Environmental audit", "def": "Evaluasi berkala kepatuhan dan kinerja pengelolaan lingkungan suatu kegiatan beroperasi terhadap peraturan dan janji dokumennya."},
+    {"term": "KLHS", "en": "Strategic Environmental Assessment (SEA)", "def": "Kajian strategis lingkungan yang diintegrasikan ke dalam RPP/RTRW dan kebijakan agar keberlanjutan masuk sejak perencanaan wilayah."}
+  ],
+  "theoriesId": [
+    "Teori prediksi dan penilaian kepentingan dampak: dampak diprediksi dari rantai sebab-akibat antara parameter proyek dan komponen lingkungan, lalu dinilai magnitudonya dan kepentingannya sebagai dasar keputusan.",
+    "Kerangka hierarki mitigasi: menghindari dampak selalu diutamakan di atas pengurangan, pemulihan, dan penggantian karena kerugian yang dihindari tidak menimbulkan biaya restorasi jangka panjang.",
+    "Teori tangga partisipasi publik: keterlibatan masyarakat berjenjang dari sekadar informasi dan konsultasi hingga partisipasi yang benar-benar berpengaruh terhadap keputusan proyek.",
+    "Teori evaluasi kebijakan dan efektivitas EIA: keberhasilan sistem dinilai dari pengaruh kajian terhadap keputusan dan kondisi lingkungan aktual, bukan dari tebalnya dokumen semata."
+  ],
+  "applicationsId": [
+    "Penyusunan dan penelaahan AMDAL untuk infrastruktur dan pertambangan",
+    "UKL-UPL untuk usaha skala kecil dan proses perizinan",
+    "Audit lingkungan bagi pabrik dan kegiatan yang telah beroperasi",
+    "KLHS untuk rencana tata ruang wilayah dan kebijakan pembangunan regional"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "AMDAL jalan tol lintasi rawa dan gambut di Trans-Sumatera",
+      "location": "Seksi Kayu Agung-Palembang-Betung, Sumatera Selatan",
+      "detail": "Pembangunan ruas Kayu Agung-Palembang-Betung melintasi kawasan rawa dan sebagian lahan gambut sehingga proses AMDAL-nya menonjolkan isu hidrologi, penurunan permukaan tanah, dan penataan drainase. Konsultasi publik ruas ini juga menjadi contoh keterlibatan masyarakat terdampak di tahap penelaahan. Kasus ini menunjukkan bagaimana identifikasi dampak spasial menentukan desain jalan dan program mitigasinya."
+    },
+    {
+      "title": "Penelaahan AMDAL kawasan industri nikel",
+      "location": "Bahodopi, Morowali, Sulawesi Tengah",
+      "detail": "Pengembangan kawasan industri smelter nikel di Morowali menempatkan proses AMDAL di sorotan publik setelah muncul keluhan pencemaran udara dan fenomena hujan abu di sekitar kompleks smelter. Penelaah diwajibkan menguji prediksi emisi, penanganan limbah, dan program pemantauan yang dijanjikan pengelola kawasan. Kasus ini memperlihatkan pentingnya audit lingkungan dan pengawasan pascaizin agar janji dokumen benar-benar dijalankan."
+    },
+    {
+      "title": "KLHS pada Rencana Tata Ruang Wilayah Provinsi Papua",
+      "location": "Provinsi Papua",
+      "detail": "Pemerintah Provinsi Papua menguji coba KLHS pada penyusunan RTRW provinsi untuk menerjemahkan prinsip keberlanjutan ke dalam keputusan alokasi ruang, dengan memperhatikan hutan adat, daya dukung lahan, dan kawasan konservasi. Praktik ini menjadi rujukan bagaimana KLHS menangkap dampak kumulatif sejak tahap perencanaan, jauh sebelum proyek individual memasuki AMDAL. Hasilnya mengajarkan bahwa EIA strategis lebih murah daripada memperbaiki salah alokasi ruang."
+    },
+    {
+      "title": "Audit lingkungan dan penilaian kinerja industri pupuk",
+      "location": "Bontang, Kalimantan Timur",
+      "detail": "PT Pupuk Kalimantan Timur di Bontang mengikuti program penilaian peringkat kinerja perusahaan dalam pengelolaan lingkungan hidup (PROPER) yang dijalankan KLHK, dan peringkat terbaik diberikan pada perusahaan yang melebihi kewajiban hukum. Audit lingkungan di industri sejenis menguji kepatuhan terhadap baku mutu, mutu manajemen lingkungan, dan pelaksanaan RKL-RPL. Contoh ini memperlihatkan peran audit sebagai pasangan AMDAL pada tahap operasi."
+    }
+  ],
+  "internationalExample": "Sistem EIA modern lahir dari National Environmental Policy Act (NEPA) Amerika Serikat 1969 yang mewajibkan Environmental Impact Statement bagi keputusan federal berdampak lingkungan besar. Putusan Calvert Cliffs (1971) menegakkan doktrin tinjauan mendalam (hard look) yang memaksa agensi menganalisis alternatif secara serius, tradisi yang kemudian diikuti banyak negara termasuk Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Kerangka hukum AMDAL",
+      "introId": "Basis hukum menentukan kapan, oleh siapa, dan seberapa dalam suatu kegiatan wajib meneliti dampak lingkungan sebelum izin diterbitkan.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Kewajiban dan asas UU No. 32 Tahun 2009",
+          "explanationId": "UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup menetapkan analisis dampak lingkungan sebagai instrumen pencegahan bagi setiap rencana usaha dan kegiatan yang berdampak penting. Pasal-pasalnya merujuk asas kehati-hatian, pembangunan berkelanjutan, dan keterbukaan informasi yang mengikat pelaku usaha maupun pemerintah. Penyusunan kajian pun harus mengikuti prinsip tersebut karena dokumen menjadi bagian dari keputusan publik.",
+          "misconception": "Sebagian mahasiswa menganggap kewajiban AMDAL lahir dari kemauan proyek; kenyataannya kewajiban ini bersifat perundang-undangan dan tidak bisa dilepaskan dari persetujuan lingkungan."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Peraturan pelaksanaan (PP No. 22 Tahun 2021)",
+          "explanationId": "PP No. 22 Tahun 2021 memperinci pelaksanaan AMDAL dan UKL-UPL dengan menetapkan empat kriteria dampak penting: jumlah penduduk terdampak, luas lahan, keberlanjutan fungsi alam, dan pemanfaatan sumber daya alam. Regulasi ini juga memperkenalkan penyederhanaan melalui dokumen persetujuan lingkungan yang terhubung dengan sistem perizinan berusaha terintegrasi (OSS). Pemahaman jenjang regulasi diperlukan agar kajian memakai kriteria yang berlaku.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Ambang AMDAL versus UKL-UPL",
+          "explanationId": "UKL-UPL ditujukan bagi kegiatan yang dampaknya tidak penting sehingga dokumennya ringkas, sementara AMDAL wajib bagi kegiatan besar seperti tambang, jalan tol, atau kawasan industri. Penentuan jenis dokumen dilakukan melalui skrining berbasis empat kriteria dampak penting, bukan semata dari luas lahan atau nilai investasi. Kesalahan kategorisasi pada tahap ini membuat seluruh proses berikutnya salah alur.",
+          "misconception": "Salah kaprah umum adalah menilai kewajiban AMDAL hanya dari luas lahan atau modal usaha; penentuannya sebenarnya melalui kriteria dampak penting."
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Struktur dokumen ANDAL, RKL, RPL",
+          "explanationId": "ANDAL menyajikan baseline, identifikasi, prediksi, dan penilaian kepentingan dampak; RKL dan RPL menerjemahkan temuan itu menjadi rencana pengelolaan serta rencana pemantauan yang dilaksanakan sepanjang operasi. Ketiganya membentuk satu kesatuan dokumen yang menjadi dasar persetujuan lingkungan. Kelemahan pada satu dokumen akan melemahkan keberlakuan dokumen lainnya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Tahapan proses AMDAL",
+      "introId": "Proses AMDAL mengikuti urutan logis dari pemilihan jenis dokumen hingga pengawasan pelaksanaan setelah izin terbit.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Skrining dan kategorisasi",
+          "explanationId": "Skrining menentukan kategori kajian dengan menimbang empat kriteria dampak penting atas spesifikasi kegiatan yang direncanakan. Hasilnya menjadi dasar penerbitan persetujuan lingkungan berbentuk AMDAL, UKL-UPL, atau tanpa dokumen untuk kegiatan tertentu. Pada tahap ini data spasial dasar seperti peta tata ruang dan penggunaan lahan sangat menentukan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Pembahasan ruang lingkup dan kerangka acuan",
+          "explanationId": "Pembahasan ruang lingkup (scoping) menghasilkan kerangka acuan yang menetapkan batas wilayah kajian, komponen lingkungan prioritas, metode, dan pihak yang dilibatkan. Konsultasi publik pada tahap ini membuat komunitas terdampak ikut menentukan isu yang dikaji. Kerangka acuan yang lemah menghasilkan ANDAL yang terlalu sempit dan melewatkan dampak kunci.",
+          "misconception": "Banyak mahasiswa menganggap scoping hanya urusan administratif; padahal tahap inilah ruang pertama bagi masyarakat untuk mengarahkan fokus kajian."
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Penelitian dampak dan penelaahan komisi AMDAL",
+          "explanationId": "Kajian dampak disusun sesuai kerangka acuan lalu ditelaah komisi penelaah AMDAL yang beranggotakan pakar, instansi, pemerintah daerah, dan perwakilan masyarakat terdampak. Komisi dapat mengembalikan, memperbaiki, atau menerima dokumen dengan catatan. Penelaahan independen menjadi kunci kualitas karena di sinilah prediksi dan janji mitigasi diuji secara teknis.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Keputusan, persyaratan izin, dan pemantauan",
+          "explanationId": "Persetujuan lingkungan berisi persyaratan pengelolaan yang kemudian melekat pada izin berusaha dan menjadi kewajiban hukum pelaku usaha. Pemantauan RKL-RPL dan pelaporan berkala mengikuti operasi kegiatan, dengan sanksi administratif bila tidak dipenuhi. Siklus ini menegaskan bahwa AMDAL bukan berhenti pada dokumen melainkan berlanjut ke pengawasan implementasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Metode identifikasi dampak",
+      "introId": "Pemilihan metode identifikasi menentukan seberapa lengkap dan teruji rantai dampak proyek terhadap lingkungan teridentifikasi.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Daftar periksa dan pendekatan berbobot",
+          "explanationId": "Daftar periksa (checklist) menyusun daftar parameter lingkungan dan aksi proyek yang harus dipertimbangkan agar tidak ada komponen yang terlewat. Versi berbobot menambahkan nilai kepentingan sehingga memudahkan perbandingan antaralternatif lokasi atau desain. Kelemahannya adalah kecenderungan mekanis jika bobot ditetapkan tanpa dasar lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Penerapan matriks Leopold",
+          "explanationId": "Matriks Leopold menyilangkan 100 aksi proyek dengan 88 komponen lingkungan dan tiap sel dinilai magnitudo serta kepentingannya pada skala 1 sampai 10. Matriks ini bagus untuk memetakan interaksi langsung dan menyaring dampak yang signifikan. Latihan praktiknya pada proyek tambang atau jalan tol mengajarkan disiplin bukti dalam menetapkan nilai.",
+          "misconception": "Mahasiswa sering mencampur magnitudo dengan kepentingan; magnitudo mengukur besar dampak sedangkan kepentingan menilai artinya bagi keputusan."
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Diagram jaringan dan rantai sebab-akibat",
+          "explanationId": "Metode jaringan (network) melukiskan rantai sebab-akibat berjenjang, misalnya pembukaan lahan yang mengubah limpasan, lalu memengaruhi sedimentasi sungai, hingga memengaruhi mata pencaharian nelayan. Pendekatan ini menangkap dampak sekunder dan tersier yang luput dari matriks sederhana. Diagramnya juga efektif untuk komunikasi dengan masyarakat dan penelaah.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Overlay GIS dan skrining spasial",
+          "explanationId": "Overlay peta mempertemukan rencana proyek dengan data sensitivitas seperti kawasan lindung, lahan gambut, daerah resapan, dan rawan bencana untuk menemukan konflik ruang sejak dini. Analisis ini menjadi bahasa bersama antara kajian lingkungan dan tata ruang. Hasilnya menentukan alternatif lokasi atau penyesuaian desain yang paling menghindarkan dampak.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Baseline dan prediksi",
+      "introId": "Kualitas baseline menentukan kredibilitas prediksi karena seluruh perubahan diukur terhadap kondisi awal lingkungan.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Baseline biofisik dan sosial",
+          "explanationId": "Studi baseline menghimpun data mutu air, iklim mikro, ekologi, penggunaan lahan, demografi, dan mata pencaharian masyarakat pada wilayah terdampak. Data dipetakan secara spasial dan diukur dengan metode yang dapat diulang agar perbandingan pra dan pascaoperasi sahih. Baseline yang diambil pada musim ekstrem atau dari sumber usang menjadi sumber bias prediksi.",
+          "misconception": "Kesalahan umum adalah memakai data sekolah tua tanpa memverifikasi kesesuaian musim dan lokasi; baseline harus merepresentasikan kondisi riil wilayah terdampak."
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Teknik prediksi dan ketidakpastian",
+          "explanationId": "Prediksi dampak memakai pemodelan emisi dan dispersi udara, simulasi kualitas air, model hidrologi, hingga proyeksi sosial-ekonomi, dengan asumsi yang dinyatakan jelas. Ketidakpastian model harus diungkapkan lewat analisis sensitivitas atau rentang skenario alih-alih satu angka tunggal. Praktik baik menuntut prediksi yang dapat diverifikasi lewat pemantauan di kemudian hari.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Kriteria penilaian kepentingan",
+          "explanationId": "Penilaian kepentingan (significance) menimbang magnitudo dampak, keberlanjutan fungsi lingkungan, sensitivitas wilayah, dan kesesuaian dengan peraturan serta tata ruang. Kriteria harus dinyatakan eksplisit dalam ANDAL agar penelaah dan masyarakat dapat menguji penalarannya. Dampak yang dinyatakan tidak signifikan harus tetap punya dasar argumen yang dapat direkonstruksi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Pertimbangan dampak kumulatif",
+          "explanationId": "Dampak kumulatif lahir dari penjumlahan beberapa kegiatan dalam satu wilayah, misalnya banyak tambang kecil yang bersama-sama menekan kualitas sungai. AMDAL per kawasan atau kajian tingkat strategis seperti KLHS lebih tepat menangkap perubahan berskala wilayah. Mengabaikan kumulatif membuat tiap proyek tampak aman sedangkan wilayah keseluruhan merosot.",
+          "misconception": "Banyak kajian menganggap dampak kumulatif tak perlu karena tiap proyek dianalisis terpisah; kenyataannya penjumlahan dampak kecil bisa melampaui daya dukung wilayah."
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Mitigasi dan pengelolaan",
+      "introId": "Mitigasi menerjemahkan temuan kajian menjadi tindakan yang mengubah desain dan operasi proyek untuk menjaga fungsi lingkungan.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Hierarki mitigasi: hindari, kurangi, pulihkan, ganti",
+          "explanationId": "Hierarki mitigasi mengatur urutan tindakan: menghindari dampak lewat perubahan lokasi atau desain, mengurangi lewat teknologi dan pengelolaan, memulihkan fungsi lingkungan, lalu mengganti kerugian yang tersisa melalui mekanisme seperti penggantian habitat. Urutan ini penting karena penggantian tidak selalu mengembalikan fungsi ekologis asli. Dokumen mitigasi harus menunjukkan bahwa opsi teratas telah benar-benar dieksplorasi.",
+          "misconception": "Kesalahan umum adalah melompat ke penggantian (offset) tanpa mengupayakan penghindaran terlebih dahulu padahal hindar-avoid menjadi prioritas pertama."
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Program pemantauan RKL-RPL",
+          "explanationId": "RKL menetapkan tindakan pengelolaan yang konkret beserta penanggung jawab dan jadwalnya, sedangkan RPL menetapkan parameter pemantauan, lokasi, frekuensi, metode, dan ambang tindakan bila hasil meleset dari prediksi. Indikator yang baik terukur, dapat diaudit, dan terhubung dengan baseline awal. Program yang hanya berisi kalimat umum tidak dapat dipertanggungjawabkan saat audit.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Audit lingkungan",
+          "explanationId": "Audit lingkungan menilai kepatuhan operasi terhadap peraturan dan janji dokumen lingkungan, termasuk keefektifan sistem manajemen lingkungan pelaku usaha. Audit dilakukan secara berkala dan hasilnya dapat memicu korektif, sanksi, atau perbaikan program. Dalam konteks Indonesia audit juga terhubung dengan penilaian kinerja perusahaan dalam pengelolaan lingkungan (PROPER).",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Ketentuan manajemen adaptif",
+          "explanationId": "Manajemen adaptif menerima bahwa prediksi mengandung ketidakpastian sehingga program pengelolaan harus dapat disesuaikan ketika hasil pemantauan menyimpang. Ketentuan adaptif menuntut ambang pemicu (trigger) yang dinyatakan sejak dokumen disetujui. Dengan demikian perubahan program tidak menunggu insiden besar melainkan merespons sinyal pemantauan lebih awal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Partisipasi publik dan KLHS",
+      "introId": "Keterlibatan masyarakat dan kajian strategis memperluas EIA dari satu proyek menuju proses keputusan wilayah yang lebih luas.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Konsultasi publik dan keterbukaan informasi",
+          "explanationId": "Konsultasi publik wajib dilakukan pada penyusunan kerangka acuan dan penelaahan dokumen dengan pengumuman yang mudah diakses masyarakat terdampak. Dokumen lingkungan harus terbuka agar masyarakat dapat menguji prediksi dan janji mitigasinya. Keterbukaan informasi menjadi prasyarat kepercayaan sekaligus sumber data lokal yang sering lebih akurat daripada survey cepat.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Hak komunitas terdampak",
+          "explanationId": "Masyarakat terdampak memiliki hak atas informasi, kesempatan menyampaikan pendapat, dan pertimbangan aspirasi dalam keputusan lingkungan. Hak ini termasuk kemampuan mengajukan keberatan yang harus ditanggapi secara terdokumentasi. Praktik baik melibatkan mereka sejak scoping bukan hanya saat pengumuman akhir.",
+          "misconception": "Sering disalahpahami bahwa keberatan masyarakat tidak berdampak karena proyek tetap berjalan; komisi penelaah wajib menindaklanjuti aspirasi yang masuk."
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "KLHS sebagai penilaian lingkungan strategis",
+          "explanationId": "KLHS (Strategic Environmental Assessment) menerapkan logika EIA pada rencana tata ruang, kebijakan, dan program dengan menelaah daya dukung wilayah dan dampak kumulatif sejak perencanaan. KLHS menautkan keberlanjutan dengan alokasi ruang sehingga konflik lingkungan dicegah sebelum proyek individual lahir. Di Indonesia KLHS diintegrasikan ke dalam penyusunan RPP dan RTRW sesuai UU No. 32 Tahun 2009.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Integrasi dengan perencanaan ruang",
+          "explanationId": "Efektivitas EIA meningkat ketika hasilnya selaras dengan RTRW, KLHS, dan zonasi kawasan sehingga keputusan proyek tidak bertabrakan dengan fungsi ruang yang ditetapkan. Overlay tata ruang pada tahap skrining membantu menolak lokasi yang berkonflik fungsi lebih awal. Integrasi ini mengubah EIA dari dokumen reaktif menjadi bagian perencanaan wilayah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Praktik internasional dan kritik",
+      "introId": "Perbandingan lintas negara dan studi efektivitas membantu mahasiswa menilai kekuatan serta kelemahan sistem AMDAL Indonesia secara adil.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Perbandingan sistem EIA (garis keturunan NEPA)",
+          "explanationId": "Sistem EIA dunia menurun dari NEPA Amerika Serikat yang mewajibkan Environmental Impact Statement dan analisis alternatif secara publik. Negara lain mengadopsi variasi: beberapa menekankan penelaah independen, beberapa menetapkan baku mutu dokumen, dan yang lain menautkan EIA pada izin tunggal. Perbandingan ini mengajarkan pilihan kelembagaan yang menentukan kualitas hasil.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Studi efektivitas dan tindak lanjut",
+          "explanationId": "Penelitian efektivitas EIA menguji apakah kajian benar-benar mengubah keputusan, apakah janji mitigasi dijalankan, dan apakah kondisi lingkungan sesuai prediksi. Follow-up pascaoperasi menyediakan data verifikasi yang memperbaiki prediksi pada proyek berikutnya. Tanpa tindak lanjut, sistem EIA kehilangan umpan balik belajar dan terjebak pada produksi dokumen.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Kritik AMDAL: mutu, independensi, penegakan",
+          "explanationId": "Kritik terhadap AMDAL Indonesia antara lain menyoroti mutu dokumen yang kadang lebih bersifat formalitas, keteguhan independensi penelaah, dan lemahnya penegakan persyaratan pascaizin. Ketegangan kepentingan antara percepatan investasi dan perlindungan lingkungan memengaruhi mutu penelaahan. Kritik ini menjadi bahan refleksi bagi calon penyusun dan penelaah dokumen.",
+          "misconception": "Kesalahan umum adalah menganggap AMDAL pasti menjamin kelestarian; efektivitasnya bergantung pada mutu proses, independensi penelaah, dan penegakan di lapangan."
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Debat pembaruan di Indonesia",
+          "explanationId": "Debat pembaruan AMDAL berkembang sejak perubahan perizinan pada era UU Cipta Kerja, meliputi skrining berbasis kriteria baru, integrasi digital, penguatan KLHS, hingga jaminan partisipasi masyarakat. Pihak yang kritis meminta jaminan penelaah independen dan penguatan penegakan sementara pihak lain menonjolkan efisiensi proses. Menelaah debat ini melatih posisi akademik yang berbasis bukti.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Matriks Leopold untuk proyek tambang",
+      "task": "Pilih satu rencana tambang bijih besi di pulau kecil, bangun matriks Leopold pada subset aksi dan komponen yang relevan, beri nilai magnitudo dan kepentingan skala 1-10 berdasar data yang tersedia, lalu uraikan 10 dampak paling signifikan beserta alasannya."
+    },
+    {
+      "title": "Menyusun kerangka acuan (scoping)",
+      "task": "Untuk ruas jalan tol yang melintasi lahan gambut, susun draf kerangka acuan yang memuat batas wilayah kajian, komponen lingkungan prioritas, metode pengukuran baseline, daftar pemangku kepentingan, dan rencana konsultasi publik."
+    },
+    {
+      "title": "Latihan skrining tiga kegiatan",
+      "task": "Terapkan empat kriteria dampak penting PP No. 22 Tahun 2021 pada tiga kegiatan fiktif berbeda (pabrik pengolahan ikan, gudang logistik, pemukiman skala besar), putuskan AMDAL atau UKL-UPL, dan tulis justifikasi kriteria untuk tiap keputusan."
+    },
+    {
+      "title": "Merancang program RKL-RPL",
+      "task": "Untuk studi kasus pabrik kertas di tepi sungai, rancang tabel program pemantauan yang memuat parameter, lokasi titik ukur, frekuensi, metode, penanggung jawab, dan ambang tindakan bila hasil melebihi prediksi ANDAL."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan mendasar antara AMDAL dan UKL-UPL serta dasar penentuan jenis dokumen yang wajib.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa ANDAL, RKL, dan RPL harus diperlakukan sebagai satu kesatuan dokumen yang saling mengikat?",
+      "type": "konsep"
+    },
+    {
+      "q": "Pada matriks Leopold, satu dampak diberi nilai magnitudo 8 dan kepentingan 6 pada skala 1-10. Hitung dan jelaskan makna kombinasi nilai tersebut dalam penilaian kepentingan, lalu bandingkan dengan dampak bernilai magnitudo 4 dan kepentingan 9.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi efektivitas AMDAL di Indonesia: mengapa dokumen yang tebal dan lengkap tidak selalu diikuti pengelolaan lingkungan yang baik di lapangan, dan apa peran audit serta pemantauan menutupi kesenjangan itu?",
+      "type": "esai"
+    },
+    {
+      "q": "Bandingkan sistem EIA berbasis NEPA di Amerika Serikat dengan AMDAL di Indonesia dari sisi independensi penelaah, keterbukaan dokumen, dan analisis alternatif, lalu rumuskan pelajaran yang dapat diadopsi.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap AMDAL sebagai formalitas administratif yang selalu disetujui; padahal dokumen dapat dikembalikan atau ditolak oleh komisi penelaah.",
+    "Menentukan kewajiban AMDAL hanya dari luas lahan atau nilai investasi tanpa menguji empat kriteria dampak penting.",
+    "Mencampur magnitudo dampak dengan kepentingannya; keduanya dimensi berbeda dalam penilaian kepentingan dan tidak boleh disederhanakan menjadi satu angka tanpa penalaran.",
+    "Melompat langsung ke opsi penggantian (offset) tanpa mengupayakan penghindaran dan pengurangan dampak terlebih dahulu sesuai hierarki mitigasi.",
+    "Menyamakan audit lingkungan dengan pemantauan RKL-RPL; audit menilai kepatuhan dan kinerja sistem secara berkala sedangkan pemantauan mengukur parameter lingkungan secara rutin."
+  ],
+  "conceptualSummary": "AMDAL adalah gerbang keputusan lingkungan yang mengubah pertimbangan dampak dari reaktif menjadi antisipatif sebelum izin terbit. Kerangka hukumnya menetapkan kewajiban berdasarkan kriteria dampak penting, lalu prosesnya bergerak dari skrining, scoping, kajian, penelaahan komisi, hingga pemantauan dan audit. Mutu keseluruhan bergantung pada baseline yang sahih, identifikasi dampak yang teruji dengan metode standar, penilaian kepentingan yang eksplisit, dan mitigasi yang mengikuti hierarki. Partisipasi masyarakat dan KLHS memperluas logika kajian ke arah perencanaan wilayah yang lebih strategis. Perbandingan internasional dan kritik domestik menuntut mahasiswa menilai sistem secara kritis agar dapat berkontribusi pada pembaruan yang berbasis bukti.",
+  "textbooks": [
+    "Glasson, J., Therivel, R., & Chadwick, A. (2012). Introduction to Environmental Impact Assessment (4th ed.). Routledge.",
+    "Morris, P., & Therivel, R. (Eds.). (2009). Methods of Environmental Impact Assessment (3rd ed.). Routledge.",
+    "Barrow, C. J. (1997). Environmental and Social Impact Assessment: An Introduction. Arnold.",
+    "Wood, C. (2003). Environmental Impact Assessment: A Comparative Review (2nd ed.). Longman.",
+    "Republic of Indonesia (2009). Law No. 32/2009 on Environmental Protection and Management. State Gazette of Indonesia."
+  ],
+  "software": [
+    "QGIS",
+    "Excel (matrices)",
+    "Screening models (air, water)"
+  ],
+  "competenciesId": [
+    "Menjelaskan struktur hukum AMDAL secara tepat dan sesuai regulasi terkini",
+    "Melakukan identifikasi dampak dengan metode standar seperti matriks Leopold dan jaringan",
+    "Merancang baseline, prediksi, dan penilaian kepentingan yang dapat dipertanggungjawabkan",
+    "Menyusun program mitigasi, RKL-RPL, dan audit yang terukur",
+    "Mengevaluasi secara kritis mutu EIA dan mendorong pembaruan berbasis bukti"
+  ],
+  "finalCompetency": "Mahasiswa mampu menelaah, menyusun, dan mengevaluasi kajian dampak lingkungan sesuai kerangka hukum AMDAL Indonesia dengan metode identifikasi dan mitigasi yang dapat dipertanggungjawabkan."
+}

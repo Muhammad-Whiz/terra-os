@@ -1,0 +1,256 @@
+     1→# TERRA OS — CHECKPOINT / MASTER PROGRESS REGISTER
+     2→# Aturan: setiap sesi/cron WAJIB membaca file ini dulu, lanjut dari item pertama
+     3→# yang berstatus IN_PROGRESS atau PENDING, perbarui status setelah selesai.
+     4→# Jangan pernah restart dari nol. Jangan mengabaikan item berstatus IN_PROGRESS.
+     5→
+     6→## FASA P-1 — PLATFORM (Prompt 1: Terra OS Master Product Directive)
+     7→| # | Item | Status |
+     8→|---|---|---|
+     9→| P1-01 | Simpan kedua prompt permanen | DONE |
+    10→| P1-02 | Ingesti riset → machine-readable JSON (123 subjek, 4002 subtopik) | DONE |
+    11→| P1-03 | Design system: palet Terra, font DM Sans/DM Serif/IBM Plex Mono, token CSS, dark mode | DONE |
+    12→| P1-04 (db pushed) | Prisma schema lengkap (identitas, pembelajaran, aktivitas, dataset, proyek, portofolio, peluang, komunitas, AI, admin) + db push | PENDING |
+    13→| P1-05 | Auth (register/login/logout/profile/roles, bcrypt+JWT, server-side enforcement) | DONE |
+    14→| P1-06 | API routes (auth, progress, search, AI chat, notes, bookmarks, portfolio, submissions, attempts, admin) | DONE |
+    15→| P1-07 | Landing page publik (12 seksi) Bahasa Indonesia | DONE |
+    16→| P1-08 | Shell platform (sidebar LEARN/PRACTICE/DEVELOP/COMMUNITY, topbar, tema, mobile) | DONE |
+    17→| P1-09 | Dashboard (continue learning, kompetensi 5 state, rekomendasi rule-based, aktivitas praktik) | DONE |
+    18→| P1-10 | Terra Pathways: 8 pathway awal + modul + pelajaran (GIS Foundations lengkap) | DONE |
+    19→| P1-11 | Terra Academy: 11 divisi, 123 subjek, halaman subjek (Bahasa Indonesia) | DONE |
+    20→| P1-12 | Terra Skill Labs: katalog + lab QGIS awal (instruksi lengkap, troubleshooting, penilaian) | DONE |
+    21→| P1-13 | Data Explorer: katalog dataset terkurasi + MapLibre (lazy) | DONE |
+    22→| P1-14 | Projects: katalog + rubrik + submission | DONE |
+    23→| P1-15 | Kompetensi: 8 grup, 5 state, bukti nyata | DONE |
+    24→| P1-16 | Portfolio + Opportunities + Terra Challenge + Komunitas dasar | DONE |
+    25→| P1-17 | Terra AI: provider abstraction, RAG dari konten, 6 mode, rate limit, fallback | DONE |
+    26→| P1-18 | Search terpadu | DONE |
+    27→| P1-19 | Admin konten (draft→review→published) + manajemen dasar | DONE |
+    28→| P1-20 | Docs lengkap (§38: architecture, database, research, deployment, roadmap) | DONE |
+    29→| P1-21 | QA: lint, coverage matrix, em-dash check, browser verify | DONE |
+    30→| P1-22 | GitHub private repo push | DONE |
+    31→| P1-23 | Deploy Vercel (terraos.vercel.app) | DONE |
+    32→
+    33→## FASA P-2 — SISTEM PENGETAHUAN (Prompt 2: Educational Knowledge System)
+    34→| # | Item | Status |
+    35→|---|---|---|
+    36→| P2-01 | Modul subjek Bahasa Indonesia: Divisi A+D (17 subjek) | DONE |
+    37→| P2-02 | Modul subjek Bahasa Indonesia: Divisi B (11 subjek) | DONE |
+    38→| P2-03 | Modul subjek Bahasa Indonesia: Divisi C (15 subjek) | DONE |
+    39→| P2-04 | Modul subjek Bahasa Indonesia: Divisi E+F (20 subjek) | DONE |
+    40→| P2-05 | Modul subjek Bahasa Indonesia: Divisi G+H (23 subjek) | DONE |
+    41→| P2-06 | Modul subjek Bahasa Indonesia: Divisi I+J (22 subjek) | DONE |
+    42→| P2-07 | Modul subjek Bahasa Indonesia: Divisi K (15 subjek) | DONE |
+    43→| P2-08 (DONE) | Atlas Bumi: 10+ entri peta (MapLibre tile riil + metadata 10 item) | DONE |
+    44→| P2-09 (DONE) | Laboratorium Visual: 8 diagram SVG orisinal (siklus hidrologi, siklus batuan, tektonik, dsb.) | DONE |
+    45→| P2-10 (DONE) | Geografi Indonesia: 16 seksi + 12 studi kasus → Bahasa Indonesia | DONE |
+    46→| P2-11 (DONE) | Glosarium 149 istilah + Perpustakaan 75 referensi → Bahasa Indonesia | DONE |
+    47→| P2-12 (DONE) | Latihan & Ujian per subjek prioritas + kunci jawaban | DONE |
+    48→| P2-13 (DONE) | Diagnostik knowledge gap (prasyarat → rekomendasi) | DONE |
+    49→| P2-14 (DONE) | Coverage matrix 123 subjek / 4002 subtopik (QA) | DONE |
+    50→| P2-15 | Cron job (kontinuitas konten) aktif | DONE (job 542687, tiap 3 jam, Asia/Karachi; auto-injection prompt mencakup QA, konten, push, deploy, cek rute) |
+    51→
+    52→## CATATAN SESI
+    53→- Sesi rilis awal: SEMUA item P1 dan P2 telah selesai. QA: lint bersih; cakupan 123/123 modul, 4.002/4.002 subtopik; nol em dash konten mahasiswa; 24 rute produksi 200 OK.
+    54→- Produksi: https://terraos-liard.vercel.app/ dan https://terraos-platform.vercel.app/ menunjuk deployment terbaru (fallback DB elegan 503 terkonfirmasi; konten publik 200). Alias terraos.vercel.app dan terra-os.vercel.app terklaim akun Vercel lain di luar akses token; opsi perbaikan ada di docs/deployment/DEPLOYMENT.md.
+    55→- .vercelignore aktif (mencegah .env terupload via CLI).
+    56→- Cron kontinuitas aktif: job 543140 (setiap 3 jam, Asia/Karachi, prioritas 10; prompt diperbarui dengan ATURAN DEPLOY WAJIB/relink guard; job lama 542687 dihapus).
+    57→- GitHub privat: Muhammad-Whiz/terra-os.
+    58→
+    59→## TASK LIST KONTINUITAS (untuk cron berikutnya; kerjakan berurutan, centang setelah selesai)
+    60→| # | Item | Status |
+    61→|---|---|---|
+    62→| C-01 | Verifikasi lint + QA ulang sebelum tiap push | DONE (lint bersih; QA 123/123 modul, 4.002/4.002 subtopik, 53 pelajaran pathway, nol em dash di seluruh konten mahasiswa termasuk machine-readable: 170 em dash dihapus dari 5 berkas data aplikasi) |
+    63→| C-02 | Tulis pelajaran pathway tambahan dalam Bahasa Indonesia (target: carto 3, rsf 3, spdf 2, gdm 1, span 2, gprog 1, webgis 2 = 14 pelajaran) simpan di content/curated/lessons/<pathway>-mX.json dengan schema lessons gisf; jalankan lint | DONE (14 berkas baru, 28 pelajaran; seluruh JSON valid, nol em dash) |
+    64→| C-03 | Perluas assessments.json: kuis untuk modul gisf-m4..m7, m9, m10 + pathway carto/rsf (minimal 8 assessment baru, 5 soal per set, konsep + prereq) | DONE (8 kuis baru: quiz-gisf-m4/m5/m6/m7/m9/m10, quiz-carto, quiz-rsf; total 13 assessment, 5 soal per kuis) |
+    65→| C-04 | Perluas labs.json: lab GeoPandas (gprog), lab PostGIS konsep (gdm), lab MapLibre (webgis); schema sama | DONE (geopandas-01-analisis-vektor, postgis-01-konsep-spasial, maplibre-01-peta-interaktif; total 13 lab) |
+    66→| C-05 | Tambah 4 entri atlas (cuaca ekstrem BMKG overlay data, tutupan lahan WorldCover, transportasi Pantura, sebaran karst) | DONE (atlas-weather-extremes, atlas-landcover-worldcover, atlas-pantura-corridor, atlas-seismic-ring; atlas-karst sudah ada sebelumnya sehingga diisi entri kegempaan Cincin Api; total 15 entri) |
+    67→| C-06 | Tambah 4 proyek baru (hidrologi DAS, kesesuaian pertanian, audit kualitas udara isi data publik, WebGIS dengan layer ganda) | DONE (proj-das-hidrologi, proj-kesesuaian-pertanian, proj-kualitas-udara, proj-webgis-dual-layer; total 12 proyek) |
+    68→| C-07 | Pembaruan opportunities: cek tautan resmi masih hidup; tandai KEDALUWARSA bila ada; tambah maksimal 3 peluang baru yang terverifikasi saja | DONE (6 tautan diverifikasi 200 per 2025-12; openstreetmap.id mati ditandai EXPIRED; 1 peluang baru terverifikasi ditambah: opp-hotosm hotosm.org; kandidat djarum.or.id mati sehingga dilewati) |
+    69→| C-08 | Uji browser end-to-end lokal | DONE (11 alur lulus; laporan 11_QUALITY_ASSURANCE/BROWSER_VERIFICATION.md) |
+    70→| C-09 | git commit + push ke origin main | DONE (sesi awal; ulangi tiap sesi cron) |
+    71→| C-10 | Deploy ulang Vercel + cek rute | DONE (produksi hijau; alias terraos-platform menunjuk deploy terbaru; .vercelignore dipasang) |
+    72→- ATURAN CRON: jangan melewatkan C-01; jangan fabrikasi konten/data/referensi; setiap berkas JSON baru divalidasi; konten mahasiswa bebas em dash; perbarui tabel ini setiap menyelesaikan item.
+    73→- ATURAN DEPLOY WAJIB (pelajaran Batch C-3): sebelum `vercel deploy`, WAJIB cek .vercel/project.json masih menunjuk projectName "terraos"; jika tidak, jalankan `bunx vercel link --project terraos --yes --token <token>` dulu; HAPUS .env.local yang dibuat oleh link (jangan dikommit); setelah deploy, pastikan deployment URL berawalan "terraos-" (bukan "my-project-"); jika "my-project" tercipta lagi, hapus dengan `bunx vercel project rm my-project --confirm-name my-project --scope muhammad-whiz-s-projects --token <token>`; diarahkan alias: `bunx vercel alias set <url-deployment> terraos-platform.vercel.app --token <token>`.
+    74→
+    75→## BATCH C-2 (batch kontinuitas berikutnya; kerjakan berurutan oleh cron)
+    76→| # | Item | Status |
+    77→|---|---|---|
+    78→| C-11 | Kuis untuk modul pathway tersisa: spdf-m1, spdf-m2, gdm-m1, span-m1, span-m2, gprog-m1, webgis-m1, webgis-m2 (8 kuis baru, 5 soal per kuis, schema assessments.json) | DONE (quiz-spdf-m1/m2, quiz-gdm-m1, quiz-span-m1/m2, quiz-gprog-m1, quiz-webgis-m1/m2; total 21 assessment; JSON valid, nol em dash) |
+    79→| C-12 | Tambah 2 lab baru: analisis terrain (slope/aspek/watershed QGIS+SAGA) dan lab QGIS Atlas/report (schema labs.json) | DONE (qgis-terrain-analisis 80 menit QGIS+SAGA+GRASS; qgis-atlas-report 60 menit; total 15 lab) |
+    80→| C-13 | Tambah 2 entri atlas: distribusi penduduk/kepadatan BPS dan tata ruang/RTRW konseptual (schema atlas.json, basemap osm/opentopomap) | DONE (atlas-population-density osm; atlas-spatial-planning opentopomap, UU 26/2007, KDBT, sinkronisasi RDTR; total 17 entri) |
+    81→| C-14 | Perluas challenges.json: 2 tantangan baru terkait bencana/gempa dan mangrove (schema sama) | DONE (chal-seismic-valuation Tantangan 5; chal-mangrove-mapping Tantangan 6; total 6 tantangan) |
+    82→| C-15 | Audit ulang opportunities (curl tiap officialLink; tandai EXPIRED bila mati; verifiedDate YYYY-MM saat ini) | DONE (6 tautan hidup diverifikasi ulang HTTP 200 per 2025-12; opp-osm-indo tetap EXPIRED; nol tautan baru mati) |
+    83→| C-16 | Setelah C-11..C-15: QA penuh (lint + qa_coverage.py + cek em dash), commit/push, deploy Vercel, cek 5 rute 200 | DONE (lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; em dash nol di curated; deploy produksi + verifikasi rute) |
+    84→
+    85→## BATCH C-3 (batch kontinuitas berikutnya setelah C-2; kerjakan berurutan oleh cron)
+    86→| # | Item | Status |
+    87→|---|---|---|
+    88→| C-17 | Kuis diagnostik per pathway (diag-carto, diag-spdf, diag-rsf, diag-gdm, diag-span, diag-gprog, diag-webgis; 5 soal per set, schema assessments.json, pola diag-gisf) | DONE (7 diagnostik baru; total 28 assessment; JSON valid, nol em dash) |
+    89→| C-18 | Tambah 2 lab: validasi geometri/topologi (QGIS check validity, fix geometries) dan lab penataan data (proyeksi, atribut, metadata) (schema labs.json) | DONE (qgis-geometri-validasi 65 mnt; qgis-data-hygiene 55 mnt; total 17 lab) |
+    90→| C-19 | Tambah 2 entri atlas: hidrologi/DAS besar Indonesia dan tutupan hutan mangrove Indonesia (schema atlas.json) | DONE (atlas-das-major osm; atlas-mangrove-extent opentopomap, kelas WorldCover dikutip, nol angka fabrikasi; total 19 entri) |
+    91→| C-20 | Tambah 2 tantangan: pangan/ketahanan pangan lokal dan mutu udara kota (schema challenges.json) | DONE (chal-food-security Tantangan 7; chal-air-quality-city Tantangan 8; total 8 tantangan) |
+    92→| C-21 | Audit opportunities kuartalan (curl semua officialLink, verifiedDate kuartal berjalan) | DONE (6 tautan hidup HTTP 200 per 2025-12; opp-osm-indo tetap EXPIRED; nol tautan baru mati) |
+    93→| C-22 | Setelah C-17..C-21: QA penuh, commit/push, deploy, cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-lzhozxero; alias diarahkan ulang; 7 rute 200; Tantangan 7/8 + atlas DAS/mangrove live) |
+    94→
+    95→## CATATAN SESI (Batch C-1 rilis, 2026-11-22)
+    96→- Seluruh item C-01..C-10 selesai: 28 pelajaran pathway baru (14 modul), 8 kuis, 3 lab, 4 entri atlas, 4 proyek, audit peluang (1 EXPIRED, 1 baru terverifikasi hotosm.org).
+    97→- QA: lint bersih; qa_coverage 123/123 subjek, 4.002/4.002 subtopik, 53 pelajaran pathway, em_dash_files kosong (170 em dash dihapus dari 5 berkas machine-readable yang tampil ke mahasiswa).
+    98→- Perbaikan produksi: pathways.json kini mendaftarkan seluruh 53 pelajaran (sebelumnya l2 tidak terdaftar sehingga 404 di produksi); alias terraos-platform diarahkan ulang ke deployment terbaru; proyek liar my-project dihapus dari akun Vercel; .env dikeluarkan dari pelacakan git.
+    99→- Verifikasi browser: landing, pelajaran baru carto-m1-l2, atlas (tile riil OSM + 4 entri baru), jalur webgis semuanya render sempurna; peta riil tampil di produksi.
+   100→- Produksi: https://terraos-platform.vercel.app dan https://terraos-liard.vercel.app.
+   101→
+   102→## CATATAN SESI (Batch C-2 rilis, cron 2026-11-23)
+   103→- Seluruh item C-11..C-16 selesai: 8 kuis modul pathway (total 21 assessment), 2 lab QGIS (terrain QGIS+SAGA+GRASS; Atlas laporan seri; total 15 lab), 2 entri atlas (kepadatan penduduk BPS; tata ruang/RTRW UU 26/2007; total 17 entri), 2 tantangan (eksposur kegempaan; perubahan mangrove; total 6 tantangan), audit ulang peluang (6 tautan hidup HTTP 200 per 2025-12).
+   104→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran pathway; nol em dash di curated.
+   105→- Produksi: deploy terraos-cdd50ph7a; alias terraos-platform diarahkan ulang; 7 rute dicek 200; Tantangan 5/6 dan entri atlas baru terverifikasi tampil di produksi.
+   106→- Berikutnya: BATCH C-3 (C-17..C-22).
+   107→
+   108→## BATCH C-4 (batch kontinuitas berikutnya setelah C-3; kerjakan berurutan oleh cron)
+   109→| # | Item | Status |
+   110→|---|---|---|
+   111→| C-23 | Tambah 2 lab: interpolasi IDW (QGIS, kepadatan titik/mutu udara konseptual) dan klasifikasi citra terbimbing sederhana (QGIS SCP plugin, Landsat/Sentinel lokal) (schema labs.json) | DONE (qgis-idw-interpolasi 70 mnt; qgis-scp-klasifikasi 90 mnt QGIS+SCP; total 19 lab) |
+   112→| C-24 | Tambah 2 entri atlas: banjir pesisir utara Jawa konseptual (rob, land subsiden, PUPR/BMKG) dan alih fungsi lahan pinggiran kota (konversi sawah, WorldCover) (schema atlas.json) | DONE (atlas-coastal-flood osm Semarang zoom 8; atlas-urban-fringe osm pinggiran timur Jakarta zoom 9.5; kelas WorldCover dikutip; nol angka fabrikasi; total 21 entri) |
+   113→| C-25 | Tambah 2 proyek baru: aksesibilitas fasilitas kesehatan (network sederhana QGIS) dan analisis perubahan tutupan lahan dua waktu (schema projects.json) | DONE (proj-faskes-aksesibilitas; proj-lulc-change; total 14 proyek) |
+   114→| C-26 | Audit opportunities (curl semua officialLink; verifiedDate berjalan) | DONE (kuartal 2026-11: 6 tautan hidup HTTP 200; openstreetmap.id tetap EXPIRED; hotosm.org hidup setelah 302; verifiedDate diperbarui 2026-11) |
+   115→| C-27 | Setelah C-23..C-26: QA penuh, commit/push, deploy (ikuti ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-r5eft5czc; alias diarahkan ulang; 8 rute 200; konten baru live. CATATAN: git push DIBLOKIR, lihat CATATAN SESI Batch C-4) |
+   116→
+   117→## BATCH C-5 (batch kontinuitas berikutnya setelah C-4; kerjakan berurutan oleh cron)
+   118→| # | Item | Status |
+   119→|---|---|---|
+   120→| C-28 | Tambah 2 assessment untuk lab baru: kuis penilaian lab IDW interpolasi dan kuis penilaian lab klasifikasi SCP (5 soal per set, schema assessments.json) | DONE (quiz-lab-idw, quiz-lab-scp; total 30 assessment; kunci jawaban terverifikasi konsisten) |
+   121→| C-29 | Tambah 2 entri atlas: gunung berapi aktif Indonesia (morfologi/risiko konseptual, tanpa angka fabrikasi) dan pola hujan monsun BMKG (musiman konseptual) (schema atlas.json) | DONE (atlas-volcano-morphology opentopomap; atlas-monsun-rain osm; id atlas-volcanoes sudah dipakai entri lama sehingga id baru dibedakan, duplikat teratasi; total 23 entri) |
+   122→| C-30 | Tambah 2 tantangan: mitigasi bencana hidrometeorologi (banjir/longsor, kartografi risiko) dan tata kelola sampah/ruang terbuka kota (schema challenges.json) | DONE (chal-hydromet-risk Tantangan 9; chal-waste-green-space Tantangan 10, RTH mengutip Pasal 29 ayat 2 UU 26/2007 persis 30/20/10; total 10 tantangan) |
+   123→| C-31 | Audit opportunities (curl semua officialLink; verifiedDate berjalan) | DONE (kuartal 2026-11 tetap: 6 tautan hidup HTTP 200; openstreetmap.id tetap EXPIRED; verifiedDate tidak berubah karena masih kuartal yang sama) |
+   124→| C-32 | Setelah C-28..C-31: QA penuh, commit/push (ULANGI percobaan push, lihat PENTING KRUDENSIAL GIT), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-j0r8664g9; alias terraos-platform diarahkan ulang; 8 rute 200; konten baru live; push masih DIBLOKIR kredensial) |
+   125→
+   126→
+   127→## BATCH C-6 (batch kontinuitas berikutnya setelah C-5; kerjakan berurutan oleh cron)
+   128→| # | Item | Status |
+   129→|---|---|---|
+   130→| C-33 | Tambah 2 lab: pengambilan data Overpass Turbo (OSM terkurasi, overpass-turbo.eu) dan analisis kernel density/heatmap QGIS (schema labs.json) | DONE (qgis-overpass-data 75 mnt dengan ODbL; qgis-kernel-density 70 mnt KDE vs IDW; total 21 lab) |
+   131→| C-34 | Tambah 2 entri atlas: tanah vulkanik dan pertanian intensif Jawa (kaitkan atlas-volcano-morphology) dan tutupan es Puncak Jaya konseptual (kualitatif, tanpa angka fabrikasi) (schema atlas.json) | DONE (atlas-volcanic-soil opentopomap Priangan; atlas-papua-ice opentopomap Puncak Jaya 137.18/-4.08, NASA EO + USGS Landsat; total 25 entri, id unik) |
+   132→| C-35 | Tambah 2 proyek: kesenjangan spasial sosial-ekonomi (choropleth BPS) dan konformitas bantaran sungai (buffer vs tata ruang) (schema projects.json) | DONE (proj-spatial-inequality 14 jam; proj-riverbank-conformity 16 jam skenario 30/100 m eksplisit metodologis; total 16 proyek, rubrik 100) |
+   133→| C-36 | Audit opportunities (curl semua officialLink; verifiedDate berjalan) | DONE (kuartal 2026-11: 6 tautan hidup; big.go.id butuh probe tanpa follow redirect tetap 200; openstreetmap.id tetap EXPIRED) |
+   134→| C-37 | Setelah C-33..C-36: QA penuh, commit/push (percobaan tunggal, lihat PENTING KRUDENSIAL GIT), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-f0myyo4bk; alias terraos-platform + terraos-core diarahkan ulang; 8 rute x 2 domain 200; push tetap diblokir kredensial) |
+   135→
+   136→
+   137→## BATCH C-7 (batch kontinuitas berikutnya setelah C-6; kerjakan berurutan oleh cron)
+   138→| # | Item | Status |
+   139→|---|---|---|
+   140→| C-38 | Tambah 2 lab: membaca raster dengan Rasterio Python (docs resmi rasterio, env open/read/transform) dan statistik spasial dasar QGIS (basic statistics, mean center, standard distance) (schema labs.json) | DONE (python-rasterio-01-baca-raster 70 mnt: rasterio.Env, open, read, transform, crs, bounds; qgis-statistik-spasial 65 mnt: basic statistics, mean center, standard distance transparan; total 23 lab) |
+   141→| C-39 | Tambah 2 entri atlas: air tanah/aquifer Indonesia konseptual (PUPR/BIG, kualitatif) dan fungsi kawasan hutan Indonesia konseptual (lindung/konservasi/produksi, KLHK kualitatif) (schema atlas.json) | DONE (atlas-groundwater-aquifer hybrid-map opentopomap; atlas-forest-function hybrid-map osm, prinsip UU 41/1999 tanpa statistik; total 27 atlas) |
+   142→| C-40 | Tambah 2 tantangan: pertanian presisi skela kecil konseptual dan aksesibilitas transportasi publik kota (schema challenges.json, Tantangan 11/12) | DONE (chal-precision-agriculture Tantangan 11; chal-public-transport-access Tantangan 12; total 12 tantangan) |
+   143→| C-41 | Audit opportunities (curl semua officialLink; verifiedDate berjalan) | DONE (6 tautan hidup HTTP 200; openstreetmap.id tetap EXPIRED: 000 dua kali percobaan + rujukan http 301 ke https mati; scripts/c41_audit_opportunities.py) |
+   144→| C-42 | Setelah C-38..C-41: QA penuh, commit/push (percobaan tunggal), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-3yf4t6pq2; alias ls: 4 domain terraos menunjuk deployment itu; 16 cek rute x 2 domain 200; push tetap diblokir kredensial) |
+   145→
+   146→### PENTING KRUDENSIAL GIT (baca sebelum push)
+   147→- Sejak cron 2026-11-23 06:00 (Batch C-4), git push ke GitHub GAGAL karena kredensial GitHub (PAT) tidak tersedia di sandbox; token vcp_ di prompt cron adalah token VERCEL, bukan GitHub (percobaan push ditolak: Invalid username or token).
+   148→- Commit lokal Batch C-4: b338c83 (konten) + commit CHECKPOINT berikutnya, siap di-push saat PAT tersedia.
+   149→- ATURAN untuk cron berikutnya: coba dulu `git push origin main`; bila gagal autentikasi, catat BLOCKED di tabel (jangan mengulang lebih dari 2x), lanjutkan deploy Vercel dengan token vcp_, dan minta pemilik repo memperbarui prompt cron job 543140 dengan GitHub PAT asli (format https://Muhammad-Whiz:<PAT>@github.com/Muhammad-Whiz/terra-os.git) atau menyimpan kredensial lokal.
+   150→
+   151→## BATCH C-8 (batch kontinuitas berikutnya setelah C-7; kerjakan berurutan oleh cron)
+   152→| # | Item | Status |
+   153→|---|---|---|
+   154→| C-43 | Tambah 2 assessment: kuis pendamping lab Rasterio (quiz-lab-rasterio) dan kuis pendamping lab statistik spasial (quiz-lab-statistik-spasial), 5 soal x 4 opsi + answer + explain + concept (schema assessments.json) | DONE (quiz-lab-rasterio dan quiz-lab-statistik-spasial; masing-masing 5 soal x 4 opsi; lessonId ke lab terkait; total 32) |
+   155→| C-44 | Tambah 2 entri atlas: penginderaan jauh dan citra satelit konseptual (band, resolusi, citra Sentinel-2/Landsat, kualitatif) dan potensi panas bumi Indonesia konseptual (busur vulkanik, ESDM kualitatif tanpa angka kapasitas) (schema atlas.json) | DONE (atlas-remote-sensing hybrid-map osm; atlas-geothermal hybrid-map opentopomap, tanpa angka MW; total 29) |
+   156→| C-45 | Tambah 2 proyek: analisis DAS lintas batas administrasi (DEM nasional, kualitatif) dan indikator kualitas udara terbuka OpenAQ (penilaian kualitatif, tanpa asumsi polutan tak tersedia) (schema projects.json) | DONE (proj-das-crossboundary lanjutan 16 h UU 7/2004 prinsip umum; proj-openaq-air menengah 12 h; total 18) |
+   157→| C-46 | Audit menyeluruh: em dash/en dash di seluruh teks aplikasi student-visible (rg di src/) plus tautan datasets.json (curl sampel) | DONE (src/ nol em dash student-visible; seluruh kemunculan di provider.ts adalah string penjaga AI/komentar/sanitizer; 9 tautan datasets 200; bps.go.id 403 bot-guard namun hidup; overpass-api.de dan dibi.bnpb.go.id tak terjangkau dari sandbox saat audit, tidak diklaim mati; DEMNAS deep-path 404 diperbaiki ke portal root 200 di datasets/labs/projects; verifiedDate 7 dataset disegarkan 2026-11) |
+   158→| C-47 | Setelah C-43..C-46: QA penuh, commit/push (percobaan tunggal), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-ijoc168aq; alias terraos-core + terraos-platform 200; 16/16 rute 200; push tetap diblokir kredensial) |
+   159→
+   160→## BATCH C-9 (batch kontinuitas berikutnya setelah C-8; kerjakan berurutan oleh cron)
+   161→| # | Item | Status |
+   162→|---|---|---|
+   163→| C-48 | Tambah 2 lab: Processing Modeler QGIS (membangun model alur analisis, schema labs.json) dan agregasi vektor GeoPandas (dissolve, dissolve by attribute, schema labs.json) | DONE (qgis-processing-modeler 70 mnt Model Designer, model3; geopandas-02-dissolve 65 mnt aggfunc dan area CRS meter; total 25) |
+   164→| C-49 | Tambah 2 tantangan: Tantangan 13 peta risiko rob komunitas pesisir (osm, esa-worldcover, kualitatif) dan Tantangan 14 aksesibilitas fasilitas pendidikan (osm, kualitatif) (schema challenges.json) | DONE (chal-rob-community-map Tantangan 13, bukan model hidrodinamis; chal-education-access Tantangan 14, buffer garis lurus diakui; total 14) |
+   165→| C-50 | Audit tautan: datasets.json sisa (dibi.bnpb.go.id, overpass-api.de, geofabrik, dataonline.bmkg) dan opportunities (curl semua officialLink; verifiedDate berjalan) | DONE (dibi.bnpb.go.id pulih 200; geofabrik, dataonline.bmkg, geonames x2, webapi.bps, m2m.cr.usgs, documentation.dataspace 200; overpass-api.de tetap 000 dari sandbox, overpass-turbo.eu 200; verifiedDate 9 dataset disegarkan, kini 12/12 berbunyi 2026-11; opportunities 6 hidup, bmkg.go.id 403 bot-guard, openstreetmap.id tetap EXPIRED) |
+   166→| C-51 | Setelah C-48..C-50: QA penuh, commit/push (percobaan tunggal), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-bytii6f7r; alias terraos-core + terraos-platform; 18/18 rute 200; push tetap diblokir kredensial) |
+   167→
+   168→## BATCH C-10 (batch kontinuitas berikutnya setelah C-9; kerjakan berurutan oleh cron)
+   169→| # | Item | Status |
+   170→|---|---|---|
+   171→| C-52 | Tambah 2 assessment: kuis pendamping lab Processing Modeler (quiz-lab-modeler) dan kuis pendamping lab dissolve GeoPandas (quiz-lab-dissolve), 5 soal x 4 opsi (schema assessments.json) | DONE (quiz-lab-modeler dan quiz-lab-dissolve; lessonId ke lab terkait; total 34) |
+   172→| C-53 | Tambah 2 entri atlas: pulau panas kota konseptual (BMKG kualitatif) dan bahaya tsunami konseptual (zona terdepan, BIG/BMKG kualitatif tanpa peta bahang resmi) (schema atlas.json) | DONE (atlas-urban-heat hybrid-map osm, tanpa angka suhu; atlas-tsunami-hazard hybrid-map osm, UU 24/2007, eksplisit bukan peta bahang resmi; total 31) |
+   173→| C-54 | Tambah 2 proyek: walkability kota dari jaringan jalan OSM (kualitatif) dan profil pertanian kota/kabupaten dari statistik BPS (kualitatif) (schema projects.json) | DONE (proj-walkability-osm 14 h menengah-tinggi; proj-agri-profile-bps 12 h menengah, prosedur unduhan BPS didokumentasikan bukan angka karangan; total 20) |
+   174→| C-55 | Audit: em dash/en dash sweep seluruh curated dan teks aplikasi baru, verifikasi tautan yang dikutip konten baru | DONE (semua curated em=0 en=0; src/ hanya string penjaga provider.ts; docs.qgis.org modeler, geopandas.org dissolve, esa-worldcover, overpass-turbo, webapi.bps 200; bnpb.go.id 403 bot-guard, institusi nyata) |
+   175→| C-56 | Setelah C-52..C-55: QA penuh, commit/push (percobaan tunggal), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | DONE (lint bersih; 123/123; 4.002/4.002; deploy terraos-54smxamkz; alias terraos-core + terraos-platform; 18/18 rute 200; push tetap diblokir kredensial) |
+   176→
+   177→## BATCH C-11 (batch kontinuitas berikutnya setelah C-10; kerjakan berurutan oleh cron)
+   178→| # | Item | Status |
+   179→|---|---|---|
+   180→| C-57 | Tambah 2 lab: analisis jaringan QGIS (road graph, service area kualitatif, docs.qgis.org) dan ekspor layout batch dengan QGIS Atlas generator (schema labs.json) | PENDING |
+   181→| C-58 | Tambah 2 entri atlas: mangrove restorasi konseptual (klhk, kualitatif) dan zonasi laut RIWIL/wilayah laut konseptual (permen KP kualitatif tanpa nomor karangan) (schema atlas.json) | PENDING |
+   182→| C-59 | Tambah 2 tantangan: Tantangan 15 partisipasi ruang publik kota (osm) dan Tantangan 16 distribusi rumah sakit versus populasi kualitatif (osm, gadm) (schema challenges.json) | PENDING |
+   183→| C-60 | Audit peluang dan tautan (curl officialLink, verifiedDate berjalan) plus sweep em dash konten baru | PENDING |
+   184→| C-61 | Setelah C-57..C-60: QA penuh, commit/push (percobaan tunggal), deploy (ATURAN DEPLOY WAJIB), cek rute, laporan ringkas | PENDING |
+   185→
+   186→## CATATAN SESI (Batch C-10, cron 2026-11-24 00:00)
+   187→- Cron job 543929 (per jam) berjalan: sandbox recycle membuat .vercel/project.json hilang lagi, guard relink ke terraos sebelum apa pun lain; prompt cron menunjuk CHECKPOINT sehingga BATCH C-10 dikerjakan penuh dalam satu sesi ini.
+   188→- Seluruh item C-52..C-56 selesai: 2 assessment (quiz-lab-modeler; quiz-lab-dissolve; total 34), 2 entri atlas (pulau panas kota tanpa angka suhu; bahaya tsunami UU 24/2007 eksplisit bukan peta bahang resmi; total 31), 2 proyek (walkability OSM; profil pertanian BPS dengan prosedur unduhan terdokumentasi; total 20), audit dash dan tautan baru.
+   189→- QA subagen: semua entri model miror, id unik, entri lama byte-identik (append-only), rubrik bobot sum 100; token dataset konsisten (esa-worldcover diwakili token copernicus-land konvensi file).
+   190→- QA pusat: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash dan en dash seluruh curated; JSON valid semua.
+   191→- GitHub push: tetap DIBLOKIR (kredensial PAT GitHub tidak ada di sandbox); lihat PENTING KRUDENSIAL GIT.
+   192→- Produksi: deploy terraos-54smxamkz; alias terraos-core (domain utama pengguna) dan terraos-platform menunjuk deployment baru; 18/18 rute 200; konten baru terverifikasi tampil di produksi (atlas Pulau Panas Kota dan Bahaya Tsunami).
+   193→- Berikutnya: BATCH C-11 (C-57..C-61).
+   194→
+   195→## CATATAN SESI (Batch C-9, sesi pengguna 2026-11-23 lanjutan kedua)
+   196→- KONFIRMASI CRON: pengguna meminta cron diaktifkan dan berjalan tiap jam; job 543929 (0 0 * * * ? Asia/Karachi, status aktif) terverifikasi lewat cron list: run_count 2, last_run_at 2026-11-23 17:00; prompt cron menunjuk CHECKPOINT sebagai sumber kebenaran sehingga antrean BATCH C-9/C-10 otomatis diikuti.
+   197→- Seluruh item C-48..C-50 selesai: 2 lab (Processing Modeler QGIS dengan istilah resmi Model Designer dan file model3; dissolve GeoPandas dengan aggfunc dan area CRS meter; total 25), 2 tantangan (Tantangan 13 peta risiko rob komunitas dengan jujur bukan model bahang hidrodinamis; Tantangan 14 aksesibilitas fasilitas pendidikan dengan keterbatasan buffer garis lurus; total 14), audit tautan dan segarkan verifiedDate.
+   198→- QA subagen: docs.qgis.org halaman modeler 200, geopandas.org aggregation_with_dissolve 200, pandas groupby 200 diverifikasi sebelum dikutip; istilah "Graphical Modeler" lama tidak dipakai karena tak ditemukan di dokumentasi saat ini.
+   199→- QA pusat: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash dan en dash seluruh curated; JSON valid semua; entri lama byte-identik (append-only).
+   200→- GitHub push: tetap DIBLOKIR (kredensial PAT GitHub tidak ada di sandbox); lihat PENTING KRUDENSIAL GIT.
+   201→- Produksi: .vercel/project.json hilang lagi (recycle keempat); guard relink terraos, .env.local dibuang; deploy terraos-bytii6f7r; alias terraos-core (domain utama pengguna) dan terraos-platform menunjuk deployment baru; 18/18 rute 200 (tambah /platform/tantangan); konten baru terverifikasi tampil (lab Processing Modeler/dissolve, Tantangan 13/14); commit cron otomatis 950d799 (bot) memasukkan folder skills/ sistem, tidak menyentuh konten.
+   202→- Berikutnya: BATCH C-10 (C-52..C-56).
+   203→
+   204→## CATATAN SESI (Batch C-8, sesi pengguna 2026-11-23 lanjutan)
+   205→- PERUBAHAN CRON: permintaan pengguna "cron job need to fire every hour one time, no 4 times a day"; job lama 543140 (setiap 3 jam) dihapus, job baru 543929 dibuat dengan jadwal per jam (0 0 * * * ? Asia/Karachi) berisi prompt kontinuitas terkini (CHECKPOINT sebagai sumber kebenaran, alias terraos-core + terraos-platform). Catatan platform: estimasi 24 eksekusi harian melebihi batas 3; trigger berlebih diabaikan platform (dicatat jujur ke pengguna).
+   206→- Seluruh item C-43..C-47 selesai: 2 assessment (quiz-lab-rasterio; quiz-lab-statistik-spasial; total 32), 2 entri atlas (penginderaan jauh Sentinel-2/Landsat konseptual; panas bumi busur vulkanik konseptual ESDM tanpa angka MW; total 29), 2 proyek (DAS lintas batas administrasi DEMNAS UU 7/2004 prinsip umum; indikator udara terbuka OpenAQ; total 18), audit menyeluruh src/ dan datasets.json.
+   207→- AUDIT C-46: rg em/en dash di src/ hanya menyentuh src/lib/ai/provider.ts berupa string penjaga yang melarang em dash, komentar, dan sanitizer; teks student-visible nol em dash. Curl datasets.json: dataspace, geofabrik, earthexplorer, gadm, tanahair portal, esa-worldcover, naturalearth (dengan UA browser), dataonline.bmkg (dengan UA browser), overpass-turbo.eu semuanya 200; bps.go.id 403 (bot-guard, hidup di browser); overpass-api.de dan dibi.bnpb.go.id tak terjangkau dari sandbox saat audit (000/521, tidak diklaim mati); tanahair.indonesia.go.id/DEMNAS/ 404 nyata, seluruh rujukan deep-path diperbaiki ke portal root 200 (datasets.json 3, labs.json 2, projects.json 1) dan verifiedDate 7 dataset disegarkan 2026-11.
+   208→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash dan en dash seluruh curated; JSON valid semua; entri lama byte-identik (append-only).
+   209→- GitHub push: tetap DIBLOKIR (kredensial PAT GitHub tidak ada di sandbox); lihat PENTING KRUDENSIAL GIT.
+   210→- Produksi: ATURAN DEPLOY WAJIB menangkap .vercel/project.json ditulis ulang sandbox ke proyek liar my-project (projectId berbeda); relink ke terraos, .env.local dihapus, proyek liar my-project DIHAPUS (vercel project rm), deploy ulang berhasil ke terraos-ijoc168aq; alias terraos-core.vercel.app (domain utama pengguna) dan terraos-platform.vercel.app menunjuk deployment baru; 16/16 cek rute 200 pada kedua domain; konten baru terverifikasi tampil di produksi (lab Rasterio/statistik, atlas penginderaan jauh/panas bumi, Tantangan 11/12 utuh); detail lab python-rasterio-01-baca-raster 200.
+   211→- Berikutnya: BATCH C-9 (C-48..C-51).
+   212→
+   213→## CATATAN SESI (Batch C-7, sesi pengguna 2026-11-23 lanjutan)
+   214→- PENETAPAN DOMAIN: pengguna memilih terraos-core.vercel.app sebagai domain utama ("terraos-core.vercel.app I chooose this"); alias sudah aktif dari sesi sebelumnya dan diverifikasi ulang HTTP 200 pada awal sesi ini; produksi juga hidup di terraos-platform.vercel.app.
+   215→- Seluruh item C-38..C-42 selesai: 2 lab (Rasterio Python baca raster: rasterio.Env, open, read, transform, crs, bounds; statistik spasial QGIS: basic statistics, mean center, standard distance dihitung transparan; total 23), 2 entri atlas (air tanah dan akuifer konseptual PUPR/BIG; fungsi kawasan hutan UU 41/1999 konseptual KLHK; total 27), 2 tantangan (Tantangan 11 pertanian presisi skala kecil; Tantangan 12 aksesibilitas transportasi publik kota; total 12), audit peluang kuartal 2026-11 (6 hidup HTTP 200, openstreetmap.id tetap EXPIRED).
+   216→- QA subagen: keyset dan urutan kunci identik dengan entri model di masing-masing file; id unik (23 lab, 27 atlas, 12 tantangan); nol em dash dan en dash; entri lama byte-identik (append-only); docs.rasterio (rasterio.readthedocs.io 200) dan docs.qgis.org 200 diverifikasi curl sebelum dikutip; DEMNAS deep-path 404, lab mengutip domain portal tanahair.indonesia.go.id 200.
+   217→- QA pusat: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash seluruh curated; JSON valid semua.
+   218→- GitHub push: tetap DIBLOKIR (kredensial PAT GitHub tidak ada di sandbox); lihat PENTING KRUDENSIAL GIT.
+   219→- Produksi: deploy terraos-3yf4t6pq2; alias terraos-core.vercel.app (domain pilihan pengguna) plus terraos-platform, terraos-liard, terraos-muhammad-whiz-s-projects semuanya menunjuk deployment itu (vercel alias ls); 8 rute x 2 domain (core, platform) 200; konten baru terverifikasi tampil di produksi (lab Rasterio/statistik, atlas akuifer/hutan, Tantangan 11/12 di /platform/tantangan).
+   220→- Berikutnya: BATCH C-8 (C-43..C-47).
+   221→
+   222→## CATATAN SESI (Batch C-6 + beauty pass, sesi pengguna 2026-11-23)
+   223→- Seluruh item C-33..C-37 selesai: 2 lab (Overpass Turbo ODbL; kernel density; total 21), 2 entri atlas (tanah vulkanik Priangan; sisa es Puncak Jaya; total 25), 2 proyek (kesenjangan spasial BPS; konformitas bantaran sungai; total 16), audit peluang (6 hidup, 1 EXPIRED, kuartal 2026-11).
+   224→- PENGALIHAN DOMAIN: alias terraos.vercel.app ditolak Vercel CLI (bukti: Error: The chosen alias terraos.vercel.app is already in use; pemegang menyajikan 404 terparkir). Sesuai instruksi pengguna, alias baru terraos-core.vercel.app dibuat dan menunjuk deployment produksi terbaru; kini 4 domain publik: terraos-platform, terraos-core, terraos-liard, terraos-muhammad-whiz-s-projects.
+   225→- BEAUTY PASS UI (tugas UI-1): hero landing (gradasi earth-tone, glow, noise, stagger entrance, serif italic), kartu hover-lift utilitas global, dark mode kontras diperbaiki (CTA, mark, chip), footer publik dirombak kolom BELAJAR/PRAKTIK/TENTANG dengan nav aria-label, halaman atlas (chip kind/basemap, role listbox, kartu rounded-3xl), loading shell peta (role status), katalog lab (badge difficulty berkode warna, chip software, scroll max-h 720px scrollbar-thin). Lint bersih; palet earth-tone tanpa indigo/blue baru; nol em dash teks baru.
+   226→- Verifikasi browser produksi (agent-browser): landing light+dark, seksi pathway/data, footer, atlas 25 entri dengan tile OSM/OpenTopoMap riil dan atribusi benar, entri Puncak Jaya (Carstensz 4884) terverifikasi, katalog lab tertata; footer mobile tertekan alami oleh konten (bukan overlap). Error console MapLibre worker hanya muncul saat navigasi diputus di tengah inisialisasi (transien); muat ulang bersih tanpa error.
+   227→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash; JSON valid semua.
+   228→- Produksi: deploy terraos-f0myyo4bk; 8 rute x 2 domain (terraos-platform, terraos-core) 200; konten baru terverifikasi tampil (lab Overpass/KDE, atlas tanah vulkanik/es, proyek kesenjangan/bantaran).
+   229→- GitHub push: tetap DIBLOKIR (kredensial PAT GitHub tidak ada; commit 4ce0992 aman di lokal). Lihat PENTING KRUDENSIAL GIT.
+   230→- Berikutnya: BATCH C-7 (C-38..C-42).
+   231→
+   232→## CATATAN SESI (Batch C-5 rilis, cron + lanjutan pengguna 2026-11-23)
+   233→- Seluruh item C-28..C-32 selesai: 2 kuis penilaian lab (total 30 assessment), 2 entri atlas (vulkanik morfologi; monsun BMKG; total 23), 2 tantangan (hidrometeorologi Tantangan 9; sampah dan RTH Tantangan 10; total 10), audit peluang kuartal 2026-11 (6 hidup, openstreetmap.id tetap EXPIRED).
+   234→- Perbaikan mutu: id duplikat atlas-volcanoes (entri baru bertabrakan dengan entri lama indeks 8) ditemukan subagen dan diperbaiki menjadi atlas-volcano-morphology sebelum deploy; seluruh id kini unik.
+   235→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash; JSON valid semua.
+   236→- ATURAN DEPLOY WAJIB menangkap .vercel/project.json hilang lagi (sandbox recycle); relink terraos, .env.local dibuang; deploy tetap ke proyek benar (terraos-j0r8664g9).
+   237→- Produksi: 8 rute 200; konten baru terverifikasi tampil (lab IDW+SCP, atlas vulkanik+monsun, Tantangan 9/10).
+   238→- Permintaan khusus pengguna: alias terraos.vercel.app TIDAK dapat diarahkan (name holder akun lain, deployment pemegang mengembalikan 404 alias kosong); opsinya: (a) pemilik repo menghubungi support Vercel untuk melepas nama .vercel.app yang tak terpakai, (b) bila pemegang adalah akun sendiri, hapus alias/proyek lama di akun itu lalu jalankan `bunx vercel alias set <url-deployment> terraos.vercel.app`. Produksi tetap hidup di terraos-platform.vercel.app dan terraos-liard.vercel.app.
+   239→- GitHub push: percobaan ulang `git push origin main` tetap ditolak (kredensial PAT GitHub tidak ada di sandbox); commit b3131fe (konten C-5) aman di lokal menunggu PAT.
+   240→- Berikutnya: BATCH C-6 (C-33..C-37).
+   241→
+   242→## CATATAN SESI (Batch C-4 rilis, cron 2026-11-23 06:00)
+   243→- Seluruh item C-23..C-27 selesai: 2 lab (IDW interpolasi; klasifikasi terbimbing SCP; total 19), 2 entri atlas (rob pesisir utara Jawa; alih fungsi lahan pinggiran kota; total 21), 2 proyek (aksesibilitas faskes jaringan; perubahan tutupan lahan dua waktu; total 14), audit peluang kuartal 2026-11 (6 tautan hidup HTTP 200; openstreetmap.id tetap EXPIRED; hotosm.org hidup via 302; verifiedDate diperbarui 2026-11).
+   244→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; 53 pelajaran; nol em dash di seluruh curated; JSON seluruhnya valid.
+   245→- ATURAN DEPLOY WAJIB menangkap insiden: .vercel/project.json ternyata HILANG (sandbox recycle), direlink ke terraos dan .env.local dihapus sebelum tercommit; deploy lanjut ke proyek yang benar.
+   246→- Produksi: deploy terraos-r5eft5czc; alias terraos-platform/terraos-liard/terraos-muhammad-whiz-s-projects menunjuk deployment baru; 8 rute 200 (/; /atlas; /kurikulum; /glosarium; /platform/akademi; /platform/lab; /platform/data; /perpustakaan); konten baru terverifikasi tampil di produksi (lab IDW+SCP, atlas rob+alih fungsi, proyek faskes+LULC).
+   247→- GITHUB PUSH DIBLOKIR: kredensial GitHub tidak ada di sandbox (PAT hilang sejak recreate cron job 543140; placeholder <github-pat> tidak tersubstitusi). Commit b338c83 aman di lokal. Pemulihan: bagian PENTING KRUDENSIAL GIT; deploy Vercel dan verifikasi produksi tetap tuntas.
+   248→- Berikutnya: BATCH C-5 (C-28..C-32).
+   249→
+   250→## CATATAN SESI (Batch C-3 rilis, cron 2026-11-23 03:00)
+   251→- Seluruh item C-17..C-22 selesai: 7 diagnostik pathway (total 28 assessment), 2 lab (validasi geometri; penataan data/metadata; total 17 lab), 2 entri atlas (DAS besar; mangrove; total 19), 2 tantangan (pangan; mutu udara; total 8), audit peluang kuartalan (6 tautan hidup per 2025-12).
+   252→- Insiden deploy ditemukan dan diperbaiki: .vercel/project.json ternyata menunjuk proyek liar "my-project" sehingga deploy awal C-3 salah proyek; direlink ke terraos, deploy ulang (terraos-lzhozxero), alias terraos-platform diarahkan ulang, proyek liar dihapus. ATURAN DEPLOY WAJIB ditambahkan ke ATURAN CRON dan prompt cron diperbarui dengan relink guard.
+   253→- QA: lint bersih; 123/123 subjek; 4.002/4.002 subtopik; nol em dash di curated; produksi: 7 rute 200, Tantangan 7/8 dan entri atlas baru live.
+   254→- GitHub: remote main = 068bd53 (sinkron lokal); tracking ref origin/main diperbarui.
+   255→- Cron diperbarui 2026-11-23: job 543140 menggantikan 542687 dengan prompt berisi relink guard .vercel dan pembersihan proyek liar.
+   256→

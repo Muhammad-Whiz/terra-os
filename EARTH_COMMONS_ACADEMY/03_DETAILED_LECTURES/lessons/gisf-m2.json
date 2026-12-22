@@ -1,0 +1,243 @@
+{
+  "moduleId": "gisf-m2",
+  "lessons": [
+    {
+      "id": "gisf-m2-l1",
+      "title": "Peta dan Komunikasi Kartografis",
+      "minutes": 20,
+      "objectives": [
+        "Setelah pelajaran ini mahasiswa mampu mendefinisikan peta sebagai representasi tergeneralisasi dari permukaan bumi.",
+        "Menyebutkan tiga fungsi utama peta: komunikasi, penyimpanan informasi, dan alat analisis.",
+        "Mengidentifikasi elemen anatomi peta yang wajib hadir dalam peta yang baik.",
+        "Menjelaskan model komunikasi kartografis dari realitas hingga mental image pengguna.",
+        "Membedakan peta umum dan peta tematik beserta tujuan masing-masing.",
+        "Menyusun checklist sederhana untuk mengkritisi peta."
+      ],
+      "prerequisites": [
+        "Menyelesaikan Modul 1 (Pendahuluan Berpikir Geografis)",
+        "Memahami konsep representasi spasial dari gisf-m1-l2"
+      ],
+      "keyConcepts": [
+        { "term": "Peta", "definition": "Representasi tergeneralisasi dan tersimbolkan dari permukaan bumi atau bagian langit pada bidang datar dengan skala tertentu." },
+        { "term": "Kartografi", "definition": "Ilmu, teknik, dan seni untuk membuat serta menggunakan peta." },
+        { "term": "Generalisasi kartografis", "definition": "Proses memilih, menyederhanakan, dan menyesuaikan detail geografi agar peta tetap terbaca pada skala terbatas." },
+        { "term": "Peta umum", "definition": "Peta dasar yang menyajikan banyak tema secara seimbang, misalnya relief, jaringan jalan, sungai, dan administrasi; contoh: Peta RBI." },
+        { "term": "Peta tematik", "definition": "Peta yang menonjolkan satu tema tertentu, misalnya kepadatan penduduk atau zona rawan banjir, di atas peta dasar yang dikurangi detailnya." },
+        { "term": "Legenda", "definition": "Kunci simbol yang menerjemahkan simbol grafis pada peta menjadi makna bagi pembaca." },
+        { "term": "Model komunikasi kartografis", "definition": "Kerangka yang memandang pembuatan peta sebagai rantai penyampaian pesan dari realitas, pembuat peta, peta, hingga citra mental pengguna." }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Definisi dan Tiga Fungsi Peta",
+          "level": 1,
+          "contentMd": "Peta bukan sekadar gambar bumi. Definisi kartografi yang lazim: peta adalah representasi tergeneralisasi dari permukaan bumi pada bidang datar, dilambangkan dengan simbol, dan dibuat pada skala tertentu. Tiga kata kunci dalam definisi itu perlu digarisbawahi.\n\n## Tiga kata kunci\n\n- **Representasi**: peta adalah model, bukan kenyataan. Ia memilih apa yang ditampilkan dan meninggalkan sisanya.\n- **Tergeneralisasi**: karena ruang di bidang datar terbatas, detail harus disederhanakan. Jalan lurus di peta sebenarnya berkelok di lapangan; pulau kecil bisa menebal agar terlihat.\n- **Tersimbolkan**: makna disampaikan lewat simbol (titik, garis, areal, warna, label) yang dijelaskan legenda.\n\n## Tiga fungsi utama\n\n1. **Fungsi komunikasi**: peta menyampaikan pesan spasial secara cepat dan efisien; satu halaman peta bisa menggantikan halaman teks panjang.\n2. **Fungsi penyimpanan**: peta menyimpan informasi lokasi secara sistematis; peta RBI menyimpan gambaran topografi nasional dalam ribuan lembar.\n3. **Fungsi analisis**: pada era GIS, peta digital menjadi bahan perhitungan (jarak, luas, overlay), bukan hanya dibaca. Peta berubah dari produk akhir menjadi alat kerja.\n\n> Pemahaman penting: ketika peta menjadi data, kesalahan pada peta ikut menjadi kesalahan pada analisis. Karena itu membaca peta secara kritis adalah keterampilan dasar, bukan pelengkap.\n\nFungsi mana yang paling menonjol bergantung pada konteks: peta navigasi berlayar mengutamakan komunikasi, peta dasar RBI mengutamakan penyimpanan, dan peta kerja GIS mengutamakan analisis. Seorang kartografer profesional mendesain peta dengan sadar memilih fungsi mana yang diprioritaskan."
+        },
+        {
+          "id": "s2",
+          "heading": "Anatomi Peta: Elemen yang Wajib Hadir",
+          "level": 1,
+          "contentMd": "Peta yang baik menyediakan informasi yang diperlukan pembaca untuk memahaminya tanpa bertanya. Elemen-elemen berikut adalah anatomi minimum peta cetak maupun digital statis.\n\n| Elemen | Fungsi | Penjelasan singkat |\n| --- | --- | --- |\n| Judul | Mengidentifikasi | Menyebut tema, area, dan tahun secara ringkas |\n| Legenda | Menafsirkan | Kunci semua simbol, warna, dan label |\n| Skala | Mengukur | Numerik (1:50.000) atau grafis (batang skala) |\n| Panah utara | Mengorientasi | Menunjukkan arah utara sejati atau grid |\n| Sumber data | Menjamin kepercayaan | Menyebut asal data, misalnya BIG, BPS, OpenStreetMap |\n| Informasi proyeksi dan CRS | Menjamin akurasi | Menyebut sistem koordinat yang dipakai |\n| Inset/loket | Memberi konteks | Menunjukkan posisi area kajian dalam wilayah lebih besar |\n| Tanggal dan pembuat | Menjamin akuntabilitas | Kapan dibuat dan oleh siapa |\n\n## Mengapa elemen kecil sering krusial\n\nPemula sering meremehkan elemen yang tampak kecil. Padahal:\n\n- Tanpa **skala**, pembaca tidak bisa menilai jarak; jarak 1 sentimeter di layar bisa berarti 1 km atau 100 km.\n- Tanpa **panah utara**, arah bisa salah baca, terutama pada peta yang dirotasi.\n- Tanpa **sumber data**, pembaca tidak bisa menilai keandalan; peta dari citra satelit 2020 tidak sama kredibilitasnya dengan data lapangan 2023.\n- Tanpa **CRS**, peta tidak dapat digabungkan dengan data lain secara aman.\n\n> Aturan praktis: sebelum mengirim peta ke siapa pun, tutupi judulnya dan tanyakan pada diri sendiri: apakah pembaca bisa memahami peta ini tanpa penjelasan lisan? Jika tidak, elemen masih kurang.\n\nLatihan mengecek anatomi peta adalah kebiasaan yang akan terus dipakai: pada evaluasi peta orang lain (level 5) dan pada pengecekan mutu peta Anda sendiri sebelum terbit (Modul 9)."
+        },
+        {
+          "id": "s3",
+          "heading": "Proses Komunikasi Kartografis",
+          "level": 2,
+          "contentMd": "Untuk memahami mengapa peta bisa menyampaikan atau menyimpangkan makna, gunakan kerangka **model komunikasi kartografis** yang diperkenalkan oleh Kolacny pada akhir 1960-an dan dibahas luas dalam literatur kartografi (misalnya Kraak dan Ormeling, 2010). Model ini memandang peta sebagai satu rantai penyampaian pesan:\n\n## Rantai komunikasi\n\n1. **Realitas**: dunia nyata dengan kekacauan detailnya (jutaan pohon, ribuan rumah, belasan ruas jalan).\n2. **Pemahaman kartografer**: kartografer mengamati realitas lewat survei, citra, atau data; pemahaman ini sudah selektif.\n3. **Peta**: kartografer menyaring, menyimbolkan, dan menyusun realitas terpilih menjadi peta.\n4. **Pembacaan pengguna**: pengguna membaca simbol dan menafsirkannya berdasarkan pengalamannya.\n5. **Citra mental**: terbentuklah gambaran ruang di kepala pengguna; inilah produk akhir komunikasi.\n\n## Di mana pesan bisa rusak\n\nPada setiap mata rantai ada potensi kebisingan (noise):\n\n- Dari realitas ke pemahaman: data usang, sensus salah, citra berkabut.\n- Dari pemahaman ke peta: pilihan simbol buruk, warna membingungkan, generalisasi berlebihan.\n- Dari peta ke citra mental: pengguna tidak mengerti legenda, membaca warna berbeda, salah menangkap hierarki.\n\n## Implikasi praktis\n\nModel ini menjelaskan tiga kebiasaan penting kartografer:\n\n- Mengenal **audiens** sebelum mendesain: peta untuk petani lansia berbeda desainnya dari peta untuk analis dinas.\n- Mengujilah peta pada pembaca sungguhan, bukan hanya pada pembuatnya yang sudah hafal isinya.\n- Menjaga rantai tetap pendek: setiap lapisan penyederhanaan adalah peluang penyimpangan makna.\n\n> Take-away: peta yang gagal biasanya gagal bukan pada akurasi geometrinya, melainkan pada mata rantai terakhir: makna yang sampai ke kepala pengguna berbeda dari makna yang dimaksudkan. Itulah sebabnya desain peta adalah pekerjaan komunikasi, bukan hanya pekerjaan data."
+        },
+        {
+          "id": "s4",
+          "heading": "Klasifikasi Peta dan Perdebatan Generalisasi",
+          "level": 3,
+          "contentMd": "Peta diklasifikasikan dengan banyak cara; klasifikasi yang paling operasional bagi mahasiswa GIS adalah menurut konten dan tujuan.\n\n## Peta umum (peta dasar)\n\nMenyajikan banyak tema secara seimbang: relief (kontur), jaringan jalan, sungai, administrasi, permukiman. Tujuannya adalah memberi gambaran umum yang bisa dipakai untuk banyak keperluan. Contoh Indonesia: **Peta Rupabumi Indonesia (RBI)** dari BIG yang tersedia dalam serangkaian skala seperti 1:25.000, 1:50.000, 1:100.000, 1:250.000, dan 1:1.000.000 sesuai Pedoman Tata Cara Pemetaan RBI. Peta umum adalah tulang punggung data dasar negara sesuai Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial.\n\n## Peta tematik\n\nMenonjolkan satu tema: kepadatan penduduk, zona rawan banjir, sebaran fasilitas. Peta dasar hanya dipecahkan sebatas konteks. Peta tematik adalah produk utama analisis GIS dan akan menjadi fokus Modul 9.\n\n## Perdebatan generalisasi\n\nGeneralisasi kartografis adalah keputusan paling berat dalam pembuatan peta. Operasi klasiknya:\n\n- **Selection**: memilih objek yang layak tampil (jalan nasional tampil, gang tidak).\n- **Simplification**: menyederhanakan garis berkelok menjadi lebih halus.\n- **Displacement**: menggeser objek yang bertabrakan agar keduanya terbaca, mengorbankan posisi eksak.\n- **Exaggeration**: menebalkan objek kecil (jembatan, titik bangunan) agar tetap terlihat.\n\nPerdebatan akademiknya: generalisasi secara otomatis sulit karena keputusannya menuntut konteks. Menyederhanakan garis sungai di peta aviasi berbeda alasan daripada di peta perikanan. Monmonier (1996) menegaskan bahwa generalisasi bukan kejahatan; peta *harus* menyederhanakan untuk bisa berbicara. Yang menjadi masalah adalah saat penyederhanaan tidak diungkapkan sehingga pembaca mengira peta adalah kenyataan lengkap.\n\n> Kaidah profesional: setiap peta adalah hasil negosiasi antara kebenaran dan kejelasan. Kartografer baik yang mengelola negosiasi itu secara transparan."
+        },
+        {
+          "id": "s5",
+          "heading": "Membaca Peta dalam Konteks Indonesia",
+          "level": 4,
+          "contentMd": "Mari latih cara membaca peta dengan tiga jenis peta yang umum Anda temui di Indonesia.\n\n## 1. Peta RBI (peta umum resmi)\n\nSaat membuka lembar RBI skala 1:50.000, baca dengan urutan: (a) **marginalia** di tepi lembar: skala, proyeksi, datum, diagram lembar, tanggal pemetaan; (b) **kontur** untuk membangun gambaran relief di kepala; (c) **warna dan simbol** untuk membedakan permukiman, jalan, sungai, dan tutupan lahan; (d) **informasi administrasi** seperti batas desa. Marginalia RBI menyatakan datum dan proyeksi yang dipakai, dan itu penting saat Anda menggabungkan lembar RBI dengan data GPS (akan dibahas Modul 3).\n\n## 2. Peta bahaya dari instansi\n\nPeta zona bahaya gunung api atau peta kerentanan banjir biasanya memakai warna kategori (misalnya dari aman menuju rawan). Baca dua hal: definisi setiap zona dalam legenda (apa makna 'kerentanan tinggi'), dan catatan keterbatasan yang biasanya tertulis di tepi peta. Peta seperti ini ditujukan bagi perencanaan, bukan pengganti peringatan real-time.\n\n## 3. Peta digital kolaboratif\n\nPeta berbasis OpenStreetMap berbeda sifatnya: ia hidup, diperbarui komunitas, dan kelengkapannya bervariasi antar wilayah. Di kota besar Indonesia, jaringan jalan OSM sangat detail; di daerah terpencil bisa berongga. Membaca peta kolaboratif berarti membaca dokumentasi dan tanggal perubahan, bukan hanya tampilan.\n\n## Urutan baca yang disarankan\n\n1. Judul dan tahun: apa dan kapan.\n2. Skala dan proyeksi: seberapa detail dan dengan sistem mana.\n3. Legenda: bahasa simbolnya.\n4. Pola utama: apa yang menonjol.\n5. Catatan keterbatasan: apa yang diakui pembuatnya tidak tahu.\n\n> Kebiasaan profesional: pembaca peta yang baik selalu bertanya dua hal sebelum mempercayai peta: siapa pembuatnya dan pada skala apa data aslinya. Peta bersumber lembar RBI 1:50.000 tidak dapat dipercaya pada detail level rumah, sekecil apa pun tampaknya di layar."
+        },
+        {
+          "id": "s6",
+          "heading": "Checklist Mengkritisi Peta",
+          "level": 5,
+          "contentMd": "Kompetensi level akhir pelajaran ini adalah kemampuan mengkritisi peta secara sistematis, bukan menilai peta berdasarkan selera. Gunakan checklist lima pertanyaan berikut setiap kali Anda memeriksa peta (milik orang lain maupun milik Anda):\n\n1. **Tujuan**: peta ini dibuat untuk siapa dan untuk menjawab apa?\n2. **Kelengkapan anatomi**: apakah judul, legenda, skala, panah utara, sumber, CRS, dan tanggal lengkap?\n3. **Kejujuran data**: apakah sumber dan tahun data disebut? Apakah ada catatan keterbatasan?\n4. **Ketepatan simbologi**: apakah jenis simbol cocok dengan jenis data (akan dibedah di gisf-m2-l2 dan gisf-m2-l3)?\n5. **Kejelasan pesan**: setelah 30 detik melihat peta, apakah pesan utamanya tertangkap?\n\nCara memakai checklist: nilai setiap item dengan ya/tidak dan catat alasan. Lima peta pertama yang Anda kritisi mungkin terasa lambat, tetapi setelah itu penilaian berjalan cepat dan intuitif. Simpan hasil kritik Anda; pada Modul 9 Anda akan memakai checklist yang sama sebagai pengecekan mutu sebelum peta Anda sendiri diterbitkan.\n\n> Sikap profesional: kritik kartografis bukan kegiatan mencari kesalahan untuk memperlihatkan kecerdasan, melainkan tindakan perbaikan kualitas komunikasi. Sampaikan temuan dengan istilah spesifik (skala hilang, hierarki terbalik), bukan penilaian samar (kurang bagus)."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Mengaudit Peta yang Tidak Lengkap",
+        "prompt": "Sebuah poster peta 'Zona Rawan Longsor Kecamatan X' menampilkan peta berwarna dengan zona hijau, kuning, dan merah, tanpa legenda, tanpa skala, tanpa sumber data, dan tanpa tahun. Panah utara ada di pojok kanan atas. Analisislah: (a) elemen apa saja yang hilang dan apa konsekuensinya bagi pengguna, (b) di mata rantai model komunikasi kartografis mana pesan paling mungkin rusak, (c) tuliskan daftar minimum perbaikan yang harus dilakukan sebelum poster ini dipasang di balai desa.",
+        "hints": [
+          "Tautkan setiap elemen hilang dengan bahaya konkret bagi pengguna yang harus mengambil keputusan (misalnya memilih lokasi rumah).",
+          "Ingat rantai komunikasi kartografis: realitas, pemahaman kartografer, peta, pembacaan, citra mental."
+        ],
+        "solution": "(a) Elemen hilang dan konsekuensinya. Legenda: pengguna tidak tahu apakah merah berarti paling rawan atau justru aman; salah baca bisa berujung pada keputusan menempati zona bahaya. Skala: tidak bisa mengukur jarak zona ke rumah sendiri; zona merah bisa jadi jarak ratusan meter atau beberapa kilometer. Sumber data: tidak bisa dinilai keandalannya; apakah dari peta geologi resmi atau dari sensus tumbukan longsor sebelumnya; kepercayaan pada peta tidak dapat diuji. Tahun: kondisi lereng berubah; peta tanpa tahun tidak menunjukkan apakah kondisi terkini. Panah utara yang ada hanya membantu orientasi, tidak menutup kekurangan lainnya. (b) Dalam model komunikasi kartografis, kerusakan paling besar terjadi pada mata rantai dari peta ke pembacaan pengguna: simbol warna tidak memiliki kunci (legenda), sehingga citra mental yang terbentuk di kepala pengguna bisa jauh dari maksud pembuat peta; dan pada mata rantai pemahaman kartografer ke peta, karena tanpa sumber data tidak ada jaminan bahwa pemahaman kartografer didasarkan pada data yang layak. (c) Perbaikan minimum sebelum dipasang: tambahkan legenda yang mendefinisikan setiap zona dalam bahasa warga (bukan istilah teknis), tambahkan skala numerik dan/atau batang skala, cantumkan sumber data (misalnya peta geologi resmi, data kejadian longsor dari instansi terkait) beserta tahunnya, tambahkan tanggal pembuatan peta dan instansi penanggung jawab, dan bila memungkinkan tambahkan inset lokasi kecamatan dalam konteks kabupaten serta catatan keterbatasan (misalnya peta untuk perencanaan, bukan peringatan saat hujan lebat). Terakhir: ujilah pada dua atau tiga warga sebelum poster dipasang, apakah mereka menafsirkan zona merah sebagaimana dimaksudkan."
+      },
+      "references": [
+        "Kraak, M.-J., & Ormeling, F. (2010). Cartography: Visualization of Spatial Data (3rd ed.). Guilford Press.",
+        "Monmonier, M. (1996). How to Lie with Maps (2nd ed.). University of Chicago Press.",
+        "Badan Informasi Geospasial. Pedoman Tata Cara Pemetaan Rupabumi Indonesia (RBI). tanahair.indonesia.go.id",
+        "Undang-Undang Nomor 4 Tahun 2011 tentang Informasi Geospasial."
+      ]
+    },
+    {
+      "id": "gisf-m2-l2",
+      "title": "Skala, Orientasi, dan Simbol",
+      "minutes": 25,
+      "objectives": [
+        "Setelah pelajaran ini mahasiswa mampu menjelaskan tiga bentuk skala: numerik, grafis, dan verbal.",
+        "Mengonversi jarak pada peta menjadi jarak nyata dan sebaliknya dengan benar.",
+        "Menjelaskan perbedaan utara sejati, utara grid, dan utara magnetik.",
+        "Memilih simbol titik, garis, dan areal yang sesuai dengan jenis data.",
+        "Membaca lembar Peta RBI BIG: mengukur jarak dan menafsirkan simbol dasar."
+      ],
+      "prerequisites": [
+        "Menyelesaikan gisf-m2-l1 (Peta dan Komunikasi Kartografis)",
+        "Kemampuan aritmetika dasar perkalian dan pembagian"
+      ],
+      "keyConcepts": [
+        { "term": "Skala numerik (RF)", "definition": "Perbandingan jarak peta terhadap jarak nyata dalam bentuk rasio, misalnya 1:50.000." },
+        { "term": "Skala grafis", "definition": "Batang pembagi bergradasi pada peta yang memungkinkan pembaca mengukur jarak langsung dengan penggaris." },
+        { "term": "Skala verbal", "definition": "Pernyataan dalam kata-kata, misalnya satu sentimeter pada peta mewakili lima ratus meter di lapangan." },
+        { "term": "Peta skala besar", "definition": "Peta dengan rasio kecil (misalnya 1:25.000) yang menampilkan area kecil dengan banyak detail." },
+        { "term": "Peta skala kecil", "definition": "Peta dengan rasio besar (misalnya 1:1.000.000) yang menampilkan area luas dengan detail sedikit." },
+        { "term": "Utara sejati", "definition": "Arah menuju kutub utara rotasi bumi sepanjang meridian." },
+        { "term": "Utara grid", "definition": "Arah garis vertikal pada grid koordinat peta, dapat menyimpang dari utara sejati." },
+        { "term": "Deklinasi magnetik", "definition": "Sudut antara arah jarum kompas (utara magnetik) dan utara sejati di suatu lokasi pada suatu tahun." },
+        { "term": "Simbol titik-garis-areal", "definition": "Tiga jenis simbol kartografis: titik untuk objek diskret, garis untuk fenomena memanjang, areal untuk fenomena dua dimensi." }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Tiga Bentuk Skala",
+          "level": 1,
+          "contentMd": "Skala adalah jembatan antara dunia di kertas dan dunia nyata. Ia hadir dalam tiga bentuk yang Anda wajib kuasai.\n\n## 1. Skala numerik (representative fraction)\n\nDitulis sebagai rasio, misalnya 1:50.000 atau 1/50.000. Artinya: satu satuan jarak di peta sama dengan 50.000 satuan jarak yang sama di lapangan. Keunggulannya universal: berlaku untuk sentimeter, inci, atau satuan apa pun. Kelemahannya bagi awam: tidak langsung mengatakan berapa jarak nyata.\n\n## 2. Skala grafis (batang skala)\n\nBatang bergradasi yang dibagi bagian, biasanya dengan pembagian utama dan pembagian sekunder. Keunggulannya tahan terhadap perubahan ukuran: peta yang difotokopi mengecil tetap benar, karena batang skala ikut mengecil. Itulah sebabnya peta cetak dan poster selalu menyertakan batang skala.\n\n## 3. Skala verbal\n\nPernyataan kata-kata, misalnya satu sentimeter mewakili lima ratus meter. Mudah dipahami awam, tetapi hanya berlaku untuk satu satuan tertentu dan ikut mati bila peta diubah ukurannya.\n\n## Skala besar vs skala kecil: sumber kebingungan klasik\n\nPeta skala **besar** = rasio pembaginya kecil = area kecil, detail banyak (1:25.000). Peta skala **kecil** = rasio pembaginya besar = area luas, detail sedikit (1:1.000.000). Cara mengingat: angka 25.000 lebih kecil daripada 1.000.000, maka 1:25.000 adalah skala besar. Banyak mahasiswa salah di sini; hafalkan dengan contoh konkret.\n\n> Kaidah: pilih skala berdasar level keputusan. Merancang jalan desa perlu skala besar; menampilkan kebijakan nasional cukup skala kecil. Menggunakan peta skala kecil untuk keputusan skala besar adalah salah salah satu kesalahan paling merugikan dalam perencanaan."
+        },
+        {
+          "id": "s2",
+          "heading": "Konversi Skala dan Jarak",
+          "level": 2,
+          "contentMd": "Konversi skala adalah keterampilan numerik paling sering dipakai kartografer. Logikanya satu kalimat: **jarak nyata = jarak peta x pembagi skala** (dengan satuan yang konsisten).\n\n## Contoh terstruktur: dari peta ke lapangan\n\n**Informasi yang diketahui**: pada peta skala 1:50.000 terukur jarak dua titik sepanjang 7,2 cm.\n**Konsep yang digunakan**: skala numerik sebagai rasio jarak peta terhadap jarak nyata.\n**Rumus**: jarak nyata = jarak peta x pembagi skala.\n**Alasan pemilihan rumus**: definisi skala numerik menyatakan setiap 1 satuan peta mewakili 50.000 satuan nyata, sehingga perhitungan cukup perkalian.\n**Langkah penyelesaian**: 7,2 cm x 50.000 = 360.000 cm. Konversi ke kilometer: 360.000 cm = 3.600 m = 3,6 km.\n**Interpretasi hasil**: dua titik itu berjarak sekitar 3,6 kilometer di lapangan; karena peta hanya memberikan dua titik, jarak ini adalah jarak garis lurus, bukan jarak rute jalan.\n**Kesalahan yang mungkin terjadi**: lupa menyamakan satuan (cm vs m), membalik arah rasio, atau salah mengira hasil cm sudah dalam meter.\n\n## Contoh terstruktur: dari lapangan ke peta\n\n**Informasi yang diketahui**: jarak nyata dua desa adalah 12 km; peta tersedia pada skala 1:250.000.\n**Konsep yang digunakan**: skala numerik.\n**Rumus**: jarak peta = jarak nyata / pembagi skala.\n**Alasan pemilihan rumus**: kebalikan dari perhitungan sebelumnya; menurunkan skala dari rasio.\n**Langkah penyelesaian**: 12 km = 1.200.000 cm; 1.200.000 / 250.000 = 4,8 cm.\n**Interpretasi hasil**: pada peta skala itu, dua desa akan tampil berjarak 4,8 cm; jika hasilnya terukur lebih besar, berarti jarak rute, bukan jarak lurus.\n**Kesalahan yang mungkin terjadi**: tidak mengonversi km ke cm terlebih dahulu, sehingga hasilnya gagal seribu kali.\n\n> Latihan kebiasaan: sebelum menghitung, tulis satuan di setiap langkah. Kesalahan satuan adalah penyebab utama jawaban gagal seribu kali pada soal skala."
+        },
+        {
+          "id": "s3",
+          "heading": "Orientasi: Tiga Utara",
+          "level": 2,
+          "contentMd": "Panah utara bukan hiasan; ia adalah kunci orientasi. Namun ternyata ada **tiga utara** yang bisa berbeda:\n\n- **Utara sejati (true north)**: arah menuju kutub utara rotasi bumi, sepanjang meridian. Inilah utara geografis.\n- **Utara grid (grid north)**: arah garis vertikal pada grid koordinat peta. Pada peta proyeksi tertentu, garis grid tidak persis sejajar meridian, sehingga menyimpang dari utara sejati.\n- **Utara magnetik (magnetic north)**: arah yang ditunjukkan jarum kompas, mengikuti medan magnet bumi yang posisinya bergerak seiring waktu.\n\n## Deklinasi magnetik\n\nSudut antara utara magnetik dan utara sejati disebut **deklinasi magnetik**, besarnya bervariasi antar lokasi dan berubah pelan-pelan dari tahun ke tahun. Karena itu lembar peta topografi yang baik menyatakan deklinasi untuk lokasi dan tahun tertentu. Kompas digital pada ponsel memperkirakan deklinasi secara otomatis, tetapi pada penggunaan lapangan serius (survei, pemetaan skala besar), nilai deklinasi tetap perlu dicek.\n\n## Orientasi dalam praktik\n\n1. Peta paling lazim **north-up**: utara peta menghadap atas lembar. Ini konvensi baca yang membuat pembaca cepat berorientasi.\n2. Peta tematik kadang dirotasi demi komposisi (misalnya garis pantai sejajar tepi kertas). Sah-sah saja, tetapi panah utara menjadi **wajib**, bukan opsional.\n3. Pada peta dengan grid koordinat, sering ditampilkan **tiga panah utara** sekaligus (sejati, grid, magnetik) untuk navigasi lapangan yang presisi.\n\n> Peringatan praktis: kesalahan orientasi yang paling mahal terjadi saat menggabungkan kompas dan peta di lapangan. Selalu tanyakan: utara yang mana yang dimaksud oleh alat Anda, dan sudahkah deklinasi diperhitungkan?"
+        },
+        {
+          "id": "s4",
+          "heading": "Sistem Simbol: Titik, Garis, Areal",
+          "level": 3,
+          "contentMd": "Simbologi kartografis memiliki dasar semiotik yang dirumuskan secara sistematis oleh Jacques Bertin (1967) dalam *Sémiologie Graphique*. Ide intinya: simbol yang dipilih harus cocok dengan sifat datanya, bukan selera pembuatnya.\n\n## Tiga jenis simbol dasar\n\n- **Simbol titik**: untuk objek diskret pada suatu titik (sumur, sekolah, menara). Bentuk (lingkaran, kotak, bintang) dapat menyandikan kategori; ukuran dapat menyandikan besaran.\n- **Simbol garis**: untuk fenomena memanjang (jalan, sungai, batas administrasi). Ketebalan menyandikan kelas atau kapasitas; pola (putus-putus, dobel) menyandikan jenis.\n- **Simbol areal**: untuk fenomena dua dimensi (hutan, danau, zona risiko). Warna dan tekstur menyandikan kategori atau gradasi.\n\n## Variabel visual\n\nBertin mengelompokkan **variabel visual** yang dapat dimanipulasi: ukuran (size), nilai (value: terang-gelap), rona (hue), tekstur, orientasi, dan bentuk. Kesesuaian variabel dengan jenis data:\n\n| Jenis data | Contoh | Variabel yang tepat |\n| --- | --- | --- |\n| Nominal (kategori tanpa urutan) | Jenis tutupan lahan | Rona berbeda, bentuk, tekstur |\n| Ordinal (ada urutan) | Kelas kerentanan rendah-tinggi | Nilai dari terang ke gelap |\n| Interval/rasio | Jumlah penduduk | Ukuran simbol, atau gradasi nilai |\n\nPrinsip yang menyatukan tabel itu: data yang punya urutan harus disandikan variabel yang punya urutan (nilai terang-gelap atau ukuran); data tanpa urutan harus disandikan variabel tanpa urutan (rona, bentuk). Mencampuradukkannya adalah kesalahan simbologi paling sering: memakai lima rona berbeda untuk data yang sebenarnya berurutan.\n\n> Jembatan ke pelajaran berikut: variabel warna begitu penting dan berbahaya hingga memerlukan pelajaran tersendiri. Seksi lanjutan di gisf-m2-l3 akan membahas skema warna dan hierarki visual secara khusus."
+        },
+        {
+          "id": "s5",
+          "heading": "Latihan Membaca Peta RBI BIG",
+          "level": 4,
+          "contentMd": "Sekarang terapkan semuanya pada lembar **Peta Rupabumi Indonesia (RBI)** dari Badan Informasi Geospasial, misalnya lembar skala 1:50.000. Urutan latihan berikut meniru cara ahli membaca peta topografi.\n\n## Langkah 1: marginalia dulu\n\nBaca tepi lembar sebelum konten: skala (1:50.000), datum dan proyeksi, diagram lembar sekitar, tahun pemetaan atau pemutakhiran, dan penjelasan simbol. Marginalia RBI menyediakan informasi referensi kerangka yang nanti krusial saat menggabungkan data GPS.\n\n## Langkah 2: bangun relief di kepala\n\nBaca kontur: jarak antar garis kontur yang rapat berarti lereng curam; yang renggang berarti landai. Perhatikan indeks kontur yang berlabel nilai elevasi. Bentuk pola kontur mengungkap bukit (lingkaran konsentris), lembah (garis berbentuk V menghadap hulu), dan pegunungan berantai.\n\n## Langkah 3: jaringan dan permukiman\n\nIdentifikasi simbol: jalan dengan garis berkategori (nasional lebih tebal dari jalan desa), sungai sebagai garis dobel atau garis tunggal sesuai lebar, permukiman sebagai simbol blok. Perhatikan hierarki: elemen penting diberi bobot lebih tebal; itu contoh nyata hierarki visual (gisf-m2-l3).\n\n## Langkah 4: ukur dan bandingkan\n\nGunakan batang skala: ukur jarak dua titik (misalnya pusat desa ke pelabuhan), lalu hitung jarak nyata dengan metode seksi Konversi Skala. Bandingkan hasil dengan perkiraan pertama Anda saat melihat peta; perbedaannya mengajarkan betapa mudah mata salah menilai jarak tanpa pengukuran.\n\n## Langkah 5: cek batas keandalan\n\nTanyakan: pada skala 1:50.000, satu milimeter di peta mewakili 50 meter di lapangan. Artinya detail di bawah puluhan meter tidak layak dibaca dari lembar ini. Jangan menyimpulkan bentuk kecil (rumah tunggal, sumber mata air kecil) dari peta skala ini.\n\n> Catatan kontekstual: lembar RBI tersedia melalui portal BIG (tanahair.indonesia.go.id). Kebiasaan membaca marginalia dan menghormati batas skala adalah dua hal yang membedakan pembaca peta profesional dari pembaca kasual."
+        },
+        {
+          "id": "s6",
+          "heading": "Disiplin Skala dalam Kerja Profesional",
+          "level": 5,
+          "contentMd": "Kompetensi level akhir dari pelajaran ini adalah menjaga disiplin skala dalam seluruh alur kerja:\n\n- **Saat memilih data**: pilih peta dasar dengan skala setara atau lebih detail daripada kebutuhan analisis. Analisis kebutuhan level desa tidak cukup bersandar pada peta skala 1:250.000.\n- **Saat menganalisis**: nyatakan pada laporan bahwa hasil analisis mengikuti skala sumber; kesimpulan yang memakai kata 'setiap rumah' pada data skala kecil adalah lompatan yang tidak sah.\n- **Saat membuat peta**: pilih skala keluaran yang konsisten dengan data; hindari memperbesar (zoom) peta skala kecil sampai tampak detail palsu.\n- **Saat menyebut hasil**: sertakan skala pada setiap peta dan 'perkiraan akurasi posisi' pada laporan.\n\nDokumentasi kecil yang sangat berguna: satu baris dalam laporan berbunyi, 'Data dasar: Peta RBI skala 1:50.000, BIG; analisis dilakukan pada skala kerja 1:50.000; hasil tidak disarankan untuk perencanaan detail pada skala lebih besar dari 1:25.000.' Kalimat semacam itu adalah tanda kematangan profesional.\n\n> Refleksi: jarak, orientasi, dan simbol adalah tiga kompetensi baca peta dasar. Semua metode GIS pada modul-modul berikutnya berangkat dari kemampuan ini; analis yang takut pada angka skala akan sering menghasilkan peta yang indah tetapi salah."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Konversi Skala Dua Arah",
+        "prompt": "Sebuah lembar peta RBI skala 1:100.000 dipakai untuk pekerjaan lapangan. (a) Jarak terukur antara persimpangan jalan di peta adalah 4,5 cm. Berapa jarak nyatanya dalam kilometer? (b) Pelabuhan dan pusat kota diketahui berjarak nyata 22,5 km. Berapa cm jaraknya pada peta skala ini? (c) Sebuah batang skala pada peta menampilkan jarak 0 sampai 4 km. Bila peta difotokopi hingga mengecil separuh ukurannya, jelaskan mengapa perhitungan menggunakan skala numerik bisa salah dan mengapa batang skala tetap benar.",
+        "hints": [
+          "Ubah semua satuan ke sentimeter sebelum membagi atau mengalikan dengan pembagi skala.",
+          "Pada foto yang mengecil separuh, skala numerik tercetak tidak berubah tulisannya, tetapi ukuran gambar berubah."
+        ],
+        "solution": "(a) Informasi diketahui: skala 1:100.000, jarak peta 4,5 cm. Rumus: jarak nyata = jarak peta x pembagi. Langkah: 4,5 cm x 100.000 = 450.000 cm = 4.500 m = 4,5 km. Interpretasi: jarak garis lurus antar persimpangan 4,5 km di lapangan. (b) Jarak nyata 22,5 km = 2.250.000 cm. Rumus: jarak peta = jarak nyata / pembagi = 2.250.000 / 100.000 = 22,5 cm. Interpretasi: pada lembar skala ini, dua lokasi itu tampil berjarak 22,5 cm. (c) Saat peta difotokopi mengecil separuh, jarak 1 cm pada hasil foto kini mewakili 200.000 cm (2 km) di lapangan, bukan lagi 1 km. Skala numerik tercetak (1:100.000) tidak berubah tulisannya, sehingga siapa pun yang tetap memakai angka itu akan menghitung jarak dua kali lebih kecil dari kenyataan: kesalahan gagal seribu sebagian. Batang skala tetap benar karena batang itu ikut mengecil bersama peta: jarak 4 km pada batang kini menjadi 2 cm pada foto, dan 1 cm pada foto kini memang mewakili 2 km, konsisten dengan batang. Inilah alasan kartografi profesional selalu menyertakan batang skala pada peta yang berpotensi direproduksi dengan ukuran berubah."
+      },
+      "references": [
+        "Badan Informasi Geospasial. Peta Rupabumi Indonesia (RBI). tanahair.indonesia.go.id",
+        "Kimerling, A. J., Buckley, A. R., Muehrcke, P. C., & Muehrcke, J. O. Map Use: Reading, Analysis, Interpretation. Esri Press.",
+        "Bertin, J. (1967). Sémiologie Graphique. Gauthier-Villars, Paris.",
+        "QGIS Documentation. QGIS User Guide. docs.qgis.org"
+      ]
+    },
+    {
+      "id": "gisf-m2-l3",
+      "title": "Warna dan Hierarki Visual",
+      "minutes": 20,
+      "objectives": [
+        "Setelah pelajaran ini mahasiswa mampu menjelaskan tiga dimensi warna: rona, nilai, dan kejenuhan.",
+        "Membedakan skema warna berurutan, divergen, dan kualitatif beserta jenis data yang cocok.",
+        "Menerapkan prinsip hierarki visual dan relasi figure-ground pada komposisi peta.",
+        "Menjelaskan mengapa aksesibilitas warna harus dipertimbangkan dalam desain peta.",
+        "Mengidentifikasi kesalahan umum pemakaian warna pada peta dan menyarankan perbaikannya."
+      ],
+      "prerequisites": [
+        "Menyelesaikan gisf-m2-l2 (Skala, Orientasi, dan Simbol)",
+        "Memahami variabel visual dan jenis data dari pelajaran sebelumnya"
+      ],
+      "keyConcepts": [
+        { "term": "Rona (hue)", "definition": "Jenis warna itu sendiri (merah, biru, hijau); variabel visual tanpa urutan, cocok untuk data kategori." },
+        { "term": "Nilai (value)", "definition": "Derajat terang atau gelap warna; variabel visual berurutan, cocok untuk data bertingkat." },
+        { "term": "Kejenuhan (saturation)", "definition": "Intensitas warna dari pucat sampai pekat; dipakai untuk menekankan atau meredam." },
+        { "term": "Skema berurutan", "definition": "Rangkaian warna satu rona dari terang ke gelap untuk data bertingkat dari rendah ke tinggi." },
+        { "term": "Skema divergen", "definition": "Rangkaian warna dua rona bertemu di tengah pada warna netral, untuk data yang punya titik tengah bermakna." },
+        { "term": "Skema kualitatif", "definition": "Rangkaian rona berbeda dengan nilai setara, untuk data kategori tanpa urutan." },
+        { "term": "Hierarki visual", "definition": "Pengaturan bobot visual sehingga elemen paling penting paling menonjol dan elemen konteks paling redup." },
+        { "term": "Figure-ground", "definition": "Relasi antara objek perhatian (figure) dan latar (ground) yang membuat objek mudah dipisahkan oleh mata." }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Warna: Tiga Dimensi yang Berbeda",
+          "level": 1,
+          "contentMd": "Pemula sering memperlakukan warna sebagai satu hal: pilih warna yang bagus. Kartografi memperlakukannya sebagai **tiga dimensi** yang dapat diatur terpisah (mengikuti Brewer, 2015):\n\n- **Rona (hue)**: jenis warnanya, merah, biru, hijau. Rona tidak punya urutan alami; dua rona berbeda tidak 'lebih tinggi' satu sama lain.\n- **Nilai (value)**: terang atau gelapnya warna. Nilai punya urutan yang jelas: dari putih pucat ke hitam pekat.\n- **Kejenuhan (saturation)**: pekat atau pucatnya warna. Kejenuhan dipakai untuk menekankan (warna jenuh menarik mata) atau meredam (warna pucat menjauh).\n\n## Mengapa pemisahan ini penting\n\nSebagian besar kesalahan peta pemula berasal dari mencampur dimensi. Contoh: peta jenis lahan memakai hijau pekat untuk sawah dan hijau muda untuk hutan. Pembaca menangkap urutan (sawah 'lebih hijau' daripada hutan) padahal data hanya kategori. Solusinya: bedakan dengan rona (hijau vs biru vs cokelat) dengan nilai yang setara.\n\n## Warna dan muatan bawaan\n\nWarna juga membawa asosiasi budaya yang perlu dihormati dalam konteks Indonesia: hijau asosiasi vegetasi, biru air, merah bahaya atau urgensi, kuning peringatan, cokelat tanah. Menggunakan hijau pekat untuk lahan kering gurun akan membingungkan pembaca Indonesia meskipun tidak 'salah' secara logika.\n\n> Kaidah pertama warna: pilih rona berdasarkan asosiasi dan kategori, atur nilai berdasarkan urutan data, atur kejenuhan berdasarkan kepentingan pesan. Tiga keputusan terpisah, tiga kali berpikir."
+        },
+        {
+          "id": "s2",
+          "heading": "Tiga Skema Warna dan Kapan Menggunakannya",
+          "level": 2,
+          "contentMd": "Alat baku industri untuk memilih palet adalah **ColorBrewer** (Harrower dan Brewer, 2003), yang mengorganisasi palet peta ke dalam tiga skema. Menentukan skema adalah keputusan pertama sebelum memilih warna spesifik.\n\n## Skema berurutan (sequential)\n\nSatu rona (atau dua yang bertemu di terang), dari terang ke gelap. Untuk data **bertingkat** yang bergerak dari rendah ke tinggi: kepadatan penduduk, elevasi, curah hujan, persentase penduduk miskin. Aturan: nilai rendah terang, nilai tinggi gelap; mata alami membaca gelap sebagai 'lebih banyak'.\n\n## Skema divergen (diverging)\n\nDua rona yang bertemu di tengah pada warna netral (putih atau kelabu). Untuk data **dengan titik tengah bermakna**: anomali curah hujan terhadap normal (di bawah normal biru, di atas normal merah), perubahan antar dua tahun (menurun vs meningkat), selisih dari rata-rata. Tanpa titik tengah bermakna, divergen menyesatkan karena menyiratkan dua arah.\n\n## Skema kualitatif (qualitative)\n\nBanyak rona berbeda dengan nilai kira-kira setara. Untuk **kategori tanpa urutan**: jenis penggunaan lahan, wilayah bahasa, komoditas unggulan per kabupaten. Hindari memakai dua rona dengan nilai sangat berbeda dalam satu kelompok kategori, karena akan terbaca sebagai urutan.\n\n## Tabel keputusan cepat\n\n| Karakter data | Skema | Contoh Indonesia |\n| --- | --- | --- |\n| Bertingkat rendah-tinggi | Berurutan | Kepadatan penduduk per kecamatan |\n| Punya titik tengah | Divergen | Anomali curah hujan musim kemarau |\n| Kategori tanpa urutan | Kualitatif | Jenis tutupan lahan |\n\n> Kaidah kedua warna: sebelum memilih palet, tulis satu kalimat: data saya bertingkat, punya titik tengah, atau kategori? Jawaban kalimat itu menentukan skema; baru ColorBrewer memberi palet konkret."
+        },
+        {
+          "id": "s3",
+          "heading": "Hierarki Visual dan Figure-Ground",
+          "level": 2,
+          "contentMd": "Peta bukan hanya kumpulan simbol yang benar; ia adalah **komposisi** yang mengarahkan mata. Dua prinsip utamanya: hierarki visual dan relasi figure-ground.\n\n## Hierarki visual\n\nIde: bobot grafis setiap elemen harus sebanding dengan kepentingannya bagi pesan peta.\n\n- **Level pertama (paling menonjol)**: tema utama peta, misalnya zona rawan banjir atau pola kepadatan. Warna jenuh, garis tebal, posisi di atas layer lain.\n- **Level kedua**: elemen pendukung penting, seperti jaringan jalan utama dan sungai.\n- **Level ketiga (paling redup)**: konteks, seperti batas administrasi tipis, peta dasar pucat, topografi sebagai bayangan halus.\n\nKesalahan klasik pemula: semua elemen diberi warna pekat. Hasilnya mata tidak tahu ke mana harus melihat, dan pesan utama tenggelam. Kaidah praktisnya: **kalau semua menonjol, tidak ada yang menonjol**.\n\n## Figure-ground\n\nFigure adalah objek yang diangkat sebagai perhatian; ground adalah latarnya. Kartografer membangun figure-ground lewat kontras: tema utama diberi warna jenuh di atas dasar yang pucat dan keabu-abuan. Peta RBI bersejarah mencontohkan ini: relief diredam, jaringan jalan tetap terbaca, karena keputusan redup vs menonjol dibuat sadar.\n\n## Latihan mental\n\nSebelum mengirim peta, berkedip dan lihat peta 3 detik: apa yang pertama kali tertangkap mata? Jika jawabannya bukan tema utama, hierarki Anda bermasalah. Jika mata langsung menangkap warna legenda yang pekat atau judul yang terlalu besar, komposisi perlu diulang.\n\n> Kaidah ketiga warna: warna paling jenuh di peta harus milik tema utama. Jika warna paling jenuh dipakai konteks, mata pembaca akan tertipu tanpa sadar."
+        },
+        {
+          "id": "s4",
+          "heading": "Aksesibilitas Warna dan Ketidakpastian",
+          "level": 3,
+          "contentMd": "Peta profesional harus terbaca oleh seluruh pembacanya, termasuk pembaca dengan **defisiensi penglihatan warna**. Populasi pria dengan defisiensi warna bawaan cukup besar (lazim dikutip sekitar satu dari dua belas pria, dan jauh lebih jarang pada wanita), sehingga dalam komunitas kecil pun kemungkinan pembaca dengan buta warna tidak bisa diabaikan.\n\n## Risiko utama: pasangan merah-hijau\n\nDefisiensi warna paling umum memengaruhi pembedaan merah dan hijau. Konsekuensi desain:\n\n- Hindari skema yang hanya membedakan kategori lewat merah vs hijau; tambahkan pembeda nilai (terang vs gelap) atau tekstur.\n- Untuk data bertingkat, skema satu rona dari kuning ke merah gelap lebih aman daripada gradasi merah ke hijau.\n- Untuk data kategori, pakai palet ColorBrewer yang telah diuji aman untuk color blindness.\n\n## Uji praktis yang murah\n\n1. **Uji abu-abu**: ubah peta menjadi skala keabuan. Jika urutan data atau kategori masih terbaca, nilai Anda sudah bekerja; ini uji terbaik untuk skema berurutan.\n2. **Uji cetak hitam-putih**: banyak peta diperbanyak fotokopi; desain yang mati di fotokopi gagal di lapangan.\n3. **Uji projector**: warna yang kontras di layar pribadi bisa menyatu saat diproyeksikan di ruang terang.\n\n## Warna untuk menyampaikan ketidakpastian\n\nLevel lanjutan: warna juga bisa menyandikan **ketidakpastian** (MacEachren, 1995). Peta zona risiko bisa menurunkan kejenuhan pada zona yang datanya lemah, atau menambah tekstur putus-putus untuk batas yang perkiraan. Praktik sederhana yang kuat: pada legenda, tambahkan notasi seperti 'zona dengan data lapangan terbatas' dengan simbol berbeda. Menyembunyikan ketidakpastian dengan warna penuh percaya diri adalah bentuk tipuan kartografis yang dijelaskan Monmonier (1996).\n\n> Kaidah keempat warna: desainlah untuk mata yang tidak sempurna dan printer yang jelek. Peta yang hanya benar di layar mahal bukan peta profesional."
+        },
+        {
+          "id": "s5",
+          "heading": "Kesalahan Umum Warna pada Peta Indonesia",
+          "level": 4,
+          "contentMd": "Berikut kesalahan yang paling sering muncul pada peta kuliah dan laporan instansi di Indonesia, beserta diagnosis dan perbaikannya.\n\n## 1. Palet pelangi untuk data bertingkat\n\nSimptom: peta kepadatan penduduk memakai lima rona berbeda (kuning, hijau, biru, ungu, merah). Diagnosis: rona tanpa urutan dipakai untuk data berurutan; pembaca tidak bisa menilai mana lebih tinggi. Perbaikan: skema berurutan satu rona (misalnya kuning ke merah gelap atau palet YlOrRd).\n\n## 2. Terlalu banyak kelas\n\nSimptom: legenda berisi 9 kelas warna mirip satu sama lain. Diagnosis: batas kognitif pembaca adalah sekitar 5-7 kelas; lebih dari itu warna tak terbedakan. Perbaikan: kurangi ke 4-6 kelas, dan pastikan setiap kelas punya cerita.\n\n## 3. Warna konteks lebih jenuh dari tema\n\nSimptom: peta zona banjir dengan dasar peta sawah hijau pekat dan zona banjir merah tipis. Diagnosis: hierarki terbalik. Perbaikan: redam dasar (kelabu pucat), jenuhkan tema.\n\n## 4. Merah-hijau tanpa pembeda lain\n\nSimptom: legenda 'aman = hijau, rawan = merah' di peta bahaya gunung api. Diagnosis: gagal untuk pembaca buta warna dan fotokopi. Perbaikan: tambahkan tekstur atau pembeda gelap-terang, atau ganti ke skema kuning-oranye-merah yang intuitif untuk bahaya.\n\n## 5. Legenda tidak memakai satuan dan kelas yang menjelaskan\n\nSimptom: kelas 'tinggi, sedang, rendah' tanpa angka. Diagnosis: pembaca tidak bisa menilai apa makna 'tinggi'. Perbaikan: tulis ambang kelas (misalnya 500-1.000 jiwa/km2) di legenda.\n\n> Praktik kontekstual: peta bahaya gunung api dan peta kerentanan banjir akan dibaca saat keputusan hidup-mati diambil. Pada kelas peta itu, intuitif mengalahkan estetis: kuning-oranye-merah untuk risiko adalah konvensi yang wajib dihormati."
+        },
+        {
+          "id": "s6",
+          "heading": "Protokol Uji Warna Sebelum Terbit",
+          "level": 5,
+          "contentMd": "Kompetensi profesional penutup pelajaran ini adalah protokol singkat namun disiplin untuk menguji peta sebelum diterbitkan:\n\n1. **Cek skema**: satu kalimat penjelasan data (bertingkat, titik tengah, kategori) dicocokkan dengan skema. Jika tidak cocok, ulangi desain.\n2. **Uji abu-abu**: lihat peta dalam grayscale; urutan dan kategori harus tetap terbaca.\n3. **Uji cetak**: cetak versi kecil pada printer biasa; kontras legenda dan label harus bertahan.\n4. **Uji mata baru**: minta satu teman menjawab pertanyaan pesan utama peta dalam 10 detik. Jika gagal, hierarki diperbaiki.\n5. **Dokumentasikan palet**: catat kode warna dan alasan skema pada file proyek, sehingga peta seri berikutnya konsisten.\n\nDokumentasi palet terdengar trivial tetapi menyelamatkan pekerjaan tim: peta seri (misalnya peta bulanan status kekeringan) wajib memakai palet yang sama agar pembaca bisa membandingkan antar edisi tanpa membaca ulang legenda.\n\n> Penutup: warna adalah variabel visual paling kuat sekaligus paling mudah disalahpahami. Kuasai tiga dimensinya, hormati tiga skema, bangun hierarki dengan sadar, dan uji pada mata sungguhan. Dengan itu, fondasi kartografi Anda siap menopang Modul 3 tentang sistem koordinat, tempat presisi mulai menantang."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Memilih Skema Warna yang Benar",
+        "prompt": "Tentukan skema warna (berurutan, divergen, atau kualitatif) untuk tiga dataset berikut dan jelaskan alasannya. (1) Persentase penduduk di bawah garis kemiskinan per kecamatan di satu kabupaten. (2) Selisih curah hujan musim hujan tahun ini terhadap rata-rata normal (lebih basah atau lebih kering). (3) Jenis komoditas pertanian unggulan per desa (padi, jagung, kelapa sawit, kopi, nenas). Setelah itu, tunjukkan satu kesalahan fatal jika skema yang salah dipakai untuk dataset (1).",
+        "hints": [
+          "Tanyakan pada setiap dataset: apakah nilainya berurutan, punya titik tengah bermakna, atau sekadar kategori?",
+          "Untuk dataset (2), titik tengah adalah nol (sesuai normal), dan dua arah deviasinya bermakna berbeda."
+        ],
+        "solution": "(1) Data persentase kemiskinan bertingkat dari rendah ke tinggi tanpa titik tengah bermakna, maka skema yang tepat adalah **berurutan**: satu rona dari terang ke gelap, misalnya palet kuning-oranye-merah gelap. Pembaca secara alami membaca warna gelap sebagai angka lebih besar. (2) Data selisih terhadap normal memiliki titik tengah bermakna yaitu nol (sesuai normal), dengan dua arah yang bermakna berbeda (lebih basah vs lebih kering), maka skema yang tepat adalah **divergen**: dua rona bertemu pada warna netral di nilai nol, misalnya biru untuk lebih basah dan merah untuk lebih kering dengan pusat putih. (3) Jenis komoditas adalah kategori tanpa urutan, maka skema yang tepat adalah **kualitatif**: rona-rona berbeda dengan nilai kira-kira setara, dipilih dengan memperhatikan asosiasi (misalnya hijau untuk padi sesuai asosiasi sawah) tanpa menyiratkan urutan. Kesalahan fatal pada dataset (1): bila dipakai skema kualitatif (misalnya lima rona berbeda sama pekatnya), pembaca tidak bisa menilai kecamatan mana lebih miskin; peta kehilangan seluruh pesannya, dan bila dipakai palet pelangi, mata bahkan bisa menangkap urutan palsu. Untuk peta kebijakan penanggulangan kemiskinan, kesalahan ini tidak sekadar estetis: prioritas anggaran bisa mengarah ke kecamatan yang salah."
+      },
+      "references": [
+        "Brewer, C. A. (2015). Designing Better Maps: A Guide for GIS Users (2nd ed.). Esri Press.",
+        "Harrower, M., & Brewer, C. A. (2003). ColorBrewer.org: An online tool for selecting colour schemes for maps. The Cartographic Journal, 40(1), 27-37.",
+        "MacEachren, A. M. (1995). How Maps Work: Representation, Visualization, and Design. Guilford Press.",
+        "Monmonier, M. (1996). How to Lie with Maps (2nd ed.). University of Chicago Press."
+      ]
+    }
+  ]
+}

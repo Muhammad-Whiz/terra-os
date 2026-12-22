@@ -1,0 +1,385 @@
+{
+  "code": "B-09",
+  "title": "Landscape Ecology (Ekologi Lanskap)",
+  "nameId": "Ekologi Lanskap",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 6-7",
+  "credits": "2 SKS",
+  "descriptionId": "Ekologi lanskap mempelajari bagaimana struktur spasial, yaitu komposisi, konfigurasi, dan penataan ekosistem, mengendalikan proses ekologis di tingkat lanskap. Mata kuliah mendefinisikan struktur lanskap pada pola dan skala, memperkenalkan model matriks-plot-koridor serta efek tepi, dan mengembangkan metrik kuantitatif fragmentasi serta heterogenitas. Perspektif populasi menyusul melalui dinamika metapopulasi serta populasi sumber dan lubuk, lalu rezim gangguan seperti kebakaran, pembalakan, dan banjir menjelaskan dinamika plot. Analisis konektivitas dan desain koridor mengarah pada jaringan ekologis, sementara analisis perubahan berbasis GIS dipraktikkan pada kasus Indonesia: fragmentasi deforestasi di Kalimantan dan Sumatra, mosaik perkebunan, lanskap gambut terdegradasi, serta sawah subak Bali sebagai lanskap budaya yang lestari. Mata kuliah menyiapkan mahasiswa untuk perencanaan tingkat lanskap, restorasi, dan konservasi keanekaragaman hayati menggunakan penginderaan jauh dan analisis spasial.",
+  "deepIntroduction": "Ekologi klasik sering mempelajari organisme di dalam satu habitat yang tampak seragam, padahal di dunia nyata habitat berbentuk mosaik: hutan berpatah-patah di antara kebun, sungai memotong ekosistem, jalan membelah koridor satwa, dan tepi hutan berbeda iklim mikro dari bagian dalamnya. Ekologi lanskap, lahir dari perpaduan geografi dan ekologi pada era Forman dan Godron, mengambil jarak pandang itu sebagai objek utama: pola spasial itu sendiri adalah penyebab proses ekologis, bukan sekadar latar. Ukuran, bentuk, jarak, dan susunan plot menentukan siapa yang bisa hidup, bergerak, dan bertahan di sebuah lanskap.\n\nKekuatan metode ekologi lanskap terletak pada metrik kuantitatif dan analisis penginderaan jauh, yang memungkinkan struktur lanskap dihitung dari citra satelit dan diikuti perubahannya dari waktu ke waktu. Bagi Indonesia, kerangka ini sangat relevan: hutan hujan Borneo dan Sumatra tengah berfragmentasi di bawah tekanan perkebunan sawit dan karet, kubah gambut terdegradasi menuntut prioritisasi restorasi berbasis peta, sementara subak Bali menunjukkan bahwa lanskap yang dirancang manusia dapat menopang keanekaragaman hayati secara berkelanjutan. Mahasiswa belajar membaca lanskap sebagai mosaik fungsional lalu merancang koridor dan jaringan ekologis sebagai jawabannya, menjadikan disiplin ini jembatan alami antara sains fisik dan perencanaan wilayah.",
+  "objectivesId": [
+    "Menjelaskan struktur lanskap serta hubungan pola dan skala.",
+    "Menerapkan model matriks-plot-koridor dan metrik lanskap.",
+    "Menganalisis metapopulasi, rezim gangguan, dan konektivitas.",
+    "Mengkuantifikasi perubahan lanskap dari deret waktu citra satelit.",
+    "Mengevaluasi persoalan lanskap Indonesia dan merancang respons koridor serta restorasi."
+  ],
+  "prerequisitesId": [
+    "Biogeografi (B-06)",
+    "Dasar SIG",
+    "Pengantar Geografi Fisik"
+  ],
+  "conceptsId": [
+    {"term": "Model matriks-plot-koridor", "en": "Matrix-patch-corridor model", "def": "Kerangka Forman yang menyusun lanskap menjadi matriks dominan, plot (patch) habitat, dan koridor penghubung sebagai elemen dasar analisis pola."},
+    {"term": "Fragmentasi", "en": "Fragmentation", "def": "Perpecahan habitat berkelanjutan menjadi plot kecil yang terpisah, mengurangi luas interior dan menaikkan proporsi tepi."},
+    {"term": "Efek tepi", "en": "Edge effect", "def": "Perubahan kondisi lingkungan dan interaksi spesies di zona batas antara habitat dan matriks yang memengaruhi spesies interior."},
+    {"term": "Metapopulasi", "en": "Metapopulation", "def": "Himpunan populasi lokal satu spesies yang saling terhubung melalui dispersi sesekali sehingga keberlanjutan regional bergantung keseimbangan punah-kolonisasi."},
+    {"term": "Konektivitas", "en": "Connectivity", "def": "Derajat keterhubungan lanskap bagi aliran organisme atau proses, dibedakan menjadi konektivitas struktural (bentuk fisik) dan fungsional (respons spesies)."},
+    {"term": "Rezim gangguan", "en": "Disturbance regime", "def": "Pola karakteristik gangguan seperti kebakaran atau banjir dilihat dari frekuensi, intensitas, dan luasnya yang membentuk dinamika plot."},
+    {"term": "Heterogenitas lanskap", "en": "Landscape heterogeneity", "def": "Keragaman dan variasi spasial komposisi serta konfigurasi elemen lanskap yang menopang keanekaragaman hayati."},
+    {"term": "Granularitas dan luasan", "en": "Grain and extent", "def": "Grain adalah resolusi terkecil yang dibedakan dalam analisis, extent adalah wilayah keseluruhan yang dikaji; keduanya menentukan pola yang teramati."},
+    {"term": "Jaringan ekologis", "en": "Ecological network", "def": "Susunan wilayah inti, koridor, dan area penyangga yang dirancang bersama untuk mempertahankan konektivitas habitat pada skala wilayah."},
+    {"term": "Lanskap budaya", "en": "Cultural landscape", "def": "Lanskap yang bentuk dan fungsinya dibentuk interaksi jangka panjang manusia dengan lingkungan, contohnya sawah berteras subak Bali."},
+    {"term": "Dinamika plot", "en": "Patch dynamics", "def": "Teori yang memandang ekosistem sebagai mosaik plot yang berubah melalui gangguan dan suksesi pada skala ruang dan waktu berbeda."}
+  ],
+  "theoriesId": [
+    "Teori biogeografi pulau yang diterapkan pada plot habitat: keanekaragaman plot naik dengan luas dan kedekatan ke sumber kolonisasi.",
+    "Teori metapopulasi Levins: keberlanjutan regional ditentukan keseimbangan probabilitas punah lokal dan kolonisasi antarplot.",
+    "Teori dinamika plot: gangguan dan suksesi menciptakan mosaik tahapan yang berputar dan menopang keanekaragaman pada skala lanskap.",
+    "Teori hierarki: lanskap tersusun dalam level organisasi berskala berbeda sehingga proses di satu skala tidak selalu terlihat di skala lain.",
+    "Model mosaik dan keberlanjutan Forman: penataan matriks, plot, dan koridor yang cerdas menopang kesehatan ekologis lanskap jangka panjang."
+  ],
+  "applicationsId": [
+    "Desain koridor dan jaringan ekologis",
+    "Perencanaan lanskap kawasan konservasi",
+    "Prioritisasi restorasi lahan gambut",
+    "Pengelolaan agroekosistem dan lanskap subak",
+    "Masukan perencanaan spasial (RTRW/RDTR)"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Fragmentasi hutan hujan Kalimantan",
+      "location": "Provinsi Kalimantan Tengah dan Kalimantan Barat",
+      "detail": "Deforestasi untuk perkebunan sawit dan pembangunan jalan memecah hutan hujan Borneo menjadi blok-blok kecil yang terpisah, meningkatkan efek tepi dan memutus jalur satwa seperti orangutan. Analisis deret waktu citra Landsat dan metrik fragmentasi memperlihatkan penurunan luas interior hutan dan peningkatan kepadatan tepi. Kasus ini menjadi contoh utama penerapan metrik lanskap pada konservasi mega fauna."
+    },
+    {
+      "title": "Mosaik lanskap perkebunan sawit dan karet",
+      "location": "Pesisir timur Sumatra (Riau dan Jambi)",
+      "detail": "Lanskap perkebunan membentuk mosaik kebun monokultur berumur, jalur jalan, dan remnant hutan yang struktur dan konektivitasnya berbeda dari hutan alam. Elemen plot kecil seperti hutan sisa di dalam kebun menjadi penting bagi burung dan mamalia kecil bila terhubung koridor sungai. Studi mosaik ini melatih mahasiswa membaca konfigurasi, bukan hanya komposisi tutupan lahan."
+    },
+    {
+      "title": "Lanskap gambut terdegradasi Kalimantan Tengah",
+      "location": "Kawasan gambut Sungai Sebangau dan eks-PLG Kalimantan Tengah",
+      "detail": "Kanal drainase warisan proyek pembukaan gambut memotong kubah gambut menjadi mosaik lahan kering, hutan gambut rusak, dan rawan kebakaran. Restorasi berbasis ekologi lanskap memprioritaskan area berdasarkan konektivitas hidrologis dan kedalaman gambut, memblok kanal untuk mengembalikan konektivitas air. Kasus ini menunjukkan analisis konektivitas yang diterapkan bukan pada satwa melainkan pada aliran air dan karbon."
+    },
+    {
+      "title": "Sawah subak sebagai lanskap budaya lestari",
+      "location": "Kabupaten Tabanan dan Gianyar, Bali",
+      "detail": "Sistem irigasi subak mengatur distribusi air dan pola tanam antarpetak sawah berteras melalui kelembagaan adat, menghasilkan mosaik sawah berusia variatif yang menopang burung pemakan hama dan keanekaragaman hayati pertanian. Lanskap subak tercatat sebagai Warisan Dunia UNESCO sejak 2012 sebagai lanskap budaya. Contoh ini menunjukkan bahwa matriks pertanian yang dikelola secara kooperatif dapat menjadi habitat fungsional."
+    }
+  ],
+  "internationalExample": "Hutan hitam (Schwarzwald) di Jerman menjadi rujukan klasik desain jaringan ekologis: pemukiman dan pertanian membentuk matriks intensif sehingga otoritas membangun koridor hijau (Biotopverbund) yang menghubungkan plot hutan inti dengan zona penyangga, memungkinkan spesies hutan seperti lynx dan capung endemik bergerak antarfragmen. Pendekatan koridor Jerman kemudian diadopsi banyak negara Eropa sebagai kebijakan jaringan ekologis nasional.",
+  "topics": [
+    {
+      "topic_id": "B09-T1",
+      "titleId": "Struktur lanskap, pola, dan skala",
+      "introId": "Topik pembuka mendefinisikan lanskap sebagai objek ilmiah dan mengajarkan peran skala dalam pengamatan pola.",
+      "subtopics": [
+        {
+          "id": "B09-T1-S1",
+          "titleId": "Definisi dan hierarki lanskap",
+          "explanationId": "Lanskap didefinisikan sebagai wilayah kilometeran yang heterogen dan terdiri atas ekosistem berulang yang saling berinteraksi, tersusun hierarki dari elemen mikro hingga wilayah regional. Hierarki berarti proses di level atas mengendalikan batas level bawah, tetapi dinamika level bawah dapat merambat ke atas. Definisi ini membedakan ekologi lanskap dari ekologi ekosistem yang berfokus pada satu unit.",
+          "misconception": "Mahasiswa sering mengira lanskap sama dengan pemandangan (landscape aesthetics), padahal dalam sains ini lanskap adalah unit ekologis-spasial terukur, bukan konsep keindahan."
+        },
+        {
+          "id": "B09-T1-S2",
+          "titleId": "Granularitas, luasan, dan ketergantungan skala",
+          "explanationId": "Grain adalah unit terkecil yang dibedakan (misal piksel 30 meter Landsat) sedangkan extent adalah cakupan wilayah analisis. Pola yang terdeteksi berubah menurut kedua parameter: fragmentasi tampak pada grain halus, sedangkan pola regional muncul pada extent luas. Oleh karena itu setiap metrik lanskap wajib dilaporkan bersama skala analisisnya.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T1-S3",
+          "titleId": "Komposisi versus konfigurasi",
+          "explanationId": "Komposisi adalah proporsi tiap jenis tutupan lahan tanpa memandang susunannya, sedangkan konfigurasi adalah susunan spasial dan bentuk elemen tersebut. Dua lanskap bisa identik komposisinya namun sangat berbeda konektivitas konfigurasinya. Analisis lanskap lengkap selalu menilai keduanya karena proses ekologis merespons konfigurasi secara kuat.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T1-S4",
+          "titleId": "Heterogenitas spasial",
+          "explanationId": "Heterogenitas adalah variasi spasial atribut ekosistem, baik yang bersifat bawaan (inheren) seperti variasi tanah maupun yang diinduksi gangguan. Heterogenitas menopang keanekaragaman hayati karena menyediakan niches berbeda sekaligus menjadi penyusun konektivitas. Pengukurannya memanfaatkan metrik keragaman dan analisis autokorelasi spasial.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T2",
+      "titleId": "Elemen lanskap",
+      "introId": "Mahasiswa membedakan peran fungsional matriks, plot, koridor, dan tepi dalam organisasi lanskap.",
+      "subtopics": [
+        {
+          "id": "B09-T2-S1",
+          "titleId": "Dominasi matriks dan kendalinya",
+          "explanationId": "Matriks adalah tipe penutup dominan yang menyebar paling luas dan mengendalikan dinamika lanskap seperti aliran air, pergerakan spesies, dan iklim mikro. Matriks perkebunan sawit berperilaku berbeda dari matriks hutan atau matriks pertanian tradisional. Karakteristik matriks menentukan seberapa mudah plot dan koridor menjalankan fungsinya.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T2-S2",
+          "titleId": "Plot: asal, ukuran, bentuk",
+          "explanationId": "Plot habitat berasal dari sisa habitat asli (remnant), gangguan yang membuka ruang, atau introduksi manusia; ukuran dan bentuknya menentukan populasi interior dan sensitivitas efek tepi. Plot besar berbentuk kompak lebih efisien memelihara spesies interior dibanding plot kecil memanjang. Teori biogeografi pulau memprediksi keanekaragaman naik seiring luas plot.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T2-S3",
+          "titleId": "Koridor dan stepping stones",
+          "explanationId": "Koridor adalah jalur habitat linear yang menghubungkan plot, memfasilitasi pergerakan satwa dan penyebaran benih namun bisa juga menjadi jalur patogen atau predator. Ketika koridor kontinu tidak mungkin, stepping stones berupa plot kecil beruntun dapat mempertahankan konektivitas fungsional. Desain koridor mempertimbangkan lebar minimum, vegetasi, dan spesies target.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T2-S4",
+          "titleId": "Tepi dan batas",
+          "explanationId": "Tepi (edge) adalah zona transisi antara plot dan matriks dengan iklim mikro lebih kering terang, densitas predator lebih tinggi, dan spesies generalis dominan. Lebar zona pengaruh tepi bervariasi antar grup spesies sehingga plot yang tampak besar bisa kehilangan habitat interior nyata. Manajemen tepi menjadi komponen penting konservasi fragmen hutan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T3",
+      "titleId": "Metrik lanskap",
+      "introId": "Topik ini mengantar mahasiswa menghitung metrik kuantitatif struktur lanskap dengan FRAGSTATS dan interpretasinya.",
+      "subtopics": [
+        {
+          "id": "B09-T3-S1",
+          "titleId": "Indeks kepadatan dan ukuran plot",
+          "explanationId": "Patch density menghitung jumlah plot per 100 hektar sedangkan mean patch size merata-ratakan luasnya; keduanya merespons fragmentasi lebih dini daripada statistik luas total. Lanskap yang sama luasnya bisa berbeda drastis kepadatan plotnya. Kombinasi keduanya menjadi indikator awal degradasi habitat.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T3-S2",
+          "titleId": "Indeks bentuk dan kontagion",
+          "explanationId": "Indeks bentuk seperti shape index dan fractal dimension membandingkan perimeter plot dengan bentuk standar, sedangkan contagion mengukur kecenderungan tipe tutupan saling menempel. Nilai kontagion tinggi menandakan lanskap agregat dengan tepi sedikit. Metrik ini menangkap konfigurasi yang tak terlihat dari komposisi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T3-S3",
+          "titleId": "Indeks fragmentasi",
+          "explanationId": "Indeks fragmentasi seperti landscape division index dan effective mesh size mengukur derajat pemecahan habitat dari probabilitas dua titik acak terpisah oleh batas. Metrik ini lebih sensitif terhadap jalan dan kanal pembelah habitat daripada statistik luas. Peningkatan fragmentasi adalah sinyal dini degradasi konektivitas regional.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T3-S4",
+          "titleId": "Efek tepi dan habitat interior",
+          "explanationId": "Core area metrics menghitung luas habitat yang berjarak aman dari tepi sehingga mewakili habitat interior sejati. Untuk spesies hutan dalam tropis, buffer tepi bisa mencapai ratusan meter, menjadikan luas inti jauh lebih kecil dari luas plot. Analisis core area menjadi standar dalam evaluasi kelayakan konservasi fragmen.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T4",
+      "titleId": "Dinamika metapopulasi",
+      "introId": "Mahasiswa mempelajari bagaimana populasi bertahan regional melalui jaringan populasi lokal yang berpindah antarplot.",
+      "subtopics": [
+        {
+          "id": "B09-T4-S1",
+          "titleId": "Keseimbangan punah dan kolonisasi",
+          "explanationId": "Model Levins menyatakan proporsi plot terisi berubah menurut selisih laju kolonisasi dan laju punah lokal; metapopulasi bertahan bila kolonisasi mampu mengisi punah. Jarak antarplot dan kapasitas dispersi spesies menentukan laju kolonisasi. Penerapannya menjelaskan mengapa fragmen dekat sumber lebih stabil daripada fragmen terisolasi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T4-S2",
+          "titleId": "Populasi sumber dan lubuk",
+          "explanationId": "Populasi sumber (source) melahirkan surplus individu yang tersebar keluar, sedangkan lubuk (sink) bergantung imigrasi untuk bertahan. Jaringan sumber-lubuk menentukan arah aliran genetik dan prioritas perlindungan: kehilangan sumber menjerakan seluruh jaringan. Identifikasi sumber memerlukan data demografi, bukan sekadar luas habitat.",
+          "misconception": "Kesalahan umum menganggap semua plot besar otomatis sumber, padahal plot berkualitas rendah bisa menjadi lubuk meski luas."
+        },
+        {
+          "id": "B09-T4-S3",
+          "titleId": "Persistensi lokal versus regional",
+          "explanationId": "Persistensi lokal bergantung kondisi habitat satu plot, sedangkan persistensi regional bergantung kemampuan jaringan mengganti populasi yang punah melalui kolonisasi ulang. Metapopulasi bisa punah regional bila fragmentasi menurunkan kolonisasi di bawah laju punah. Analisis matriks transisi plot (menyala atau mati) menguji risiko ini.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T4-S4",
+          "titleId": "Aplikasi pada hutan terfragmentasi",
+          "explanationId": "Pada fragmen hutan tropis, metapopulasi menjelaskan pola punah lokal mamalia besar di plot kecil terisolasi sementara plot besar berfungsi sumber. Studi orangutan dan burung pada mosaik Kalimantan menggunakan kerangka ini untuk merancang prioritas koridor. Prinsip yang sama memandu konservasi amfibi pada plot basah yang berpatah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T5",
+      "titleId": "Rezim gangguan",
+      "introId": "Topik ini menjelaskan gangguan sebagai penggerak mosaik lanskap dan membedakan resistensi dengan resiliensi.",
+      "subtopics": [
+        {
+          "id": "B09-T5-S1",
+          "titleId": "Gangguan kebakaran, pembalakan, dan banjir",
+          "explanationId": "Kebakaran gambut, pembalakan selektif, dan banjir menjadi gangguan utama lanskap tropis Indonesia dengan karakter frekuensi, keparahan, dan luas berbeda. Pembalakan selektif menimbulkan gap kecil sedangkan kebakaran gambut mendegradasi area luas dan dalam. Mengidentifikasi tipe gangguan menentukan strategi restorasi yang tepat.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T5-S2",
+          "titleId": "Dinamika plot dan mosaik suksesi",
+          "explanationId": "Gangguan membuka plot baru yang menyukai suksesi awal, sedangkan plot lain melanjutkan suksesi akhir sehingga lanskap memuat mosaik tahapan. Keanekaragaman maksimum sering berada pada mosaik dengan campuran tahapan gangguan beragam. Laju perputaran mosaik (turnover) bergantung frekuensi gangguan.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T5-S3",
+          "titleId": "Resistensi dan resiliensi",
+          "explanationId": "Resistensi adalah kemampuan ekosistem menahan perubahan saat gangguan, sedangkan resiliensi adalah kecepatan kembali setelah terganggu. Hutan gambut memiliki resistensi tinggi terhadap kekeringan alami tetapi resiliensi sangat rendah terhadap kebakaran karena deposit organik terbakar butuh lama terbentuk. Membedakan keduanya menentukan investasi perlindungan versus pemulihan.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T5-S4",
+          "titleId": "Metrik frekuensi dan keparahan gangguan",
+          "explanationId": "Rezim gangguan dikuantifikasi dengan frekuensi per periode, return interval, keparahan (severity), dan rotasi. Citra satelit multi-waktu memungkinkan pemetaan luas terbakar dan deteksi intensitas melalui indeks seperti NBR. Perubahan rezim, misalnya kebakaran makin sering di gambut kering, menandai disrupsi lanskap manusiawi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T6",
+      "titleId": "Konektivitas dan jaringan ekologis",
+      "introId": "Mahasiswa belajar menganalisis konektivitas dan merancang koridor serta jaringan ekologis tingkat wilayah.",
+      "subtopics": [
+        {
+          "id": "B09-T6-S1",
+          "titleId": "Konektivitas struktural versus fungsional",
+          "explanationId": "Konektivitas struktural mengukur kesinambungan fisik elemen habitat di peta, sedangkan konektivitas fungsional mengukur seberapa mudah spesies tertentu menyeberangi lanskap menurut perilakunya. Lanskap yang strukturalnya tersambung bisa tetap fungsionalnya putus bagi satwa yang menghindari tepi atau jalan. Analisis fungsional selalu menetapkan spesies target.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T6-S2",
+          "titleId": "Pemodelan koridor biaya minimum",
+          "explanationId": "Least-cost analysis menetapkan permukaan resistensi (misal hutan = 1, kebun = 5, jalan = 100) lalu menghitung jalur biaya kumulatif minimum antarplot inti menggunakan pathdistance di GIS. Hasilnya berupa koridor prioritas yang dapat divalidasi lapangan dan dikombinasikan data kehadiran satwa. Metode ini standar dalam perencanaan koridor Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T6-S3",
+          "titleId": "Desain jaringan ekologis",
+          "explanationId": "Jaringan ekologis menyusun tiga komponen: area inti (core), koridor penghubung, dan zona penyangga (buffer) yang dirancang sebagai satu sistem pada skala regional. Desain menuntut konsistensi skala, spesies umpan (umbrella), dan integrasi kebijakan ruang. Jaringan menjadi instrumen utama konservasi lanskap terfragmentasi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T6-S4",
+          "titleId": "Infrastruktur hijau",
+          "explanationId": "Green infrastructure menerjemahkan jaringan ekologis ke dalam perencanaan tata ruang: ruang terbuka hijau, koridor sungai, dan jalur satwa diintegrasikan ke pola ruang kota dan wilayah. Pendekatan ini memadukan fungsi ekologis dengan layanan ekosistem seperti pendinginan mikro dan drainase. Kota-kota besar Indonesia mulai mengadopsinya dalam RDTR.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T7",
+      "titleId": "Analisis perubahan lanskap",
+      "introId": "Topik ini melatih kuantifikasi perubahan lanskap dari citra satelit dan pemodelan skenario perubahan.",
+      "subtopics": [
+        {
+          "id": "B09-T7-S1",
+          "titleId": "Matriks transisi tutupan lahan",
+          "explanationId": "Matriks transisi merekam konversi antarkelas tutupan antarperiode: baris kelas awal, kolom kelas akhir, diagonal menandakan bertahan. Dari matriks dapat dihitung laju deforestasi, konversi gambut, dan plot penyerapan karbon terbesar. Analisis ini menjadi dasar narasi perubahan lanskap yang terkuantifikasi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T7-S2",
+          "titleId": "Deteksi perubahan dari deret waktu satelit",
+          "explanationId": "Deteksi perubahan membandingkan klasifikasi antarwaktu atau memakai indeks spectral difference dan time series seperti data Landsat berumur panjang. Untuk hutan tropis, kombinasi NDVI dan klasifikasi terpandu menghasilkan peta deforestasi tahunan. Pemilihan ambang dan normalisasi atmosfer menjadi kunci akurasi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T7-S3",
+          "titleId": "Model simulasi lanskap",
+          "explanationId": "Model seperti CA-Markov dan model agens menggabungkan potensi transisi Markov dengan aturan tetangga cellular automata untuk mensimulasikan lanskap masa depan. Simulasi dipakai mengevaluasi skenario kebijakan, misalnya efek moratorium konversi gambut. Validasi terhadap riwayat perubahan menjadi syarat kredibilitas.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T7-S4",
+          "titleId": "Penilaian akurasi peta perubahan",
+          "explanationId": "Peta perubahan wajib divalidasi dengan matriks kebingungan (confusion matrix) terhadap titik uji independen, menghasilkan akurasi keseluruhan, akurasi pengguna-produsen, dan koefisien kappa. Tanpa penilaian akurasi, metrik perubahan bisa keliru arah. Praktik baik menyertakan pelaporan ketidakpastian dalam publikasi lanskap.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B09-T8",
+      "titleId": "Persoalan lanskap Indonesia",
+      "introId": "Topik penutup menerapkan seluruh konsep pada tantangan lanskap nyata Indonesia dan integrasinya ke perencanaan.",
+      "subtopics": [
+        {
+          "id": "B09-T8-S1",
+          "titleId": "Fragmentasi deforestasi Kalimantan dan Sumatra",
+          "explanationId": "Deforestasi di Kalimantan dan Sumatra tidak hanya mengurangi luas hutan tetapi memecahnya menjadi fragmen terisolasi oleh jalan, kebun, dan permukiman, mengurangi habitat interior dan konektivitas satwa besar. Metrik fragmentasi dari deret waktu citra menunjukkan tren kepadatan tepi yang naik pada banyak pekarang hutan. Respons kebijakan menuntut koridor antarblok hutan sisa seperti koridor antarhutan nasional.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T8-S2",
+          "titleId": "Mosaik lanskap perkebunan (sawit, karet)",
+          "explanationId": "Lanskap sawit dan karet menggantikan matriks hutan dengan matriks kebun yang strukturnya seragam dan usianya siklikal, mengurangi heterogenitas serta sumber daya pakan bagi keanekaragaman hayati. Remnant hutan di dalam konsesi menjadi node penting bila dihubungkan koridor sungai. Praktik terbaik memperkenalkan koridor riparian dan vegetasi tepi untuk mengangkat konektivitas fungsional.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T8-S3",
+          "titleId": "Lanskap gambut terdegradasi",
+          "explanationId": "Pembukaan kanal memecah kubah gambut menjadi mosaik hidrologis kering yang rawan kebakaran berulang, menggeser lanskap ke rezim gangguan baru dengan resiliensi rendah. Analisis konektivitas hidrologis menentukan titik blok kanal yang paling efektif dipulihkan. Prioritisasi restorasi menggabungkan kedalaman gambut, degradasi vegetasi, dan konektivitas hidrologis.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T8-S4",
+          "titleId": "Teras sawah subak sebagai lanskap budaya",
+          "explanationId": "Subak Bali menunjukkan lanskap antropogenik yang mampu mempertahankan heterogenitas, konektivitas air, dan keanekaragaman hayati pertanian melalui kelembagaan adat yang mengatur air dan pola tanam. Lanskap ini diakui UNESCO sebagai warisan dunia dan menjadi model lanskap budaya yang lestari. Studi subak memperluas asumsi bahwa lanskap manusia selalu negatif bagi ekologi.",
+          "misconception": null
+        },
+        {
+          "id": "B09-T8-S5",
+          "titleId": "Integrasi ke perencanaan lanskap",
+          "explanationId": "Hasil analisis ekologi lanskap diterjemahkan ke dokumen perencanaan RTRW dan RDTR melalui pola ruang: kawasan lindung, jaringan ruang terbuka, dan koridor satwa ditetapkan berbasis peta konektivitas. Tantangan integrasi mencakup keselarasan antarinstansi dan penegakan rezim plot kritis. Mahasiswa dilatih menyusun ringkasan teknis yang dapat dipakai pengambil keputusan.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Perhitungan metrik lanskap dengan FRAGSTATS",
+      "task": "Gunakan peta tutupan lahan satu kabupaten untuk menghitung patch density, mean patch size, shape index, contagion, dan core area dengan FRAGSTATS atau Guidos Toolbox, lalu bandingkan dua lanskap dan jelaskan implikasi konektivitasnya bagi satwa target tertentu."
+    },
+    {
+      "title": "Matriks transisi deforestasi",
+      "task": "Klasifikasikan tutupan lahan dari dua citra Landsat berjarak 10 tahun pada satu pekarang hutan Kalimantan, bangun matriks transisi, hitung laju deforestasi dan fragmentasi, lalu tulis narasi perubahan lanskap berdasarkan hasilnya."
+    },
+    {
+      "title": "Pemodelan koridor biaya minimum",
+      "task": "Susun permukaan resistensi dari peta tutupan lahan dan jaringan jalan, jalankan analisis least-cost path di QGIS atau ArcGIS antara dua kawasan konservasi, validasi koridor hasil di lapangan, dan usulkan lebar koridor minimum berdasarkan spesies target."
+    },
+    {
+      "title": "Desain jaringan ekologis kawasan gambut",
+      "task": "Pada peta gambut terdegradasi, identifikasi area inti tersisa, blok kanal prioritas untuk memulihkan konektivitas hidrologis, dan zona penyangga, lalu susun proposal jaringan ekologis gambut yang siap dimasukkan ke dokumen perencanaan."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan komposisi dan konfigurasi lanskap beserta contoh bagaimana konfigurasi memengaruhi konektivitas fungsional satwa.", "type": "konsep"},
+    {"q": "Bandingkan konektivitas struktural dan fungsional serta tunjukkan mengapa analisis koridor harus memilih spesies target.", "type": "esai"},
+    {"q": "Sebuah metapopulasi memiliki laju kolonisasi 0,3 per tahun dan laju punah lokal 0,2 per tahun menurut model Levins. Hitung proporsi plot terisi pada kesetimbangan dan jelaskan maknanya.", "type": "numerik"},
+    {"q": "Jelaskan perbedaan resistensi dan resiliensi serta kaitkan keduanya dengan respons hutan gambut terhadap kebakaran.", "type": "konsep"},
+    {"q": "Evaluasi mengapa sawah subak Bali dapat dianggap lanskap budaya yang menopang keanekaragaman hayati, dan tarik pelajaran desain lanskap dari kelembagaan subak bagi restorasi lanskap pertanian modern.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Melaporkan metrik lanskap tanpa menyebut grain dan extent analisis sehingga hasil tidak dapat dibandingkan antarstudi.",
+    "Menafsirkan konektivitas struktural dari peta sebagai konektivitas fungsional tanpa mempertimbangkan perilaku spesies target.",
+    "Menghitung luas plot sebagai habitat interior padahal efek tepi mengurangi core area secara signifikan pada fragmen kecil.",
+    "Menyusun matriks transisi tanpa melakukan penilaian akurasi klasifikasi sehingga laju perubahan bisa bias dari kesalahan klasifikasi.",
+    "Menganggap semua lanskap hasil campur tangan manusia pasti merusak keanekaragaman hayati, padahal lanskap budaya seperti subak menunjukkan pengelolaan yang lestari."
+  ],
+  "conceptualSummary": "Ekologi lanskap mengangkat pola spasial sebagai penyebab proses ekologis, dengan model matriks-plot-koridor sebagai kerangka dasar membaca struktur lanskap pada skala tertentu. Metrik kuantitatif fragmentasi, bentuk, dan habitat interior memungkinkan pemantauan degradasi, sementara teori metapopulasi dan dinamika plot menjelaskan bagaimana keberlanjutan regional bergantung jaringan populasi dan rezim gangguan. Analisis konektivitas, termasuk pemodelan least-cost, memandu desain koridor dan jaringan ekologis yang menjadi instrumen utama konservasi lanskap terfragmentasi. Kasus Indonesia menunjukkan relevansi langsung: fragmentasi hutan Kalimantan dan Sumatra, mosaik perkebunan, gambut terdegradasi, serta subak Bali sebagai lanskap budaya lestari. Mahasiswa akhirnya mampu mengkuantifikasi perubahan lanskap dan menerjemahkannya ke dalam rekomendasi perencanaan ruang.",
+  "textbooks": [
+    "Forman, R. T. T. and Godron, M. (1986). Landscape Ecology. Wiley.",
+    "Turner, M. G., Gardner, R. H. and O'Neill, R. V. (2001). Landscape Ecology in Theory and Practice. Springer.",
+    "Farina, A. (2006). Principles and Methods in Landscape Ecology. Springer.",
+    "Burel, F. and Baudry, J. (2003). Landscape Ecology: Concepts, Methods and Applications. Science Publishers."
+  ],
+  "software": [
+    "FRAGSTATS",
+    "ArcGIS Pro",
+    "QGIS",
+    "Guidos Toolbox",
+    "R",
+    "TerrSet (IDRISI)"
+  ],
+  "competenciesId": [
+    "Mengkarakterisasi struktur lanskap secara kuantitatif",
+    "Menghitung dan menafsirkan metrik fragmentasi serta konektivitas",
+    "Mendeteksi dan menganalisis perubahan lanskap dari citra",
+    "Merancang koridor dan jaringan ekologis",
+    "Menilai kritis transformasi lanskap Indonesia"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis struktur dan dinamika lanskap secara kuantitatif serta merancang koridor dan jaringan ekologis yang dapat diintegrasikan ke perencanaan ruang Indonesia."
+}

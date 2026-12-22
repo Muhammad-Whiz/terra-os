@@ -1,0 +1,393 @@
+{
+  "code": "F-11",
+  "title": "Commercial GIS Platforms (ArcGIS dan Platform Komersial)",
+  "nameId": "ArcGIS dan Platform Komersial",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 6-7",
+  "credits": "2-3 SKS",
+  "descriptionId": "Sebagian besar instansi provinsi dan perusahaan di Indonesia masih menjalankan GIS komersial, sehingga lulusan harus menguasai ekosistem Esri sekaligus menilainya secara kritis. Mata kuliah ini mencakup ArcGIS Pro, ArcGIS Online, dan ArcGIS Enterprise: tingkatan produk serta integrasinya. Pengelolaan geodatabase dibahas mendalam termasuk domain, subtipe, dan aturan topologi geodatabase dengan penyuntingan berbasis versi. Ekstensi analisis Spatial Analyst, 3D Analyst, dan Network Analyst dipraktikkan melalui alur kerja nyata. Publikasi dan berbagi mencakup feature service, web map, dasbor, dan StoryMaps, sedangkan lisensi, penyebaran korporat, total biaya kepemilikan, dan interoperabilitas dengan alat terbuka menjadi kerangka pemilihan platform. Modul penutup menimbang pertimbangan biaya-manfaat bagi pemerintah daerah Indonesia, kapasitas pelatihan, dan jalur sertifikasi industri seperti sertifikasi teknis Esri.",
+  "deepIntroduction": "Kenyataan pasar geospasial Indonesia menunjukkan bahwa banyak instansi provinsi, kota, dan perusahaan infrastruktur menjalankan kegiatan harian di atas ArcGIS, sehingga lulusan yang menguasai ekosistem ini langsung berkontribusi di lapangan kerja. Mata kuliah ini menyusuri tiga pilar ekosistem: ArcGIS Pro sebagai desktop profesional dengan geodatabase dan ekstensi analisis, ArcGIS Online sebagai layanan awan untuk berbagi dan kolaborasi, serta ArcGIS Enterprise sebagai portal korporat yang dihosting sendiri. Mahasiswa belajar mengelola geodatabase dengan disiplin korporat: domain nilai, subtipe, attribute rules, aturan topologi, dan penyuntingan berbasis versi yang menopang banyak petugas sekaligus tanpa merusak data.\n\nPerangkat analisis dipraktikkan melalui ekstensi resmi: Spatial Analyst untuk map algebra dan interpolasi, 3D Analyst untuk terrain dan visibilitas, serta Network Analyst untuk rute dan area layanan, dengan pemilihan ekstensi yang mengikuti tugas bukan selera. Sisi publikasi mencakup feature service, web map, dasbor, dan StoryMaps yang kini menjadi bentuk komunikasi kebijakan modern di instansi Indonesia. Mata kuliah tidak berhenti pada keterampilan teknis: modul lisensi dan penyebaran mengajarkan membaca jenis lisensi, struktur biaya, total biaya kepemilikan, dan pembandingan interoperabilitas dengan alat terbuka seperti QGIS dan PostGIS. Modul penutup menimbang pertimbangan biaya-manfaat untuk pemerintah kabupaten/kota, kebutuhan pembangunan kapasitas, dan jalur sertifikasi Esri sebagai pengakuan kompetensi profesional. Mahasiswa keluar dengan kemampuan mengoperasikan, menerbitkan, dan merekomendasikan platform dengan justifikasi yang terdokumentasi.",
+  "objectivesId": [
+    "Mendeskripsikan ekosistem ArcGIS Pro, Online, dan Enterprise",
+    "Mengelola geodatabase dengan domain, subtipe, dan topologi",
+    "Menerapkan ekstensi Spatial, 3D, dan Network Analyst",
+    "Menerbitkan feature service, dasbor, dan StoryMaps",
+    "Mengevaluasi pemilihan platform, lisensi, dan biaya-manfaat bagi organisasi"
+  ],
+  "prerequisitesId": [
+    "Pengantar SIG (Introduction to GIS)",
+    "Analisis Spasial (Spatial Analysis)"
+  ],
+  "conceptsId": [
+    {
+      "term": "Geodatabase",
+      "en": "geodatabase",
+      "def": "Penyimpanan data spasial Esri yang menaungi kelas fitur, dataset fitur, domain, relasi, dan aturan topologi dalam satu kerangka terkelola."
+    },
+    {
+      "term": "Feature service",
+      "en": "feature service",
+      "def": "Layanan ArcGIS yang menyajikan fitur vektor yang dapat dilihat, dikueri, dan disunting dari web maupun aplikasi mobile."
+    },
+    {
+      "term": "Dasbor",
+      "en": "dashboard",
+      "def": "Aplikasi ArcGIS Online yang menyatukan peta, diagram, indikator, dan daftar untuk memantau situasi secara terus-menerus."
+    },
+    {
+      "term": "StoryMap",
+      "en": "StoryMap",
+      "def": "Format narasi web Esri yang menyatukan peta interaktif, teks, dan multimedia untuk menyampaikan cerita kebijakan kepada publik."
+    },
+    {
+      "term": "Tingkatan lisensi",
+      "en": "license tier",
+      "def": "Tingkat hak penggunaan produk ArcGIS seperti viewer, contributor, dan professional yang menentukan fungsi yang tersedia bagi pengguna."
+    },
+    {
+      "term": "Total biaya kepemilikan",
+      "en": "total cost of ownership (TCO)",
+      "def": "Jumlah biaya lisensi, infrastruktur, tenaga, pelatihan, dan pemeliharaan sepanjang masa pakai yang menjadi dasar keputusan platform."
+    },
+    {
+      "term": "Penyuntingan berbasis versi",
+      "en": "versioned editing",
+      "def": "Mekanisme geodatabase enterprise yang memungkinkan banyak petugas menyunting dalam cabang kerja terpisah sebelum digabung dan ditinjau."
+    },
+    {
+      "term": "Interoperabilitas",
+      "en": "interoperability",
+      "def": "Kemampuan platform komersial bekerja bersama alat terbuka melalui standar OGC dan format umum, kunci kebebasan jangka panjang organisasi."
+    },
+    {
+      "term": "Attribute rules",
+      "en": "attribute rules",
+      "def": "Aturan otomatis pada geodatabase yang memvalidasi, menghitung, atau membatasi nilai atribut saat penyuntingan berlangsung."
+    },
+    {
+      "term": "Portal korporat",
+      "en": "enterprise portal",
+      "def": "Simpul ArcGIS Enterprise yang dihosting organisasi untuk mengelola pengguna, konten, dan layanan data di dalam infrastruktur sendiri."
+    }
+  ],
+  "theoriesId": [
+    "Adopsi teknologi organisasi: keberhasilan platform ditentukan oleh kesesuaian proses kerja, kapasitas SDM, dan dukungan manajemen, bukan hanya fitur.",
+    "Teori kelembagaan SDI: peran platform dalam berbagi data mengikuti kebijakan, standar, dan komitmen kelembagaan lintas unit organisasi.",
+    "Analisis biaya-manfaat GIS: investasi dinilai dari manfaat informasi dan efisiensi proses dibanding total biaya, dengan manfaat tak langsung yang harus diestimasi jujur.",
+    "Kematangan kapabilitas organisasi: kemajuan praktik SIG dinyatakan sebagai tingkat kematangan proses dari ad hoc hingga terkelola dan dioptimasi."
+  ],
+  "applicationsId": [
+    "Dasbor perencanaan provinsi",
+    "StoryMaps respons bencana",
+    "Geodatabase enterprise untuk catatan pertanahan",
+    "Pengelolaan jaringan utilitas",
+    "Studi pemilihan platform bagi pemerintah kabupaten"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Dasbor perencanaan dan pemantauan provinsi",
+      "location": "Bappeda dan unit SIG provinsi di berbagai daerah",
+      "detail": "Beberapa provinsi menyusun dasbor pemantauan program dan data perencanaan dengan ArcGIS Online yang menyatukan peta, indikator, dan data berkala untuk pimpinan. Dasbor semacam ini mengubah laporan bulanan menjadi pemantauan yang terus hidup. Mahasiswa meniru penyusunan dasbor sederhana pada lab dengan data daerah."
+    },
+    {
+      "title": "Geodatabase enterprise untuk catatan pertanahan",
+      "location": "Layanan pertanahan nasional dan kantor wilayah",
+      "detail": "Pengelolaan data pertanahan menuntut geodatabase enterprise dengan aturan topologi, domain nilai bidang, dan penyuntingan berbasis versi karena banyak petugas menyunting parcela sekaligus. Disiplin semacam ini menjaga konsistensi data yang menjadi dasar layanan publik pertanahan. Kasus ini menjadi rujukan utama praktik geodatabase di mata kuliah."
+    },
+    {
+      "title": "Pengelolaan jaringan utilitas listrik dan air",
+      "location": "Perusahaan listrik dan perusahaan daerah air minum di berbagai kota",
+      "detail": "Pengelolaan jaringan kabel, tiang, dan pipa membutuhkan model jaringan utilitas dengan atribut per komponen serta pencatatan pekerjaan lapangan. ArcGIS memakai model jaringan utilitas untuk kebutuhan ini dan banyak operator di Indonesia mengadopsi pendekatan serupa. Contoh ini menunjukkan nilai GIS komersial pada infrastruktur harian."
+    },
+    {
+      "title": "StoryMaps dan Survey123 pada kegiatan lapangan",
+      "location": "Proyek kampus dan lembaga riset di Indonesia",
+      "detail": "Formulir Survey123 memakai ArcGIS Online untuk pengumpulan data lapangan yang langsung masuk basis data organisasi, sementara StoryMaps menyajikan hasil studi lapangan secara naratif kepada publik dan pengambil kebijakan. Kombinasi keduanya kini lazim pada laporan proyek riset daerah. Mahasiswa menjalankan keduanya pada studi kasus kecil di lab."
+    }
+  ],
+  "internationalExample": "Esri yang didirikan Jack Dangermond pada 1969 mengembangkan ArcGIS menjadi platform yang dipakai ribuan organisasi di seluruh dunia, dari badan pemetaan nasional hingga kota besar dan perusahaan utilitas. Ekosistem ini menetapkan banyak praktik industri GIS modern, termasuk standar geodatabase dan model aplikasi web yang kini ditiru lintas platform.",
+  "topics": [
+    {
+      "topic_id": "esri-ecosystem-overview",
+      "titleId": "Pemanduan Ekosistem Esri",
+      "introId": "Peta besar ekosistem Esri membantu mahasiswa menempatkan setiap alat pada perannya.",
+      "subtopics": [
+        {
+          "id": "arcgis-pro-desktop",
+          "titleId": "ArcGIS Pro desktop",
+          "explanationId": "ArcGIS Pro adalah aplikasi desktop profesional berbasis proyek dengan 2D dan 3D menyatu, geodatabase, dan ekstensi analisis. Antarmuka ribbon dan integrasi Python membuat pekerjaan profesional terstruktur. Mahasiswa menginisiasi proyek pertama dan menjelajahi struktur tampilannya.",
+          "misconception": "Umum menganggap ArcGIS Pro hanya pembaruan tampilan ArcMap padahal arsitektur proyek, 3D, dan integrasinya berbeda mendasar."
+        },
+        {
+          "id": "arcgis-online-as-saas",
+          "titleId": "ArcGIS Online sebagai SaaS",
+          "explanationId": "ArcGIS Online menyediakan hosting konten, analisis awan, aplikasi siap pakai, dan kolaborasi tanpa infrastruktur sendiri. Model langganan membuat instansi kecil bisa cepat mulai, dengan konsekuensi ketergantungan jaringan dan kebijakan data. Mahasiswa menerbitkan satu item dan mengatur berbaginya.",
+          "misconception": null
+        },
+        {
+          "id": "arcgis-enterprise-portal",
+          "titleId": "Portal ArcGIS Enterprise",
+          "explanationId": "ArcGIS Enterprise menempatkan portal, server hosting, dan data store di infrastruktur organisasi sehingga data sensitif tetap di dalam. Pilihan Online versus Enterprise mengikuti kebijakan kedaulatan data dan kapasitas TI. Diskusi membandingkan keduanya untuk kasus instansi daerah.",
+          "misconception": "Umum menganggap Enterprise hanya versi mahal Online padahal keduanya menempati posisi berbeda pada kendali data dan operasional."
+        },
+        {
+          "id": "product-tiers-and-naming",
+          "titleId": "Tingkatan produk dan penamaan",
+          "explanationId": "Ekosistem ArcGIS memakai tingkatan seperti viewer, contributor, dan professional untuk peran pengguna, ditambah nama produk yang mudah tertukar. Pemahaman penamaan mencegah salah beli dan salah rekomendasi. Praktik membaca matriks kemampuan per tingkatan pada kasus kebutuhan instansi.",
+          "misconception": null
+        },
+        {
+          "id": "ecosystem-integration",
+          "titleId": "Integrasi ekosistem",
+          "explanationId": "Kekuatan ekosistem Esri terletak pada aliran data yang mulus dari Pro ke Online ke aplikasi, dengan identitas pengguna yang sama. Integrasi ini menurunkan biaya koordinasi antar tim. Praktik mempublikasikan layer dari Pro ke Online lalu memakainya di dasbor.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "geodatabase-management",
+      "titleId": "Pengelolaan Geodatabase",
+      "introId": "Geodatabase yang dikelola dengan disiplin adalah jantung sistem SIG korporat.",
+      "subtopics": [
+        {
+          "id": "file-versus-enterprise-geodatabases",
+          "titleId": "Geodatabase file versus enterprise",
+          "explanationId": "Geodatabase file cocok untuk proyek tunggal dan portabel, sedangkan geodatabase enterprise di atas basis data relasional menopang banyak pengguna, ukuran besar, dan aturan tingkat lanjut. Pemilihan mengikuti skala organisasi dan kebutuhan multi petugas. Praktik membandingkan keduanya dengan dataset yang sama.",
+          "misconception": "Umum memakai geodatabase file untuk operasi multi petugas besar padahal kendala konkurensi membuatnya tak layak."
+        },
+        {
+          "id": "domains-subtypes-attribute-rules",
+          "titleId": "Domain, subtipe, dan attribute rules",
+          "explanationId": "Domain membatasi nilai yang sah seperti daftar klasifikasi, subtipe membagi kelas fitur menjadi kelompok berperilaku berbeda, dan attribute rules mengotomatiskan validasi serta perhitungan saat sunting. Ketiganya menekan kesalahan entri secara sistemik. Praktik menyusun domain dan rule pada kelas fitur parcela uji.",
+          "misconception": "Umum mengandalkan disiplin manual petugas padahal kontrol di tingkat geodatabase jauh lebih andal."
+        },
+        {
+          "id": "geodatabase-topology-rules",
+          "titleId": "Aturan topologi geodatabase",
+          "explanationId": "Aturan topologi seperti parcela tak boleh tumpang tindih dan batas harus tepat ditegakkan pada dataset fitur, dengan kesalahan dilaporkan untuk diperbaiki. Topologi menjaga mutu data administratif yang menjadi dasar keputusan hukum. Praktik membangun dataset topologi dan memperbaiki kesalahan yang dilaporkan.",
+          "misconception": null
+        },
+        {
+          "id": "editing-workflows-and-versioning",
+          "titleId": "Alur penyuntingan dan versioning",
+          "explanationId": "Penyuntingan berbasis versi membagi pekerjaan petugas ke cabang versi yang digabung (reconcile) dan dikunci (post) setelah diperiksa, sehingga konflik terkendali. Alur ini menopang data pertanahan dan utilitas dengan banyak petugas. Praktik menjalankan alur versi dua petugas pada dataset uji.",
+          "misconception": "Umum menyunting langsung pada versi default padahal cabang kerja dan penggabungan terkendali adalah praktik yang benar."
+        }
+      ]
+    },
+    {
+      "topic_id": "analysis-extensions",
+      "titleId": "Ekstensi Analisis",
+      "introId": "Ekstensi resmi Esri membawa kemampuan analisis khusus yang dipilih sesuai tugas.",
+      "subtopics": [
+        {
+          "id": "spatial-analyst-map-algebra-density-interpolation",
+          "titleId": "Spatial Analyst: map algebra, kepadatan, interpolasi",
+          "explanationId": "Spatial Analyst menyediakan map algebra, reklasifikasi, kepadatan kernel, interpolasi, dan analisis distance pada raster. Ekstensi ini menaungi kebutuhan analisis lingkungan dan bahaya yang paling umum. Praktik menjalankan alur kesesuaian ringkas dengan Spatial Analyst.",
+          "misconception": "Umum menganggap semua analisis raster butuh ekstensi padahal banyak operasi dasar sudah natif; ekstensi dipakai untuk kemampuan lanjut."
+        },
+        {
+          "id": "3d-analyst-terrain-and-visibility",
+          "titleId": "3D Analyst: terrain dan visibilitas",
+          "explanationId": "3D Analyst menyediakan interpolasi permukaan, hillshade, line of sight, dan visualisasi 3D untuk penilaian terrain serta desain infrastruktur. Kemampuan ini berguna pada penempatan menara dan analisis pandangan. Praktik menghitung line of sight pada DEM wilayah uji.",
+          "misconception": null
+        },
+        {
+          "id": "network-analyst-routing-and-service-areas",
+          "titleId": "Network Analyst: rute dan area layanan",
+          "explanationId": "Network Analyst menaungi dataset jaringan, rute, area layanan, matriks OD, dan lokasi-alokasi dengan parameter impedansi yang kaya. Ekstensi ini menjadi standar analisis aksesibilitas di banyak instansi. Praktik menjalankan area layanan stasiun pemadam pada dataset jaringan yang disediakan.",
+          "misconception": null
+        },
+        {
+          "id": "choosing-extensions-by-task",
+          "titleId": "Memilih ekstensi menurut tugas",
+          "explanationId": "Pemilihan ekstensi mengikuti kebutuhan analisis dan lisensi yang tersedia, dengan biaya tambahan per ekstensi pada banyak skema. Analisis kebutuhan mencegah pembelian yang tak terpakai. Latihan menyusun rekomendasi ekstensi untuk skenario tiga instansi berbeda.",
+          "misconception": "Umum merekomendasikan semua ekstensi padahal kebutuhan nyata biasanya terpusat pada satu atau dua."
+        }
+      ]
+    },
+    {
+      "topic_id": "publishing-and-sharing",
+      "titleId": "Publikasi dan Berbagi",
+      "introId": "Nilai data muncul saat dibagikan dengan bentuk yang tepat bagi penggunanya.",
+      "subtopics": [
+        {
+          "id": "feature-and-tile-services",
+          "titleId": "Feature service dan tile service",
+          "explanationId": "Feature service menyajikan data yang dapat disunting dan dikueri, sedangkan tile service menyajikan gambar cepat untuk peta dasar. Pemilihan jenis layanan mengikuti kebutuhan interaksi versus kecepatan. Praktik menerbitkan kedua jenis dari satu data uji yang sama.",
+          "misconception": "Umum menerbitkan semua data sebagai feature service padahal data statis besar lebih cepat dan hemat sebagai tile."
+        },
+        {
+          "id": "web-maps-and-web-apps",
+          "titleId": "Web map dan web app",
+          "explanationId": "Web map menyusun layer, simbologi, dan popup yang dapat dipakai berulang, sedangkan web app mengemasnya menjadi aplikasi dengan antarmuka tertentu untuk pengguna akhir. Rangkaian ini menjadi pola standar publikasi instansi. Praktik menyusun web map lalu membungkusnya sebagai aplikasi sederhana.",
+          "misconception": null
+        },
+        {
+          "id": "dashboards",
+          "titleId": "Dasbor",
+          "explanationId": "Dasbor menyatukan peta, indikator angka, diagram, dan daftar yang diperbarui mengikuti data, cocok untuk pemantauan operasional dan pelaporan pimpinan. Desain dasbor yang baik membatasi elemen pada informasi yang benar-benar dipantau. Praktik menyusun dasbor pemantauan dari data berkala yang diberikan.",
+          "misconception": "Umum menumpuk semua diagram padahal dasbor efektif berisi sedikit indikator yang dipakai keputusan."
+        },
+        {
+          "id": "storymaps",
+          "titleId": "StoryMaps",
+          "explanationId": "StoryMap menyatukan peta interaktif dengan narasi dan multimedia untuk menyampaikan hasil studi atau kebijakan kepada publik luas. Format ini kini lazim pada laporan daerah karena mudah dikonsumsi. Praktik menyusun StoryMap singkat dari hasil studi lapangan kelas.",
+          "misconception": null
+        },
+        {
+          "id": "collaboration-and-group-sharing",
+          "titleId": "Kolaborasi dan berbagi kelompok",
+          "explanationId": "Grup, peran anggota, dan hak berbagi mengatur siapa melihat serta menyunting konten, dengan distribusi antar portal untuk kerja lintas instansi. Tata kelola berbagi menjaga keamanan data sensitif. Praktik mengatur grup proyek dengan peran berbeda.",
+          "misconception": "Umum membagikan konten ke publik agar mudah padahal data sensitif wajib dibatasi grup internal."
+        }
+      ]
+    },
+    {
+      "topic_id": "licensing-and-deployment",
+      "titleId": "Lisensi dan Penyebaran",
+      "introId": "Keputusan lisensi dan penyebaran menentukan biaya jangka panjang organisasi.",
+      "subtopics": [
+        {
+          "id": "license-types-and-user-levels",
+          "titleId": "Jenis lisensi dan tingkat pengguna",
+          "explanationId": "Skema lisensi mencakup lisensi desktop per nama pengguna, tingkatan member ArcGIS Online, dan lisensi ekstensi, dengan beberapa produk berbasis kredit pemakaian. Pemahaman skema mencegah kehabisan kredit di tengah kegiatan. Praktik menghitung kebutuhan tingkatan untuk satu tim proyek fiktif.",
+          "misconception": "Umum menganggap satu lisensi menaungi semua produk padahal desktop, cloud, dan ekstensi berlisensi terpisah."
+        },
+        {
+          "id": "cost-structures-and-total-cost-of-ownership",
+          "titleId": "Struktur biaya dan total biaya kepemilikan",
+          "explanationId": "TCO mencakup lisensi, infrastruktur server atau awan, tenaga pengelola, pelatihan, dan pemutakhiran sepanjang masa pakai. Perbandingan platform yang adil memakai TCO multi tahun, bukan harga awal. Praktik menyusun tabel TCO lima tahun untuk dua skenario platform.",
+          "misconception": "Umum membandingkan hanya harga lisensi awal padahal biaya tenaga dan infrastruktur sering lebih besar."
+        },
+        {
+          "id": "educational-licensing",
+          "titleId": "Lisensi pendidikan",
+          "explanationId": "Program lisensi pendidikan menyediakan akses ArcGIS Online dan Pro untuk kampus beserta mahasiswa, dengan ketentuan penggunaan akademik. Kampus di Indonesia memanfaatkan program semacam ini untuk praktikum. Mahasiswa mempelajari ketentuan lisensi kampusnya sendiri sebagai studi kasus.",
+          "misconception": null
+        },
+        {
+          "id": "deployment-planning",
+          "titleId": "Perencanaan penyebaran",
+          "explanationId": "Penyebaran merencanakan arsitektur, migrasi data, integrasi sistem, dan fase peluncuran agar layanan stabil saat digunakan organisasi. Perencanaan yang buruk menghasilkan sistem megah yang tak dipakai unit kerja. Praktik menyusun rencana penyebaran bertahap untuk satu instansi daerah fiktif.",
+          "misconception": null
+        },
+        {
+          "id": "security-and-administration",
+          "titleId": "Keamanan dan administrasi",
+          "explanationId": "Administrasi mencakup manajemen pengguna, peran, pencatatan aktivitas, dan cadangan konten, disertai kepatuhan keamanan informasi instansi. Portal korporat menuntut administrator yang disiplin. Praktik meninjau konfigurasi keamanan satu portal uji dan melaporkan celah.",
+          "misconception": "Umum memberi hak admin berlebihan padahal prinsip hak seminimal mungkin menjaga keamanan data instansi."
+        }
+      ]
+    },
+    {
+      "topic_id": "selection-and-indonesian-practice",
+      "titleId": "Pemilihan dan Praktik Indonesia",
+      "introId": "Topik penutup melatih keputusan pemilihan platform dengan konteks kelembagaan Indonesia.",
+      "subtopics": [
+        {
+          "id": "requirements-analysis-for-organizations",
+          "titleId": "Analisis kebutuhan organisasi",
+          "explanationId": "Analisis kebutuhan memetakan pengguna, data, proses kerja, integrasi, dan anggaran sebelum menilai platform apa pun. Dokumen kebutuhan menjadi standar penilaian yang adil antar penawaran. Praktik menyusun dokumen kebutuhan untuk satu unit kerja daerah fiktif.",
+          "misconception": "Umum memulai dari demo produk padahal kebutuhan yang jelas menjadi dasar penilaian yang tidak bias."
+        },
+        {
+          "id": "interoperability-with-open-tools",
+          "titleId": "Interoperabilitas dengan alat terbuka",
+          "explanationId": "ArcGIS beroperasi bersama QGIS dan PostGIS melalui format terbuka, standar OGC, dan geodatabase file, sehingga organisasi dapat mencampur perangkat sesuai kekuatan masing-masing. Kebebasan berpindah melindungi investasi data jangka panjang. Praktik memakai data yang sama di ArcGIS Pro dan QGIS lalu membandingkan alurnya.",
+          "misconception": "Umum menganggap harus memilih satu kubu padahal strategi campuran sering paling efisien bagi organisasi."
+        },
+        {
+          "id": "cost-benefit-for-local-governments",
+          "titleId": "Biaya-manfaat bagi pemerintah daerah",
+          "explanationId": "Pemerintah kabupaten/kota menimbang manfaat layanan dan efisiensi proses terhadap biaya langganan, infrastruktur, dan pelatihan, dengan opsi campuran platform komersial dan terbuka. Keputusan harus mempertimbangkan keberlanjutan anggaran multi tahun. Kasus menyusun rekomendasi untuk satu pemda uji dengan asumsi terdokumentasi.",
+          "misconception": "Umum menyalin keputusan instansi lain tanpa menyesuaikan skala, SDM, dan anggaran daerah sendiri."
+        },
+        {
+          "id": "capacity-building-and-training",
+          "titleId": "Pembangunan kapasitas dan pelatihan",
+          "explanationId": "Keberhasilan platform bergantung pada pelatihan berjenjang, dokumentasi internal, dan kampalan komunitas praktisi. Rencana pembangunan kapasitas mencakup petugas, pengelola, dan pimpinan pengguna dasbor. Praktik menyusun rencana pelatihan tiga bulan untuk satu unit SIG daerah.",
+          "misconception": "Umum menganggap satu pelatihan awal cukup padahal kapabilitas dibangun berjenjang sepanjang waktu."
+        },
+        {
+          "id": "esri-certification-paths-and-provincial-gis-unit-cases",
+          "titleId": "Jalur sertifikasi Esri dan kasus unit SIG provinsi",
+          "explanationId": "Sertifikasi teknis Esri menyediakan jalur pengakuan kompetensi dari associate hingga specialty, melengkapi portofolio pekerjaan. Studi kasus unit SIG provinsi memperlihatkan praktik harian, tantangan SDM, dan alur keputusan platform. Mahasiswa memetakan jalur sertifikasi yang sesuai karier yang dituju.",
+          "misconception": "Umum mengejar sertifikasi tanpa portofolio padahal pemberi kerja menilai bukti pekerjaan nyata sama pentingnya."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Geodatabase ArcGIS Pro dengan aturan topologi",
+      "task": "Bangun geodatabase proyek dengan kelas fitur parcela dan jalan, tetapkan domain nilai dan dua attribute rules, bangun dataset topologi dengan minimal tiga aturan, jalankan pemeriksaan, perbaiki kesalahan yang dilaporkan, dan laporkan konfigurasi beserta bukti perbaikan."
+    },
+    {
+      "title": "Alur kesesuaian Spatial Analyst",
+      "task": "Jalankan alur kesesuaian ringkas di ArcGIS Pro dengan Spatial Analyst: reklasifikasi tiga kriteria, weighted overlay, dan klasifikasi hasil, dokumentasikan parameter setiap alat, bandingkan hasil dengan alur yang sama di QGIS, dan tulis catatan perbedaan alur serta hasil."
+    },
+    {
+      "title": "Menerbitkan feature service dan dasbor",
+      "task": "Publikasikan layer dari ArcGIS Pro ke ArcGIS Online, susun web map dengan popup informatif, bangun dasbor dengan indikator, diagram, dan peta dari data berkala yang diberikan, atur hak berbagi kelompok dengan benar, dan sertakan tautan sebagai bukti."
+    },
+    {
+      "title": "Area layanan Network Analyst dan TCO",
+      "task": "Jalankan analisis area layanan stasiun pemadam pada dataset jaringan yang disediakan dengan Network Analyst, lalu susun tabel TCO lima tahun untuk dua skenario platform (Online penuh versus campuran Enterprise/QGIS) dengan asumsi biaya yang diberikan dosen, dan tulis rekomendasi berdasarkan hasil."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan ArcGIS Pro, ArcGIS Online, dan ArcGIS Enterprise beserta kapan masing-masing lebih tepat dipilih.",
+      "type": "konsep"
+    },
+    {
+      "q": "Uraikan cara domain, subtipe, attribute rules, dan aturan topologi menjaga mutu geodatabase korporat.",
+      "type": "esai"
+    },
+    {
+      "q": "Suatu instansi membayar lisensi 120 juta rupiah per tahun dan pelatihan 30 juta rupiah per tahun. Berapa total biaya kepemilikan untuk 4 tahun?",
+      "type": "numerik"
+    },
+    {
+      "q": "Mengapa interoperabilitas dengan alat terbuka penting dalam keputusan platform komersial bagi pemerintah daerah?",
+      "type": "konsep"
+    },
+    {
+      "q": "Buat analisis kebutuhan singkat untuk satu unit kerja daerah dan turunkan rekomendasi platform dengan justifikasi.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap satu lisensi menaungi semua produk ArcGIS padahal desktop, cloud, dan ekstensi terpisah.",
+    "Membandingkan platform hanya dari harga lisensi awal tanpa total biaya kepemilikan.",
+    "Menyunting geodatabase multi petugas tanpa versi sehingga konflik merusak data.",
+    "Membagikan data sensitif ke publik agar cepat padahal hak berbagi kelompok yang tepat lebih aman.",
+    "Menyalin keputusan platform instansi lain tanpa analisis kebutuhan dan anggaran daerah sendiri."
+  ],
+  "conceptualSummary": "Ekosistem ArcGIS menyatukan desktop profesional, layanan awan, dan portal korporat yang saling terintegrasi sehingga data mengalir dari pengolahan ke publikasi dengan pengguna dan hak yang terkelola. Geodatabase dengan domain, subtipe, attribute rules, aturan topologi, dan versioning menyediakan disiplin korporat yang menjaga mutu data pada skala multi petugas. Ekstensi Spatial, 3D, dan Network Analyst menaungi kebutuhan analisis khusus yang harus dipilih sesuai tugas, sementara feature service, dasbor, dan StoryMaps menjadi bentuk komunikasi kebijakan modern. Keputusan platform ditimbang dengan total biaya kepemilikan, kebutuhan organisasi, dan interoperabilitas dengan alat terbuka yang melindungi investasi data. Bagi pemerintah daerah Indonesia, kombinasi pemahaman teknis, rencana kapasitas, dan analisis biaya-manfaat yang jujur menghasilkan rekomendasi platform yang berkelanjutan.",
+  "textbooks": [
+    "Law, M., & Collins, A. (2019). Getting to Know ArcGIS Pro (2nd ed.). Esri Press.",
+    "Price, M. (2020). Mastering ArcGIS Pro. McGraw-Hill Education.",
+    "Mitchell, A. (2005). The Esri Guide to GIS Analysis, Volume 1. Esri Press.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "Fu, P., & Sun, J. (2011). Web GIS: Principles and Applications. Esri Press."
+  ],
+  "software": [
+    "ArcGIS Pro",
+    "ArcGIS Online",
+    "ArcGIS Enterprise",
+    "ArcGIS Survey123",
+    "Avenza Maps"
+  ],
+  "competenciesId": [
+    "Mengoperasikan ArcGIS Pro untuk proyek profesional",
+    "Mengelola geodatabase dengan aturan",
+    "Menerbitkan dan berbagi layanan serta dasbor",
+    "Menganalisis lisensi dan biaya penyebaran",
+    "Merekomendasikan platform dengan justifikasi terdokumentasi"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengoperasikan ekosistem ArcGIS secara profesional dan merekomendasikan platform komersial bagi organisasi dengan analisis kebutuhan, lisensi, dan biaya-manfaat yang terdokumentasi."
+}

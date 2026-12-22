@@ -1,0 +1,158 @@
+{
+ "code": "D-07",
+ "title": "Earth History (Sejarah Bumi)",
+ "nameId": "Sejarah Bumi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 5-6",
+ "credits": "2-3 SKS",
+ "descriptionId": "Sejarah Bumi merekonstruksi evolusi fisik dan biologis planet dalam waktu geologis yang sangat panjang. Mata kuliah ini menelusuri era Prakambrian berupa pembentukan kerak Arkean, batuan besi berpita (banded iron formation), Peristiwa Oksidasi Besar, dan stromatolit; Paleozoikum dengan ledakan Kambrium dan hutan batubara; Mesozoikum zaman dinosaurus dengan pecahnya Pangaea; serta Kenozoikum dengan radiasi mamalia dan perubahan iklim hingga zaman es Kuarter. Kepunahan massal, terutama peristiwa akhir Perem dan akhir Kapur, dibahas secara fokus beserta penyebab dan buktinya. Cerita regional disusun dari Gondwana, Laurasia, dan paleogeografi Tethys hingga pembentukan bertahap kepulauan Indonesia melalui drift blok Sunda, vulkanisme busur, dan tumbukan Australia-Timor. Perbincangan ditutup dengan Kuarter: perubahan permukaan laut, terbukanya Dangkalan Sunda, dan fosil hominin Sangiran serta Flores.",
+ "deepIntroduction": "Sejarah Bumi adalah kisah empat setengah miliar tahun yang dibaca dari batuan, fosil, isotop, dan geomagnetik. Berbeda dari mata kuliah deskriptif lain, modul ini melatih cara berpikir dalam waktu dalam (deep time): menyusun peristiwa dalam urutan yang benar, menimbang laju proses yang berubah-ubah, dan menghubungkan penyebab global dengan jejak lokal. Seluruh alat dari mata kuliah sebelumnya bergabung di sini, karena stratigrafi memberi urutan, paleomagnetik dan isotop memberi iklim serta lokasi paleogeografis, dan tektonik lempeng memberi mesin perubahannya. Mahasiswa akan belajar bahwa bumi tidak pernah statis: atmosfer, samudra, dan kehidupan berevolusi bersama dalam sistem yang saling terkait.\n\nBagi mahasiswa Indonesia, sejarah bumi bukan sekadar cerita global, melainkan kisah diri sendiri. Kepulauan Indonesia terbentuk bertahap pada Kenozoikum dari pecahan Gondwana, subduksi busur Sunda-Banda, dan tumbukan margin Australia, sehingga setiap pulau menyimpan bab yang berbeda. Dangkalan Sunda yang pernah kering saat zaman es menjelaskan pola distribusi hewan dan manusia purba, sedangkan situs Sangiran dan Liang Bua di Flores menempatkan Indonesia di pusat cerita evolusi manusia. Mata kuliah ini menutup dengan peran sejarah bumi dalam pembangunan: geopark dan geoheritage, analogi paleoiklim untuk masa depan, dan konteks permukaan laut kuarter bagi perencanaan pesisir.",
+ "objectivesId": [
+  "Menyusun urutan peristiwa besar sejarah bumi dari Arkean hingga Holosen.",
+  "Menafsirkan bukti fosil, isotop, dan peta paleogeografi secara integratif.",
+  "Menjelaskan penyebab dan dampak kepunahan massal, terutama akhir Perem dan akhir Kapur.",
+  "Merekonstruksi pembentukan kepulauan Indonesia secara bertahap sepanjang Kenozoikum.",
+  "Menerapkan penalaran waktu dalam (deep time) pada perubahan Kuarter dan perubahan masa kini."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Stratigrafi (D-06)"
+ ],
+ "conceptsId": [
+  {"term": "Waktu dalam (deep time)", "en": "deep time", "def": "Perspektif skala waktu geologi miliaran tahun yang memungkinkan proses lambat menghasilkan perubahan besar."},
+  {"term": "Stromatolit", "en": "stromatolite", "def": "Struktur berlapis hasil aktivitas mikroba, fosil tertua rekaman kehidupan di bumi."},
+  {"term": "Ledakan Kambrium", "en": "Cambrian explosion", "def": "Kemunculan cepat hampir semua filum hewan pada Kambrium, tercatat sebagai diversifikasi fosil besar pertama."},
+  {"term": "Kepunahan massal", "en": "mass extinction", "def": "Peristiwa kepunahan luas yang menghapus proporsi besar taksa dalam waktu geologi singkat, lima peristiwa terbesar menjadi penanda batas era."},
+  {"term": "Gondwana", "en": "Gondwana", "def": "Superkontinent selatan yang mencakup Afrika, India, Australia, Antartika, dan Amerika Selatan, sumber fragmen kerak di Asia Tenggara."},
+  {"term": "Laurasia", "en": "Laurasia", "def": "Superkontinent utara hasil pecahan Pangaea yang membentuk Amerika Utara, Eropa, dan Asia."},
+  {"term": "Tethys", "en": "Tethys", "def": "Samudra purba antara Gondwana dan Laurasia yang penutupannya melahirkan pegunungan Alpen-Himalaya dan menggeser fragmen Asia Tenggara."},
+  {"term": "Kuarter", "en": "Quaternary", "def": "Sistem geologi paling muda mencakup Pleistosen dan Holosen, ditandai zaman es dan evolusi manusia."},
+  {"term": "Fosil indeks", "en": "index fossil", "def": "Fosil dengan sebaran luas dan rentang umur sempit yang dipakai untuk korelasi dan penentuan umur strata."},
+  {"term": "Blok Sunda", "en": "Sunda block", "def": "Inti kerak benua Sundaland yang bergerak sebagai blok mikro, dibentuk dari akresi fragmen Gondwana sepanjang Phanerozoikum."},
+  {"term": "Garis Wallace", "en": "Wallace's Line", "def": "Garis batas biogeografis antara fauna Asia dan Australia melintasi Selat Makassar, jejak sejarah daratan dan permukaan laut purba."}
+ ],
+ "theoriesId": [
+  "Tektonik lempeng sebagai kerangka sejarah: menjelaskan pergerakan benua, orogeni, dan paleogeografi sepanjang waktu geologi.",
+  "Siklus superkontinent: pembentukan dan pecahnya superkontinent secara berulang mengendalikan iklim global dan pola evolusi kehidupan.",
+  "Model penyebab kepunahan massal: hipotesis vulkanisme masif, penumbuk besar (impact), dan perubahan iklim-oseanografi diuji dengan bukti strata serta geokimia.",
+  "Rekonstruksi paleoiklim berbasis isotop: rasio isotop oksigen dan karbon pada fosil serta sedimen menjadi termometer dan penanda glasier masa lalu.",
+  "Uniformitarianisme dan aktualisme: proses masa kini menjadi kunci menafsirkan rekaman masa lalu, dilengkapi pengakuan peristiwa ekstrem di luar laju harian."
+ ],
+ "applicationsId": [
+  "Evaluasi batuan sumber (source rock) untuk minyak dan gas berdasarkan paleogeografi.",
+  "Analogi paleoiklim untuk proyeksi perubahan iklim masa depan.",
+  "Pengembangan geopark UNESCO dan geoheritage berbasis rekaman sejarah bumi.",
+  "Konteks perubahan permukaan laut Kuarter untuk perencanaan pesisir."
+ ],
+ "indonesiaExamples": [
+  {"title": "Situs Sangiran: fosil hominin Homo erectus", "location": "Sangiran, Sragen dan Karanganyar, Jawa Tengah", "detail": "Sangiran menyimpan fosil Homo erectus yang ditemukan sejak akhir abad ke-19 bersama fauna Pleistosen dan artefak batu, menjadi salah satu situs manusia purba terpenting dunia dan kini Warisan Dunia UNESCO. Lapisan Pliosen-Pleistosen Sangiran merekam transgresi-regresi laut Jawa yang menyertai kisah evolusi hominin ini."},
+  {"title": "Liang Bua dan Homo floresiensis", "location": "Liang Bua, Manggarai, Flores, NTT", "detail": "Gua Liang Bua menghasilkan Homo floresiensis yang hidup hingga akhir Pleistosen, menunjukkan jalur evolusi hominin yang unik di kepulauan. Penemuannya mengaitkan sejarah bumi Indonesia dengan biogeografi pulau dan kemampuan menyeberang laut purba."},
+  {"title": "Geopark Merangin Jambi dan fosil Devonian", "location": "Merangin, Jambi", "detail": "Geopark Merangin Jambi yang diakui UNESCO Global Geopark menampilkan fosil tumbuhan Devonian pada sekuens Formasi Mengkarang, rekaman tertua kehidupan daratan di Indonesia. Situs ini menjadi contoh pemanfaatan sejarah bumi untuk pendidikan dan ekonomi kreatif masyarakat."},
+  {"title": "Dangkalan Sunda kering saat zaman es dan Garis Wallace", "location": "Selat Makassar dan sekitarnya", "detail": "Saat glasier maksimum, permukaan laut turun lebih dari seratus meter sehingga Dangkalan Sunda terbuka menjadi daratan luas yang menghubungkan Jawa, Sumatra, dan Kalimantan. Sejarah ini menjelaskan penyebaran fauna Asia, kosongnya mamalia besar di timur Garis Wallace, dan jalur migrasi awal manusia ke Sahul."}
+ ],
+ "internationalExample": "Kawah Chicxulub di Semenanjung Yucatan, Meksika, adalah sisa penumbuk asteroid yang memicu kepunahan akhir Kapur (K-Pg) dan menghapus dinosaurus non-burung. Bukti iridium, shocked quartz, dan geometri kawah menjadikan Chicxulub contoh paling lengkap penghubung peristiwa ekstraterestrial dengan rekaman strata global.",
+ "topics": [
+  {"topic_id": "D-07-T01", "titleId": "Bumi Prakambrian", "introId": "Topik pembuka menelusuri empat perlima sejarah bumi yang terkandung dalam Prakambrian. Mahasiswa belajar kerak pertama, oksigen, dan kehidupan mikroba awal.",
+   "subtopics": [
+    {"id": "D-07-T01-S01", "titleId": "Kerak Arkean dan kraton", "explanationId": "Kerak kontinental pertama terbentuk pada Arkean dan bertahan sebagai kraton yang menjadi inti benua hingga kini, termasuk akar kraton di Kalimantan. Rekaman Arkean mengajarkan laju vulkanisme dan kondisi mantel awal yang lebih panas.", "misconception": null},
+    {"id": "D-07-T01-S02", "titleId": "Batuan besi berpita (BIF)", "explanationId": "Banded iron formation berlapis kaya besi dan silika terendap masif pada Arkean-Proterozoikum saat samudra miskin oksigen, dan kini menjadi cadangan bijih besi dunia. Pola pita merekam ritme pasokan besi dan oksigen pada samudra purba.", "misconception": null},
+    {"id": "D-07-T01-S03", "titleId": "Peristiwa Oksidasi Besar (GOE)", "explanationId": "Sekitar dua koma tiga miliar tahun lalu oksigen fotosintesis menumpuk di atmosfer untuk pertama kalinya, terbaca dari perubahan isotop dan hilangnya mineral miskin oksigen. GOE mengubah kimia samudra, atmosfer, dan membuka jalur evolusi eukariot.", "misconception": "Kesalahan umum adalah menganggap oksigen atmosfer langsung melimpah setelah munculnya fotosintesis, padahal oksigen dulu habis untuk mengoksidasi besi terlarut dan mineral sebelum menumpuk di udara."},
+    {"id": "D-07-T01-S04", "titleId": "Superkontinent Proterozoikum: Rodinia", "explanationId": "Rodinia menyatukan hampir seluruh daratan pada Proterozoikum lalu pecah dan memicu perubahan iklim global. Siklus superkontinent ini menjadi pola berulang yang menandai sejarah bumi.", "misconception": null},
+    {"id": "D-07-T01-S05", "titleId": "Fosil awal dan stromatolit", "explanationId": "Stromatolit dan mikrofosil membuktikan kehidupan mikrobial sudah ada sejak lebih dari tiga miliar tahun lalu. Rekaman kehidupan awal ini menjadi dasar diskusi asal-usul kehidupan dan lingkungan purba.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T02", "titleId": "Kehidupan dan Iklim Paleozoikum", "introId": "Topik ini menelusuri evolusi besar kehidupan Paleozoikum dari ledakan Kambrium hingga kepunahan akhir Perem. Mahasiswa menghubungkan evolusi dengan iklim dan geografi.",
+   "subtopics": [
+    {"id": "D-07-T02-S01", "titleId": "Ledakan Kambrium", "explanationId": "Pada Kambrium, hampir semua filum hewan muncul dalam rekaman fosil dengan cepat, ditandai fosil jejak dan cangkang. Penjelasannya melibatkan oksigen, genetika (Hox), dan ekologi predator-prey.", "misconception": null},
+    {"id": "D-07-T02-S02", "titleId": "Glasiasi Ordovisium-Silur", "explanationId": "Glasiasi besar akhir Ordovisium memicu kepunahan massal pertama yang jelas dalam rekaman. Peristiwa ini menunjukkan kepekaan iklim bumi terhadap posisi benua dan konsentrasi karbon dioksida.", "misconception": null},
+    {"id": "D-07-T02-S03", "titleId": "Tumbuhan dan ikan Devonian", "explanationId": "Devonian menyaksikan radiasi ikan berpelindung (placoderm), invasi tumbuhan ke daratan, dan kiprahnya hewan pertama di darat. Penghijrahan tumbuhan mengubah pelapukan, pasokan sedimen, dan atmosfer.", "misconception": null},
+    {"id": "D-07-T02-S04", "titleId": "Hutan batubara Carboniferous", "explanationId": "Rawa hutan paku raksasa pada Carboniferous menghasilkan batubara luas dan oksigen tinggi yang mendukung serangga raksasa. Rekaman ini menjadi contoh penyimpanan karbon paling efektif dalam sejarah bumi.", "misconception": null},
+    {"id": "D-07-T02-S05", "titleId": "Kepunahan massal akhir Perem", "explanationId": "Kepunahan akhir Perem menghapus mayoritas spesies laut dan darat, terkait vulkanisme besar Siberian Traps, pemanasan, dan pengasaman laut. Rekaman isotop dan penurunan oksigen memperkuat pemahaman penyebabnya.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T03", "titleId": "Dunia Mesozoikum", "introId": "Topik ini menguraikan dunia dinosaurus: pemulihan Trias, samudra Jurassic, iklim rumah kaca Kapur, hingga kepunahan K-Pg. Fragmentasi Pangaea menjadi benang merahnya.",
+   "subtopics": [
+    {"id": "D-07-T03-S01", "titleId": "Pemulihan Trias dan Pangaea", "explanationId": "Setelah kepunahan Perem, ekosistem pulih perlahan di bawah Pangaea yang kontinental dan iklimnya ekstrem. Radiasi dinosaurus, mamalia pertama, dan bunga diinisiasi pada periode ini.", "misconception": null},
+    {"id": "D-07-T03-S02", "titleId": "Samudra Jurassic dan amonit", "explanationId": "Pembukaan Atlantik menghasilkan samudra Jurassic yang kaya amonit sebagai fosil indeks andal. Rekaman Jurassic menjadi contoh korelasi fosil cepat pada zaman benua mulai terpisah.", "misconception": null},
+    {"id": "D-07-T03-S03", "titleId": "Iklim rumah kaca Kapur", "explanationId": "Kapur adalah zaman rumah kaca ekstrem dengan samudra hangat dan pasokan karbon tinggi, terbukti dari isotop dan fosil iklim. Zaman ini menjadi analog paleoiklim yang sering diacu dalam kajian perubahan iklim masa depan.", "misconception": null},
+    {"id": "D-07-T03-S04", "titleId": "Kepunahan K-Pg dan hipotesis penumbuk", "explanationId": "Batas Kapur-Paleogen ditandai lapisan iridium global, shocked quartz, dan kawah Chicxulub, mendukung penumbuk asteroid sebagai pemicu utama bersama vulkanisme Deccan. Kasus ini menjadi contoh kausalitas multi-faktor dalam sejarah bumi.", "misconception": null},
+    {"id": "D-07-T03-S05", "titleId": "Awal fragmentasi Gondwana", "explanationId": "Pecahan Gondwana membuka Samudra India dan menggeser fragmen benua ke arah Asia, termasuk India, Australia, dan blok-blok Asia Tenggara. Proses ini menjadi pintu masuk cerita regional kepulauan Indonesia.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T04", "titleId": "Kenozoikum dan Kuarter", "introId": "Topik ini membawa kisah hingga masa kini: radiasi mamalia, pendinginan Kenozoikum, zaman es Kuarter, dan konteks evolusi manusia.",
+   "subtopics": [
+    {"id": "D-07-T04-S01", "titleId": "Radiasi mamalia", "explanationId": "Setelah K-Pg, mamalia mengisi banyak relung ekologi dan mengalami radiasi cepat ke bentuk laut, terbang, dan besar. Rekaman Kenozoikum awal menunjukkan hubungan perubahan iklim dengan evolusi.", "misconception": null},
+    {"id": "D-07-T04-S02", "titleId": "Pendinginan Paleogen-Neogen", "explanationId": "Pendinginan jangka panjang Kenozoikum berkaitan dengan pemisahan Antartika, perubahan sirkulasi samudra, dan penurunan karbon dioksida. Titik iklim kunci seperti Paleocene-Eocene Thermal Maximum (PETM) dipelajari sebagai analog perubahan cepat.", "misconception": null},
+    {"id": "D-07-T04-S03", "titleId": "Zaman es Kuarter dan rekaman isotop", "explanationId": "Siklus glasier-interglasier Kuarter terekam dalam kurva isotop oksigen dari inti laut dan es, berselang ritme Milankovitch. Rekaman ini menjadi tolok ukur perubahan iklim alami yang dibandingkan dengan tren antropogenik masa kini.", "misconception": null},
+    {"id": "D-07-T04-S04", "titleId": "Stabilitas iklim Holosen", "explanationId": "Holosen menawarkan stabilitas iklim relatif yang memungkinkan pertanian dan peradaban berkembang. Diskusi ini menyoroti betapa sesungguhnya stabilitas itu luar biasa bagi kehidupan manusia.", "misconception": null},
+    {"id": "D-07-T04-S05", "titleId": "Konteks evolusi manusia", "explanationId": "Evolusi hominin berkaitan dengan perubahan iklim dan geografi Afrika, lalu penyebaran keluar Afrika hingga Indonesia. Rekaman arkeologis-geologis Sangiran dan Flores menjadi studi kasus utama topik ini.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T05", "titleId": "Kepunahan Massal", "introId": "Topik ini menelaah lima kepunahan massal besar beserta penyebab dan pemulihannya. Mahasiswa dilatih menimbang bukti multi-hipotesis.",
+   "subtopics": [
+    {"id": "D-07-T05-S01", "titleId": "Gambaran Lima Besar (Big Five)", "explanationId": "Lima kepunahan massal pada akhir Ordovisium, Devonian akhir, Perem akhir, Trias akhir, dan Kapur akhir menjadi penanda batas sistem geologi. Perbandingan tingkat kehilangan taksa menunjukkan skala dan pola masing-masing.", "misconception": null},
+    {"id": "D-07-T05-S02", "titleId": "Penyebab dan bukti akhir Perem", "explanationId": "Bukti akhir Perem mengarah pada vulkanisme Siberian Traps, pemanasan ekstrem, pengasaman dan anoksia laut, dengan rekaman isotop sebagai bukti pendukung. Kasus ini menjadi contoh kepunahan berbasis proses bumi sendiri.", "misconception": null},
+    {"id": "D-07-T05-S03", "titleId": "Bukti penumbuk akhir Kapur", "explanationId": "Batas K-Pg menyimpan iridium, shocked quartz, tektit, dan kawah Chicxulub yang menghubungkan penumbuk besar dengan kepunahan. Perdebatan peran Deccan Traps menunjukkan kehati-hatian dalam kausalitas.", "misconception": null},
+    {"id": "D-07-T05-S04", "titleId": "Interval pemulihan", "explanationId": "Pemulihan biota setelah kepunahan memakan jutaan tahun dan mengikuti pola kolonisasi awal lalu diversifikasi. Rekaman pemulihan penting untuk memahami resiliensi ekosistem.", "misconception": null},
+    {"id": "D-07-T05-S05", "titleId": "Selektivitas kepunahan", "explanationId": "Kepunahan tidak acak: kelompok dengan ciri tertentu lebih rentan, misalnya organisme berkerangka kalsit dibanding aragonit. Selektivitas ini menjadi alat menafsirkan penyebab kepunahan.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T06", "titleId": "Gondwana, Laurasia, dan Tethys", "introId": "Topik ini menghubungkan sejarah global dengan geografi purba Asia Tenggara. Mahasiswa memahami akar fragmen kerak yang kini menjadi Indonesia.",
+   "subtopics": [
+    {"id": "D-07-T06-S01", "titleId": "Perakitan dan pecahnya superkontinent", "explanationId": "Pangaea merakit dari Gondwana dan Laurasia pada Paleozoikum akhir lalu pecah sepanjang Mesozoikum-Kenozoikum. Rekaman paleomagnetik dan paleogeografi menjadi bukti utama gerakannya.", "misconception": null},
+    {"id": "D-07-T06-S02", "titleId": "Fragmen Gondwana di Asia Tenggara", "explanationId": "Blok Sibumasu, Indochina, dan blok-blok Indonesia timur terlepas dari Gondwana lalu terakresi ke Asia melalui penutupan Tethys, ditandai glasiasi Karbonifer-Perem pada strata. Identifikasi fragmen ini menjadi kunci membaca kerak Indonesia.", "misconception": null},
+    {"id": "D-07-T06-S03", "titleId": "Paleogeografi Tethys", "explanationId": "Samudra Tethys mengatur paleogeografi, iklim, dan jalur migrasi fauna Asia Tenggara sepanjang Mesozoikum-Kenozoikum. Peta paleogeografi Tethys menjadi kerangka utama rekonstruksi regional.", "misconception": null},
+    {"id": "D-07-T06-S04", "titleId": "Asal blok Sunda", "explanationId": "Blok Sunda dibangun dari akresi fragmen Gondwana dan kerak muda pada Paleozoikum-Mesozoikum, lalu bergerak sebagai unit tersendiri pada Kenozoikum. Riwayat ini menentukan basement di bawah cekungan migas Indonesia.", "misconception": null},
+    {"id": "D-07-T06-S05", "titleId": "Konsekuensi biogeografi: Garis Wallace", "explanationId": "Garis Wallace memisahkan fauna Asia dan Australia karena Selat Makassar yang dalam tidak pernah kering meski Dangkalan Sunda dan Sahul kering saat zaman es. Biogeografi menjadi bukti independen bagi sejarah daratan purba.", "misconception": null}
+   ]},
+  {"topic_id": "D-07-T07", "titleId": "Pembentukan Kepulauan Indonesia", "introId": "Topik penutup menyusun narasi regional Indonesia dari akresi teranes hingga geodinamika kini. Mahasiswa mengintegrasikan semua pengetahuan sebelumnya.",
+   "subtopics": [
+    {"id": "D-07-T07-S01", "titleId": "Perakitan teranes Paleozoikum-Mesozoikum", "explanationId": "Teranes seperti Bantimala, Meratus, dan blok timur Indonesia terakresi bertahap sepanjang Paleozoikum-Mesozoikum menjadi dasar Sundaland dan bagian timur. Rekaman chert, batukapur, dan melange menjadi bukti penutupan lembengan purba.", "misconception": null},
+    {"id": "D-07-T07-S02", "titleId": "Vulkanisme busur Neogen dan rifting", "explanationId": "Sejak Neogen, subduksi di busur Sunda dan Banda membentuk rangkaian gunung api, sementara pemisahan blok menghasilkan cekungan seperti Jawa dan Kutai. Kombinasi ini menetapkan pola sumberdaya dan bahaya kepulauan.", "misconception": null},
+    {"id": "D-07-T07-S03", "titleId": "Perwaktuan tumbukan Australia-Timor", "explanationId": "Penunjamkan margin Australia di bawah busur Banda bertransformasi menjadi tumbukan yang terbaca dari keteranggian Timor dan rekaman stratigrafi. Perwaktuan tumbukan menjadi contoh penerapan stratigrafi pada sejarah tektonik.", "misconception": null},
+    {"id": "D-07-T07-S04", "titleId": "Permukaan laut Kuarter dan terbukanya Dangkalan Sunda", "explanationId": "Fluktuasi permukaan laut Kuarter membuka dan menutup Dangkalan Sunda, mengubah garis pantai, sungai purba, dan jalur migrasi. Rekaman teras karang dan sedimen pesisir menjadi bukti utama fluktuasi ini.", "misconception": null},
+    {"id": "D-07-T07-S05", "titleId": "Fosil hominin: Sangiran dan Flores", "explanationId": "Homo erectus Sangiran dan Homo floresiensis Liang Bua merekam penyebaran dan evolusi hominin di kepulauan, terikat pada stratigrafi Pleistosen dan geografi purba. Kedua situs menempatkan Indonesia di peta sejarah manusia dunia.", "misconception": null},
+    {"id": "D-07-T07-S06", "titleId": "Geodinamika aktif masa kini", "explanationId": "Kecepatan GPS, seismisitas, dan vulkanisme masa kini memperlihatkan kepulauan Indonesia yang terus berkembang. Menyadari bahwa sejarah bumi sedang berjalan mendorong pengelolaan risiko yang berbasis ilmu.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Menyusun skala waktu geologi versi sendiri", "task": "Gunakan TimeScale Creator untuk menyusun skala waktu dari Arkean hingga Holosen, tandai lima peristiwa yang menurut Anda paling penting (contoh: GOE, ledakan Kambrium, kepunahan akhir Perem, K-Pg, zaman es Kuarter) beserta alasan pilihan Anda."},
+  {"title": "Identifikasi fosil dan penentuan umur", "task": "Dari kumpulan gambar fosil yang disediakan (amonit, foraminifera besar, fosil tumbuhan Devonian), tentukan taksa, perkirakan umur, dan jelaskan penggunaannya sebagai fosil indeks."},
+  {"title": "Interpretasi kurva isotop oksigen", "task": "Interpretasikan kurva delta 18O Kuarter yang diberikan: identifikasi interglasier dan glasier, hitung jumlah siklus mayor, dan jelaskan korelasinya dengan perubahan permukaan laut serta terbukanya Dangkalan Sunda."},
+  {"title": "Rekonstruksi peta paleogeografi", "task": "Dengan GPlates, rekonstruksi posisi blok Sunda dan fragmen Gondwana pada 200 Ma, 65 Ma, dan 20 Ma, lalu tulis catatan perubahan kunci tiap periode dan hubungannya dengan pembentukan Indonesia."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Susun secara urut lima peristiwa berikut dan jelaskan pentingnya masing-masing: GOE, ledakan Kambrium, kepunahan akhir Perem, kepunahan K-Pg, zaman es Kuarter.", "type": "esai"},
+  {"q": "Apa bukti utama yang mendukung hipotesis penumbuk untuk kepunahan K-Pg, dan mengapa Deccan Traps tetap dibahas sebagai faktor sekunder?", "type": "konsep"},
+  {"q": "Sebuah seksi mengandung amonit Jurassic dan di atasnya foraminifera besar Miosen tanpa rekaman di antaranya. Estimasi selang waktu yang hilang berdasarkan skala waktu geologi.", "type": "numerik"},
+  {"q": "Jelaskan bagaimana fragmen Gondwana, penutupan Tethys, dan subduksi Neogen membentuk kepulauan Indonesia, disertai contoh bukti geologi dari Indonesia.", "type": "esai"},
+  {"q": "Bagaimana sejarah permukaan laut Kuarter menjelaskan Garis Wallace dan penyebaran hominin di Indonesia?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Memperlakukan sejarah bumi sebagai daftar hafalan tanpa menyambungkan penyebab, sehingga peristiwa tidak dapat dijelaskan secara kausal.",
+  "Menganggap kepunahan massal instan, padahal rekaman strata menunjukkan interval berkaitan jutaan tahun dengan pemulihan panjang.",
+  "Mencampur istilah era, period, dan epok saat melaporkan umur, membuat penafsiran waktu tidak baku.",
+  "Mengabaikan kontrol geografi purba saat menafsirkan fosil, misalnya menyimpulkan iklim tanpa menimbang posisi paleolatitude.",
+  "Membayangkan Dangkalan Sunda selalu tenggelam, padahal fluktuasi permukaan laut Kuarter membukanya berulang kali."
+ ],
+ "conceptualSummary": "Sejarah bumi menyatukan stratigrafi, fosil, isotop, dan tektonik menjadi narasi empat setengah miliar tahun yang kausal dan dapat diuji. Prakambrian menetapkan dasar kerak, atmosfer, dan kehidupan mikrobial; Paleozoikum mengisi samudra dengan filum hewan; Mesozoikum menggeser Pangaea dan menutup era dengan penumbuk besar; Kenozoikum mengangkat mamalia dan menurunkan iklim hingga zaman es. Kepunahan massal menjadi penanda yang mengungkap kepekaan sistem bumi terhadap vulkanisme, iklim, dan penumbuk. Dalam kerangka ini, kepulauan Indonesia adalah hasil akresi fragmen Gondwana, vulkanisme busur Neogen, dan tumbukan Australia-Timor, dengan Dangkalan Sunda dan situs hominin sebagai rekaman Kuarter yang khas. Menalar dalam waktu dalam membuat mahasiswa mampu menempatkan perubahan masa kini pada konteks yang benar.",
+ "textbooks": [
+  "Stanley, S. M., & Luczaj, J. A. (2015). Earth System History (4th ed.). W. H. Freeman.",
+  "Prothero, D. R. (2013). Bringing Fossils to Life: An Introduction to Paleobiology (2nd ed.). Columbia University Press.",
+  "Levin, H. L. (2013). The Earth Through Time (10th ed.). Wiley.",
+  "Wicander, R., & Monroe, J. S. (2016). Historical Geology (8th ed.). Cengage Learning.",
+  "Gradstein, F. M., Ogg, J. G., Schmitz, M. D., & Ogg, G. M. (2012). The Geologic Time Scale 2012. Elsevier."
+ ],
+ "software": [
+  "TimeScale Creator (TSCreator)",
+  "Paleobiology Database navigator",
+  "GPlates",
+  "QGIS",
+  "Google Earth Pro"
+ ],
+ "competenciesId": [
+  "Menyusun urutan peristiwa sejarah bumi secara logis dan berbasis bukti.",
+  "Menafsirkan fosil dan data isotop sebagai bukti iklim, lingkungan, dan umur.",
+  "Menjelaskan mekanisme kepunahan massal beserta bukti dan selektivitasnya.",
+  "Merekonstruksi evolusi kepulauan Indonesia dari fragmen Gondwana hingga geodinamika aktif.",
+  "Menerapkan penalaran waktu dalam untuk memahami perubahan Kuarter dan tantangan masa kini."
+ ],
+ "finalCompetency": "Mahasiswa mampu menyusun narasi sejarah bumi yang kausal dan berbasis bukti, termasuk evolusi kepulauan Indonesia, serta menerapkannya pada geoheritage, paleoiklim, dan perencanaan pesisir."
+}

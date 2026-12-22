@@ -1,0 +1,383 @@
+{
+  "code": "B-11",
+  "title": "Earth Systems Science (Sistem Bumi)",
+  "nameId": "Sistem Bumi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 7-8",
+  "credits": "2 SKS",
+  "descriptionId": "Sains sistem bumi memperlakukan planet sebagai satu sistem interaktif yang terdiri dari litosfer, atmosfer, hidrosfer, biosfer, kriosfer, dan antroposfer. Mata kuliah mengembangkan analisis lingkar umpan balik, baik positif maupun negatif termasuk umpan balik es-albedo, mengevaluasi hipotesis Gaia beserta kritiknya melalui model Daisyworld, dan mengkuantifikasi neraca radiasi serta energi bumi. Siklus biogeokimia seperti karbon, nitrogen, air, fosfor, dan sulfur ditelusuri melalui waduk dan aliran, berlanjut ke model sistem bumi dengan kompleksitas meningkat serta jaringan pemantauan dan satelit pengamat perubahan global. Kerangka batas planet, titik kritis (tipping point), waktu dalam (deep time), dan konsep Antroposen membingkai perubahan yang didorong manusia. Konteks Indonesia ditekankan: kepulauan aktif tektonik, gambut tropis kaya karbon dan ekosistem karang, serta neraca panas laut di lautan Indonesia.",
+  "deepIntroduction": "Pada akhir studi geografi fisik, mahasiswa menghadapi tanggung jawab sintesis: menggabungkan pengetahuan geomorfologi, meteorologi, hidrologi, biogeografi, dan tanah menjadi satu cara pandang. Sains sistem bumi menyediakan sintesis itu dengan memperlakukan Bumi sebagai satu mesin yang saling terkait, di mana litosfer, atmosfer, hidrosfer, biosfer, kriosfer, dan antroposfer bertukar energi, air, dan unsur kimia melalui lingkar umpan balik. Dalam kerangka ini, deforestasi bukan persoalan hutan semata, kebakaran gambut mengubah siklus karbon global, dan pelepasan gas rumah kaca memutar umpan balik yang menguatkan pemanasan. Belajar membaca kopling lintas fisfer adalah inti literasi planet yang diharapkan dari lulusan.\n\nKonteks Indonesia memperkaya pembelajaran dengan kasus nyata. Kepulauan kita adalah laboratorium tektonik aktif yang menopang flux karbon vulkanik dan pengangkutan sedimen ke laut, sementara gambut tropis Kalimantan dan Sumatra menyimpan stok karbon raksasa yang kini dikuras ke atmosfer, dan laut Indonesia memainkan peran kunci pada transportasi panas global melalui Arus Lintas Indonesia. Mata kuliah ini juga membangun jembatan ke studi lanjutan: mahasiswa berlatih pemodelan kotak (box model), menilai indikator batas planet Rockstrom, dan memakai Google Earth Engine untuk membaca deret waktu global. Cara berpikir sistem bumi pada akhirnya melatih mahasiswa berpikir dalam waktu dalam dan skala planet, sambil tetap berpijak pada persoalan lokal.",
+  "objectivesId": [
+    "Menganalisis Bumi sebagai sistem terintegrasi fisfer yang saling berinteraksi.",
+    "Memodelkan lingkar umpan balik positif dan negatif termasuk umpan balik es-albedo.",
+    "Menelusuri siklus biogeokimia utama dan gangguan manusianya.",
+    "Mengevaluasi hipotesis Gaia, batas planet, dan kerangka titik kritis.",
+    "Menerapkan cara berpikir sistem bumi pada persoalan lingkungan Indonesia dan perubahan global."
+  ],
+  "prerequisitesId": [
+    "Meteorologi (B-02)",
+    "Klimatologi (B-03)",
+    "Biogeografi (B-06, direkomendasikan)"
+  ],
+  "conceptsId": [
+    {"term": "Sistem bumi", "en": "Earth system", "def": "Himpunan fisfer Bumi yang saling berinteraksi melalui aliran energi, air, dan unsur kimia, dipandang sebagai satu unit analisis holistik."},
+    {"term": "Umpan balik positif", "en": "Positive feedback", "def": "Lingkar yang memperkuat deviasi awal, seperti lelehan es yang menurunkan albedo sehingga pemanasan mempercepat pelepasan es berikutnya."},
+    {"term": "Umpan balik negatif", "en": "Negative feedback", "def": "Lingkar yang menstabilkan sistem dengan menekan deviasi, seperti penguapan yang meningkatkan awan dan memantulkan radiasi surya kembali."},
+    {"term": "Siklus biogeokimia", "en": "Biogeochemical cycle", "def": "Perputaran unsur kimia seperti karbon, nitrogen, dan fosfor melalui waduk biotik dan abiotik yang dihubungkan aliran."},
+    {"term": "Cekungan karbon", "en": "Carbon sink", "def": "Waduk yang menyerap karbon lebih banyak daripada melepaskannya, seperti lahan gambut terawetkan dan lautan yang melarutkan CO2."},
+    {"term": "Forcing radiatif", "en": "Radiative forcing", "def": "Perubahan neraca radiasi permukaan-atmosfer (W/m2) akibat faktor pengganggu seperti CO2 atau aerosol, menjadi ukuran dorong perubahan iklim."},
+    {"term": "Titik kritis", "en": "Tipping point", "def": "Ambang yang apabila dilampaui mengubah komponen sistem bumi secara besar, cepat, dan sulit dibalik, seperti runtuhnya lempeng es Greenland."},
+    {"term": "Batas planet", "en": "Planetary boundary", "def": "Kerangka Rockstrom yang menetapkan sembilan ambang operasional planet, dari iklim hingga aliran fosfor, untuk menjaga ruang aman manusia."},
+    {"term": "Antroposen", "en": "Anthropocene", "def": "Usulan zaman geologis baru di mana aktivitas manusia menjadi kekuatan geologi utama yang membentuk permukaan dan proses bumi."},
+    {"term": "Waktu tinggal", "en": "Residence time", "def": "Rata-rata masa suatu atom atau materi berada dalam satu waduk sistem sebelum berpindah, menghitung cadangan dibagi laju aliran."},
+    {"term": "Emergence", "en": "Emergence", "def": "Sifat sistem yang tidak dapat diprediksi dari jumlah bagian-bagiannya, muncul dari interaksi kompleks antarkomponen sistem bumi."}
+  ],
+  "theoriesId": [
+    "Hipotesis Gaia (Lovelock dan Margulis): biosfer dan lingkungan fisik membentuk sistem yang secara aktif menjaga kondisi cocok untuk kehidupan, walaupun kerangka ini kontroversial sebagai sains.",
+    "Model Daisyworld: model matematika sederhana yang menunjukkan umpan balik antara tumbuhan dan iklim dapat mengatur suhu tanpa perlu kesadaran, menjadi pertahanan empiris Gaia.",
+    "Kerangka batas planet (Rockstrom dkk.): sembilan ambang biogeofisik yang membatasi ruang aman operasi manusia di planet, dengan iklim dan integritas biosfer di antara yang paling terganggu.",
+    "Konsep Antroposen (Crutzen): epok geologis baru mulai industrialisasi ketika manusia menjadi kekuatan yang mengubah kitaran bumi global.",
+    "Hierarki model sistem bumi: dari model kotak sederhana ke GCM dan model carbon-climate, yang menyusun kompleksitas proses dan resolusi bertahap."
+  ],
+  "applicationsId": [
+    "Penilaian perubahan global gaya IPCC",
+    "Akuntansi karbon lahan gambut",
+    "Pemantauan indikator keberlanjutan",
+    "Analisis kebijakan iklim dan mitigasi"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Kepulauan aktif tektonik dan flux karbon-sedimen",
+      "location": "Busur vulkanik Sumatra-Jawa-Nusa Tenggara dan Cincin Api Pasifik",
+      "detail": "Kepulauan Indonesia merupakan contoh sistem bumi tempat litosfer, atmosfer, dan laut berinteraksi intensif: subduksi membangkitkan gempa, erupsi melepaskan CO2 dan aerosol ke atmosfer, sementara banjir lahar mengangkut sedimen vulkanik ke laut. Erupsi besar seperti Krakatau 1883 memperlihatkan efek aerosol stratosferik yang menurunkan suhu global sementara. Kasus ini menjelaskan kopling geosfer-atmosfer pada skala regional-global."
+    },
+    {
+      "title": "Gambut tropis dan karang sebagai stok dan cekungan karbon",
+      "location": "Kubah gambut Kalimantan dan Sumatra; kawasan Coral Triangle Indonesia",
+      "detail": "Gambut tropis Indonesia menyimpan karbon dalam deposit organik tebal yang terakumulasi ribuan tahun, sehingga kebakaran dan drainase mengubah cekungan menjadi sumber karbon ke atmosfer. Di sisi lain, ekosistem karang dan lamun pada Coral Triangle berfungsi menyerap dan menyimpan karbon biru (blue carbon). Keduanya memperlihatkan peran Indonesia dalam siklus karbon global dan implikasi manajemen lahan-lautnya."
+    },
+    {
+      "title": "Neraca panas lautan Indonesia dan Arus Lintas Indonesia",
+      "location": "Laut Indonesia antara Pasifik barat dan Samudra Hindia",
+      "detail": "Laut Indonesia mengalirkan panas dan air dari Pasifik tropis ke Samudra Hindia melalui Arus Lintas Indonesia (Arus Lintas Indonesia, ITF), menjadi kunci transportasi panas antarbasin global. Karena tropis menerima radiasi surya berlebih, peran laut Indonesia dalam redistribusi panas menjadikannya komponen penting pengatur iklim global. Kenaikan suhu permukaan laut di perairan Indonesia juga menjadi sinyal nyata neraca energi yang bergeser."
+    },
+    {
+      "title": "Monsun Asia-Australia sebagai mesin iklim regional",
+      "location": "Wilayah monsun Indonesia dan Laut Jawa-Sumatra",
+      "detail": "Pergantian monsun Asia-Australia yang ditentukan kontras darat-laut Asia-Australia mengendalikan presipitasi, angin, dan produktivitas laut di seluruh kepulauan Indonesia. Monsun juga terkopel dengan fenomena global seperti ENSO dan IOD yang menggeser curah hujan, memperlihatkan kopling atmosfer-samudra pada skala regional. Kasus ini menjadi pintu masuk mahasiswa untuk memahami cara sistem atmosfer-samudra bekerja sebagai satu unit."
+    }
+  ],
+  "internationalExample": "Siklus Milankovitch dan lempeng es Pleistosen menjadi contoh internasional klasik: variasi orbit Bumi memodulasi radiasi musiman di lintang tinggi, memicu umpan balik es-albedo dan perubahan CO2 atmosfer yang beralih antara zaman es dan interglasial. Data es di Vostok Antartika merekam siklus ini ratusan ribu tahun, memperlihatkan bagaimana umpan balik menguatkan dorongan kecil menjadi perubahan planet yang besar.",
+  "topics": [
+    {
+      "topic_id": "B11-T1",
+      "titleId": "Bumi sebagai sistem",
+      "introId": "Topik pembuka mengenalkan fisfer bumi dan cara memandangnya sebagai waduk-waduk yang saling berinteraksi.",
+      "subtopics": [
+        {
+          "id": "B11-T1-S1",
+          "titleId": "Litosfer, atmosfer, hidrosfer, biosfer",
+          "explanationId": "Empat fisfer klasik membentuk tulang punggung sistem bumi: litosfer sebagai kulit batu yang bergerak tektonik, atmosfer sebagai selubung gas pengatur energi, hidrosfer sebagai waduk air dalam semua fase, dan biosfer sebagai keseluruhan kehidupan yang mengubah kimia atmosfer-hidrosfer. Tiap fisfer punya waduk dan laju aliran sendiri, tetapi tidak ada yang berfungsi terisolasi. Interaksinya diatur lingkar umpan balik yang dibahas topik berikutnya.",
+          "misconception": "Mahasiswa sering membayangkan fisfer sebagai lapisan terpisah yang menumpuk, padahal fisfer saling menembus dan berinteraksi di hampir semua proses permukaan bumi."
+        },
+        {
+          "id": "B11-T1-S2",
+          "titleId": "Kriosfer dan antroposfer",
+          "explanationId": "Kriosfer meliputi semua es bumi: lempeng es Greenland-Antartika, gletser, es laut, permafrost, dan salju, dengan kapasitas reflektansi tinggi yang membuatnya sensitif terhadap pemanasan. Antroposfer menambahkan manusia dan buatannya, mulai energi, kota, teknologi, hingga ekonomi, sebagai fisfer baru yang kini menjadi kekuatan geologi. Menggabungkan keduanya melengkapi pemahaman sistem bumi modern.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T1-S3",
+          "titleId": "Fisfer sebagai waduk interaktif",
+          "explanationId": "Setiap fisfer dapat dianalisis sebagai waduk dengan cadangan dan aliran masuk-keluar: karbon di atmosfer, laut, biosfer, dan batuan berpindah sesuai laju proses fisik-biologi-geologi. Neraca tiap waduk menentukan evolusi jangka pendek dan panjang sistem bumi. Analisis neraca menjadi alat inti sebelum masuk ke pemodelan.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T1-S4",
+          "titleId": "Perilaku emergen sistem bumi",
+          "explanationId": "Sifat emergen adalah keadaan yang muncul dari interaksi banyak komponen dan tak dapat diprediksi dari bagian tunggalnya, seperti osilasi iklim El Nino yang muncul dari kopling atmosfer-laut tropis. Sistem bumi menunjukkan perilaku nonlinier, histeresis, dan multi-stabil, menjadikan prediksi jangka panjang lebih sulit. Memahami emergence menandai perbedaan cara berpikir sistem dari reduksionisme.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T2",
+      "titleId": "Lingkar umpan balik",
+      "introId": "Mahasiswa belajar menggambarkan dan mengkuantifikasi umpan balik yang mengatur kestabilan sistem bumi.",
+      "subtopics": [
+        {
+          "id": "B11-T2-S1",
+          "titleId": "Umpan balik positif dan negatif",
+          "explanationId": "Umpan balik positif menguatkan deviasi awal, sedangkan umpan balik negatif menekannya kembali ke keseimbangan. Sistem bumi memuat keduanya sekaligus, dan hasil netralnya menentukan apakah sistem stabil, bergoyang, atau bergeser rezim. Diagram causal loop menjadi alat wajib mahasiswa untuk menggambarkan rantai sebab-akibat.",
+          "misconception": "Kesalahan umum menganggap umpan balik positif selalu baik dan negatif selalu buruk, padahal istilah itu hanya menyatakan arah amplifikasi atau penstabilan, bukan penilaian moral."
+        },
+        {
+          "id": "B11-T2-S2",
+          "titleId": "Umpan balik es-albedo dan uap air",
+          "explanationId": "Umpan balik es-albedo bekerja ketika pemanasan melelehkan es yang reflektif, menurunkan albedo, menambah penyerapan radiasi, dan mempercepat pemanasan berikutnya; ini umpan balik positif terkuat di kutub. Umpan balik uap air juga positif karena atmosfer yang lebih hangat menampung lebih banyak uap yang menahan radiasi panjang. Kedua lingkar ini menjelaskan sensitivitas iklim yang lebih besar daripada efek gas rumah kaca saja.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T2-S3",
+          "titleId": "Umpan balik siklus karbon dan iklim",
+          "explanationId": "Pemanasan meningkatkan respiasi bahan organik tanah dan lelehan metana permafrost sehingga lebih banyak karbon masuk atmosfer, memperkuat pemanasan; sebaliknya lautan dan tumbuhan menyerap sebagian CO2 sebagai umpan balik negatif. Keseimbangan antara lelehan dan penyerapan menentukan target emisi yang aman. Analisis ini menjadi dasar penelitian umpan balik karbon-iklim modern.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T2-S4",
+          "titleId": "Kestabilan dan osilasi",
+          "explanationId": "Sistem dengan umpan balik dominan negatif berperilaku stabil dan kembali ke keseimbangan, sedangkan kombinasi umpan balik bisa menghasilkan osilasi seperti El Nino-Southern Oscillation dan North Atlantic Oscillation. Osilasi menunjukkan sistem tak selalu diam di keseimbangan tetapi berputar di sekitarnya. Karakter kestabilan menentukan kecepatan dan amplitudo respons terhadap dorongan eksternal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T3",
+      "titleId": "Hipotesis Gaia dan kritiknya",
+      "introId": "Topik ini membahas usulan Gaia, ujiannya melalui Daisyworld, dan perdebatan ilmiahnya.",
+      "subtopics": [
+        {
+          "id": "B11-T3-S1",
+          "titleId": "Usulan Lovelock dan Margulis",
+          "explanationId": "James Lovelock dan Lynn Margulis mengusulkan bahwa biosfer bukan penumpang pasif tetapi aktor yang mengubah kondisi planet agar tetap cocok untuk kehidupan, misalnya regulasi oksigen dan CO2. Hipotesis ini muncul dari pengamatan kestabilan kimia atmosfer yang jauh dari keseimbangan kimia abiotik. Usulan ini memancing sains utama menilai batas antara metafora dan teori sains.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T3-S2",
+          "titleId": "Model Daisyworld",
+          "explanationId": "Daisyworld adalah planet hipotetis dengan dua jenis daisy, hitam dan putih, yang kecocokan pertumbuhannya tergantung suhu: ketika matahari menguat, daisy putih yang reflektif naik dan menahan kenaikan suhu, membuktikan regulasi tanpa tujuan. Model ini memperlihatkan mekanisme umpan balik negatif sederhana dapat menjaga kondisi nyaman planet. Daisyworld menjadi pertahanan yang paling sering dikutip bagi Gaia versi ilmiah.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T3-S3",
+          "titleId": "Kritik ilmiah dan penerimaan",
+          "explanationId": "Kritik utama menyatakan Gaia sebagaimana diformulasi awal menyerupai teleologi (planet berusaha menjaga diri) dan kurang falsifiabel, sementara versi hematnya (earth system regulation) dipandang sah sebagai sains. Debatesnya memaksa sains sistem bumi modern merumuskan ulang teori dengan bahasa umpan balik dan dinamika populasi. Kombinasi keduanya menghasilkan ilmu sistem bumi yang kini menjadi mainstream.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T3-S4",
+          "titleId": "Regulasi diri versus dinamika emergen",
+          "explanationId": "Regulasi diri menandakan sistem yang aktif menjaga kondisi, sedangkan dinamika emergen menunjukkan stabil yang muncul dari interaksi tanpa mekanisme pengatur terpisah. Posisi sains kontemporer: kebanyakan kestabilan bumi adalah emergen dari umpan balik, bukan regulasi tujuan. Membedakan keduanya melatih ketelitian konseptual mahasiswa dalam analisis sistem.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T4",
+      "titleId": "Neraca energi sistem bumi",
+      "introId": "Topik ini mengkuantifikasi radiasi masuk-keluar bumi dan mekanisme efek rumah kaca serta transportasi panas global.",
+      "subtopics": [
+        {
+          "id": "B11-T4-S1",
+          "titleId": "Masukan surya dan radiasi terestris",
+          "explanationId": "Bumi menerima radiasi pendek surya sekitar 1361 W/m2 pada batas atmosfer (rata-rata permukaan global setelah pembagian area), lalu sebagian dipantulkan albedo dan sebagian diserap dan diterapkan sebagai radiasi panjang inframerah. Keseimbangan masukan-keluaran menentukan suhu efektif bumi sekitar 255 K, jauh lebih dingin daripada suhu permukaan aktual 288 K. Selisihnya dijelaskan efek rumah kaca.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T4-S2",
+          "titleId": "Efek rumah kaca dan forcing radiatif",
+          "explanationId": "Gas rumah kaca seperti CO2, metana, dan uap air menyerap radiasi panjang dan melepaskannya kembali sehingga atmosfer hangat dan permukaan lebih hangat daripada suhu efektif. Perubahan konsentrasi gas atau albedo menimbulkan forcing radiatif yang diukur dalam W/m2, menjadi metrik standar membandingkan pengganggu iklim. IPCC menyusun tabel forcing untuk semua faktor antropogenik dan alami.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T4-S3",
+          "titleId": "Transportasi panas global",
+          "explanationId": "Radiasi surya datang lebih besar di tropis dan lebih kecil di kutub sehingga surplus dan defisit energi menuntut transportasi panas ke arah kutub melalui atmosfer (angin, siklon) dan samudra (sirkulasi termohaline, arus). Kepulauan Indonesia menyumbang kunci jalur ini melalui Arus Lintas Indonesia. Gangguan pada transportasi panas memicu perubahan pola iklim regional global.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T4-S4",
+          "titleId": "Ketidakseimbangan energi dan pemanasan",
+          "explanationId": "Pengukuran satelit menunjukkan bumi kini menerima lebih banyak energi daripada yang direfleksikan dan dipancarkan, menghasilkan ketidakseimbangan energi yang sebagian besar tersimpan di lautan. Ketidakseimbangan ini adalah bukti langsung pemanasan antropogenik dan menjelaskan penundaan respons suhu terhadap emisi. Angka ini juga menjadi dasar proyeksi pemanasan lanjutan meski emisi berhenti naik.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T5",
+      "titleId": "Siklus biogeokimia",
+      "introId": "Mahasiswa menelusuri perputaran karbon, nitrogen, fosfor, sulfur, dan air melalui waduk serta gangguan manusianya.",
+      "subtopics": [
+        {
+          "id": "B11-T5-S1",
+          "titleId": "Siklus karbon: waduk dan aliran",
+          "explanationId": "Karbon berputar di antara atmosfer, lautan (karbon terlarut dan biologis), biosfer darat, fosil bahan bakar, dan batuan karbonat, dengan aliran utama fotosintesis-respiasi, pelarutan laut, pelapukan silikat, dan pembakaran fosil. Lautan menyerap sekitar seperempat emisi antropogenik sehingga mengasam; gambut tropis menyimpan cadangan karbon raksasa. Neraca karbon menjadi dasar semua analisis mitigasi iklim.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T5-S2",
+          "titleId": "Siklus nitrogen dan fosfor",
+          "explanationId": "Nitrogen berpindah antara atmosfer N2, tanah, dan biota melalui fiksasi biologis, amonifikasi, nitrifikasi, dan denitrifikasi; aktivitas manusia memasok nitrogen reaktif raksasa melalui pupuk Haber-Bosch dan pembakaran sehingga melampaui ambang planet. Fosfor berpindah dari batuan ke tanah, biota, dan sedimen laut tanpa fase gas dominan, dan eutrofikasi akibat pupuk menjadi utama persoalannya. Kedua siklus menjadi batas planet yang terlampaui.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T5-S3",
+          "titleId": "Kopling siklus air",
+          "explanationId": "Siklus air menghubungkan evaporasi, transpirasi, presipitasi, dan aliran permukaan-bawah tanah, dan sangat terkopel dengan siklus energi serta karbon karena uap air adalah gas rumah kaca dominan dan transportasi energi. Deforestasi mengubah evapotranspirasi dan aliran lokal-regional, memperlihatkan kopling lahan-atmosfer. Kopling siklus air menjadi tulang punggung model sistem bumi modern.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T5-S4",
+          "titleId": "Siklus sulfur dan aerosol",
+          "explanationId": "Sulfur berpindah melalui emisi vulkanik dan biologis laut (DMS), oksidasi atmosfer menjadi sulfat, dan pengendapan; aerosol sulfat antropogenik memantulkan radiasi dan menjadi pendingin yang menutup sebagian pemanasan. Namun aerosol juga mengubah awan dan pola presipitasi sehingga efeknya kompleks. Penurunan aerosol saat pembersihan udara dapat menambah pemanasan bersih, membuktikan peran penting sulfur pada neraca energi.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T5-S5",
+          "titleId": "Gangguan manusia pada siklus",
+          "explanationId": "Perbandingan flux alami dengan flux antropogenik menunjukkan manusia kini menggerakkan karbon, nitrogen, dan fosfor pada skala yang menyaingi proses geologis, menggeser sistem ke rezim baru. Pertambangan fosil, pupuk, urbanisasi, dan perubahan lahan adalah jalur utama gangguan. Penilaian sistem (IPCC, planetary boundaries) menggunakan perbandingan flux untuk menilai derajat transgresi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T6",
+      "titleId": "Model sistem bumi dan pemantauan",
+      "introId": "Topik ini mengantar mahasiswa ke alat kuantitatif sistem bumi, dari model kotak hingga satelit dan validasi model.",
+      "subtopics": [
+        {
+          "id": "B11-T6-S1",
+          "titleId": "Model kotak dan hierarki menuju GCM",
+          "explanationId": "Model kotak membagi sistem ke dalam beberapa waduk dengan flux antarwaduk dan persamaan diferensial sederhana, cocok untuk belajar umpan balik dan skenario jangka panjang. Hierarki berlanjut ke model energetik zonal, EMIC, hingga GCM dan model bumi penuh yang menyelesaikan persamaan fluida atmosfer-laut bergrid. Memilih model sesuai pertanyaan riset menjadi keterampilan inti pemodelan.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T6-S2",
+          "titleId": "Penginderaan jauh sistem bumi",
+          "explanationId": "Satelit mengukur komponen sistem bumi global: radiasi surya dan panjang, awan, suhu permukaan laut, konsentrasi gas (misal CO2 dari OCO-2), vegetasi, es, dan ketinggian permukaan laut. Deret waktu Landsat dan MODIS memungkinkan analisis perubahan dekades global. Pemahaman resolusi spasial-temporal-spectral menjadi kunci interpretasi data sistem bumi.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T6-S3",
+          "titleId": "Jaringan observasi global",
+          "explanationId": "Sistem pemantauan global menggabungkan stasiun darat (misal jaringan CO2 Mauna Loa), buoy samudra, Argo floats untuk suhu-garam kedalaman, dan satelit untuk menghasilkan rekam konsisten lintas dekade. Jaringan ini menyediakan ground truth untuk model dan deteksi tren. Pengetahuan tentang infrastruktur observasi menjelaskan mengapa beberapa komponen sistem lebih teramati daripada yang lain.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T6-S4",
+          "titleId": "Validasi model dan ketidakpastian",
+          "explanationId": "Model divalidasi dengan membandingkan rekonstruksi historis dan data pengamatan independen; ketidakpastian bersumber skenario emisi, proses yang disederhanakan, dan resolusi grid. Ensemble multi-model dan probabilistik menjadi standar menyatakan rentang hasil, seperti pada laporan IPCC. Memahami ketidakpastian membuat mahasiswa kritis, bukan skeptis, terhadap prediksi model.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T7",
+      "titleId": "Batas planet dan titik kritis",
+      "introId": "Topik ini membingkai perubahan planet dengan kerangka batas planet, tipping points, waktu dalam, dan Antroposen.",
+      "subtopics": [
+        {
+          "id": "B11-T7-S1",
+          "titleId": "Kerangka batas planet (Rockstrom dkk.)",
+          "explanationId": "Rockstrom dkk. mengusulkan sembilan batas biogeofisik planet: perubahan iklim, integritas biosfer, aliran biogeokimia N dan P, perubahan tanah, air, asam laut, ozon stratosfer, aerosol atmosfer, dan partikel novel. Beberapa batas telah terlampaui menurut penilaian terkini. Kerangka ini memberi dasar kuantitatif bagi keberlanjutan planet dan perdebatan kebijakan.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T7-S2",
+          "titleId": "Elemen kritis dan kaskade",
+          "explanationId": "Tipping elements adalah komponen sistem yang bisa berubah besar dan sulit dibalik setelah ambang dilampaui, seperti lempeng es Greenland, hutan Amazon, permafrost, dan sirkulasi Atlantik (AMOC). Interaksi antarelemen bisa membentuk kaskade di mana satu tip memicu tip lain. Analisis kaskade menjadi topik riset utama sains risiko iklim kontemporer.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T7-S3",
+          "titleId": "Perspektif waktu dalam",
+          "explanationId": "Waktu dalam (deep time) menempatkan perubahan kontemporer dalam geologi ratusan juta tahun, memungkinkan pembandingan dengan peristiwa seperti PETM atau kepunahan massal. Tempo perubahan kini jauh lebih cepat daripada banyak analog geologis, yang menjadikannya lebih berisiko bagi sistem adaptif. Perspektif ini melatih mahasiswa berpikir planet dalam durasi geologis.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T7-S4",
+          "titleId": "Konsep Antroposen (Crutzen)",
+          "explanationId": "Paul Crutzen mengusulkan Antroposen sebagai epok geologis baru di mana manusia menjadi kekuatan geologi utama, dengan usulan awal mulai era industri. Debat stratigrafis sedang menilai marker yang tepat, termasuk lapisan material manusia seperti plastik dan radionuklida. Konsep ini mengubah cara membingkai peran manusia pada sistem bumi dan menuntut tanggung jawab planet.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "B11-T8",
+      "titleId": "Konteks sistem bumi Indonesia",
+      "introId": "Topik penutup menerapkan cara berpikir sistem pada konteks Indonesia: tektonik, karbon gambut-karang, panas laut, dan monsun.",
+      "subtopics": [
+        {
+          "id": "B11-T8-S1",
+          "titleId": "Kepulauan aktif tektonik dan flux karbon",
+          "explanationId": "Subduksi dan vulkanisme aktif Indonesia memasok CO2 dan aerosol ke atmosfer serta sedimen ke laut, menjadi contoh kopling geosfer-atmosfer-laut yang bekerja terus-menerus. Erupsi besar seperti Krakatau 1883 memperlihatkan efek planet melalui aerosol stratosferik. Konteks ini mengingatkan bahwa Indonesia adalah kontributor aktif neraca geologis sistem bumi.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T8-S2",
+          "titleId": "Penyimpanan karbon gambut tropis dan karang",
+          "explanationId": "Gambut tropis Indonesia menyimpan karbon dalam deposit organik dalam yang terakumulasi milenium, sementara ekosistem karang dan lamun di Coral Triangle menyimpan karbon biru. Drainase dan kebakaran mengubah cekungan menjadi sumber, sehingga akuntansi karbon gambut menjadi kebijakan iklim nasional. Kasus ini menunjukkan kontribusi konkret Indonesia pada siklus karbon global dan implikasi pengelolaannya.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T8-S3",
+          "titleId": "Neraca panas laut di lautan Indonesia",
+          "explanationId": "Laut Indonesia mengalirkan panas antarbasin melalui Arus Lintas Indonesia dari Pasifik ke Samudra Hindia, menjadikan perairan nusantara komponen penting redistribusi panas global. Pemantauan suhu permukaan laut dan Argo floats memperlihatkan tren pemanasan regional yang memengaruhi koral dan musim. Analisis ini memperlihatkan cara pemantauan sistem bumi menjadi relevan langsung bagi laut Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "B11-T8-S4",
+          "titleId": "Monsun sebagai mesin iklim regional",
+          "explanationId": "Monsun Asia-Australia dihasilkan kontras pemanasan darat-laut antara Asia dan Australia serta dipermodulasi ENSO dan IOD, mengendalikan presipitasi dan produktivitas laut kepulauan Indonesia. Kopling monsun dengan siklus air global menjadikannya mesin regional yang terhubung ke sistem planet. Pemahaman monsun sebagai sistem menggabungkan pengetahuan meteorologi, oseanografi, dan sistem bumi.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Simulasi model kotak siklus karbon",
+      "task": "Bangun model kotak tiga waduk (atmosfer, laut, biosfer) dengan Python atau Stella berisi flux antarwaduk yang realistis, jalankan skenario penambahan emisi fosil konstan selama 100 tahun, lalu jelaskan respon waktu tinggal dan efek umpan balik yang dimodelkan."
+    },
+    {
+      "title": "Latihan diagram lingkar umpan balik",
+      "task": "Pilih satu fenomena (misal lelehan es kutub atau kebakaran gambut Indonesia), gambar diagram causal loop yang memuat minimal dua umpan balik positif dan satu negatif, tandai tipe umpan balik, dan prediksi perilaku sistem untuk skenario dorongan yang makin kuat."
+    },
+    {
+      "title": "Penilaian indikator batas planet",
+      "task": "Untuk empat batas planet pilihan (iklim, aliran nitrogen, integritas biosfer, perubahan tanah), kumpulkan indikator terkini dari literatur, bandingkan dengan ambang yang diusulkan Rockstrom dkk., dan tulis penilaian kritis beserta ketidakpastiannya."
+    },
+    {
+      "title": "Deret waktu penginderaan jauh dengan Google Earth Engine",
+      "task": "Gunakan Google Earth Engine untuk menghitung tren NDVI satu provinsi Indonesia selama 20 tahun, kaitkan dengan data tutupan lahan dan kebakaran, lalu interpretasikan hasilnya sebagai indikator perubahan siklus karbon darat."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan fisfer bumi dan bagaimana keduanya saling berinteraksi sebagai waduk dan aliran dalam sistem bumi.", "type": "konsep"},
+    {"q": "Analisis umpan balik es-albedo beserta mekanismenya, dan diskusikan mengapa umpan balik ini membuat sensitivitas iklim kutub lebih tinggi daripada yang diperkirakan dari efek gas rumah kaca saja.", "type": "esai"},
+    {"q": "Dalam model Daisyworld, daisy putih memiliki albedo 0,7 dan daisy hitam 0,3. Jelaskan secara kualitatif bagaimana proporsi keduanya menyesuaikan saat luminositas matahari naik secara perlahan.", "type": "numerik"},
+    {"q": "Jelaskan mengapa waktu tinggal karbon di atmosfer menjadi kunci dalam menilai masa depan emisi CO2 fosil, dan kaitkan dengan konsep waduk laut dan biosfer.", "type": "konsep"},
+    {"q": "Evaluasi kerangka batas planet Rockstrom dkk.: pilih tiga batas, diskusikan basis ilmiahnya, status terlampaui atau tidak, dan kritik yang muncul terhadap kerangka ini.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap umpan balik positif berarti hasil yang baik dan umpan balik negatif berarti buruk, padahal istilahnya menyatakan arah amplifikasi atau penstabilan, bukan penilaian moral.",
+    "Menghitung neraca energi bumi tanpa mempertimbangkan efek rumah kaca sehingga suhu efektif yang dihitung jauh lebih rendah daripada suhu permukaan aktual.",
+    "Menganggap siklus karbon seimbang secara alami sehingga emisi manusia akan segera dinetralkan, padahal waktu tinggal CO2 di atmosfer panjang dan lautan menyerap secara bertahap.",
+    "Menyatakan hipotesis Gaia sebagaimana diformulasi awal sebagai teori sains yang teruji penuh, padahal versi aslinya kontroversial dan hanya versi emergent yang diterima sains mainstream.",
+    "Menganggap ketidakpastian model sebagai bukti model salah, padahal ketidakpastian yang terkuantifikasi adalah bagian normal sains pemodelan sistem bumi."
+  ],
+  "conceptualSummary": "Sains sistem bumi menyatukan litosfer, atmosfer, hidrosfer, biosfer, kriosfer, dan antroposfer menjadi satu sistem yang saling terkopel melalui neraca energi dan siklus biogeokimia. Analisis lingkar umpan balik, mulai es-albedo hingga karbon-iklim, menjelaskan kestabilan, osilasi, dan risiko titik kritis planet, sementara hipotesis Gaia dan Daisyworld melatih perdebatan tentang regulasi diri versus emergensi. Model sistem bumi berjenjang dari model kotak hingga GCM yang divalidasi dengan jaringan observasi dan satelit global. Kerangka batas planet, tipping points, waktu dalam, dan Antroposen membingkai peran manusia sebagai kekuatan geologi. Konteks Indonesia, dari tektonik aktif dan gambut tropis hingga neraca panas laut dan monsun, menjadikan cara berpikir sistem bumi relevan langsung bagi geografi fisik nasional.",
+  "textbooks": [
+    "Kump, L. R., Kasting, J. F. and Crane, R. G. (2010). The Earth System. Pearson.",
+    "Jacobson, M. C., Charlson, R. J., Rodhe, H. and Orians, G. H. (2000). Earth System Science: From Biogeochemical Cycles to Global Change. Academic Press.",
+    "Lenton, T. M. (2016). Earth Systems Science: A Very Short Introduction. Oxford University Press.",
+    "Schellnhuber, H. J. and Wenzel, V. (1998). Earth System Analysis. Springer."
+  ],
+  "software": [
+    "Google Earth Engine",
+    "Python",
+    "R",
+    "Stella (system dynamics)",
+    "SNAP (Sentinel Application Platform)"
+  ],
+  "competenciesId": [
+    "Membingkai persoalan lingkungan sebagai persoalan sistem yang terkopel",
+    "Menggambarkan dan mengkuantifikasi mekanisme umpan balik",
+    "Menafsirkan neraca siklus biogeokimia",
+    "Menilai kritis indikator batas planet",
+    "Mengintegrasikan kasus Indonesia ke analisis sistem bumi"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis Bumi sebagai satu sistem interaktif dan menerapkan cara berpikir sistem bumi, umpan balik, siklus biogeokimia, dan batas planet pada persoalan perubahan global serta konteks Indonesia."
+}

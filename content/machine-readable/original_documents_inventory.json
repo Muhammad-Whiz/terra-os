@@ -1,0 +1,56 @@
+{
+ "root": "/home/z/my-project/geo-research/deliverables/Original_Syllabus_Documents",
+ "universities": {
+  "ITB": {
+   "files": 2
+  },
+  "ITS": {
+   "files": 122
+  },
+  "UGM": {
+   "files": 101
+  },
+  "ULM": {
+   "files": 1
+  },
+  "UNESA": {
+   "files": 1
+  },
+  "UNG": {
+   "files": 1
+  },
+  "UNHAS": {
+   "files": 2
+  },
+  "UNNES": {
+   "files": 2
+  },
+  "UNP": {
+   "files": 5
+  },
+  "UNY": {
+   "files": 21
+  },
+  "UPI": {
+   "files": 1
+  },
+  "USK": {
+   "files": 1
+  },
+  "Universitas_Indonesia": {
+   "files": 4
+  },
+  "Universitas_Negeri_Makassar": {
+   "files": 1
+  },
+  "Universitas_Negeri_Malang": {
+   "files": 1
+  },
+  "Universitas_Negeri_Medan": {
+   "files": 11
+  },
+  "Universitas_Terbuka": {
+   "files": 8
+  }
+ }
+}

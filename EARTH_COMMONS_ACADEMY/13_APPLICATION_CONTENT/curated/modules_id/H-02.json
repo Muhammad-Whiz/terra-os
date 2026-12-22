@@ -1,0 +1,409 @@
+{
+  "code": "H-02",
+  "title": "Environmental Management (Manajemen Lingkungan)",
+  "nameId": "Manajemen Lingkungan",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah memperkenalkan manajemen lingkungan sebagai intervensi disengaja pada relasi manusia-lingkungan. Mahasiswa membandingkan paradigma manajemen berupa konservasi, preservasi, pemanfaatan lestari, dan pengelolaan ekosistem, serta mempelajari pendekatan terintegrasi lintas DAS dan pesisir. Instrumen manajemen diperiksa dalam tiga keluarga: regulatif command-and-control, insentif ekonomi, dan ukuran sosial-partisipatif, diterapkan pada baku mutu lingkungan Indonesia untuk udara, air, dan tanah, serta pengendalian pencemaran dan limbah B3. Pengelolaan DAS oleh Balai Sungai, pengelolaan pesisir terpadu, dan tata kelola lingkungan dianalisis dengan metode pelibatan pemangku kepentingan. Perangkat pendukung mencakup KLHS, audit lingkungan, ISO 14001, dan peringkat PROPER perusahaan.",
+  "deepIntroduction": "Manajemen lingkungan menjawab pertanyaan praktis: bagaimana masyarakat mengatur hubungannya dengan alam agar tetap produktif dan lestari. Mata kuliah ini menghadirkan kerangka paradigma dari konservasi yang memanfaatkan bijaksana, preservasi yang menjaga tanpa sentuhan, pemanfaatan lestari, hingga pendekatan ekosistem yang memandu unit fungsional seperti DAS dan pesisir. Instrumen manajemen dikelompokkan dalam tiga keluarga yang saling melengkapi: regulasi dan izin sebagai perintah langsung, insentif ekonomi seperti pajak dan izin emis, serta instrumen sosial berupa partisipasi dan pendidikan. Kombinasi instrumen yang tepat menentukan keberhasilan intervensi.\n\nKonteks Indonesia dihadirkan penuh: baku mutu lingkungan untuk udara, air, dan tanah yang diperbarui pada PP 22/2021, pengendalian pencemaran dan pengelolaan limbah B3 dengan manifest, serta undang-undang persampahan UU 18/2008. Pengelolaan DAS oleh Balai Sungai, pengelolaan pesisir terpadu di negara kepulauan, dan tata kelola antara KLHK dan dinas daerah dianalisis bersama tantangan desentralisasi. Metode analisis pemangku kepentingan dan penanganan konflik dilatih pada kasus nyata. Perangkat pendukung ditutup dengan KLHS untuk rencana dan kebijakan, audit lingkungan, ISO 14001 pada industri, dan PROPER sebagai peringkat kinerja lingkungan perusahaan yang mendorong kepatuhan melampaui regulasi.",
+  "objectivesId": [
+    "Membandingkan paradigma manajemen lingkungan dan asumsinya",
+    "Mengklasifikasikan instrumen regulatif, ekonomi, dan sosial",
+    "Menerapkan konsep baku mutu lingkungan Indonesia",
+    "Menganalisis rantai pengelolaan pencemaran dan limbah B3",
+    "Mengevaluasi pengelolaan terintegrasi DAS dan pesisir",
+    "Menilai tata kelola dan pelibatan pemangku kepentingan"
+  ],
+  "prerequisitesId": [
+    "Sistem Lingkungan",
+    "Pengantar Geografi"
+  ],
+  "conceptsId": [
+    {
+      "term": "Manajemen lingkungan",
+      "en": "Environmental management",
+      "def": "Proses disengaja mengatur aktivitas manusia agar interaksi dengan lingkungan tetap berkelanjutan, mencakup perencanaan, implementasi, dan evaluasi."
+    },
+    {
+      "term": "Konservasi",
+      "en": "Conservation",
+      "def": "Pemanfaatan sumber daya alam secara bijaksana agar tersedia untuk generasi kini dan mendatang."
+    },
+    {
+      "term": "Preservasi",
+      "en": "Preservation",
+      "def": "Pemeliharaan lingkungan alami tanpa pemanfaatan material, menjaga nilai intrinsik ekosistem dari intervensi manusia."
+    },
+    {
+      "term": "Baku mutu lingkungan",
+      "en": "Environmental quality standard",
+      "def": "Ukuran batas mutu lingkungan yang ditetapkan regulasi untuk air, udara, dan tanah pada media tertentu, menjadi acuan penilaian kepatuhan dan kesehatan ekosistem."
+    },
+    {
+      "term": "Limbah B3",
+      "en": "B3 hazardous waste",
+      "def": "Limbah bahan berbahaya dan beracun yang memerlukan penanganan khusus, diawasi dengan dokumen manifest sejak penghasil hingga pengolahan akhir."
+    },
+    {
+      "term": "Command-and-control",
+      "en": "Command-and-control",
+      "def": "Keluarga instrumen yang mengatur perilaku melalui standar, izin, dan sanksi hukum; efektif untuk larangan keras namun kaku terhadap konteks lokal."
+    },
+    {
+      "term": "Instrumen ekonomi",
+      "en": "Economic instruments",
+      "def": "Instrumen berbasis harga seperti pajak lingkungan, izin emis, dan insentif yang menyerahkan fleksibilitas pada pelaku dalam mencapai target mutu."
+    },
+    {
+      "term": "Pengelolaan DAS terpadu",
+      "en": "Integrated river basin management",
+      "def": "Pengelolaan sumber daya air dan lahan dalam batas DAS secara utuh yang menyatukan pemanfaatan air, pertanian, dan hulu hilir dalam satu koordinasi."
+    },
+    {
+      "term": "Pengelolaan pesisir terpadu",
+      "en": "Integrated coastal management",
+      "def": "Kerangka pengelolaan wilayah pesisir yang menyatukan sektor perikanan, wisata, konservasi, dan permukiman dalam satu perencanaan kelembagaan."
+    },
+    {
+      "term": "Tata kelola lingkungan",
+      "en": "Environmental governance",
+      "def": "Susunan institusi, aturan, dan proses yang mengatur pengambilan keputusan lingkungan termasuk peran negara, pasar, dan masyarakat."
+    },
+    {
+      "term": "PROPER",
+      "en": "PROPER",
+      "def": "Program Peringatan Kinerja Perusahaan dalam Pengelolaan Lingkungan Hidup yang memberi peringkat warna pada kepatuhan dan inovasi lingkungan industri."
+    },
+    {
+      "term": "KLHS (SEA)",
+      "en": "Strategic environmental assessment",
+      "def": "Kajian Lingkungan Hidup Strategis yang menilai keberlanjutan rencana dan kebijakan sebelum proyek lahir, melengkapi AMDAL yang bekerja pada level proyek."
+    }
+  ],
+  "theoriesId": [
+    "Teori pemilihan instrumen dalam kebijakan lingkungan",
+    "Teori commons dan aksi kolektif",
+    "Kerangka pengelolaan terintegrasi (IWRM, ICM)",
+    "Teori pemangku kepentingan dan tata kelola",
+    "Teori kepatuhan regulasi"
+  ],
+  "applicationsId": [
+    "Program lingkungan provinsi dan kabupaten",
+    "Peningkatan kepatuhan industri dan PROPER",
+    "Perencanaan pengendalian pencemaran DAS",
+    "Pengelolaan wilayah pesisir untuk kabupaten"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "PROPER untuk peringkat kinerja lingkungan industri",
+      "location": "Seluruh Indonesia (KLHK)",
+      "detail": "Program PROPER memberi peringkat warna pada perusahaan industri berdasarkan kepatuhan baku mutu dan inovasi pengelolaan lingkungan, dari hitam hingga emas. Peringkat publik menambah tekanan reputasi sehingga perusahaan berlomba melampaui standar minimum regulasi."
+    },
+    {
+      "title": "Pengelolaan DAS Ciliwung oleh BBWS dan kolaborasi",
+      "location": "DAS Ciliwung, Jawa Barat-DKI Jakarta",
+      "detail": "DAS Ciliwung yang padat penduduk dikelola Balai Besar Wilayah Sungai Ciliwung Cisadane bersama pemerintah provinsi, kabupaten, dan komunitas. Koordinasi hulu-hilir lintas batas administrasi menjadi tantangan khas pengelolaan terpadu yang diperparah banjir Jakarta."
+    },
+    {
+      "title": "Persampahan Bantargebang dan UU 18/2008",
+      "location": "Bekasi, Jawa Barat",
+      "detail": "TPA Bantargebang melayani limbah Jakarta dan sekitarnya serta menjadi ikon persoalan persampahan perkotaan yang diatur UU 18/2008 dengan tanggung jawab berbagi antara pemerintah pusat, daerah, dan masyarakat. Kasus ini menunjukkan pentingnya rantai pengelolaan dari sumber hingga pengolahan akhir."
+    },
+    {
+      "title": "KLHS pada RTRW provinsi",
+      "location": "Beberapa provinsi (praktik KLHS pada RTRW)",
+      "detail": "KLHS dijalankan pada penyusunan RTRW provinsi untuk menilai keberlanjutan arah tata ruang sebelum perencanaan proyek lahir. Praktik ini menempatkan pertimbangan lingkungan lebih awal daripada AMDAL yang hanya menjangkau proyek."
+    }
+  ],
+  "internationalExample": "Pengelolaan DAS terpadu (IWRM) yang dipromosikan Global Water Partnership menjadi kerangka internasional yang menginspirasi desain Balai Wilayah Sungai Indonesia, sementara akreditasi ISO 14001 yang dikembangkan lewat ISO internasional menjadi standar manajemen lingkungan perusahaan lintas negara.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Konsep dan paradigma",
+      "introId": "Paradigma menentukan tujuan manajemen sebelum alatnya dipilih.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Tradisi konservasi versus preservasi",
+          "explanationId": "Konservasi mengizinkan pemanfaatan bijaksana sementara preservasi menolak pemanfaatan material. Pilihan paradigma menentukan desain kawasan, izin, dan kebijakan harga sumber daya.",
+          "misconception": "Konservasi sering dikira sama dengan larangan penuh; konservasi justru mengatur pemanfaatan agar berkelanjutan."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Pemanfaatan lestari dan pengelolaan ekosistem",
+          "explanationId": "Pemanfaatan lestari menarik batas panen pada regenerasi, pengelolaan ekosistem memandu unit fungsional seperti DAS dan lanskap. Keduanya menjadi dasar kebijakan kehutanan dan perairan modern.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Model perintah versus pengelolaan (stewardship)",
+          "explanationId": "Model perintah mengandalkan otoritas negara, model stewardship mengaktifkan kepemilikan moral masyarakat atas lingkungan. Kombinasi keduanya lazim pada praktik nyata.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Evolusi manajemen lingkungan Indonesia",
+          "explanationId": "Manajemen lingkungan Indonesia berevolusi dari UU Lingkungan Hidup pertama, kemandirian institusi KLHK, hingga integrasi riset BRIN dan regulasi omnibus. Evolusi ini mencerminkan pergeseran prioritas pembangunan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Keluarga instrumen",
+      "introId": "Instrumen yang dipilih menentukan biaya kepatuhan dan efektivitas kebijakan.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Standar regulatif dan perizinan",
+          "explanationId": "Standar baku mutu, izin lingkungan, dan sanksi membentuk tulang punggung pengendalian. Kelebihannya adalah kepastian hukum, kelemahannya kurang adaptif pada konteks lokal.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Instrumen ekonomi: pajak, izin, insentif",
+          "explanationId": "Pajak emis, izin emis, dan insentif mengubah harga perilaku lingkungan sehingga pelaku memilih solusi termurah. Instrumen ini menuntut kapasitas pengukuran dan penegakan yang kuat.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Instrumen sosial: partisipasi, pendidikan",
+          "explanationId": "Partisipasi publik, pendidikan lingkungan, dan kampanye mengubah norma dan perilaku jangka panjang. Instrumen ini lambat namun berketahanan tinggi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Campuran instrumen dan efektivitas",
+          "explanationId": "Praktik efektif mengombinasikan regulasi, ekonomi, dan sosial sesuai konteks masalah. Analisis kecocokan instrumen menjadi keterampilan inti manajer lingkungan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Baku mutu lingkungan",
+      "introId": "Baku mutu adalah standar penilaian mutu dan dasar penegakan.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Baku mutu udara, air, tanah",
+          "explanationId": "Regulasi menetapkan baku mutu per media dengan parameter kesehatan dan ekologis. Nilainya dirancang agar kegiatan dapat dilaksanakan tanpa merusak fungsi lingkungan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Batas beban versus konsentrasi",
+          "explanationId": "Batas konsentrasi mengatur kepekatan per sampel, batas beban mengatur jumlah total per waktu. Kombinasi keduanya mencegah pencemaran pada banyak sumber kecil.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Pemantauan dan pengukuran kepatuhan",
+          "explanationId": "Kepatuhan diukur melalui sampling yang baku dan laboratorium terakreditasi. Mutu data pemantauan menentukan kredibilitas penegakan.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Revisi standar pada PP 22/2021",
+          "explanationId": "PP 22/2021 memutakhirkan baku mutu lingkungan hidup untuk air, udara, dan tanah serta menyederhanakan perizinan. Perubahan ini menggeser cara industri dan daerah mengukur kepatuhan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Pencemaran dan pengelolaan limbah",
+      "introId": "Rantai pengelolaan pencemaran mencakup sumber, transportasi, pengolahan, dan penegakan.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Pengendalian pencemaran udara, air, tanah",
+          "explanationId": "Setiap media memerlukan strategi berbeda: filter dan standar emis untuk udara, IPAL untuk air, dan remidiasi untuk tanah. Pengendalian bersumber membuat efektivitas lebih murah.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Pelacakan limbah B3 (manifest)",
+          "explanationId": "Limbah B3 diikuti melalui dokumen manifest dari penghasil, pengangkut, hingga pengolah akhir. Sistem pelacakan mencegah pembuangan liar yang sulit terdeteksi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Hukum persampahan (UU 18/2008)",
+          "explanationId": "UU 18/2008 menata tanggung jawab persampahan dari rumah tangga hingga TPA dengan prinsip pengurangan di sumber. Implementasinya menghadapi tantangan kapasitas TPA dan budaya buang.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Sumber industri dan muni",
+          "explanationId": "Sumber pencemaran dibedakan antara industri dengan aliran terkonsentrasi dan muni dengan aliran tersebar luas. Strategi instrumen harus disesuaikan karakter sumber.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Pengelolaan terintegrasi",
+      "introId": "Masalah lingkungan tidak menghormati batas administrasi sehingga integrasi menjadi keharusan.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Pengelolaan DAS oleh Balai Sungai",
+          "explanationId": "Balai Sungai mengelola DAS lintas kabupaten untuk air irigasi, domes, dan industri. Koordinasi hulu-hilir dan antarsektor menjadi tantangan utama integrasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Pengelolaan pesisir terpadu di kepulauan",
+          "explanationId": "Pesisir Indonesia menyatukan perikanan, wisata, tambak, dan konservasi dalam satu wilayah yang terfragmentasi. Pendekatan ICM menyatukan perencanaan sektor dalam satu zonasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Tantangan koordinasi lintas sektor",
+          "explanationId": "Sektor kehutanan, pertanian, PU, dan energi bergerak dengan mandat berbeda pada wilayah sama. Mekanisme koordinasi dan data bersama menjadi kunci keberhasilan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Integrasi dengan tata ruang (RTRW)",
+          "explanationId": "Kebijakan lingkungan berpijak pada RTRW yang menetapkan zonasi ruang. Integrasi program lingkungan dengan RTRW memastikan perlindungan ditegakkan pada tata ruang.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Tata kelola lingkungan",
+      "introId": "Struktur kelembagaan menentukan siapa bertanggung jawab atas apa.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Institusi KLHK dan dinas daerah DLH",
+          "explanationId": "KLHK memegang mandat nasional sementara dinas lingkungan hidup menjalankan fungsi di daerah. Hubungan pusat-daerah diatur kewenangan yang sering tumpang tindih.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Desentralisasi dan pembagian kewenangan",
+          "explanationId": "Desentralisasi memindahkan sebagian kewenangan ke daerah namun tidak selalu disertai kapasitas dan pendanaan. Kesenjangan kapasitas memengaruhi efektivitas penegakan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Analisis pemangku kepentingan dan pelibatan",
+          "explanationId": "Pemetaan aktor, kepentingan, dan kekuasaan menjadi dasar strategi pelibatan. Proses partisipatif membangun legitimasi dan mengurangi resistensi.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Kasus pengelolaan konflik",
+          "explanationId": "Konflik sumber daya seperti air irigasi versus industri atau tambak versus mangrove dikelola melalui negosiasi dan mediasi. Pembelajaran kasus menajamkan keterampilan resolusi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Perangkat pendukung",
+      "introId": "Perangkat profesional melengkapi regulasi dengan sistem manajemen yang terukur.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "KLHS untuk rencana dan kebijakan",
+          "explanationId": "KLHS menilai keberlanjutan rencana dan kebijakan sebelum proyek lahir. Perangkat ini menggeser pertimbangan lingkungan ke hulu pengambilan keputusan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Audit lingkungan dan peringkat PROPER",
+          "explanationId": "Audit memeriksa kepatuhan dan kinerja lingkungan perusahaan, PROPER menerjemahkannya menjadi peringkat publik. Kombinasi keduanya menaikkan tekanan perbaikan berkelanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "ISO 14001 pada industri",
+          "explanationId": "ISO 14001 menyediakan sistem manajemen lingkungan bersertifikat yang menuntut kebijakan, target, dan audit internal. Perusahaan memakainya untuk pasar dan reputasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Evaluasi efektivitas manajemen",
+          "explanationId": "Efektivitas diukur dari perubahan mutu lingkungan dan perilaku pelaku, bukan dari banyaknya dokumen. Evaluasi menuntut indikator dan data pemantauan jangka panjang.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membandingkan baku mutu dengan data pemantauan",
+      "task": "Ambil data mutu air satu sungai dari laporan pemantauan, bandingkan dengan baku mutu kelas yang berlaku, dan susun tabel kepatuhan per parameter beserta interpretasi."
+    },
+    {
+      "title": "Merancang campuran instrumen untuk sungai tercemar",
+      "task": "Pilih satu sungai tercemar, susun campuran instrumen regulatif, ekonomi, dan sosial yang realistis, lalu pertanggungjawabkan pilihan dalam presentasi singkat."
+    },
+    {
+      "title": "Pemetaan pemangku kepentingan kasus pesisir",
+      "task": "Petakan aktor pada kasus pesisir seperti tambak versus mangrove dengan matriks kepentingan-kekuasaan, lalu usulkan strategi pelibatan untuk tiga aktor terpenting."
+    },
+    {
+      "title": "Audit rantai limbah pabrik tersimulasi",
+      "task": "Audit dokumen simulasi limbah B3 satu pabrik dari manifest hingga pengolahan akhir, identifikasi celah pelacakan, dan usulkan perbaikan sistem."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan paradigma konservasi dan preservasi beserta implikasi kebijakannya.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan baku mutu konsentrasi dan batas beban serta kapan masing-masing lebih tepat digunakan?",
+      "type": "konsep"
+    },
+    {
+      "q": "Limbah industri 200 L/s dengan konsentrasi 100 mg/L dilepaskan ke sungai berdebit 800 L/s yang baku mutunya 50 mg/L dan air sungai telah mengandung 10 mg/L; hitung konsentrasi campuran dan tentukan apakah memenuhi baku mutu.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi efektivitas PROPER sebagai instrumen non-regulatif dalam meningkatkan kepatuhan industri Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang strategi pengelolaan terpadu untuk DAS padat penduduk seperti Ciliwung, mencakup kelembagaan, instrumen, dan pelibatan masyarakat.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap satu instrumen (biasanya regulasi) cukup untuk semua masalah lingkungan tanpa analisis konteks.",
+    "Menilai kepatuhan hanya dari dokumen perizinan tanpa data pemantauan mutu yang valid.",
+    "Mengabaikan sumber pencemaran rumah tangga dan pertanian padahal menyumbang besar pada sungai.",
+    "Merancang pelibatan pemangku kepentingan sebagai formalitas tanpa strategi kekuasaan dan kepentingan nyata.",
+    "Memperlakukan KLHS dan AMDAL sebagai dokumen administratif alih-alih alat keputusan hulu."
+  ],
+  "conceptualSummary": "Manajemen lingkungan mengorganisasi interaksi manusia-lingkungan melalui paradigma dari konservasi hingga pengelolaan ekosistem serta instrumen regulatif, ekonomi, dan sosial. Baku mutu lingkungan menjadi standar penilaian yang dipantau dan ditegakkan, sementara pencemaran dan limbah B3 dikelola melalui rantai pelacakan dan hukum persampahan. Pengelolaan DAS dan pesisir terpadu menjawab kenyataan bahwa masalah lingkungan lintas batas administrasi dan sektor. Tata kelola antara KLHK, dinas daerah, dan masyarakat menentukan kualitas implementasi, diperkuat perangkat KLHS, audit, ISO 14001, dan PROPER. Kompetensi intinya adalah memilih campuran instrumen yang tepat untuk konteks Indonesia yang beragam.",
+  "textbooks": [
+    "Barrow, C. J. (1999). Environmental Management: Principles and Practice. Routledge.",
+    "Mitchell, B. (2002). Resource and Environmental Management (2nd ed.). Prentice Hall.",
+    "Field, B. C., & Field, M. K. (2017). Environmental Economics: An Introduction (7th ed.). McGraw-Hill.",
+    "Marsh, W. M., & Grossa, J. M. (2005). Environmental Geography: Science, Land Use, and Earth Systems (3rd ed.). Wiley.",
+    "Goudie, A. (2018). The Human Impact on the Natural Environment (7th ed.). MIT Press."
+  ],
+  "software": [
+    "QGIS",
+    "Excel/SPSS",
+    "Stakeholder mapping tools"
+  ],
+  "competenciesId": [
+    "Memilih instrumen manajemen yang cocok dengan konteks",
+    "Menafsirkan standar mutu lingkungan Indonesia dan datanya",
+    "Merancang strategi terpadu untuk DAS dan pesisir",
+    "Melakukan analisis pemangku kepentingan atas isu",
+    "Mengevaluasi alat audit, PROPER, dan ISO 14001"
+  ],
+  "finalCompetency": "Mahasiswa mampu merancang dan mengevaluasi strategi manajemen lingkungan dengan campuran instrumen yang sesuai konteks kelembagaan Indonesia."
+}

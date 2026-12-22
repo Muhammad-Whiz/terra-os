@@ -1,0 +1,446 @@
+{
+ "code": "A-05",
+ "title": "Geographic Data and Information (Data dan Informasi Geografis)",
+ "nameId": "Data dan Informasi Geografis",
+ "division": "Foundations of Geography",
+ "divisionId": "Dasar-dasar Geografi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 2-3",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini memperkenalkan fondasi data praktik geografi modern. Mahasiswa membedakan data spasial (geometri) dari data atribut, mempelajari saluran akuisisi dari statistik sensus dan survei, observasi lapangan, peta topografi dan tematik, penginderaan jauh, sampai informasi geografis sukarelawan (VGI). Skala pengukuran (nominal, ordinal, interval, rasio) dibahas sebagai penentu cara pemetaan dan analisis. Mahasiswa menguasai dasar georeferensi: sistem koordinat, datum termasuk datum nasional Indonesia DGN-95, proyeksi peta, serta standar metadata, interoperabilitas, dan kualitas data (akurasi, presisi, kelengkapan, kemutakhiran, konsistensi). Kursus menelusuri aliran big geodata dan infrastruktur informasi geospasial nasional Indonesia (IGN) yang dikelola BIG, Kebijakan Satu Peta, layanan INA-Geoportal, serta produk statistik BPS, untuk menunjukkan bagaimana data geografis yang andal menopang perencanaan ruang dan manajemen kebencanaan berbasis bukti.",
+ "deepIntroduction": "Kualitas analisis geografis tidak pernah melampaui kualitas data yang menopangnya. Kesalahan paling umum dalam riset dan kebijakan bukan pada perhitungan, tetapi pada data yang salah skala, salah datum, salah klasifikasi, atau basi. Mata kuliah ini melatih disiplin data sejak awal: mahasiswa belajar menanyakan dari mana data berasal, bagaimana diproduksi, apa batas keakuratannya, dan bagaimana ia seharusnya dipakai. Kemampuan ini menjadikan mahasiswa sebagai pengelola data yang andal, profil yang sangat dicari di industri geospasial dan birokrasi.\n\nIndonesia memiliki ekosistem data geospasial yang kini disatukan lewat kerangka hukum: Informasi Geospasial Nasional (IGN) yang dikelola Badan Informasi Geospasial (BIG), Kebijakan Satu Peta yang menuntut penggunaan data dasar yang sama lintas kementerian, dan INA-Geoportal sebagai pintu layanan. Bersama produk statistik BPS (Sensus Penduduk, Susenas, Podes), ekosistem ini menjadi laboratorium nyata untuk mempelajari data publik. Kursus ini membangun keterampilan praktis: mengunduh dan mendokumentasi data, georeferensi dengan datum nasional DGN-95, menilai kualitas, serta membaca metadata standar ISO 19115. Mahasiswa juga berkenalan dengan big geodata, dari jejak GPS sampai geosensing media sosial, beserta isu etikanya. Fondasi ini meluruskan jalan menuju basis data spasial (PostGIS), analisis citra satelit (Google Earth Engine), dan kartografi tematik.",
+ "objectivesId": [
+  "Mengklasifikasikan data spasial dan atribut beserta sumber-sumbernya.",
+  "Menerapkan skala pengukuran pada variabel geografis dengan benar.",
+  "Mengeoreferensi dataset menggunakan datum nasional dan proyeksi yang tepat.",
+  "Mendokumentasikan metadata dan mengevaluasi kualitas data secara sistematis.",
+  "Memakai infrastruktur geospasial Indonesia dan layanan data BPS."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)",
+  "Statistika dasar"
+ ],
+ "conceptsId": [
+  {
+   "term": "Data spasial versus atribut",
+   "en": "Spatial versus attribute data",
+   "def": "Data spasial merekam geometri dan posisi fitur, sedangkan data atribut menyimpan karakteristik deskriptif fitur tersebut."
+  },
+  {
+   "term": "Vektor dan raster",
+   "en": "Vector and raster",
+   "def": "Dua model representasi: vektor memakai titik-garis-polygon, raster memakai grid sel bernilai; keduanya punya keunggulan berbeda."
+  },
+  {
+   "term": "Datum dan proyeksi",
+   "en": "Datum and projection",
+   "def": "Datum menetapkan model permukaan bumi untuk koordinat, proyeksi memetakan permukaan melengkung ke bidang dengan distorsi tertentu."
+  },
+  {
+   "term": "Metadata",
+   "en": "Metadata",
+   "def": "Data tentang data: asal, sumber, skala, sistem koordinat, tanggal, dan batasan penggunaan yang mendokumentasikan dataset."
+  },
+  {
+   "term": "Kualitas data",
+   "en": "Data quality",
+   "def": "Sifat data dinilai dari akurasi posisi dan atribut, kelengkapan, kemutakhiran, konsistensi, dan asal-usulnya (lineage)."
+  },
+  {
+   "term": "Skala pengukuran",
+   "en": "Scale of measurement",
+   "def": "Tingkat pengukuran (nominal, ordinal, interval, rasio) yang menentukan operasi statistik dan metode pemetaan yang sah."
+  },
+  {
+   "term": "Georeferensi",
+   "en": "Georeferencing",
+   "def": "Proses menghubungkan data dengan sistem koordinat bumi agar dapat ditumpangkan (overlay) dan dianalisis."
+  },
+  {
+   "term": "Geocoding",
+   "en": "Geocoding",
+   "def": "Mengubah alamat atau nama tempat menjadi koordinat pada peta."
+  },
+  {
+   "term": "Big geodata",
+   "en": "Big geodata",
+   "def": "Aliran data lokasi bervolume besar dan cepat, seperti jejak GPS dan geosensing media sosial, yang menuntut analisis komputasional."
+  },
+  {
+   "term": "IGN (Informasi Geospasial Nasional)",
+   "en": "IGN (Indonesian National Geospatial Information)",
+   "def": "Kerangka kelembagaan dan data geospasial nasional Indonesia yang dikelola BIG sesuai regulasi informasi geospasial."
+  },
+  {
+   "term": "Kebijakan Satu Peta",
+   "en": "One Map Policy",
+   "def": "Kebijakan Indonesia yang mewajibkan satu referensi data dasar geospasial untuk mengatasi konflik peta antarinstansi, terutama menyangkut status lahan."
+  }
+ ],
+ "theoriesId": [
+  "Hierarki data-informasi-pengetahuan (DIKW): data mentah diolah menjadi informasi bermakna lalu pengetahuan yang dapat bertindak.",
+  "Model standar informasi geografis ISO (keluarga ISO 19100): kerangka standar metadata, referensi koordinat, dan kualitas data geografis.",
+  "Prinsip data FAIR: data harus dapat ditemukan (findable), diakses (accessible), saling beroperasi (interoperable), dan dapat dipakai ulang (reusable).",
+  "Hukum Pertama Tobler sebagai asumsi analitik: kedekatan ruang menjadi dasar interpolasi dan pemodelan data geografis."
+ ],
+ "applicationsId": [
+  "Dukungan pemetaan statistik untuk produk publikasi BPS.",
+  "Layanan data bencana bagi BNPB dan BPBD untuk rencana kontingensi dan pemetaan dampak.",
+  "Administrasi lahan dalam kerangka Kebijakan Satu Peta (KSP).",
+  "Pemantauan lingkungan dengan citra satelit (tutupan lahan, kebakaran, kawasan mangrove)."
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "IGN dan INA-Geoportal BIG",
+   "location": "Badan Informasi Geospasial, Cibinong (Jawa Barat)",
+   "detail": "BIG menyelenggarakan Informasi Geospasial Nasional (IGN) yang mencakup data dasar seperti peta dasar dan jaring geodesi, serta data tematik dari berbagai kementerian. INA-Geoportal menjadi pintu pencarian data geospasial Indonesia bagi publik. Mahasiswa berlatih mencari, mengunduh, dan mendokumentasikan data dari portal ini."
+  },
+  {
+   "title": "Kebijakan Satu Peta (KSP)",
+   "location": "Nasional (Sekretariat BRGI, Jakarta)",
+   "detail": "Kebijakan Satu Peta berusaha mengatasi konflik peta antarinstansi yang kerap memicu sengketa izin dan lahan dengan mewajibkan referensi data dasar yang sama. Kasus ini memperlihatkan bahwa persoalan data geografis adalah persoalan kelembagaan sekaligus teknis. Diskusi kursus menelusuri progres implementasinya."
+  },
+  {
+   "title": "Sensus Penduduk dan Podes BPS",
+   "location": "Badan Pusat Statistik (BPS), Jakarta",
+   "detail": "Sensus Penduduk BPS memberi data penduduk per wilayah administratif yang menjadi bahan baku peta tematik, sementara Podes (Potensi Desa) memberi data desa yang kaya untuk analisis perdesaan. Mahasiswa mengunduh data ini, memeriksa definisi variabelnya, dan memetakan beberapa indikator per kabupaten."
+  },
+  {
+   "title": "Pemantauan kebakaran lahan gambut dengan citra satelit",
+   "location": "Kalimantan Selatan dan Sumatra (musim kebakaran)",
+   "detail": "Citra Landsat dan Sentinel dipakai lembaga nasional untuk memantau titik panas dan luas kebakaran lahan gambut, data yang kritis dalam kebijakan penanggulangan asap lintas batas. Kasus ini menunjukkan siklus data geografis lengkap: akuisisi citra, pemrosesan, validasi lapangan, dan penggunaan kebijakan."
+  }
+ ],
+ "internationalExample": "OpenStreetMap (OSM) menunjukkan kekuatan volunteered geographic information (VGI): setelah gempa Haiti 2010, ribuan kontributor sukarelawan dunia memetakan jalan dan bangunan Port-au-Prince dalam hitungan hari, menghasilkan data yang dipakai tim darurat bencana. Kasus ini menjadi referensi utama diskusi kekuatan dan risiko data sukarelawan, termasuk akurasi dan lisensinya.",
+ "topics": [
+  {
+   "topic_id": "A-05-T01",
+   "titleId": "Hakikat Data Geografis",
+   "introId": "Topik pembuka menetapkan anatomi data geografis dan pilihan model representasinya.",
+   "subtopics": [
+    {
+     "id": "A-05-T01-S01",
+     "titleId": "Data spasial: geometri dan topologi",
+     "explanationId": "Data spasial mencatat geometri fitur (posisi titik, lintasan garis, batas polygon) beserta relasi topologis seperti bertetangga dan terkandung. Topologi penting untuk menjaga keutuhan data (tanpa celah batas, tanpa duplikasi) dan untuk analisis jaringan. Mahasiswa belajar memeriksa kesalahan geometri pada data vektor.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T01-S02",
+     "titleId": "Data atribut: tema dan indikator",
+     "explanationId": "Data atribut menyimpan karakteristik fitur seperti nama, jenis penggunaan lahan, jumlah penduduk, atau indeks kemiskinan. Kualitas analisis bergantung pada definisi atribut yang jelas: indikator yang sama dapat dihitung berbeda antarinstansi. Latihan menulis kamus data (data dictionary) menjadi keterampilan dasar kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T01-S03",
+     "titleId": "Representasi raster versus vektor",
+     "explanationId": "Model vektor unggul untuk fitur diskrit dengan batas jelas (batas administratif, jalan), sedangkan raster unggul untuk fenomena kontinu (elevasi, suhu) dan data sensor. Konversi antar model selalu menimbulkan kehilangan informasi yang harus diantisipasi. Pilihan model merupakan keputusan analisis sejak awal proyek.",
+     "misconception": "Kesalahan umum menganggap raster selalu kasar; resolusi raster tinggi (misalnya citra cm-level) bisa lebih presisi daripada vektor yang digeneralisasi dari peta kecil."
+    },
+    {
+     "id": "A-05-T01-S04",
+     "titleId": "Model dan struktur data",
+     "explanationId": "Model data mendefinisikan cara organisasi informasi, dari model hierarki coverage lama, model geodatabase relasional, sampai model grid beratag untuk raster. Struktur data yang tepat menentukan kecepatan analisis dan kemudahan pemeliharaan. Mahasiswa berkenalan dengan skema tabel atribut dan relasi pada geodatabase.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T01-S05",
+     "titleId": "Referensi spasial dan koordinat",
+     "explanationId": "Setiap data geografis harus terikat referensi spasial: sistem koordinat (geografis atau proyeksi), datum, dan unit. Data tanpa referensi spasial hanya deret angka yang tidak dapat ditumpangkan dengan data lain. Latihan pertama kursus memeriksa definisi referensi spasial pada berbagai dataset unduhan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T02",
+   "titleId": "Sumber Data",
+   "introId": "Topik ini meninjau saluran utama akuisisi data geografis beserta kekuatan dan batasannya.",
+   "subtopics": [
+    {
+     "id": "A-05-T02-S01",
+     "titleId": "Data sensus dan kependudukan (BPS Sensus Penduduk)",
+     "explanationId": "Sensus Penduduk BPS memberi hitungan lengkap penduduk per wilayah administratif pada interval tertentu, menjadi dasar pemetaan kependudukan dan perencanaan. Sifatnya agregat per unit wilayah, sehingga tidak menggambarkan keragaman dalam unit (bisa berujung kesalahan ekologis bila dipakai ceroboh). Mahasiswa belajar membaca definisi variabel sensus dan batas wilayahnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T02-S02",
+     "titleId": "Data survei: Susenas dan Podes",
+     "explanationId": "Susenas (Survei Sosial Ekonomi Nasional) memberi estimasi kesejahteraan rumah tangga melalui sampel, sedangkan Podes mencatat potensi setiap desa di seluruh Indonesia. Keduanya saling melengkapi: Susenas presisi pada level nasional-provinsi, Podes cakupan penuh di level desa. Pemahaman desain sampel menjadi syarat penafsiran yang benar.",
+     "misconception": "Kesalahan umum memakai estimasi sampel Susenas pada level kecamatan padahal desain sampelnya tidak dirancang untuk presisi level itu."
+    },
+    {
+     "id": "A-05-T02-S03",
+     "titleId": "Peta topografi dan tematik",
+     "explanationId": "Peta topografi nasional dan lembar peta tematik menyediakan dasar kerja geografis: kontur, jaringan jalan, sungai, dan penggunaan lahan. Peta lama tetap berharga tetapi harus diuji kemutakhirannya terhadap perubahan ruang nyata. Latihan georeferensi peta pemindaian (scanned map) menjadi praktikum kunci kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T02-S04",
+     "titleId": "Produk citra satelit (Landsat, Sentinel)",
+     "explanationId": "Program Landsat (NASA/USGS) dan Sentinel (Copernicus, ESA) menyediakan citra resolusi sedang yang gratis dan tersimpan lintas waktu, menjadi tulang punggung pemantauan tutupan lahan di Indonesia. Memahami resolusi spasial, spektral, dan temporal menentukan aplikasi mana yang layak. Latihan mengunduh dan menampilkan citra di QGIS menjadi dasar analisis berikutnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T02-S05",
+     "titleId": "Data sukarelawan dan sosial (VGI)",
+     "explanationId": "Volunteered geographic information (VGI) seperti OpenStreetMap dan data sosial berlokasi memberi cakupan cepat dan murah, terutama di wilayah kurang terpetakan. Risinya: akurasi tidak seragam, motivasi kontributor beragam, dan lisensi harus diperiksa. Latihan menilai kualitas data OSM pada satu kawasan dengan pembanding lapangan menjadi praktikum.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T03",
+   "titleId": "Skala Pengukuran",
+   "introId": "Topik ini menyegarkan skala pengukuran statistik dan menautkannya dengan praktik pemetaan dan analisis.",
+   "subtopics": [
+    {
+     "id": "A-05-T03-S01",
+     "titleId": "Data nominal dan kategorial",
+     "explanationId": "Data nominal mengelompokkan tanpa urutan (jenis penggunaan lahan, jenis kelamin); satu-satunya operasi yang sah adalah frekuensi dan moda. Pemetaannya memakai simbol atau warna kategorial yang tidak boleh mengesankan deret. Kesalahan umum: mengurangi atau merata-ratakan kode kategori.",
+     "misconception": "Kesalahan umum menghitung rerata kode kategori (misalnya rerata kode tutupan lahan), operasi yang tidak bermakna untuk data nominal."
+    },
+    {
+     "id": "A-05-T03-S02",
+     "titleId": "Data ordinal",
+     "explanationId": "Data ordinal menyimpan urutan tanpa jarak tetap (tingkat kerawanan rendah-sedang-tinggi, peringkat kepadatan). Statistik yang cocok adalah median dan korelasi nonparametrik. Pemetaan memakai skema warna sekuensial yang menunjukkan urutan dengan jarak warna yang disengaja.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T03-S03",
+     "titleId": "Data interval",
+     "explanationId": "Data interval punya satuan tetap tetapi nolnya arbitrer (suhu Celsius); selisih bermakna, rasio tidak. Operasi selisih dan rerata sah, perbandingan rasio tidak. Kasus geografis khasnya suhu permukaan atau elevasi relatif pada skala tertentu.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T03-S04",
+     "titleId": "Data rasio",
+     "explanationId": "Data rasio memiliki nol mutlak sehingga seluruh operasi aritmetika sah (jumlah penduduk, luas hutan, jarak). Mayoritas data kuantitatif geografi berada di sini dan menuntut perhatian pada normalisasi (per luas atau per kapita) agar peta tidak bias oleh ukuran wilayah. Latihan membandingkan peta jumlah mentah dan densitas menunjukkan pentingnya normalisasi.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T03-S05",
+     "titleId": "Implikasi bagi pemetaan dan statistik",
+     "explanationId": "Skala pengukuran menentukan pilihan statistik (moda, median, rerata) dan metode analisis (chi-square, korelasi Spearman/Pearson), serta teknik kartografi yang sah. Mencampur skala pengukuran menghasilkan angka yang tampak ilmiah tetapi tidak bermakna. Mahasiswa dilatih menetapkan skala setiap variabel dalam tabel data sebelum analisis.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T04",
+   "titleId": "Dasar Georeferensi",
+   "introId": "Topik ini melatih cara data diikat pada bumi: sistem koordinat, datum nasional, proyeksi, dan registrasi citra.",
+   "subtopics": [
+    {
+     "id": "A-05-T04-S01",
+     "titleId": "Sistem koordinat dan datum",
+     "explanationId": "Sistem koordinat geografis menyatakan posisi dengan lintang-bujur pada datum tertentu; datum memilih model ellipsoid dan titik acuan permukaan bumi. Data yang tampak berdekatan bisa salah tumpangkan bila datumnya berbeda, sehingga transformasi datum wajib sebelum overlay. Mahasiswa belajar membaca definisi CRS pada berkas data.",
+     "misconception": "Kesalahan klasik: menumpangkan dua dataset dengan datum berbeda tanpa transformasi, menghasilkan geseran posisi puluhan sampai ratusan meter."
+    },
+    {
+     "id": "A-05-T04-S02",
+     "titleId": "Datum geodesi nasional DGN-95",
+     "explanationId": "DGN-95 adalah datum geodesi nasional Indonesia berbasis jaring geodesi yang diadaptasi dari sistem WGS84, menjadi standar referensi produk geospasial nasional. Memakai datum nasional memastikan produk dari berbagai instansi dapat saling menyatu. Kursus menuntut mahasiswa menyebut datum pada setiap data yang mereka kerjakan.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T04-S03",
+     "titleId": "Proyeksi peta dan distorsi",
+     "explanationId": "Setiap proyeksi memetakan permukaan melengkung ke bidang dengan mengorbankan luas, bentuk, jarak, atau arah. Proyeksi yang tepat dipilih menurut wilayah dan tujuan: peta luas Indonesia umumnya memakai proyeksi ekualarea atau konik yang disesuaikan. Latihan membandingkan luas provinsi pada dua proyeksi membuat distorsi terlihat nyata.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T04-S04",
+     "titleId": "Geocoding dan pencocokan alamat",
+     "explanationId": "Geocoding mengubah alamat teks menjadi koordinat, membuka analisis data administrasi, transaksi, atau media sosial. Akurasinya bergantung pada kelengkapan basis alamat dan bahasa penulisan; alamat Indonesia yang tidak baku menantang geocoder. Latihan geocoding daftar fasilitas publik menyertai penilaian kasus yang gagal dipetakan.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T04-S05",
+     "titleId": "Transformasi dan registrasi citra",
+     "explanationId": "Registrasi citra mengikat citra tak berkoordinat (peta hasil pemindaian, foto udara) ke koordinat dengan titik kontrol dan model transformasi. Kualitas registrasi diukur dari sisa kesalahan (residual) di titik kontrol. Praktikum georeferensi peta topografi hasil pemindaian menjadi tugas wajib kursus.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T05",
+   "titleId": "Metadata dan Kualitas Data",
+   "introId": "Topik ini membahas dokumentasi data dan kriteria kualitas yang menentukan kelayakan data untuk analisis.",
+   "subtopics": [
+    {
+     "id": "A-05-T05-S01",
+     "titleId": "Standar metadata (ISO 19115)",
+     "explanationId": "ISO 19115 menetapkan elemen metadata informasi geografis: identifikasi, kualitas, referensi spasial, distribusi, dan tanggung jawab. Metadata yang baik membuat data dapat ditemukan, dinilai, dan dipakai ulang oleh pihak lain. Latihan menulis metadata lengkap untuk satu dataset praktikum menjadi tugas standar kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T05-S02",
+     "titleId": "Akurasi posisi dan atribut",
+     "explanationId": "Akurasi posisi mengukur kesesuaian koordinat terhadap lokasi nyata, sedangkan akurasi atribut mengukur kebenaran nilai karakteristiknya. Keduanya diuji dengan pembanding independen (survei lapangan, data presisi lebih tinggi). Mahasiswa memakai perangkat GPS sederhana untuk menilai akurasi data titik yang mereka kumpulkan.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T05-S03",
+     "titleId": "Kelengkapan, kemutakhiran, konsistensi",
+     "explanationId": "Kelengkapan mengukur apa yang tidak terdokumentasi, kemutakhiran menilai umur data terhadap perubahan ruang, dan konsistensi memeriksa kesesuaian antar elemen data (format, definisi, topologi). Ketiganya menentukan apakah data layak dipakai untuk keputusan. Latihan audit kecil pada dataset publik menyingkap kelalaian yang lazim.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T05-S04",
+     "titleId": "Asal-usul dan garis keturunan data (lineage)",
+     "explanationId": "Lineage merekam proses produksi data: sumber, metode, transformasi, dan siapa yang mengerjakannya. Rekam jejak ini penting untuk menilai kredibilitas dan menelusuri kesalahan. Kursus menuntut mahasiswa menyimpan log transformasi pada setiap tahap kerja data mereka.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T05-S05",
+     "titleId": "Kesadaran propagasi kesalahan",
+     "explanationId": "Kesalahan menumpuk sepanjang alur kerja: kesalahan digitalisasi memengaruhi analisis buffer, kesalahan klasifikasi citra memengaruhi statistik luas hutan. Analis yang baik mengestimasi rentang ketidakpastian hasilnya, bukan hanya menyebut angka tunggal. Diskusi kasus estimasi luas deforestasi menunjukkan implikasinya pada kebijakan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T06",
+   "titleId": "Big Geodata",
+   "introId": "Topik ini memperkenalkan aliran data lokasi besar beserta peluang dan bahaya etiknya.",
+   "subtopics": [
+    {
+     "id": "A-05-T06-S01",
+     "titleId": "Jejak GPS dan data mobilitas",
+     "explanationId": "Jejak GPS dari perangkat dan kendaraan memberi gambaran mobilitas harian dengan resolusi tinggi, bermanfaat untuk studi transportasi dan respons bencana. Masalahnya: bias sampel (hanya pengguna perangkat tertentu) dan sensitivitas privasi. Analis harus menyederhanakan data dengan bijak dan menjaga anonimitas.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T06-S02",
+     "titleId": "Geosensing media sosial",
+     "explanationId": "Geosensing memanfaatkan posting berlokasi untuk mendeteksi kejadian, sentimen wilayah, atau aktivitas krisis secara hampir waktu nyata. Representasi penggunanya bias (usia, kelas, kota besar) sehingga tidak boleh dianggap sensus. Kasus penggunaan data media sosial saat bencana hidrometeorologi di Indonesia menunjukkan manfaat dan batasnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T06-S03",
+     "titleId": "Big data satelit dan analitik awan",
+     "explanationId": "Arsip citra satelit yang terus bertambah diolah di platform awan seperti Google Earth Engine, memungkinkan analisis lintas dekade tanpa unduhan lokal besar. Parapigma ini mengubah pemantauan tutupan lahan dan kebakaran di Indonesia menjadi jauh lebih cepat. Mahasiswa berkenalan dengan antarmuka platform dan skrip dasar.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T06-S04",
+     "titleId": "Tantangan data mining",
+     "explanationId": "Big geodata menuntut keterampilan baru: pemrosesan paralel, pembersihan data kotor, dan interpretasi pola yang masif. Bahaya metodologisnya: mencari pola tanpa hipotesis (data dredging) bisa menghasilkan korelasi palsu yang tampak menakjubkan. Disiplin ilmiah tetap diperlukan di era data besar.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T06-S05",
+     "titleId": "Privasi dan etika riset",
+     "explanationId": "Data lokasi dapat menyingkap ritme hidup pribadi, sehingga riset menuntut persetujuan, anonimisasi, agregasi, dan kepatuhan pada regulasi perlindungan data. Etika berlaku juga pada publikasi peta yang dapat membahayakan kelompok rentan. Mahasiswa menulis protokol etika sederhana untuk proyek data lokasi mereka.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-05-T07",
+   "titleId": "Infrastruktur Geospasial Indonesia",
+   "introId": "Topik penutup menelaah kelembagaan data geospasial Indonesia dan cara mahasiswa memanfaatkannya.",
+   "subtopics": [
+    {
+     "id": "A-05-T07-S01",
+     "titleId": "IGN: Informasi Geospasial Nasional (BIG)",
+     "explanationId": "IGN mencakup data geospasial dasar (peta dasar, jaring geodesi, gravitasi), tematik, dan kewilayahan yang diselenggarakan berdasarkan regulasi informasi geospasial, dengan BIG sebagai penyelenggara. Kerangka ini menyatukan produksi data lintas kementerian di bawah standar yang sama. Mahasiswa belajar menelusuri produk IGN yang relevan untuk topik penelitiannya.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T07-S02",
+     "titleId": "Kebijakan Satu Peta (Kebijakan Satu Peta)",
+     "explanationId": "Kebijakan Satu Peta memandu sinkronisasi data dasar dan data tematik antarinstansi untuk mengatasi konflik peta yang menghambat perizinan dan penanganan sengketa lahan. Implementasinya melibatkan pemutakhiran data dasar, aduan data, dan meta-standar tematik. Kasus ini memperlihatkan betapa kritisnya tata kelola data bagi pembangunan.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T07-S03",
+     "titleId": "Standar informasi geospasial tematik",
+     "explanationId": "Setiap tema data (hutan, lahan, kebencanaan, perkotaan) ditata dengan standar konten, atribut, dan akurasi yang diatur agar produk antarinstansi dapat dipadukan. Membaca standar adalah keterampilan praktis sebelum mengunduh data. Latihan menilai kesesuaian satu data tematik dengan standarnya menjadi tugas kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T07-S04",
+     "titleId": "INA-Geoportal dan layanan data terbuka",
+     "explanationId": "INA-Geoportal menyediakan katalog dan layanan peta daring yang menghubungkan pengguna dengan data geospasial dari berbagai penyelenggara. Layanan data terbuka menurunkan hambatan riset dan mendorong partisipasi publik. Mahasiswa berlatih mengambil data lewat portal dan membaca syarat penggunaannya.",
+     "misconception": null
+    },
+    {
+     "id": "A-05-T07-S05",
+     "titleId": "Peran kelembagaan: BIG, BPS, kementerian sektor",
+     "explanationId": "BIG menangani geospasial, BPS menangani statistik, dan kementerian sektor (kehutanan, kebencanaan, PUPR) mengelola data tematik masing-masing; koordinasinya menjadi tugas kelembagaan nasional. Memahami pembagian peran membantu mahasiswa menemukan sumber data resmi dan saluran advokasi data. Diskusi menelusuri tumpang tindih dan cara menyelesaikannya.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Mengunduh dan mendokumentasikan data BPS",
+   "task": "Unduh data penduduk per kabupaten satu provinsi dari situs BPS, tuliskan sumber, tahun, definisi variabel, dan batasan penggunaan dalam lembar metadata sederhana (mengikuti kerangka ISO 19115 disederhanakan)."
+  },
+  {
+   "title": "Georeferensi peta topografi hasil pemindaian",
+   "task": "Ambil lembar peta topografi hasil pemindaian, georeferensikan di QGIS dengan minimal 6 titik kontrol, laporkan RMS error, dan diskusikan sumber kesalahan yang masih tampak."
+  },
+  {
+   "title": "Membangun metadata untuk dataset lapangan",
+   "task": "Kumpulkan minimal 20 titik dengan GPS di kawasan kampus, susun tabel atribut yang rapi, lalu tulis metadata lengkap (identifikasi, kualitas, CRS, lineage) untuk dataset tersebut."
+  },
+  {
+   "title": "Latihan raster-vector",
+   "task": "Konversi satu data polygon penggunaan lahan ke raster dan sebaliknya satu raster ke polygon; bandingkan luas kelas sebelum dan sesudah konversi dan jelaskan penyebab perbedaannya."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan data spasial dan data atribut beserta contoh masing-masing dari dataset peta penggunaan lahan.",
+   "type": "konsep"
+  },
+  {
+   "q": "Evaluasilah kelebihan dan risiko Kebijakan Satu Peta bagi penyelesaian konflik lahan di Indonesia, dengan menimbang aspek teknis dan kelembagaan.",
+   "type": "esai"
+  },
+  {
+   "q": "Sebutkan urutan skala pengukuran (nominal, ordinal, interval, rasio) beserta satu contoh variabel geografis dan satu operasi statistik yang sah untuk masing-masing.",
+   "type": "konsep"
+  },
+  {
+   "q": "Bila dua dataset dengan datum berbeda ditumpangkan tanpa transformasi dan geseran hasilnya rata-rata 120 meter, jelaskan dampaknya pada analisis buffer 100 meter di sekitar sungai, dan tuliskan langkah koreksi yang benar.",
+   "type": "numerik"
+  },
+  {
+   "q": "Uraikan langkah penilaian kualitas satu dataset unduhan (akurasi, kelengkapan, kemutakhiran, konsistensi, lineage) sebelum Anda memakainya dalam penelitian.",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Memakai data tanpa memeriksa referensi spasial dan datum sehingga dataset salah tumpangkan.",
+  "Mengabaikan skala pengukuran variabel, misalnya merata-ratakan kode kategori nominal.",
+  "Mengunduh data tanpa membaca metadata sehingga tahun, definisi, dan batas penggunaan terabaikan.",
+  "Menganggap semua data sukarelawan (OSM) atau media sosial representatif untuk populasi wilayah.",
+  "Tidak menyimpan lineage transformasi sehingga kesalahan sulit dilacak dan hasil tidak dapat direproduksi."
+ ],
+ "conceptualSummary": "Data geografis memiliki anatomi yang harus dikelola secara disiplin: model representasi, sumber akuisisi, skala pengukuran, georeferensi, metadata, dan kualitas. Indonesia menyediakan ekosistem nyata, dari IGN dan Kebijakan Satu Peta sampai layanan BPS, yang menuntut pemahaman kelembagaan sekaligus teknis. Big geodata membuka peluang analisis baru tetapi menuntut etika dan skeptisisme metodologis. Mahasiswa yang menguasai kursus ini menjadi pengelola data yang dapat dipercaya, kompetensi yang menjadi pembeda profesional geospasial. Fondasi data ini melangsungkan pembelajaran GIS lanjutan, basis data spasial, dan analisis citra satelit.",
+ "textbooks": [
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+  "DeMers, M. N. (2009). Fundamentals of Geographic Information Systems (4th ed.). Wiley.",
+  "Lo, C. P., & Yeung, A. K. W. (2007). Concepts and Techniques of Geographic Information Systems (2nd ed.). Prentice Hall.",
+  "Kitchin, R. (2014). The Data Revolution: Big Data, Open Data, Data Infrastructures and Their Consequences. Sage.",
+  "Kraak, M.-J., & Ormeling, F. (2010). Cartography: Visualization of Spatial Data (3rd ed.). Guilford Press."
+ ],
+ "software": [
+  "QGIS",
+  "ArcGIS Pro",
+  "Google Earth Engine",
+  "PostgreSQL/PostGIS",
+  "Microsoft Excel"
+ ],
+ "competenciesId": [
+  "Mengklasifikasikan jenis dan sumber data geografis secara tepat.",
+  "Menerapkan skala pengukuran pada variabel geografis.",
+  "Mengeoreferensi data menggunakan datum nasional Indonesia.",
+  "Mendokumentasikan metadata dan menilai kualitas data.",
+  "Memanfaatkan layanan infrastruktur geospasial nasional dan data statistik."
+ ],
+ "finalCompetency": "Mahasiswa mampu mengelola alur data geografis secara lengkap: memilih sumber, georeferensi dengan benar, mendokumentasikan metadata, menilai kualitas, dan memakai infrastruktur data nasional secara etis."
+}

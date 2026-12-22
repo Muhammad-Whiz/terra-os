@@ -1,0 +1,818 @@
+     1→{
+     2→ "atlas": [
+     3→  {
+     4→   "id": "atlas-indonesia-overview",
+     5→   "title": "Indonesia: Negara Kepulauan di antara Dua Samudra",
+     6→   "subtitle": "Peta referensi administrasi dan laut",
+     7→   "kind": "real-map",
+     8→   "mapStyle": {
+     9→    "basemap": "osm",
+    10→    "center": [
+    11→     117.5,
+    12→     -2.2
+    13→    ],
+    14→    "zoom": 4.4
+    15→   },
+    16→   "bbox": [
+    17→    94.5,
+    18→    -11.2,
+    19→    141.2,
+    20→    6.3
+    21→   ],
+    22→   "source": "OpenStreetMap contributors (basemap) dan Batas Wilayah RI (Kemendagri/BIG)",
+    23→   "sourceDate": "Data berkelanjutan; basemap per tanggal akses",
+    24→   "scale": "Peta layar skala kecil (~1:20 juta pada zoom awal; skala berubah saat zoom)",
+    25→   "legend": [
+    26→    "Laut: biru abu-abu",
+    27→    "Darat: putih-krem",
+    28→    "Batas provinsi: garis",
+    29→    "Ibu kota: titik label"
+    30→   ],
+    31→   "orientation": "Utara di atas",
+    32→   "projection": "Peta web mercator (EPSG:3857); perhatikan distorsi area di latrend tinggi",
+    33→   "scientificExplanation": "Indonesia terbentang 6.400 km dari Sumatra hingga Papua pada posisi pertemuan dua samudra (Pasifik-Indik) dan dua benua (Asia-Australia). Konfigurasi kepulauan menjadikan laut sebagai penghubung sekaligus pemisah wilayah: penghubung untuk jalur perdagangan, pemisah untuk biogeografi dan konektivitas infrastruktur.",
+    34→   "geographicInterpretation": "Amati sebaran kepulauan: Jawa kecil tetapi padat, Kalimantan besar dengan pesisir luas, Papua jauh dari pusat ekonomi. Pertanyaan kepulauan (kesenjangan antar pulau) terlihat langsung dari pola distribusi kota besar.",
+    35→   "analyticalQuestions": [
+    36→    "Mengapa kota-kota besar cenderung berada di pesisir utara Jawa dan pesisir Sumatra?",
+    37→    "Manakah pulau yang paling terisolasi dari Ibu Kota dan apa implikasinya?",
+    38→    "Bagaimana posisi Indonesia pada jalur pelayaran global memengaruhi sebaran pelabuhan?"
+    39→   ]
+    40→  },
+    41→  {
+    42→   "id": "atlas-topography",
+    43→   "title": "Relief Indonesia pada Peta Topografi",
+    44→   "subtitle": "Kontur dan elevasi dari OpenTopoMap",
+    45→   "kind": "real-map",
+    46→   "mapStyle": {
+    47→    "basemap": "opentopomap",
+    48→    "center": [
+    49→     110.5,
+    50→     -6.8
+    51→    ],
+    52→    "zoom": 7.5
+    53→   },
+    54→   "bbox": [
+    55→    105.5,
+    56→    -9.0,
+    57→    115.5,
+    58→    -4.5
+    59→   ],
+    60→   "source": "OpenTopoMap (data SRTM; rendering kartografis OpenTopoMap), OpenStreetMap contributors",
+    61→   "sourceDate": "SRTM (2000, perbaikan berlanjut); akses per tanggal",
+    62→   "scale": "Peta layar menengah (~1:500 ribu pada zoom awal)",
+    63→   "legend": [
+    64→    "Hijau: dataran rendah",
+    65→    "Coklat ke abu-abu: ketinggian meningkat",
+    66→    "Kontur: garis elevasi sama",
+    67→    "Biru: jaringan sungai"
+    68→   ],
+    69→   "orientation": "Utara di atas",
+    70→   "projection": "Web mercator (EPSG:3857)",
+    71→   "scientificExplanation": "Pulau Jawa adalah busur vulkanik aktif: punggungan pegunungan kapur di utara-selatan dan rangkaian gunung api andesitik di tengah. Relief menentukan arah sungai, distribusi hujan (orografik), dan lokasi lahan sawah di dataran alluvial.",
+    72→   "geographicInterpretation": "Bandingkan pesisir utara (dataran rendah, sawah, kota) dengan pesisir selatan (lereng curam, tebing). Kerapian jaringan sungai di dataran utara menjelaskan pola irigasi klasik Jawa.",
+    73→   "analyticalQuestions": [
+    74→    "Di mana kontur paling rapat dan apa artinya bagi aksesibilitas?",
+    75→    "Mengapa kota besar Jawa berada di dataran pantai utara?",
+    76→    "Apa risiko pembangunan di lembah sempit antar gunung api?"
+    77→   ]
+    78→  },
+    79→  {
+    80→   "id": "atlas-pacific-ring",
+    81→   "title": "Sabuk Aktif: Sebaran Gempa di Sekitar Indonesia",
+    82→   "subtitle": "Peta tematik titik gempa riil",
+    83→   "kind": "real-map",
+    84→   "mapStyle": {
+    85→    "basemap": "osm",
+    86→    "center": [
+    87→     123.0,
+    88→     -3.5
+    89→    ],
+    90→    "zoom": 4.0,
+    91→    "overlay": "earthquakes"
+    92→   },
+    93→   "bbox": [
+    94→    93.0,
+    95→    -12.5,
+    96→    145.0,
+    97→    8.0
+    98→   ],
+    99→   "source": "Katalog gempa USGS Earthquake Catalog (api: earthquake.usgs.gov) digabung basemap OpenStreetMap",
+   100→   "sourceDate": "Katalog historis USGS (magnitudo >= 5, 1990-2025); diambil saat peta dibuka",
+   101→   "scale": "Skala kecil regional",
+   102→   "legend": [
+   103→    "Titik: pusat gempa",
+   104→    "Ukuran titik: magnitudo",
+   105→    "Warna: kedalaman"
+   106→   ],
+   107→   "orientation": "Utara di atas",
+   108→   "projection": "Web mercator (EPSG:3857)",
+   109→   "scientificExplanation": "Indonesia berada pada pertemuan tiga lempeng besar (Indo-Australia, Pasifik, Eurasia) dan busur subduksi aktif (Sunda, Banda, Sulawesi). Pola titik gempa membentuk busur jelas di sepanjang palung: bukti langsung aktivitas batas lempeng.",
+   110→   "geographicInterpretation": "Perhatikan garis gempa di lepas pantai barat Sumatra, selatan Jawa, utara Sulawesi, dan zona Banda. Busur gempa landas (interplate) lebih teratur daripada gempa dalam lempeng (intraplate) yang tersebar.",
+   111→   "analyticalQuestions": [
+   112→    "Mengapa gempa dalam (deep focus) muncul jauh di dalam daratan Sumatra?",
+   113→    "Kota besar mana yang paling dekat busur subduksi aktif dan apa implikasi mitigasinya?",
+   114→    "Apa beda pola gempa Sumatra dan Maluku?"
+   115→   ]
+   116→  },
+   117→  {
+   118→   "id": "atlas-rivers-das",
+   119→   "title": "DAS Utama dan Jaringan Sungai Indonesia",
+   120→   "subtitle": "Peta hidrografi",
+   121→   "kind": "real-map",
+   122→   "mapStyle": {
+   123→    "basemap": "osm",
+   124→    "center": [
+   125→     114.0,
+   126→     -1.0
+   127→    ],
+   128→    "zoom": 5.0,
+   129→    "overlay": "none"
+   130→   },
+   131→   "bbox": [
+   132→    95.0,
+   133→    -8.0,
+   134→    140.0,
+   135→    6.0
+   136→   ],
+   137→   "source": "OpenStreetMap (waterway) dan batas wilayah resmi",
+   138→   "sourceDate": "Data berkelanjutan",
+   139→   "scale": "Skala kecil",
+   140→   "legend": [
+   141→    "Garis biru: sungai",
+   142→    "Area biru: danau/waduk",
+   143→    "Label: DAS utama"
+   144→   ],
+   145→   "orientation": "Utara di atas",
+   146→   "projection": "Web mercator",
+   147→   "scientificExplanation": "DAS besar Indonesia (Kapuas, Mahakam, Barito, Musi, Sumani, Ciliwung, Solo, Brantas, Mamberamo) berada pada dataran alluvial atau cekungan. Pola aliran dendritik dominan pada dataran; pola trelis pada pegunungan kapur; radial pada gunung api.",
+   148→   "geographicInterpretation": "Sungai Kalimantan dan Sumatra panjang dan meander (dataran rendah, debit besar), sungai Jawa pendek dan curam (relief sempit). Perbedaan ini menjelaskan transportasi sungai di Kalimantan versus irigasi di Jawa.",
+   149→   "analyticalQuestions": [
+   150→    "Mengapa Kapuas menjadi sungai terpanjang Indonesia?",
+   151→    "Bagaimana pola aliran Sungai Solo mencerminkan sejarah geologis?",
+   152→    "Apa konsekuensi pembangunan di bantaran sungai pada pola banjir?"
+   153→   ]
+   154→  },
+   155→  {
+   156→   "id": "atlas-urban-java",
+   157→   "title": "Kepadatan Urban: Koridor Megapolitan Jawa",
+   158→   "subtitle": "Peta penggunaan lahan terbangun",
+   159→   "kind": "real-map",
+   160→   "mapStyle": {
+   161→    "basemap": "osm",
+   162→    "center": [
+   163→     107.0,
+   164→     -6.4
+   165→    ],
+   166→    "zoom": 8.0
+   167→   },
+   168→   "bbox": [
+   169→    105.8,
+   170→    -7.3,
+   171→    108.0,
+   172→    -5.8
+   173→   ],
+   174→   "source": "OpenStreetMap (built-up via landuse/residential tagging) dan data penduduk BPS",
+   175→   "sourceDate": "Data berkelanjutan",
+   176→   "scale": "Skala menengah",
+   177→   "legend": [
+   178→    "Area abu-abu keunguan: permukiman terbangun",
+   179→    "Hijau: vegetasi/hutan kota",
+   180→    "Biru: air"
+   181→   ],
+   182→   "orientation": "Utara di atas",
+   183→   "projection": "Web mercator",
+   184→   "scientificExplanation": "Megapolitan Jakarta-Bandung membentang mengikuti dataran utara dan koridor tol: pola urban yang melompat (leapfrog) ke kota satelit. Kepadatan tinggi pesisir utara mengikuti sejarah jalur DAG (Deli-Mataram: jalan Anyer-Panarukan kolonial) dan infrastruktur irigasi.",
+   185→   "geographicInterpretation": "Perhatikan gap vegetasi di Bogor-Puncak dan arah pertumbuhan ke timur (Karawang-Subang) pada lahan sawah produktif: konflik pangan-permukiman.",
+   186→   "analyticalQuestions": [
+   187→    "Mengapa pertumbuhan mengarah ke sawah datar alih-alih lereng selatan?",
+   188→    "Apa konsekuensi subsidence Jakarta pada pola permukiman?",
+   189→    "Bagaimana kebijakan kota baru (IKN) dapat mengubah pola ini?"
+   190→   ]
+   191→  },
+   192→  {
+   193→   "id": "atlas-karst",
+   194→   "title": "Kawasan Karst Gunung Sewu",
+   195→   "subtitle": "Peta batas area karst dan relief",
+   196→   "kind": "real-map",
+   197→   "mapStyle": {
+   198→    "basemap": "opentopomap",
+   199→    "center": [
+   200→     110.7,
+   201→     -8.1
+   202→    ],
+   203→    "zoom": 9.5
+   204→   },
+   205→   "bbox": [
+   206→    110.0,
+   207→    -8.5,
+   208→    111.4,
+   209→    -7.7
+   210→   ],
+   211→   "source": "OpenTopoMap (SRTM) dan OpenStreetMap",
+   212→   "sourceDate": "SRTM; akses per tanggal",
+   213→   "scale": "Skala besar regional",
+   214→   "legend": [
+   215→    "Konkoti: doline dan lembah karst",
+   216→    "Kontur rapat: tebing karst",
+   217→    "Titik: goa terdaftar"
+   218→   ],
+   219→   "orientation": "Utara di atas",
+   220→   "projection": "Web mercator",
+   221→   "scientificExplanation": "Gunung Sewu adalah kawasan karst tropis konik tertua dan paling representatif di Asia Tenggara (UNESCO Global Geopark sejak 2015): batugamping formasi Wonosari-Jatisari, dikarstifikasi sejak Neogen. Doline rapat dan tebing klip memunculkan ekosistem khas dan permasalahan air.",
+   222→   "geographicInterpretation": "Relief konkoid tidak punya sungai permukaan: air mengalir di bawah tanah (gang-gang, goa). Masyarakat menyesuaikan: umbi, lumbung goa, dan demografi tersebar di doline.",
+   223→   "analyticalQuestions": [
+   224→    "Mengapa permukiman menumpuk di sekitar doline?",
+   225→    "Apa risiko penambangan batugamping bagi air tanah?",
+   226→    "Bagaimana status Geopark mengubah pendekatan pembangunan?"
+   227→   ]
+   228→  },
+   229→  {
+   230→   "id": "atlas-peko-borneo",
+   231→   "title": "Permukaan Gambut Kalimantan Tengah",
+   232→   "subtitle": "Relief dataran gambut dan sungai",
+   233→   "kind": "real-map",
+   234→   "mapStyle": {
+   235→    "basemap": "opentopomap",
+   236→    "center": [
+   237→     113.8,
+   238→     -2.5
+   239→    ],
+   240→    "zoom": 7.5
+   241→   },
+   242→   "bbox": [
+   243→    111.5,
+   244→    -4.0,
+   245→    116.0,
+   246→    -1.0
+   247→   ],
+   248→   "source": "OpenTopoMap (SRTM) dan OpenStreetMap",
+   249→   "sourceDate": "SRTM (gambut dangkal terdeteksi samar); akses per tanggal",
+   250→   "scale": "Skala menengah",
+   251→   "legend": [
+   252→    "Warna sangat datar: dataran gambut",
+   253→    "Garis biru: sungai meander",
+   254→    "Area hijau: hutan/sabana"
+   255→   ],
+   256→   "orientation": "Utara di atas",
+   257→   "projection": "Web mercator",
+   258→   "scientificExplanation": "Dataran gambut Kalimantan Tengah adalah pesisir akumulasi kuartner: gambut hingga >10 m, topografi hampir datar (0-3 m), drainase melambat, dan permukaan air sangat pegeed. Kebakaran gambut (El Nino 2015/2019) menjadikan area ini isu global emisi.",
+   259→   "geographicInterpretation": "Sungai meander lebar dan lembah lembut menunjukkan akumulasi sedimen: kondisi ideal pembentukan gambut. Konversi gambut ke sawah/perkebunan menurunkan permukaan air dan meningkatkan risiko kebakaran.",
+   260→   "analyticalQuestions": [
+   261→    "Mengapa gambut terbentuk di dataran pesisir dan bukan di pegunungan?",
+   262→    "Apa dampak kanalisasi (pelabuhan) pada hidrologi gambut?",
+   263→    "Bagaimana pemetaan permukaan gambut membantu restorasi?"
+   264→   ]
+   265→  },
+   266→  {
+   267→   "id": "atlas-earth-global",
+   268→   "title": "Bumi Global: Samudra, Benua, dan Klimat",
+   269→   "subtitle": "Peta dunia referensi",
+   270→   "kind": "real-map",
+   271→   "mapStyle": {
+   272→    "basemap": "osm",
+   273→    "center": [
+   274→     15.0,
+   275→     5.0
+   276→    ],
+   277→    "zoom": 1.6
+   278→   },
+   279→   "bbox": [
+   280→    -180.0,
+   281→    -60.0,
+   282→    180.0,
+   283→    75.0
+   284→   ],
+   285→   "source": "OpenStreetMap contributors",
+   286→   "sourceDate": "Data berkelanjutan",
+   287→   "scale": "Skala sangat kecil (global)",
+   288→   "legend": [
+   289→    "Darat: putih-krem",
+   290→    "Laut: biru abu-abu",
+   291→    "Grid graticule: 10-derajat"
+   292→   ],
+   293→   "orientation": "Utara di atas",
+   294→   "projection": "Web mercator (distorsi kuat di kutub; ingat Greeneland tampak besar)",
+   295→   "scientificExplanation": "Distribusi darat-laut global (29/71 persen) dan konfigurasi benua menentukan sirkulasi atmosfer dan laut: band tekana tinggi 30-derajat, ITCZ ekuator, dan arus termohalin. Posisi Indonesia di ITCZ dan pertemuan samudra menjelaskan iklim maritim tropisnya.",
+   296→   "geographicInterpretation": "Bandingkan lebar darat Asia-Afrika vs Amerika pada garis lintang sama: jarak darat-laut memengaruhi kontras musiman (kontinentalitas).",
+   297→   "analyticalQuestions": [
+   298→    "Mengapa padanan gurun dunia terletak pada lintang 20-30 derajat?",
+   299→    "Apa beda iklim pulau kecil dan interior benua pada lintang sama?",
+   300→    "Bagaimana mercator menyesatkan perbandingan area negara?"
+   301→   ]
+   302→  },
+   303→  {
+   304→   "id": "atlas-volcanoes",
+   305→   "title": "Gunung Api Aktif Indonesia",
+   306→   "subtitle": "Sebaran titik vulkanik pada relief",
+   307→   "kind": "real-map",
+   308→   "mapStyle": {
+   309→    "basemap": "opentopomap",
+   310→    "center": [
+   311→     110.0,
+   312→     -7.5
+   313→    ],
+   314→    "zoom": 6.0,
+   315→    "overlay": "none"
+   316→   },
+   317→   "bbox": [
+   318→    95.0,
+   319→    -10.0,
+   320→    125.0,
+   321→    -4.0
+   322→   ],
+   323→   "source": "Daftar gunung api aktif resmi Magmatik/MAGMA Indonesia (magma.esdm.go.id); rendering OpenTopoMap",
+   324→   "sourceDate": "Daftar gunung api aktif per MAGMA (diperbarui berkala oleh pusat vulkanologi)",
+   325→   "scale": "Skala kecil-menengah",
+   326→   "legend": [
+   327→    "Konkoti: puncak vulkanik",
+   328→    "Kontur: relief",
+   329→    "Titik: gunung api aktif terdaftar"
+   330→   ],
+   331→   "orientation": "Utara di atas",
+   332→   "projection": "Web mercator",
+   333→   "scientificExplanation": "Busur vulkanik Sunda mengikuti subduksi lempeng Indo-Australia di bawah Eurasia: puncak andesitik berdiri pada 200-300 km dari palung. Struktur kelompok (kerucut monogenetik vs stratovulkan) mencerminkan perbedaan magma dan periode.",
+   334→   "geographicInterpretation": "Perhatikan kerapian gunung api di Jawa Tengah-Timur vs Sumatra: kerak Jawa lebih tipis dan kompresi lebih tinggi, sehingga gunung api lebih rapat.",
+   335→   "analyticalQuestions": [
+   336→    "Mengapa tidak ada gunung api di Kalimantan (siku Tumulus)?",
+   337→    "Kota mana yang paling dekat gunung api aktif dan bagaimana zonasi penyangga diatur?",
+   338→    "Bagaimana data MAGMA membantu peringatan dini?"
+   339→   ]
+   340→  },
+   341→  {
+   342→   "id": "atlas-coastal-mangrove",
+   343→   "title": "Pesisir dan Mangrove Timur Sumatra",
+   344→   "subtitle": "Bentang pesisir dan hutan mangrove",
+   345→   "kind": "real-map",
+   346→   "mapStyle": {
+   347→    "basemap": "osm",
+   348→    "center": [
+   349→     104.0,
+   350→     1.0
+   351→    ],
+   352→    "zoom": 7.0
+   353→   },
+   354→   "bbox": [
+   355→    99.5,
+   356→    -1.5,
+   357→    108.5,
+   358→    3.5
+   359→   ],
+   360→   "source": "OpenStreetMap (coastline, mangrove tagging) dan OpenTopoMap (relief pesisir)",
+   361→   "sourceDate": "Data berkelanjutan",
+   362→   "scale": "Skala menengah",
+   363→   "legend": [
+   364→    "Hijau tua: mangrove/hutan bakau",
+   365→    "Biru: muara dan laut",
+   366→    "Abu: permukiman pesisir"
+   367→   ],
+   368→   "orientation": "Utara di atas",
+   369→   "projection": "Web mercator",
+   370→   "scientificExplanation": "Pesisir timur Sumatra adalah dataran akumulasi rendah dengan muara lebar dan tanggul pasir (berrier): ideal bagi mangrove (Rhizophora, Avicennia). Mangrove menyediakan jasa: mitigasi gelombang, habitat, karbon biru, dan perlindungan erosi.",
+   371→   "geographicInterpretation": "Mukim mangrove mengikuti muara; konversi ke tambak menurunkan perlindungan pesisir: catatan khusus tsunami Aceh 2004 (mangrove mengurangi dampak di beberapa area).",
+   372→   "analyticalQuestions": [
+   373→    "Mengapa mangrove tumbuh di muara dan bukan di tebing karst?",
+   374→    "Apa trade-off tambak vs mangrove bagi masyarakat pesisir?",
+   375→    "Bagaimana restorasi mangrove diperhitungkan dalam mitigasi?"
+   376→   ]
+   377→  },
+   378→  {
+   379→   "id": "atlas-plate-tectonics",
+   380→   "title": "Lempeng dan Batas Tektonik Indonesia",
+   381→   "subtitle": "Peta konsep-telagai data riil",
+   382→   "kind": "hybrid-map",
+   383→   "mapStyle": {
+   384→    "basemap": "opentopomap",
+   385→    "center": [
+   386→     120.0,
+   387→     -2.5
+   388→    ],
+   389→    "zoom": 4.5
+   390→   },
+   391→   "bbox": [
+   392→    92.0,
+   393→    -13.0,
+   394→    148.0,
+   395→    8.0
+   396→   ],
+   397→   "source": "OpenTopoMap (relief) dan data batas lempeng MORVEL/GeoMapApp (riset publik) di deteksi saat peta dibuka",
+   398→   "sourceDate": "Model lempeng riset publik (MORVEL 2010); relief SRTM",
+   399→   "scale": "Skala kecil regional",
+   400→   "legend": [
+   401→    "Garis: batas lempeng",
+   402→    "Panah: arah gerak lempeng",
+   403→    "Konkorti: relief"
+   404→   ],
+   405→   "orientation": "Utara di atas",
+   406→   "projection": "Web mercator",
+   407→   "scientificExplanation": "Indonesia adalah zona interaksi tiga lempeng besar (Indo-Australia ~7 cm/tahun ke utara, Pasifik ke barat, Eurasia) dan blok mikro (Sunda Shelf, Molucca Sea, Timor). Batas konvergen (palung Sunda), transform (Fuya-Ha), dan divergen (Molucca backarc) semuanya hadir.",
+   408→   "geographicInterpretation": "Batas lempeng menjelaskan pola gempa, vulkanik, dan pengangkatan busur (arc-continent collision di Papua). Palung Java Trench adalah sumber gempa besar historis (2004 Aceh, 2006 Pangandaran).",
+   409→   "analyticalQuestions": [
+   410→    "Di mana batas konvergen paling cepat dan apa buktinya di relief?",
+   411→    "Bagaimana blok mikro Sulawesi memengaruhi pola gempa?",
+   412→    "Mengapa Papua tidak punya busur vulkanik modern yang aktif?"
+   413→   ]
+   414→  },
+   415→  {
+   416→   "id": "atlas-weather-extremes",
+   417→   "title": "Cuaca Ekstrem dan Wilayah Rawan Indonesia",
+   418→   "subtitle": "Peta referensi pola bahaya hidrometeorologis",
+   419→   "kind": "hybrid-map",
+   420→   "mapStyle": {
+   421→    "basemap": "osm",
+   422→    "center": [
+   423→     117.5,
+   424→     -2.2
+   425→    ],
+   426→    "zoom": 4.4,
+   427→    "overlay": "none"
+   428→   },
+   429→   "bbox": [
+   430→    94.5,
+   431→    -11.2,
+   432→    141.2,
+   433→    6.3
+   434→   ],
+   435→   "source": "Prakiraan dan peringatan dini BMKG (bmkg.go.id); basemap OpenStreetMap contributors",
+   436→   "sourceDate": "Produk BMKG diperbarui berkala; basemap per tanggal akses",
+   437→   "scale": "Skala kecil regional (~1:20 juta pada zoom awal; skala berubah saat zoom)",
+   438→   "legend": [
+   439→    "Zona potensi hujan lebat (kategori konseptual)",
+   440→    "Zona angin kencang dan puting belitiang (konseptual)",
+   441→    "Zona gelombang tinggi pada perairan (konseptual)",
+   442→    "Kategori menggambarkan pola umum musiman, bukan lapisan data langsung",
+   443→    "Verifikasi prakiraan dan peringatan resmi melalui bmkg.go.id"
+   444→   ],
+   445→   "orientation": "Utara di atas",
+   446→   "projection": "Web mercator (EPSG:3857)",
+   447→   "scientificExplanation": "Indonesia berada pada kawasan benua maritim (maritime continent) dengan konveksi atmosfer intens sepanjang tahun. Muson barat (Desember-Februari) membawa uap air dari Asia dan memperbesar hujan pada Sumatra, Jawa, dan Kalimantan; muson timur (Juni-Agustus) lebih kering pada wilayah selatan. Zona Konvergensi Intertropis (ITCZ) menandai pita pertemuan angin tempat awan konvektif berkembang, sedangkan Osilasi Madden-Julian (MJO) mengatur paket konveksi yang merambat ke timur dalam 30-60 hari. Interaksi muson, ITCZ, dan MJO dengan topografi serta suhu permukaan laut menjelaskan pola hujan lebat, angin kencang, dan gelombang tinggi yang dipantau BMKG secara operasional.",
+   448→   "geographicInterpretation": "Baca peta referensi ini sebagai kanvas pola musiman: saat muson barat, hujan lebat cenderung menimpa pesisir timur Sumatra dan pantai utara Jawa; saat muson timur, porsi hujan bergeser ke Indonesia bagian timur. Wilayah rawan menumpuk pada pesisir utara Jawa (hujan lebat dan banjir rob), lembah serta lereng pegunungan (bahaya hidrometeorologis), dan perairan selatan (gelombang tinggi). Gunakan kategori legenda sebagai kerangka diskusi, lalu bandingkan dengan peta potensi BMKG terkini.",
+   449→   "analyticalQuestions": [
+   450→    "Mengapa pesisir timur Sumatra lebih sering menerima hujan lebat pada muson barat daripada muson timur?",
+   451→    "Bagaimana fase Osilasi Madden-Julian dapat memperkuat atau menekan potensi hujan lebat di wilayah Anda?",
+   452→    "Mengapa gelombang tinggi pada perairan selatan Jawa cenderung meningkat saat muson timur aktif?"
+   453→   ]
+   454→  },
+   455→  {
+   456→   "id": "atlas-landcover-worldcover",
+   457→   "title": "Penutupan Lahan Indonesia: ESA WorldCover 10 m",
+   458→   "subtitle": "Kelas penutupan lahan hasil klasifikasi Sentinel-1 dan Sentinel-2",
+   459→   "kind": "hybrid-map",
+   460→   "mapStyle": {
+   461→    "basemap": "osm",
+   462→    "center": [
+   463→     113.0,
+   464→     -1.5
+   465→    ],
+   466→    "zoom": 5.0,
+   467→    "overlay": "none"
+   468→   },
+   469→   "bbox": [
+   470→    95.0,
+   471→    -11.0,
+   472→    141.0,
+   473→    6.5
+   474→   ],
+   475→   "source": "ESA WorldCover 10 m/2021 (esa-worldcover.org); citra Sentinel Copernicus (copernicus.eu); basemap OpenStreetMap contributors",
+   476→   "sourceDate": "ESA WorldCover versi 2021; basemap per tanggal akses",
+   477→   "scale": "Skala kecil-menengah; resolusi asli data 10 meter",
+   478→   "legend": [
+   479→    "Pohon/hutan: kanopi pohon rapat dan jarang",
+   480→    "Lahan basah mangrove: hutan bakau pesisir",
+   481→    "Tanaman pangan: sawah dan lahan tanaman",
+   482→    "Lahan terbangun: permukiman dan infrastruktur",
+   483→    "Tanah telanjang: permukaan tanpa vegetasi",
+   484→    "Badan air: danau, waduk, dan sungai lebar"
+   485→   ],
+   486→   "orientation": "Utara di atas",
+   487→   "projection": "Web mercator (EPSG:3857)",
+   488→   "scientificExplanation": "ESA WorldCover memetakan penutupan lahan global pada resolusi 10 meter untuk tahun 2021 dengan menggabungkan citra Sentinel-1 (radar, peka struktur permukaan) dan Sentinel-2 (optik multispektral, peka klorofil dan kelembapan) dari program Copernicus. Klasifikasi dihasilkan pembelajaran mesin yang dilatih dengan sampel validasi global. Pada Indonesia, kelas pohon/hutan mendominasi Kalimantan, Sumatra, dan Papua; mangrove menempel pada pesisir akumulasi; tanaman pangan membentang pada dataran alluvial Jawa; lahan terbangun menumpuk pada koridor urban; tanah telanjang dan badan air melengkapi mosaik.",
+   489→   "geographicInterpretation": "Bandingkan sebaran kelas dengan relief dan pesisir: hutan menuruni lereng gunung, mangrove mengikuti muara dan teluk dangkal, sawah menempati dataran banjir sungai. Perhatikan keterbatasan klasifikasi pada tutupan campuran, misalnya perkebunan tahunan versus hutan tanaman, sehingga interpretasi selalu memerlukan verifikasi lapangan atau citra beresolusi tinggi.",
+   490→   "analyticalQuestions": [
+   491→    "Mengapa mangrove relatif mudah dipetakan oleh Sentinel-2 pada pesisir timur Sumatra?",
+   492→    "Kelas mana yang paling rentan tertukar antara perkebunan dan hutan tanaman, dan mengapa?",
+   493→    "Bagaimana perbedaan hasil WorldCover 10 m dengan data penutupan lahan resmi nasional dapat dijelaskan?"
+   494→   ]
+   495→  },
+   496→  {
+   497→   "id": "atlas-pantura-corridor",
+   498→   "title": "Koridor Pantura: Jalur Nasional Pantai Utara Jawa",
+   499→   "subtitle": "Pola jalan, kota, dan ekonomi pada pesisir utara",
+   500→   "kind": "real-map",
+   501→   "mapStyle": {
+   502→    "basemap": "osm",
+   503→    "center": [
+   504→     110.9,
+   505→     -6.6
+   506→    ],
+   507→    "zoom": 7.0,
+   508→    "overlay": "none"
+   509→   },
+   510→   "bbox": [
+   511→    108.8,
+   512→    -7.3,
+   513→    113.0,
+   514→    -6.0
+   515→   ],
+   516→   "source": "OpenStreetMap contributors (jaringan jalan dan permukiman)",
+   517→   "sourceDate": "Data berkelanjutan; per tanggal akses",
+   518→   "scale": "Skala menengah (~1:500 ribu pada zoom awal; skala berubah saat zoom)",
+   519→   "legend": [
+   520→    "Jalan trunk/primary: koridor jalur nasional Pantura",
+   521→    "Kota pantai utara: simpul distribusi barang",
+   522→    "Hijau: hutan lindung dan pegunungan selatan",
+   523→    "Biru: Laut Jawa dan muara",
+   524→    "Jejak historis: jalur Anyer-Panarukan (Daendels, 1808)"
+   525→   ],
+   526→   "orientation": "Utara di atas",
+   527→   "projection": "Web mercator (EPSG:3857)",
+   528→   "scientificExplanation": "Jalur Pantura adalah koridor jalan nasional pada pesisir utara Jawa yang menghubungkan Merak hingga Banyuwangi melalui simpul-simpul kota pantai. Bentuk koridor berakar pada jalan raya pos kolonial Anyer-Panarukan yang dibangun pada masa Daendels (1808), lalu berkembang menjadi tulang punggung lalu lintas barang dan penumpang. Dataran alluvial yang rata, keberadaan pelabuhan, dan kawasan industri membuat kota bertumbuh linier mengikuti jalan; pola koridor ini terbaca jelas pada jaringan jalan dan permukiman di basemap OpenStreetMap.",
+   529→   "geographicInterpretation": "Perhatikan kota besar Pantura seperti Cirebon, Tegal, Pekalongan, dan Semarang yang tumbuh sebagai simpul distribusi: pasar, pelabuhan, dan jalan lingkar mengelilingi inti kota. Fungsi ganda jalan nasional, sebagai arteri antarwilayah sekaligus jalan kota, memicu kemacetan. Bandingkan kerapatan permukiman pada pesisir dengan pegunungan selatan yang membatasi pertumbuhan linier.",
+   530→   "analyticalQuestions": [
+   531→    "Mengapa kota pesisir utara Jawa bertumbuh linier mengikuti jalan alih-alih melingkar?",
+   532→    "Apa konsekuensi pemisahan fungsi jalan nasional dan jalan kota bagi kemacetan Pantura?",
+   533→    "Bagaimana kehadiran jalan tol mengubah peran jalan nasional lama bagi ekonomi lokal?"
+   534→   ]
+   535→  },
+   536→  {
+   537→   "id": "atlas-seismic-ring",
+   538→   "title": "Kegempaan Indonesia pada Cincin Api",
+   539→   "subtitle": "Pola seismisitas dan batas lempeng aktif",
+   540→   "kind": "hybrid-map",
+   541→   "mapStyle": {
+   542→    "basemap": "osm",
+   543→    "center": [
+   544→     120.0,
+   545→     -3.0
+   546→    ],
+   547→    "zoom": 4.3,
+   548→    "overlay": "none"
+   549→   },
+   550→   "bbox": [
+   551→    92.0,
+   552→    -13.0,
+   553→    148.0,
+   554→    8.0
+   555→   ],
+   556→   "source": "Portal gempabumi BMKG (bmkg.go.id); katalog historis USGS (usgs.gov); basemap OpenStreetMap contributors",
+   557→   "sourceDate": "Katalog gempa diperbarui berkelanjutan; basemap per tanggal akses",
+   558→   "scale": "Skala kecil regional (~1:25 juta pada zoom awal; skala berubah saat zoom)",
+   559→   "legend": [
+   560→    "Busur gempa dangkal: mengikuti alur palung",
+   561→    "Gempa menengah dan dalam: di bawah daratan",
+   562→    "Sesar Sumatra: gempa geser pada daratan",
+   563→    "Keterangan menggambarkan pola konseptual, bukan lapisan titik gempa langsung",
+   564→    "Kejadian gempa terkini: portal gempabumi bmkg.go.id"
+   565→   ],
+   566→   "orientation": "Utara di atas",
+   567→   "projection": "Web mercator (EPSG:3857)",
+   568→   "scientificExplanation": "Indonesia terletak pada pertemuan lempeng Indo-Australia, Eurasia, dan Pasifik yang saling mendekat beberapa sentimeter per tahun. Lempeng Indo-Australia menuruni Zona Subduksi Sunda sehingga terbentuk Palung Jawa (Sunda) dan Palung Sumatra; gempa batas lempeng menyusuri alur palung dari Aceh hingga Nusa Tenggara. Pada daratan Sumatra, Sesar Sumatra memindahkan blok secara geser karena gerak oblik subduksi. Interaksi lempeng Pasifik dan lempeng mikro Maluku-Papua menghasilkan seismisitas kompleks. Kedalaman gempa yang bertambah ke arah daratan merupakan jejak lempeng menurun (zona Wadati-Benioff).",
+   569→   "geographicInterpretation": "Baca pola, bukan titik tunggal: alur gempa dangkal pada lepas pantai barat Sumatra dan selatan Jawa menandai zona megathrust; gempa menengah dan dalam muncul di bawah daratan; gempa geser menyusuri Sesar Sumatra. Bandingkan busur yang rapi di Sumatra dan Jawa dengan pola tak beraturan di Maluku-Papua, lalu hubungkan dengan sebaran kota besar untuk diskusi mitigasi.",
+   570→   "analyticalQuestions": [
+   571→    "Mengapa gempa megathrust berpusat di lepas pantai alih-alih di daratan?",
+   572→    "Bagaimana pola kedalaman gempa di Sumatra mengungkap kemiringan lempeng yang menurun?",
+   573→    "Apa implikasi kedudukan Indonesia pada Cincin Api bagi mitigasi kota besar pesisir?"
+   574→   ]
+   575→  },
+   576→  {
+   577→   "id": "atlas-population-density",
+   578→   "title": "Distribusi dan Kepadatan Penduduk Indonesia",
+   579→   "subtitle": "Pola konsentrasi penduduk menurut data statistik resmi",
+   580→   "kind": "hybrid-map",
+   581→   "mapStyle": {
+   582→    "basemap": "osm",
+   583→    "center": [
+   584→     117.5,
+   585→     -2.2
+   586→    ],
+   587→    "zoom": 4.4,
+   588→    "overlay": "none"
+   589→   },
+   590→   "bbox": [
+   591→    94.5,
+   592→    -11.2,
+   593→    141.2,
+   594→    6.3
+   595→   ],
+   596→   "source": "Data agregat kependudukan BPS berbasis Sensus Penduduk dan fase Interkensus (bps.go.id); basemap OpenStreetMap contributors (openstreetmap.org); pola kelas kepadatan digambarkan konseptual untuk keperluan pembelajaran",
+   597→   "sourceDate": "Sensus Penduduk dan fase Interkensus BPS sesuai edisi data yang dirujuk; basemap per tanggal akses",
+   598→   "scale": "Skala kecil nasional (~1:20 juta pada zoom awal; skala berubah saat zoom)",
+   599→   "legend": [
+   600→    "Kelas kepadatan sangat tinggi: klaster metropolitan dan koridor urban pantai utara Jawa (konseptual)",
+   601→    "Kelas kepadatan tinggi: dataran alluvial, koridor jalan nasional, dan enklaf transmigrasi (konseptual)",
+   602→    "Kelas kepadatan menengah: dataran tinggi pertanian dan pesisir timur Sumatra (konseptual)",
+   603→    "Kelas kepadatan jarang: pedalaman Kalimantan, Papua bagian dalam, dan kawasan konservasi (konseptual)",
+   604→    "Kategori menggambarkan pola umum statistik BPS, bukan lapisan data langsung; rujuk angka resmi pada bps.go.id"
+   605→   ],
+   606→   "orientation": "Utara di atas",
+   607→   "projection": "Web mercator (EPSG:3857); berhati-hatilah membandingkan luas wilayah pada lintang yang berjauhan karena distorsi area",
+   608→   "scientificExplanation": "Kepadatan penduduk Indonesia membentuk peta yang asimetris: Jawa dengan luas daratan terbatas menampung porsi penduduk yang jauh melampaui proporsi luasnya, sebuah pola pertumbuhan berpusat Jawa (javacentric growth) yang berakar pada sejarah agraris kolonial, konsentrasi infrastruktur irigasi dan jalan, serta kedudukan pusat pemerintahan dan industri. Program transmigrasi dari era kolonial hingga pasca kemerdekaan memindahkan penduduk ke Lampung, Sumatra bagian timur, Sulawesi, dan Kalimantan sehingga meninggalkan enklaf kepadatan yang masih terbaca pada distribusi wilayah. Urbanisasi menumpuk pertumbuhan pada pesisir utara Jawa dan koridor kota besar, sementara perpindahan desa-kota terus memindahkan bobot kepadatan dari pedesaan ke perkotaan. Di luar Jawa, kepadatan mengikuti dataran alluvial dan pesisir: koridor pantai timur Sumatra, pesisir Kalimantan, dan gugus pesisir Papua, sedangkan pedalaman bergunung tetap jarang penduduknya.",
+   609→   "geographicInterpretation": "Baca peta nasional sebagai mosaik serpihan: gugusan kepadatan terpisah oleh laut, seperti kepingan kapal pecah di lautan yang jarang penduduk. Pada Jawa, gugusan rapat hingga menyatu menjadi kontinuum; pada Sumatra, pola linier mengikuti pesisir timur dan jalur perkebunan; pada Kalimantan, kepadatan menempel di pesisir dan wilayah perkebunan serta pertambangan dengan pedalaman yang kosong; pada Papua, gugus kecil terisolasi di pesisir utara dan selatan. Bandingkan pola ini dengan posisi kota metropolitan dan jaringan jalan nasional untuk membaca hubungan kepadatan dengan infrastruktur.",
+   610→   "analyticalQuestions": [
+   611→    "Mengapa kepadatan membentuk kontinuum yang hampir menyatu di Jawa tetapi pola fragmen terpisah di Sumatra, Kalimantan, dan Papua?",
+   612→    "Di bagian mana jejak transmigrasi masih terbaca sebagai enklaf kepadatan di luar Jawa, dan bagaimana wajah ekonominya hari ini?",
+   613→    "Apa implikasi pola javacentric bagi ketahanan pangan, risiko bencana di pantai utara Jawa, dan kebijakan penyeimbangan pembangunan antarpulau?"
+   614→   ]
+   615→  },
+   616→  {
+   617→   "id": "atlas-spatial-planning",
+   618→   "title": "Tata Ruang dan RTRW Konseptual",
+   619→   "subtitle": "Fungsi lindung, fungsi budidaya, dan zona rawan bencana dalam kerangka UU 26/2007",
+   620→   "kind": "hybrid-map",
+   621→   "mapStyle": {
+   622→    "basemap": "opentopomap",
+   623→    "center": [
+   624→     110.0,
+   625→     -7.5
+   626→    ],
+   627→    "zoom": 6.0,
+   628→    "overlay": "none"
+   629→   },
+   630→   "bbox": [
+   631→    104.5,
+   632→    -9.0,
+   633→    116.0,
+   634→    -4.5
+   635→   ],
+   636→   "source": "Kerangka regulasi UU No. 26 Tahun 2007 tentang Penataan Ruang beserta peraturan turunannya (RTRW dan RDTR per daerah); referensi spasial BIG (big.go.id) dan statistik wilayah BPS (bps.go.id); basemap OpenTopoMap dan OpenStreetMap contributors",
+   637→   "sourceDate": "Kerangka regulasi berlaku sejak UU 26/2007 dengan pembaruan peraturan berikutnya; status RTRW dan RDTR beragam per daerah; basemap per tanggal akses",
+   638→   "scale": "Skala menengah regional; skala berubah mengikuti zoom",
+   639→   "legend": [
+   640→    "Fungsi lindung: hutan, sempadan sungai dan pantai, lereng kritis, kawasan resapan (konseptual)",
+   641→    "Fungsi budidaya: sawah, permukiman, industri, pertambangan, dan pariwisata (konseptual)",
+   642→    "Zona rawan bencana: gempa, banjir, longsor, rob, dan erosi (konseptual sesuai praktik RTRW)",
+   643→    "Pusat kegiatan dan hierarki kota pada struktur ruang (konseptual)",
+   644→    "Peta konsep untuk pembelajaran; rujuk dokumen RTRW/RDTR resmi daerah untuk batas yang sah"
+   645→   ],
+   646→   "orientation": "Utara di atas",
+   647→   "projection": "Web mercator (EPSG:3857)",
+   648→   "scientificExplanation": "UU No. 26 Tahun 2007 membagi ruang menjadi fungsi lindung dan fungsi budidaya: fungsi lindung dipelihara karena sifat fisiknya yang rentan (hulu DAS, sempadan, lereng kritis, kawasan resapan), sedangkan fungsi budidaya menampung permukiman, pertanian, industri, dan kegiatan ekonomi dalam struktur ruang berjenjang dari kota hingga pusat kegiatan wilayah. Dasar baku tata ruang menyandingkan pola ruang dengan kesesuaian lahan, sehingga ketidaksesuaian lahan (acuan istilah KDBT, ketidaksesuaian terhadap dasar baku tata ruang) teridentifikasi sebagai konflik antara pemanfaatan yang berjalan dan pola ruang yang disahkan. RTRW wajib memuat zona rawan bencana sebagai dasar mitigasi, dan hierarki perencanaan berjalan dari RTRWN, RTRW provinsi, RTRW kabupaten/kota, hingga RDTR yang menurunkan regulasi teknis zonasi; sinkronisasi antar jenjang ini merupakan pekerjaan berkelanjutan agar izin pemanfaatan ruang berdiri di atas dasar yang konsisten.",
+   649→   "geographicInterpretation": "Bandingkan relief pada basemap dengan konsep fungsi ruang: lereng vulkanik curam dan punggungan pegunungan idealnya terbaca sebagai fungsi lindung, dataran alluvial pantai utara Jawa sebagai budidaya intensif, dan pesisir rawan rob sebagai zona yang menuntut penyesuaian pembangunan. Perhatikan konflik tipikal yang menjadi wajah KDBT: sawah produktif di pinggir kota yang tertekan konversi, permukiman yang merayap ke sempadan sungai, dan pembangunan yang menaiki lereng kritis; ketiga contoh inilah yang biasa muncul dalam proses sinkronisasi RDTR.",
+   650→   "analyticalQuestions": [
+   651→    "Mengapa fungsi lindung menumpuk pada lereng vulkanik, hulu DAS, dan sempadan pesisir, dan apa konsekuensinya bila fungsi ini terlewati?",
+   652→    "Apa akar ketidaksesuaian lahan (KDBT) di pinggir kota Jawa, dan bagaimana mekanisme sinkronisasi RDTR menangani konflik tersebut?",
+   653→    "Bagaimana zona rawan bencana dalam RTRW seharusnya mengubah pola permukiman dan investasi di kota pesisir utara Jawa?"
+   654→   ]
+   655→  },
+   656→  {
+   657→   "id": "atlas-das-major",
+   658→   "title": "Hidrologi: DAS besar dan jaringan sungai strategis Indonesia",
+   659→   "subtitle": "Peta konseptual DAS strategis nasional, alur sungai utama, dan muara",
+   660→   "kind": "hybrid-map",
+   661→   "mapStyle": {
+   662→    "basemap": "osm",
+   663→    "center": [
+   664→     113.0,
+   665→     -0.5
+   666→    ],
+   667→    "zoom": 5.0,
+   668→    "overlay": "none"
+   669→   },
+   670→   "bbox": [
+   671→    102.0,
+   672→    -7.5,
+   673→    118.5,
+   674→    2.5
+   675→   ],
+   676→   "source": "Wilayah DAS dan balai sungai Kementerian PUPR melalui portal tanahair.indonesia.go.id; peta dasar dan batas wilayah BIG (big.go.id); statistik wilayah BPS (bps.go.id); basemap OpenStreetMap contributors (openstreetmap.org); alur sungai dan sub-DAS digambarkan konseptual untuk keperluan pembelajaran",
+   677→   "sourceDate": "Wilayah DAS dan balai sungai sesuai edisi portal Kementerian PUPR yang dirujuk; basemap per tanggal akses",
+   678→   "scale": "Skala kecil regional (~1:10 juta pada zoom awal; skala berubah saat zoom)",
+   679→   "legend": [
+   680→    "Garis biru: alur sungai utama Kapuas, Mahakam, Barito, dan Musi (konseptual)",
+   681→    "Kawasan bertanda: sub-DAS penyusun DAS yang tergolong strategis nasional (konseptual)",
+   682→    "Muara: pertemuan alur utama dengan laut pada pesisir akumulasi (konseptual)",
+   683→    "Kategori menggambarkan pola umum jaringan sungai, bukan lapisan batas DAS resmi",
+   684→    "Rujukan batas DAS resmi: portal tanahair.indonesia.go.id (Kementerian PUPR) dan peta dasar BIG (big.go.id)"
+   685→   ],
+   686→   "orientation": "Utara di atas",
+   687→   "projection": "Web mercator (EPSG:3857); berhati-hatilah membandingkan luas DAS pada lintang berjauhan karena distorsi area",
+   688→   "scientificExplanation": "Pola aliran dendritik mendominasi DAS besar Kalimantan dan Sumatra karena batuan dasar serta kemiringan lereng yang relatif seragam: cabang-cabang sungai bergabung membentuk jaringan yang menyerupai percabangan pohon. DAS yang tergolong strategis nasional, seperti Kapuas, Mahakam, Barito, dan Musi, berkembang di atas cekungan sedimen dan dataran alluvial luas sehingga alur utamanya panjang, berkelok, berdebit besar, dan bergradien rendah; sedimen yang diangkut dari hulu diendapkan pada dataran banjir serta muara sehingga membangun pesisir akumulasi. Sebagai pembanding, DAS pesisir utara Jawa relatif kecil dan pendek dengan hilir landai yang ditumpuki permukiman intensif; kombinasi gradien hilir yang landai, perubahan penggunaan lahan di hulu, dan tekanan bangunan pada jalur aliran membuat banjir pesisir utara Jawa lebih cepat terpicu hujan, sedangkan DAS besar Kalimantan lebih banyak mengalami banjir luas dan berkepanjangan pada dataran banjir alami. Perbedaan perilaku ini menunjukkan bahwa ukuran DAS, relief, dan penggunaan lahan sama-sama mengendalikan respons banjir serta arah transport sedimen.",
+   689→   "geographicInterpretation": "Baca peta sebagai satuan proses, bukan sekadar garis: perhatikan bagaimana alur Kapuas menampung cabang dari utara dan selatan pulau, Mahakam memusatkan aliran melalui dataran dan danau-danau Mahakam, Barito memeluk dataran banjir luas bersama cabang-cabangnya, dan Musi membelah dataran Sumatra bagian selatan hingga muara Banyuasin. Bandingkan panjang, kelandaian, dan kelokan meander antara sungai Kalimantan dan sungai utara Jawa pada basemap, lalu hubungkan dengan posisi kota: banyak kota tumbuh pada pertemuan sungai dan muara karena sungai berperan sebagai tulang punggung transportasi dan pasokan air sejak masa awal pembukaan wilayah.",
+   690→   "analyticalQuestions": [
+   691→    "Mengapa pola dendritik menjadi pola aliran yang paling lazim pada DAS besar Kalimantan dan Sumatra?",
+   692→    "Bagaimana transport sedimen hulu ke hilir mengubah bentuk muara dan apa implikasinya bagi pelabuhan sungai?",
+   693→    "Mengapa banjir pada DAS besar Kalimantan cenderung meluas dan berkepanjangan, sedangkan banjir pesisir utara Jawa cenderung cepat naik dan surut?"
+   694→   ]
+   695→  },
+   696→  {
+   697→   "id": "atlas-mangrove-extent",
+   698→   "title": "Perluasan Mangrove Indonesia",
+   699→   "subtitle": "Sebaran nasional hutan mangrove pada areal terluas di dunia",
+   700→   "kind": "hybrid-map",
+   701→   "mapStyle": {
+   702→    "basemap": "opentopomap",
+   703→    "center": [
+   704→     110.0,
+   705→     -1.5
+   706→    ],
+   707→    "zoom": 5.0,
+   708→    "overlay": "none"
+   709→   },
+   710→   "bbox": [
+   711→    95.0,
+   712→    -11.5,
+   713→    141.0,
+   714→    6.5
+   715→   ],
+   716→   "source": "Kelas Mangroves ESA WorldCover 10 m/2021 (esa-worldcover.org); Peta Mangrove Nasional Kementerian Lingkungan Hidup dan Kehutanan sebagai rujukan kebijakan; basemap OpenTopoMap dan OpenStreetMap contributors (openstreetmap.org); pita sebaran digambarkan konseptual untuk keperluan pembelajaran",
+   717→   "sourceDate": "ESA WorldCover versi 2021; Peta Mangrove Nasional sesuai edisi yang dirujuk; basemap per tanggal akses",
+   718→   "scale": "Skala kecil nasional; resolusi asli data 10 meter; skala berubah saat zoom",
+   719→   "legend": [
+   720→    "Kelas Mangroves: hutan bakau pada pesisir dan muara (kelas ESA WorldCover)",
+   721→    "Kelas tetangga yang lazim bersambung: Tree Cover dan Herbaceous wetland (kelas ESA WorldCover)",
+   722→    "Pita mangrove utama: pesisir timur Sumatra, selatan Kalimantan, dan selatan Papua (konseptual)",
+   723→    "Pita tersisa: utara Jawa dan pesisir NTT yang berdampingan dengan tambak dan permukiman (konseptual)",
+   724→    "Kategori menggambarkan pola umum, bukan batas resmi; rujuk Peta Mangrove Nasional untuk batas yang sah"
+   725→   ],
+   726→   "orientation": "Utara di atas",
+   727→   "projection": "Web mercator (EPSG:3857)",
+   728→   "scientificExplanation": "Mangrove merupakan ekosistem pesisir tropis pada zona pertemuan darat dan laut, ditandai adaptasi akar terhadap tanah basah dan air asin. Secara fungsional, kanopi dan susunan akar menahan energi gelombang serta menangkap sedimen sehingga mangrove dikenal sebagai penahan abrasi sekaligus pembangun daratan pesisir; biomassa dan tanahnya menyimpan cadangan karbon biru yang besar. Indonesia dipandang memiliki areal mangrove paling luas di dunia dan sebarannya berimpit dengan pesisir akumulasi: pita lebar pada pesisir timur Sumatra, selatan Kalimantan, dan selatan Papua, serta pita lebih sempit pada utara Jawa yang berdampingan dengan tambak dan permukiman. Konversi mangrove menjadi tambak, permukiman, dan sarana pesisir merupakan pendorong utama penyusutan areal; Peta Mangrove Nasional Kementerian Lingkungan Hidup dan Kehutanan serta kelas Mangroves pada ESA WorldCover menyediakan dua rujukan yang dihasilkan dengan metode berbeda sehingga hasilnya perlu dibandingkan secara kritis, bukan diperlakukan sebagai angka tunggal.",
+   729→   "geographicInterpretation": "Perhatikan pesisir timur Sumatra dan selatan Kalimantan pada basemap: muara-muara besar dengan mangrove tersambung membentang mengikuti dataran akumulasi. Papua bagian selatan menampilkan pita mangrove luas pada teluk dangkal, utara Jawa menyisakan mangrove berjarak sempit di sekitar muara dan berdampingan dengan tambak, sedangkan NTT menampilkan mangrove pada teluk kecil dan muara musiman dengan pita tipis. Bandingkan kedudukan mangrove terhadap kelas Cropland dan tambak di sekitarnya, lalu tanyakan siapa yang paling merasakan berkurangnya fungsi penahan abrasi: permukiman pesisir, budidaya tambak, atau keduanya dalam pola yang berbeda.",
+   730→   "analyticalQuestions": [
+   731→    "Mengapa pesisir timur Sumatra, selatan Kalimantan, dan selatan Papua menampilkan mangrove berpita lebar, sedangkan utara Jawa menyisakan pita sempit?",
+   732→    "Apa konsekuensi konversi mangrove menjadi tambak terhadap fungsi penahan abrasi dan cadangan karbon biru?",
+   733→    "Mengapa kelas Mangroves ESA WorldCover dan Peta Mangrove Nasional dapat menunjukkan hasil berbeda, dan kapan verifikasi lapangan menjadi penting?"
+   734→   ]
+   735→  },
+   736→  {
+   737→   "id": "atlas-coastal-flood",
+   738→   "title": "Banjir Pesisir Utara Jawa: Rob dan Penurunan Muka Tanah",
+   739→   "subtitle": "Peta konseptual kesehatan pesisir utara Jawa: dataran rendah, rob, dan penurunan muka tanah",
+   740→   "kind": "hybrid-map",
+   741→   "mapStyle": {
+   742→    "basemap": "osm",
+   743→    "center": [
+   744→     110.4,
+   745→     -6.9
+   746→    ],
+   747→    "zoom": 8.0,
+   748→    "overlay": "none"
+   749→   },
+   750→   "bbox": [
+   751→    106.3,
+   752→    -7.5,
+   753→    111.5,
+   754→    -5.6
+   755→   ],
+   756→   "source": "Informasi pasang surut dan potensi rob BMKG (bmkg.go.id); proyek tanggul laut, pintu air, dan normalisasi sungai Kementerian PUPR (pu.go.id); statistik wilayah BPS (bps.go.id); basemap OpenStreetMap contributors (openstreetmap.org); pola pesisir terdampak digambarkan konseptual untuk keperluan pembelajaran",
+   757→   "sourceDate": "Informasi pasang surut dan rob BMKG diperbarui berkala; proyek tanggul dan normalisasi PUPR sesuai edisi yang dirujuk; basemap per tanggal akses",
+   758→   "scale": "Skala menengah pada zoom awal; skala berubah mengikuti zoom",
+   759→   "legend": [
+   760→    "Dataran rendah pesisir utara Jawa: kawasan kacang yang berdekatan dengan garis pantai (konseptual)",
+   761→    "Pesisir dengan rob terdokumentasi: genangan pasang tertinggi yang masuk ke permukiman (konseptual)",
+   762→    "Penurunan muka tanah: terdokumentasi kualitatif di sejumlah pesisir utara Jawa, tanpa angka laju (konseptual)",
+   763→    "Sarana pesisir: tanggul laut, tanggul jalan, pintu air, dan normalisasi sungai (konseptual sesuai praktik PUPR)",
+   764→    "Peta konsep untuk pembelajaran; rujuk informasi rob BMKG dan dokumen proyek PUPR untuk kondisi terkini"
+   765→   ],
+   766→   "orientation": "Utara di atas",
+   767→   "projection": "Web mercator (EPSG:3857); kedalaman dan tinggi genangan tidak terbaca langsung dari peta dua dimensi",
+   768→   "scientificExplanation": "Banjir rob pada pesisir utara Jawa muncul dari pertemuan tiga proses: pasang tertinggi yang didorong masuk ke daratan, dataran alluvial rendah yang padat dibangun, dan penurunan muka tanah yang terdokumentasi di sejumlah pesisir utara Jawa, antara lain Jakarta, Pekalongan, Semarang, dan Demak. Penurunan muka tanah menurunkan ketinggian relatif permukiman terhadap muka laut sehingga pasang yang dahulu tertahan kini lebih mudah meluap; sedimentasi muara dan penyempitan kanal drainase kota memperberat genangan. BMKG memantau pasang surut dan menyediakan informasi rob (bmkg.go.id), sedangkan Kementerian PUPR menangani tanggul laut, pintu air, dan normalisasi sungai (pu.go.id); statistik wilayah BPS melengkapi gambaran kepadatan pesisir. Peta ini menyandingkan pola umum pesisir terdampak secara konseptual pada basemap nyata untuk keperluan pembelajaran, bukan peta genangan resmi.",
+   769→   "geographicInterpretation": "Baca pesisir utara Jawa sebagai dataran rendah yang nyaris sejajar dengan muka laut: pada basemap, permukiman, tambak, dan industri menumpuk hingga ke garis pantai, sementara sungai pendek dengan hulu yang jauh memusatkan aliran pada muara kota. Perhatikan bahwa kawasan terbangun menumpuk hingga tepi air di Jakarta, Pekalongan, Semarang, dan Demak; tanggul jalan, tanggul tambak, dan pintu air menjadi pembatas genangan yang rapuh. Bandingkan kota pesisir dengan bagian selatan yang lebih tinggi: rob jarang menjalar jauh naik ke lereng sehingga batas dataran rendah menjadi batas risiko. Gunakan informasi pasang BMKG untuk menghubungkan peta ini dengan waktu kejadian rob pada musim pasang tertinggi.",
+   770→   "analyticalQuestions": [
+   771→    "Mengapa rob semakin terasa pada permukiman yang berdiri di dataran alluvial rendah pesisir utara Jawa?",
+   772→    "Bagaimana penurunan muka tanah yang terdokumentasi mengubah efektivitas tanggul, pintu air, dan drainase kota pesisir?",
+   773→    "Apa perbedaan peran BMKG (data pasang surut) dan Kementerian PUPR (tanggul dan normalisasi) dalam penanganan rob, dan mengapa keduanya harus dibaca bersama?"
+   774→   ]
+   775→  },
+   776→  {
+   777→   "id": "atlas-urban-fringe",
+   778→   "title": "Alih Fungsi Lahan di Pinggiran Kota",
+   779→   "subtitle": "Konversi sawah menjadi kawasan terbangun pada pinggiran kota besar, dibaca dari kelas penutupan lahan",
+   780→   "kind": "hybrid-map",
+   781→   "mapStyle": {
+   782→    "basemap": "osm",
+   783→    "center": [
+   784→     107.0,
+   785→     -6.4
+   786→    ],
+   787→    "zoom": 9.5,
+   788→    "overlay": "none"
+   789→   },
+   790→   "bbox": [
+   791→    106.5,
+   792→    -7.1,
+   793→    107.9,
+   794→    -5.85
+   795→   ],
+   796→   "source": "Kelas Cropland dan Built-up ESA WorldCover 10 m/2021 (esa-worldcover.org); citra Sentinel Copernicus (copernicus.eu); statistik penggunaan lahan BPS (bps.go.id); basemap OpenStreetMap contributors (openstreetmap.org); pola alih fungsi digambarkan konseptual untuk keperluan pembelajaran",
+   797→   "sourceDate": "ESA WorldCover versi 2021; statistik penggunaan lahan BPS sesuai edisi yang dirujuk; basemap per tanggal akses",
+   798→   "scale": "Skala menengah-lokal pada zoom awal; resolusi asli data referensi 10 meter; skala berubah mengikuti zoom",
+   799→   "legend": [
+   800→    "Kelas Cropland: sawah dan lahan tanaman pada pinggiran kota (kelas ESA WorldCover)",
+   801→    "Kelas Built-up: permukiman, perumahan baru, dan kawasan industri (kelas ESA WorldCover)",
+   802→    "Rumpun konversi: perumahan yang melompat di dalam petakan sawah tersisa (konseptual)",
+   803→    "Pola pinggiran: kawasan terbangun menyambung mengikuti jalan dan pasar, sawah tersisa di sela rumpun (konseptual)",
+   804→    "Kategori menggambarkan pola umum tahun 2021, bukan izin lahan resmi; rujuk statistik penggunaan lahan BPS dan RTRW daerah"
+   805→   ],
+   806→   "orientation": "Utara di atas",
+   807→   "projection": "Web mercator (EPSG:3857); berhati-hatilah membandingkan luas kelas penutupan lahan pada lintang berjauhan karena distorsi area",
+   808→   "scientificExplanation": "Alih fungsi lahan di pinggiran kota besar Indonesia umumnya bergerak dari sawah dan lahan pertanian menuju perumahan dan kawasan terbangun. Sawah dataran alluvial diminati karena rata, mudah dibangun, dan berdekatan dengan jaringan jalan sehingga harga lahan naik cepat ketika kota tumbuh; perumahan baru lalu muncul sebagai rumpun yang melompat (leapfrog) di antara petakan sawah yang tersisa. Citra satelit membaca perubahan ini melalui kelas penutupan lahan: pada ESA WorldCover 10 m/2021 (esa-worldcover.org), kelas Cropland menandai sawah dan lahan tanaman sedangkan kelas Built-up menandai permukiman dan infrastruktur; perbandingan citra multi tanggal memperlihatkan rumpun baru kelas Built-up yang menyerang ke dalam kelas Cropland. Statistik penggunaan lahan BPS (bps.go.id) melengkapi potret citra dengan luas per wilayah administratif. Perlu diingat, WorldCover merupakan potret satu tahun yang dihasilkan klasifikasi pembelajaran mesin sehingga tutupan campuran dapat tertukar; interpretasi alih fungsi tetap memerlukan pemeriksaan lapangan dan dokumen RTRW daerah.",
+   809→   "geographicInterpretation": "Perhatikan pinggiran Jakarta pada basemap: rumpun perumahan dengan pola jalan kisi-kisi tumbuh di sela petakan sawah di Depok, Bekasi, Cikarang, hingga koridor Karawang, sementara pegunungan selatan membatasi perluasan di arah Bogor. Bandingkan tekstur kelas Cropland yang mengikuti petakan sawah dengan kelas Built-up yang mengikuti jalan dan pasar; retakan built-up kecil di dalam sawah hari ini adalah kandidat konversi berikutnya. Tanyakan siapa yang diuntungkan dan siapa yang dirugikan: petani yang menjual lahan, pengembang, pembeli rumah, dan kota yang kehilangan sawah berfungsi resapan di pinggirannya.",
+   810→   "analyticalQuestions": [
+   811→    "Mengapa konversi lahan memilih sawah dataran rendah alih-alih lahan berlereng di pinggiran kota?",
+   812→    "Bagaimana kelas Built-up dan Cropland ESA WorldCover dipakai untuk membaca alih fungsi lahan, dan apa keterbatasan potret satu tahun?",
+   813→    "Apa konsekuensi penyusutan sawah pinggiran kota terhadap fungsi resapan air dan ketahanan pangan wilayah?"
+   814→   ]
+   815→  }
+   816→ ]
+   817→}
+   818→

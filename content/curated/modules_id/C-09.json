@@ -1,0 +1,195 @@
+{
+  "code": "C-09",
+  "title": "Cultural Geography",
+  "nameId": "Geografi Budaya",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Budaya mengkaji dimensi spasial budaya: kawasan budaya, lanskap budaya, difusi, dan ekologi budaya. Mata kuliah ini menelusuri tradisi dari mazhab Berkeley hingga geografi budaya baru, menjelaskan difusi relokasi dan ekspansi, serta menerapkan ekologi budaya pada adaptasi manusia. Materi Indonesia menghidupkan setiap tema: arsitektur vernakular rumah gadang, tongkonan, joglo, dan honai; sebaran agama Islam, Kristen, dan Hindu-Buddha di kepulauan; rumpun bahasa Austronesia dan bahasa Indonesia sebagai lingua franca; toponimi dan nama tempat; serta lebih dari tiga ratus kelompok etnis. Topik warisan mencakup lanskap budaya UNESCO seperti Borobudur, subak Bali, dan Ombilin, serta warisan takbenda batik dan seni pertunjukan. Mahasiswa memetakan tipe rumah vernakular, difusi agama, dan indeks keragaman etnis dari data sensus.",
+  "deepIntroduction": "Budaya memberi ruang makna: setiap nama tempat, bentuk rumah, arah kiblat, dan alun-alun desa adalah jejak cara komunitas memahami dunia. Geografi Budaya membaca jejak ini dalam dua tradisi besar. Mazhab Berkeley yang dikawal Carl Sauer melihat lanskap budaya sebagai hasil kerja budaya atas lanskap alam dan menelusuri pusat asal serta difusi inovasi, sedangkan geografi budaya baru melihat budaya sebagai proses sosial yang diperebutkan maknanya, bukan benda yang sekadar tersebar. Di kepulauan Indonesia dengan lebih dari tiga ratus kelompok etnis dan ratusan bahasa lokal, kedua tradisi menemukan laboratorium yang luar biasa: rumah gadang Minangkabau merekam matriarkat dan kosmologi, subak Bali merekam tata air suci, dan toponimi di seluruh nusantara merekam sejarah lapisan migrasi dan kerajaan.\nMata kuliah ini melatih mahasiswa membaca lanskap sebagai teks, memetakan difusi budaya dari perpindahan agama dan bahasa hingga budaya populer, dan menganalisis adaptasi ekologis komunitas terhadap musim, gunung, dan pesisir. Keterampilan praktis mencakup pemetaan tipe rumah vernakular, peta difusi agama, analisis toponimi, dan indeks keragaman etnis dari data sensus. Bahasan penutup menyentuh warisan dan pelestarian: lanskap budaya UNESCO di Borobudur, subak, dan Ombilin, komodifikasi warisan untuk pariwisata, serta perlindungan warisan takbenda seperti batik yang diakui UNESCO pada 2009. Dengan bekal ini mahasiswa siap mengkaji kawasan budaya, mendampingi pengelolaan warisan, dan menafsirkan lanskap budaya secara kritis.",
+  "objectivesId": [
+    "Menjelaskan tradisi geografi budaya dari mazhab Berkeley hingga geografi budaya baru",
+    "Menganalisis mekanisme difusi budaya relokasi, ekspansi, dan stimulus",
+    "Menerapkan ekologi budaya pada adaptasi manusia terhadap lingkungan",
+    "Memetakan arsitektur vernakular, lanskap agama, dan keragaman bahasa Indonesia",
+    "Membaca lanskap budaya sebagai teks beserta toponiminya",
+    "Mengevaluasi isu warisan, pelestarian, dan komodifikasi budaya"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Dasar-Dasar Antropologi"
+  ],
+  "conceptsId": [
+    {"term": "Peri budaya (culture hearth)", "en": "Culture hearth", "def": "Kawasan asal inovasi dan perkembangan budaya yang kemudian menyebar ke wilayah lain, seperti lembah sungai besar dunia dan pusat kerajaan nusantara."},
+    {"term": "Kawasan budaya", "en": "Cultural region", "def": "Wilayah yang menunjukkan keseragaman ciri budaya seperti bahasa, arsitektur, dan kepercayaan yang membedakannya dari kawasan lain."},
+    {"term": "Lanskap budaya", "en": "Cultural landscape", "def": "Lanskap yang dibentuk oleh kelompok budaya atas lanskap alam, merekam nilai, teknologi, dan sejarah masyarakat penghuninya."},
+    {"term": "Difusi relokasi", "en": "Relocation diffusion", "def": "Penyebaran ide atau praktik budaya melalui perpindahan fisik manusia seperti migrasi yang membawa budaya ke tempat baru."},
+    {"term": "Difusi ekspansi", "en": "Expansion diffusion", "def": "Penyebaran budaya dari satu sumber ke wilayah sekitar tanpa perpindahan pemikiknya, mencakup difusi menular dan berjenjang."},
+    {"term": "Arsitektur vernakular", "en": "Vernacular architecture", "def": "Bentuk bangunan tradisional yang lahir dari pengetahuan lokal, iklim, bahan setempat, dan kosmologi komunitas, seperti rumah adat nusantara."},
+    {"term": "Ruang sakral", "en": "Sacred space", "def": "Ruang yang diberi makna suci oleh komunitas seperti tempat ibadah, makam keramat, dan gunung suci, dengan aturan akses dan ritual khusus."},
+    {"term": "Toponimi", "en": "Toponymy", "def": "Studi nama tempat yang merekam sejarah, bahasa, dan makna budaya suatu kawasan sebagai bukti geografis sekaligus identitas."},
+    {"term": "Kelompok etnis", "en": "Ethnic group", "def": "Komunitas dengan identitas bersama berdasarkan asal, bahasa, budaya, dan kesadaran kebangsaan, yang di Indonesia mencakup lebih dari tiga ratus kelompok."},
+    {"term": "Warisan budaya", "en": "Cultural heritage", "def": "Nilai, bangunan, dan praktik yang diwarisi generasi dan dinilai patut dilindungi, mencakup warisan fisik seperti Borobudur dan takbenda seperti batik."}
+  ],
+  "theoriesId": [
+    "Mazhab Lanskap Sauer",
+    "Model Difusi Hagerstrand",
+    "Kerangka Ekologi Budaya",
+    "Determinisme Lingkungan dan Possibilisme",
+    "Superorganisisme versus Ekologi Budaya"
+  ],
+  "applicationsId": [
+    "Pemetaan warisan budaya",
+    "Interpretasi budaya untuk pariwisata",
+    "Penyusunan atlas etnolingistik",
+    "Penilaian dampak kawasan warisan"
+  ],
+  "indonesiaExamples": [
+    {"title": "Arsitektur vernakular nusantara", "location": "Minangkabau (Sumatera Barat), Tana Toraja, Jawa Tengah, Papua", "detail": "Rumah gadang Minangkabau dengan atap gonjong menghadap arah yang mengatur sosialitas matrilineal, tongkonan Toraja menjadi pusat ritus kematian, joglo Jawa menata ruang dengan hierarki sosial, dan honai Papua berbahan jerami mengikuti iklim dataran tinggi. Keanekaragaman ini menunjukkan cara iklim, kosmologi, dan struktur sosial membentuk bentuk rumah."},
+    {"title": "Subak Bali sebagai lanskap budaya UNESCO", "location": "Kabupaten Tabanan dan Badung, Bali", "detail": "Subak mengelola irigasi sawah Bali secara komunal dengan ritual terhadap Dewi Sri sehingga lanskap sawah terasering Jatiluwih diakui UNESCO tahun 2012 sebagai lanskap budaya dunia. Kasus ini memperlihatkan integrasi teknologi air, kosmologi, dan kelembagaan komunitas."},
+    {"title": "Difusi agama di kepulauan", "location": "Nasional, dengan pusat sejarah Aceh, Maluku, dan Jawa Timur", "detail": "Islam menyebar melalui jaringan dagang Aceh dan pantai utara Jawa, Kristen masuk lewat jaringan dagang dan kolonial di Maluku dan Timor, sedangkan Hindu-Buddha berkembang era kerajaan Srivijaya hingga Majapahit. Peta agama Indonesia kini menunjukkan corak regional yang merekam lapisan sejarah difusi ini."},
+    {"title": "Warisan dunia Borobudur, Ombilin, dan batik", "location": "Magelang (Jawa Tengah), Sawahlunto (Sumatera Barat), nasional", "detail": "Borobudur diakui UNESCO tahun 1991 sebagai lanskap budaya candi Buddhis terbesar, kawasan pertambangan batu bara Sawahlunto diakui tahun 2019 sebagai warisan industri Ombilin, dan batik diakui sebagai warisan takbenda UNESCO tahun 2009. Ketiganya memperlihatkan spektrum warisan fisik hingga takbenda yang dielola untuk pelestarian dan pariwisata."}
+  ],
+  "internationalExample": "Difusi bahasa Austronesia dari Pulau Taiwan ke Asia Tenggara dan Pasifik menjadi salah satu difusi bahasa terbesar dunia yang di Indonesia membentuk rumpun bahasa mayoritas. Pembanding internasional lain mencakup difusi agama Katolik di Amerika Latin dan difusi warisan kopi dan teh dari Asia ke dunia, yang menunjukkan proses difusi budaya lintas benua.",
+  "topics": [
+    {
+      "topic_id": "C09-T1",
+      "titleId": "Budaya dan Geografi",
+      "introId": "Topik pembuka membedakan budaya material dan nonmaterial, menelusuri tradisi mazhab Berkeley hingga geografi budaya baru, menjelaskan peri budaya dan inti difusi, kawasan budaya dan vernakular, serta pendekatan lanskap sebagai teks.",
+      "subtopics": [
+        {"id": "C09-T1-S1", "titleId": "Budaya material dan nonmaterial", "explanationId": "Budaya material mencakup artefak seperti rumah, alat, dan pakaian, sedangkan budaya nonmaterial mencakup nilai, bahasa, ritual, dan pengetahuan. Keduanya saling membentuk dan keduanya tercetak di lanskap. Geografi budaya membaca keduanya untuk memahami cara komunitas mengatur ruang.", "misconception": null},
+        {"id": "C09-T1-S2", "titleId": "Mazhab Berkeley hingga geografi budaya baru", "explanationId": "Mazhab Berkeley yang dikawal Sauer melihat lanskap budaya sebagai hasil kerja budaya atas alam dan menelusuri asal dan difusi artefak. Geografi budaya baru membaca budaya sebagai proses makna dan identitas yang diperebutkan, bukan sekadar benda yang tersebar. Perbedaan tradisi ini menentukan cara mahasiswa mendekati lanskap budaya secara analitis.", "misconception": null},
+        {"id": "C09-T1-S3", "titleId": "Peri budaya dan inti difusi", "explanationId": "Peri budaya adalah kawasan asal inovasi budaya seperti lembah sungai besar dunia dan pusat kerajaan nusantara seperti Sriwijaya dan Majapahit. Dari titik-titik inti ini inovasi agama, teknologi, dan bahasa menyebar melalui jalur dagang. Mengidentifikasi peri budaya membantu membaca struktur sejarah ruang budaya.", "misconception": null},
+        {"id": "C09-T1-S4", "titleId": "Kawasan budaya dan kawasan vernakular", "explanationId": "Kawasan budaya formal dibatasi ciri homogen seperti bahasa dan agama, kawasan fungsional mengikuti jaringan interaksi, sedangkan kawasan vernakular dibentuk persepsi penduduk atas wilayah budayanya sendiri. Tiga jenis kawasan ini menyediakan cara berbeda memetakan budaya. Di Indonesia, kawasan vernakular seperti wilayah Jawa atau Minangkabau sering dipetakan dari persepsi, bukan batas administratif.", "misconception": null},
+        {"id": "C09-T1-S5", "titleId": "Pendekatan lanskap sebagai teks", "explanationId": "Pendekatan lanskap sebagai teks membaca elemen lanskap seperti bangunan, nama tempat, dan ruang suci sebagai tulisan yang menyimpan makna budaya dan relasi kekuasaan. Pendekatan ini melampaui inventarisasi menjadi interpretasi kritis. Contohnya arsitektur kolonial di kota tua Indonesia membaca hierarki ras dan kelas era kolonial.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T2",
+      "titleId": "Difusi Budaya",
+      "introId": "Topik ini menjelaskan difusi relokasi melalui migrasi, difusi ekspansi menular dan berjenjang, contoh difusi stimulus, penyebaran agama di kepulauan, serta hambatan, penyerapan, dan jarak-waktu difusi.",
+      "subtopics": [
+        {"id": "C09-T2-S1", "titleId": "Difusi relokasi dan migrasi", "explanationId": "Difusi relokasi terjadi ketika migran membawa budayanya ke tempat baru, seperti transmigran membawa tradisi Jawa ke Lampung atau diaspora Minangkabau mendirikan surau di kota-kota besar. Migrasi menjadi saluran utama difusi budaya di kepulauan. Analisisnya menghubungkan geografi budaya dengan studi migrasi.", "misconception": null},
+        {"id": "C09-T2-S2", "titleId": "Difusi ekspansi menular dan berjenjang", "explanationId": "Difusi menular menyebarkan inovasi ke semua arah dari sumber seperti gelombang, sedangkan difusi berjenjang menyebar melalui kota besar terlebih dahulu sebelum ke wilayah kecil. Model Hagerstrand memformalkan mekanisme ini dengan kurva penerimaan. Contohnya tren fesyen dan aplikasi digital menyebarkan berjenjang melalui kota besar Indonesia.", "misconception": null},
+        {"id": "C09-T2-S3", "titleId": "Contoh difusi stimulus", "explanationId": "Difusi stimulus terjadi ketika ide baru diterima dengan adaptasi lokal, seperti praktik salat di Indonesia yang mengintegrasikan tradisi lokal atau fast food lokal yang menyajikan menu khas nusantara. Mekanisme ini menjelaskan budaya hibrida di Indonesia. Analisisnya menunjukkan bahwa difusi tidak selalu menyeragamkan melainkan sering mengubah.", "misconception": null},
+        {"id": "C09-T2-S4", "titleId": "Penyebaran agama di kepulauan", "explanationId": "Agama di kepulauan Indonesia menyebar melalui jalur dagang dan politis: Islam melalui jaringan dagang Aceh dan pantai utara Jawa, Kristen melalui misi kolonial dan dagang di Maluku, Hindu-Buddha era kerajaan maritim. Jalur dagang menjadi arteri utama difusi agama, menjelaskan peta agama Indonesia yang regional. Pemetaan difusi agama menjadi latihan klasik topik ini.", "misconception": null},
+        {"id": "C09-T2-S5", "titleId": "Hambatan, penyerapan, dan jarak-waktu", "explanationId": "Difusi dihadang batas fisis seperti laut dan gunung, serta batas sosial seperti kepercayaan dan bahasa, sehingga penyerapan budaya bervariasi. Hukum jarak-waktu menyatakan penyebaran melambat seiring jarak dan waktu, sebagaimana dirumuskan Hagerstrand. Contohnya ritus dan dialek bervariasi antarpulau karena batas laut yang sekaligus jalur dagang.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T3",
+      "titleId": "Ekologi Budaya",
+      "introId": "Topik ini membahas adaptasi manusia-lingkungan, perdebatan determinisme dan possibilisme, adaptasi budaya terhadap lingkungan musim, respons budaya atas bencana, serta pintu masuk politik ekologi.",
+      "subtopics": [
+        {"id": "C09-T3-S1", "titleId": "Adaptasi manusia-lingkungan", "explanationId": "Ekologi budaya mempelajari cara komunitas menyesuaikan teknologi, ritual, dan pengelolaan sumber daya terhadap lingkungannya, seperti sawah terasering di lereng vulkanik dan komunitas pesisir yang mengatur musim tangkap. Adaptasi ini menunjukkan hubungan dua arah manusia dan lingkungan. Kerangka ini menjadi dasar memahami kerentanan dan kapasitas komunitas.", "misconception": null},
+        {"id": "C09-T3-S2", "titleId": "Determinisme versus possibilisme", "explanationId": "Determinisme lingkungan menyatakan lingkungan menentukan budaya, sementara possibilisme menekankan bahwa lingkungan menyediakan kemungkinan dan budaya memilih respons. Perdebatan ini menjadi pengajaran kritis dalam geografi budaya: alam membatasi tapi tidak menentukan. Contoh rumah vernakular nusantara menunjukkan respons budaya, bukan sekadar reaksi iklim.", "misconception": null},
+        {"id": "C09-T3-S3", "titleId": "Adaptasi budaya terhadap lingkungan musim", "explanationId": "Komunitas agraris Indonesia mengatur kalender budaya mengikuti musim: ritual sebelum tanam, panen raya, dan gotong royong musiman seperti kerja bakti dan selamatan. Subak Bali menggabungkan kalender irigasi dengan ritual untuk menjaga keseimbangan air. Pola ini menunjukkan bahwa budaya adalah instrumen pengelolaan lingkungan.", "misconception": null},
+        {"id": "C09-T3-S4", "titleId": "Bencana dan respons budaya", "explanationId": "Komunitas mengembangkan pengetahuan lokal atas bencana seperti mitos dan ritual mitigasi, arsitektur anti gempa, dan sistem peringatan desa. Contohnya cerita masyarakat Simeulue tentang mengidentifikasi tsunami menyelamatkan ribuan nyawa pada 2004. Respons budaya atas bencana menjadi pintu masuk penggabungan pengetahuan lokal dengan kebijakan mitigasi modern.", "misconception": null},
+        {"id": "C09-T3-S5", "titleId": "Politik ekologi sebagai pintu masuk", "explanationId": "Politik ekologi memperluas ekologi budaya dengan menanyakan kekuasaan dan akses: siapa menikmati sumber daya dan siapa menanggung biaya lingkungan. Kasus konsesi hutan dan sawit yang menggeser komunitas adat menunjukkan relasi kekuasaan dalam pengelolaan lingkungan. Pendekatan ini menjadi jembatan geografi budaya dengan geografi politik.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T4",
+      "titleId": "Arsitektur Vernakular",
+      "introId": "Topik ini membedah tipe rumah vernakular Indonesia, mencakup rumah gadang Minangkabau, tongkonan Toraja, joglo Jawa, dan honai Papua, serta hubungan rumah, kosmologi, dan tatanan sosial.",
+      "subtopics": [
+        {"id": "C09-T4-S1", "titleId": "Rumah gadang Minangkabau", "explanationId": "Rumah gadang dengan atap gonjong menempatkan keluarga matrilineal pada ruang yang terbagi sesuai suku dan peran sosial, dengan orientasi yang menyesuaikan kosmologi dan adaptasi iklim. Bangunan ini menjadi ikon budaya Minangkabau dan objek pelestarian serta pariwisata. Analisisnya menunjukkan hubungan tata bangunan dengan struktur keluarga dan tanah warisan.", "misconception": null},
+        {"id": "C09-T4-S2", "titleId": "Tongkonan Toraja", "explanationId": "Tongkonan adalah rumah adat Toraja yang menjadi pusat ritus sosial dan kematian, dengan atap melengkung dan ukiran yang merekam genealogi keluarga. Arah penghadapan tongkonan mengikuti kosmologi Toraja terhadap matahari dan arah leluhur. Ritus penguburan besar menjadi ikon lanskap budaya Toraja yang juga menarik pariwisata.", "misconception": null},
+        {"id": "C09-T4-S3", "titleId": "Joglo Jawa", "explanationId": "Joglo adalah rumah Jawa dengan struktur kudus dan tumpang sari yang menata ruang dari pendopo untuk tamu hingga sendang untuk keluarga. Tata ruangnya mencerminkan hierarki sosial dan konsep keutuhan keluarga Jawa. Kasus ini menunjukkan bagaimana ruang rumah membaca struktur sosial dengan cara yang berbeda dari rumah vernakular timur.", "misconception": null},
+        {"id": "C09-T4-S4", "titleId": "Honai Papua", "explanationId": "Honai adalah rumah vernakular masyarakat Dani di dataran tinggi Papua berbentuk bulat dengan atap jerami tebal yang menahan dingin dataran tinggi. Konstruksinya memperlihatkan adaptasi iklim dataran tinggi dengan bahan setempat. Kasus ini menjadi contoh arsitektur vernakular fungsional bukan sekadar simbol adat.", "misconception": null},
+        {"id": "C09-T4-S5", "titleId": "Rumah, kosmologi dan tatanan sosial", "explanationId": "Rumah vernakular bukan hanya tempat tinggal melainkan peta kosmologi komunitas yang menata relasi manusia, leluhur, dan alam, sekaligus menegaskan tatanan sosial dalam pembagian ruang. Rapoport menekankan bahwa faktor sosial-budaya lebih menentukan bentuk rumah daripada iklim semata. Pendekatan ini menghubungkan arsitektur dengan geografi budaya secara kuat.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T5",
+      "titleId": "Geografi Agama",
+      "introId": "Topik ini membahas kehadiran Islam, Kristen, dan Hindu-Buddha di Indonesia, ruang sakral dan ziarah, lanskap agama berupa masjid, pura, dan gereja, relasi agama dan penggunaan lahan, serta pola spasial antaragama.",
+      "subtopics": [
+        {"id": "C09-T5-S1", "titleId": "Islam, Kristen dan Hindu-Buddha di Indonesia", "explanationId": "Agama di Indonesia menunjukkan corak regional yang merekam sejarah difusi: Islam dominan di Aceh, pantai utara Jawa, dan Sumatera, Kristen kuat di Maluku, NTT, dan Papua, Hindu-Buddha di Bali dengan pusat kerajaan era Majapahit dan Bali. Peta agama Indonesia menunjukkan lapisan sejarah jaringan dagang dan kolonial. Analisisnya menghubungkan geografi agama dengan sejarah maritim.", "misconception": null},
+        {"id": "C09-T5-S2", "titleId": "Ruang sakral dan ziarah", "explanationId": "Ruang sakral seperti makam keramat, gunung suci, dan kuil menarik perziarahan yang menggerakkan arus peziarah dari luar wilayah. Ziarah menjadi bentuk mobilitas budaya-agama yang membangun jaringan antarwilayah. Contoh di Indonesia meliputi makam sunan di Jawa dan pura Besakih di Bali sebagai pusat ziarah.", "misconception": null},
+        {"id": "C09-T5-S3", "titleId": "Lanskap agama: masjid, pura, gereja", "explanationId": "Lanskap agama Indonesia menghadirkan pola tata bangunan yang khas, seperti masjid dengan menara dan kubah, pura Bali dengan split gate dan meru, serta gereja yang mendominasi kota-kota Indonesia Timur. Lanskap ini menjadikan agama terlihat di ruang kota dan desa. Membaca lanskap agama menjadi latihan klasik membaca kawasan budaya.", "misconception": null},
+        {"id": "C09-T5-S4", "titleId": "Agama dan penggunaan lahan", "explanationId": "Agama memengaruhi penggunaan lahan melalui aturan seperti tanah wakaf, tanah titipan gereja, dan kawasan pura serta hutan suci. Contoh di Bali, tanah pura dan hutan suci menjadi zona perlindungan tradisional yang dikelola masyarakat desa adat. Relasi ini menunjukkan agama sebagai kekuatan tata ruang, bukan hanya ritual.", "misconception": null},
+        {"id": "C09-T5-S5", "titleId": "Pola spasial antaragama", "explanationId": "Pola spasial antaragama mencakup pemisahan kawasan, campuran di kota besar, dan toleransi ruang seperti lokasi rumah ibadah yang bersebelahan. Di beberapa kota Indonesia, pola segregasi agama-etnis masih terlihat pada konsentrasi permukiman. Analisis pola spasial antaragama menjadi alat menilai integrasi ruang komunitas.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T6",
+      "titleId": "Geografi Bahasa",
+      "introId": "Topik ini membahas rumpun bahasa Austronesia, bahasa Indonesia sebagai lingua franca, bahasa daerah dan dialek, toponimi dan nama tempat, serta pergeseran bahasa dan pelestariannya.",
+      "subtopics": [
+        {"id": "C09-T6-S1", "titleId": "Rumpun bahasa Austronesia", "explanationId": "Sebagian besar bahasa di kepulauan Indonesia termasuk rumpun Austronesia yang menyebar dari Taiwan ke Asia Tenggara dan Pasifik melalui migrasi antara ribuan tahun lalu. Rumpun ini menjadikan bahasa di kepulauan Indonesia saling berkerabat, seperti bahasa Melayu, Jawa, dan Maori di Pasifik. Analisis ini menghubungkan geografi bahasa dengan sejarah migrasi.", "misconception": null},
+        {"id": "C09-T6-S2", "titleId": "Bahasa Indonesia sebagai lingua franca", "explanationId": "Bahasa Indonesia yang berakar Melayu menjadi lingua franca yang menyatukan lebih dari tiga ratus bahasa lokal sejak era Sumpah Pemuda 1928. Perannya menjadikan komunikasi antaretnis dan pembangunan bangsa yang efektif. Lingua franca ini menunjukkan bagaimana bahasa menjadi alat integrasi teritorial-politis.", "misconception": null},
+        {"id": "C09-T6-S3", "titleId": "Bahasa daerah dan geografi dialek", "explanationId": "Bahasa daerah seperti Jawa, Sunda, Batak, dan Bugis memperlihatkan variasi dialek mengikuti wilayah administrasi dan batas fisik. Geografi dialek memetakan isoglos yang menandai perbatasan variasi bahasa. Di Indonesia, peta dialek mencerminkan lapisan sejarah migrasi dan komunikasi antarwilayah.", "misconception": null},
+        {"id": "C09-T6-S4", "titleId": "Toponimi dan nama tempat", "explanationId": "Nama tempat menyimpan sejarah bahasa dan budaya, seperti nama asli di Nusantara yang merekam fitur alam, legenda, atau tokoh, serta nama kolonial seperti Belanda yang diganti pasca kemerdekaan. Analisis toponimi menjadi alat geografi sejarah dan geografi budaya. Contohnya perubahan nama kota dari kolonial menjadi nama lokal menyimpan makna identitas.", "misconception": null},
+        {"id": "C09-T6-S5", "titleId": "Pergeseran bahasa dan pelestarian", "explanationId": "Banyak bahasa lokal di Indonesia berstatus terancam karena generasi muda beralih ke bahasa Indonesia dan bahasa pendidikan serta media. Pergeseran bahasa mencerminkan urbanisasi dan globalisasi yang menggeser bahasa lokal. Kebijakan pelestarian bahasa lokal menjadi isu budaya penting yang menautkan geografi bahasa dengan kebijakan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T7",
+      "titleId": "Keragaman dan Globalisasi",
+      "introId": "Topik ini membahas lebih dari tiga ratus kelompok etnis Indonesia, enklave etnis dan diaspora, perdebatan homogenisasi versus heterogenisasi, hibridisasi dan glocalisasi, serta difusi budaya populer.",
+      "subtopics": [
+        {"id": "C09-T7-S1", "titleId": "Lebih dari 300 kelompok etnis Indonesia", "explanationId": "Indonesia menampung lebih dari tiga ratus kelompok etnis menurut data sensus dan studi Suryadinata, dengan Jawa sebagai kelompok terbesar. Keragaman ini membentuk mosaik budaya di setiap provinsi dengan bahasa dan tradisi lokal. Analisisnya menghubungkan geografi budaya dengan demografi etnis dari data sensus.", "misconception": null},
+        {"id": "C09-T7-S2", "titleId": "Enklave etnis dan diaspora", "explanationId": "Enklave etnis seperti Pecinan Glodok dan kampung Arab di kota-kota besar menunjukkan konsentrasi komunitas diaspora yang bermula dari jaringan dagang sejak era kerajaan dan kolonial. Diaspora juga bergerak keluar negara sehingga komunitas Indonesia di Malaysia dan Belanda menjadi bagian peta budaya global. Analisisnya menautkan geografi budaya dengan geografi migrasi.", "misconception": null},
+        {"id": "C09-T7-S3", "titleId": "Homogenisasi versus heterogenisasi", "explanationId": "Perdebatan globalisasi menyentuh apakah budaya dunia bergerak homogenisasi melalui media global atau heterogenisasi dengan semakin kuatnya identitas lokal. Di Indonesia, komersialisasi budaya lokal seperti musik pop etnis menunjukkan dua arah sekaligus. Pemahaman debat ini menuntut pembacaan bukti empiris di ruang konkret.", "misconception": null},
+        {"id": "C09-T7-S4", "titleId": "Hibridisasi dan glocalisasi", "explanationId": "Hibridisasi menggambarkan percampuran elemen global dan lokal menjadi bentuk baru, seperti musik dangdut yang menggabungkan elemen India-Arab-Melayu. Glocalisasi menekankan penyesuaian produk global terhadap pasar lokal seperti menu ramen lokal. Konsep ini menjelaskan cara budaya global tidak hanya ditiru tetapi juga diterjemahkan.", "misconception": null},
+        {"id": "C09-T7-S5", "titleId": "Difusi budaya populer", "explanationId": "Budaya populer seperti musik Korea, fesyen, dan media digital menyebar ke Indonesia melalui difusi berjenjang dan media sosial, membentuk konsumsi dan identitas generasi muda. Difusi ini memperlihatkan cara budaya global mengubah ruang konsumsi kota. Analisisnya menautkan geografi budaya dengan ekonomi media dan konsumsi.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C09-T8",
+      "titleId": "Warisan dan Pelestarian",
+      "introId": "Topik penutup membahas lanskap budaya UNESCO seperti Borobudur, subak Bali, dan Ombilin, pariwisata warisan dan komodifikasi, kebijakan budaya dan museum, pelestarian bangunan vernakular, serta warisan takbenda batik dan seni pertunjukan.",
+      "subtopics": [
+        {"id": "C09-T8-S1", "titleId": "Lanskap budaya UNESCO: Borobudur, subak, Ombilin", "explanationId": "Indonesia memiliki warisan dunia UNESCO antara lain Borobudur yang diakui 1991, lanskap budaya subak Bali tahun 2012, dan kawasan pertambangan batu bara Sawahlunto Ombilin tahun 2019. Ketiganya mencakup kategori warisan arkeologi, lanskap agraris, dan industri. Analisisnya menuntut pemahaman kategori warisan UNESCO beserta kriteria nominasinya.", "misconception": null},
+        {"id": "C09-T8-S2", "titleId": "Pariwisata warisan dan komodifikasi", "explanationId": "Pariwisata warisan mengubah ritual, rumah adat, dan situs arkeologi menjadi produk yang dijual sehingga budaya menghadapi komodifikasi. Komodifikasi membawa pendapatan namun risiko menyeragamkan dan mengurangi makna ritual. Kebijakan wisata warisan harus menyeimbangkan pendapatan komunitas dan integritas budaya.", "misconception": null},
+        {"id": "C09-T8-S3", "titleId": "Kebijakan budaya dan museum", "explanationId": "Kebijakan budaya di Indonesia melibatkan lembaga pemerintah dan museum dalam dokumentasi, konservasi, dan pendidikan warisan. Museum menjadi medium publikasi warisan dan forum komunitas lokal. Topik ini menautkan geografi budaya dengan lembaga negara dan sektor pendidikan budaya.", "misconception": null},
+        {"id": "C09-T8-S4", "titleId": "Pelestarian bentuk bangunan vernakular", "explanationId": "Pelestarian rumah vernakular menghadapi tantangan perubahan bahan bangunan, migrasi penghuni, dan bahaya perusakan. Pendekatan pelestarian hidup menekankan fungsi dan keberlanjutan komunitas pemilik rumah adat, bukan sekadar konservasi bangunan. Contoh desa wisata yang mengelola rumah vernakular sebagai objek pelestarian hidup menjadi model penerapan.", "misconception": null},
+        {"id": "C09-T8-S5", "titleId": "Warisan takbenda: batik dan seni pertunjukan", "explanationId": "Warisan takbenda mencakup praktik, ritual, dan keterampilan seperti batik yang diakui UNESCO tahun 2009 serta wayang, gamelan, dan tari daerah. Pelestarian takbenda menuntut penyaluran generasi dan dukungan komunitas, bukan hanya dokumentasi. Topik ini menutup mata kuliah dengan memperluas definisi warisan melampaui bangunan dan situs.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Memetakan tipe rumah vernakular Indonesia", "task": "Kumpulkan data tipe rumah adat untuk seluruh provinsi Indonesia, buat peta di QGIS dengan simbol tipe bangunan, dan analisis pola hubungan antara iklim, kosmologi, dan struktur sosial yang dihasilkan."},
+    {"title": "Peta difusi agama", "task": "Gunakan data agama per provinsi dari BPS untuk membuat peta komposisi agama, lalu identifikasi pola regional dan jelaskan akar sejarah difusinya melalui jalur dagang dan kolonial."},
+    {"title": "Analisis toponimi sebuah kawasan", "task": "Pilih satu kawasan seperti kota atau kabupaten, kumpulkan nama desa dan kelurahan, klasifikasikan asal namanya menurut fitur alam, legenda, atau tokoh, dan susun interpretasi sejarah kawasan dari toponimi."},
+    {"title": "Indeks keragaman etnis dari data sensus", "task": "Hitung indeks keragaman etnis per provinsi dari data sensus kependudukan, petakan hasilnya di QGIS, dan analisis pola konsentrasi dan campuran etnis antarwilayah."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan tradisi mazhab Berkeley dan geografi budaya baru dalam mendekati lanskap budaya.", "type": "konsep"},
+    {"q": "Diberikan peta komposisi agama beberapa provinsi, identifikasi pola regional dan jelaskan akar sejarah difusinya melalui jalur dagang dan kolonial.", "type": "esai"},
+    {"q": "Bandingkan mekanisme difusi relokasi, difusi menular, difusi berjenjang, dan difusi stimulus dengan contoh dari kepulauan Indonesia.", "type": "konsep"},
+    {"q": "Analisislah rumah vernakular satu budaya pilihan, misalnya rumah gadang atau tongkonan, dari sisi iklim, kosmologi, dan tatanan sosial.", "type": "esai"},
+    {"q": "Evaluasilah dampak komodifikasi pariwisata warisan terhadap integritas budaya komunitas dan usulkan strategi pelestarian hidup.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap budaya sebagai benda statis yang sekadar tersebar tanpa membaca proses makna dan kekuasaan.",
+    "Mencampur difusi menular dengan difusi berjenjang sehingga analisis penyebaran budaya keliru.",
+    "Menafsirkan arsitektur vernakular semata sebagai respons iklim tanpa membaca kosmologi dan struktur sosial.",
+    "Mengabaikan hambatan laut dan batas sosial dalam memetakan difusi budaya di kepulauan.",
+    "Menganggap pelestarian warisan hanya soal bangunan tanpa memperhatikan warisan takbenda dan komunitas pemiliknya."
+  ],
+  "conceptualSummary": "Geografi Budaya membaca lanskap sebagai teks yang merekam cara komunitas memaknai ruang, dari tradisi mazhab Berkeley hingga pendekatan kritis geografi budaya baru. Difusi budaya bekerja melalui relokasi, ekspansi menular dan berjenjang, serta stimulus, dengan hambatan fisis dan sosial yang menentukan penyebarannya di kepulauan. Ekologi budaya dan arsitektur vernakular memperlihatkan adaptasi manusia terhadap lingkungan yang selalu diwarnai kosmologi dan tatanan sosial, sebagaimana ditunjukkan rumah gadang, tongkonan, joglo, dan honai. Geografi agama, bahasa, dan etnis memperlihatkan lapisan sejarah difusi di Indonesia dengan lebih dari tiga ratus kelompok etnis. Isu warisan dan pelestarian menuntut keseimbangan antara pelestarian hidup dan komodifikasi pariwisata.",
+  "textbooks": [
+    "Domosh, M., Neumann, R., Price, P. and Jordan-Bychkov, T. (2013). The Human Mosaic: A Cultural Approach to Human Geography. W. H. Freeman.",
+    "Mitchell, D. (2000). Cultural Geography: A Critical Introduction. Blackwell.",
+    "Anderson, J. (2015). Understanding Cultural Geography: Places and Traces. Routledge.",
+    "Fouberg, E., Murphy, A. and de Blij, H. (2015). Human Geography: People, Place, and Culture. Wiley."
+  ],
+  "software": [
+    "QGIS",
+    "Google Earth",
+    "Excel",
+    "MAXQDA"
+  ],
+  "competenciesId": [
+    "Membaca dan menafsirkan lanskap budaya",
+    "Memetakan kawasan budaya dan difusi",
+    "Menganalisis geografi agama dan bahasa",
+    "Mengevaluasi isu warisan dan pelestarian",
+    "Mendokumentasikan arsitektur vernakular"
+  ],
+  "finalCompetency": "Mahasiswa mampu membaca lanskap budaya sebagai teks, memetakan difusi dan kawasan budaya Indonesia, serta mengevaluasi isu warisan dan pelestarian secara kritis."
+}

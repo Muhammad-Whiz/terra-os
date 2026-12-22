@@ -1,0 +1,363 @@
+{
+  "code": "H-07",
+  "title": "Natural Resource Management (Pengelolaan Sumber Daya Alam)",
+  "nameId": "Pengelolaan Sumber Daya Alam",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "Mata kuliah ini menganalisis pengelolaan sumber daya alam yang dapat diperbarui maupun tidak dengan estet Indonesia sebagai laboratorium belajar. Konsep penilaian dan inventarisasi sumber daya membuka mata kuliah ini. Sumber daya hutan mencakup estet kawasan hutan, konsesi IUPHHK, dan skema perhutanan sosial. Pengelolaan mineral dan energi membahas izin tambang IUP serta potensi panas bumi di sepanjang busur vulkanik. Sumber daya air mengembangkan pengelolaan DAS terintegrasi pada unit-unit Indonesia, sedangkan perikanan membahas zona pengelolaan WPPNRI. Lahan, konflik sumber daya, dan pembagian manfaat mendapat sesi khusus, ditutup dengan debat resource curse dan tata kelola sumber daya berkelanjutan yang menarik kajian commons, perspektif tenurial budaya, dan pengalaman desentralisasi Indonesia.",
+  "deepIntroduction": "Indonesia adalah negara dengan salah satu estet sumber daya terbesar di dunia: hutan tropis, mineral, energi panas bumi, air, dan perikanan yang tersebar di ribuan pulau. Pengelolaan estet ini berlangsung dalam arsitektur kelembagaan yang kompleks: kawasan hutan dibagi ke fungsi produksi, lindung, dan konservasi dengan perizinan seperti IUPHHK; pertambangan berjalan di bawah izin IUP; air dikelola pada unit wilayah sungai oleh balai; dan perikanan dikelola pada sebelas zona WPPNRI. Pada saat yang sama desentralisasi pasca-reformasi memindahkan sebagian wewenang dan penerimaan sumber daya ke daerah, menciptakan dinamika baru antara pusat, provinsi, dan komunitas. Mata kuliah ini melatih mahasiswa membaca sistem perizinan dan alokasi tersebut secara geografis: siapa mendapat hak atas apa, di wilayah mana, dan dengan konsekuensi apa bagi masyarakat serta ekosistem.\n\nDebat inti mata kuliah ini adalah relasi antara kekayaan sumber daya dan kesejahteraan: teori resource curse menunjukkan bahwa negara kaya sumber daya dapat terjebak ketergantungan sewa, penyakit Belanda (Dutch disease), dan tata kelola yang lemah, sebagaimana pernah terlihat pada era boom minyak Indonesia. Kajian commons Ostrom menawarkan jalan berbeda: institusi kolektif yang dirancang baik dapat mengelola sumber daya bersama secara lestari, seperti hutan rakyat dan sistem irigasi tradisional. Mahasiswa juga menelaah pola konflik tenurial antara korporasi, negara, dan komunitas adat, skema pembagian manfaat, serta instrument pengelolaan berkelanjutan seperti perhutanan sosial dan penegakan antifishing ilegal. Latihan berbasis data spasial seperti overlay izin pada peta kawasan hutan dan pemodelan alokasi air antarsektor menjadi keterampilan yang dibawa pulang.",
+  "objectivesId": [
+    "Mengklasifikasi sumber daya dan menerapkan metode penilaian serta inventarisasi",
+    "Menganalisis tata kelola estet hutan: konsesi dan perhutanan sosial",
+    "Mengevaluasi rezim perizinan mineral, energi, dan panas bumi",
+    "Menerapkan kerangka pengelolaan air terintegrasi dan perikanan",
+    "Mendiagnosis pola konflik sumber daya dan skema pembagian manfaat",
+    "Menelaah secara kritis debat resource curse dan tata kelola berkelanjutan"
+  ],
+  "prerequisitesId": [
+    "Manajemen Lingkungan (H-02)",
+    "Sistem Lingkungan (H-01)",
+    "Pengantar Geografi Ekonomi"
+  ],
+  "conceptsId": [
+    {"term": "Sumber daya terbarukan", "en": "Renewable resource", "def": "Sumber daya yang dapat dipulihkan oleh proses alami dalam skala waktu manusia asalkan pemanfaatan tidak melewati tingkat regenerasi."},
+    {"term": "Sumber daya tak terbarukan", "en": "Non-renewable resource", "def": "Sumber daya seperti mineral dan fosil yang stoknya tidak memulihkan diri sehingga pemanfaatannya bersifat penipisan."},
+    {"term": "Kawasan hutan", "en": "Forest estate (kawasan hutan)", "def": "Areal hutan yang ditetapkan pemerintah ke dalam fungsi konservasi, lindung, dan produksi sebagai basis tata kelola kehutanan."},
+    {"term": "IUPHHK", "en": "Forest utilization business permit (timber concession)", "def": "Izin usaha pemanfaatan hasil hutan kayu yang mengatur konsesi hutan alam dengan ketentuan pengelolaan lestari."},
+    {"term": "Perhutanan sosial", "en": "Social forestry", "def": "Skema yang memberi hak akses dan pengelolaan kawasan hutan kepada masyarakat lokal melalui hutan desa, hutan kemasyarakatan, hutan tanaman rakyat, hutan kemitraan, dan hutan adat."},
+    {"term": "IUP", "en": "Mining business permit", "def": "Izin usaha pertambangan untuk eksplorasi dan operasi produksi yang menjadi instrumen utama tata kelola mineral Indonesia."},
+    {"term": "Potensi panas bumi", "en": "Geothermal potential", "def": "Kapasitas energi dari panas bumi yang tersebar di sepanjang busur vulkanik Indonesia sebagai sumber energi terbarukan."},
+    {"term": "IWRM", "en": "Integrated Water Resources Management", "def": "Kerangka pengelolaan air terintegrasi yang mengkoordinasikan penggunaan tanah, air, dan sumber daya terkait pada batas wilayah sungai."},
+    {"term": "WPPNRI", "en": "Fisheries management area of the Republic of Indonesia", "def": "Zona pengelolaan perikanan nasional yang membagi perairan Indonesia dan adjacent seas menjadi unit pengelolaan stok ikan."},
+    {"term": "Pembagian manfaat", "en": "Benefit sharing", "def": "Skema distribusi penerimaan dan manfaat sumber daya antara negara, daerah, korporasi, dan komunitas yang menentukan keadilan tata kelola."},
+    {"term": "Resource curse", "en": "Resource curse", "def": "Tesis bahwa kekayaan sumber daya dapat menurunkan kinerja pembangunan melalui ketergantungan sewa, volatilitas, dan lemahnya kelembagaan."},
+    {"term": "Tata kelola sumber daya", "en": "Resource governance", "def": "Susunan aturan, kelembagaan, dan proses keputusan yang mengatur siapa mengakses sumber daya serta bagaimana dampaknya dikendalikan."}
+  ],
+  "theoriesId": [
+    "Teori commons dan aksi kolektif (Ostrom): komunitas dapat mengelola sumber daya bersama secara lestari bila aturan, pengawasan, dan sanksi dirancang kontekstual dan berkeadilan.",
+    "Teori sewa dan tesis resource curse: kekayaan sewa sumber daya dapat memicu Dutch disease, ketergantungan fiskal, dan menurunnya dorongan diversifikasi ekonomi.",
+    "Kerangka IWRM: pengelolaan air diintegrasikan lintas sektor dan pemangku kepentingan pada batas wilayah sungai alih-alih batas administratif.",
+    "Teori jasa ekosistem dan valuasi: manfaat ekosistem diberi nilai ekonomi untuk menginformasikan keputusan alokasi dan kompensasi.",
+    "Ekologi politik ekstraksi: distribusi manfaat dan beban ekstraksi mencerminkan relasi kekuasaan antara pusat, daerah, korporasi, dan komunitas."
+  ],
+  "applicationsId": [
+    "Dukungan perencanaan konsesi dan perizinan sumber daya",
+    "Perencanaan alokasi air pada tingkat wilayah sungai",
+    "Perancangan pengelolaan perikanan bersama (co-management)",
+    "Fasilitasi perhutanan sosial dan kelompok usaha KUPS"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Hutan desa dalam perhutanan sosial di Riau",
+      "location": "Hutan Desa Rimbo Panjang, Kabupaten Kampar, Riau",
+      "detail": "Hutan desa Rimbo Panjang menjadi salah satu contoh awal skema perhutanan sosial yang memberi kewenangan pengelolaan kawasan hutan kepada masyarakat desa melalui lembaga hutan desa. Pengelolaan komunitas menggabungkan perlindungan hutan dengan kebun campuran dan usaha non-kayu sehingga menurunkan tekanan pembukaan lahan ilegal. Kasus ini menunjukkan bagaimana kepastian tenurial mengubah insentif lokal terhadap hutan."
+    },
+    {
+      "title": "Pembangkit panas bumi di busur vulkanik",
+      "location": "Lahendong, Sulawesi Utara, dan Kamojang, Jawa Barat",
+      "detail": "Kamojang di Jawa Barat menjadi lapangan panas bumi pertama yang beroperasi di Indonesia sejak awal 1980-an, sementara Lahendong di Sulawesi Utara menjadi pelopor panas bumi di Indonesia bagian timur. Kedua lapangan memanfaatkan posisi Indonesia pada busur vulkanik yang menyimpan potensi panas bumi besar sebagai energi rendah karbon. Kasus ini memperlihatkan relasi antara geologi regional, kebijakan energi, dan pembangunan daerah."
+    },
+    {
+      "title": "Zona pengelolaan perikanan dan penindakan IUU fishing",
+      "location": "Perairan Indonesia (WPPNRI 571 hingga 718)",
+      "detail": "Perairan Indonesia dibagi menjadi sebelas zona WPPNRI sebagai unit pengelolaan stok ikan, dari Samudra Hindia hingga Pasifik. Kebijakan penindakan kapal ilegal sejak pertengahan 2010-an, termasuk tenggelamkan kapal penyelundup, menandai pergeseran agresif pengelolaan perikanan nasional dan pemberian izin eks-kapal asing yang dipantau ketat. Kasus ini menunjukkan bagaimana tata kelola stok ikan digabungkan dengan penegakan hukum maritim."
+    },
+    {
+      "title": "Alokasi air DAS Ciliwung dan air tanah Jakarta",
+      "location": "DAS Ciliwung, Jawa Barat dan DKI Jakarta",
+      "detail": "DAS Ciliwung memikul kebutuhan irigasi, kawasan hulu, dan pasokan air domestik Jakarta yang dikelola lintas provinsi melalui balai wilayah sungai, sehingga alokasi antar pengguna menjadi konflik klasik ketika musim kemarau. Di sisi lain, kebergantungan warga Jakarta pada air tanah menyumbang penurunan muka tanah di pesisir utara. Kasus ini memperlihatkan pentingnya pengelolaan air terintegrasi antara hulu dan hilir serta alternatif sumber air kota."
+    }
+  ],
+  "internationalExample": "Fenomena Dutch disease dijuluki dari pengalaman Belanda pada 1960-an ketika penemuan gas alami memperkuat mata uang dan melemahkan sektor manufaktur, sementara Norwegia menunjukkan jalur berbeda melalui tata kelola yang disiplin dan dana sovereign wealth yang menyimpan penerimaan minyak untuk generasi berikutnya. Perbandingan ini menjadi rujukan klasik dalam debat resource curse.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Konsep dan penilaian sumber daya",
+      "introId": "Klasifikasi dan penilaian sumber daya menjadi bahasa dasar sebelum menelusuri kelembagaan pengelolaannya.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Sumber daya terbarukan, tak terbarukan, dan aliran",
+          "explanationId": "Sumber daya terbarukan seperti hutan dan perikanan memulihkan diri bila pemanfaatannya dalam batas regenerasi, sementara tak terbarukan seperti mineral berhak dikonsumsi sekali. Sumber daya aliran seperti radiasi matahari dan angin tidak habis oleh pemakaian. Klasifikasi ini menentukan logika pengelolaan: menahan tingkat pemanfaatan pada sumber daya terbarukan, menata laju ekstraksi pada sumber daya tak terbarukan.",
+          "misconception": "Kesalahan umum adalah menganggap sumber daya terbarukan otomatis lestari; overeksploitasi perikanan dan hutan menunjukkan terbarukan tidak berarti tak terhabiskan."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Definisi stok, cadangan, dan resource",
+          "explanationId": "Stok adalah total kuantitas fisik sumber daya di bumi, cadangan (reserve) adalah bagian yang terbukti dan layak diekonomi dengan teknologi saat ini, sedangkan resource mencakup potensi yang belum pasti. Perbedaan ini krusial saat membaca klaim potensi seperti cadangan nikel atau panas bumi. Penilaian ulang dapat mengubah angka cadangan tanpa ada perubahan fisik di lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Metode inventarisasi dan penilaian",
+          "explanationId": "Inventarisasi hutan memakai sampling petak dan penginderaan jauh, inventarisasi mineral memakai survei geologi dan pengeboran, sedangkan perikanan memakai estimasi stok dari data tangkapan. Metode penilaian menentukan kualitas keputusan alokasi karena data yang bias menghasilkan kebijakan yang salah. Mahasiswa dilatih membaca desain sampling dan kesalahan estimasi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Pendekatan valuasi",
+          "explanationId": "Valuasi sumber daya mencakup nilai guna langsung seperti kayu, nilai tidak langsung seperti jasa air, dan nilai opsi-keberadaan yang sulit dipasar. Pendekatan ekonomi seperti nilai kesejahteraan wajib menyebut asumsi dan ketidakpastian sehingga tidak menyembunyikan trade-off. Valuasi menjadi bahasa negosiasi antara kepentingan konservasi, industri, dan komunitas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Sumber daya hutan",
+      "introId": "Tata kelola estet hutan Indonesia memadukan penataan fungsi kawasan dengan perizinan dan skema berbasis masyarakat.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Estet kawasan hutan dan fungsinya",
+          "explanationId": "Kawasan hutan ditetapkan ke fungsi konservasi, lindung, dan produksi, dengan penataan ulang berkala melalui proses penunjukan dan tata batas. Fungsi kawasan menentukan kegiatan yang diizinkan sehingga menjadi fondasi seluruh perizinan kehutanan. Kontestasi fungsi sering terjadi ketika kepentingan pembangunan bertabrakan dengan status lindung.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Konsesi IUPHHK hutan alam",
+          "explanationId": "IUPHHK memberi hak pemanfaatan kayu pada hutan alam dengan ketentuan inventarisasi, pemilihan pohon, siklus tebang, dan reboisasi sebagai prasyarat pengelolaan lestari. Kinerja konsesi dinilai melalui program kehutanan seperti pengelolaan hutan lestari (PHL). Sejarah konsesi menunjukkan bahwa tanpa pengawasan ketat, izin ini bisa memicu pembalakan berlebihan dan konflik lahan.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Skema perhutanan sosial",
+          "explanationId": "Perhutanan sosial memberi hak akses kawasan hutan kepada masyarakat melalui lima skema: hutan desa, hutan kemasyarakatan, hutan tanaman rakyat, hutan kemitraan, dan hutan adat. Program nasional sejak pertengahan 2010-an mempercepat pengukuhan dengan dukungan fasilitasi kelompok usaha KUPS. Efektivitasnya bergantung pada kepastian tenurial, kapasitas lembaga, dan pasar produk.",
+          "misconception": "Kesalahan umum adalah menganggap perhutanan sosial berarti pemberian tanah milik pribadi; skema ini memberi hak pengelolaan kawasan hutan negara dengan tanggung jawab menjaga fungsinya."
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Legalitas kayu dan SVLK",
+          "explanationId": "SVLK (Sistem Verifikasi Legalitas Kayu) menjamin kayu bersumber legal sebelum memasuki pasar, sejalan dengan standar legalitas internasional seperti EU Timber Regulation. Sistem ini menautkan dokumen perizinan, pengecekan penebangan, dan keterlacakan produk. Pengalaman implementasi memperlihatkan perbaikan mutu tata kelola sekaligus beban administratif bagi pelaku kecil.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Mineral dan energi",
+      "introId": "Perizinan pertambangan dan pengembangan panas bumi menjadi dua poros pengelolaan energi dan mineral Indonesia.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Izin IUP eksplorasi dan operasi produksi",
+          "explanationId": "IUP membagi kegiatan pertambangan menjadi tahap eksplorasi dan operasi produksi dengan kewajiban laporan, pembayaran royalti, dan pemenuhan rencana kerja. Perizinan dikelola antara pusat dan daerah sesuai skala tambang, dan perubahan regulasi memperkenalkan Wilayah Izin Usaha Pertambangan (WIUP) melalui tender. Memahami tahapan izin membantu menganalisis munculnya konflik dan pelanggaran kewajiban.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Potensi panas bumi di busur vulkanik",
+          "explanationId": "Busur vulkanik Indonesia menyimpan potensi panas bumi yang menjadikannya salah satu kapasitas terbesar di dunia, dengan lapangan beroperasi seperti Kamojang, Darajat, Salak, dan Lahendong. Panas bumi menjadi tulang punggung energi rendah karbon selain hidro dan surya. Pengembangannya menuntut survei geologi, keberlanjutan reservoir, dan kesepakatan dengan komunitas sekitar lapangan.",
+          "misconception": "Kesalahan umum adalah menganggap lapangan vulkanik selalu cocok untuk panas bumi; keberhasilan menuntut reservoir geothermal yang memadai bukan sekadar kedekatan dengan gunung api."
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Tantangan pertambangan rakyat",
+          "explanationId": "Pertambangan rakyat seperti tambang emas kecil memberi penghidupan bagi banyak komunitas namun sering bekerja tanpa izin dan memakai merkuri yang mencemari sungai. Formalisasi dan asistansi teknologi menjadi agenda kebijakan yang menantang karena menyangkut penghidupan dan kapasitas regulasi daerah. Kasus tambang emas rakyat di Kalimantan dan Sulawesi memperlihatkan dilema ini.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Kewajiban reklamasi dan pascatambang",
+          "explanationId": "Regulasi menuntut perusahaan menyusun rencana reklamasi dan pascatambang beserta jaminan finansial sebelum operasi dimulai. Reklamasi bertujuan mengembalikan fungsi lahan untuk vegetasi, pertanian, atau kegunaan komunitas. Pengalaman banyak tambang menunjukkan kepatuhan reklamasi menjadi masalah utama bila pengawasan lemah dan jaminan tidak digarap serius.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Sumber daya air",
+      "introId": "Pengelolaan air menuntut integrasi lintas sektor dan wilayah karena konflik alokasi menjadi persoalan klasik di Indonesia.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Prinsip IWRM dan unit wilayah sungai",
+          "explanationId": "IWRM mengelola air pada batas wilayah sungai dengan mengoordinasikan penggunaan tanah, air permukaan, dan air tanah lintas sektor. Unit wilayah sungai menjadi basis perencanaan alokasi, bendungan, dan kawasan konservasi sumber air. Penerapan IWRM menghadapi tantangan koordinasi antar provinsi dan antar dinas pada satu DAS.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Peran kelembagaan BWS dan balai",
+          "explanationId": "Balai Wilayah Sungai (BWS) menjadi pengelola sumber daya air di wilayah sungai yang melintasi provinsi dengan fungsi perencanaan, pemberian izin sumber daya air, dan pengendalian kerusakan. Balai menghadapi tuntutan pengguna seperti irigasi, industri, dan PLTA sekaligus menjaga keberlanjutan ekosistem. Kekuatan kelembagaan balai sangat menentukan efektivitas IWRM.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Konflik alokasi antar pengguna",
+          "explanationId": "Konflik alokasi air terjadi antara irigasi pertanian, kebutuhan domestik, industri, dan pembangkit energi, terutama pada musim kemarau seperti di DAS Ciliwung. Penanganan konflik menuntut data alokasi yang transparan, mekanisme musyawarah pengguna air, dan pengembangan sumber alternatif. Konflik yang tidak dikelola dapat merembet menjadi konflik sosial berkepanjangan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Pengelolaan air tanah di kota",
+          "explanationId": "Eksploitasi air tanah di kota besar seperti Jakarta menyumbang penurunan muka tanah (land subsidence) dan intrusi air laut pada pesisir. Regulasi perizinan air tanah dan penguatan pipa air baku menjadi respons kebijakan yang dijalankan bertahap. Kasus ini menunjukkan keterkaitan antara tata kelola air dengan tata ruang pesisir yang rentan.",
+          "misconception": "Kesalahan umum adalah menganggap air tanah sumber tak terbatas untuk kota; eksploitasi berlebih memicu subsiden dan intrusi air laut yang sulit dipulihkan."
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Perikanan dan sumber daya laut",
+      "introId": "Pengelolaan perikanan memadukan ilmu stok dengan tata kelola wilayah dan penghidupan nelayan skala kecil.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Zona pengelolaan WPPNRI",
+          "explanationId": "WPPNRI membagi perairan Indonesia menjadi sebelas zona pengelolaan yang menautkan stok ikan dengan wilayah perairan dan negara tetangga. Zona ini menjadi basis alokasi kuota, kelembagaan pengelolaan, dan monitoring stok. Perbatasan zona dengan negara tetangga menuntut kerja sama regional untuk stok yang berpindah batas.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Dasar penilaian stok",
+          "explanationId": "Penilaian stok menggunakan data tangkapan, upaya penangkapan, dan parameter biologis untuk mengestimasi biomasa dan tingkat pemanfaatan yang berkelanjutan. Model sederhana seperti MSY memberi gambaran awal namun rentan terhadap data yang tidak lengkap. Penilaian stok menjadi basis kuota dan keputusan moratorium penangkapan.",
+          "misconception": "Kesalahan umum adalah menganggap estimasi MSY sebagai target tangkapan yang aman setiap saat; pemanfaatan pada tingkat MSY menuntut data stok yang sahih dan pengawasan ketat."
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Penghidupan perikanan skala kecil",
+          "explanationId": "Mayoritas nelayan Indonesia beroperasi skala kecil dengan kapal tradisional yang bergantung pada musim dan pasar lokal. Kebijakan pengelolaan perikanan harus menautkan kelestarian stok dengan akses alat tangkap, logistik, dan harga. Program seperti asistansi perikanan tangkap kecil dan zoon kelembagaan lokal (KKLD) menjadi instrumen penting penghidupan.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Respons terhadap IUU fishing",
+          "explanationId": "IUU fishing (illegal, unreported, unregulated) merugikan stok ikan dan negara melalui kapal ilegal, pencatatan yang luput, dan kegiatan tanpa pengawasan. Kebijakan nasional seperti penghentian izin eks-kapal asing dan penindakan kapal ilegal menandai eskalasi penegakan. Efektivitasnya menuntut pengawasan satelit, sistem traceability, dan kerja sama regional.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Lahan, konflik, pembagian manfaat",
+      "introId": "Lahan menjadi sumber daya yang paling dikontestasi karena menyentuh hak, penghidupan, dan identitas komunitas.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Lahan sebagai sumber daya yang diperebutkan",
+          "explanationId": "Lahan bukan sekadar ruang produksi tetapi memuat hak kepemilikan, penghidupan, dan identitas komunitas sehingga alokasi selalu berdimensi politik. Kepentingan negara, korporasi, dan komunitas adat kerap tumpang tindih pada ruang yang sama. Membaca lahan sebagai sumber daya yang diperebutkan membantu mahasiswa mendiagnosis asal mula konflik.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Pola tenurial dan konflik agraria",
+          "explanationId": "Konflik agraria di Indonesia mengikuti pola tumpang tindih hak: pemberian HGU korporasi di atas wilayah adat, penebangan pada lahan masyarakat, dan pengembangan perkebunan yang menggeser penghidupan. Ketidakjelasan kadastral dan lambatnya penyelesaian sengketa memperparah situasi. Pengakuan hutan adat pasca-putusan Mahkamah Konstitusi menjadi kemajuan tenurial yang masih berjalan bertahap.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Pembagian manfaat dan distribusi penerimaan",
+          "explanationId": "Pembagian manfaat mencakup dana bagi hasil antara pusat dan daerah, kewajiban CSR perusahaan, dan skema bagi hasil pada kegiatan kehutanan. Kualitas distribusi menentukan persepsi keadilan: penerimaan yang terkonsentrasi di pusat atau di penguasa lokal memicu kekecewaan masyarakat sumber daya. Transparansi dan akuntabilitas menjadi prasyarat efektivitasnya.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Negosiasi komunitas dengan perusahaan",
+          "explanationId": "Negosiasi antara komunitas dan perusahaan menentukan bentuk kompensasi, kesempatan kerja, dan keterlibatan masyarakat dalam proyek. Kekuatan komunitas bergantung pada informasi, dukungan hukum, dan kelembagaan perwakilan yang sahih. Praktik baik menautkan kesepakatan dengan rencana tata guna lahan desa dan mekanisme keluhan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Resource curse dan tata kelola",
+      "introId": "Debat resource curse menantang asumsi bahwa kekayaan sumber daya otomatis menghasilkan kesejahteraan.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Dutch disease dan ketergantungan sewa",
+          "explanationId": "Kebocoran penerimaan sumber daya ke pasar menguatkan kurs dan menekan sektor manufaktur (Dutch disease), sementara fiskal menjadi bergantung pada sewa yang volatil. Pengalaman boom minyak Indonesia pada 1970-an menunjukkan kemudahan fiskal diiringi kerentanan saat harga jatuh. Diversifikasi ekonomi dan penguatan sektor non-sewa menjadi penawar utama.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Desentralisasi dan pembagian penerimaan",
+          "explanationId": "Desentralisasi pasca-1999 memindahkan wewenang dan penerimaan sumber daya ke daerah dengan dana bagi hasil, menciptakan insentif baru sekaligus risiko penjarahan sumber daya oleh elite lokal. Penguatan kapasitas pengawasan daerah dan transparansi menjadi agenda reformasi berkelanjutan. Pengalaman daerah kaya sumber daya memperlihatkan hasil yang beragam.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Bukti resource curse",
+          "explanationId": "Penelitian lintas negara memperlihatkan korelasi kekayaan sumber daya dengan pertumbuhan yang lebih lambat pada beberapa periode, disertai mekanisme ketergantungan sewa, korupsi, dan konflik. Bukti pada negara seperti Norwegia menunjukkan bahwa tata kelola yang disiplin dapat menangkal kutukan tersebut. Membaca bukti ini menuntut kehati-hatian terhadap generalisasi antar negara.",
+          "misconception": "Kesalahan umum adalah menyimpulkan sumber daya selalu menjadi kutukan; bukti menunjukkan hasilnya bergantung pada kualitas kelembagaan dan kebijakan diversifikasi."
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Reformasi tata kelola berkelanjutan",
+          "explanationId": "Reformasi tata kelola mencakup transparansi penerimaan seperti inisiatif EITI, penguatan audit sumber daya, sertifikasi keberlanjutan, dan partisipasi komunitas dalam pengelolaan. Instrumen ini menautkan pemerintah, pasar, dan masyarakat dalam menjaga integritas pengelolaan. Keberhasilan reformasi bergantung pada komitmen politik dan kapasitas aparat di tingkat implementasi.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pemetaan estet hutan dan overlay izin",
+      "task": "Unduh peta kawasan hutan dan data izin kehutanan atau pertambangan untuk satu kabupaten, lakukan overlay di QGIS, hitung luasan tumpang tindih, dan tulis analisis risiko konflik tenurial dari temuan spasial."
+    },
+    {
+      "title": "Penilaian kasus WPPNRI dengan data stok",
+      "task": "Pilih satu zona WPPNRI, kumpulkan data tangkapan dan upaya penangkapan dari literatur, estimasi tingkat pemanfaatan dengan pendekatan sederhana, lalu tulis rekomendasi pengelolaan yang mencakup nelayan skala kecil."
+    },
+    {
+      "title": "Pemodelan alokasi air antarsektor",
+      "task": "Untuk satu wilayah sungai, susun model alokasi air sederhana pada musim kemarau dengan kebutuhan irigasi, domestik, industri, dan lingkungan, uji dua skenario ketersediaan, dan tulis implikasi kebijakan alokasi."
+    },
+    {
+      "title": "Analisis pembagian manfaat kasus pertambangan",
+      "task": "Tinjau satu kasus pertambangan besar di Indonesia dari literatur, petakan arus manfaat ke daerah dan komunitas beserta dampak lingkungan yang dilaporkan, lalu tulis evaluasi keadilan pembagian manfaatnya."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan sumber daya terbarukan, tak terbarukan, dan aliran beserta implikasinya bagi logika pengelolaan masing-masing.",
+      "type": "konsep"
+    },
+    {
+      "q": "Apa perbedaan antara skema IUPHHK dan perhutanan sosial dalam tata kelola kawasan hutan serta konsekuensi tenurialnya bagi masyarakat lokal?",
+      "type": "konsep"
+    },
+    {
+      "q": "Sebuah wilayah sungai menghadapi ketersediaan air 60 juta m3 per musim kemarau dengan kebutuhan irigasi 30 juta m3, domestik 15 juta m3, industri 12 juta m3, dan kebutuhan lingkungan 8 juta m3. Hitung defisitnya dan usulkan dua opsi alokasi yang adil beserta konsekuensinya.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi tesis resource curse dalam konteks Indonesia: pada kondisi kelembagaan apa kekayaan sumber daya menjadi kutukan dan pada kondisi apa menjadi berkat? Sertakan contoh nyata.",
+      "type": "esai"
+    },
+    {
+      "q": "Kaji efektivitas kebijakan penindakan IUU fishing Indonesia dalam meningkatkan keberlanjutan stok ikan dan kesejahteraan nelayan skala kecil, serta usulkan perbaikan tata kelolanya.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap sumber daya terbarukan otomatis kekal meski dipanen berlebihan tanpa memperhatikan tingkat regenerasi.",
+    "Mencampur angka stok geologis dengan cadangan ekonomi saat membaca klaim potensi mineral atau panas bumi.",
+    "Memperlakukan perhutanan sosial sebagai pemberian kepemilikan tanah pribadi padahal haknya adalah pengelolaan kawasan hutan negara.",
+    "Menilai kebijakan perikanan hanya dari sisi penegakan hukum tanpa mempertimbangkan penghidupan nelayan skala kecil.",
+    "Menyimpulkan resource curse sebagai hukum alam tanpa menguji peran kelembagaan dan kebijakan diversifikasi."
+  ],
+  "conceptualSummary": "Pengelolaan sumber daya alam Indonesia berlangsung dalam arsitektur perizinan yang mengatur kawasan hutan, tambang, air, dan perikanan pada unit-unit geografis tertentu. Kualitas tata kelola menentukan apakah kekayaan sumber daya menjadi fondasi kesejahteraan atau jebakan ketergantungan sewa sebagaimana diperingatkan tesis resource curse. Kajian commons menawarkan jalur pengelolaan kolektif yang terbukti bekerja ketika hak, aturan, dan pengawasan komunitas dirancang adil. Konflik tenurial dan pembagian manfaat menunjukkan bahwa sumber daya selalu berdimensi politik sehingga analisisnya harus menautkan data spasial dengan relasi kekuasaan. Reformasi tata kelola melalui transparansi, sertifikasi, dan partisipasi menjadi agenda yang menautkan pengelolaan lestari dengan keadilan pembangunan.",
+  "textbooks": [
+    "Mitchell, B. (2002). Resource and Environmental Management (2nd ed.). Prentice Hall.",
+    "Ostrom, E. (1990). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press.",
+    "Auty, R. M. (1993). Sustaining Development in Mineral Economies: The Resource Curse Thesis. Routledge.",
+    "Davis, L. S., Johnson, K. N., Bettinger, P. S., & Howard, T. E. (2001). Forest Management: To Sustain Ecological, Economic, and Social Values (4th ed.). McGraw-Hill.",
+    "King, M. (2007). Fisheries Biology, Assessment and Management (2nd ed.). Blackwell Publishing."
+  ],
+  "software": [
+    "QGIS",
+    "R/Excel",
+    "Google Earth Engine",
+    "Scenario tools"
+  ],
+  "competenciesId": [
+    "Menerapkan metode penilaian sumber daya terhadap data yang tersedia",
+    "Menjelaskan sistem perizinan sumber daya Indonesia secara akurat",
+    "Menganalisis konflik alokasi lintas sektor dengan data spasial",
+    "Mengevaluasi tata kelola terhadap teori commons",
+    "Menelaah bukti resource curse secara kritis dan kontekstual"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis tata kelola sumber daya alam Indonesia dari perizinan, alokasi, hingga pembagian manfaat dengan lensa keberlanjutan dan keadilan."
+}

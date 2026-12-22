@@ -1,0 +1,363 @@
+{
+  "code": "H-08",
+  "title": "Disaster Risk Reduction (Pengurangan Risiko Bencana)",
+  "nameId": "Pengurangan Risiko Bencana",
+  "division": "Environmental Geography",
+  "divisionId": "Geografi Lingkungan",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini mengembangkan pengurangan risiko bencana dari kerangka global menuju praktik Indonesia. Mahasiswa menguasai kerangka Hyogo dan Sendai serta UU No. 24 Tahun 2007, persamaan risiko yang menautkan bahaya, kerentanan, paparan, dan kapasitas, beserta metode penilaian kerentanan termasuk model pressure and release. Pemetaan risiko mencakup zonasi bahaya dan zona kawasan rawan bencana dalam rencana tata ruang. Sistem peringatan dini dikaji melalui InaTEWS dan operasi BMKG, bersama kesiapsiagaan berbasis komunitas (kelompok sadar bencana) dan perencanaan kontinjensi. Pemulihan pasca-bencana membahas debat relokasi dari kasus Palu dan Cianjur. Tata kelola menganalisis struktur BNPB-BPBD, mainstreaming PRB ke perencanaan, dan keterkaitan iklim-bencana; integrasi spasial menghubungkan zona risiko dengan keputusan tata guna lahan.",
+  "deepIntroduction": "Bencana bukan peristiwa alami semata melainkan hasil pertemuan antara bahaya fisik dengan kerentanan masyarakat yang terbentuk secara historis dan spasial. Gempa yang sama dapat menimbulkan kerugian sangat berbeda antara kota dengan bangunan tahan gempa dan pemukiman padat tanpa standar, sehingga rumus risiko menautkan bahaya, paparan, kerentanan, dan kapasitas sebagai empat sisi yang harus dikendalikan bersama. Kerangka aksi global dari Hyogo (2005-2015) menuju Sendai (2015-2030) menggeser fokus dari manajemen tanggap darurat menjadi pengurangan risiko, dan Indonesia menerjemahkannya melalui UU No. 24 Tahun 2007 beserta kelembagaan BNPB dan BPBD. Untuk negara dengan cincin api, sabuk gempa, dan musim iklim ekstrem seperti Indonesia, PRB menjadi kebutuhan struktural alih-alih pilihan programatik.\n\nGeografi menjadi disiplin kunci karena risiko selalu terlokalisasi: zona rawan bencana harus masuk rencana tata ruang, jalur evakuasi harus dapat dijangkau penduduk, dan sistem peringatan dini seperti InaTEWS harus menyentuh komunitas terakhir (last mile). Pengalaman Indonesia mengajarkan pelajaran pahit sekaligus kemajuan: tsunami Aceh 2004 memicu kelahiran sistem peringatan tsunami nasional, likuefaksi Balaroa dan Petobo di Palu 2018 memperlihatkan pentingnya pemetaan bahaya sekunder, gempa Cianjur 2022 menegaskan peran kerentanan bangunan pada gempa dangkal, dan zonasi KRB Merapi mencontohkan integrasi risiko ke tata ruang. Mahasiswa dilatih menyusun peta risiko multi-bahaya, menilai kerentanan desa dengan indeks dan metode partisipatif, menelaah rantai peringatan dini, serta menganalisis kelembagaan dan pembiayaan PRB. Keterampilan ini menyiapkan mahasiswa untuk peran analisis risiko pada perencanaan, pengelolaan kawasan, dan program ketahanan komunitas.",
+  "objectivesId": [
+    "Menjelaskan kerangka PRB dari Hyogo menuju Sendai beserta UU No. 24 Tahun 2007",
+    "Menerapkan persamaan risiko dan metode penilaian kerentanan",
+    "Menghasilkan peta risiko yang mengintegrasikan bahaya, paparan, dan kerentanan",
+    "Mengevaluasi sistem peringatan dini termasuk InaTEWS",
+    "Menilai kesiapsiagaan, perencanaan kontinjensi, dan praktik CBDRR",
+    "Menganalisis pilihan pemulihan serta tata kelola BNPB-BPBD"
+  ],
+  "prerequisitesId": [
+    "Sistem Lingkungan (H-01)",
+    "Geomorfologi",
+    "Pengantar Perencanaan Spasial"
+  ],
+  "conceptsId": [
+    {"term": "Bahaya", "en": "Hazard", "def": "Peristiwa atau proses berpotensi menimbulkan kerugian seperti gempa, tsunami, erupsi, banjir, atau tanah longsor."},
+    {"term": "Paparan", "en": "Exposure", "def": "Elemen manusia, bangunan, infrastruktur, dan aset yang berada di wilayah yang dapat terdampak bahaya."},
+    {"term": "Kerentanan", "en": "Vulnerability", "def": "Kelemahan fisik, sosial, ekonomi, dan kelembagaan yang menentukan tingkat kerugian suatu komunitas saat terdampak."},
+    {"term": "Kapasitas", "en": "Capacity", "def": "Sumber daya, keterampilan, dan kelembagaan yang memungkinkan komunitas menghadapi, menanggapi, dan pulih dari bencana."},
+    {"term": "Persamaan risiko", "en": "Risk equation", "def": "Penjabaran risiko sebagai hasil interaksi bahaya, paparan, kerentanan dibagi kapasitas sehingga setiap sisi dapat dikurangi."},
+    {"term": "Kerangka Sendai", "en": "Sendai Framework for DRR", "def": "Kerangka aksi global 2015-2030 dengan empat prioritas dan tujuh target yang menekankan pencegahan risiko baru serta pengurangan risiko eksisting."},
+    {"term": "InaTEWS", "en": "Indonesian Tsunami Early Warning System", "def": "Sistem peringatan dini tsunami Indonesia yang menggabungkan seismometer, pasang surut, dan buoy yang dioperasikan BMKG."},
+    {"term": "Kawasan rawan bencana", "en": "Disaster-prone area (KRB)", "def": "Zona bahaya yang dipetakan dalam rencana tata ruang dengan pengaturan penggunaan lahan sesuai tingkat ancaman."},
+    {"term": "Kelompok sadar bencana", "en": "KSB (community disaster group)", "def": "Organisasi komunitas desa yang dilatih menjalankan kesiapsiagaan, sistem peringatan lokal, dan koordinasi tanggap darurat."},
+    {"term": "Perencanaan kontinjensi", "en": "Contingency planning", "def": "Proses menyusun skenario bencana beserta perencanaan tanggap darurat sebelum peristiwa terjadi."},
+    {"term": "Build back better", "en": "Build back better", "def": "Prinsip pemulihan pasca-bencana yang membangun ulang dengan mutu dan ketahanan lebih tinggi daripada sebelumnya."},
+    {"term": "CBDRR", "en": "Community-based disaster risk reduction", "def": "Pendekatan pengurangan risiko yang menempatkan komunitas sebagai pelaku utama dalam penilaian, mitigasi, dan kesiapsiagaan."}
+  ],
+  "theoriesId": [
+    "Model pressure and release (PAR): kejadian bencana lahir dari penekanan akar pemerintahan dan pembangunan yang mengerucut ke kerentanan orang, sehingga kejadian alami hanya pemicu (trigger).",
+    "Kerangka persamaan risiko: risiko diuraikan menjadi bahaya, paparan, kerentanan, dan kapasitas sehingga intervensi dapat ditargetkan pada sisi yang paling efektif.",
+    "Teori resiliensi dalam PRB: kemampuan sistem menyerap guncangan, mengorganisir ulang, dan belajar menjadi sasaran jangka panjang pengurangan risiko.",
+    "Teori rantai peringatan dini: efektivitas peringatan ditentukan oleh keseluruhan rantai dari deteksi, analisis, diseminasi, hingga respons komunitas, bukan teknologi pengukur semata.",
+    "Teori tata kelola dan mainstreaming: pengurangan risiko menjadi efektif bila terintegrasi ke perencanaan pembangunan dan tata ruang, bukan dikelola sebagai proyek terpisah."
+  ],
+  "applicationsId": [
+    "Peta risiko untuk rencana tata ruang kabupaten dan kota",
+    "Program peringatan dini tsunami dan banjir",
+    "Perencanaan kontinjensi untuk bahaya vulkanik dan seismik",
+    "Perencanaan pemulihan setelah peristiwa besar"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "InaTEWS dan komunitas Tsunami Ready di Pangandaran",
+      "location": "Pangandaran, Jawa Barat, dan jaringan peringatan BMKG",
+      "detail": "InaTEWS yang dikembangkan BMKG pasca-tsunami Aceh 2004 menggabungkan seismometer, pelat pasang surut, dan buoy untuk mengirim peringatan tsunami nasional. Komunitas pesisir seperti di Pangandaran mengikuti program kesiapsiagaan tsunami termasuk jalur evakuasi dan menara peringatan, dengan beberapa lokasi berkontribusi pada komunitas Tsunami Ready yang diakui UNESCO. Kasus ini menunjukkan rantai peringatan yang bekerja dari deteksi hingga kebiasaan evakuasi warga."
+    },
+    {
+      "title": "Likuefaksi Palu 2018",
+      "location": "Balaroa dan Petobo, Kota Palu, Sulawesi Tengah",
+      "detail": "Gempa Sulawesi Tengah 2018 memicu fenomena likuefaksi yang mengalirkan tanah jenuh air di kawasan Balaroa dan Petobo sehingga pemukiman padat tenggelam oleh pergerakan tanah. Peristiwa ini menegaskan pentingnya pemetaan bahaya sekunder gempa, bukan hanya intensitas guncangan, saat menata kawasan permukiman. Debat relokasi korban dan penataan ulang zona rawan menjadi agenda pemulihan yang kompleks."
+    },
+    {
+      "title": "Gempa Cianjur 2022 dan kerentanan bangunan",
+      "location": "Kabupaten Cianjur, Jawa Barat",
+      "detail": "Gempa dangkal pada akhir 2022 di Cianjur menimbulkan korban besar meski magnitudonya moderat, karena kedalaman dangkal, jarak dekat ke pemukiman, dan kerentanan konstruksi banyak bangunan. Tragedi ini menegaskan bahwa penurunan risiko sejati berada pada mutu bangunan, penegakan standar, dan kesiapsiagaan bukan hanya pada prediksi seismik. Debat relokasi pemukiman pada zona rawan dan pembangunan kembali dengan standar lebih baik mengikuti proses pemulihan."
+    },
+    {
+      "title": "Zonasi KRB Merapi dalam tata ruang",
+      "location": "Kawasan Gunung Merapi, DI Yogyakarta dan Jawa Tengah",
+      "detail": "Peta kawasan rawan bencana gunung api Merapi diintegrasikan ke rencana tata ruang provinsi dan kabupaten sehingga penggunaan lahan pada zona bahaya tertentu dibatasi sesuai ancaman letusan dan lahar. Pengalaman erupsi 2010 menunjukkan pentingnya kepatuhan tata ruang terhadap zona KRB saat evakuasi besar dilakukan. Kasus ini menjadi contoh nyata mainstreaming risiko ke keputusan tata guna lahan."
+    }
+  ],
+  "internationalExample": "Kerangka Sendai untuk Pengurangan Risiko Bencana 2015-2030 disahkan pada Konferensi Dunia PBB di Sendai, Jepang, dengan empat prioritas aksi dan tujuh target global yang menekankan pemahaman risiko, tata kelola, investasi ketahanan, dan kesiapan tanggap darurat. Kerangka ini menjadi rujukan utama kebijakan PRB termasuk di Indonesia.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Kerangka PRB",
+      "introId": "Kerangka kebijakan global dan nasional menyediakan kerangka kerja berpikir untuk mengurangi risiko bukan sekadar menanggapi bencana.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Hasil kerangka Hyogo",
+          "explanationId": "Kerangka Hyogo 2005-2015 muncul pasca-tsunami Samudra Hindia dan meletakkan lima prioritas termasuk memperkuat kelembagaan, mengenali risiko, dan mengurangi faktor risiko. Keberhasilannya adalah menyebarkan PRB sebagai agenda kebijakan global. Kritiknya adalah implementasi di tingkat lokal yang belum merata dan cenderung fokus tanggap darurat.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Prioritas kerangka Sendai",
+          "explanationId": "Kerangka Sendai 2015-2030 menetapkan empat prioritas: memahami risiko bencana, memperkuat tata kelola, berinvestasi pada ketahanan, dan meningkatkan kesiapan tanggap darurat. Tujuh targetnya menuntut pengukuran kerugian dan kerentanan secara konsisten antarnegara. Pergeserannya adalah penekanan pada pengelolaan risiko eksisting sekaligus pencegahan risiko baru.",
+          "misconception": "Kesalahan umum adalah membaca Sendai sebagai dokumen tanggap darurat; intinya adalah manajemen risiko sebelum bencana termasuk di perencanaan pembangunan."
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "UU No. 24 Tahun 2007 tentang penanggulangan bencana",
+          "explanationId": "UU No. 24 Tahun 2007 menetapkan paradigma PRB, klasifikasi bencana, kelembagaan BNPB, dan tanggung jawab pemerintah daerah melalui BPBD. Regulasi turunannya mengatur penanggulangan bencana pada tingkat daerah dan dana kebencanaan. Mahasiswa harus mampu menelusuri kedudukan hukum ini saat menilai kebijakan daerah.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Terminologi bahaya, risiko, dan resiliensi",
+          "explanationId": "Bahaya adalah peristiwa fisik berpotensi kerugian, risiko adalah hasil interaksi bahaya dengan kerentanan dan paparan, sedangkan resiliensi adalah kemampuan sistem pulih dan beradaptasi. Presisi istilah ini penting agar kebijakan tidak menyamakan bahaya dengan risiko. Peta bahaya bukan peta risiko karena risiko membutuhkan informasi paparan dan kerentanan.",
+          "misconception": "Kesalahan umum adalah menyebut peta bahaya sebagai peta risiko; risiko menuntut penilaian paparan dan kerentanan di atas peta bahaya."
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Persamaan risiko dan kerentanan",
+      "introId": "Kerangka analitis ini membongkar risiko menjadi komponen yang dapat dikurangi melalui intervensi yang berbeda.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Bahaya, paparan, kerentanan dibagi kapasitas",
+          "explanationId": "Risiko dipandang sebagai hasil perkalian bahaya dan paparan yang dimoderasi kerentanan serta kapasitas. Intervensi dapat menurunkan bahaya melalui mitigasi fisik, mengurangi paparan lewat tata ruang, menurunkan kerentanan lewat pembangunan sosial, dan menambah kapasitas lewat pendidikan serta kelembagaan. Kerangka ini membantu memilih strategi yang paling efektif pada konteks tertentu.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Model pressure and release",
+          "explanationId": "Model PAR Wisner dan kolega menjelaskan bahwa kerentanan dibangun oleh akar dinamis seperti tata pemerintahan, kebijakan pembangunan, dan ketimpangan yang mengerucut melalui penyebab tak langsung menjadi ketidakamanan yang nyata. Bencana meledak saat tekanan ini bertemu bahaya fisik. Implikasinya adalah PRB yang sejati menyentuh penyebab struktural kerentanan, bukan hanya perkuat fisik.",
+          "misconception": "Kesalahan umum adalah menganggap bencana murni peristiwa alam; model PAR menunjukkan kerentanan sosial yang dibangun proses pembangunan menjadi penentu besar kerugian."
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Kerentanan sosial, fisik, dan ekonomi",
+          "explanationId": "Kerentanan fisik menyangkut mutu bangunan dan infrastruktur, kerentanan sosial melibatkan kelompok rentan seperti anak, lansia, dan disabilitas, sedangkan kerentanan ekonomi mencakup ketergantungan mata pencaharian pada aset yang rentan. Ketiganya berlapis dan berspasi sehingga penilaian kerentanan harus menggabungkan data sosial, ekonomi, dan fisik. Pendekatan yang baik membedakan kelompok yang paling rentan dalam komunitas.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Indeks kerentanan dan metode lapangan",
+          "explanationId": "Indeks kerentanan menyusun indikator sosial-ekonomi menjadi skor komposit yang dapat dipetakan, sedangkan metode lapangan seperti pemetaan partisipatif menggali pengetahuan lokal. Kombinasi keduanya menghasilkan penilaian yang sahih sekaligus dimiliki komunitas. Validasi indeks terhadap kondisi lapangan menjadi langkah yang sering terlewat namun krusial.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Penilaian dan pemetaan risiko",
+      "introId": "Peta risiko menjadi jembatan antara analisis kebencanaan dan keputusan tata ruang yang mengatur lahan.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Metode zonasi bahaya",
+          "explanationId": "Zonasi bahaya menetapkan tingkat ancaman pada ruang berdasar data sejarah kejadian, kondisi fisik, dan pemodelan seperti luapan banjir, keruntuhan tanah, atau lahar. Metode statistik, geologi, dan pemodelan numerik dikombinasikan sesuai ketersediaan data. Kualitas zonasi menentukan keandalan kebijakan tata ruang yang dibangun di atasnya.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Kawasan rawan bencana dalam tata ruang",
+          "explanationId": "KRB dipetakan sebagai zona ancaman yang diintegrasikan ke rencana tata ruang sehingga penggunaan lahan di zona bahaya tinggi dibatasi atau dilarang untuk fungsi tertentu. Contoh nyata adalah KRB gunung api Merapi yang dijadikan dasar penataan permukiman. Kepatuhan tata ruang terhadap KRB menjadi ujian utama efektivitasnya.",
+          "misconception": "Kesalahan umum adalah memperlakukan KRB sebagai dokumen teknis yang berdiri sendiri; efektivitasnya terjadi hanya bila masuk RTRW dan ditegakkan pada perizinan."
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Penilaian multi-bahaya",
+          "explanationId": "Penilaian multi-bahaya menelaah beberapa bahaya pada wilayah sama beserta interaksinya, misalnya gempa yang memicu tanah longsor atau likuefaksi seperti di Palu 2018. Pendekatan ini mencegah kebijakan yang hanya menangani satu bahaya padahal wilayah menghadapi kombinasi. Matriks bahaya dan pemetaan berlapis menjadi alat praktisnya.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Produk komunikasi risiko",
+          "explanationId": "Komunikasi risiko menerjemahkan peta teknis menjadi produk yang dipahami masyarakat seperti peta bahaya sederhana, rambu jalur evakuasi, dan simulasi. Desain komunikasi menuntut bahasa lokal, media yang aksesibel, dan pengulangan melalui kegiatan komunitas. Komunikasi yang efektif mengubah pengetahuan menjadi kebiasaan mitigasi.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Sistem peringatan dini",
+      "introId": "Sistem peringatan dini bekerja sebagai rantai teknologi dan kelembagaan yang harus sampai ke komunitas terakhir.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Komponen InaTEWS peringatan tsunami",
+          "explanationId": "InaTEWS menggabungkan deteksi gempa seismometer, pelat pasang surut, dan buoy laut dalam untuk menilai potensi tsunami secara cepat, dengan pusat operasi BMKG menerbitkan peringatan bertingkat. Sistem ini lahir pasca-tsunami Aceh 2004 dan terus dikembangkan bersama jaringan global. Komponen teknisnya harus ditautkan dengan diseminasi dan kesiapsiagaan pesisir agar efektif.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Layanan BMKG cuaca dan gempa",
+          "explanationId": "BMKG mengoperasikan layanan prediksi cuaca, peringatan dini cuaca ekstrem, informasi gempa, dan peringatan tsunami yang menjadi basis keputusan kelembagaan PRB. Integrasi data observasi dan pemodelan numerik meningkatkan kualitas peringatan terkini. Keterbatasan jaringan sensor dan jarak komunikasi menjadi tantangan operasional yang harus dipahami pengguna data.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Diseminasi mil terakhir",
+          "explanationId": "Diseminasi mil terakhir (last mile) memastikan peringatan sampai kepada penduduk pada wilayah terpencil lewat sirene, siaran radio, pesan seluler, dan jaringan komunitas. Kegagalan last mile membuat sistem teknis gagal menyelamatkan nyawa meski deteksinya baik. Solusinya menuntut redundansi saluran dan kebiasaan evakuasi yang dilatih berulang.",
+          "misconception": "Kesalahan umum adalah menilai sistem peringatan dini dari sensor dan pusat operasi semata; kegagalan paling fatal biasanya terjadi pada tahap diseminasi mil terakhir."
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Jaringan peringatan komunitas",
+          "explanationId": "Jaringan peringatan komunitas seperti sistem lokal berbasis KSB, sirene desa, dan kanal pesan menjadikan peringatan resmi diterjemahkan ke konteks lokal. Kelembagaan komunitas menentukan kecepatan respons karena keputusan evakuasi sering dipicu oleh tetangga dan tokoh lokal, bukan hanya pusat. Pelatihan dan simulasi berulang menjaga keberlanjutan jaringan ini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Kesiapsiagaan dan tanggap darurat",
+      "introId": "Kesiapsiagaan mengubah pengetahuan risiko menjadi rencana dan kebiasaan yang siap diaktifkan saat bencana terjadi.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Proses perencanaan kontinjensi",
+          "explanationId": "Perencanaan kontinjensi menyusun skenario bencana yang paling mungkin dan paling buruk, lalu menetapkan kebutuhan, peran, dan aktivasi sumber daya sebelum peristiwa terjadi. Prosesnya menautkan peta risiko dengan rencana logistik dan kelembagaan. Dokumen kontinjensi yang baik diuji lewat simulasi dan diperbarui secara berkala.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "CBDRR dan kelompok sadar bencana",
+          "explanationId": "CBDRR menempatkan komunitas sebagai pelaku utama melalui kelompok sadar bencana (KSB) yang dilatih melakukan penilaian risiko desa, menyusun rencana, dan menjaga sistem peringatan lokal. Pendekatan ini membangun resiliensi dari bawah sekaligus memperkuat kelembagaan desa. Keberlanjutan KSB bergantung pada dukungan program yang tidak berhenti saat proyek selesai.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Perencanaan evakuasi dan simulasi",
+          "explanationId": "Perencanaan evakuasi menetapkan jalur, titik kumpul, kapasitas tempat aman, dan waktu pergerakan penduduk, kemudian diuji lewat simulasi berkala. Peta evakuasi tsunami di pesisir dan jalur evakuasi gunung api menjadi contoh yang harus dipahami warga bukan sekadar dipasang sebagai rambu. Simulasi mengungkap hambatan seperti kesadaran rendah atau jalur terblokir sehingga perencanaan dapat diperbaiki.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Logistik dan koordinasi",
+          "explanationId": "Tanggap darurat menuntut manajemen logistik seperti distribusi kebutuhan dasar, posko, dan perpindahan evakuasi yang terkoordinasi antara BPBD, TNI, organisasi sosial, dan komunitas. Kesepahaman sebelum bencana melalui protokol dan simulasi menentukan kecepatan respons. Koordinasi yang tidak baik sering menjadi hambatan terbesar pada jam-jam awal tanggap darurat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Pemulihan dan rekonstruksi",
+      "introId": "Pemulihan adalah kesempatan untuk menurunkan risiko masa depan sekaligus arena konflik kepentingan yang menantang.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Prinsip build back better",
+          "explanationId": "Build back better menuntut rekonstruksi dengan mutu, keamanan, dan ketahanan lebih tinggi daripada sebelumnya, mencakup bangunan, kelembagaan, dan penghidupan. Prinsip ini dijadikan kerangka pemulihan di banyak negara termasuk Indonesia. Kegagalannya sering terjadi karena tekanan waktu dan anggaran yang mengorbankan mutu pembangunan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Debat relokasi: Palu dan Cianjur",
+          "explanationId": "Relokasi korban menjadi dilema antara keamanan lokasi baru dengan kesinambungan penghidupan dan ikatan sosial, seperti yang terlihat pada penataan ulang kawasan likuefaksi Palu 2018 dan debat relokasi korban gempa Cianjur 2022. Relokasi yang terburu-buru bisa merusak penghidupan sementara tinggal di zona rawan menahan risiko jangka panjang. Keputusan sebaiknya partisipatif dengan penilaian risiko lokasi alternatif secara jujur.",
+          "misconception": "Kesalahan umum adalah menganggap relokasi selalu solusi terbaik pasca-bencana; relokasi tanpa kajian penghidupan dan kepatuhan tenurial sering menciptakan masalah baru."
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Program pemulihan penghidupan",
+          "explanationId": "Pemulihan penghidupan memulihkan mata pencaharian melalui bantuan modal, pelatihan, dan perbaikan infrastruktur produksi agar komunitas tidak bergantung pada bantuan jangka panjang. Program yang baik menautkan penghidupan dengan pengurangan risiko seperti pertanian tahan kekeringan. Prioritas diberikan pada kelompok paling rentan agar pemulihan tidak menambah ketimpangan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Tata kelola rekonstruksi",
+          "explanationId": "Tata kelola rekonstruksi mengatur peran kelembagaan pemulihan, akuntabilitas anggaran, dan keterlibatan masyarakat dalam keputusan pembangunan ulang. Pengalaman pemulihan besar seperti Aceh menunjukkan pentingnya kelembagaan khusus dengan mandat jelas pada fase transisi. Transparansi anggaran dan pelibatan masyarakat menurunkan risiko korupsi dan kesalahan penargetan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Tata kelola dan mainstreaming",
+      "introId": "PRB menjadi efektif bila terintegrasi ke perencanaan pembangunan dan pembiayaan, bukan dikelola sebagai proyek terpisah.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Struktur kelembagaan BNPB dan BPBD",
+          "explanationId": "BNPB mengoordinasikan penanggulangan bencana nasional sementara BPBD menjalankan fungsi serupa di daerah dengan komando kebencanaan pada tingkat masing-masing. Kelembagaan ini menjalankan siklus pra-bencana, tanggap darurat, dan pasca-bencana dengan koordinasi lintas sektor. Kapasitas SDM dan anggaran BPBD sangat menentukan efektivitasnya di lapangan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "PRB dalam RPJMD dan tata ruang",
+          "explanationId": "Mainstreaming PRB menuntut targets pengurangan risiko masuk ke RPJMD, RKPD, dan RTRW sehingga keputusan investasi mempertimbangkan risiko. Integrasi paling konkret adalah pengaturan zona KRB dalam tata ruang dan standar bangunan pada perizinan. Tanpa mainstreaming, kebijakan PRB berhenti pada dokumen dan program musiman.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Keterkaitan iklim dan bencana",
+          "explanationId": "Perubahan iklim mengubah frekuensi dan intensitas bahaya hidrometeorologis seperti banjir dan kekeringan, sehingga agenda adaptasi iklim dan PRB harus terintegrasi. Pendekatan berbasis risiko iklim menautkan proyeksi iklim dengan kerentanan wilayah. Integrasi kelembagaan antara agenda iklim dan kebencanaan menjadi tantangan yang sedang diperbaiki di Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Pembiayaan PRB: dana dan asuransi",
+          "explanationId": "Pembiayaan PRB mencakup dana siap pakai, anggaran mitigasi, mekanisme asuransi, dan bantuan pemulihan yang disusun berjenjang. Instrumen keuangan seperti asuransi pertanian dan bantuan kebencanaan daerah menjadi lapisan keamanan finansial. Desain pembiayaan yang baik membagi risiko antara negara, daerah, dan pasar agar tidak seluruh beban jatuh pada anggaran darurat.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membangun peta risiko banjir",
+      "task": "Gabungkan lapisan bahaya banjir (misalnya dari peta KRB atau model luapan), paparan permukiman, dan skor kerentanan desa di QGIS menjadi peta risiko, lalu tulis catatan keterbatasan data dan rekomendasi tata ruang."
+    },
+    {
+      "title": "Penilaian kerentanan desa dengan metode indeks",
+      "task": "Pilih indikator kerentanan sosial, ekonomi, dan fisik untuk satu desa dari data publik dan survey sederhana, hitung indeks kerentanan, lalu validasi hasilnya dengan pemetaan partisipatif bersama warga."
+    },
+    {
+      "title": "Menelaah rantai peringatan InaTEWS",
+      "task": "Susun skenario gempa di zona subduksi pesisir selatan Jawa, uraikan alur data dari deteksi BMKG hingga keputusan evakuasi di pantai, identifikasi titik kegagalan mil terakhir, dan tulis rekomendasi perbaikan."
+    },
+    {
+      "title": "Membandingkan citra sebelum dan sesudah bencana Palu",
+      "task": "Gunakan citra satelit sebelum dan sesudah gempa Sulawesi Tengah 2018 untuk memetakan perubahan pada kawasan likuefaksi, tulis interpretasi pola kerusakan, dan kaitkan dengan zonasi bahaya yang tersedia."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan bahaya, paparan, kerentanan, dan risiko, lalu tunjukkan mengapa peta bahaya tidak dapat disamakan dengan peta risiko.",
+      "type": "konsep"
+    },
+    {
+      "q": "Bagaimana model pressure and release menjelaskan pembentukan kerentanan masyarakat dan apa implikasinya bagi strategi pengurangan risiko bencana?",
+      "type": "konsep"
+    },
+    {
+      "q": "Untuk banjir dengan periode ulang 100 tahun, hitung probabilitas mengalami setidaknya satu kejadian dalam rentang 30 tahun menggunakan P = 1 - (1 - 1/T)^n, lalu jelaskan implikasinya bagi keputusan tata ruang.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi rantai peringatan dini tsunami Indonesia dari deteksi InaTEWS hingga evakuasi komunitas pesisir, dan identifikasi dua titik lemah yang paling menentukan efektivitasnya.",
+      "type": "esai"
+    },
+    {
+      "q": "Kaji debat relokasi pasca-gempa Palu 2018 dan Cianjur 2022: pada kondisi apa relokasi benar mengurangi risiko dan pada kondisi apa ia menimbulkan masalah penghidupan baru?",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menyamakan peta bahaya dengan peta risiko tanpa menghitung paparan dan kerentanan masyarakat.",
+    "Menganggap bencana murni peristiwa alam dan mengabaikan akar struktural kerentanan seperti mutu bangunan dan ketimpangan.",
+    "Menilai sistem peringatan dini hanya dari teknologi sensor tanpa menelaah diseminasi mil terakhir dan kebiasaan evakuasi.",
+    "Menganggap relokasi otomatis menjadi solusi terbaik pasca-bencana tanpa kajian penghidupan dan keamanan lokasi baru.",
+    "Memperlakukan kebijakan PRB sebagai program tanggap darurat semata alih-alih integrasi ke tata ruang dan perencanaan pembangunan."
+  ],
+  "conceptualSummary": "Pengurangan risiko bencana memindahkan pusat perhatian dari tanggap darurat ke pengelolaan risiko yang menyentuh tata ruang, mutu bangunan, dan kerentanan sosial. Persamaan risiko dan model PAR menyediakan kerangka analitis untuk menentukan di mana intervensi paling efektif, sementara peta risiko multi-bahaya menjadi alat integrasi ke tata ruang melalui zona KRB. Sistem peringatan dini seperti InaTEWS efektif hanya bila rantainya tuntas hingga diseminasi mil terakhir dan kebiasaan evakuasi komunitas. Pemulihan yang baik menerapkan build back better dan mengelola dilema relokasi dengan partisipasi masyarakat. Tata kelola BNPB-BPBD, mainstreaming ke perencanaan, dan pembiayaan berjenjang menjadi fondasi PRB yang berkelanjutan pada negara yang menghadapi bahaya seismik, vulkanik, dan iklim sekaligus.",
+  "textbooks": [
+    "Wisner, B., Blaikie, P., Cannon, T., & Davis, I. (2004). At Risk: Natural Hazards, People's Vulnerability and Disasters (2nd ed.). Routledge.",
+    "Smith, K. (2013). Environmental Hazards: Assessing Risk and Reducing Disaster (6th ed.). Routledge.",
+    "Coppola, D. P. (2015). Introduction to International Disaster Management (3rd ed.). Butterworth-Heinemann.",
+    "Alexander, D. (1993). Natural Disasters. UCL Press.",
+    "UNDRR (2015). Sendai Framework for Disaster Risk Reduction 2015-2030. United Nations."
+  ],
+  "software": [
+    "QGIS",
+    "InaRISK-type hazard tools",
+    "R/Excel",
+    "Google Earth Engine"
+  ],
+  "competenciesId": [
+    "Menerapkan kerangka risiko dan kerentanan secara rigor",
+    "Menghasilkan peta risiko yang dapat dipakai perencanaan",
+    "Mengevaluasi rantai peringatan dini secara menyeluruh",
+    "Merancang program kesiapsiagaan berbasis komunitas",
+    "Menganalisis tata kelola dan pembiayaan PRB"
+  ],
+  "finalCompetency": "Mahasiswa mampu menilai, memetakan, dan mengurangi risiko bencana Indonesia dengan integrasi analisis spasial, kelembagaan, dan kesiapsiagaan komunitas."
+}

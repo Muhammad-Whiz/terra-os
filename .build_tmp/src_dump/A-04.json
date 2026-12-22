@@ -1,0 +1,154 @@
+{
+ "code": "A-04",
+ "division": "Foundations of Geography",
+ "title": "Spatial Thinking and Basic Spatial Analysis (Berpikir Spasial dan Analisis Keruangan Dasar)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1-2",
+ "credits": "2-3 SKS",
+ "description": "Spatial Thinking and Basic Spatial Analysis develops the cognitive core of geographic reasoning: the ability to perceive, represent, and analyze patterns and processes across space. The course treats fundamental spatial concepts - location, distance, direction, adjacency, contiguity - cognitive and mental maps, and the distinction between spatial pattern and spatial process. Students classify point, line, area, and surface phenomena; analyze distance decay, agglomeration, accessibility, and spatial interaction; and receive an accessible introduction to spatial autocorrelation using Moran's I. Laboratory sessions emphasize reading and criticizing choropleth maps, understanding scale effects and generalization, and recognizing the modifiable areal unit problem. Applications use Indonesian datasets, from urban market clusters to district-level poverty and population maps, so that spatial reasoning is practiced on real geographies.",
+ "objectives": [
+  "Reason spatially about patterns, processes, and relationships",
+  "Read and critique thematic maps, including choropleth schemes",
+  "Compute and interpret basic spatial statistics such as Moran's I",
+  "Analyze distance decay, agglomeration, and spatial interaction",
+  "Recognize scale effects, MAUP, and ecological fallacy in analysis"
+ ],
+ "prerequisites": [
+  "Introduction to Geography",
+  "Basic statistics"
+ ],
+ "topics": [
+  {
+   "title": "Foundations of Spatial Thinking",
+   "subtopics": [
+    "Spatial concepts: location, distance, adjacency",
+    "Spatial reasoning in problem solving",
+    "Cognitive maps and spatial cognition",
+    "Mental maps and place perception",
+    "Lynch's elements: paths, edges, districts, nodes, landmarks"
+   ]
+  },
+  {
+   "title": "Spatial Patterns and Processes",
+   "subtopics": [
+    "Pattern versus process distinction",
+    "Point patterns: dispersion and clustering",
+    "Line patterns: networks and flows",
+    "Area patterns: density and fragmentation",
+    "Surfaces: continuous fields and gradients"
+   ]
+  },
+  {
+   "title": "Distance, Interaction, Agglomeration",
+   "subtopics": [
+    "Distance decay and friction of distance",
+    "Gravity and potential models",
+    "Agglomeration economies and clustering",
+    "Core-periphery tendencies",
+    "Accessibility measures"
+   ]
+  },
+  {
+   "title": "Introduction to Spatial Statistics",
+   "subtopics": [
+    "Spatial autocorrelation concept",
+    "Moran's I intuition and interpretation",
+    "Nearest-neighbor statistics",
+    "Hot spots and outliers",
+    "Limits of spatial inference"
+   ]
+  },
+  {
+   "title": "Reading Thematic Maps",
+   "subtopics": [
+    "Choropleth classification schemes",
+    "Proportional symbols and dot maps",
+    "Color, perception, and misreading",
+    "Map critique exercises",
+    "Ethics of map communication"
+   ]
+  },
+  {
+   "title": "Scale and Generalization",
+   "subtopics": [
+    "Scale effects on pattern visibility",
+    "Modifiable areal unit problem (MAUP)",
+    "Ecological fallacy",
+    "Generalization and symbolization",
+    "Multi-scale analysis strategies"
+   ]
+  },
+  {
+   "title": "Applied Spatial Problem Solving",
+   "subtopics": [
+    "Facility location reasoning",
+    "Service area and catchment analysis",
+    "Equity and access case studies",
+    "Indonesian district poverty mapping",
+    "Retail market catchment estimation"
+   ]
+  }
+ ],
+ "concepts": [
+  "Cognitive map",
+  "Distance decay",
+  "Agglomeration",
+  "Spatial autocorrelation",
+  "Pattern and process",
+  "Point, line, area, surface",
+  "Scale",
+  "Generalization",
+  "Modifiable areal unit problem",
+  "Accessibility",
+  "Mental map"
+ ],
+ "theories": [
+  "Tobler's First Law of Geography",
+  "Gravity model of spatial interaction",
+  "Lynch's imageability framework",
+  "Aggregation and MAUP theory",
+  "Central place logic (introduction)"
+ ],
+ "applications": [
+  "District-level poverty and welfare mapping",
+  "Retail and market catchment analysis",
+  "Health facility accessibility assessment",
+  "Evacuation and public service coverage planning"
+ ],
+ "labs": [
+  "Choropleth map reading and critique",
+  "Moran's I computation on Indonesian district data",
+  "Cognitive map sketching exercise",
+  "Nearest-neighbor point pattern analysis"
+ ],
+ "fieldwork": [
+  "Campus-area cognitive mapping survey",
+  "Market cluster observation in a local town"
+ ],
+ "software": [
+  "QGIS",
+  "GeoDa",
+  "R (sf, spdep packages)",
+  "Google Earth Pro",
+  "Microsoft Excel"
+ ],
+ "textbooks": [
+  "Golledge, R. G., & Stimson, R. J. (1997). Spatial Behavior: A Geographic Perspective. Guilford Press.",
+  "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Winchelsea Press.",
+  "National Research Council. (2006). Learning to Think Spatially. National Academies Press.",
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+  "Kitchin, R., & Freundschuh, S. (Eds.). (2000). Cognitive Mapping: Past, Present and Future. Routledge."
+ ],
+ "competencies": [
+  "Reason spatially about patterns and processes",
+  "Interpret choropleth and thematic maps critically",
+  "Compute basic spatial statistics",
+  "Recognize scale and aggregation effects",
+  "Apply spatial reasoning to practical problems"
+ ],
+ "advanced": [
+  "Spatial econometrics",
+  "Geostatistics and kriging",
+  "Spatial cognition and GIS usability research"
+ ]
+}

@@ -1,0 +1,1571 @@
+{
+  "challenges": [
+    {
+      "id": "chal-health-access",
+      "title": "Tantangan 1: Akses Fasilitas Kesehatan di Kota Anda",
+      "context": "Kota/kabupaten tempat Anda tinggal atau belajar.",
+      "problem": "Banyak kebijakan fasilitas kesehatan dibuat tanpa peta jarak yang jelas. Buat analisis buffer fasilitas kesehatan dan tunjukkan area yang jauh dari layanan.",
+      "objectives": [
+        "Ekstrak data fasilitas dari OSM",
+        "Buffer dan overlay permukiman",
+        "Peta final dengan interpretasi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Buffer 2-3 km pada CRS meter",
+        "Spatial join per kecamatan",
+        "Bandingkan jumlah per kecamatan"
+      ],
+      "rules": [
+        "Wajib mencantumkan sumber data dan lisensi ODbL",
+        "Wajib menuliskan keterbatasan (buffer bukan waktu tempuh)",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-land-cover",
+      "title": "Tantangan 2: Cerita Tutupan Lahan dari Citra Satelit",
+      "context": "Satu area Indonesia dengan perubahan menonjol (pilihan Anda).",
+      "problem": "Pilih area, bandingkan dua periode citra (Landsat/Sentinel), dan ceritakan perubahan tutupan lahan secara visual dan kritis.",
+      "objectives": [
+        "Dua scene dua tanggal",
+        "Interpretasi visual/komposit",
+        "Peta perbandingan dan narasi"
+      ],
+      "datasets": [
+        "landsat",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Komposit warna alami + false color",
+        "Digitasi area perubahan utama",
+        "Validasi dengan basemap"
+      ],
+      "rules": [
+        "Wajib atribusi Copernicus/USGS",
+        "Wajib membahas awan dan musim",
+        "Karya orisinal"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kualitas komposit",
+        "Kedalaman interpretasi",
+        "Mutu peta",
+        "Kejujuran"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-terrain-story",
+      "title": "Tantangan 3: Cerita Relief dari DEMNAS",
+      "context": "Satu DAS atau kawasan gunung pilihan Anda.",
+      "problem": "Buat peta hillshade + slope yang bercerita: bentangalam mana yang menantang pembangunan dan mengapa.",
+      "objectives": [
+        "DEMNAS slope dan hillshade",
+        "Komposisi dua raster",
+        "Interpretasi morfologi"
+      ],
+      "datasets": [
+        "big-demnas"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Hillshade azimut 315",
+        "Slope 4 kelas",
+        "Inset lokasi"
+      ],
+      "rules": [
+        "Atribusi DEMNAS BIG",
+        "CRS meter untuk slope",
+        "Karya orisinal"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kebenaran teknis slope",
+        "Estetika kartografis",
+        "Kedalaman interpretasi",
+        "Kelengkapan elemen"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-mapping-gap",
+      "title": "Tantangan 4: Audit Kelengkapan OpenStreetMap",
+      "context": "Kota kecil/kabupaten di luar ibu kota provinsi.",
+      "problem": "Uji kelengkapan OSM: berapa banyak fasilitas pendidikan/kesehatan yang tercatat, dan apakah polanya bias ke kota besar?",
+      "objectives": [
+        "Ekstrak kategori fasilitas",
+        "Audit jumlah per kecamatan",
+        "Laporan kelengkapan dan rekomendasi kontribusi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Spatial join",
+        "Visualisasi density",
+        "Spot check lapangan 5 titik"
+      ],
+      "rules": [
+        "Atribusi OSM",
+        "Tanpa klaim akurasi absolut",
+        "Karya orisinal"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Rigor audit",
+        "Kejujuran",
+        "Kontribusi rekomendasi",
+        "Kualitas peta"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-seismic-valuation",
+      "title": "Tantangan 5: Peta Eksposur Bangunan terhadap Kegempaan di Kabupaten/Kota Anda",
+      "context": "Satu kabupaten/kota pilihan Anda yang berada dekat zona gempa aktif, misalnya pantai barat Sumatra, pesisir selatan Jawa, Sulawesi, Maluku, atau Nusa Tenggara Timur.",
+      "problem": "Kebijakan mitigasi bencana membutuhkan gambaran eksposur: berapa banyak bangunan atau areal terbangun yang berada dalam radius jarak tertentu dari segmen sesar aktif atau dari pesisir yang rawan tsunami. Gunakan data batas administrasi (BIG, BPS, atau OpenStreetMap), klasifikasi tutupan lahan terbangun sederhana (bangunan OpenStreetMap atau kelas terbangun ESA WorldCover), serta pola kegempaan historis dari katalog publik BMKG (bmkg.go.id) atau USGS (usgs.gov) untuk menyusun peta eksposur. Peta ini tidak boleh memuat klaim probabilistik yang tidak didukung data.",
+      "objectives": [
+        "Memperoleh batas administrasi serta data bangunan atau tutupan lahan terbangun untuk wilayah pilihan",
+        "Mengunduh dan menyaring katalog kegempaan historis BMKG atau USGS untuk periode tertentu",
+        "Membangun zona jarak berkelas terhadap segmen sesar aktif atau garis pesisir",
+        "Menghitung jumlah bangunan dan luas areal terbangun per zona jarak",
+        "Menyusun peta eksposur dengan interpretasi yang jujur atas keterbatasan data"
+      ],
+      "datasets": [
+        "osm",
+        "esa-worldcover"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Digitasi atau unduh bangunan dari OpenStreetMap, atau ekstrak kelas terbangun dari ESA WorldCover",
+        "Buat buffer berkelas terhadap segmen sesar aktif atau garis pantai (misalnya 0-1 km, 1-2,5 km, 2,5-5 km)",
+        "Lakukan spatial join bangunan per zona jarak",
+        "Ringkas hasil per kecamatan dalam tabel",
+        "Tampilkan sebaran episenter historis sebagai konteks, bukan sebagai prediksi"
+      ],
+      "rules": [
+        "Wajib mencantumkan pernyataan bahwa peta ini adalah eksposur statis dan bukan perhitungan probabilistik bahaya gempa resmi; rujukan resmi adalah Peta Sumber dan Bahaya Gempa Indonesia dari PUSGEN/BMKG",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-mangrove-mapping",
+      "title": "Tantangan 6: Pemetaan Perubahan Mangrove di Pesisir Pilihan Anda",
+      "context": "Satu segmen pesisir pilihan Anda, misalnya pesisir Mahakam, Segara Anakan, pesisir timur Sumatra, atau pesisir di dekat tempat tinggal Anda.",
+      "problem": "Perubahan tutupan mangrove sering diceritakan tanpa bukti spasial. Bandingkan perkiraan tutupan mangrove dua waktu menggunakan ESA WorldCover 2020/2021 (esa-worldcover.org) atau citra Landsat/Sentinel yang diperoleh melalui USGS Earth Explorer (earthexplorer.usgs.gov). Identifikasi area yang berubah (hilang atau bertambah), lalu kaitkan secara kualitatif dengan faktor yang mungkin berperan, seperti konversi tambak, abrasi, atau program penanaman.",
+      "objectives": [
+        "Mengunduh dan mengurasi dua dataset dari dua waktu berbeda untuk segmen pesisir pilihan",
+        "Mengklasifikasi atau mengonfirmasi secara visual keberadaan mangrove pada kedua waktu",
+        "Mendigitasi area perubahan (hilang dan bertambah)",
+        "Menyusun peta perubahan dengan legenda yang jelas"
+      ],
+      "datasets": [
+        "esa-worldcover",
+        "usgs-landsat"
+      ],
+      "software": [
+        "QGIS",
+        "GeoPandas"
+      ],
+      "methodologySuggestions": [
+        "Pilih dua waktu berjarak beberapa tahun dengan kondisi musim yang serupa",
+        "Gunakan kelas mangrove ESA WorldCover sebagai draf, lalu konfirmasi visual dengan citra pada kedua waktu",
+        "Digitasi poligon perubahan hilang dan bertambah",
+        "Hitung luas perubahan per kelas dan ringkas dalam tabel",
+        "Susun peta perubahan dengan legenda dua arah (hilang, bertambah, tetap)"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan resolusi dan akurasi klasifikasi citra yang digunakan",
+        "Tidak boleh mengklaim angka resmi Kementerian Kehutanan atau Kementerian Lingkungan Hidup dan Kehutanan tanpa sitasi resmi",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-food-security",
+      "title": "Tantangan 7: Peta Pertanian Pangan dan Akses Pasar Lokal",
+      "context": "Satu kabupaten/kota atau bagian wilayah pertanian pilihan Anda, misalnya dataran sawah di Jawa, pesisir timur Sumatra, Sulawesi, atau sentra pangan di luar Jawa.",
+      "problem": "Pembahasan pangan sering berjalan tanpa peta: di mana areal tanaman pangan berada dan seberapa terhubung sentra tersebut dengan jaringan jalan serta pasar. Kombinasikan kelas tanaman pangan ESA WorldCover (esa-worldcover.org), jaringan jalan OpenStreetMap (openstreetmap.org), dan batas administrasi resmi BIG (big.go.id) atau agregasi kecamatan BPS (bps.go.id) untuk mengidentifikasi sentra areal tanaman pangan yang jauh dari jalan arteri dan pasar. Peta ini menggambarkan tutupan lahan dan aksesibilitas fisik, bukan volume produksi pangan.",
+      "objectives": [
+        "Mengunduh dan memangkas kelas tanaman pangan (Cropland) ESA WorldCover untuk wilayah pilihan",
+        "Mengekstrak jaringan jalan arteri/sekunder serta titik pasar dari OpenStreetMap",
+        "Membangun zona jarak (buffer) terhadap jalan arteri dan pasar pada CRS meter",
+        "Menghitung areal tanaman pangan per kecamatan yang berada jauh dari jalan arteri dan pasar",
+        "Menyusun peta akses dengan interpretasi yang jujur atas keterbatasan data"
+      ],
+      "datasets": [
+        "esa-worldcover",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Reklasifikasi kelas Cropland WorldCover, lalu hitung luas areal per kecamatan",
+        "Buffer berkelas (misalnya 1 km, 2,5 km, 5 km) terhadap jalan arteri dan pasar pada CRS meter",
+        "Overlay areal tanaman pangan dengan zona jarak, ringkas hasil per kecamatan dalam tabel",
+        "Verifikasi sampel acak areal terhadap citra basemap untuk menguji kesesuaian klasifikasi"
+      ],
+      "rules": [
+        "Wajib menyatakan bahwa peta ini bukan klaim produksi pangan; angka produksi, luas panen, dan statistik pertanian resmi bersumber dari BPS (bps.go.id) dan publikasi resmi lainnya",
+        "Wajib menyatakan keterbatasan temporal ESA WorldCover: produk menggambarkan kondisi satu tahun repositori (misalnya edisi 2021) dan tidak merekam musim tanam, rotasi tanaman, serta perubahan lahan setelah tahun repositori",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-air-quality-city",
+      "title": "Tantangan 8: Narasi Spasial Mutu Udara Kota",
+      "context": "Satu kota atau kawasan metropolitan pilihan Anda yang memiliki stasiun pemantauan mutu udara publik atau jaringan sensor komunitas.",
+      "problem": "Narasi mutu udara kota sering melampaui apa yang didukung data. Gunakan data stasiun pemantauan publik, misalnya SPKU Ditjen PPKL Kementerian Lingkungan Hidup dan Kehutanan, data BMKG (bmkg.go.id), atau platform OpenAQ (openaq.org) bila tersedia untuk kota Anda, atau data sensor komunitas dengan metadata yang jelas. Petakan lokasi stasiun beserta konteks tata guna lahan sekitarnya, lalu susun narasi pola harian dan musiman dari parameter yang tersedia. Peta dan narasi wajib menegaskan batas representasi setiap stasiun: satu stasiun menceritakan lingkungan sekitar stasiun, bukan mutu udara seluruh kota.",
+      "objectives": [
+        "Mengumpulkan data mutu udara stasiun publik atau sensor komunitas untuk satu kota beserta metadata lokasi dan rentang waktu",
+        "Memverifikasi koordinat stasiun dan memetakannya dengan konteks tata guna lahan serta jaringan jalan",
+        "Meringkas pola harian dan musiman parameter yang tersedia (misalnya PM2,5 atau PM10) dalam tabel atau grafik sederhana",
+        "Menyusun peta dan narasi yang menyebut cakupan representasi setiap stasiun secara eksplisit"
+      ],
+      "datasets": [
+        "openaq",
+        "bmkg"
+      ],
+      "software": [
+        "QGIS",
+        "GeoPandas"
+      ],
+      "methodologySuggestions": [
+        "Unduh data stasiun dari OpenAQ atau sumber resmi, simpan waktu, parameter, dan koordinat stasiun dalam tabel terstruktur",
+        "Verifikasi koordinat stasiun, lalu petakan pada basemap dengan simbol yang membedakan jenis stasiun",
+        "Ringkas rata-rata harian dan musiman per parameter menggunakan QGIS atau GeoPandas tanpa interpolasi spasial",
+        "Padankan posisi stasiun dengan arah angin musiman bila data angin BMKG tersedia sebagai konteks narasi"
+      ],
+      "rules": [
+        "Wajib menuliskan di bagian keterbatasan bahwa satu stasiun tidak merepresentasikan satu kota; interpretasi dibatasi lingkungan sekitar stasiun",
+        "Dilarang menginterpolasi SO2, PM2,5, PM10, ISPU, atau parameter lain menjadi peta kontinu tanpa pengukuran dan jaringan stasiun yang memadai",
+        "Wajib mencantumkan sumber data, rentang waktu, dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-hydromet-risk",
+      "title": "Tantangan 9: Kartografi Risiko Bencana Hidrometeorologi",
+      "context": "Satu kabupaten/kota atau sub DAS pilihan Anda yang memiliki riwayat banjir atau tanah longsor, misalnya dataran banjir di sekitar sungai besar, kawasan lereng vulkanik, atau wilayah perbukitan dengan curah hujan tinggi.",
+      "problem": "Banjir dan tanah longsor merupakan bencana yang paling sering terjadi di Indonesia dan termasuk kelompok bencana hidrometeorologi, sehingga pertimbangannya menjadi bagian penting penataan ruang sebagaimana diatur dalam UU 26/2007 tentang Penataan Ruang. Susun peta risiko sederhana dengan mengombinasikan konteks curah hujan dari publikasi resmi BMKG (bmkg.go.id), morfologi kemiringan lereng dari DEMNAS BIG (big.go.id), serta sebaran bangunan dan penduduk dari kelas terbangun ESA WorldCover (esa-worldcover.org) dan agregasi kecamatan BPS (bps.go.id). Kerangka faktor bahaya dan eksposur mengikuti indikator risiko bencana dalam Peraturan Kepala BNPB Nomor 2 Tahun 2012 tentang Pedoman Umum Penilaian Risiko Bencana, sedangkan penggunaan data geospasial lintas lembaga selaras dengan UU 4/2011 tentang Informasi Geospasial. Peta yang dihasilkan merupakan peta risiko konseptual untuk pembelajaran, bukan penilaian risiko resmi, dan tidak boleh memuat angka yang tidak didukung data resmi.",
+      "objectives": [
+        "Mengunduh DEMNAS dan menghitung peta kemiringan lereng berkelas untuk wilayah pilihan",
+        "Mengumpulkan konteks curah hujan (normal, bulanan, atau kejadian ekstrem) dari publikasi resmi BMKG untuk wilayah pilihan",
+        "Mengekstrak kelas terbangun ESA WorldCover dan data jumlah penduduk per kecamatan dari BPS sebagai proksi eksposur",
+        "Menyusun overlay sederhana antara faktor bahaya (lereng dan curah hujan) dengan faktor eksposur (bangunan dan penduduk)",
+        "Menghasilkan peta risiko berkelas beserta narasi keterkaitan terhadap arahan penataan ruang dan keterbatasan data"
+      ],
+      "datasets": [
+        "big-demnas",
+        "bmkg",
+        "esa-worldcover"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Hitung slope pada CRS meter dan klasifikasikan dalam 4 kelas kemiringan",
+        "Ringkas curah hujan BMKG per satuan administrasi atau gunakan peta tematik hujan resmi sebagai konteks, tanpa interpolasi dari satu stasiun tunggal",
+        "Reklasifikasi kelas terbangun WorldCover, lalu hitung luas terbangun dan jumlah penduduk per kelas lereng",
+        "Susun matriks overlay sederhana antara kelas bahaya dan kelas eksposur untuk memperoleh kelas risiko konseptual, dengan dasar bobot yang dijelaskan",
+        "Verifikasi visual terhadap catatan kejadian banjir atau longsor yang dipublikasikan resmi, tanpa menjadikannya basis data kejadian yang lengkap"
+      ],
+      "rules": [
+        "Wajib menyatakan bahwa peta ini adalah penilaian risiko konseptual untuk pembelajaran dan bukan produk penilaian risiko bencana resmi; kerangka indikator risiko resmi mengacu pada Peraturan Kepala BNPB Nomor 2 Tahun 2012 tentang Pedoman Umum Penilaian Risiko Bencana",
+        "Dilarang memuat angka curah hujan, luas terdampak, atau jumlah korban yang tidak bersumber dari publikasi resmi BMKG, BNPB, atau BPS",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-waste-green-space",
+      "title": "Tantangan 10: Tata Kelola Sampah dan Ruang Terbuka Hijau Kota",
+      "context": "Satu kota pilihan Anda, termasuk kota kecil atau kota sedang di luar ibu kota provinsi, yang menghadapi tekanan layanan persampahan dan alih fungsi ruang terbuka.",
+      "problem": "Layanan persampahan dan ketersediaan ruang terbuka hijau (RTH) merupakan dua isu tata ruang kota yang menentukan mutu lingkungan hidup. UU 18/2008 tentang Pengelolaan Sampah menegaskan pengelolaan sampah secara menyeluruh dari hulu ke hilir, sedangkan Pasal 29 ayat (2) UU 26/2007 tentang Penataan Ruang menetapkan ruang terbuka kota secara proporsional sekurang-kurangnya 30% dari luas kota yang terdiri atas ruang terbuka hijau publik 20% dan ruang terbuka hijau privat 10%. Petakan sebaran sarana persampahan (TPS/TPA) dari OpenStreetMap (openstreetmap.org), perkirakan lahan terbuka hijau dari kelas vegetasi ESA WorldCover (esa-worldcover.org), lalu susun peta aksesibilitas layanan sederhana (buffer atau analisis jaringan) terhadap distribusi bangunan dan permukiman. Analisis menggambarkan tutupan lahan dan aksesibilitas fisik berbasis data terbuka, bukan kinerja layanan resmi, dan tidak boleh menyajikan angka di luar ketentuan undang-undang serta data yang dirujuk.",
+      "objectives": [
+        "Mengekstrak sarana persampahan (TPS, TPA, titik daur ulang) dari OpenStreetMap dan memverifikasi koordinatnya terhadap citra basemap",
+        "Mengunduh dan memangkas kelas vegetasi serta kelas terbangun ESA WorldCover untuk wilayah kota pilihan",
+        "Membangun zona akses berkelas terhadap titik layanan persampahan pada CRS meter",
+        "Menghitung perkiraan luas vegetasi per kecamatan dan membandingkannya secara kualitatif dengan ketentuan proporsi ruang terbuka kota pada UU 26/2007",
+        "Menyusun peta layanan persampahan dan peta lahan terbuka hijau beserta narasi kebijakan yang jujur atas keterbatasan data"
+      ],
+      "datasets": [
+        "osm",
+        "esa-worldcover"
+      ],
+      "software": [
+        "QGIS",
+        "GeoPandas"
+      ],
+      "methodologySuggestions": [
+        "Ekstrak tag persampahan OpenStreetMap (misalnya amenity=recycling atau landuse=landfill) dan catat kelengkapannya per kecamatan",
+        "Buat buffer berkelas (misalnya 1 km, 2,5 km, 5 km) terhadap titik layanan dan hitung areal terbangun per zona",
+        "Kelompokkan kelas pohon, semak, dan lahan rumput WorldCover sebagai perkiraan vegetasi, lalu hitung luasnya per kecamatan",
+        "Bandingkan perkiraan luas vegetasi dengan acuan Pasal 29 ayat (2) UU 26/2007 hanya sebagai diskusi kualitatif, dengan menyebut tahun repositori WorldCover yang dipakai",
+        "Susun layout dua peta sejajar (akses layanan sampah dan sebaran vegetasi) dengan legenda, sumber data, dan lisensi yang lengkap"
+      ],
+      "rules": [
+        "Angka yang boleh dikutip adalah ketentuan Pasal 29 ayat (2) UU 26/2007 mengenai proporsi ruang terbuka kota (sekurang-kurangnya 30% dari luas kota, terdiri atas 20% ruang terbuka hijau publik dan 10% ruang terbuka hijau privat) serta prinsip pengelolaan sampah pada UU 18/2008; dilarang menyajikan statistik layanan persampahan atau angka RTH resmi kota tanpa sitasi publikasi resmi",
+        "Wajib menyatakan keterbatasan: ESA WorldCover menggambarkan tutupan lahan pada satu tahun repositori dan bukan basis data RTH resmi kota, sedangkan titik TPS/TPA pada OpenStreetMap dapat tidak lengkap, bergeser, atau tidak mutakhir",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-precision-agriculture",
+      "title": "Tantangan 11: Pertanian Presisi Skala Kecil",
+      "context": "Satu desa atau blok areal pertanian pilihan Anda, misalnya blok sawah di dataran Jawa, ladang kering di Nusa Tenggara, atau areal hortikultura dataran tinggi, dengan pola usaha tani skala kecil.",
+      "problem": "Pertanian presisi sering diasosiasikan dengan sensor dan peralatan mahal yang sulit dijangkau petani kecil, padahal prinsip dasarnya, yaitu mengenali variasi lahan lalu menindaklanjutinya secara selektif, dapat dijalankan secara kualitatif dengan data terbuka. Gunakan satu scene Sentinel-2 yang diperoleh melalui Copernicus Data Space Ecosystem (dataspace.copernicus.eu), kelas tanaman pangan ESA WorldCover (esa-worldcover.org) sebagai konteks areal, serta parsel lahan hasil digitasi atau poligon landuse=farmland OpenStreetMap (openstreetmap.org) untuk memetakan variasi antarparsel pada satu musim tanam. Konteks statistik pertanian seperti komposisi petani dan komoditas daerah diambil dari publikasi BPS (bps.go.id), sedangkan kerangka konsep pertanian presisi skala kecil dapat dirujuk pada publikasi FAO (fao.org). Keluaran tantangan ini adalah peta parsel berkelas kualitatif beserta rekomendasi pemeriksaan lapangan, bukan rekomendasi dosis pupuk atau prediksi hasil panen.",
+      "objectives": [
+        "Mengunduh satu scene Sentinel-2 dengan tutupan awan rendah melalui Copernicus Data Space Ecosystem dan memangkasnya untuk wilayah pilihan",
+        "Mendelineasi parsel lahan usaha tani secara visual atau menggunakan poligon landuse=farmland OpenStreetMap sebagai draf yang diperbaiki",
+        "Membandingkan tampilan warna alami dan false color antarparsel untuk mengidentifikasi heterogenitas lahan secara kualitatif",
+        "Menyusun peta parsel berkelas kualitatif sederhana (misalnya seragam, beragam, perlu pemeriksaan lapangan) dengan legenda yang jelas",
+        "Menuliskan implikasi kualitatif untuk keputusan tanam dan pemupukan beserta keterbatasan data dan rencana verifikasi lapangan"
+      ],
+      "datasets": [
+        "sentinel2",
+        "esa-worldcover",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu tanggal citra pada musim tanam aktif dengan tutupan awan rendah, lalu buat komposit warna alami dan false color",
+        "Digitasi batas parsel di atas citra, atau ambil poligon landuse=farmland OpenStreetMap sebagai draf dan perbaiki kesalahan batasnya secara visual",
+        "Nilai variasi antarparsel hanya pada satu tanggal citra, tanpa perbandingan lintas musim yang memerlukan catatan fenologi",
+        "Klasifikasikan parsel ke dalam kelas kualitatif berbasis interpretasi visual, tanpa indeks vegetasi terkalibrasi atau threshold yang tidak dapat dijelaskan",
+        "Susun peta parsel dengan legenda, tanggal citra, sumber data, dan lisensi, lalu lampirkan tabel catatan pemeriksaan lapangan yang disarankan"
+      ],
+      "rules": [
+        "Wajib menyatakan bahwa analisis bersifat konseptual dan kualitatif untuk mendukung keputusan tanam dan pemupukan, bukan rekomendasi agronomi resmi; dosis pupuk, jadwal tanam, dan prediksi hasil panen tidak boleh dibuat dari citra tanpa kalibrasi lapangan",
+        "Wajib menyatakan keterbatasan: resolusi dasar Sentinel-2 sekitar 10 meter dapat lebih kasar daripada ukuran parsel petani kecil, ESA WorldCover menggambarkan tutupan lahan pada satu tahun repositori, dan poligon parsel OpenStreetMap dapat tidak lengkap atau tidak mutakhir",
+        "Wajib mencantumkan sumber data, tanggal akuisisi citra, dan lisensi untuk setiap dataset yang digunakan",
+        "Karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-public-transport-access",
+      "title": "Tantangan 12: Aksesibilitas Transportasi Publik Kota",
+      "context": "Satu kota atau kawasan perkotaan pilihan Anda yang memiliki layanan transportasi publik berjejak rute, misalnya bus kota, bus rapid transit, atau angkutan perkotaan dengan koridor yang terpetakan pada OpenStreetMap.",
+      "problem": "Aksesibilitas transportasi publik sering dibahas tanpa peta yang dapat diperiksa ulang. Ekstrak jaringan dan rute transportasi publik dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), misalnya relasi dengan tag route=bus dan tag sejenis beserta titik halte, lalu susun peta akses halte dengan buffer jarak tempuh kaki berkelas sederhana (misalnya 400 m dan 800 m) di atas areal permukiman. Kaitkan hasil secara kualitatif dengan prinsip umum penataan ruang sebagaimana diatur dalam UU 26/2007 tentang Penataan Ruang, serta gunakan konteks penduduk dan statistik kota dari BPS (bps.go.id) bila diperlukan. Peta yang dihasilkan menggambarkan aksesibilitas fisik berbasis kelengkapan pemetaan terbuka, bukan mutu layanan transportasi, dan tidak boleh memuat angka layanan di luar sumber resmi yang disitasi.",
+      "objectives": [
+        "Mengekstrak relasi rute dan titik halte transportasi publik dari OpenStreetMap melalui Overpass Turbo, lalu memverifikasi sampel koordinat terhadap citra basemap",
+        "Membangun zona akses berkelas terhadap halte sebagai perkiraan jarak tempuh kaki pada CRS meter",
+        "Menghitung areal permukiman per zona akses dan merangkum cakupan layanan per kecamatan dalam tabel",
+        "Memetakan jaringan koridor beserta halte untuk menggambarkan keterhubungan antarkoridor secara kualitatif",
+        "Menyusun peta aksesibilitas beserta narasi prinsip tata ruang dan keterbatasan data yang jujur"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk relasi route=bus serta tag sejenis dan titik halte (misalnya highway=bus_stop atau public_transport=platform), lalu simpan geometri rute dan titik halte secara terpisah",
+        "Verifikasi sampel halte terhadap basemap dan catat halte yang tidak beraspal, bergeser, atau meragukan",
+        "Buat buffer berkelas (misalnya 400 m dan 800 m) terhadap halte pada CRS meter dan tegaskan bahwa buffer bukan waktu tempuh",
+        "Overlay zona akses dengan areal permukiman (misalnya landuse=residential), lalu ringkas luas terlayani per kecamatan dalam tabel",
+        "Susun layout dua peta sejajar (jaringan rute dan zona akses halte) dengan legenda, sumber data, dan lisensi yang lengkap"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: buffer merupakan jarak lurus (euclidiana), bukan waktu tempuh atau jaringan pejalan kaki sesungguhnya, sedangkan kelengkapan data rute dan halte OpenStreetMap bervariasi antarkota sehingga peta menggambarkan aksesibilitas fisik berbasis pemetaan, bukan mutu layanan transportasi",
+        "Dilarang memuat headway, kapasitas angkut, tarif, atau statistik layanan resmi lain tanpa sitasi publikasi resmi; data penduduk dan statistik kota bila digunakan wajib bersumber dari BPS (bps.go.id)",
+        "Kaitan dengan kebijakan penataan ruang hanya boleh dibahas secara kualitatif dengan merujuk prinsip umum UU 26/2007 tentang Penataan Ruang, tanpa mengutip pasal spesifik",
+        "Wajib mencantumkan sumber data dan lisensi ODbL untuk OpenStreetMap; karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-rob-community-map",
+      "title": "Tantangan 13: Peta Risiko Rob Komunitas Pesisir",
+      "context": "Satu desa atau kelurahan pesisir pilihan Anda yang mengalami rob atau banjir pasang laut, misalnya permukiman tepi pantai utara Jawa, tepian muara sungai, atau permukiman pulau kecil, dengan relief dan batas administrasi yang dapat diperoleh dari data terbuka.",
+      "problem": "Kesadaran komunitas terhadap risiko rob sering tidak didukung peta yang mudah dibaca dan dapat diperiksa ulang. Gunakan DEM Nasional yang dipublikasikan Badan Informasi Geospasial melalui tanahair.indonesia.go.id untuk menyusun sketsa zona rentang ketinggian secara kualitatif, potong dengan batas administrasi desa atau kelurahan, lalu petakan permukiman pesisir, bangunan, dan jaringan jalan dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), serta perkirakan konteks tutupan lahan seperti tambak, mangrove, dan sawah dari ESA WorldCover (esa-worldcover.org). Kaitkan hasil secara kualitatif dengan prinsip umum penataan ruang kawasan rawan bencana sebagaimana diatur dalam UU 26/2007 tentang Penataan Ruang, serta dengan maksud peraturan BNPB tentang pengindakan bencana tanpa mencantumkan nomor atau angka yang tidak dapat diverifikasi. Keluaran tantangan ini adalah peta partisipatif kesadaran risiko untuk diskusi komunitas, bukan model bahang banjir hidrodinamis, sehingga tidak boleh disajikan sebagai peringatan dini atau dasar penentuan jalur evakuasi resmi.",
+      "objectives": [
+        "Mengunduh DEM Nasional melalui tanahair.indonesia.go.id dan memangkasnya dengan batas administrasi desa atau kelurahan pilihan",
+        "Menyusun sketsa zona rentang ketinggian berkelas kualitatif dari DEM, misalnya dataran sangat rendah, dataran rendah, dan permukaan lebih tinggi, tanpa memodelkan genangan",
+        "Mengekstrak permukiman, bangunan, dan jaringan jalan pesisir dari OpenStreetMap melalui Overpass Turbo serta memverifikasi sampel terhadap basemap",
+        "Menggunakan kelas tutupan lahan ESA WorldCover sebagai konteks permukaan, misalnya tambak, mangrove, dan lahan basah, yang memengaruhi cara komunitas membaca risiko",
+        "Menyusun peta partisipatif risiko rob kualitatif beserta lembar catatan komunitas dan rencana verifikasi lapangan"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm",
+        "esa-worldcover"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Unduh DEM Nasional untuk wilayah pilihan, lalu klasifikasikan ketinggian relatif terhadap permukaan laut ke dalam beberapa kelas kualitatif dengan jeda kelas yang dijelaskan alasannya",
+        "Potong zona dengan batas administrasi desa atau kelurahan, lalu tandai area permukiman yang berada pada kelas ketinggian terendah",
+        "Kueri Overpass Turbo untuk landuse=residential, bangunan, dan highway pada wilayah pesisir, lalu rapikan geometri dan catat bagian yang kosong pemetaannya",
+        "Overlay kelas tutupan lahan ESA WorldCover untuk membantu membaca konteks permukaan, tanpa mengubah kelas risiko secara otomatis",
+        "Susun layout peta zona dengan legenda, sumber data, lisensi, dan lembar verifikasi lapangan yang dapat diisi bersama warga"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini merupakan sketsa zona ketinggian dan peta partisipatif kesadaran risiko, bukan model bahang banjir hidrodinamis, karena rob dipengaruhi pasang laut, angin, gelombang, curah hujan, dan drainase lokal yang tidak dimodelkan",
+        "Dilarang memuat perkiraan kedalaman genangan, frekuensi kejadian, atau statistik kerugian tanpa sumber resmi yang disitasi; peta tidak boleh disajikan sebagai peringatan dini atau jalur evakuasi resmi",
+        "Kaitan dengan kebijakan hanya boleh dibahas secara kualitatif dengan merujuk prinsip umum UU 26/2007 tentang Penataan Ruang tanpa mengutip pasal spesifik, serta peraturan BNPB tentang pengindakan bencana secara umum tanpa mencantumkan nomor yang tidak dapat diverifikasi",
+        "Wajib mencantumkan sumber data dan lisensi untuk setiap dataset, termasuk ODbL untuk OpenStreetMap; karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-education-access",
+      "title": "Tantangan 14: Aksesibilitas Fasilitas Pendidikan",
+      "context": "Satu kecamatan, kota, atau kabupaten pilihan Anda dengan sebaran fasilitas pendidikan formal, mulai dari sekolah dasar hingga perguruan tinggi, yang cukup terpetakan pada OpenStreetMap.",
+      "problem": "Kebijakan penempatan dan rencana penambahan fasilitas pendidikan sering dibahas tanpa gambaran jarak yang dapat diperiksa ulang. Ekstrak titik fasilitas pendidikan dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), misalnya amenity=school, amenity=college, dan amenity=university, lalu susun zona akses berkelas dengan buffer jarak lurus pada CRS meter (misalnya 500 m, 1000 m, dan 2000 m) dan bandingkan distribusinya dengan areal permukiman seperti landuse=residential. Gunakan konteks statistik pendidikan dari publikasi BPS (bps.go.id) secara kualitatif tanpa mengarang angka, serta kutip publikasi tersebut apa adanya bila dirujuk. Peta yang dihasilkan menggambarkan jarak fisik berbasis kelengkapan pemetaan terbuka, bukan mutu layanan pendidikan, bebas biaya, atau daya tampung sekolah.",
+      "objectives": [
+        "Mengekstrak titik amenity=school, amenity=college, dan amenity=university dari OpenStreetMap melalui Overpass Turbo, lalu memverifikasi sampel koordinat terhadap basemap",
+        "Membangun zona akses berkelas terhadap fasilitas pendidikan sebagai perkiraan jarak fisik pada CRS meter",
+        "Menghitung areal permukiman per zona akses dan merangkum cakupan per kecamatan atau desa dalam tabel",
+        "Membandingkan sebaran antarjenjang, misalnya sekolah dasar, sekolah menengah, dan perguruan tinggi, untuk menggambarkan kesenjangan akses secara kualitatif",
+        "Menyusun peta aksesibilitas beserta narasi keterbatasan data dan rujukan konteks statistik pendidikan yang jujur"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk amenity=school, amenity=college, dan amenity=university pada wilayah pilihan, lalu pisahkan per jenjang dan catat fasilitas yang hilang atributnya",
+        "Verifikasi sampel titik terhadap basemap dan catat titik yang bergeser, terduplikasi, atau meragukan",
+        "Buat buffer berkelas (misalnya 500 m, 1000 m, dan 2000 m) terhadap titik fasilitas pada CRS meter dan tegaskan bahwa buffer bukan rute berjalan kaki",
+        "Overlay zona akses dengan areal permukiman (misalnya landuse=residential), lalu ringkas luas terlayani dan areal permukiman yang berada di luar zona dalam tabel",
+        "Susun layout dua peta sejajar (sebaran fasilitas dan zona akses) dengan legenda, sumber data, dan lisensi yang lengkap"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: buffer merupakan jarak lurus (euclidiana), bukan rute berjalan kaki atau waktu tempuh, sedangkan kelengkapan data fasilitas pendidikan OpenStreetMap bervariasi antarwilayah sehingga peta menggambarkan akses fisik berbasis pemetaan, bukan mutu layanan pendidikan",
+        "Dilarang memuat jumlah murid, rasio guru murid, daya tampung, atau statistik pendidikan resmi lain tanpa sitasi publikasi resmi; konteks statistik bila digunakan wajib bersumber dari publikasi BPS (bps.go.id) dan dikutip apa adanya tanpa mengarang angka",
+        "Interpretasi kesenjangan akses hanya boleh disimpulkan secara kualitatif dari peta dan tabel, tanpa skoring komposit atau indeks yang tidak dapat dijelaskan",
+        "Wajib mencantumkan sumber data dan lisensi ODbL untuk OpenStreetMap; karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-public-space",
+      "title": "Tantangan 15: Partisipasi Ruang Publik Kota",
+      "context": "Satu kota atau wilayah perkotaan pilihan Anda dengan taman kota, alun-alun, lapangan, dan ruang publik terbuka yang cukup terpetakan pada OpenStreetMap.",
+      "problem": "Rencana penyediaan ruang publik kota sering dibahas dalam forum warga tanpa peta yang dapat diperiksa ulang, sehingga usulan berhenti pada opini. Ekstrak titik dan areal ruang publik dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), misalnya leisure=park, leisure=garden, leisure=pitch, dan leisure=playground, lalu susun zona akses berkelas dengan buffer jarak lurus pada CRS meter (misalnya 500 m, 1000 m, dan 2000 m) dan bandingkan distribusinya dengan areal permukiman seperti landuse=residential. Kembangkan hasil analisis menjadi satu peta partisipatif dengan simbologi dan keterangan yang dapat dibaca warga tanpa latar belakang GIS, gunakan peta tersebut dalam simulasi musyawarah untuk menandai kelurahan yang jauh dari ruang publik, dan rumuskan usulan prioritas secara kualitatif. Konteks statistik ruang terbuka dari publikasi resmi seperti BPS (bps.go.id) hanya boleh dikutip apa adanya tanpa mengarang angka. Peta yang dihasilkan menggambarkan jarak fisik berbasis kelengkapan pemetaan terbuka, bukan mutu perawatan, keamanan, atau kelayakan ruang publik.",
+      "objectives": [
+        "Mengekstrak titik dan areal ruang publik kota (leisure=park, leisure=garden, leisure=pitch, leisure=playground) dari OpenStreetMap melalui Overpass Turbo, lalu memverifikasi sampel lokasi terhadap basemap",
+        "Membangun zona akses berkelas terhadap ruang publik sebagai perkiraan jarak fisik pada CRS meter",
+        "Menghitung areal permukiman per zona akses dan merangkum cakupan per kelurahan atau kecamatan dalam tabel",
+        "Menyusun satu peta partisipatif dengan simbologi dan keterangan yang dapat dibaca warga tanpa latar belakang GIS",
+        "Memfasilitasi simulasi musyawarah menggunakan peta, menandai wilayah yang jauh dari ruang publik, dan merumuskan usulan prioritas secara kualitatif"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk tag ruang publik pada wilayah pilihan, pisahkan per jenis, dan catat tanggal unduhan",
+        "Verifikasi sampel lokasi terhadap basemap dan catat fitur yang bergeser, terduplikasi, atau meragukan",
+        "Buat buffer berkelas (misalnya 500 m, 1000 m, dan 2000 m) terhadap titik ruang publik pada CRS meter dan tegaskan bahwa buffer bukan rute berjalan kaki",
+        "Overlay zona akses dengan areal permukiman (misalnya landuse=residential), ringkas areal terlayani dan areal di luar zona, lalu susun tabel per kelurahan",
+        "Rancang peta partisipatif dengan palet sederhana, label yang terbaca, dan legenda ringkas; uji keterbacaan dengan orang di luar tim pemetaan sebelum dipakai pada forum"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: buffer merupakan jarak lurus (euclidiana), bukan rute berjalan kaki atau waktu tempuh, sedangkan kelengkapan data ruang publik tergantung pemetaan OpenStreetMap",
+        "Dilarang memuat angka kebutuhan ruang terbuka hijau atau statistik ruang publik resmi lain tanpa sitasi publikasi resmi; konteks statistik hanya boleh dikutip apa adanya",
+        "Interpretasi kebutuhan ruang publik hanya boleh disimpulkan secara kualitatif dari peta dan tabel, tanpa skoring komposit atau indeks yang tidak dapat dijelaskan",
+        "Wajib mencantumkan sumber data dan lisensi ODbL untuk OpenStreetMap; karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-hospital-population",
+      "title": "Tantangan 16: Distribusi Rumah Sakit versus Populasi",
+      "context": "Satu provinsi, kota, atau kabupaten pilihan Anda dengan sebaran rumah sakit dan unit layanan kesehatan yang cukup terpetakan pada OpenStreetMap serta batas administrasi referensi yang dapat dipakai untuk agregasi.",
+      "problem": "Diskusi pemerataan layanan kesehatan sering berhenti pada daftar nama rumah sakit tanpa gambaran ruang yang dapat diperiksa ulang. Ekstrak titik layanan dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), misalnya amenity=hospital dan pembanding amenity=clinic, lalu susun zona akses berkelas dengan buffer jarak lurus pada CRS meter (misalnya 500 m, 1000 m, dan 2000 m). Agregasi sebaran per unit administrasi menggunakan batas referensi GADM Indonesia (gadm-id) sesuai ketentuan lisensinya, bandingkan areal permukiman seperti landuse=residential dengan zona akses layanan, dan susun tabel antarunit administrasi. Konteks statistik kesehatan dari publikasi resmi seperti BPS (bps.go.id) atau Kementerian Kesehatan hanya boleh dikutip apa adanya tanpa mengarang angka. Interpretasi kesenjangan keterjangkauan ditulis kualitatif dan memisahkan temuan jarak fisik dari mutu layanan maupun kapasitas; peta menggambarkan jarak fisik berbasis kelengkapan pemetaan terbuka, bukan mutu layanan kesehatan.",
+      "objectives": [
+        "Mengekstrak titik amenity=hospital dan pembanding amenity=clinic dari OpenStreetMap melalui Overpass Turbo, lalu memverifikasi sampel koordinat terhadap basemap",
+        "Membangun zona akses berkelas terhadap layanan kesehatan sebagai perkiraan jarak fisik pada CRS meter",
+        "Mengagregasi sebaran layanan per unit administrasi menggunakan batas referensi GADM Indonesia sesuai ketentuan lisensinya",
+        "Membandingkan areal permukiman dengan zona akses layanan untuk menggambarkan kesenjangan keterjangkauan secara kualitatif",
+        "Menyusun peta dan catatan interpretasi yang memisahkan temuan jarak fisik dari mutu layanan dan kapasitas rumah sakit"
+      ],
+      "datasets": [
+        "osm",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk amenity=hospital dan amenity=clinic pada wilayah pilihan, pisahkan per jenis, dan catat tanggal unduhan",
+        "Verifikasi sampel titik terhadap basemap dan catat titik yang bergeser, terduplikasi, atau meragukan",
+        "Buat buffer berkelas (misalnya 500 m, 1000 m, dan 2000 m) terhadap titik layanan pada CRS meter dan tegaskan bahwa buffer bukan rute darat",
+        "Muat batas administrasi referensi dari GADM (gadm-id), cocokkan tingkat wilayah, dan agregasi areal permukiman di dalam dan di luar zona akses per unit administrasi",
+        "Susun tabel dan peta komparasi antarunit administrasi, lalu tulis interpretasi kualitatif kesenjangan keterjangkauan tanpa mengklaim mutu atau kapasitas layanan"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: buffer merupakan jarak lurus (euclidiana), bukan rute darat atau waktu tempuh, sedangkan kelengkapan data layanan tergantung pemetaan OpenStreetMap",
+        "Dilarang memuat jumlah tempat tidur, kasus, rasio tenaga medis, atau statistik kesehatan resmi lain tanpa sitasi publikasi resmi; konteks statistik BPS atau Kementerian Kesehatan hanya dikutip apa adanya",
+        "GADM dipakai sebagai batas administrasi referensi sesuai ketentuan lisensinya dan wajib mencantumkan atribusi; OpenStreetMap wajib menyertakan lisensi ODbL",
+        "Interpretasi kesenjangan hanya boleh disimpulkan secara kualitatif dari peta dan tabel; karya orisinal, bukan salinan tutorial lain"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Kejelasan metode",
+        "Kejujuran keterbatasan",
+        "Mutu kartografis",
+        "Relevansi interpretasi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-campus-micro-cartography",
+      "title": "Tantangan 17: Kartografi Mikro Lingkungan Kampus",
+      "context": "Satu lingkungan kampus seperti kompleks universitas, sekolah, atau madrasah pilihan Anda dengan bangunan, jalan internal, dan halaman yang cukup jelas terbaca pada citra basemap OpenStreetMap untuk menjadi objek latihan digitasi berpresisi tinggi.",
+      "problem": "Peta kampus yang beredar sering berupa skema berskala tidak konsisten, tanpa atribusi, dan tidak dapat diperbarui secara sistematis. Padahal lingkungan kampus adalah laboratorium kartografi mikro yang ideal: objek kecil, mudah diverifikasi dengan mata, dan menuntut ketelitian digitasi yang jauh melampaui latihan skala kota. Digitasi gedung, jalan internal, dan lapangan sebagai poligon pada QGIS dengan snapping yang disiplin, beri atribut sederhana seperti jenis objek dan nama, lalu verifikasi geometri sebelum dipublikasikan. Sebagai pembanding metodologis, muat tile tutupan lahan global dari Copernicus Land Monitoring (copernicus-land) yang produksi utamanya ESA WorldCover beresolusi 10 m dan amati apa yang terjadi bila produk global 10 m diterapkan pada skala mikro satu kampus: piksel tunggal dapat menelan satu gedung utuh. Pengalaman ini mengajarkan batas resolusi data global secara langsung. Karya akhir berupa peta mikro kampus lengkap dengan atribusi, catatan mutu data, dan refleksi tentang perbedaan data lokal presisi tinggi lawan produk global kasar.",
+      "objectives": [
+        "Memilih area kampus, menetapkan batas area kerja, dan memuat basemap OpenStreetMap sebagai referensi digitasi dengan atribusi yang benar",
+        "Mendigitasi fitur mikro seperti gedung, jalan internal, dan lapangan sebagai poligon dengan atribut jenis dan nama yang konsisten",
+        "Menerapkan snapping dan pemeriksaan topologi agar poligon bertetangga tidak tumpang tindih atau menymbung celah tak disengaja",
+        "Membandingkan skala mikro hasil digitasi dengan piksel produk tutupan lahan global 10 m (copernicus-land) untuk memahami batas resolusi data global secara langsung",
+        "Menyusun peta mikro kampus final lengkap dengan atribusi, catatan mutu data, dan refleksi metodologis tentang skala kerja"
+      ],
+      "datasets": [
+        "osm",
+        "copernicus-land"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Tetapkan area kerja kampus pada QGIS dengan basemap OpenStreetMap aktif, lalu buat poligon batas area kerja agar digitasi tidak melebar tanpa kontrol",
+        "Digitasi per jenis fitur secara bertahap (gedung, jalan internal, lapangan, tempat parkir) dengan snapping aktif dan gaya simbologi berbeda per jenis agar kesalahan cepat terlihat",
+        "Beri atribut sederhana yang konsisten seperti jenis, nama, dan tanggal digitasi; hindari atribut yang mengarang informasi yang tidak benar benar terlihat pada citra",
+        "Jalankan pemeriksaan geometri seperti Check Validity dan periksa visual poligon bertetangga, lalu perbaiki celah dan tindihan sebelum tahap komparasi",
+        "Muat tile ESA WorldCover dari copernicus-land pada area kampus yang sama, tampilkan berdampingan dengan hasil digitasi, dan tangkap tangkapan layar yang memperlihatkan perbedaan detail antara piksel 10 m dan poligon mikro Anda",
+        "Susun peta final dengan skala cetak jelas, atribusi data, dan halaman catatan mutu yang menjelaskan pilihan simbologi serta keterbatasan interpretasi"
+      ],
+      "rules": [
+        "Wajib menyertakan atribusi OpenStreetMap dengan lisensi ODbL pada seluruh keluaran karena basemap dan referensi digitasi bersumber dari data OSM",
+        "Dilarang mengunggah hasil digitasi ke OpenStreetMap otomatis sebagai bagian dari tantangan ini; bila peserta ingin berkontribusi sungguhan ke OSM, lakukan secara terpisah mengikuti pedoman komunitas OpenStreetMap",
+        "Dilarang memuat nama gedung, jumlah lantai, atau fungsi ruang yang tidak dapat diverifikasi dari citra basemap; atribut hanya berisi apa yang benar benar terlihat atau yang bersumber resmi dari pengelola kampus",
+        "Komparasi dengan copernicus-land ditulis sebagai pengamatan batas resolusi, bukan sebagai penilaian mutu produk; produk global tidak dirancang untuk skala mikro dan itu harus dinyatakan",
+        "Karya orisinal, bukan salinan tutorial lain; interpretasi kualitatif dan semua angka eksternal hanya boleh dikutip dari sumber resmi apa adanya"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketelitian geometri digitasi",
+        "Kelengkapan atribusi dan kepatuhan lisensi",
+        "Mutu kartografis peta mikro",
+        "Kejujuran keterbatasan dan refleksi skala"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-commuter-patterns",
+      "title": "Tantangan 18: Pola Perjalanan Komuter Kualitatif",
+      "context": "Satu kota atau kawasan metropolitan pilihan Anda dengan jaringan jalan dan transportasi publik yang terpetakan pada OpenStreetMap, memuat kawasan permukiman serta pusat kegiatan yang cukup jelas untuk dibaca dari basemap.",
+      "problem": "Percakapan tentang komuter sering berupa keluhan anekdot tanpa gambaran ruang: dari mana orang berangkat, ke mana mereka menuju, dan simpul apa yang menjadi leher botol. Tantangan ini meminta peta pola komuter kualitatif yang dibangun dari data terbuka tanpa data perjalanan riil, sehingga menuntut kejujuran metodologis tinggi. Ekstrak simpul transportasi publik seperti stasiun dan halte dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), petakan kawasan permukiman dan pusat kegiatan seperti perkantoran, pasar, dan kampus yang terbaca dari basemap, lalu gambarkan koridor komuter konseptual yang menghubungkan kawasan tempat tinggal menuju pusat kegiatan melalui simpul antarmoda. Tandai titik hambatan kualitatif seperti persimpangan padat, simpul penyeberangan, atau gerbang kawasan yang wajar diduga mengumpulkan arus. Peta akhir adalah hipotesis ruang yang dapat diperiksa ulang orang lain, bukan laporan statistik perjalanan: setiap koridor harus dapat ditelusuri ke data dasar yang terpetakan, dan setiap batasan harus dinyatakan.",
+      "objectives": [
+        "Mengekstrak simpul transportasi publik seperti stasiun dan halte dari OpenStreetMap melalui Overpass Turbo dengan atribusi dan kepatuhan ODbL",
+        "Memetakan kawasan permukiman dan pusat kegiatan sebagai basis identifikasi asal tujuan perjalanan secara kualitatif",
+        "Menggambar koridor komuter konseptual yang menghubungkan kawasan tempat tinggal dan pusat kegiatan melalui simpul antarmoda pada jaringan yang terpetakan",
+        "Menandai titik hambatan kualitatif seperti persimpangan padat dan simpul penyeberangan sebagai hipotesis leher botol yang dapat diperiksa ulang",
+        "Menyusun peta pola komuter kualitatif lengkap dengan catatan keterbatasan yang memisahkan hipotesis ruang dari data perjalanan riil"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk simpul transportasi publik seperti railway=station, railway=halt, dan highway=bus_stop pada wilayah pilihan, lalu catat tanggal unduhan dan verifikasi sampel titik terhadap basemap",
+        "Petakan kawasan permukiman dan pusat kegiatan sebagai poligon penggunaan lahan dari basemap seperti landuse=residential dan area aktivitas, atau digitasi sendiri dengan konsistensi atribut",
+        "Susun jaringan dasar berupa layer jalan utama dan layanan kereta atau bus dari OSM, lalu periksa ketersambungan sebelum menggambar koridor",
+        "Gambar koridor komuter sebagai garis konseptual dari kawasan permukiman menuju pusat kegiatan melalui simpul antarmoda, dengan gaya garis berbeda per arah atau per jenis koridor agar peta mudah dibaca",
+        "Tandai titik hambatan kualitatif pada lokasi yang wajar diduga mengumpulkan arus dan tuliskan alasan pemilihan tiap titik agar dapat dinilai dan diperiksa ulang",
+        "Susun peta final dengan legenda koridor, simpul, dan hambatan, lalu tulis catatan metodologi yang menjelaskan bahwa peta ini hipotesis ruang tanpa data perjalanan riil"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pola kualitatif konseptual, bukan matriks asal tujuan, bukan volume penumpang, dan bukan waktu tempuh; kelengkapan simpul tergantung pemetaan OpenStreetMap",
+        "Dilarang memuat angka penumpang, arus, waktu tempuh, atau statistik perjalanan mana pun tanpa sitasi publikasi resmi yang dikutip apa adanya; data perjalanan riil di luar jangkauan tantangan ini",
+        "Koridor yang digambar harus dapat ditelusuri ke data dasar terpetakan (simpul, jaringan, kawasan) sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan",
+        "Interpretasi leher botol hanya boleh disimpulkan kualitatif sebagai hipotesis yang butuh verifikasi lapangan, bukan kesimpulan sebab akibat"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan identifikasi simpul dan kawasan",
+        "Kejelasan koridor dan keterbacaan peta",
+        "Kejujuran keterbatasan metodologis",
+        "Mutu kartografis dan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-campus-open-space",
+      "title": "Tantangan 19: Pembacaan Lahan Terbuka Kampus Kualitatif",
+      "context": "Satu kampus atau kawasan pendidikan pilihan Anda yang cukup luas agar berisi campuran bangunan, ruang terbuka, pepohonan, dan fasilitas olahraga, terpetakan pada basemap OpenStreetMap dan tercakup produk tutupan lahan global 10 meter pada Copernicus Land Monitoring.",
+      "problem": "Perencanaan ruang kampus sering dibicarakan tanpa membaca apa yang sebenarnya tampak dari data: di mana lahan terbuka masih tersisa, seberapa besar pepohonan menyusup ke sela bangunan, dan bagaimana fasilitas olahraga menyita ruang terbuka. Tantangan ini meminta pembacaan lahan terbuka kampus secara kualitatif dari dua sumber yang berbeda sifatnya: kelas tutupan lahan produk ESA WorldCover pada Copernicus Land Monitoring (copernicus-land) yang mengklasifikasikan permukaan dari citra satelit pada piksel 10 meter, dan basemap OpenStreetMap (openstreetmap.org) yang memuat poligon bangunan serta fasilitas hasil pemetaan komunitas. Bandingkan keduanya pada wilayah kampus pilihan: tandai di mana kelas kawasan terbangun dan pepohonan cocok dengan poligon OSM, di mana keduanya berbeda pendapat, dan di mana lahan terbuka yang tampak pada basemap justru terbaca kelas lain pada piksel WorldCover. Hasil akhir adalah peta perbandingan yang jujur tentang keterbatasan resolusi dan kelengkapan data, bukan penetapan tataguna lahan resmi kampus.",
+      "objectives": [
+        "Mengunduh tile ESA WorldCover wilayah kampus pilihan dari Copernicus Land Monitoring dengan atribusi ESA/Copernicus dan tahun produk yang dicatat",
+        "Memuat poligon bangunan dan fasilitas kampus dari OpenStreetMap melalui Overpass Turbo atau ekspor wilayah dengan atribusi dan kepatuhan ODbL",
+        "Membandingkan kelas WorldCover dengan poligon OSM pada wilayah yang sama dan menandai area cocok serta area berbeda pendapat",
+        "Membaca lahan terbuka tersisa secara kualitatif dari kedua sumber dan menyusun narasi ruang terbuka kampus",
+        "Menyusun peta perbandingan dua sumber dengan legenda resmi WorldCover, atribusi lengkap, dan daftar keterbatasan resolusi serta kelengkapan data"
+      ],
+      "datasets": [
+        "copernicus-land",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Tetapkan poligon batas kampus pilihan secara manual dari basemap atau acuan resmi kampus, lalu potong tile WorldCover dan ekspor OSM pada wilayah yang sama agar perbandingan adil",
+        "Muat WorldCover pada QGIS dengan legenda kelas resmi dari portal esa-worldcover.org dan buat tabel padanan warna agar kelas mudah dibaca",
+        "Ekstrak poligon building dan fasilitas seperti pitch olahraga dari OSM, lalu tumpangkan pada kelas WorldCover dan amati kecocokan per zona kampus",
+        "Pilih tiga zona uji seperti kawasan inti bangunan, tepian pepohonan, dan lapangan terbuka, lalu dokumentasikan pada tiap zona apa yang dikatakan WorldCover dan apa yang tampak pada OSM",
+        "Susun peta perbandingan dengan simbologi dua sumber yang tidak saling menutupi misalnya poligon OSM sebagai garis dan kelas WorldCover sebagai isian tembus pandang",
+        "Tulis catatan metodologi yang menjelaskan tanggal unduhan, atribusi kedua sumber, dan batasan piksel 10 meter terhadap fitur kecil kampus"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: piksel 10 meter tidak menangkap detail lokal kecil seperti jalur pejalan kaki sempit atau petak taman mini, dan klasifikasi otomatis dapat keliru pada kawasan bercampur",
+        "Dilarang menyebut luas hektare atau persentase kelas tanpa dihitung sendiri dari data pada CRS meter dengan cara yang dapat diperiksa ulang, dan dilarang mengarang angka resmi tataguna lahan kampus",
+        "Perbandingan hanya menggambarkan dua sumber terbuka; hasil bukan penetapan tataguna lahan resmi kampus dan tidak boleh dikutip sebagai dokumen perencanaan",
+        "Kelengkapan poligon OpenStreetMap bergantung komunitas sehingga ruang kosong pada data bisa berarti belum dipetakan dan bukan berarti tidak ada; kondisi ini wajib dicatat",
+        "Karya orisinal; atribusi ESA/Copernicus untuk WorldCover dan atribusi ODbL OpenStreetMap wajib pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pemotongan data dua sumber pada wilayah kampus yang sama",
+        "Kedalaman perbandingan zona uji dan kejujuran atas perbedaan pendapat antarsumber",
+        "Keterbacaan peta perbandingan dengan legenda resmi WorldCover",
+        "Mutu catatan keterbatasan dan atribusi lengkap"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-harbor-footprint",
+      "title": "Tantangan 20: Jejak Pelabuhan dan Pasar Pesisir Kualitatif",
+      "context": "Satu kota atau kawasan pesisir pilihan Anda yang memuat pelabuhan atau dermaga serta pasar yang terpetakan pada OpenStreetMap, dengan sejarah tumbuh kota yang masih terbaca dari pola jalan dan bangunan di basemap.",
+      "problem": "Kota pesisir tumbuh mengikuti laut: pelabuhan menarik pelayaran, pelayaran menarik pasar, dan pasar menarik permukiman yang kemudian menjadi kota. Tantangan ini meminta Anda membaca jejak hubungan itu dari peta hari ini tanpa data historis terukur: ekstrak fitur pelabuhan dan dermaga seperti man_made=pier dan pelabuhan yang terpetakan, fitur amenity=marketplace di sekitarnya, serta pola jalan menuju laut dari OpenStreetMap (openstreetmap.org) melalui Overpass Turbo (overpass-turbo.eu), lalu susun peta jejak yang menghubungkan simpul laut, pasar, dan sumbu jalan kota sebagai hipotesis ruang tentang bagaimana kota tumbuh dari pelabuhannya. Tandai zona tertua yang wajar diduga berada dekat laut dan zona yang wajar diduga lebih muda menjauh dari laut sebagai urutan kualitatif, bukan kronologi tahun. Peta akhir harus dapat ditelusuri ke fitur terpetakan dan setiap klaim tumbuh kota dinyatakan sebagai hipotesis yang menunggu verifikasi sumber sejarah.",
+      "objectives": [
+        "Mengekstrak fitur pelabuhan, dermaga, dan pasar seperti man_made=pier dan amenity=marketplace dari OpenStreetMap melalui Overpass Turbo dengan atribusi dan kepatuhan ODbL",
+        "Membaca sumbu jalan menuju laut dan pola permukiman di sekitar pelabuhan sebagai struktur tumbuh kota kualitatif",
+        "Menyusun peta jejak yang menghubungkan simpul laut, pasar, dan sumbu jalan sebagai hipotesis ruang tumbuh kota pesisir",
+        "Mengurutkan zona tumbuh secara kualitatif dari yang wajar diduga paling dekat lahir bersama pelabuhan tanpa mengklaim tahun tertentu",
+        "Menyusun peta final dengan legenda, atribusi ODbL, dan catatan keterbatasan yang memisahkan hipotesis ruang dari bukti sejarah"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Kueri Overpass Turbo untuk man_made=pier, amenity=marketplace, dan fitur pelabuhan yang terpetakan pada wilayah pilihan, lalu catat tanggal unduhan dan verifikasi sampel terhadap basemap",
+        "Petakan sumbu jalan utama yang menghubungkan darat menuju pelabuhan dan pasar, lalu amati di mana sumbu itu bercabang atau menumpuk",
+        "Susun zona kualitatif sekitar pelabuhan seperti lingkar laut, lingkar pasar, dan lingkar permukiman lanjutan berdasarkan kedekatan geometri fitur terpetakan",
+        "Gambar koridor jejak sebagai garis konseptual dari pelabuhan menuju pasar lalu menuju kawasan dalam dengan gaya berbeda per zona agar peta mudah dibaca",
+        "Bandingkan pola kota pilihan dengan satu kota pesisir pembanding yang juga terpetakan baik untuk menguji apakah pola jejak serupa muncul",
+        "Susun peta final dengan legenda zona dan koridor, atribusi OpenStreetMap, serta catatan metodologi yang menyatakan seluruh urutan tumbuh adalah hipotesis ruang"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini hipotesis ruang dari fitur terpetakan hari ini, bukan rekonstruksi sejarah, bukan kronologi tahun pendirian, dan bukan volume perdagangan",
+        "Dilarang memuat tahun, nama tokoh, volume muatan, atau klaim sejarah mana pun tanpa sitasi publikasi resmi yang dikutip apa adanya; data historis terukur di luar jangkauan tantangan ini",
+        "Fitur yang belum dipetakan pada OpenStreetMap tidak boleh disimpulkan tidak ada; kelengkapan data bergantung komunitas dan kondisi ini wajib dicatat",
+        "Koridor dan zona yang digambar harus dapat ditelusuri ke fitur terpetakan sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan identifikasi fitur pelabuhan, pasar, dan sumbu jalan",
+        "Kekuatan keterkaitan hipotesis tumbuh kota dengan fitur terpetakan",
+        "Kejujuran keterbatasan metodologis dan pemisahan hipotesis dari sejarah",
+        "Mutu kartografis dan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-contour-terrace",
+      "title": "Tantangan 21: Pembacaan Pola Berjenjang Lereng Kualitatif",
+      "context": "Satu kawasan perbukitan atau lereng vulkanik pilihan Anda yang kontur dan pola petaknya terbaca pada basemap topografi, dengan tutupan lahan yang beragam sehingga pola berjenjang tidak semuanya sawah.",
+      "problem": "Lereng yang diolah masyarakat memperlihatkan pola berjenjang yang mengikuti kelengkungan kontur, tetapi garis berjenjang di atas lereng tidak selalu sawah terasering: bisa berupa kebun campuran, terasering kering, atau pola tutupan lain yang kebetulan sejajar kontur. Tantangan ini meminta Anda membaca pola itu secara kualitatif dari basemap topografi dan elevasi nasional tanpa klaim luas: tandai lengkungan sejajar kontur yang berulang pada basemap OpenStreetMap (openstreetmap.org) dan basemap topografinya, bandingkan dengan pembacaan kemiringan kualitatif dari DEMNAS pada portal tanahair.indonesia.go.id/demnas dengan atribusi BADAN INFORMASI GEOSPASIAL, lalu kelompokkan pola menjadi kandidat terasering fungsional, kandidat pola lain, dan kawasan lereng tanpa pola berjenjang. Setiap kandidat wajib menyertakan alasan visualnya dan statusnya sebagai hipotesis yang menunggu konfirmasi lapangan atau citra lebih tajam, karena garis kontur hanya petunjuk awal sebagaimana diuraikan entri atlas terasering pada atlas ini.",
+      "objectives": [
+        "Membaca lengkungan sejajar kontur yang berulang pada basemap topografi sebagai petunjuk awal pola berjenjang lereng",
+        "Membandingkan pola petak dengan kemiringan kualitatif dari DEMNAS untuk memilah lereng landai, menengah, dan terjal tanpa menghitung angka",
+        "Mengelompokkan pola berjenjang menjadi kandidat terasering fungsional, kandidat pola lain, dan lereng tanpa pola berjenjang beserta alasan visualnya",
+        "Menyusun peta kualitatif zona pola berjenjang dengan legenda yang memisahkan kandidat dari kesimpulan",
+        "Menyatakan batasan bahwa petunjuk visual kontur wajib dikonfirmasi lapangan atau citra lebih tajam sebelum disebut sawah terasering"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu lereng dengan kontur terbaca jelas pada basemap topografi, lalu tangkap tangkapan layar sebelum dan sesudah penandaan sebagai jejak kerja",
+        "Tandai lengkungan berjenjang sebagai garis konseptual mengikuti kelengkungan kontur dengan gaya berbeda untuk tiap dugaan kelas pola",
+        "Baca DEMNAS secara kualitatif pada portal resminya untuk menilai karakter kemiringan tiap zona tanpa mengutip nilai angka sel-sel elevasi",
+        "Bandingkan zona kandidat dengan zona lereng polos yang berdekatan agar pembedaan pola makin jelas pada satu kawasan yang sama",
+        "Periksa beberapa zona kandidat pada citra satelit basemap untuk menguji konsistensi pola petak dengan garis konseptual yang Anda gambar",
+        "Susun peta final dengan legenda zona kandidat, atribusi OpenStreetMap ODbL dan DEMNAS, serta catatan keterbatasan pembacaan visual"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: keluaran ini hipotesis visual dari pola kontur dan petak terpetakan, bukan inventaris sawah terasering dan bukan penetapan kawasan resmi",
+        "Dilarang mengutip angka luas, angka elevasi sel, peringkat kawasan, atau daftar kawasan warisan mana pun tanpa sitasi resmi yang dikutip apa adanya",
+        "Zona yang tidak memperlihatkan pola berjenjang pada basemap tidak boleh disimpulkan tidak memiliki terasering sama sekali; kelengkapan basemap bergantung sumbernya dan kondisi ini wajib dicatat",
+        "Setiap zona kandidat wajib dapat ditelusuri ke petunjuk visual yang mendasarinya sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi, DEMNAS wajib disertai atribusi BADAN INFORMASI GEOSPASIAL pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan lengkungan sejajar kontur sebagai petunjuk pola berjenjang",
+        "Kekuatan pembedaan kandidat terasering fungsional dari pola lereng lain beserta alasannya",
+        "Kejujuran keterbatasan metodologis dan pemisahan hipotesis visual dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-barisan-transect",
+      "title": "Tantangan 22: Profil Lintas Barisan Kualitatif",
+      "context": "Satu jalur lintas pulau pilihan Anda yang membentang dari pesisir barat menuju pesisir timur dan melintasi tulang punggung pegunungan, dengan basemap topografi yang konturnya terbaca jelas di sepanjang jalur.",
+      "problem": "Barisan pegunungan di bagian barat pulau terbesar barat bekerja sebagai pemisah air dan pemisah wajah pesisir: satu sisi sempit dan terjal, sisi lain lebih lebar dan landai sebagaimana diuraikan entri atlas barisan pada atlas ini. Tantangan ini meminta Anda membaca perbedaan itu secara kualitatif dengan menyusun profil lintas konseptual: tarik satu garis jalur dari pesisir barat ke pesisir timur pada basemap OpenStreetMap (openstreetmap.org) dan basemap topografinya, bagi jalur itu menjadi segmen berdasarkan karakter kontur seperti rapat terjal, berangsur, dan renggang landai, tandai bagian yang konturnya menandai puncak vulkanik sebagai titik perhatian, lalu tandai perkiraan pembagian aliran air di sepanjang punggung barisan sebagai hipotesis ruang. Kemiringan dibaca kualitatif dari pola kontur dan DEMNAS pada portal tanahair.indonesia.go.id/demnas dengan atribusi BADAN INFORMASI GEOSPASIAL, tanpa mengutip angka ketinggian mana pun. Profil akhir harus memisahkan pembacaan visual dari penetapan resmi dan setiap segmen wajib dapat ditelusuri ke kontur yang mendasarinya.",
+      "objectives": [
+        "Menarik satu garis jalur lintas pulau dari pesisir barat ke pesisir timur yang melintasi tulang punggung pegunungan",
+        "Membagi jalur menjadi segmen berdasarkan karakter kontur seperti rapat terjal, berangsur, dan renggang landai tanpa mengutip angka",
+        "Menandai bagian jalur yang konturnya menandai puncak vulkanik sebagai titik perhatian sebagaimana keluarga barisan vulkanik",
+        "Menandai perkiraan pembagian aliran air di punggung barisan sebagai hipotesis ruang yang menunggu verifikasi",
+        "Menyusun profil lintas kualitatif dengan legenda segmen, atribusi lengkap, dan catatan keterbatasan pembacaan visual"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Gambar garis jalur pada wilayah yang konturnya terbaca jelas di basemap topografi, lalu potong menjadi segmen dengan ambang kualitatif yang Anda nyatakan sendiri",
+        "Beri kode visual berbeda untuk segmen rapat terjal, berangsur, dan renggang landai beserta alasannya pada legenda",
+        "Baca DEMNAS secara kualitatif pada portal resminya untuk menguji apakah karakter segmen konsisten dengan pola kontur tanpa mengutip nilai angka",
+        "Tandai perkiraan garis pembagian aliran air pada punggung barisan sebagai garis hipotesis dengan gaya pembeda dan catatan statusnya",
+        "Bandingkan lebar dataran di kedua sisi barisan pada jalur pilihan Anda dengan pembacaan umum entri atlas barisan untuk menguji konsistensi",
+        "Susun peta profil final dengan legenda, atribusi OpenStreetMap ODbL dan DEMNAS, serta paragraf keterbatasan yang memisahkan hipotesis dari penetapan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: profil ini pembacaan visual kualitatif, bukan penentuan rute resmi, bukan pemetaan kebahayaan, dan bukan penetapan garis pembagian air yang sah",
+        "Dilarang mengutip angka ketinggian puncak, koordinat elevasi, atau status kawasan mana pun tanpa sitasi basisdata resmi yang dikutip apa adanya",
+        "Segmen yang konturnya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Setiap segmen dan garis hipotesis wajib dapat ditelusuri ke kontur yang mendasarinya sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi, DEMNAS wajib disertai atribusi BADAN INFORMASI GEOSPASIAL pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembagian segmen berdasarkan karakter kontur beserta alasannya",
+        "Kekuatan penandaan puncak vulkanik dan hipotesis pembagian aliran air pada punggung barisan",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan visual dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-delta-sedimen",
+      "title": "Tantangan 23: Pembacaan Dataran Muara dan Kerja Sedimen",
+      "context": "Satu muara sungai besar pilihan Anda pada pesisir utara pulau Jawa, dengan basemap yang memperlihatkan aliran sungai bercabang cabang saat mendekati laut dangkal dan dataran yang melebar di sekelilingnya.",
+      "problem": "Dataran muara adalah ruang temu antara sungai dan laut: sedimen yang dibawa dari hulu mengendap lapis demi lapis sehingga terbentuk daratan landai dengan jaringan aliran bercabang sebagaimana diuraikan entri atlas delta pada atlas ini. Tantangan ini meminta Anda membaca kerja sedimen itu secara kualitatif: pilih satu muara sungai besar pada basemap OpenStreetMap (openstreetmap.org), telusuri percabangan aliran dari hilir sampai laut, bagi dataran di sekelilingnya menjadi zona kualitatif berdasarkan kedekatan dengan muara seperti inti percabangan, dataran tengah, dan pinggiran yang menyentuh tanah lebih tinggi, lalu tandai ruang pertanian dan permukiman yang mengikuti dataran rendah sebagai satu kelompok tanda serta pinggiran rendah dekat laut sebagai kelompok perhatian banjir pesisir. Relief dataran dibaca kualitatif dari pola kontur dan DEMNAS pada portal tanahair.indonesia.go.id/demnas dengan atribusi BADAN INFORMASI GEOSPASIAL, tanpa mengutip angka luas, angka ketinggian, maupun klaim laju pertumbuhan daratan. Hasil akhir harus memisahkan pembacaan visual dari penetapan resmi dan setiap zona wajib dapat ditelusuri ke bentuk aliran serta kontur yang mendasarinya.",
+      "objectives": [
+        "Memilih satu muara sungai besar pada basemap dan menelusuri percabangan alirannya dari hilir sampai laut",
+        "Membagi dataran di sekeliling muara menjadi zona kualitatif berdasarkan kedekatan dengan muara tanpa mengutip angka",
+        "Menandai ruang pertanian dan permukiman yang mengikuti dataran rendah sebagai kelompok tanda dengan alasannya",
+        "Menandai pinggiran rendah dekat laut sebagai kelompok perhatian banjir pesisir sebagaimana kerangka entri banjir pesisir",
+        "Menyusun peta pembacaan muara dengan legenda zona, atribusi lengkap, dan catatan keterbatasan pembacaan visual"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Gambar batas zona secara bebas mengikuti pola percabangan aliran dan jarak relatif dari muara, lalu nyatakan ambang kualitatif yang Anda pakai",
+        "Beri kode visual berbeda untuk inti percabangan, dataran tengah, dan pinggiran tanah lebih tinggi beserta alasannya pada legenda",
+        "Baca DEMNAS secara kualitatif pada portal resminya untuk menguji apakah dataran benar-benar lebih rendah dari pinggirannya tanpa mengutip nilai angka",
+        "Bandingkan muara pilihan Anda dengan satu muara sungai pegunungan yang lerengnya menjunam langsung ke laut untuk menajamkan pembacaan bentuk delta",
+        "Tandai kelompok perhatian banjir pesisir dengan gaya pembeda dan catatan statusnya sebagai pembacaan risiko ruang, bukan penetapan zonasi resmi",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan DEMNAS, serta paragraf keterbatasan yang memisahkan pembacaan visual dari pengukuran resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas kerja sedimen, bukan penetapan batas delta resmi, bukan peta zonasi banjir, dan bukan ukuran luas daratan",
+        "Dilarang mengutip angka luas delta, laju pertumbuhan daratan, ketinggian titik, atau status kawasan mana pun tanpa sitasi basisdata resmi yang dikutip apa adanya",
+        "Zona yang pola alirannya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk zona tertentu",
+        "Setiap zona wajib dapat ditelusuri ke bentuk aliran dan kontur yang mendasarinya sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi, DEMNAS wajib disertai atribusi BADAN INFORMASI GEOSPASIAL pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembagian zona berdasarkan pola percabangan aliran dan kedekatan muara beserta alasannya",
+        "Kekuatan penandaan ruang kerja lanskap hilir dan kelompok perhatian banjir pesisir",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan visual dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-danau-cekungan",
+      "title": "Tantangan 24: Pembacaan Cekungan Air dan Kontur Danau",
+      "context": "Satu danau besar pilihan Anda pada basemap topografi, dengan kontur yang naik ke segala arah mengelilingi permukaan air sehingga bentuk cekungannya terbaca jelas.",
+      "problem": "Danau adalah permukaan air yang mengisi cekungan: hujan dan aliran lingkungannya berkumpul di titik terendah sehingga bentang air terbaca dikelilingi kontur yang naik ke segala arah sebagaimana diuraikan entri atlas danau pada atlas ini. Tantangan ini meminta Anda membaca cekungan itu secara kualitatif: pilih satu danau pada basemap OpenStreetMap (openstreetmap.org) dan basemap topografinya, gambar batas lingkungannya dari pola kontur, bagi tepiannya menjadi segmen berdasarkan karakter kontur seperti dinding terjal yang rapat dan tepian berangsur yang renggang, lalu susun hipotesis asal cekungannya: membulat dengan dinding seragam yang mengarah pada sisa tubuh gunung api, atau memanjang dengan tepian terjal berhadapan yang mengarah pada cekungan lembah besar, disertai alasan pembacaan Anda. Telusuri aliran yang masuk dan keluar dari danau untuk menempatkannya dalam kerangka jaringan sungai, dan tandai hubungannya dengan air bawah tanah sebagai catatan pembacaan. Relief tepian dibaca kualitatif dari pola kontur dan DEMNAS pada portal tanahair.indonesia.go.id/demnas dengan atribusi BADAN INFORMASI GEOSPASIAL, tanpa mengutip angka kedalaman, angka luas permukaan, maupun status kawasan. Hipotesis asal cekungan wajib tampil sebagai hipotesis ruang dan setiap segmen tepian wajib dapat ditelusuri ke kontur yang mendasarinya.",
+      "objectives": [
+        "Memilih satu danau pada basemap topografi dan menggambar batas lingkungannya dari pola kontur",
+        "Membagi tepian cekungan menjadi segmen berdasarkan karakter kontur seperti dinding terjal dan tepian berangsur tanpa mengutip angka",
+        "Menyusun hipotesis asal cekungan yang membulat atau memanjang beserta alasan pembacaannya sebagai hipotesis ruang",
+        "Menelusuri aliran yang masuk dan keluar dari danau untuk menempatkannya dalam kerangka jaringan sungai",
+        "Menyusun peta pembacaan cekungan dengan legenda segmen, atribusi lengkap, dan catatan keterbatasan pembacaan visual"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Gambar batas lingkungan cekungan mengikuti kontur tertinggi yang memayungi permukaan air, lalu nyatakan ambang kualitatif yang Anda pakai",
+        "Beri kode visual berbeda untuk segmen dinding terjal dan tepian berangsur beserta alasannya pada legenda",
+        "Bandingkan bentuk keseluruhan cekungan dengan dua pola ideal yaitu membulat seragam dan memanjang berhadapan untuk menilai hipotesis asalnya secara terbuka",
+        "Telusuri aliran masuk dan keluar pada basemap dan tandai posisinya sebagai simpul perpindahan air dalam jaringan sungai",
+        "Baca DEMNAS secara kualitatif pada portal resminya untuk menguji konsistensi karakter tepian tanpa mengutip nilai angka",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan DEMNAS, serta paragraf keterbatasan yang memisahkan hipotesis dari penetapan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas cekungan air, bukan penetapan batas danau resmi, bukan pengukuran kedalaman, dan bukan penilaian status kawasan",
+        "Dilarang mengutip angka kedalaman, luas permukaan, koordinat elevasi, atau status kawasan mana pun tanpa sitasi basisdata resmi yang dikutip apa adanya",
+        "Segmen tepian yang konturnya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Hipotesis asal cekungan wajib tampil sebagai hipotesis yang menunggu verifikasi dan tidak boleh ditulis sebagai kesimpulan geologi yang sah; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi, DEMNAS wajib disertai atribusi BADAN INFORMASI GEOSPASIAL pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembagian segmen tepian berdasarkan karakter kontur beserta alasannya",
+        "Kekuatan hipotesis asal cekungan dan penelusuran aliran masuk keluar sebagai bagian jaringan sungai",
+        "Kejujuran keterbatasan metodologis dan pemisahan hipotesis dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-terumbu-baca",
+      "title": "Tantangan 25: Pembacaan Garis Karang Pesisir",
+      "context": "Satu kawasan pesisir pilihan Anda di kawasan timur atau tengah kepulauan, dengan basemap yang memperlihatkan pantai, pulau kecil, dan perairan dangkal di sekitarnya.",
+      "problem": "Terumbu karang adalah tepian hidup yang mengiringi pantai dan pulau kecil: ombak laut lepas terpecah di tepian itu sebelum menyentuh pantai sehingga pesisir di belakangnya lebih tenang sebagaimana diuraikan entri atlas terumbu pada atlas ini. Tantangan ini meminta Anda membaca garis karang itu secara kualitatif: pilih satu kawasan pesisir pada basemap OpenStreetMap (openstreetmap.org), tandai pantai yang menghadap laut lepas dan pantai yang lebih terlindung, bagi garis pantai menjadi segmen berdasarkan keberadaan petunjuk karang seperti jalur sempit mengiringi pantai atau pulau kecil di perairan dangkal, lalu bandingkan wajah dua pantai yang berbeda perlindungannya pada citra Sentinel yang tersedia di katalog dataset secara kualitatif tanpa mengutip angka mana pun. Panduan penandaan ekosistem karang oleh komunitas pemetaan dirujuk pada tag natural=reef wiki OpenStreetMap, dan setiap segmen wajib dapat ditelusuri ke bentuk pantai serta perairan yang mendasarinya. Kondisi kesehatan karang, luas terumbu, dan batas kawasan konservasi tidak boleh diklaim karena semuanya merupakan hasil pengukuran dan penetapan resmi lembaga berwenang.",
+      "objectives": [
+        "Memilih satu kawasan pesisir dan membedakan pantai yang menghadap laut lepas dengan pantai yang lebih terlindung",
+        "Membagi garis pantai menjadi segmen berdasarkan petunjuk karang seperti jalur sempit dan pulau kecil di perairan dangkal tanpa mengutip angka",
+        "Membandingkan wajah dua pantai yang berbeda perlindungan pada citra satelit secara kualitatif",
+        "Menghubungkan peran pelindung terumbu dengan peran mangrove muara sebagai dua lapis pelindung pesisir",
+        "Menyusun peta pembacaan pesisir dengan legenda segmen, atribusi lengkap, dan catatan keterbatasan pembacaan visual"
+      ],
+      "datasets": [
+        "sentinel2",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Gambar segmen garis pantai pada basemap dengan ambang kualitatif yang Anda nyatakan sendiri berdasarkan petunjuk karang yang terbaca",
+        "Beri kode visual berbeda untuk pantai terbuka dan pantai terlindung beserta alasannya pada legenda",
+        "Buka citra Sentinel dari katalog dataset dan bandingkan warna air serta bentuk pantai pada dua segmen pilihan tanpa mengutip nilai angka",
+        "Tandai sambungan antara terumbu dan mangrove di muara terdekat sebagai satu lapisan pelindung pesisir yang menyambung",
+        "Rujuk panduan tag natural=reef wiki OpenStreetMap saat menjelaskan cara komunitas pemetaan menandai ekosistem karang",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan citra Sentinel, serta paragraf keterbatasan yang memisahkan pembacaan visual dari penetapan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas petunjuk karang pada basemap dan citra satelit, bukan pemetaan terumbu resmi, bukan penilaian kesehatan karang, dan bukan penetapan kawasan konservasi",
+        "Dilarang mengutip angka luas terumbu, kondisi tutupan karang, koordinat elevasi, atau status kawasan mana pun tanpa sitasi basisdata resmi yang dikutip apa adanya",
+        "Segmen yang petunjuknya samar pada basemap dan citra wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Setiap segmen wajib dapat ditelusuri ke bentuk pantai dan perairan yang mendasarinya sehingga orang lain dapat memeriksa ulang keputusan Anda; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi, citra Sentinel wajib mengikuti ketentuan atribusi sumber pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembagian segmen pantai berdasarkan petunjuk karang beserta alasannya",
+        "Kekuatan perbandingan kualitatif dua pantai yang berbeda perlindungan pada citra satelit",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan visual dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-wallace-pembagi",
+      "title": "Tantangan 26: Menelusuri Garis Pembagi Dunia Satwa",
+      "context": "Rentetan selat dalam di antara pulau pulau tengah Nusantara pada basemap, dengan daratan barat dan daratan timur yang wajahnya berbeda di kedua sisi.",
+      "problem": "Garis Wallace adalah usulan naturalis abad kesembilan belas yang menggarisbawahi perbedaan dunia satwa di antara kawasan barat dan timur Nusantara: daratan barat berbagi keluarga satwa dengan Asia, daratan timur berbagi keluarga satwa dengan Australia, dan rentetan selat dalam di antaranya menjadi penghalang lintasan banyak satwa darat sebagaimana diuraikan entri atlas garis Wallace pada atlas ini. Tantangan ini meminta Anda menelusuri pembagian itu secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): tandai daratan barat dan daratan timur dengan dua kelompok tanda berbeda, telusuri rentetan selat dalam di antara pulau pulau tengah dan gambar posisi garis bayangan pilihan Anda mengikuti pembacaan Anda, tandai bagian yang paling mungkin menjadi penghalang lintasan sebagai segmen perhatian, lalu bandingkan garis pilihan Anda dengan keterangan umum pada entri atlas untuk menguji konsistensi tanpa mengutip koordinat mana pun. Posisi garis berbeda menurut usulan peneliti dan tidak ada penetapan resmi tunggal, sehingga garis Anda wajib tampil sebagai hipotesis ruang yang menunggu kajian, bukan batas sah. Daftar satwa, koordinat resmi, dan status kawasan tidak boleh diklaim karena semuanya wajib dirujuk pada kajian ilmiah yang diperbarui.",
+      "objectives": [
+        "Menandai daratan barat dan daratan timur Nusantara dengan dua kelompok tanda berbeda beserta alasannya",
+        "Menelusuri rentetan selat dalam di antara pulau pulau tengah sebagai petunjuk letak garis bayangan",
+        "Menggambar posisi garis pilihan Anda sebagai hipotesis ruang mengikuti pembacaan sendiri tanpa mengutip koordinat",
+        "Menandai segmen selat yang paling mungkin menjadi penghalang lintasan satwa darat sebagai segmen perhatian",
+        "Menyusun peta pembacaan biogeografi dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan hipotesis dari penetapan resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Gambar dua kelompok tanda untuk daratan barat dan timur pada basemap dengan alasan pembacaan yang Anda nyatakan pada legenda",
+        "Telusuri selat dalam satu per satu dan catat wajah daratan serta laut di kedua sisi sebagai bahan penilaian posisi garis",
+        "Gambar garis bayangan pilihan Anda dengan gaya pembeda dan label hipotesis ruang yang jelas",
+        "Tandai segmen selat terlebar sebagai segmen perhatian dan jelaskan mengapa bagian itu paling sulit dilewati satwa darat",
+        "Bandingkan garis pilihan Anda dengan keterangan umum entri atlas garis Wallace dan catat bagian yang tidak konsisten sebagai pertanyaan terbuka",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan garis Anda bukan batas sah"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas pembagian dunia satwa, bukan penetapan garis resmi, bukan pemetaan habitat, dan bukan penilaian ilmiah yang sah",
+        "Dilarang mengutip koordinat garis resmi, daftar satwa, atau status kawasan mana pun tanpa sitasi kajian ilmiah yang dikutip apa adanya",
+        "Segmen yang wajahnya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Garis pilihan Anda wajib tampil sebagai hipotesis ruang yang menunggu kajian dan tidak boleh ditulis sebagai penetapan final; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan penandaan dua kawasan dan penelusuran rentetan selat dalam beserta alasannya",
+        "Kekuatan hipotesis garis bayangan dan penandaan segmen penghalang lintasan",
+        "Kejujuran keterbatasan metodologis dan pemisahan hipotesis dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-teluk-teduh",
+      "title": "Tantangan 27: Membaca Teluk Teduh dan Sandaran Perahu",
+      "context": "Basemap OpenStreetMap pada satu kawasan pesisir pilihan, dengan lekuk pantai yang dikelilingi daratan dan terbuka pada mulutnya, garis dermaga kecil yang menjorok ke laut, serta permukiman yang mengiringi tepi teluk.",
+      "problem": "Teluk yang meneduhkan adalah perairan yang dikelilingi daratan dan terbuka hanya pada mulutnya sehingga air di dalamnya lebih tenang daripada laut lepas, menjadi tempat perahu kecil berlabuh, dermaga kecil bersandar, permukiman pesisir bertumpu, dan hasil laut berpindah tangan menuju kebutuhan pangan lokal sebagaimana diuraikan entri atlas pangan lokal (atlas-pangan-lokal) dan entri atlas teluk terlindung dan pelabuhan kecil pesisir (atlas-teluk-pelabuhan) pada atlas ini. Tantangan ini meminta Anda membaca satu teluk pilihan secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): tandai lekuk teluk dan mulutnya sebagai pengingat rupa teluk, tandai tepi yang terlindung dan tepi yang terbuka langsung ke gelombang, tandai dermaga kecil dan permukiman tepi teluk sebagai jejak kegiatan pesisir, lalu hubungkan pembacaan Anda dengan arah angin musim sebagaimana diuraikan entri atlas musim angin pelayaran (atlas-angin-pelayaran) untuk menjelaskan mengapa sandaran perahu bisa berganti mengikuti musim. Perbandingan dengan selat pelayaran strategis yang diuraikan entri atlas selat strategis (atlas-strategic-strait) dianjurkan agar teluk kecil tidak tertukar dengan jalur kapal besar. Klasifikasi pelabuhan, kapasitas, dan status operasinya adalah penetapan resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan bentang berteduh, bukan inventaris infrastruktur pelabuhan.",
+      "objectives": [
+        "Menandai lekuk teluk dan mulut teluk pada basemap sebagai pengingat rupa teluk yang meneduhkan",
+        "Memisahkan tepi teluk yang terlindung dengan tepi yang terbuka langsung ke gelombang",
+        "Menandai dermaga kecil dan permukiman tepi teluk sebagai jejak kegiatan pesisir beserta alasannya",
+        "Menjelaskan hubungan arah angin musim dengan pergantian teluk yang meneduhkan sepanjang tahun",
+        "Menyusun peta pembacaan teluk dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu teluk pada basemap dan gambar garis pembuka mulut teluknya sebagai batas kawasan pembacaan",
+        "Beri tanda berbeda untuk tepi terlindung dan tepi terbuka lalu jelaskan dasar pembacaan pada legenda",
+        "Tandai penanda dermaga kecil dan permukiman tepi teluk pada basemap dengan label kualitatif tanpa klaim status",
+        "Buat panah arah angin musim sederhana dan tunjukkan teluk mana yang meneduhkan pada tiap musim mengikuti pembacaan Anda",
+        "Bandingkan teluk pilihan Anda dengan keterangan entri atlas teluk dan entri atlas selat strategis lalu catat perbedaan peran keduanya",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan penetapan pelabuhan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas bentang teluk, bukan pemetaan infrastruktur, bukan klasifikasi pelabuhan, dan bukan penilaian keselamatan pelayaran",
+        "Dilarang mengklaim kapasitas pelabuhan, status operasi, atau klasifikasi pelabuhan mana pun tanpa sitasi dokumen resmi yang dikutip apa adanya",
+        "Tepi yang wajahnya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan penandaan lekuk teluk, mulut teluk, dan pemisahan tepi terlindung dari tepi terbuka",
+        "Kekuatan penandaan dermaga kecil dan permukiman tepi teluk beserta alasan kualitatifnya",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-sabana-musim",
+      "title": "Tantangan 28: Mengikuti Irama Musim pada Padang Kering",
+      "context": "Kawasan timur Nusantara pada basemap OpenStreetMap dan citra Sentinel kualitatif, dengan bentang terbuka berumput dan pepohonan jarang, jejak aliran yang menyusut, serta pergantian musim hujan dan kemarau yang tegas.",
+      "problem": "Padang kering kawasan timur Nusantara adalah bentang terbuka yang wajahnya berganti mengikuti musim: hijau pada musim hujan, menguning ketika kemarau berpanjangan, dengan aliran air yang hidup lalu menyusut sebagaimana diuraikan entri atlas bentang padang kering kawasan timur (atlas-sabana-timur) pada atlas ini. Tantangan ini meminta Anda menelusuri irama musim itu secara kualitatif: pilih satu bentang terbuka pilihan, tandai perairan dan jejak aliran yang terbaca pada basemap sebagai hipotesis sungai musiman, baca citra Sentinel kualitatif untuk menangkap perbedaan wajah lanskap pada musim yang berbeda tanpa mengukur angka apa pun, tandai area padang terbuka dan pepohonan jarang sebagai pembacaan berlapis, lalu tuliskan narasi bagaimana masyarakat menata tanam, merumput ternak, dan menjaga pangan lokal mengikuti irama musim sebagaimana dibingkai entri atlas pangan lokal (atlas-pangan-lokal). Klasifikasi tutupan lahan adalah hasil pemetaan resmi lembaga berwenang sehingga dilarang ditetapkan sendiri: pembacaan citra Anda wajib tampil sebagai perbandingan kualitatif antar musim yang dianjurkan dibandingkan dengan kerangka pemetaan tutupan lahan sebagaimana diuraikan entri atlas penutupan lahan (atlas-landcover-worldcover), dan kerawanan kemarau panjang terhadap pertanian cukup dibaca lewat entri atlas kerawanan kekeringan (atlas-drought-agriculture) tanpa menetapkan klaim baru.",
+      "objectives": [
+        "Menandai bentang terbuka dan pepohonan jarang pada satu bentang pilihan sebagai pembacaan berlapis",
+        "Menandai jejak aliran dan perairan sebagai hipotesis sungai musiman beserta alasannya",
+        "Membaca perbandingan kualitatif wajah lanskap antar musim dari citra Sentinel tanpa mengukur angka",
+        "Menuliskan narasi penataan tanam, ternak, dan pangan lokal yang mengikuti irama musim",
+        "Menyusun peta pembacaan musiman dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari klasifikasi resmi"
+      ],
+      "datasets": [
+        "osm",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu bentang terbuka pada basemap dan tetapkan batas kawasan pembacaan Anda secara gamblang",
+        "Tandai perairan dan jejak aliran sebagai hipotesis sungai musiman dengan label kualitatif",
+        "Baca citra Sentinel pada dua wajah musim secara kualitatif dan catat perbedaan warna bentang tanpa mengukur nilai apa pun",
+        "Pisahkan pembacaan padang terbuka dari pepohonan jarang pada dua lapisan berbeda beserta alasannya",
+        "Bandingkan pembacaan Anda dengan kerangka entri atlas penutupan lahan dan catat bagian yang tidak dapat dipastikan sebagai pertanyaan terbuka",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, dan atribusi citra Sentinel, serta paragraf keterbatasan yang menegaskan karya Anda bukan klasifikasi tutupan lahan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif antar musim, bukan klasifikasi tutupan lahan, bukan pemetaan kawasan sabana resmi, dan bukan penilaian kekeringan yang sah",
+        "Dilarang mengklaim jenis tutupan lahan, luas kawasan, atau batas kawasan mana pun tanpa sitasi peta resmi yang dikutip apa adanya",
+        "Area yang wajahnya samar pada citra wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Pembacaan citra Sentinel hanya boleh kualitatif tanpa mengukur atau mengklaim nilai angka apa pun; karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan penandaan bentang terbuka, pepohonan jarang, dan hipotesis sungai musiman beserta alasannya",
+        "Kekuatan perbandingan kualitatif antar musim dari citra Sentinel tanpa klaim angka",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari klasifikasi resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-tebing-gelombang",
+      "title": "Tantangan 29: Memisahkan Pantai Terbuka dari Teluk Teduh",
+      "context": "Basemap OpenStreetMap pada satu kawasan pesisir pilihan yang memuat pantai yang menghadap laut lepas dan teluk yang meneduhkan di dalam satu pandangan pembacaan.",
+      "problem": "Wajah pesisir Indonesia menyimpan dua bentang yang wajahnya berlawanan: pantai yang menghadap laut lepas menerima tenaga gelombang secara penuh sehingga membentuk tebing dan bantaran batu, sementara teluk yang dikelilingi daratan menyimpan air yang tenang untuk berlabuh sebagaimana diuraikan entri atlas pesisir berbatu dan tebing laut (atlas-pesisir-berbatu) serta entri atlas teluk terlindung dan pelabuhan kecil pesisir (atlas-teluk-pelabuhan) pada atlas ini. Tantangan ini meminta Anda memisahkan kedua wajah itu secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): pilih satu kawasan pesisir yang memuat keduanya, tandai segmen pantai yang terbuka langsung ke gelombang dan segmen teluk yang terlindung dengan dua kelompok tanda berbeda beserta alasannya, tandai jejak pembacaan seperti garis pantai yang tegas tanpa jalur pasir lebar dan lekukan teluk dengan mulut terbuka, lalu jelaskan bagaimana paparan gelombang yang besar ketika cuaca buruk menyertai pembacaan risiko banjir pesisir sebagaimana dibingkai entri atlas banjir pesisir (atlas-coastal-flood). Perbandingan dengan garis karang pesisir yang diuraikan entri atlas terumbu karang (atlas-terumbu-karang) dianjurkan agar wajah tepian yang beragam saling melengkapi. Tinggi tebing, jenis batuan, dan batas kawasan adalah hasil kajian geologi resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan wajah pesisir, bukan peta geologi pantai.",
+      "objectives": [
+        "Memilih satu kawasan pesisir yang memuat pantai terbuka dan teluk meneduhkan dalam satu pandangan pembacaan",
+        "Memisahkan segmen pantai terbuka dari segmen teluk dengan dua kelompok tanda berbeda beserta alasannya",
+        "Menandai jejak pembacaan seperti garis pantai tegas, lekukan teluk, dan mulut teluk tanpa klaim pengukuran",
+        "Menjelaskan hubungan paparan gelombang dengan pembacaan risiko banjir pesisir secara kualitatif",
+        "Menyusun peta pembacaan pesisir dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari kajian geologi resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih kawasan pesisir yang memuat kedua bentang dan tetapkan batas kawasan pembacaan Anda secara gamblang",
+        "Beri dua kelompok tanda untuk pantai terbuka dan teluk terlindung lalu jelaskan dasar pembacaan pada legenda",
+        "Tandai jejak pembacaan seperti garis pantai yang tegas, lekukan teluk, dan mulut teluk dengan label kualitatif",
+        "Bandingkan wajah kedua bentang dan tuliskan perbedaan perannya bagi perahu dan kehidupan pesisir mengikuti pembacaan Anda",
+        "Bandingkan hasil pembacaan Anda dengan keterangan entri atlas pesisir berbatu dan entri atlas teluk lalu catat bagian yang tidak konsisten sebagai pertanyaan terbuka",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan peta geologi resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas wajah pesisir, bukan peta geologi pantai, bukan penilaian keselamatan pelayaran, dan bukan pemetaan kawasan resmi",
+        "Dilarang mengklaim tinggi tebing, jenis batuan, atau batas kawasan mana pun tanpa sitasi kajian resmi yang dikutip apa adanya",
+        "Segmen yang wajahnya samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pemisahan segmen pantai terbuka dari segmen teluk beserta alasannya",
+        "Kekuatan penandaan jejak pembacaan dan perbandingan peran kedua bentang",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari kajian resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-sungai-kota-tata-air",
+      "title": "Tantangan 30: Menelusuri Sungai Kota dari Tepi sampai Muara",
+      "context": "Basemap OpenStreetMap pada satu kota pilihan dengan sungai yang melintasi kota, jembatan sebagai simpul, jalan yang mengikuti lembah, serta garis air pendek yang menyambung permukiman ke sungai.",
+      "problem": "Sungai kota adalah bagian hilir dari jaringan air yang jauh lebih luas: aliran yang lahir di perbukitan hulu sebagaimana jaringan sungai nasional diuraikan entri atlas DAS utama dan jaringan sungai Indonesia (atlas-das-major) masuk ke tepi kota, berkelok di antara bangunan, dan bermuara ke laut yang dipengaruhi pasang sebagaimana diuraikan entri atlas sungai kota dan jaringan drainase (atlas-sungai-kota) pada atlas ini. Tantangan ini meminta Anda menelusuri satu sungai kota secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti aliran dari tepi kota sampai muaranya, tandai jembatan sebagai simpul penyambung dan jalan yang berkelok mengikuti lembah, tandai garis air pendek yang menyambung jalan dan permukiman ke sungai sebagai pembacaan jaringan drainase, lalu tunjukkan titik temu dua arah risiko yaitu air hujan yang tergenang di dalam kota dan pasang laut di muara sebagaimana risiko banjir dibingkai entri atlas banjir pesisir utara Jawa rob dan penurunan muka tanah (atlas-coastal-flood). Konteks koridor urban yang diuraikan entri atlas kepadatan urban koridor megapolitan Jawa (atlas-urban-java) dianjurkan sebagai pembanding tumbuhnya kota di sekitar air. Debit, lebar sungai, dan status kebersihan adalah hasil pengukuran resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan tata air kota, bukan penilaian resmi sungai.",
+      "objectives": [
+        "Menelusuri aliran sungai kota dari tepi kota sampai muaranya pada basemap",
+        "Menandai jembatan dan jalan lembah sebagai jejak bentang yang mengikuti air beserta alasannya",
+        "Menandai garis air pendek yang menyambung permukiman ke sungai sebagai pembacaan jaringan drainase",
+        "Menunjukkan titik temu risiko genangan air hujan dan pasang laut di muara secara kualitatif",
+        "Menyusun peta penelusuran dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari pengukuran resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu sungai kota pada basemap dan tetapkan batas penelusuran dari tepi kota sampai muara secara gamblang",
+        "Ikuti aliran dan tandai kelokan utama beserta perubahan wajahnya saat masuk kawasan padat",
+        "Tandai jembatan dan jalan lembah sebagai simpul penyambung dengan label kualitatif tanpa klaim pengukuran",
+        "Tandai garis air pendek yang menyambung jalan dan permukiman ke sungai sebagai pembacaan drainase beserta batasannya",
+        "Tunjukkan titik temu risiko air hujan dan pasang laut lalu jelaskan hubungannya dengan pembacaan banjir pesisir dan koridor urban",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan penilaian resmi sungai"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas sungai kota, bukan peta tata air resmi, bukan penilaian kebersihan sungai, dan bukan pemetaan risiko yang sah",
+        "Dilarang mengklaim debit, lebar sungai, atau status kebersihan mana pun tanpa sitasi pengukuran resmi yang dikutip apa adanya",
+        "Bagian aliran yang samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan masuk kelas tertentu",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan penelusuran aliran dari tepi kota sampai muara beserta jejak bentangnya",
+        "Kekuatan pembacaan jaringan drainase dan titik temu risiko genangan pasang",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari pengukuran resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-pulau-lingkar",
+      "title": "Tantangan 31: Membaca Pulau Kecil dari Lingkar Pantainya",
+      "context": "Basemap OpenStreetMap pada satu pulau kecil pilihan dengan lingkar pantai yang membungkus seluruh daratan, permukiman yang menumpuk pada sisi menghadap selat, sandaran perahu dan dermaga kecil, serta sumur dan mata air sebagai kekayaan air tawar yang peka.",
+      "problem": "Pulau kecil adalah daratan yang seluruh tepinya menghadap laut: hampir tidak ada titik yang jauh dari emburan gelombang sebagaimana dibingkai entri atlas pulau kecil dan lingkar pantai (atlas-pulau-kecil) pada atlas ini. Tantangan ini meminta Anda membaca satu pulau kecil secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti lingkar pantainya dari satu titik hingga kembali ke titik yang sama, tandai sisi yang menghadap selat tenang sebagai permukiman menumpuk dan sisi yang menghadap laut lepas sebagai tepian sunyi, tandai sandaran perahu dan dermaga kecil pada tepian yang paling terlindung sebagaimana dibaca entri atlas teluk meneduhkan dan pelabuhan kecil pesisir (atlas-teluk-pelabuhan), lalu telusuri jejak perahu mengikuti angin musim sebagaimana diuraikan entri atlas angin musim dan pelayaran (atlas-angin-pelayaran) serta hubungan kebutuhan harian antar pulau sebagaimana diuraikan entri atlas jaringan pasar antarpulau (atlas-pasar-antarpulau). Bagian air tawar wajib dihipotesiskan hati hati: sumur dan mata air pada lahan kecil peka terhadap dorongan rasa air laut sebagaimana dibingkai entri atlas air tanah dan akuifer (atlas-groundwater-aquifer). Daftar pulau, luas, jumlah penduduk, dan status sumber air adalah hasil penetapan dan sensus resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan kehidupan pulau kecil, bukan penetapan resminya.",
+      "objectives": [
+        "Mengikuti lingkar pantai pulau kecil dari satu titik hingga kembali ke titik yang sama pada basemap",
+        "Memisahkan sisi menghadap selat tenang dari sisi menghadap laut lepas beserta jejak permukiman dan tepian sunyinya",
+        "Menandai sandaran perahu dan dermaga kecil sebagai pintu keluar masuk barang dan orang antarpulau",
+        "Merumuskan hipotesis kualitatif kepekaan air tawar pulau kecil tanpa klaim status sumber air",
+        "Menyusun peta lingkar pulau dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu pulau kecil pada basemap dan tetapkan titik awal lingkar pantai secara gamblang",
+        "Ikuti garis pantai dan tandai perubahan wajah tepian antara sisi selat dan sisi laut lepas",
+        "Tandai permukiman, sandaran perahu, dan dermaga kecil dengan label kualitatif tanpa klaim pengukuran",
+        "Gambar lorong laut menuju pulau tetangga sebagai hipotesis jalur perahu dan jalan pasar antarpulau",
+        "Tandai lokasi sumur dan mata air sebagai hipotesis air tawar yang peka rasa tanpa klaim kualitas air",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan penetapan resmi pulau"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas pulau kecil, bukan penetapan daftar pulau resmi, bukan sensus penduduk, dan bukan penilaian kualitas air yang sah",
+        "Dilarang mengklaim daftar pulau, luas, jumlah penduduk, atau status sumber air mana pun tanpa sitasi penetapan dan sensus resmi yang dikutip apa adanya",
+        "Tepian yang samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan sebagai dermaga resmi",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan lingkar pantai dan pemisahan sisi selat dari sisi laut lepas",
+        "Kekuatan pembacaan sandaran perahu, lorong laut, dan hipotesis jalan pasar antarpulau",
+        "Kejujuran hipotesis air tawar dan pemisahan pembacaan dari penetapan serta sensus resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-tambak-pintu-air",
+      "title": "Tantangan 32: Pola Kotak Tambak dan Pintu Air Pesisir",
+      "context": "Basemap OpenStreetMap pada satu pesisir yang berpetak tambak dengan pola kotak beraturan, pintu air pada bendung kolam, saluran primer dan sekunder, serta barisan mangrove di depan petak; citra Sentinel sebagai pembanding kualitatif antar musim.",
+      "problem": "Tambak adalah lanskap buatan manusia yang menyalin kebiasaan pasang surut: petak diisi air laut ketika pasang dan dikuras ketika surut melalui pintu air sebagaimana dibingkai entri atlas tambak pesisir dan pintu air (atlas-tambak-pesisir) pada atlas ini. Tantangan ini meminta Anda membaca satu blok tambak secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): tandai pola kotak petak dan bendungnya, tandai pintu air yang menghubungkan kolam dengan laut, gambar saluran primer yang membawa dari pintu masuk bersama dan saluran sekunder yang menyambung antar petak, lalu amati barisan mangrove di depan petak sebagaimana diuraikan entri atlas mangrove pesisir (atlas-coastal-mangrove) sebagai pelindung yang menyertai pembacaan risiko banjir pesisir sebagaimana dibingkai entri atlas banjir pesisir utara Jawa rob dan penurunan muka tanah (atlas-coastal-flood). Bandingkan kualitatif wajah blok tambak antar musim pada citra Sentinel: bedakan air yang jelas terisi, air yang surut, dan petak yang dikerjakan tanpa mengukur luas ataupun produksi. Hasil tambak menyumbang meja pangan sehari hari sebagaimana dibingkai entri atlas pangan lokal nusantara (atlas-pangan-lokal). Produksi, luas petak, kepemilikan, dan status kawasan adalah hasil pencatatan resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap tambak, bukan penilaian usaha tambaknya.",
+      "objectives": [
+        "Menandai pola kotak petak tambak dan bendungnya sebagai jejak lanskap buatan pada basemap",
+        "Menandai pintu air dan saluran primer sekunder sebagai jantung peredaran air blok tambak",
+        "Membaca barisan mangrove di depan petak sebagai pelindung yang menyertai pembacaan banjir pesisir",
+        "Membandingkan kualitatif wajah blok tambak antar musim pada citra Sentinel tanpa pengukuran luas atau produksi",
+        "Menyusun peta pembacaan tambak dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari pencatatan resmi"
+      ],
+      "datasets": [
+        "osm",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu blok tambak pada basemap dan tetapkan batas pembacaannya secara gamblang",
+        "Tandai petak, bendung, dan pintu air dengan label kualitatif tanpa klaim kepemilikan",
+        "Gambar jalur air dari pintu masuk bersama melalui saluran primer sampai saluran sekunder antar petak",
+        "Tandai barisan mangrove di depan petak dan jelaskan perannya menahan gelombang dari pembacaan keterangan umum",
+        "Pilih dua tanggal citra Sentinel pada musim yang berbeda lalu bandingkan isi petak secara kualitatif dengan catatan tanggalnya",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan Sentinel, serta paragraf keterbatasan yang menegaskan karya Anda bukan pencatatan resmi tambak"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas tambak pesisir, bukan peta kawasan budidaya resmi, bukan data produksi, dan bukan penetapan kepemilikan petak yang sah",
+        "Dilarang mengklaim produksi, luas petak, kepemilikan, atau status kawasan mana pun tanpa sitasi pencatatan resmi yang dikutip apa adanya",
+        "Perbandingan citra Sentinel wajib kualitatif dengan catatan tanggal dan dilarang menjelma pengukuran luas atau jumlah petak",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan pola kotak, pintu air, dan saluran primer sekunder blok tambak",
+        "Kekuatan perbandingan kualitatif antar musim pada citra Sentinel dengan catatan tanggal",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari pencatatan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-laguna-garis",
+      "title": "Tantangan 33: Memisahkan Laguna dari Garis Pasirnya",
+      "context": "Basemap OpenStreetMap pada satu pesisir yang berlaguna dengan jalur garis pasir memanjang di depannya, celah muara yang menghubungkan air laguna dengan laut lepas, serta tepi tenang yang dipilih permukiman dan barisan mangrove.",
+      "problem": "Laguna adalah laut kecil yang tertahan di belakang garis pasir: ombak yang menumpuk pasir sejajar pantai memisahkan air tenang dari laut lepas sebagaimana dibingkai entri atlas laguna dan garis pasir (atlas-laguna-garis-pasir) pada atlas ini. Tantangan ini meminta Anda membaca satu laguna secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti jalur garis pasir dari satu ujung ke ujung lainnya, tandai permukaan air tenang di dalam dan laut lepas di luar sebagai dua wajah yang berbeda, cari celah muara tempat air laguna bertukar dengan laut lepas pada saat pasang dan surut, lalu tandai tepi tenang yang dipilih permukiman, petak tambak, dan barisan mangrove sebagaimana diuraikan entri atlas mangrove pesisir (atlas-coastal-mangrove). Bandingkan bentuk laguna ini dengan teluk yang lahir dari lekukan daratan sebagaimana dibaca entri atlas teluk meneduhkan dan pelabuhan kecil pesisir (atlas-teluk-pelabuhan) supaya pemisahan keduanya tampak gamblang. Genangan saat pasang tinggi bertemu hujan deras wajib dihipotesiskan hati hati sebagaimana dibingkai entri atlas banjir pesisir utara Jawa rob dan penurunan muka tanah (atlas-coastal-flood). Daftar laguna, kedalaman, luas, dan kualitas air adalah hasil penetapan dan pengukuran resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap laguna, bukan penetapan kawasan maupun penilaian kualitas airnya.",
+      "objectives": [
+        "Mengikuti jalur garis pasir dari satu ujung ke ujung lainnya pada basemap",
+        "Memisahkan permukaan air tenang di dalam laguna dari laut lepas di luarnya beserta alasannya",
+        "Menandai celah muara sebagai tempat air laguna bertukar dengan laut lepas",
+        "Menandai tepi tenang yang dipilih permukiman, petak tambak, dan barisan mangrove secara kualitatif",
+        "Menyusun peta laguna dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan dan pengukuran resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu pesisir berlaguna pada basemap dan tetapkan batas pembacaan garis pasirnya secara gamblang",
+        "Ikuti jalur pasir dan tandai perubahan lebar serta bentuknya dari ujung ke ujung",
+        "Tandai celah muara dan jelaskan irama bertukarnya air pada saat pasang dan surut",
+        "Pisahkan wajah air tenang dari laut lepas dengan label kualitatif tanpa klaim pengukuran",
+        "Tandai permukiman, petak tambak, dan barisan mangrove di tepi tenang beserta alasannya dipilih",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan penetapan kawasan resmi"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas laguna dan garis pasir, bukan penetapan kawasan resmi, bukan pengukuran kedalaman dan luas, dan bukan penilaian kualitas air yang sah",
+        "Dilarang mengklaim daftar laguna, kedalaman, luas, atau kualitas air mana pun tanpa sitasi penetapan dan pengukuran resmi yang dikutip apa adanya",
+        "Bagian garis pasir yang samar pada basemap wajib ditandai sebagai pembacaan terbatas dan tidak boleh dipaksakan sebagai batas resmi",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan jalur garis pasir dan pemisahan air tenang dari laut lepas",
+        "Kekuatan pembacaan celah muara dan tepi tenang yang dipilih kehidupan",
+        "Kejujuran hipotesis genangan dan pemisahan pembacaan dari penetapan serta pengukuran resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-waduk-tepi",
+      "title": "Tantangan 34: Membaca Tepi Air Waduk yang Naik Turun",
+      "context": "Basemap OpenStreetMap pada satu waduk pilihan dengan lengkung tepi air, jalan yang mengikuti tepian, permukiman di tepi yang aman, pintu air dan saluran keluar menuju sawah; citra Sentinel sebagai pembanding kualitatif antar musim ketika air penuh dan air surut.",
+      "problem": "Waduk adalah danau buatan yang lahir ketika bendungan menahan aliran sungai sehingga lembah berubah menjadi wajah danau sebagaimana dibingkai entri atlas waduk dan tepi air buatan (atlas-waduk-tepi-air) pada atlas ini, berbeda dari danau alami yang terbentuk karena cekungan tanahnya sebagaimana dibaca entri atlas danau cekungan nusantara (atlas-danau-cekungan). Tantangan ini meminta Anda membaca satu waduk secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti lengkung tepi air dan tandai jalan yang mengikutinya, pisahkan tepian yang menumpuk permukiman dari tepian yang terbuka, cari pintu air dan saluran yang membawa air keluar menuju sawah dan kebun sebagaimana jaringan irigasi diuraikan entri atlas irigasi dan tata air (atlas-irigasi-tata-air), lalu hipotesiskan sandaran airnya bagi pertanian ketika kemarau panjang sebagaimana dibingkai entri atlas kerawanan kekeringan dan pertanian Indonesia (atlas-drought-agriculture). Bandingkan kualitatif wajah tepi air antar musim pada citra Sentinel: bedakan tepian yang menjelma sempit saat air penuh dan tanah yang muncul terbuka saat air surut tanpa mengukur luas maupun kapasitas. Daftar waduk, kapasitas, luas, dan fungsi pengaturan air adalah hasil penetapan dan pencatatan resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap waduk, bukan penilaian pengelolaannya.",
+      "objectives": [
+        "Mengikuti lengkung tepi air waduk dan menandai jalan yang mengikutinya pada basemap",
+        "Memisahkan tepian yang menumpuk permukiman dari tepian yang terbuka secara kualitatif",
+        "Menandai pintu air dan saluran keluar menuju sawah dan kebun sebagai jalan air waduk",
+        "Membandingkan kualitatif wajah tepi air antar musim pada citra Sentinel tanpa pengukuran luas atau kapasitas",
+        "Menyusun peta pembacaan waduk dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan dan pencatatan resmi"
+      ],
+      "datasets": [
+        "osm",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu waduk pada basemap dan tetapkan batas pembacaan tepi airnya secara gamblang",
+        "Ikuti lengkung tepi dan tandai jalan serta permukiman yang menumpuk di tepian yang aman",
+        "Tandai pintu air dan saluran keluar dengan label kualitatif tanpa klaim fungsi pengaturan",
+        "Pilih dua tanggal citra Sentinel pada musim yang berbeda lalu bandingkan sempitnya tepian saat air penuh dan luasnya tanah yang muncul saat air surut dengan catatan tanggalnya",
+        "Rumuskan hipotesis sandaran air waduk bagi pertanian pada musim kemarau tanpa klaim kapasitas",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan Sentinel, serta paragraf keterbatasan yang menegaskan karya Anda bukan pencatatan resmi waduk"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas waduk dan tepi airnya, bukan penetapan kawasan resmi, bukan data kapasitas dan luas, dan bukan penilaian pengelolaan bendungan yang sah",
+        "Dilarang mengklaim daftar waduk, kapasitas, luas, atau fungsi pengaturan air mana pun tanpa sitasi penetapan dan pencatatan resmi yang dikutip apa adanya",
+        "Perbandingan citra Sentinel wajib kualitatif dengan catatan tanggal dan dilarang menjelma pengukuran luas, kapasitas, atau jumlah permukiman",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan lengkung tepi air, jalan tepi, dan pintu air saluran keluar",
+        "Kekuatan perbandingan kualitatif tepi air antar musim pada citra Sentinel dengan catatan tanggal",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari penetapan serta pencatatan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-gumuk-pasir-angin",
+      "title": "Tantangan 35: Membaca Gumuk Pasir yang Dibangun Angin",
+      "context": "Basemap OpenStreetMap pada satu pesisir berpasir dengan punggungan gumuk memanjang di belakang pantai, tanaman penahan di atasnya, serta jalan dan permukiman pada tanah rendah di balik dinding pasir; citra Sentinel sebagai pembanding kualitatif penutup tanaman antar musim.",
+      "problem": "Gumuk pasir adalah dinding pasir yang dibangun angin: angin pantai mengangkat pasir kering dari pesisir dan menumpuknya di belakang pantai menjadi bukit serta jalur memanjang sebagaimana dibingkai entri atlas gumuk pasir dan pantai berangin (atlas-gumuk-pasir) pada atlas ini. Tantangan ini meminta Anda membaca satu pesisir bergumuk secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti punggungan gumuk dari satu ujung ke ujung lainnya, bandingkan sisi menghadap laut dengan sisi belakang yang lebih landai, tandai tanaman penahan yang akarnya memegang pasir, lalu tandai jalan dan permukiman yang menumpuk pada tanah rendah di belakang dinding pasir. Bacalah irama tiupannya musim demi musim sebagaimana diuraikan entri atlas musim angin dan pelayaran tradisional Nusantara (atlas-angin-pelayaran), dan hubungkan peran hujan yang membuat tanaman pantai tumbuh sebagaimana pola hujan dibaca entri atlas pola hujan monsun Indonesia (atlas-monsoon-rain). Bandingkan kualitatif penutup tanaman pada gumuk antar musim pada citra Sentinel dengan catatan tanggal tanpa mengukur tinggi, luas, maupun laju berpindah, dan hipotesiskan perlindungan tanah rendah di belakang gumuk beserta genangan saat pasang tinggi bertemu hujan deras sebagaimana dibingkai entri atlas banjir pesisir utara Jawa rob dan penurunan muka tanah (atlas-coastal-flood). Daftar gumuk pasir, tinggi, luas, dan laju berpindah adalah hasil pemetaan dan pengukuran resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap gumuk pasir, bukan penetapan bentang alam resminya.",
+      "objectives": [
+        "Mengikuti punggungan gumuk pasir dari satu ujung ke ujung lainnya pada basemap",
+        "Membandingkan sisi menghadap laut dengan sisi belakang yang lebih landai secara kualitatif",
+        "Menandai tanaman penahan serta jalan dan permukiman di tanah rendah di belakang gumuk",
+        "Membandingkan kualitatif penutup tanaman pada gumuk antar musim pada citra Sentinel dengan catatan tanggal",
+        "Menyusun peta pembacaan gumuk pasir dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari pemetaan dan pengukuran resmi"
+      ],
+      "datasets": [
+        "osm",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu pesisir bergumuk pada basemap dan tetapkan batas pembacaan punggungannya secara gamblang",
+        "Ikuti punggungan gumuk dan tandai perubahan lebar serta bentuknya dari ujung ke ujung",
+        "Tandai sisi menghadap laut dan sisi belakang dengan label kualitatif tanpa klaim pengukuran",
+        "Tandai tanaman penahan, jalan, dan permukiman di belakang gumuk beserta alasan tempatnya dipilih",
+        "Pilih dua tanggal citra Sentinel pada musim yang berbeda lalu bandingkan penutup tanaman pada gumuk dengan catatan tanggalnya tanpa pengukuran",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan Sentinel, serta paragraf keterbatasan yang menegaskan karya Anda bukan pemetaan resmi gumuk pasir"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas gumuk pasir dan pantai berangin, bukan penetapan bentang alam resmi, bukan data tinggi, luas, dan laju berpindah, dan bukan penilaian pengelolaan pesisir yang sah",
+        "Dilarang mengklaim daftar gumuk pasir, tinggi, luas, atau laju berpindah mana pun tanpa sitasi pemetaan dan pengukuran resmi yang dikutip apa adanya",
+        "Perbandingan citra Sentinel wajib kualitatif dengan catatan tanggal dan dilarang menjelma pengukuran tinggi, luas, atau jumlah permukiman",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan punggungan gumuk, sisi laut, dan sisi belakang",
+        "Kekuatan pembacaan tanaman penahan serta jalan dan permukiman di balik dinding pasir",
+        "Kejujuran perbandingan antar musim dan pemisahan pembacaan dari pemetaan serta pengukuran resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-danau-kawah-bibir",
+      "title": "Tantangan 36: Mengikuti Lingkar Bibir Danau Kawah",
+      "context": "Basemap OpenStreetMap pada satu gunung api pilihan dengan lingkaran air di puncak, lingkar bibir kawah yang mengelilinginya, jalan pendakian yang menanjak mengikuti lereng, serta permukiman dan ladang pada tepian luar yang aman.",
+      "problem": "Danau kawah adalah air yang tertahan di cekungan puncak gunung api: bibir kawah berbentuk cincin mengelilingi mulut gunung dan hujan yang jatuh di puncak menggenang menjadi lingkaran air di tempat tertinggi sebagaimana dibingkai entri atlas danau kawah gunung api (atlas-danau-kawah) pada atlas ini. Tantangan ini meminta Anda membaca satu gunung api secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti lingkar bibir kawah di puncaknya, tandai jalan pendakian yang menanjak mengikuti lereng, pisahkan tepian luar yang menumpuk permukiman dan ladang dari lereng yang terbuka, lalu tandai saluran kecil tempat air hujan mengalir turun memotong lereng. Pasangkan letak air di puncak ini dengan danau besar yang duduk rendah di cekungan tanah sebagaimana dibaca entri atlas danau besar dan cekungan air Indonesia (atlas-danau-cekungan) supaya perbedaan letak dan sumber airnya tampak gamblang, dan bacalah bentuk puncak serta lerengnya sebagaimana morfologi risiko diuraikan entri atlas gunung berapi aktif Indonesia dan morfologi risiko (atlas-volcano-morphology). Bandingkan pula cara air bekerja di cekungan kawah yang menahan air di atas dengan tanah karst yang menelan air ke saluran bawah tanah sebagaimana dibaca entri atlas kawasan karst gunung sewu (atlas-karst). Daftar danau kawah, kedalaman, luas, suhu air, dan status gunung adalah hasil pemantauan resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap puncak, bukan penilaian status gunungnya.",
+      "objectives": [
+        "Mengikuti lingkar bibir kawah di puncak gunung pada basemap",
+        "Menandai jalan pendakian yang menanjak mengikuti lereng",
+        "Memisahkan tepian luar yang menumpuk permukiman dan ladang dari lereng yang terbuka secara kualitatif",
+        "Menandai saluran kecil tempat air hujan mengalir turun memotong lereng",
+        "Menyusun peta pembacaan puncak dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari pemantauan dan penetapan resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu gunung api pada basemap dan tetapkan batas pembacaan lingkar puncaknya secara gamblang",
+        "Ikuti lingkar bibir kawah dan tandai posisi air di dalamnya tanpa klaim kedalaman",
+        "Tandai jalan pendakian beserta permukiman dan ladang di tepian luar yang aman beserta alasan tempatnya dipilih",
+        "Tandai saluran kecil air hujan di lereng dengan label kualitatif tanpa klaim debit",
+        "Pasangkan pembacaan Anda dengan perbandingan letak danau kawah terhadap danau cekungan dan cara air karst bekerja sebagai dua pembanding kualitatif",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan pemantauan resmi gunung api"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas lingkar puncak gunung api dan danau kawahnya, bukan penetapan kawasan resmi, bukan data kedalaman, luas, dan suhu air, dan bukan penilaian status gunung yang sah",
+        "Dilarang mengklaim daftar danau kawah, kedalaman, luas, suhu air, atau status gunung mana pun tanpa sitasi pemantauan resmi yang dikutip apa adanya",
+        "Pembacaan morfologi wajib berhenti pada bentuk yang terbaca dari basemap dan dilarang menebak kondisi di dalam gunung",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan lingkar bibir kawah, jalan pendakian, dan tepian luar",
+        "Kekuatan pemasangan danau kawah dengan danau cekungan dan tanah karst sebagai pembanding kualitatif",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari pemantauan serta penetapan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-rawa-saluran",
+      "title": "Tantangan 37: Mengikuti Saluran Rawa Pasang Surut",
+      "context": "Basemap OpenStreetMap pada satu dataran rendah berawa dengan saluran pasang surut yang menembus ke dalam dataran, barisan mangrove di tepi laut, serta gundukan tepian yang dipilih permukiman; citra Sentinel sebagai pembanding kualitatif antar musim ketika rawa tergenang dan mengering.",
+      "problem": "Rawa pasang surut adalah dataran rendah di tepi laut yang hidupnya diatur oleh pasang laut: saat pasang naik air masuk melalui sungai kecil dan saluran sampai jauh ke dataran, saat surut air kembali keluar sebagaimana dibingkai entri atlas rawa pasang surut dan petak airnya (atlas-rawa-pasang-surut) pada atlas ini. Tantangan ini meminta Anda membaca satu dataran rawa secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): ikuti jalur saluran dari tepi laut sampai ujungnya ke dalam dataran, tandai gundukan tepian yang lebih tinggi dan lebih kering tempat permukiman menumpuk, amati barisan mangrove di depan sebagaimana diuraikan entri atlas pesisir dan mangrove timur Sumatra (atlas-coastal-mangrove), lalu pahami bedanya dari petak tambak yang digali berdinding pintu air sebagaimana dibaca entri atlas tambak pesisir dan pintu air (atlas-tambak-pesisir). Bandingkan kualitatif wajah rawa antar musim pada citra Sentinel: tandai masa tergenang dan masa mengering dengan catatan tanggal tanpa mengukur luapan, dan hipotesiskan genangan saat pasang tinggi bertemu hujan deras sebagaimana dibingkai entri atlas banjir pesisir utara Jawa rob dan penurunan muka tanah (atlas-coastal-flood). Pasangkan pula peran petak air rawa pada pangan tepian sebagaimana dibingkai entri atlas ketahanan pangan lokal dan keberagaman pangan daerah (atlas-pangan-lokal). Daftar kawasan rawa, luas, status lahan, dan kualitas air adalah hasil penetapan dan pengukuran resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap rawa, bukan penetapan kawasan maupun penilaian kualitas airnya.",
+      "objectives": [
+        "Mengikuti jalur saluran pasang surut dari tepi laut sampai ujungnya ke dalam dataran",
+        "Menandai gundukan tepian yang lebih tinggi tempat permukiman menumpuk secara kualitatif",
+        "Memisahkan rawa yang tergenang dari petak tambak yang digali berdinding pintu air",
+        "Membandingkan kualitatif wajah rawa antar musim pada citra Sentinel dengan catatan tanggal",
+        "Menyusun peta pembacaan rawa dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan dan pengukuran resmi"
+      ],
+      "datasets": [
+        "osm",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu dataran rawa pada basemap dan tetapkan batas pembacaan salurannya secara gamblang",
+        "Ikuti jalur saluran dan tandai perubahan arah serta ujungnya ke dalam dataran",
+        "Tandai gundukan tepian dan permukiman beserta alasan tempatnya dipilih",
+        "Tandai barisan mangrove di depan dan jelaskan bedanya dari petak tambak yang digali",
+        "Pilih dua tanggal citra Sentinel pada musim yang berbeda lalu bandingkan masa tergenang dan masa mengering dengan catatan tanggalnya tanpa pengukuran luapan",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL dan Sentinel, serta paragraf keterbatasan yang menegaskan karya Anda bukan penetapan kawasan resmi rawa"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas rawa pasang surut dan salurannya, bukan penetapan kawasan resmi, bukan data luas dan luapan, dan bukan penilaian kualitas air yang sah",
+        "Dilarang mengklaim daftar kawasan rawa, luas, status lahan, atau kualitas air mana pun tanpa sitasi penetapan dan pengukuran resmi yang dikutip apa adanya",
+        "Perbandingan citra Sentinel wajib kualitatif dengan catatan tanggal dan dilarang menjelma pengukuran luapan, luas, atau jumlah permukiman",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan jalur saluran, gundukan tepian, dan barisan mangrove",
+        "Kekuatan pemisahan rawa tergenang dari petak tambak dan perbandingan antar musim pada citra Sentinel",
+        "Kejujuran hipotesis genangan dan pemisahan pembacaan dari penetapan serta pengukuran resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    },
+    {
+      "id": "chal-ladang-mosaik",
+      "title": "Tantangan 38: Membaca Mosaik Ladang Berpindah",
+      "context": "Basemap OpenStreetMap pada satu tepi hutan pilihan dengan bercak petak kecil yang membentuk mosaik, ladang baru berdampingan dengan ladang tua yang mulai dipulihkan semaknya, serta jalan kecil dan rumah ladang dari permukiman tepi.",
+      "problem": "Ladang berpindah adalah cara bertani yang membuka petak kecil di tepi hutan untuk beberapa musim tanam, lalu meninggalkannya untuk pulih kembali menjadi semak dan membuka petak baru di tempat lain sehingga basemap memperlihatkan mosaik bercak yang wajahnya berganti tahun demi tahun sebagaimana dibingkai entri atlas ladang berpindah dan mosaik tepi hutan (atlas-ladang-berpindah) pada atlas ini. Tantangan ini meminta Anda membaca satu tepi hutan secara kualitatif pada basemap OpenStreetMap (openstreetmap.org): baca bercak terang dan gelap yang membentuk mosaik, bandingkan petak yang baru dibuka dengan petak yang mulai dipulihkan semaknya, ikuti jalan kecil dari permukiman tepi menuju petak dan rumah ladang, lalu pasangkan mosaik ini dengan hutan utuh di sekelilingnya sebagaimana fungsi kawasan hutan dibingkai entri atlas fungsi kawasan hutan Indonesia (atlas-forest-function). Bandingkan pula cara petaknya berpindah dengan sawah terasering yang petaknya tertata tetap di lereng sebagaimana dibaca entri atlas sawah terasering dan mosaik lereng (atlas-terasering-sawah), serta musim tanamnya dengan irama hujan dan penganan kekeringan sebagaimana dibaca entri atlas kerawanan kekeringan dan pertanian Indonesia (atlas-drought-agriculture). Daftar kawasan, luas, jumlah petak, dan status lahan adalah hasil penetapan dan pencatatan resmi lembaga berwenang sehingga dilarang diklaim: karya Anda wajib tampil sebagai pembacaan lanskap mosaik, bukan penetapan status lahannya.",
+      "objectives": [
+        "Membaca bercak terang dan gelap yang membentuk mosaik ladang pada basemap",
+        "Membandingkan petak ladang baru dengan petak tua yang mulai dipulihkan semaknya",
+        "Mengikuti jalan kecil dan rumah ladang dari permukiman tepi menuju petak",
+        "Memasangkan mosaik dengan hutan utuh di sekelilingnya serta sawah terasering sebagai pembanding kualitatif",
+        "Menyusun peta pembacaan mosaik dengan legenda, atribusi lengkap, dan paragraf keterbatasan yang memisahkan pembacaan dari penetapan dan pencatatan resmi"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "methodologySuggestions": [
+        "Pilih satu tepi hutan pada basemap dan tetapkan batas pembacaan mosaiknya secara gamblang",
+        "Baca bercak petak dan tandai bedanya ladang baru dari ladang tua tanpa klaim umur petak",
+        "Ikuti jalan kecil dan tandai rumah ladang beserta hubungannya dengan permukiman tepi",
+        "Pasangkan mosaik dengan hutan utuh di sekelilingnya sebagai pemandang tetap pembacaan",
+        "Buat perbandingan kualitatif mosaik ladang dengan sawah terasering dan irama musim tanamnya tanpa klaim status lahan",
+        "Susun peta final dengan legenda, atribusi OpenStreetMap ODbL, serta paragraf keterbatasan yang menegaskan karya Anda bukan pencatatan resmi lahan"
+      ],
+      "rules": [
+        "Wajib menyatakan keterbatasan: peta ini pembacaan visual kualitatif atas mosaik ladang berpindah, bukan penetapan kawasan resmi, bukan data luas dan jumlah petak, dan bukan penilaian status lahan yang sah",
+        "Dilarang mengklaim daftar kawasan, luas, jumlah petak, atau status lahan mana pun tanpa sitasi penetapan dan pencatatan resmi yang dikutip apa adanya",
+        "Pembacaan petak wajib berhenti pada bercak yang terbaca dari basemap dan dilarang menebak umur, pemilik, atau keabsahan petak",
+        "Karya orisinal, bukan salinan tutorial lain",
+        "OpenStreetMap wajib menyertakan lisensi ODbL dan atribusi pada seluruh keluaran termasuk tangkapan layar dan laporan"
+      ],
+      "deadline": null,
+      "criteria": [
+        "Ketepatan pembacaan mosaik bercak, ladang baru, dan ladang tua",
+        "Kekuatan pembanding hutan utuh, sawah terasering, dan irama musim tanam",
+        "Kejujuran keterbatasan metodologis dan pemisahan pembacaan dari penetapan serta pencatatan resmi",
+        "Mutu kartografis dan kelengkapan atribusi"
+      ],
+      "featuredSubmissions": []
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+ "code": "A-01",
+ "title": "Introduction to Geography (Pengantar Geografi)",
+ "nameId": "Pengantar Geografi",
+ "division": "Foundations of Geography",
+ "divisionId": "Dasar-dasar Geografi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini memperkenalkan geografi sebagai ilmu sistematis tentang sebaran keruangan dan interaksi manusia dengan lingkungannya di permukaan bumi. Mahasiswa mengkaji empat tradisi besar geografi, yaitu tradisi keruangan (spatial), studi kawasan (area studies), ilmu kebumian (earth science), dan tradisi manusia-lingkungan, beserta kritik dan pengembangannya. Struktur internal disiplin diuraikan melalui cabang geografi fisik, geografi sosial (human), dan teknik geografi, ditambah kedudukan geografi regional sebagai cabang yang menyatukan semuanya. Posisi geografi dalam kurikulum Indonesia, dari Kurikulum Merdeka jenjang menengah sampai program S1, dibahas bersama profil lulusan dan lembaga penyelenggara. Perkuliahan ditutup dengan orientasi karier geografis di bidang teknologi geospasial, perencanaan ruang, pengelolaan lingkungan, kebencanaan, penelitian, dan pendidikan.",
+ "deepIntroduction": "Geografi menempati posisi yang tidak dimiliki disiplin lain: ia menghubungkan pengetahuan tentang proses alam dengan pemahaman perilaku manusia melalui bahasa bersama ruang, tempat, dan skala. Di era perubahan iklim, urbanisasi cepat, dan risiko bencana yang meningkat, kemampuan membaca pola keruangan dan menjelaskan proses di baliknya menjadi kompetensi literasi dasar, bukan lagi keterampilan pelengkap. Indonesia memperbesar urgensi ini: sebagai negara kepulauan di atas dua lempeng aktif dengan populasi yang terkonsentrasi di Pulau Jawa dan sumberdaya yang tersebar di luar Jawa, hampir semua persoalan kebijakan nasional, mulai dari ketahanan pangan sampai tata ruang pesisir, pada dasarnya adalah persoalan geografis. Kuliah ini menanamkan cara bertanya khas geografi, yaitu apa dan di mana fenomena itu berada, mengapa demikian, serta apa maknanya bagi masyarakat.\n\nSebagai mata kuliah fondasi, Pengantar Geografi menjadi pintu masuk bagi seluruh jalur pembelajaran berikutnya dalam kurikulum Terra OS. Tradisi keruangan yang diperkenalkan di sini dilanjutkan ke berpikir spasial dan analisis keruangan (A-04) serta data dan informasi geografis (A-05); tradisi ilmu kebumian membuka jalan menuju rangkaian modul geologi divisi D; dan tradisi manusia-lingkungan menjadi benih studi interdisipliner (A-06). Mahasiswa juga dilatih membaca peta dan lanskap sebagai objek kerja sehari-hari geograf, berkenalan dengan lembaga seperti BIG, BPS, BNPB, dan Bappeda yang mempekerjakan geograf, serta belajar menempatkan dirinya dalam kontinum karier dari pendidik, peneliti, analisis geospasial, sampai konsultan lingkungan. Dengan demikian, mata kuliah ini tidak hanya menyampaikan isi disiplin, tetapi juga membangun identitas profesional mahasiswa sebagai geograf Indonesia.",
+ "objectivesId": [
+  "Menjelaskan hakikat dan lingkup geografi sebagai ilmu keruangan yang integratif (integrating spatial science).",
+  "Mendeskripsikan empat tradisi geografi dan mengaitkannya dengan subbidang modern.",
+  "Memetakan cabang-cabang geografi beserta metode khas setiap cabang.",
+  "Menempatkan geografi dalam struktur kurikulum Indonesia dan pendidikan tinggi, termasuk standar KKNI.",
+  "Menilai keterkaitan geografi dengan ilmu-ilmu tetangga seperti geologi, ekonomi, sosiologi, dan ilmu sistem bumi.",
+  "Mengidentifikasi jalur karier serta lembaga kelembagaan di Indonesia yang mempekerjakan geograf."
+ ],
+ "prerequisitesId": [
+  "Tidak ada prasyarat khusus (mata kuliah pengantar)",
+  "Pengetahuan geografi tingkat SMP/MTs sebagai bekal awal"
+ ],
+ "conceptsId": [
+  {
+   "term": "Ilmu spasial",
+   "en": "Spatial science",
+   "def": "Kerangka yang memandang geografi sebagai ilmu tentang lokasi, pola, dan proses keruangan yang dapat dijelaskan secara umum lintas tempat."
+  },
+  {
+   "term": "Kawasan dan sintesis regional",
+   "en": "Region and regional synthesis",
+   "def": "Kawasan adalah unit keruangan yang dibatasi berdasarkan kriteria tertentu, sedangkan sintesis regional mengintegrasikan kondisi fisik, sosial, dan ekonomi dalam satu potret wilayah."
+  },
+  {
+   "term": "Interaksi manusia-lingkungan",
+   "en": "Human-environment interaction",
+   "def": "Relasi timbal balik antara masyarakat dan lingkungan fisiknya, mencakup pemanfaatan sumberdaya, adaptasi, dan perubahan yang dihasilkan keduanya."
+  },
+  {
+   "term": "Skala dan generalisasi",
+   "en": "Scale and generalization",
+   "def": "Skala menyatakan tingkat luasan yang dianalisis (lokal hingga global), sementara generalisasi menyederhanakan detail agar pola tetap terbaca pada skala tersebut."
+  },
+  {
+   "term": "Empat tradisi geografi",
+   "en": "Four traditions (Pattison, 1964)",
+   "def": "Model William Pattison yang membingkai geografi melalui tradisi keruangan, studi kawasan, ilmu kebumian, dan manusia-lingkungan."
+  },
+  {
+   "term": "Cabang-cabang geografi",
+   "en": "Branches of geography",
+   "def": "Pembagian internal disiplin ke dalam geografi fisik, geografi sosial, teknik geografi, dan geografi regional sebagai cabang integratif."
+  },
+  {
+   "term": "Ruang dan tempat",
+   "en": "Space and place",
+   "def": "Ruang adalah kontinum lokasi yang dapat diukur, sedangkan tempat adalah ruang yang telah bermakna bagi manusia melalui pengalaman dan identitas."
+  },
+  {
+   "term": "Lanskap",
+   "en": "Landscape",
+   "def": "Wajah permukaan bumi yang dapat diamati, hasil interaksi elemen fisik dan budaya, dan menjadi objek utama observasi geografis."
+  },
+  {
+   "term": "Lokasi dan sebaran",
+   "en": "Location and distribution",
+   "def": "Lokasi menunjuk posisi fenomena (mutlak atau relatif), sedangkan sebaran (distribution) menggambarkan susunan kumpulan fenomena di ruang."
+  },
+  {
+   "term": "Sintesis geografis",
+   "en": "Geographic synthesis",
+   "def": "Kemampuan menggabungkan bukti fisik, sosial, dan teknik menjadi penjelasan keruangan yang utuh dan koheren."
+  }
+ ],
+ "theoriesId": [
+  "Model empat tradisi Pattison (1964): membingkai geografi sebagai kesatuan tradisi keruangan, studi kawasan, ilmu kebumian, dan manusia-lingkungan yang tetap menjadi rujukan kurikulum.",
+  "Determinisme lingkungan versus possibilisme: dua posisi klasik tentang seberapa kuat lingkungan menentukan tindakan manusia yang hingga kini membentuk diskursus geografi.",
+  "Geografi sebagai ilmu jembatan (chorological science): pandangan bahwa kekuatan geografi terletak pada penyatuan pengetahuan antarbidang melalui ruang dan wilayah.",
+  "Paradigma ilmu spasial (spatial science): penekanan pada pencarian pola dan hukum keruangan yang dapat digeneralisasi di berbagai wilayah."
+ ],
+ "applicationsId": [
+  "Layanan informasi geospasial dalam operasi BIG dan BPS, misalnya peta dasar dan pemetaan statistik.",
+  "Analisis risiko bencana untuk BNPB dan BPBD, termasuk pemetaan rawan dan rencana kontingensi.",
+  "Dukungan analitis perencanaan ruang pada instansi Bappeda dari level nasional sampai daerah.",
+  "Praktik konsultasi dampak lingkungan (AMDAL) di perusahaan konsultan dan regulator.",
+  "Pengajaran geografi di sekolah menengah dan pengembangan kurikulum."
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Karst Gunung Sewu sebagai laboratorium geografi terpadu",
+   "location": "Gunungkidul (Yogyakarta), Wonogiri (Jawa Tengah), Pacitan (Jawa Timur)",
+   "detail": "Karst Gunung Sewu, yang diakui UNESCO sebagai Global Geopark, memadukan bentang alam kerucut karst, bukit vertikal, sungai bawah tanah, dan permukiman yang adaptif terhadap kekeringan. Kawasan ini memperlihatkan cara geografi menyatukan geomorfologi, hidrologi, pariwisata, dan mata pencaharian lokal dalam satu analisis wilayah."
+  },
+  {
+   "title": "Ketimpangan sebaran penduduk Pulau Jawa",
+   "location": "Pulau Jawa (data BPS Sensus Penduduk)",
+   "detail": "Sebagian besar penduduk Indonesia terkonsentrasi di Pulau Jawa meskipun luasnya jauh lebih kecil dibandingkan kepulauan lain, sebuah pola yang terbaca jelas pada peta tematis BPS. Kasus ini menjadi contoh klasik penggunaan peta sebaran, isoritma kepadatan, dan kebijakan transmigrasi dalam diskusi geografi kependudukan Indonesia."
+  },
+  {
+   "title": "Interaksi manusia-lingkungan di lereng Merapi",
+   "location": "Sleman (Yogyakarta) dan Magelang (Jawa Tengah)",
+   "detail": "Masyarakat lereng Gunung Merapi hidup di antara manfaat lahan vulkanik yang subur dan ancaman erupsi serta lahar, sehingga pola permukimannya memperlihatkan trade-off klasik relasi manusia-lingkungan. Praktik pemantauan PVMBG dan zonasi rawan bencana di kawasan ini menunjukkan bagaimana pengetahuan geografis masuk ke sistem mitigasi nyata."
+  },
+  {
+   "title": "DAS Kapuas sebagai koridor ruang dan sumberdaya",
+   "location": "Kalimantan Barat",
+   "detail": "Sungai Kapuas, sungai terpanjang di Indonesia, menghubungkan pedalaman dengan pesisir dan menjadi poros transportasi, perikanan, serta pertanian di Kalimantan Barat. Analisisnya melatih mahasiswa melihat keterkaitan hulu-hilir (upstream-downstream), habitat gambut, dan jaringan kota di sepanjang aliran sungai."
+  }
+ ],
+ "internationalExample": "Megalopolis Boswash di pesisir timur Amerika Serikat, yang dipopulerkan Jean Gottmann (1961), adalah rangkaian kota dari Boston hingga Washington DC yang secara fungsional menyatu menjadi satu wilayah metropolitan raksasa. Contoh ini memperlihatkan bagaimana wilayah fungsional (functional region) dan koridor interaksi terbentuk lintas batas administratif, konsep yang relevan untuk membaca koridor urban Jakarta-Bandung atau gerbang kota di Indonesia.",
+ "topics": [
+  {
+   "topic_id": "A-01-T01",
+   "titleId": "Hakikat dan Lingkup Geografi",
+   "introId": "Topik pembuka ini menetapkan definisi, pertanyaan mendasar, dan kedudukan geografi di antara ilmu-ilmu lain sebelum mahasiswa memasuki struktur disiplin.",
+   "subtopics": [
+    {
+     "id": "A-01-T01-S01",
+     "titleId": "Etimologi dan definisi klasik (geo-graphein)",
+     "explanationId": "Kata geografi berasal dari bahasa Yunani geo (bumi) dan graphein (menulis atau menggambar), sehingga secara harfiah berarti deskripsi bumi. Definisi klasik ini berkembang menjadi rumusan modern: studi tentang sebaran fenomena di permukaan bumi beserta proses yang membentuknya. Mengenal akar etimologi membantu mahasiswa melihat kontinuitas antara tradisi deskriptif lama dan tradisi analitik masa kini.",
+     "misconception": "Banyak mahasiswa menyangka geografi hanya menghafal nama tempat dan ibu kota, padahal inti disiplin adalah analisis pola dan proses keruangan."
+    },
+    {
+     "id": "A-01-T01-S02",
+     "titleId": "Geografi sebagai ilmu keruangan yang integratif",
+     "explanationId": "Geografi tidak monopoli atas objek tertentu karena hampir semua fenomena memiliki lokasi; kekhasannya terletak pada cara pandang keruangan (spatial perspective). Sifat integratifnya tampak ketika satu isu, misalnya kekeringan di Gunungkidul, ditelaah dari sisi iklim, tanah, air tanah karst, dan keputusan ekonomi petani sekaligus. Posisi ini membuat geografi menjadi jembatan antara ilmu alam dan ilmu sosial.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T01-S03",
+     "titleId": "Pertanyaan mendasar: apa, di mana, mengapa, lalu apa",
+     "explanationId": "Penalaran geografis bergerak dari pertanyaan apa (identifikasi fenomena) dan di mana (lokasi dan sebaran), menuju mengapa (proses penyebab) dan lalu apa (makna atau implikasi bagi manusia). Urutan ini melatih mahasiswa berhenti pada deskripsi, lalu beranjak ke penjelasan dan preskripsi kebijakan. Latihan merumuskan keempat pertanyaan tersebut adalah kompetensi metodologis pertama seorang geograf.",
+     "misconception": "Kesalahan umum adalah berhenti pada tahap di mana (misalnya menyebut lokasi bencana) tanpa menjelaskan proses di balik pola tersebut."
+    },
+    {
+     "id": "A-01-T01-S04",
+     "titleId": "Hierarki skala dari lokal hingga global",
+     "explanationId": "Geografi bekerja pada rangkaian skala, dari titik observasi kampung sampai sistem global seperti perubahan iklim. Setiap skala memunculkan pola yang berbeda: masalah persaingan lahan terlihat tajam di tingkat desa, sementara ketimpangan antarpulau baru muncul pada skala nasional. Kemampuan menurunkan dan menaikkan skala (scale jumping) adalah keterampilan analitis yang menandai kematangan berpikir geografis.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T01-S05",
+     "titleId": "Geografi di antara ilmu alam dan ilmu sosial",
+     "explanationId": "Sebagai disiplin hibrida, geografi meminjam logika eksplanasi ilmu alam (proses fisik yang dapat diukur) sekaligus hermeneutik ilmu sosial (makna dan tindakan manusia). Kedudukan ini menuntut mahasiswa fasih membaca data kuantitatif maupun naratif kualitatif. Keunikan ini juga menjelaskan mengapa geografi sering menjadi rumah bagi isu lingkungan yang menuntut integrasi kedua kelompok ilmu.",
+     "misconception": "Sebagian mahasiswa mengira geografi murni ilmu sosial atau murni ilmu alam, sehingga menolak salah satu jenis metode padahal keduanya diperlukan."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T02",
+   "titleId": "Empat Tradisi Geografi",
+   "introId": "Model empat tradisi William Pattison (1964) memberi peta pengantar untuk memahami keanekaragaman geografi sebagai satu disiplin utuh.",
+   "subtopics": [
+    {
+     "id": "A-01-T02-S01",
+     "titleId": "Tradisi keruangan: geometri, lokasi, dan pergerakan",
+     "explanationId": "Tradisi keruangan (spatial tradition) menyoroti lokasi, jarak, arah, bentuk, dan pergerakan fenomena di ruang, berakar pada kartografi dan geometri. Ia menjawab pertanyaan seperti mengapa pasar-pasar berkembang pada jarak tertentu atau bagaimana jalur perdagangan mengikuti geometri kepulauan. Tradisi ini melahirkan analisis lokasi dan ilmu spasial modern.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T02-S02",
+     "titleId": "Tradisi studi kawasan: deskripsi dan sintesis regional",
+     "explanationId": "Tradisi area studies berfokus pada keunikan wilayah dan penggabungan seluruh aspek fisik serta budaya dalam potret kawasan (regional synthesis). Ia memandang wilayah bukan sekadar wadah fenomena, melainkan unit yang harus dipahami secara menyeluruh. Tradisi ini mewarisi cara kerja monografik yang masih hidup dalam perencanaan wilayah Indonesia.",
+     "misconception": "Mahasiswa sering menyangka studi kawasan hanya tur-deskripsi; padahal tradisi ini menuntut sintesis analitis yang menjelaskan keterkaitan antarelemen wilayah."
+    },
+    {
+     "id": "A-01-T02-S03",
+     "titleId": "Tradisi ilmu kebumian: akar geografi fisik",
+     "explanationId": "Tradisi earth science menautkan geografi dengan studi proses fisik bumi seperti geomorfologi, klimatologi, hidrologi, dan biogeografi. Ia memahami lanskap sebagai hasil kerja proses alam yang tunduk pada hukum fisik dan kimiawi. Tradisi ini menjadi fondasi bagi modul-modul geologi dan geografi fisik pada kurikulum Terra OS.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T02-S04",
+     "titleId": "Tradisi manusia-lingkungan: relasi manusia dan alam",
+     "explanationId": "Tradisi human-environment (man-land) mengkaji cara masyarakat menggunakan, mengubah, dan beradaptasi terhadap lingkungannya. Contoh khasnya adalah pola permukiman di dataran banjir atau lereng gunung api yang menunjukkan tawar-menawar antara peluang dan risiko. Tradisi ini menjadi titik tolak ekologi budaya, ekologi politik, dan studi keberlanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T02-S05",
+     "titleId": "Kritik dan pengembangan model Pattison 1964",
+     "explanationId": "Model Pattison dikritik karena terkesan menampilkan geografi sebagai kumpulan tradisi yang sejajar tanpa menunjukkan inti bersama, serta kurang menangkap perkembangan teknik geografi dan geografi kritis. Karena itu banyak kurikulum menambahkan cabang teknik (kartografi, GIS, penginderaan jauh) dan pendekatan kritis sebagai perluasan model. Mahasiswa perlu memandang model ini sebagai peta heuristik, bukan dogma.",
+     "misconception": "Kesalahan umum adalah menganggap empat tradisi sebagai pembagian bakdu, padahal satu penelitian geografi kerap memakai beberapa tradisi sekaligus."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T03",
+   "titleId": "Cabang-Cabang Geografi",
+   "introId": "Topik ini memetakan arsitektur internal geografi agar mahasiswa mengetahui pilihan spesialisasi yang tersedia dalam disiplin.",
+   "subtopics": [
+    {
+     "id": "A-01-T03-S01",
+     "titleId": "Subbidang geografi fisik: dari geomorfologi hingga biogeografi",
+     "explanationId": "Geografi fisik mencakup geomorfologi (bentuk lahan), klimatologi, hidrologi, pedologi (tanah), dan biogeografi (sebaran hayati). Setiap subbidang mengkaji subsistem bumi dengan proses dan skala waktu yang berbeda, dari guncangan badai harian sampai pergeseran garis pantai dalam ribuan tahun. Bersama-sama mereka menjelaskan lanskap Indonesia yang sangat bervariasi dari karst Gunung Sewu sampai pegunungan Papua.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T03-S02",
+     "titleId": "Subbidang geografi sosial: perkotaan, ekonomi, sosial",
+     "explanationId": "Geografi sosial (human geography) menelaah sebaran dan organisasi aktivitas manusia: geografi perkotaan membedah struktur kota, geografi ekonomi mempelajari lokasi produksi dan perdagangan, dan geografi sosial-budaya mengkaji sebaran kelompok serta praktik ruang sehari-hari. Pendekatan keruangan membuat topik ekonomi atau budaya tetap dianalisis melalui lokasi, jarak, dan wilayah. Bidang ini sangat relevan untuk merumuskan kebijakan tata kota dan pembangunan daerah di Indonesia.",
+     "misconception": "Banyak mahasiswa menyamakan geografi sosial dengan sosiologi; bedanya, geografi selalu menempatkan analisis pada lokasi, jarak, dan wilayah."
+    },
+    {
+     "id": "A-01-T03-S03",
+     "titleId": "Teknik geografi: kartografi, GIS, penginderaan jauh",
+     "explanationId": "Teknik geografi (geographic techniques) menyediakan alat kerja lintas cabang, meliputi kartografi, sistem informasi geografis (GIS), dan penginderaan jauh. Cabang ini mengubah data mentah menjadi peta, model keruangan, dan indikator yang dapat diverifikasi. Di Indonesia, kompetensi teknik menjadi daya saing utama geograf di industri geospasial dan lembaga seperti BIG.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T03-S04",
+     "titleId": "Geografi regional sebagai cabang integratif",
+     "explanationId": "Geografi regional berfungsi sebagai cabang yang menyatukan temuan geografi fisik, sosial, dan teknik menjadi potret wilayah yang utuh. Ia menghasilkan karya seperti monografi daerah dan profil kawasan yang dipakai dalam perencanaan. Kedudukan ini menjelaskan mengapa metode monografik tetap diajarkan meskipun teknik analisis terus berkembang.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T03-S05",
+     "titleId": "Bidang hibrida: geografi bahaya, medis, dan pariwisata",
+     "explanationId": "Bidang hibrida (hybrid fields) melintasi batas fisik-sosial: geografi bahaya menggabungkan pengetahuan proses alam dan perilaku masyarakat, geografi medis menelusuri sebaran penyakit terhadap lingkungan, dan geografi pariwisata menelaah ruang wisata dan mobilitas pengunjung. Kehadiran bidang ini membuktikan sifat geografi yang mudah menjalin kerja lintas disiplin. Di Indonesia, geografi bahaya tumbuh pesat seiring meningkatnya agenda pengurangan risiko bencana.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T04",
+   "titleId": "Geografi dalam Kurikulum Indonesia",
+   "introId": "Mahasiswa perlu memahami di mana dan bagaimana geografi diajarkan di Indonesia, dari sekolah menengah sampai pendidikan tinggi, agar dapat menempatkan studinya dalam konteks kebijakan pendidikan nasional.",
+   "subtopics": [
+    {
+     "id": "A-01-T04-S01",
+     "titleId": "Geografi dalam Kurikulum Merdeka jenjang menengah",
+     "explanationId": "Dalam Kurikulum Merdeka, materi geografi berperan membangun literasi keruangan peserta didik melalui capaian pembelajaran yang menekankan pemahaman wilayah, peta, dan isu lingkungan. Penataan berbasis kompetensi ini memberi ruang penggalian konteks lokal, misalnya bahaya bencana dan potensi sumberdaya daerah masing-masing. Bagi calon geograf, memahami kurikulum ini membantu menjelaskan jembatan antara pelajaran sekolah dan ilmu geografi akademik.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T04-S02",
+     "titleId": "Geografi sebagai peminatan pada SMA",
+     "explanationId": "Pada SMA, geografi dapat diambil sebagai mata pelajaran peminatan dalam kelompok IPS, memperdalam materi seperti geomorfologi dasar, demografi, dan analisis wilayah. Peminatan ini menjadi jalur masuk alami mahasiswa program studi geografi. Pengetahuan tentang struktur peminatan berguna bagi mahasiswa yang kelak mengajar atau merancang bahan ajar.",
+     "misconception": "Kesalahan umum menganggap materi SMA identik dengan isi kuliah; kurikulum S1 jauh lebih menuntut kemampuan analisis, data, dan metodologi."
+    },
+    {
+     "id": "A-01-T04-S03",
+     "titleId": "Struktur kurikulum S1 Geografi dan beban SKS",
+     "explanationId": "Kurikulum S1 Geografi di Indonesia lazim bergerak dari mata kuliah fondasi (pengantar, prinsip, data) menuju cabang fisik dan sosial, lalu teknik dan metodologi penelitian, ditutup skripsi, dengan total beban sekitar 144 SKS sesuai ketentuan pendidikan tinggi. Struktur ini meniru logika disiplin: pahami hakekatnya, kuasai subbidangnya, latih alat kerjanya, lalu produksi pengetahuan. Memahami peta kurikulum membantu mahasiswa merancang jalur spesialisasi sejak awal.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T04-S04",
+     "titleId": "Profil lulusan dan standar kompetensi KKNI",
+     "explanationId": "Kerangka Kualifikasi Nasional Indonesia (KKNI) menetapkan capaian lulusan Sarjana pada level 6, menuntut kemampuan menerapkan keahlian, mengambil keputusan berbasis analisis, dan bertanggung jawab atas pekerjaan mandiri. Profil lulusan geografi umumnya mencakup analisis geospasial, perencana wilayah, dan pendidik. Mencocokkan mata kuliah dengan profil lulusan membuat pembelajaran lebih terarah pada karier.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T04-S05",
+     "titleId": "Program pendidikan geografi (LPTK) untuk guru",
+     "explanationId": "Lembaga Pendidikan Tenaga Kependidikan (LPTK) menyelenggarakan program studi Pendidikan Geografi yang memadukan materi disiplin dengan pedagogi, perangkat pembelajaran, dan praktik mengajar. Jalur ini memasok guru geografi ke sekolah menengah seluruh Indonesia. Bagi mahasiswa disiplin geografi, memahami jalur LPTK memperjelas pilihan karier pendidikan beserta syarat profesionalnya seperti program pendidikan profesi guru.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T05",
+   "titleId": "Geografi dan Ilmu Lain",
+   "introId": "Kekuatan geografi sebagian besar berasal dari kemampuannya berdialog dengan disiplin tetangga; topik ini memetakan antarmuka utama tersebut.",
+   "subtopics": [
+    {
+     "id": "A-01-T05-S01",
+     "titleId": "Kaitan dengan ilmu sistem bumi dan geologi",
+     "explanationId": "Ilmu sistem bumi memandang bumi sebagai subsistem yang saling berinteraksi (litosfer, hidrosfer, atmosfer, biosfer), dan geografi fisik bekerja persis pada antarmuka subsistem tersebut. Dengan geologi, geografi berbagi objek seperti gunung api, gempa, dan bentang alam, namun geografi menambahkan dimensi ruang permukaan dan penghuninya. Kolaborasi ini nyata pada kajian bahaya bencana yang memerlukan data kebumian dan analisis masyarakat sekaligus.",
+     "misconception": "Mahasiswa sering menganggap geologi dan geografi fisik identik; geologi menelaah tubuh batuan dan sejarah bumi, sedangkan geografi fisik menekankan interaksi proses permukaan dengan ruang penghunian."
+    },
+    {
+     "id": "A-01-T05-S02",
+     "titleId": "Irisan dengan ekonomi dan ilmu regional",
+     "explanationId": "Teori lokasi (misalnya von Thunen dan Christaller) adalah titik temu geografi dengan ekonomi, yang kemudian berkembang menjadi ilmu regional (regional science) yang sangat kuantitatif. Geografi ekonomi menyumbang konteks spasial dan empiris wilayah nyata, sedangkan ekonomi menyumbang pemodelan formal. Gabungan keduanya dipakai dalam analisis ketimpangan antarwilayah dan pengembangan koridor ekonomi di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T05-S03",
+     "titleId": "Sosiologi, demografi, dan perilaku spasial",
+     "explanationId": "Sosiologi menyediakan konsep struktur sosial dan perilaku kolektif yang oleh geografi dimuat dalam kerangka keruangan, misalnya segregasi ruang kota. Demografi menyumbang metode analisis kependudukan (fertilitas, mortalitas, migrasi) yang menjadi bahan baku geografi penduduk. Studi migrasi internal di Indonesia, seperti urbanisasi menuju Jabodetabek, memperlihatkan fruktifikasi gabungan kedua disiplin.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T05-S04",
+     "titleId": "Jembatan dengan ekologi dan ilmu lingkungan",
+     "explanationId": "Ekologi memandang interaksi organisme dengan lingkungannya, dan geografi memperluas pandangan itu ke skala lanskap serta menambahkan aktor manusia dan kelembagaan. Ilmu lingkungan menuntut integrasi antarbidang sehingga geograf sering menjadi perumus kajian dampak lingkungan (AMDAL). Jembatan ini juga melahirkan bidang seperti ekologi politik dan studi keberlanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T05-S05",
+     "titleId": "Teknik geomatika dan teknologi informasi",
+     "explanationId": "Geomatika, yang mencakup pengukuran geodesi, pemetaan, dan pengelolaan data lokasi, menyediakan infrastruktur teknis bagi geografi modern. Geograf memakai keluarannya (peta dasar, data GNSS, citra satelit) sementara insinyur geomatika mengembangkan sistemnya. Pemahaman pembagian kerja ini membantu mahasiswa berkolaborasi efektif dengan lulusan teknik geodesi atau informatika pada proyek geospasial.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T06",
+   "titleId": "Ikhtisar Metode Geografis",
+   "introId": "Sebelum mendalami metode di mata kuliah lanjut, mahasiswa memperoleh pandangan menyeluruh atas kotak perkakas metodologis geografi.",
+   "subtopics": [
+    {
+     "id": "A-01-T06-S01",
+     "titleId": "Observasi lapangan dan interpretasi lanskap",
+     "explanationId": "Observasi lapangan adalah metode tertua geografi: geograf membaca lanskap seperti dokumen yang merekam proses fisik dan aktivitas manusia. Keterampilannya mencakup berjalan transek, mencatat pola penggunaan lahan, dan menandai lokasi pada peta dasar. Kemampuan ini menjadi pembeda geograf dari analis yang hanya bekerja dengan data sekunder.",
+     "misconception": "Kesalahan umum adalah mencatat tanpa kerangka, sehingga catatan lapangan tidak dapat diubah menjadi bukti analitis."
+    },
+    {
+     "id": "A-01-T06-S02",
+     "titleId": "Dasar kartografi dan membaca peta",
+     "explanationId": "Membaca peta menuntut penguasaan legenda, skala, arah utara, sistem koordinat, dan simbol tematik. Peta bukan gambar netral melainkan model yang menyaring kenyataan, sehingga pembaca kritis harus bertanya data apa yang dipilih, bagaimana klasifikasinya, dan siapa yang membuatnya. Keterampilan ini diperdalam pada modul data dan informasi geografis (A-05).",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T06-S03",
+     "titleId": "Penginderaan jauh dan citra udara",
+     "explanationId": "Penginderaan jauh (remote sensing) memperoleh informasi permukaan bumi dari sensor di pesawat atau satelit, menghasilkan citra untuk memantau tutupan lahan, kebakaran, dan perubahan kota. Keunggulannya adalah cakupan luas dan rekaman berulang waktu, sehingga cocok untuk negara kepulauan sebesar Indonesia. Analisis citra tetap memerlukan verifikasi lapangan (ground truthing) agar tidak salah tafsir.",
+     "misconception": "Banyak mahasiswa menganggap citra satelit adalah foto kenyataan yang tak perlu diverifikasi; sebenarnya interpretasi citra penuh kemungkinan kesalahan dan wajib dikalibrasi dengan data lapangan."
+    },
+    {
+     "id": "A-01-T06-S04",
+     "titleId": "Analisis data statistik dan spasial",
+     "explanationId": "Statistik deskriptif dan inferensial membantu geograf merangkum data sebaran, menguji hubungan antarvariabel, dan menghindari simpulan berlebihan. Analisis spasial menambahkan dimensi lokasi, misalnya pola klaster dan autocorrelation keruangan. Fondasi ini menjadi prasyarat modul berpikir spasial (A-04) dan analisis lanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T06-S05",
+     "titleId": "Metode kualitatif dan survei",
+     "explanationId": "Metode kualitatif, seperti wawancara mendalam dan observasi partisipatif, menggali makna, motivasi, dan pengetahuan lokal yang tidak tampak pada data angka. Survei terstruktur melengkapi dengan profil responden dan persepsi keruangan yang dapat dihitung. Dalam isu seperti relokasi pasca bencana di Indonesia, kombinasi kedua pendekatan menghasilkan gambaran yang lebih adil dan utuh.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-01-T07",
+   "titleId": "Karier bagi Geograf",
+   "introId": "Topik penutup ini menghubungkan pembelajaran dengan dunia kerja agar mahasiswa melihat arah profesional sejak semester awal.",
+   "subtopics": [
+    {
+     "id": "A-01-T07-S01",
+     "titleId": "GIS dan industri geospasial",
+     "explanationId": "Industri geospasial mencakup perusahaan pemetaan, penyedia layanan berbasis lokasi (location-based services), startup data, dan pengembang sistem informasi geografis. Geograf dengan kemampuan GIS, pemrosesan citra, dan analitik data sangat dicari di sektor ini. Pertumbuhan aplikasi berbasis lokasi di Indonesia membuka pasar kerja yang jauh lebih luas daripada sekadar biro pemetaan pemerintah.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T07-S02",
+     "titleId": "Instansi pemerintah: Bappeda, BIG, BPS, BNPB",
+     "explanationId": "Bappeda membutuhkan analisis wilayah untuk rencana pembangunan, BIG mengelola informasi geospasial nasional, BPS menyediakan data statistik, dan BNPB menangani kebencanaan; semuanya mempekerjakan geograf dengan peran berbeda. Pemahaman kelembagaan ini membantu mahasiswa memilih kompetensi yang sesuai, misalnya kartografi untuk BIG atau analisis risiko untuk BNPB. Dinas perencanaan daerah (Bappeda kabupaten/kota) menjadi pintu kerja di tingkat lokal.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T07-S03",
+     "titleId": "Konsultasi lingkungan dan praktik AMDAL",
+     "explanationId": "Kajian dampak lingkungan (AMDAL) di Indonesia mensyaratkan tim multidisiplin, dan geograf lazim mengisi komponen fisik serta sosial seperti kajian geomorfologi, hidrologi, atau dukungan sosial masyarakat. Karier konsultansi menuntut kemampuan menyusun dokumen teknis, berkomunikasi dengan pemangku kepentingan, dan bekerja sesuai regulasi. Bidang ini membuka peluang wiraswasta lembaga konsultan lingkungan.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T07-S04",
+     "titleId": "Lembaga penelitian dan perguruan tinggi",
+     "explanationId": "Jalur akademik meliputi asisten peneliti, lembaga penelitian pemerintah, dan pendidikan lanjutan S2-S3 untuk menjadi dosen atau peneliti. Tema penelitian geografi Indonesia yang berkembang mencakup risiko bencana, perubahan tutupan lahan, ketimpangan wilayah, dan kota berkelanjutan. Jalur ini cocok bagi mahasiswa yang menikmati penyelidikan dan penulisan ilmiah.",
+     "misconception": null
+    },
+    {
+     "id": "A-01-T07-S05",
+     "titleId": "Pengajaran geografi dan pengembangan kurikulum",
+     "explanationId": "Melalui jalur LPTK dan pendidikan profesi guru, geograf dapat menjadi pengajar geografi, pengembang perangkat pembelajaran, atau perancang kurikulum di dinas pendidikan dan penerbit buku. Pengembangan media seperti peta digital dan game edukasi keruangan membuka ruang inovasi. Peran guru geografi strategis karena ia membentuk literasi keruangan generasi baru di tengah isu lingkungan global.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Pembacaan atlas dan peta dasar Indonesia",
+   "task": "Gunakan atlas Indonesia untuk menjawab serangkaian tugas: tentukan koordinat tiga kota pesisir, baca garis isoritma kepadatan penduduk, dan tuliskan tiga pola sebaran yang Anda amati beserta satu dugaan penyebabnya."
+  },
+  {
+   "title": "Peta tematis sebaran penduduk Indonesia",
+   "task": "Unduh data jumlah penduduk per provinsi dari situs BPS, lalu buat peta koroplet sederhana (misalnya di QGIS atau sebagai tabel berkode warna) dan tulis komentar 200 kata tentang pola konsentrasi penduduk di Pulau Jawa."
+  },
+  {
+   "title": "Observasi spasial kawasan kampus",
+   "task": "Lakukan jalan transek 30 menit di sekitar kampus: petakan penggunaan lahan, arus pejalan, dan titik aktivitas ekonomi pada peta sketsa, kemudian uraikan dua pola (misalnya klaster warung di dekat gerbang) dan proses yang mungkin menjelaskannya."
+  },
+  {
+   "title": "Perbandingan kurikulum geografi",
+   "task": "Bandingkan capaian pembelajaran geografi pada Kurikulum Merdeka SMA dengan struktur mata kuliah program studi geografi di kampus Anda; buat tabel korelasi dan tuliskan dua kesenjangan persiapan mahasiswa baru."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan antara tradisi keruangan (spatial tradition) dan tradisi studi kawasan (area studies) beserta contoh pertanyaan penelitian khas masing-masing.",
+   "type": "konsep"
+  },
+  {
+   "q": "Analisislah mengapa Indonesia, sebagai negara kepulauan dengan aktivitas tektonik tinggi dan penduduk terkonsentrasi di Jawa, membutuhkan pendekatan geografis yang integratif dalam kebijakan tata ruang dan kebencanaan.",
+   "type": "esai"
+  },
+  {
+   "q": "Sebutkan tiga subbidang geografi fisik dan tiga subbidang geografi sosial, masing-masing dengan satu contoh topik penelitian di Indonesia.",
+   "type": "konsep"
+  },
+  {
+   "q": "Dengan data penduduk per provinsi dari BPS, hitung persentase penduduk yang tinggal di Pulau Jawa terhadap total nasional, lalu jelaskan dua implikasi keruangan dari angka tersebut.",
+   "type": "numerik"
+  },
+  {
+   "q": "Pilih satu lembaga Indonesia (misalnya BIG, BPS, BNPB, atau Bappeda) dan uraikan peran analisis keruangan dalam pekerjaannya serta kompetensi geograf yang paling dibutuhkan lembaga itu.",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Memperlakukan geografi sebagai hafalan nama tempat, bukan disiplin analisis pola, proses, dan makna keruangan.",
+  "Menganggap empat tradisi geografi sebagai bidang yang terpisah kaku, padahal satu kajian sering memadukan beberapa tradisi.",
+  "Menafsirkan pola tanpa memperhatikan skala sehingga kesimpulan global ditarik dari bukti yang hanya berlaku lokal.",
+  "Membaca peta tanpa memeriksa legenda, skala, tahun data, dan proyeksi, sehingga salah memahami informasi keruangan.",
+  "Menyamakan geografi fisik dengan geologi atau geografi sosial dengan sosiologi tanpa mengenali fokus keruangan yang menjadi ciri geografi."
+ ],
+ "conceptualSummary": "Geografi adalah ilmu integratif yang menjelaskan sebaran fenomena dan interaksi manusia-lingkungan melalui cara pandang keruangan. Empat tradisi Pattison (keruangan, studi kawasan, ilmu kebumian, manusia-lingkungan) memberi peta masuk ke cabang fisik, sosial, teknik, dan regional disiplin ini. Dalam konteks Indonesia yang kepulauan, tektonik aktif, dan berpenduduk timpang, cara pandang tersebut sangat relevan untuk kebijakan tata ruang dan kebencanaan. Mahasiswa perlu menguasai kotak perkakas metode dasar, dari observasi lapangan sampai statistik spasial, sambil memahami struktur kurikulum dan peta karier profesionalnya. Fondasi ini menyiapkan jalur pembelajaran lanjutan menuju analisis keruangan, data geografis, dan studi interdisipliner.",
+ "textbooks": [
+  "Getis, A., Getis, J., & Fellmann, J. D. (2018). Introduction to Geography (15th ed.). McGraw-Hill Education.",
+  "Haggett, P. (2001). Geography: A Global Synthesis. Prentice Hall.",
+  "Dahlman, C. T., & Renwick, W. H. (2018). Introduction to Geography: People, Places, and Environment. Pearson.",
+  "de Blij, H. J. (2012). Why Geography Matters: More Than Ever. Oxford University Press.",
+  "Sumaatmadja, S. (1981). Studi Geografi: Suatu Pendekatan dan Analisis Keruangan. Penerbit ITB."
+ ],
+ "software": [
+  "Google Earth Pro",
+  "QGIS (introductory)",
+  "Microsoft Excel",
+  "ArcGIS Online"
+ ],
+ "competenciesId": [
+  "Menjelaskan lingkup geografi beserta empat tradisinya secara akurat.",
+  "Memetakan cabang dan bidang keilmuan geografi beserta metodenya.",
+  "Mengaitkan geografi dengan kebijakan kurikulum Indonesia, dari menengah sampai perguruan tinggi.",
+  "Menganalisis keterkaitan antardisiplin yang menyusuri geografi.",
+  "Mengevaluasi jalur karier dan peran profesional geograf di lembaga Indonesia."
+ ],
+ "finalCompetency": "Mahasiswa mampu menjelaskan hakikat, tradisi, cabang, dan relevansi geografi dalam konteks Indonesia, serta merancang langkah awal pengembangan kompetensi keruangan untuk karier profesionalnya."
+}

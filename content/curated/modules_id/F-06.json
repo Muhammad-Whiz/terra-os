@@ -1,0 +1,349 @@
+{
+  "code": "F-06",
+  "title": "Network Analysis (Analisis Jaringan)",
+  "nameId": "Analisis Jaringan",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Pergerakan terjadi di atas jaringan, dan mata kuliah ini mengajarkan pemodelan serta analisisnya. Materi dibuka dengan struktur data jaringan (edge, node, bobot), graf berarah, larangan belok, dan aturan membangun dataset jalan yang dapat dirutekan. Algoritme jalur terpendek (Dijkstra, A*) dipelajari secara konseptual dan komputasional dengan membedakan biaya jarak dan waktu tempuh. Operasi inti SIG jaringan disusul berupa analisis area layanan, fasilitas terdekat, dan matriks biaya asal-tujuan, yang melanjutkan ke pemodelan lokasi-alokasi dengan formulasi p-median dan coverage. Pemodelan jaringan transportasi mencakup atribut kecepatan dan kapasitas, jaringan transportasi publik dan multimodal, serta realitas Indonesia seperti koneksi feri antarpulau. Aplikasi menekankan logistik, perencanaan evakuasi, dan akses kesehatan, termasuk kemacetan Jakarta dan aksesibilitas antarpulau, disertai layanan perutean web seperti OSRM.",
+  "deepIntroduction": "Jarak garis lurus yang dipakai analisis buffer sering tidak menggambarkan perjalanan nyata: sungai, pemisah lajur, larangan belok, dan jalan searah mengubah waktu tempuh secara drastis. Analisis jaringan menghadirkan realitas itu dengan memodelkan ruang pergerakan sebagai graf yang terdiri dari node, edge, dan bobot biaya. Mata kuliah ini membangun keterampilan dari akar: menata topologi jalan agar benar-benar dapat dirutekan, menetapkan arah dan larangan belok, lalu menghitung jalur terpendek dengan algoritme Dijkstra dan A* yang dipelajari sekaligus secara intuisi dan pelaksanaan komputer. Perbedaan biaya jarak dan biaya waktu, serta atribut kecepatan per kelas jalan, ditegaskan karena hasil analisis layanan bergantung penuh pada pilihan biaya.\n\nDi atas fondasi itu, mahasiswa menjalankan operasi inti: area layanan di sekitar fasilitas, penetapan fasilitas terdekat untuk permintaan, dan matriks biaya asal-tujuan yang menjadi bahan model lokasi-alokasi seperti p-median dan coverage untuk merencanakan lokasi baru. Konteks Indonesia menuntut perhatian khusus pada jaringan antarpulau: koneksi feri seperti lintasan Merak ke Bakauheni menyatukan segmen darat dan laut dalam satu perhitungan rute, sementara kemacetan Jakarta menunjukkan pentingnya data kecepatan waktu nyata. Praktik memakai pgRouting di PostgreSQL, Network Analyst, NetworkX, dan mesin rute OSRM berbasis data OpenStreetMap. Tugas aplikasi meliputi jalur evakuasi kota pesisir, cakupan rujukan rumah sakit di kabupaten, dan routing logistik antarpulau, sehingga lulusan mampu menilai aksesibilitas dan pemerataan layanan dengan ukuran jaringan yang sah.",
+  "objectivesId": [
+    "Membangun dan memvalidasi dataset jaringan yang dapat dirutekan",
+    "Menjelaskan dan menerapkan algoritme Dijkstra dan A*",
+    "Menghasilkan area layanan, fasilitas terdekat, dan matriks OD",
+    "Menyusun model lokasi-alokasi untuk perencanaan fasilitas",
+    "Menganalisis aksesibilitas dalam konteks transportasi Indonesia"
+  ],
+  "prerequisitesId": [
+    "Analisis Spasial (Spatial Analysis)",
+    "Model Data Spasial (Spatial Data Models)"
+  ],
+  "conceptsId": [
+    {"term": "Edge, node, dan bobot", "en": "edge, node, weight", "def": "Elemen dasar graf jaringan: node sebagai persimpangan, edge sebagai segmen pergerakan, dan bobot sebagai biaya menelusuri edge seperti jarak atau waktu."},
+    {"term": "Algoritme Dijkstra", "en": "Dijkstra algorithm", "def": "Algoritme klasik pencarian jalur terpendek yang menjamin hasil optimal pada graf berbobot non-negatif dengan memperluas node dari biaya terkecil."},
+    {"term": "Pencarian A*", "en": "A* search", "def": "Varian Dijkstra dengan fungsi heuristik seperti jarak garis lurus ke tujuan yang memangkas wilayah pencarian sehingga lebih cepat pada jaringan besar."},
+    {"term": "Area layanan", "en": "service area", "def": "Wilayah yang dapat dicapai dari fasilitas dalam batas biaya tertentu di sepanjang jaringan, menggantikan buffer lingkaran yang tidak realistis."},
+    {"term": "Matriks biaya OD", "en": "OD cost matrix", "def": "Tabel biaya perjalanan dari setiap asal ke setiap tujuan di jaringan yang menjadi bahan analisis aksesibilitas dan lokasi-alokasi."},
+    {"term": "Lokasi-alokasi", "en": "location-allocation", "def": "Model pemilihan lokasi fasilitas yang meminimumkan biaya layanan atau memaksimalkan cakupan terhadap permintaan yang tersebar."},
+    {"term": "Indeks aksesibilitas", "en": "accessibility index", "def": "Ukuran kemudahan mencapai layanan, misalnya rerata waktu tempuh ke fasilitas terdekat atau jumlah layanan yang dapat dicapai dalam batas waktu."},
+    {"term": "pgRouting", "en": "pgRouting", "def": "Ekstensi PostgreSQL/PostGIS yang menyediakan fungsi perutean seperti Dijkstra langsung di atas basis data jaringan."},
+    {"term": "Larangan belok", "en": "turn restriction", "def": "Aturan yang melarang perpindahan antar edge tertentu pada persimpangan agar rute yang dihasilkan mengikuti aturan lalu lintas."},
+    {"term": "Impedance", "en": "impedance", "def": "Biaya penelusuran pada jaringan, bisa berupa jarak, waktu tempuh, atau biaya uang, yang ditetapkan per edge dan menjadi dasar seluruh perhitungan."}
+  ],
+  "theoriesId": [
+    "Teori graf: jaringan dirumuskan sebagai himpunan node dan edge berbobot sehingga sifat konektivitas dan jalur dapat dianalisis secara formal.",
+    "Teori lokasi p-median: fasilitas terbaik dipilih pada lokasi yang meminimumkan total biaya bergerak permintaan menuju fasilitas terdekatnya.",
+    "Geografi waktu Hagerstrand: pergerakan manusia dibatasi oleh ruang dan waktu serta kendala kegiatan, memberi landasan konseptual analisis aksesibilitas.",
+    "Prinsip optimalitas jalur terpendek: setiap segmen dari jalur terpendek juga merupakan jalur terpendek antara ujungnya, menjadi dasar pembuktian dan implementasi algoritme."
+  ],
+  "applicationsId": [
+    "Perencanaan jalur evakuasi untuk kota-kota pesisir",
+    "Cakupan rujukan rumah sakit di tingkat kabupaten",
+    "Routing logistik barang antarpulau",
+    "Optimasi rute antar jemput sekolah",
+    "Studi mitigasi lalu lintas di kawasan kemacetan"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Jaringan multimodal TransJakarta",
+      "location": "Jakarta",
+      "detail": "Koridor TransJakarta, penyambung antar koridor, dan perjalanan berjalan kaki menuju halte membentuk jaringan multimodal yang dapat dimodelkan untuk analisis aksesibilitas penduduk terhadap layanan transportasi publik. Analisis waktu tempuh pintu-ke-pintu memberi ukuran yang lebih jujur daripada jarak garis lurus ke halte. Kasus ini memperkenalkan pemodelan moda ganda pada satu graf."
+    },
+    {
+      "title": "Lintasan feri Merak-Bakauheni dalam routing antarpulau",
+      "location": "Selat Sunda, antara Sumatera dan Jawa",
+      "detail": "Rute logistik dari Jawa ke Sumatera melintasi segmen darat, penyeberangan feri Merak ke Bakauheni, dan segmen darat berikutnya. Pemodelan jaringan menggabungkan ketiganya dengan waktu tunggu feri sebagai biaya tambahan sehingga estimasi waktu pengiriman lebih realistis. Contoh ini khas Indonesia sebagai negara kepulauan."
+    },
+    {
+      "title": "Cakupan rujukan rumah sakit di kabupaten",
+      "location": "Kabupaten/kota, layanan rujukan Kemenkes dan dinas kesehatan",
+      "detail": "Matriks OD dari puskesmas ke rumah sakit rujukan menghasilkan peta waktu tempuh rujukan yang menjadi dasar menilai wilayah dengan waktu rujukan panjang. Hasil ini mendukung penentuan lokasi rumah sakit baru dan pengaturan sistem rujukan. Latihan lab meniru alur ini dengan data jaringan daerah."
+    },
+    {
+      "title": "Jalur evakuasi tsunami kota pesisir Padang",
+      "location": "Padang, Sumatera Barat",
+      "detail": "Kota Padang adalah salah satu kota pesisir yang mengembangkan rencana evakuasi tsunami dengan jalur dan titik kumpul yang ditetapkan berbasis studi pemodelan. Analisis jaringan menghitung waktu tempuh penduduk dari zona rawan menuju titik aman di sepanjang jaringan jalan. Hasilnya menopang latihan evakuasi dan penataan rambu evakuasi."
+    }
+  ],
+  "internationalExample": "Algoritme Dijkstra dirumuskan Edsger W. Dijkstra pada akhir 1950-an di Belanda dan kini menjadi mesin perutean di hampir semua layanan navigasi dunia, termasuk mesin perutean terbuka OSRM yang berjalan di atas data OpenStreetMap global. Kisahnya yang terinspirasi saat berpikir di kafe Amsterdam menjadi pengingat bahwa algoritme elegan dapat mengubah cara dunia bergerak.",
+  "topics": [
+    {
+      "topic_id": "network-data-structures",
+      "titleId": "Struktur Data Jaringan",
+      "introId": "Analisis jaringan yang benar dimulai dari dataset yang benar-benar dapat dirutekan.",
+      "subtopics": [
+        {
+          "id": "edges-nodes-and-weights",
+          "titleId": "Edge, node, dan bobot",
+          "explanationId": "Jaringan disusun dari node sebagai persimpangan dan edge sebagai segmen jalan yang menghubungkannya, dengan bobot menyatakan biaya seperti panjang atau waktu tempuh. Kualitas bobot menentukan kebenaran setiap hasil perutean. Mahasiswa memeriksa tabel atribut jaringan sebelum menganalisis.",
+          "misconception": "Umum menganggap semua garis jalan otomatis dapat dirutekan padahal tanpa topologi dan bobot yang benar hasil perutean tidak bermakna."
+        },
+        {
+          "id": "directed-versus-undirected-graphs",
+          "titleId": "Graf berarah versus tak berarah",
+          "explanationId": "Graf berarah menyatakan arah pergerakan yang diizinkan seperti jalan searah, sedangkan graf tak berarah mengizinkan dua arah. Pilihan arah mengubah hasil rute dan area layanan secara nyata. Jalan searah di pusat kota adalah contoh klasik yang sering terlewat saat membangun jaringan.",
+          "misconception": "Kesalahan umum membangun jaringan tanpa arah sehingga rute melanggar aturan jalan searah dan waktu tempuh menjadi terlalu pendek."
+        },
+        {
+          "id": "connectivity-and-topology-rules",
+          "titleId": "Konektivitas dan aturan topologi",
+          "explanationId": "Edge harus benar-benar bertemu di node agar konektivitas terbentuk, dan putus-putus kecil akibat digitisasi memecah jaringan tanpa terlihat. Aturan topologi diperiksa dengan pemeriksa jaringan sebelum analisis. Jaringan putus menghasilkan rute yang menghindari wilayah seolah tidak ada jalan.",
+          "misconception": "Sering dianggap jaringan yang terlihat nyambung secara visual pasti tersambung secara topologis padahal kesalahan senyap sangat umum."
+        },
+        {
+          "id": "turn-restrictions-and-one-way-streets",
+          "titleId": "Larangan belok dan jalan searah",
+          "explanationId": "Larangan belok dinyatakan sebagai relasi antar edge pada persimpangan, sedangkan arah jalan disimpan sebagai atribut arah edge. Keduanya membuat hasil rute sesuai aturan lalu lintas yang dipatuhi pengemudi. Data OpenStreetMap menyediakan informasi ini dan mahasiswa belajar membacanya.",
+          "misconception": null
+        },
+        {
+          "id": "building-routable-road-datasets",
+          "titleId": "Membangun dataset jalan yang dapat dirutekan",
+          "explanationId": "Proses membangun jaringan mencakup pembersihan geometri, snapping ujung garis, pemecahan pada persimpangan, penetapan arah, dan pengisian atribut biaya. Mahasiswa menjalankan seluruh alur pada subset jalan daerah dan memvalidasi dengan rute uji yang diketahui. Hasilnya adalah jaringan siap pakai untuk lab berikutnya.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "shortest-path-algorithms",
+      "titleId": "Algoritme Jalur Terpendek",
+      "introId": "Pemahaman algoritme membuat mahasiswa mengendalikan perangkat, bukan sekadar menjalankannya.",
+      "subtopics": [
+        {
+          "id": "dijkstra-algorithm-intuition",
+          "titleId": "Intuisi algoritme Dijkstra",
+          "explanationId": "Dijkstra menjaga daftar biaya terpendek sementara ke setiap node dan selalu memperluas node dengan biaya sementara terkecil hingga tujuan tercapai. Pada graf berbobot non-negatif hasilnya terjamin optimal. Intuisinya dilatih dengan simulasi manual pada graf kecil di kertas.",
+          "misconception": "Umum menganggap Dijkstra menghitung jalur ke satu tujuan padahal implementasi dasarnya menghitung jalur terpendek ke semua node sekaligus dari satu sumber."
+        },
+        {
+          "id": "a-and-heuristic-guidance",
+          "titleId": "A* dan bimbingan heuristik",
+          "explanationId": "A* menambahkan estimasi optimis berupa jarak garis lurus ke tujuan sehingga pencarian condong ke arah tujuan dan jauh lebih cepat pada jaringan besar. Keabsahan hasil bergantung pada heuristik yang tidak melebihi biaya nyata. Perbandingan Dijkstra dan A* diukur langsung pada lab.",
+          "misconception": null
+        },
+        {
+          "id": "cost-attributes-distance-versus-time",
+          "titleId": "Atribut biaya: jarak versus waktu",
+          "explanationId": "Biaya jarak menghasilkan rute terpendek, sedangkan biaya waktu menghasilkan rute tercepat dan keduanya sering berbeda karena kecepatan per kelas jalan berbeda. Pemilihan biaya harus mengikuti pertanyaan analisis, misalnya evakuasi memakai waktu. Lab menghitung keduanya pada jaringan yang sama untuk melihat selisihnya.",
+          "misconception": "Umum memakai jarak untuk semua analisis padahal untuk layanan darurat dan logistik biaya waktu jauh lebih relevan."
+        },
+        {
+          "id": "algorithm-complexity",
+          "titleId": "Kompleksitas algoritme",
+          "explanationId": "Efisiensi Dijkstra bergantung struktur data seperti antrian prioritas, dan perbedaan implementasi terasa nyata pada jaringan jutaan edge seperti data OSM Indonesia. Pemahaman kompleksitas membantu memilih mesin perutean yang tepat untuk skala pekerjaan. Pengukuran waktu di lab membuat konsep ini konkret.",
+          "misconception": null
+        },
+        {
+          "id": "interpreting-path-results",
+          "titleId": "Menafsirkan hasil jalur",
+          "explanationId": "Hasil rute mencakup urutan node, panjang, dan waktu tempuh yang harus divalidasi dengan pengetahuan lapangan. Rute yang aneh sering menandakan topologi rusak atau bobot salah, bukan keanehan algoritme. Mahasiswa dilatih menelusuri penyebab hasil yang tidak wajar sebelum menyerahkan hasil.",
+          "misconception": "Kesalahan umum menerima hasil rute tanpa validasi padahal rute tidak masuk akal justru menjadi alat diagnostik mutu jaringan."
+        }
+      ]
+    },
+    {
+      "topic_id": "service-area-and-closest-facility",
+      "titleId": "Area Layanan dan Fasilitas Terdekat",
+      "introId": "Operasi ini menggantikan buffer lingkaran dengan ukuran jangkauan yang mengikuti jalan nyata.",
+      "subtopics": [
+        {
+          "id": "service-area-polygon-generation",
+          "titleId": "Pembangunan poligon area layanan",
+          "explanationId": "Area layanan dihitung dengan menelusuri jaringan dari fasilitas hingga batas biaya tertentu, lalu dibangun poligon penutupnya. Bentuknya mengikuti jalan nyata dan berbeda jauh dari lingkaran buffer. Perbandingan buffer versus area layanan dilakukan pada kasus pemadam kebakaran.",
+          "misconception": "Umum menyajikan buffer lingkaran sebagai zona jangkauan padahal bentuk nyata jangkauan jalan bisa sangat berbeda dan menyesatkan kebijakan."
+        },
+        {
+          "id": "closest-facility-assignment",
+          "titleId": "Penetapan fasilitas terdekat",
+          "explanationId": "Analisis fasilitas terdekat menautkan setiap permintaan seperti titik kasus ke fasilitas yang dapat dicapai dengan biaya paling kecil. Hasilnya menjadi dasar pengaturan layanan dan estimasi beban fasilitas. Latihan memakai kasus kebakaran ke stasiun pemadam terdekat.",
+          "misconception": null
+        },
+        {
+          "id": "catchment-estimation",
+          "titleId": "Estimasi cakupan",
+          "explanationId": "Cakupan fasilitas diperkirakan dengan menyilangkan area layanan dengan data populasi per wilayah. Penduduk di dalam area layanan dihitung berbeda dengan yang di luar, dan hasilnya menjadi ukuran akses yang dapat dibandingkan antar daerah. Metode ini dipakai pada analisis rujukan kesehatan.",
+          "misconception": null
+        },
+        {
+          "id": "impedance-cutoffs",
+          "titleId": "Batas impedance",
+          "explanationId": "Batas impedance menetapkan biaya maksimum perjalanan yang masih dianggap terlayani, misalnya 10 menit ke puskesmas. Penetapan batas adalah keputusan kebijakan yang harus dinyatakan dan diuji pada beberapa nilai. Sensitivitas hasil terhadap batas dilaporkan bersama hasil utama.",
+          "misconception": "Umum memilih batas tanpa dasar kebijakan padahal nilai batas mengubah jumlah wilayah terlayani secara besar."
+        },
+        {
+          "id": "emergency-response-configuration",
+          "titleId": "Konfigurasi respons darurat",
+          "explanationId": "Analisis respons darurat memakai biaya waktu dengan kecepatan kendaraan darurat, memperhitungkan larangan belok, dan mengevaluasi waktu respon paling buruk, bukan hanya rerata. Hasilnya menjadi dasar penempatan stasiun baru. Studi kasus stasiun pemadam memperlihatkan langkah lengkapnya.",
+          "misconception": "Umum menilai layanan darurat dengan rerata saja padahal nilai terburuk di wilayah tepi lebih menentukan risiko."
+        }
+      ]
+    },
+    {
+      "topic_id": "od-matrix-and-location-allocation",
+      "titleId": "Matriks OD dan Lokasi-Alokasi",
+      "introId": "Topik ini naik dari perhitungan rute ke model perencanaan fasilitas.",
+      "subtopics": [
+        {
+          "id": "origin-destination-cost-matrices",
+          "titleId": "Matriks biaya asal-tujuan",
+          "explanationId": "Matriks OD menyimpan biaya perjalanan dari setiap asal ke setiap tujuan dan menjadi bahan baku analisis aksesibilitas serta lokasi-alokasi. Penghitungan efisien memanfaatkan mesin seperti pgRouting atau OSRM. Mahasiswa membangun matriks desa ke rumah sakit untuk kabupaten uji.",
+          "misconception": null
+        },
+        {
+          "id": "p-median-and-coverage-formulations",
+          "titleId": "Formulasi p-median dan coverage",
+          "explanationId": "P-median memilih sejumlah p fasilitas untuk meminimumkan total biaya bergerak permintaan, sedangkan formulasi coverage mengejar pemaksimalan permintaan yang terjangkau dalam batas waktu. Pilihan formulasi mengikuti tujuan layanan, dari efisiensi ke pemerataan. Keduanya dijalankan pada kasus puskesmas.",
+          "misconception": "Umum menganggap solusi minimum biaya pasti paling adil padahal formulasi coverage mengejar pemerataan dengan kompromi efisiensi."
+        },
+        {
+          "id": "capacity-constraints",
+          "titleId": "Kendala kapasitas",
+          "explanationId": "Fasilitas nyata memiliki kapasitas sehingga model menambahkan batas jumlah permintaan yang dapat dilayani tiap fasilitas. Kendala kapasitas mengubah solusi lokasi secara material dan lebih menggambarkan realitas layanan. Model kapasitas diuji pada kasus rujukan kesehatan.",
+          "misconception": null
+        },
+        {
+          "id": "candidate-facility-sets",
+          "titleId": "Himpunan kandidat fasilitas",
+          "explanationId": "Model lokasi-alokasi memilih dari kandidat yang tersedia, misalnya lahan siap bangun atau gedung eksisting, sehingga mutu himpunan kandidat menentukan mutu solusi. Kandidat disusun dari kriteria kebijakan dan data lahan. Latihan membahas cara menyusun kandidat secara jujur.",
+          "misconception": "Umum membatasi kandidat pada lokasi yang sudah dimiliki lembaga sehingga model hanya memutar keputusan lama."
+        },
+        {
+          "id": "evaluating-alternative-solutions",
+          "titleId": "Menilai solusi alternatif",
+          "explanationId": "Beberapa solusi dengan formulasi dan batas berbeda dibandingkan dari sisi biaya total, pemerataan, dan kepraktisan implementasi. Analisis sensitivitas menunjukkan seberapa kuat rekomendasi terhadap asumsi. Praktik ini melatih kewajiban menyajikan pilihan, bukan satu jawaban.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "transportation-network-modeling",
+      "titleId": "Pemodelan Jaringan Transportasi",
+      "introId": "Jaringan nyata memuat atribut kecepatan, moda, dan koneksi antarpulau yang khas Indonesia.",
+      "subtopics": [
+        {
+          "id": "speed-and-capacity-attributes",
+          "titleId": "Atribut kecepatan dan kapasitas",
+          "explanationId": "Kecepatan per kelas jalan menentukan biaya waktu, sedangkan kapasitas menjadi masukan untuk model arus. Atribut dapat berasal dari klasifikasi resmi, survei lapangan, atau data arus. Mahasiswa menjalankan survei kecepatan sederhana di lapangan sebagai bagian praktik.",
+          "misconception": "Kesalahan umum memakai kecepatan seragam untuk semua jalan sehingga waktu tempuh antar wilayah terdistorsi besar."
+        },
+        {
+          "id": "public-transport-and-multimodal-networks",
+          "titleId": "Jaringan transportasi publik dan multimodal",
+          "explanationId": "Perjalanan publik menyatukan moda: berjalan kaki ke halte, naik angkutan, dan berpindah jalur dengan biaya transisi. Pemodelan multimodal menambahkan edge khusus dan waktu menunggu sebagai biaya. Kasus TransJakarta menjadi laboratorium nyata topik ini.",
+          "misconception": null
+        },
+        {
+          "id": "traffic-data-integration",
+          "titleId": "Integrasi data lalu lintas",
+          "explanationId": "Data kecepatan waktu nyata dan riwayat arus memperbaiki biaya waktu sehingga estimasi lebih dekat dengan kondisi nyata. Integrasi membutuhkan pengelolaan waktu yang tepat karena biaya berubah per jam dan hari. Mahasiswa membandingkan rute dengan dan tanpa data arus pada kasus kemacetan Jakarta.",
+          "misconception": "Umum menganggap waktu tempuh statis padahal pada jam sibuk rute tercepat bisa berubah total."
+        },
+        {
+          "id": "indonesian-road-classification-data",
+          "titleId": "Data klasifikasi jalan Indonesia",
+          "explanationId": "Klasifikasi jalan nasional membedakan jalan nasional, provinsi, kabupaten, dan desa dengan fungsi serta standar berbeda. Atribut kelas ini menjadi dasar penugasan kecepatan dan prioritas analisis. Mahasiswa menyesuaikan jaringan daerah berdasarkan kelas jalan resmi.",
+          "misconception": null
+        },
+        {
+          "id": "island-and-ferry-network-connections",
+          "titleId": "Koneksi pulau dan jaringan feri",
+          "explanationId": "Perutean antarpulau memerlukan edge khusus untuk penyeberangan feri dengan biaya berupa waktu tempuh plus waktu tunggu jadwal. Tanpa penanganan ini rute akan menghindari laut atau memalsukan jembatan. Kasus Merak-Bakauheni dan koneksi antarpulau lain dibahas sebagai pola standar.",
+          "misconception": "Kesalahan umum menyambung pulau dengan garis langsung seolah jalan darat sehingga waktu tempuh logistik jauh lebih kecil dari nyata."
+        }
+      ]
+    },
+    {
+      "topic_id": "accessibility-and-applications",
+      "titleId": "Aksesibilitas dan Aplikasi",
+      "introId": "Topik penutup mengukur aksesibilitas dan menyandingkannya dengan kebijakan serta layanan web.",
+      "subtopics": [
+        {
+          "id": "accessibility-indices-to-facilities",
+          "titleId": "Indeks aksesibilitas ke fasilitas",
+          "explanationId": "Indeks akses dapat berupa waktu tempuh ke fasilitas terdekat, jumlah fasilitas dalam batas waktu, atau ukuran terbobot populasi. Pilihan indeks mengikuti pertanyaan kebijakan dan harus dilaporkan dengan definisi eksplisit. Mahasiswa menghitung dua indeks berbeda pada data yang sama untuk melihat perbedaan tafsir.",
+          "misconception": "Umum melaporkan indeks tanpa definisi sehingga pembaca tidak tahu satuan dan maknanya."
+        },
+        {
+          "id": "equity-analysis-of-service-access",
+          "titleId": "Analisis pemerataan akses layanan",
+          "explanationId": "Analisis pemerataan membandingkan akses antar kelompok wilayah dan kelompok penduduk untuk menemukan ketimpangan. Hasilnya menjadi bahan alokasi fasilitas baru dan program prioritas. Kasus akses kesehatan antar desa menunjukkan pola ketimpangan yang nyata.",
+          "misconception": "Umum menyamakan rerata yang baik dengan pemerataan padahal rerata bisa menyembunyikan wilayah paling terpencil."
+        },
+        {
+          "id": "inter-island-logistics-routing",
+          "titleId": "Routing logistik antarpulau",
+          "explanationId": "Routing logistik menghitung rute dan waktu tempuh dari pabrik ke pasar lintas pulau dengan memperhitungkan feri, jalan kelas berbeda, dan jam operasi terminal. Hasilnya menopang estimasi biaya distribusi yang jujur. Latihan menyusun rute produksi ke pasar dua pulau.",
+          "misconception": null
+        },
+        {
+          "id": "jakarta-congestion-and-evacuation-cases",
+          "titleId": "Kasus kemacetan dan evakuasi Jakarta",
+          "explanationId": "Kemacetan Jakarta memperlihatkan pentingnya biaya waktu dinamis, sementara rencana evakuasi memakai jaringan untuk menghitung waktu menuju titik aman pada kondisi terburuk. Kedua kasus dilatihkan dengan jaringan uji dan asumsi kecepatan yang terdokumentasi. Pembandingan rerata dan terburuk menegaskan perbedaan tujuan analisis.",
+          "misconception": "Umum memakai kecepatan bebas macet untuk analisis evakuasi padahal kondisi darurat justru penuh hambatan."
+        },
+        {
+          "id": "web-routing-services-osrm-and-google-directions",
+          "titleId": "Layanan perutean web: OSRM dan Google Directions",
+          "explanationId": "Layanan web seperti OSRM dan Google Directions menyediakan rute melalui API dengan kuota dan aturan penggunaan. OSRM dapat dijalankan mandiri di atas ekstrak OSM Indonesia sehingga cocok untuk pemrosesan massal. Mahasiswa memakai keduanya dan membandingkan hasil dengan pembahasan lisensi data.",
+          "misconception": "Umum memakai API komersial untuk pemrosesan massal tanpa memeriksa ketentuan penggunaan."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Membangun topologi jaringan yang dapat dirutekan",
+      "task": "Dari data jalan wilayah uji yang diberikan, bersihkan geometri, lakukan snapping dan pemecahan pada persimpangan, tetapkan arah untuk jalan searah, isi atribut kecepatan per kelas jalan, lalu jalankan tiga rute uji yang diketahui untuk memvalidasi jaringan. Serahkan laporan langkah dan bukti validasi."
+    },
+    {
+      "title": "Perhitungan jalur terpendek dengan Dijkstra",
+      "task": "Gunakan pgRouting atau NetworkX untuk menghitung jalur terpendek antara lima pasang titik pada jaringan Anda, jalankan dengan biaya jarak dan biaya waktu, bandingkan hasil keduanya, dan jelaskan mengapa rute tercepat berbeda dari rute terpendek pada minimal satu pasangan."
+    },
+    {
+      "title": "Analisis area layanan stasiun pemadam kebakaran",
+      "task": "Hitung area layanan waktu 5 dan 10 menit di sekitar stasiun pemadam dengan konfigurasi respons darurat, silangkan dengan poligon bangunan untuk mengestimasi cakupan, identifikasi wilayah di luar jangkauan, dan ajukan satu usulan lokasi stasiun baru dengan dasar analisis."
+    },
+    {
+      "title": "Matriks OD desa ke rumah sakit dan lokasi-alokasi",
+      "task": "Bangun matriks OD dari pusat desa ke rumah sakit rujukan dengan pgRouting, jalankan model p-median untuk memilih dua lokasi fasilitas baru dari himpunan kandidat, bandingkan solusi sebelum dan sesudah dari sisi rerata serta waktu tempuh terburuk, dan sajikan tabel perbandingan."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan elemen graf jaringan (node, edge, bobot) dan uraikan langkah membangun dataset jalan yang dapat dirutekan.", "type": "esai"},
+    {"q": "Apa perbedaan Dijkstra dan A* serta mengapa A* lebih cepat pada jaringan besar tanpa mengorbankan optimalitas?", "type": "konsep"},
+    {"q": "Mengapa area layanan berbasis jaringan lebih tepat daripada buffer lingkaran untuk analisis jangkauan layanan darurat?", "type": "konsep"},
+    {"q": "Suatu rute menempuh 27 km dengan kecepatan rerata 45 km per jam. Berapa waktu tempuh dalam menit?", "type": "numerik"},
+    {"q": "Uraikan cara memodelkan penyeberangan feri antarpulau dalam jaringan perutean dan risiko bila diabaikan.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Membangun jaringan tanpa memeriksa topologi sehingga jaringan putus-putus menghasilkan rute tidak wajar.",
+    "Mengabaikan arah jalan dan larangan belok sehingga hasil rute melanggar aturan lalu lintas nyata.",
+    "Memakai biaya jarak untuk pertanyaan yang seharusnya memakai biaya waktu seperti evakuasi.",
+    "Menyambung pulau dengan segmen darat palsu sehingga waktu tempuh antarpulau jauh lebih kecil dari nyata.",
+    "Menilai layanan darurat hanya dari rerata waktu tanpa melihat nilai terburuk di wilayah tepi."
+  ],
+  "conceptualSummary": "Analisis jaringan menyatakan pergerakan sebagaimana terjadi di lapangan: di atas graf yang terdiri dari node, edge, dan bobot yang jujur terhadap jarak, waktu, serta aturan lalu lintas. Algoritme Dijkstra dan A* menyediakan mesin perhitungan jalur terpendek yang optimal, sedangkan area layanan, fasilitas terdekat, dan matriks OD menerjemahkan mesin itu menjadi ukuran jangkauan dan akses. Model lokasi-alokasi seperti p-median naik satu tingkat menjadi perencanaan: memilih lokasi fasilitas baru dengan pertimbangan efisiensi dan pemerataan. Konteks Indonesia menuntut penanganan khas berupa kelas jalan, kemacetan kota, dan penyeberangan feri antarpulau yang menyatukan segmen darat dan laut. Mahasiswa yang menguasai materi ini mampu menilai aksesibilitas layanan secara sah dan menyarankan perbaikan yang dapat dipertanggungjawabkan.",
+  "textbooks": [
+    "Miller, H. J., & Shaw, S.-L. (2001). Geographic Information Systems for Transportation: Principles and Applications. Oxford University Press.",
+    "Ahuja, R. K., Magnanti, T. L., & Orlin, J. B. (1993). Network Flows: Theory, Algorithms, and Applications. Prentice Hall.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "De Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis: A Comprehensive Guide (6th ed.). Winchelsea Press."
+  ],
+  "software": [
+    "QGIS",
+    "PostGIS/pgRouting",
+    "ArcGIS Network Analyst",
+    "OSRM",
+    "NetworkX"
+  ],
+  "competenciesId": [
+    "Membangun jaringan yang dapat dirutekan dengan valid",
+    "Menjalankan dan menafsirkan analisis jalur terpendek",
+    "Menghasilkan area layanan dan matriks OD",
+    "Menyusun studi lokasi-alokasi",
+    "Menilai pemerataan akses dengan ukuran jaringan"
+  ],
+  "finalCompetency": "Mahasiswa mampu membangun jaringan transportasi yang dapat dirutekan dan menganalisis jalur, jangkauan, serta lokasi fasilitas untuk keputusan aksesibilitas yang berpihak pada realitas Indonesia."
+}

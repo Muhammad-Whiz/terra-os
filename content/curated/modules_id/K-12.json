@@ -1,0 +1,453 @@
+{
+ "code": "K-12",
+ "title": "Landscape Modeling (Pemodelan Lanskap)",
+ "nameId": "Pemodelan Lanskap",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini menguantifikasi relasi pola-proses yang membentuk lanskap dan biota di dalamnya. Mahasiswa menghitung metrik lanskap lanjut, mempelajari dinamika patch dan teori metapopulasi, serta memodelkan konektivitas dengan pendekatan berbasis graf, jalur biaya minimal, dan konsep Circuitscape. Pemodelan kesesuaian habitat dan distribusi spesies (MaxEnt, GLM/GAM) dilatih bersama simulasi skenario lanskap (konsep CLUE, Dinamica EGO), pemetaan jasa ekosistem dengan konsep InVEST, dan pengantar genetika lanskap. Aplikasi menghadapi tantangan Indonesia: fragmentasi hutan di Sumatra dan Kalimantan, perancangan koridor untuk gajah dan orangutan, serta ekologi mosaik agroforestri, yang mengaitkan analisis spasial dengan perencanaan konservasi dan kebijakan penggunaan lahan. Proyek semester mengintegrasikan metrik, pemodelan, dan data lapangan menjadi satu analisis konservasi.",
+ "deepIntroduction": "Ekologi lanskap menjelaskan bahwa penyusunan ruang (spatial arrangement) habitat menentukan proses ekologis: ukuran patch, jarak antar patch, dan bentuk tepian memengaruhi keberhasilan kolonisasi, kesinambungan populasi, dan kelangsungan spesies. Pemodelan lanskap menguantifikasi relasi ini melalui tiga keluarga instrumen: metrik lanskap yang mendeskripsikan pola, model konektivitas yang mengukur kemudahan pergerakan organisme melalui permukaan resistansi, dan model distribusi spesies yang memproyeksikan kesesuaian habitat dari pengamatan kehadiran. Di atasnya, simulasi perubahan lahan dan pemetaan jasa ekosistem memungkinkan analisis masa depan: bagaimana skenario kebijakan mengubah pola, konektivitas, dan layanan yang dihasilkan lanskap.\n\nKonteks Indonesia sangat penting: hutan hujan Sumatra dan Kalimantan mengalami fragmentasi berat akibat perkebunan dan pembukaan lahan, sementara spesies payung seperti gajah sumatera dan orangutan membutuhkan koridor pergerakan yang dirancang dari analisis konektivitas nyata, bukan sekadar buffer. Agroforest dan mosaik marga pedesaan Jawa dan Sumatra menyediakan contoh lanskap antropogenik yang mendukung keanekaragaman bila dikelola tepat. Mata kuliah ini melatih mahasiswa mengeksekusi rantai analisis lengkap, dari metrik Fragstats dan landscapemetrics, MaxEnt, Circuitscape, Dinamica EGO, hingga konsep InVEST, lalu merawat kaitan dengan kebijakan: RTRW, jaringan kawasan konservasi, dan skema PES. Proyek semester menjadikan mahasiswa mampu menghasilkan analisis konservasi yang dapat dipertahankan secara metodologis dan berguna bagi pengambil keputusan.",
+ "objectivesId": [
+  "Menguantifikasi pola lanskap dan relasinya dengan proses ekologis",
+  "Menghitung dan menafsirkan metrik lanskap tingkat lanjut",
+  "Memodelkan konektivitas dengan graf, jalur biaya minimal, dan teori sirkuit",
+  "Membangun model kesesuaian habitat dan distribusi spesies",
+  "Menyimulasikan skenario perubahan lahan dan memetakan jasa ekosistem",
+  "Merancang koridor konservasi untuk spesies unggulan Indonesia"
+ ],
+ "prerequisitesId": [
+  "Dasar ekologi lanskap",
+  "SIG",
+  "Statistika"
+ ],
+ "conceptsId": [
+  {
+   "term": "Metrik lanskap",
+   "en": "landscape metrics",
+   "def": "Indeks kuantitatif yang mendeskripsikan komposisi dan konfigurasi mosaik lahan, seperti kepadatan patch, ukuran patch rata-rata, dan indeks bentuk. Pemilihan metrik harus dipandu proses ekologis yang dianalisis."
+  },
+  {
+   "term": "Dinamika patch",
+   "en": "patch dynamics",
+   "def": "Pandangan bahwa lanskap terdiri dari patch yang muncul, berkembang, dan hilang melalui gangguan dan suksesi. Kerangka ini menjelaskan heterogenitas temporal lanskap terganggu."
+  },
+  {
+   "term": "Metapopulasi",
+   "en": "metapopulation",
+   "def": "Kumpulan populasi lokal yang saling terhubung oleh dispersi, dengan kepunahan lokal dan kolonisasi ulang sebagai proses utama. Modelnya memprediksi kelangsungan jangka panjang jaringan patch."
+  },
+  {
+   "term": "Jalur biaya minimal",
+   "en": "least-cost path",
+   "def": "Rute yang meminimalkan akumulasi biaya pergerakan melintasi permukaan resistansi dari sumber ke tujuan. Ia menjadi dasar perancangan koridor spesies pada analisis konektivitas."
+  },
+  {
+   "term": "Permukaan resistansi",
+   "en": "resistance surface",
+   "def": "Lapisan raster yang menyatakan biaya pergerakan tiap jenis tutupan bagi organisme target, dibangun dari literatur, telemetri, atau perilaku. Kualitasnya menentukan hasil analisis konektivitas."
+  },
+  {
+   "term": "MaxEnt",
+   "en": "MaxEnt (maximum entropy)",
+   "def": "Algoritma distribusi spesies yang bekerja hanya dengan data kehadiran dan variabel lingkungan, menghasilkan probabilitas kesesuaian yang diinterpretasi relatif. Ia lazim namun sensitif terhadap bias sampel dan pemilihan fitur."
+  },
+  {
+   "term": "Model distribusi spesies",
+   "en": "species distribution model (SDM)",
+   "def": "Model statistik atau mesin yang mengaitkan kehadiran spesies dengan variabel lingkungan untuk memproyeksikan kesesuaian habitat pada ruang dan waktu lain. Evaluasi dan transferabilitasnya menjadi kunci kredibilitas."
+  },
+  {
+   "term": "Jasa ekosistem",
+   "en": "ecosystem services",
+   "def": "Manfaat yang diperoleh manusia dari ekosistem, meliputi penyediaan, regulasi, pendukung, dan budaya. Pemetaannya menghubungkan ekologi lanskap dengan kebijakan ekonomi dan perencanaan."
+  },
+  {
+   "term": "InVEST",
+   "en": "InVEST (Integrated Valuation of Ecosystem Services and Tradeoffs)",
+   "def": "Paket model jasa ekosistem berbasis GIS yang menghasilkan peta pasokan dan skenario tradeoff, seperti penyimpanan karbon, hasil air, dan kualitas habitat. Ia dirancang untuk analisis kebijakan penggunaan lahan."
+  },
+  {
+   "term": "Genetika lanskap",
+   "en": "landscape genetics",
+   "def": "Bidang yang menghubungkan struktur genetik populasi dengan elemen lanskap seperti konektivitas dan resistansi, menggunakan data genetik plus analisis spasial. Ia menyediakan bukti konektivitas fungsional."
+  },
+  {
+   "term": "Fragmentasi",
+   "en": "fragmentation",
+   "def": "Proses terpecahnya habitat kontinu menjadi patch kecil yang terpisah, menurunkan luas inti dan konektivitas. Efeknya dianalisis bersama efek kehilangan habitat secara terpisah."
+  },
+  {
+   "term": "Ambang ekologis",
+   "en": "ecological threshold",
+   "def": "Titik pada gradasi kondisi lanskap di mana respons spesies atau proses berubah tajam dan nonlinear, misalnya persentase habitat di bawahnya populasi kolaps. Identifikasinya menjadi dasar ambang kebijakan perencanaan."
+  }
+ ],
+ "theoriesId": [
+  "Biogeografi pulau dan ekstensinya ke lanskap: jumlah spesies meningkat dengan luas area dan menurun dengan keterisolasian, dasar teoretis analisis patch dan perancangan kawasan konservasi.",
+  "Teori metapopulasi (Levins dan model incidence function): kelangsungan populasi dinilai dari keseimbangan kepunahan lokal dan kolonisasi antar patch, menjelaskan mengapa konektivitas menentukan keberlanjutan jaringan habitat.",
+  "Teori relasi pola-proses dan hierarki: pola pada suatu skala adalah jejak proses pada skala tertentu, sehingga analisis harus mendefinisikan skala pengamatan yang selaras dengan proses yang diuji.",
+  "Teori ceruk ekologis yang mendasari SDM: distribusi spesies dibatasi ceruk fundamental dan realisasi biotiknya, sehingga proyeksi ceruk dan distribusi harus dibedakan secara hati-hati.",
+  "Kerangka kaskade jasa ekosistem: struktur dan proses ekosistem menghasilkan fungsi, yang dihargai manusia menjadi jasa dan manfaat ekonomi, menjadi logika pemetaan jasa dan skema PES."
+ ],
+ "applicationsId": [
+  "Perancangan koridor konservasi gajah sumatera dan orangutan",
+  "Pemantauan fragmentasi hutan untuk REDD+ dan rencana tata ruang",
+  "Penilaian jasa ekosistem tata guna lahan daerah aliran sungai",
+  "Perancangan jaringan kawasan konservasi dan sabuk hijau"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Analisis fragmentasi hutan di Sumatra dan Kalimantan",
+   "location": "Riau, Jambi, Aceh, serta Kalimantan Tengah dan Timur",
+   "detail": "Konversi hutan menjadi perkebunan kelapa sawit dan lahan lain memecahkan hutan dataran rendah Sumatra dan Kalimantan menjadi mosaik patch yang terisolasi, yang dapat dianalisis dengan metrik lanskap dan efek mesh size efektif. Analisis fragmentasi menjadi dasar pemantauan REDD+ dan penapisan kebijakan tata ruang, misalnya menilai sisa hutan dataran rendah di Aceh yang terhubung dengan kawasan Leuser atau patch habitat terisolasi di Kalimantan Tengah yang menyimpan populasi orangutan kecil berisiko tinggi."
+  },
+  {
+   "title": "Perancangan koridor gajah sumatera",
+   "location": "Tesso Nilo (Riau) dan kawasan Bukit Barisan",
+   "detail": "Populasi gajah sumatera di kawasan seperti Tesso Nilo mengalami tekanan fragmentasi dan konflik manusia-gajah saat jalur pergerakan terputus oleh permukiman dan perkebunan. Analisis konektivitas dengan permukaan resistansi berbasis telemetri dan data konflik memetakan jalur biaya minimal dan bagian yang harus direstorasi, menjadi dasar koridor antar kawasan konservasi yang kemudian dikoordinasikan dengan perencanaan tata ruang dan mitra konservasi."
+  },
+  {
+   "title": "Konektivitas orangutan Kalimantan",
+   "location": "Kalimantan Tengah, Barat, dan Timur",
+   "detail": "Populasi orangutan di Kalimantan tersebar pada patch hutan yang terputus oleh jalan dan perkebunan, dan analisis konektivitas berbasis graf serta sirkuit menilai patch mana yang kritis sebagai stepping stone. Hasil analisis menjadi dasar rekomendasi restorasi koridor dan penanganan jalan yang menjadi hambatan dispersi, mendukung rencana aksi konservasi orangutan nasional serta konservasi di kawasan bergabung seperti Wehea dan Sangkulirang-Mangkalihat."
+  },
+  {
+   "title": "Ekologi mosaik agroforest dan desa marga di Sumatra",
+   "location": "Jambi, Lampung, dan Sumatra Selatan",
+   "detail": "Agroforest karet dan damar (misalnya mosaik damar Krui di Lampung) memperlihatkan lanskap antropogenik yang menyimpan keanekaragaman tinggi dan konektivitas bagi banyak spesies dibanding monokultur sawit. Analisis metrik dan SDM membandingkan mosaik agroforest dengan perkebunan monokultur untuk menunjukkan nilai konservasi sistem agroforestri, memberi dasar kebijakan pengakuan hutan masyarakat dan insentif PES."
+  }
+ ],
+ "internationalExample": "Konektivitas banjau Yellowstone-to-Yukon di Amerika Utara adalah program koridor internasional berskala ribuan kilometer yang memanfaatkan analisis konektivitas, model sirkuit, dan data telemetri untuk menjaga pergerakan grizzly, serigala, dan rusa, dengan anjuran perancangan lintasan fauna pada jalan. Program ini menjadi referensi internasional yang dipakai untuk membandingkan pendekatan koridor Indonesia seperti rencana koridor gajah dan orangutan.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Relasi pola dan proses",
+   "introId": "Topik ini menetapkan dasar teoretis ekologi lanskap: struktur, fungsi, dan perubahan lanskap, ketergantungan skala pola, dinamika gangguan, ambang ekologis, serta pengantar genetika lanskap.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Struktur, fungsi, dan perubahan lanskap",
+     "explanationId": "Struktur lanskap merujuk komposisi dan konfigurasi elemen, fungsi mengacu interaksi antar elemen (aliran organisme, materi, dan energi), dan perubahan adalah dinamika kedua hal tersebut sepanjang waktu. Kerangka ini menegaskan bahwa pola bukan sasaran akhir analisis melainkan variabel yang menjelaskan proses. Analisis lanskap yang bermakna selalu menyebutkan proses apa yang diuji oleh pola yang diukur.",
+     "misconception": "Mahasiswa menghitung metrik lanskap tanpa menyebut proses ekologis yang diuji, menghasilkan tumpukan indeks dekoratif yang tidak menjawab pertanyaan riset."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Ketergantungan skala pola spasial",
+     "explanationId": "Metrik lanskap berubah secara sistematis dengan resolusi data, ukuran unit analisis, dan luasan kajian, sehingga skala pengamatan adalah bagian dari definisi hasil. Praktiknya mencakup analisis multi-skala, deklarasi unit piksel dan extent, serta kehati-hatian membandingkan antar kajian dengan skala berbeda. Skala proses target (misalnya home range spesies) menjadi acuan memilih grain dan extent yang selaras.",
+     "misconception": "Kesalahan umum adalah membandingkan indeks fragmentasi antar kajian dengan resolusi peta berbeda tanpa menyadari perbedaan tersebut bisa lebih besar daripada perubahan riil lanskap."
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Rezim gangguan dan dinamika patch",
+     "explanationId": "Gangguan seperti kebakaran, pembalakan, dan banjir memiliki rezim (frekuensi, intensitas, ukuran) yang membentuk usia dan susunan patch, sementara suksesi memulihkan sebagian. Dinamika patch menjelaskan mengapa lanskap terganggu heterogen dan mengapa dinamika temporal harus ikut diukur, bukan snapshot tunggal. Pada lanskap terkelola manusia, rezim gangguan antropogenik menggantikan rezim alami yang bisa menggeser ambang keberlanjutan spesies.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Ambang ekologis dan efek konektivitas",
+     "explanationId": "Respons spesies terhadap kehilangan habitat dan konektivitas sering nonlinear: di bawah ambang persentase habitat tertentu, keberlangsungan populasi turun tajam dan efek fragmentasi mendominasi efek kehilangan luas. Identifikasi ambang dilakukan dengan regresi tersegmentasi atau model threshold pada data populasi atau kehadiran spesies. Untuk kebijakan, ambang ini menentukan sasaran minimum hutan dan konektivitas di tingkat RTRW atau master plan konservasi.",
+     "misconception": "Mahasiswa mengasumsikan respons spesies terhadap kehilangan habitat linear, padahal banyak sistem menunjukkan ambang yang membuat perbedaan kecil di sekitar ambang sangat krusial bagi kebijakan."
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Pengantar genetika lanskap",
+     "explanationId": "Genetika lanskap menguji konektivitas fungsional dengan membandingkan struktur genetik populasi (FST, kinship, allelic richness) terhadap elemen lanskap lewat analisis resistansi genetik dan korelasi dengan jalur biaya. Ia menyediakan bukti objektif apakah koridor benar-benar dipakai dan populasi terhubung, melebihi asumsi struktural analisis konektivitas. Di Indonesia, pendekatan ini diterapkan pada populasi orangutan, macan, dan primata endemik yang terfragmen.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Metrik lanskap lanjut",
+   "introId": "Topik ini melatih perhitungan dan interpretasi metrik lanskap lanjut, dari indeks kelas dan lanskap hingga analisis jendela bergerak dan ukuran mesh efektif, dengan disiplin menghindari redundansi.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Indeks tingkat kelas dan tingkat lanskap",
+     "explanationId": "Metrik dihitung pada tingkat kelas (per tipe tutupan, misalnya kepadatan patch hutan) dan tingkat lanskap (mosaik keseluruhan, misalnya shannon diversity), dan kedua tingkat menjawab pertanyaan berbeda. Indeks harus dipilih karena relevansi proses: kepadatan patch penting untuk dispersi, luas patch inti untuk spesies area-sensitive. Melaporkan dua tingkat dengan jumlah metrik kecil yang bermakna jauh lebih kuat daripada menghitung semua indeks yang tersedia.",
+     "misconception": "Mahasiswa menghitung puluhan metrik dan membacanya satu per satu tanpa kerangka proses, menghasilkan interpretasi yang bertentangan dan tidak dapat diuji."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Metrik tepi, inti, dan bentuk",
+     "explanationId": "Metrik tepi (edge density) menangkap efek zona interaksi antar habitat, metrik inti (core area) mengukur habitat yang jauh dari tepian yang berbeda mikroiklim dan predator, sedangkan indeks bentuk (shape index) menggambarkan kompleksitas perimeter. Untuk spesies hutan dalam seperti orangutan, luas inti lebih informatif daripada luas total karena efek tepian. Ketiganya bergantung jarak buffer tepian yang harus dideklarasikan berdasarkan spesies target.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Redundansi metrik dan interpretasi ekologis",
+     "explanationId": "Banyak metrik lanskap saling berkorelasi kuat karena menghitung sifat geometris yang serupa, dan analisis faktor atau korelasi menyusunnya menjadi kelompok informasi (komposisi, agregasi, bentuk). Praktik baik memilih satu perwakilan tiap kelompok yang paling terkait proses target, dengan justifikasi literatur. Redundansi yang diabaikan membuat multikolinearitas pada model yang memakai metrik sebagai prediktor.",
+     "misconception": "Kesalahan umum adalah memasukkan banyak metrik berkorelasi tinggi ke regresi SDM habitat tanpa pemeriksaan multikolinearitas, menghasilkan koefisien yang tidak stabil dan tidak dapat ditafsirkan."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Analisis jendela bergerak",
+     "explanationId": "Moving window menghitung metrik pada jendela lokal di sekitar tiap piksel, menghasilkan permukaan variabilitas pola yang mengungkap hotspot fragmentasi lokal dan gradasi lanskap. Ukuran jendela adalah keputusan skala yang harus selaras dengan proses (misalnya home range) dan diuji sensitivitasnya. Analisis ini memandu penentuan prioritas restorasi yang lebih tajam daripada statistik lanskap keseluruhan.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Effective mesh size dan indeks agregasi",
+     "explanationId": "Effective mesh size mengukur probabilitas dua titik acak terhubung tanpa hambatan, menjadi ukuran fragmentasi yang tidak sensitif terhadap ukuran unit referensi sehingga cocok untuk pembandingan antarwilayah dan antarwaktu. Indeks agregasi (AI) dan cohesion menangkap derajat saling menempel patch. Kombinasi metrik ini memberi ukuran fragmentasi yang kuat untuk pemantauan kebijakan seperti target REDD+ dan penapisan RTRW.",
+     "misconception": "Mahasiswa memakai jumlah patch dan luas patch rata-rata untuk membandingkan antarwilayah dengan luas berbeda, padahal metrik ini sensitif terhadap luas kajian dan mesh size efektif lebih tepat."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Metapopulasi dan pemodelan konektivitas",
+   "introId": "Topik ini membangun kemampuan memodelkan konektivitas struktural dan fungsional: teori metapopulasi, indeks graf, jalur biaya minimal, teori sirkuit Circuitscape, hingga perancangan stepping stone dan koridor.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Teori metapopulasi: kepunahan dan kolonisasi",
+     "explanationId": "Model metapopulasi Levins memodelkan fraksi patch terduduki sebagai keseimbangan kolonisasi dan kepunahan lokal, dan model incidence function (Hanski) menyertakan ketergantungan ukuran patch dan jarak. Implikasi praktisnya adalah prioritas konservasi: patch besar dan terhubung menstabilkan jaringan, sedangkan patch kecil terisolasi berisiko kepunahan lokal. Analisis metapopulasi memandu pemilihan patch yang harus dipertahankan dan yang bisa menjadi kandidat restorasi.",
+     "misconception": "Mahasiswa menganggap semua patch habitat setara dalam metapopulasi, padahal ukuran patch, kualitas, dan posisi dalam jaringan sangat menentukan perannya bagi kelangsungan populasi."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Indeks konektivitas berbasis graf",
+     "explanationId": "Pendekatan graf memodelkan patch sebagai node dan koneksinya sebagai edge berbobot jarak atau resistansi, dengan indeks integral seperti probability of connectivity (PC) dan integral index of connectivity (IIC) yang menilai kontribusi tiap patch (d, dIIC). Analisis node removal mengidentifikasi patch keystone yang kehilangannya meruntuhkan konektivitas jaringan. Metode ini transparan, fleksibel, dan standar dalam perencanaan konservasi modern.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Jalur biaya minimal dan permukaan resistansi",
+     "explanationId": "Least-cost path menemukan rute dengan akumulasi biaya minimum melalui permukaan resistansi yang diestimasi dari literatur pergerakan, telemetri, atau expert elicitation. Kelemahannya adalah kepekaan terhadap asumsi resistansi dan mengabaikan alternatif rute, sehingga best practice menyandingkannya dengan analisis sirkuit dan analisis sensitivitas bobot resistansi. Peta jalur menjadi dasar pemilihan lokasi koridor dan penanganan hambatan seperti jalan.",
+     "misconception": "Kesalahan umum adalah menetapkan bobot resistansi subjektif tanpa data atau uji sensitivitas, sehingga peta jalur minimal bergeser besar bila bobot diubah dan rekomendasi koridor menjadi rapuh."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Konsep konektivitas aliran arus Circuitscape",
+     "explanationId": "Teori sirkuit memodelkan pergerakan sebagai arus listrik pada permukaan resistansi, menghasilkan current density yang menandai koridor penting dan pinch point (bagian sempit dengan arus tinggi) yang kritis bagi konektivitas. Pendekatan ini menangkap pergerakan acak dan banyak jalur sekaligus, lebih realistis untuk spesies dengan dispersi luas. Kombinasi least-cost dan circuit menjadi standar modern perancangan koridor fauna.",
+     "misconception": "Mahasiswa menginterpretasikan current density tinggi sebagai jalur pasti dilalui, padahal ia menandai prioritas konektivitas kontribusi; validasi telemetri atau kamera tetap diperlukan."
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Stepping stone dan perancangan koridor",
+     "explanationId": "Perancangan koridor memilih antara koridor kontinu (jalur lebar menempel) dan stepping stone (patch antara yang dipertahankan atau direstorasi), bergantung biologi spesies dan kondisi lanskap. Desain menentukan lebar, lokasi hambatan seperti jalan yang butuh underpass, dan mekanisme pengelolaan lahan (kemitraan masyarakat, hutan lindung, koridor resmi). Prosesnya partisipatif dan terintegrasi dengan rencana tata ruang agar koridor tidak hanya analisis tetapi implementasi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Kesesuaian habitat dan distribusi spesies",
+   "introId": "Topik ini melatih alur SDM dari konsep ceruk hingga proyeksi perubahan iklim, mencakup MaxEnt, GLM/GAM, generasi pseudo-absence, bias sampel, dan proyeksi rentang masa depan.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Konsep ceruk dan alur kerja SDM",
+     "explanationId": "SDM memproyeksikan ceruk realisasi spesies dari data kehadiran dan variabel lingkungan (iklim, topografi, tutupan, antropogenik) dengan alur kerja standar: kurasi data, seleksi variabel, pemodelan, evaluasi, dan proyeksi. Pembedaan antara model ceruk dan model distribusi penting karena faktor biotik dan dispersi memengaruhi distribusi riil di luar kondisi lingkungan. Dokumentasi alur (data, versi, parameter) menjadi syarat replikasi dan publikasi.",
+     "misconception": "Mahasiswa menganggap output SDM sebagai peta kehadiran spesies yang pasti, padahal ia probabilitas kesesuaian kondisi lingkungan yang bergantung data pelatihan dan pemilihan variabel."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Pemodelan MaxEnt hanya-kehadiran",
+     "explanationId": "MaxEnt memanfaatkan data hanya-kehadiran yang banyak tersedia (kamera, citra pengamatan warga, herbarium) dengan pendekatan entropi maksimum dan fitur regulasi, menghasilkan peta kesesuaian relatif. Praktik baik mencakup background sampling yang selaras bias sampel, tuning fitur dan regularisasi, uji AUC dengan data independen, dan analisis jackknife kontribusi variabel. Interpretasi nilai output sebagai probabilitas absolut harus dihindari karena bersifat relatif.",
+     "misconception": "Kesalahan umum adalah membaca nilai MaxEnt sebagai probabilitas kehadiran absolut dan membandingkannya antar spesies, padahal skala output tergantung distribusi data dan tidak langsung dapat dibandingkan."
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Pendekatan GLM dan GAM",
+     "explanationId": "GLM dengan pilihan distribusi binomial dan fungsi link logistik menyediakan baseline interpretable, sedangkan GAM menangkap respons nonlinear dengan smoother sehingga cocok untuk relasi ceruk yang melengkung seperti suhu. Keduanya memungkinkan data absence nyata dan menghasilkan koefisien/smooth yang dapat diuji statistik. Praktik baik menyandingkan GLM/GAM dengan MaxEnt untuk menilai konsistensi temuan dan memakai seleksi variabel yang disiplin (VIF, AIC).",
+     "misconception": null
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Generasi pseudo-absence dan bias sampel",
+     "explanationId": "Karena data kehadiran sering dikumpulkan tidak acak (dekat jalan, kamera pada area berharapan), bias sampel harus diakui dan dikurangi dengan thinning spasial, background yang memperhatikan kemungkinan deteksi, atau pembobotan. Generasi pseudo-absence memengaruhi hasil SDM secara substansial, sehingga strateginya (radius, strata, target group) harus eksplisit dan diuji sensitivitasnya. Uji independen temporal/spasial lebih informatif daripada cross-validation acak untuk menilai ekstrapolasi.",
+     "misconception": "Mahasiswa membuat pseudo-absence acak pada seluruh area tanpa memperhatikan bias pencupan kehadiran, sehingga model menghukum area yang jarang disurvei dan menghasilkan bias yang terlihat sebagai kinerja tinggi."
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Proyeksi rentang perubahan iklim",
+     "explanationId": "Proyeksi SDM ke masa depan menggunakan layer iklim CMIP dan asumsi dispersi yang eksplisit (ceruk vs distribusi, dispersi unlimited, no dispersal, atau bridging), serta mengakui ketidakpastian antar GCM dan skenario emisi. Analisis perubahan rentang menilai area baru yang cocok (expansion), area yang hilang (contraction), dan area stabil yang menjadi prioritas konservasi. Proyeksi menjadi dasar strategi konservasi iklim seperti asistensi migrasi dan penentuan kawasan pelindung iklim refugia.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Simulasi skenario lanskap",
+   "introId": "Topik ini melatih pemodelan perubahan lahan dengan konsep CLUE dan Dinamica EGO, desain permintaan dan skenario, kalibrasi terhadap perubahan historis, serta simulasi front deforestasi.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Konsep model perubahan lahan CLUE",
+     "explanationId": "CLUE/CLUE-s memodelkan permintaan lahan pada tingkat regional dan alokasi spasial berbasis kesesuaian, konversi elastisitas, dan kebijakan lokasi, menghasilkan peta perubahan tahunan yang koheren dengan tuntutan permintaan. Keunikan CLUE adalah pemisahan permintaan (demand module) dari alokasi (allocation module), memudahkan pemasukan skenario kebijakan permintaan. Model ini banyak dipakai untuk analisis skenario kebijakan penggunaan lahan di daerah aliran sungai dan provinsi.",
+     "misconception": "Mahasiswa menganggap alokasi spasial CLUE menghasilkan prediksi lokasi pasti, padahal model ini alat uji skenario yang hasilnya bergantung asumsi permintaan, kesesuaian, dan elastisitas konversi."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Pemodelan transisi Dinamica EGO",
+     "explanationId": "Dinamica EGO menggunakan automata sel dengan transisi berbasis weights of evidence atau inferensi fuzzy dan algoritma alokasi yang mencakup ekspansi tepian, patching, dan corridors, memungkinkan pola perubahan realistis. Dinamika kalkulator transisi memudahkan penggunaan variabel pendorong seperti jarak jalan, permukiman, dan slope. Keunggulan praktisnya adalah fleksibilitas membuat skenario dan adanya mekanisme kalibrasi dinamis (pembobotan ulang transisi yang tidak cocok).",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Alokasi permintaan dan desain skenario",
+     "explanationId": "Skenario perubahan lahan menetapkan permintaan per kelas (misalnya luas sawit tambahan) dari proyeksi ekonomi, kebijakan moratorium, atau komitmen karbon, kemudian model mengalokasi permintaan secara spasial sesuai kesesuaian dan kendala. Desain skenario yang baik memisahkan permintaan (macro) dari proses alokasi (micro) agar kebijakan dapat diuji di kedua tingkat. Transparansi asumsi permintaan menjadi kunci kredibilitas skenario.",
+     "misconception": "Kesalahan umum adalah mengubah kebijakan hanya pada level permintaan tanpa mengubah pembatasan spasial (misalnya buffer kawasan hutan lindung), sehingga skenario kebijakan tidak benar-benar berbeda pada peta."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Kalibrasi terhadap perubahan historis",
+     "explanationId": "Kalibrasi model perubahan lahan dilakukan dengan menjalankan simulasi pada periode historis dan membandingkan hasilnya dengan peta riil menggunakan metrik pencocokan seperti figure of merit, kappa, dan analisis komponen perubahan. Uji validasi independen pada periode yang tidak dipakai kalibrasi menilai kemampuan ekstrapolasi. Tanpa kalibrasi disiplin, peta skenario tidak layak dipakai sebagai dasar kebijakan.",
+     "misconception": "Mahasiswa mengalibrasi hanya dari akurasi keseluruhan tinggi karena permanen, padahal kelas yang berubah sedikit bisa akuratnya rendah; pencocokan harus dilakukan pada piksel yang benar-benar berubah."
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Simulasi front deforestasi",
+     "explanationId": "Front deforestasi menjelaskan pola pembukaan hutan yang menyebar dari tepi jalan dan permukiman ke interior, dan simulasi dinamis yang mengandung mekanisme kopling antara aksesibilitas dan pembukaan mampu mereproduksi pola ini. Analisis front berguna untuk mengantisipasi area berisiko deforestasi berikutnya dan merancang kebijakan pra-emptif seperti penanganan jalan dan moratorium area rawan. Validasi pola front memerlukan data historis beberapa periode dan analisis anisotropi arah perluasan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Pemetaan jasa ekosistem",
+   "introId": "Topik ini membahas keluarga model InVEST, pemetaan jasa karbon, air, dan habitat, pemetaan pasokan-kebutuhan, penilaian berbasis skenario, serta konteks pembayaran jasa lingkungan (PES).",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Konsep keluarga model InVEST",
+     "explanationId": "InVEST menyediakan model jasa ekosistem berbasis GIS dengan tingkat kompleksitas berbeda, dari model sederhana berbasis tabel (carbon storage) hingga model proses (SWAT-like water yield dan nutrient retention), dirancang untuk analisis skenario cepat namun eksplisit asumsinya. Pemilihan model harus disesuaikan dengan pertanyaan kebijakan dan ketersediaan data, serta keputusan antara model biophysical dan model economic valuation harus terpisah jelas. InVEST memungkinkan pembandingan skenario tata guna lahan terhadap jasa secara konsisten.",
+     "misconception": "Mahasiswa menganggap output InVEST sebagai nilai ekonomi langsung, padahal sebagian besar modelnya menghasilkan pasokan biofisik yang monetisasi membutuhkan modul terpisah dengan asumsi harga dan preferensi."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Jasa karbon, hasil air, dan habitat",
+     "explanationId": "Jasa karbon dipetakan dari stok biomassa dan tanah per tipe tutupan, hasil air (water yield) dihitung dari neraca air dengan koefisien root depth dan efisiensi evapotranspirasi per kelas lahan, sedangkan kualitas habitat dinilai dari habitat yang tetap dan bobot ancaman jarak. Ketiganya menjadi jasa yang paling lazim dipakai dalam analisis kebijakan DAS dan REDD+. Ketelitian peta tutupan dan parameter biopisik lokal menentukan kredibilitas hasil, dan validasi terhadap data pengukuran lokal sangat dianjurkan.",
+     "misconception": "Kesalahan umum adalah memakai parameter z_max dan koefisien tanaman global tanpa penyesuaian lokal, sehingga peta hasil air bias dan tidak layak sebagai dasar keputusan air."
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Pemetaan pasokan dan kebutuhan jasa",
+     "explanationId": "Analisis pasokan-kebutuhan membandingkan pasokan jasa di lokasi produksi dengan kebutuhan populasi di lokasi pemanfaat, memperlihatkan area defisit, surplus, dan aliran jasa antarwilayah (service flow). Pemetaan ini memperkuat argumentasi konservasi upstream karena manfaatnya terhitung downstream. Metode kuantifikasi aliran memerlukan asumsi routing dan penanganan jasa yang tidak mudah dialirkan seperti budaya.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Penilaian jasa berbasis skenario",
+     "explanationId": "Penilaian jasa dilakukan dengan menyandingkan peta jasa pada skenario tata guna lahan (business as usual, konservasi, pembangunan intensif) dari model perubahan lahan, sehingga tradeoff antar jasa dan antar pemangku kepentingan terlihat eksplisit. Analisis tradeoff memandu pilihan kebijakan dengan menilai kompromi antara produksi (sawit, kayu) dan regulasi (karbon, air). Penyajian hasil per pemangku kepentingan dan per wilayah menaikkan keterpakaiannya dalam kebijakan.",
+     "misconception": "Mahasiswa menilai skenario hanya pada satu jasa (biasanya karbon), padahal tradeoff antar jasa dan distribusi antar pemangku kepentingan justru bagian kritis analisis kebijakan."
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Konteks pembayaran jasa ekosistem (PES)",
+     "explanationId": "PES mengaitkan pemetaan jasa dengan mekanisme insentif: penyedia jasa (masyarakat pengelola hutan, petani DAS) dibayar atas tindakan menjaga atau memperbaiki jasa, dengan kondisi tambahan (additionality), permanensi, dan kebocoran yang harus dianalisis. Desain PES yang baik menetapkan baseline, mekanisme verifikasi, dan struktur pembayaran yang realistis bagi masyarakat. Di Indonesia, konteksnya mencakup penataan ulang DAS, skema REDD+, dan pengembangan proyek karbon hutan masyarakat.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Aplikasi konservasi Indonesia",
+   "introId": "Topik penutup menerapkan seluruh perangkat pada kasus Indonesia: fragmentasi Sumatra-Kalimantan, koridor gajah dan orangutan, mosaik agroforest, penilaian jaringan kawasan konservasi, dan integrasi ke rencana tata ruang.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Analisis fragmentasi di Sumatra dan Kalimantan",
+     "explanationId": "Analisis fragmentasi pada hutan dataran rendah Sumatra dan Kalimantan mengukur perubahan mesh size efektif, luas inti, dan konektivitas antarpatch dari citra satelit multi-temporal, mengungkap pola degradasi yang berbeda antar provinsi. Temuan klasiknya adalah deforestasi terkonsentrasi di dekat jalan dan permukiman serta di area perlindungan lemah. Analisis menjadi dasar prioritas restorasi konektivitas dan penapisan kebijakan moratorium serta REDD+",
+     "misconception": "Mahasiswa melaporkan fragmentasi hanya dari kehilangan luas total, padahal pola terpecahnya habitat dan lokasi patch yang tersisa menentukan implikasi ekologis dan kebijakan yang berbeda."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Perancangan koridor gajah dan orangutan",
+     "explanationId": "Perancangan koridor spesies unggulan menyatukan permukaan resistansi berbasis data telemetri dan konflik, analisis least-cost dan sirkuit, validasi lapangan habitat, serta koordinasi tata ruang dan masyarakat lokal. Untuk gajah, koridor harus mengakomodasi pergerakan kawanan jarak jauh dan penanganan konflik; untuk orangutan, prioritas adalah menyambung patch hutan dataran rendah dan penanganan jalan. Keduanya menunjukkan bahwa analisis spasial hanya satu komponen dari implementasi koridor yang melibatkan kelembagaan dan masyarakat.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Mosaik agroforest dan keanekaragaman hayati",
+     "explanationId": "Mosaik agroforest (karet, damar, kebun campuran) menyediakan habitat tambahan, konektivitas antar sisa hutan, dan jasa polinasi, dengan keanekaragaman yang bergantung intensitas pengelolaan dan ketersediaan pohon besar. Analisis metrik dan SDM membandingkan mosaik agroforest dengan monokultur sawit untuk mengukur nilai konservasinya secara objektif. Temuan mendukung kebijakan pengakuan hutan masyarakat dan skema insentif yang menghargai lanskap agroforestri.",
+     "misconception": "Kesalahan umum adalah mengasumsikan semua lahan berpohon ekivalen habitat hutan, padahal struktur agroforest (spesies, usia, pengelolaan) menentukan kualitas habitat yang sangat bervariasi antar tipe."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Penilaian jaringan kawasan konservasi",
+     "explanationId": "Penilaian jaringan kawasan konservasi (taman nasional, cagar alam, hutan lindung) mengukur seberapa efektif jaringan melindungi habitat per spesies dan proses, dengan indeks representasi, konektivitas antar kawasan, dan gap analysis terhadap target keanekaragaman. Temuan lazimnya adalah kawasan besar terisolasi dan area habitat penting di luar sistem kawasan yang menjadi prioritas tambahan. Analisis ini memberi dasar perluasan atau penambahan kawasan dan koreksi pengelolaan tepian.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Integrasi dengan rencana tata ruang (RTRW, RDTR)",
+     "explanationId": "Agar analisis lanskap berdampak kebijakan, hasil konektivitas dan konservasi harus diterjemahkan ke instrumen tata ruang: RTRW kabupaten untuk koridor dan kawasan, RDTR untuk zonasi detail, serta dokumen rencana aksi keanekaragaman hayati. Tantangan implementasinya adalah hukum lahan, konflik penggunaan, dan keterbatasan sumber daya pengelolaan, sehingga rekomendasi analisis harus realistis dan melibatkan pemangku kepentingan sejak awal. Praktiknya memetakan rekomendasi analisis ke kelas zonasi dan lembaga yang bertanggung jawab secara eksplisit.",
+     "misconception": "Mahasiswa menganggap peta analisis otomatis menjadi rencana tata ruang, padahal perlu proses terjemahan ke instrumen hukum, negosiasi kelembagaan, dan penataan batas agar analisis berdampak riil."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Perhitungan metrik lanskap dan analisis jendela bergerak",
+   "task": "Gunakan Fragstats atau landscapemetrics pada peta tutupan lahan satu kabupaten Sumatra/Kalimantan, hitung metrik kelas dan lanskap terpilih (kepadatan patch, core area, mesh size efektif, agregasi), lakukan analisis moving window, dan tuliskan hotspot fragmentasi lokal serta interpretasi prosesnya."
+  },
+  {
+   "title": "Latihan SDM MaxEnt untuk satu spesies",
+   "task": "Kumpulkan data kehadiran satu spesies (dari GBIF atau data kamera tetap mitra), kurasi dan thinning, bangun MaxEnt dengan background yang menangani bias, tuning fitur dan regularisasi, evaluasi dengan uji independen, dan laporkan kontribusi variabel serta keterbatasan ekstrapolasi."
+  },
+  {
+   "title": "Analisis konektivitas Circuitscape untuk koridor fauna",
+   "task": "Bangun permukaan resistansi untuk satu spesies target dengan bobot dari literatur atau data telemetri, definisikan node patch habitat, jalankan Circuitscape untuk current density, identifikasi pinch point, bandingkan dengan least-cost path, dan tuliskan rekomendasi lokasi restorasi koridor berikut analisis sensitivitas bobot."
+  },
+  {
+   "title": "Simulasi skenario deforestasi dengan Dinamica EGO",
+   "task": "Kalibrasi transisi perubahan lahan pada periode historis dua waktu (figure of merit), buat dua skenario permintaan (BAU vs kebijakan moratorium), jalankan simulasi 10 tahun, dan laporkan perubahan fragmentasi serta jasa karbon hasil skenario dengan asumsi eksplisit."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan mengapa analisis lanskap harus menyeimbangkan komposisi dan konfigurasi mosaik, dan berikan contoh proses ekologis yang lebih ditentukan oleh konfigurasi.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan konektivitas struktural dan fungsional, dan metode analisis apa yang paling tepat untuk menguji konektivitas fungsional?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu patch habitat keystone dihapus dalam analisis graf: IIC jaringan turun dari 0,72 menjadi 0,31. Hitung dIIC patch tersebut dan jelaskan implikasinya untuk prioritas konservasi.",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang alur kerja SDM yang andal untuk satu spesies unggulan Indonesia dengan data hanya-kehadiran, mencakup penanganan bias sampel, generasi background, evaluasi, dan proyeksi iklim dengan asumsi dispersi yang jelas.",
+   "type": "esai"
+  },
+  {
+   "q": "Mengapa hasil analisis konektivitas dan konservasi harus diterjemahkan ke instrumen tata ruang (RTRW/RDTR) dan apa tantangan utama integrasinya?",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Menghitung puluhan metrik lanskap tanpa kerangka proses ekologis sehingga interpretasi tidak koheren dan tidak dapat diuji.",
+  "Menetapkan bobot permukaan resistansi tanpa data atau uji sensitivitas sehingga peta koridor bergeser besar bila asumsi berubah.",
+  "Memperlakukan output MaxEnt sebagai probabilitas kehadiran absolut dan membandingkan antar spesies tanpa peduli skala output relatif.",
+  "Mengalibrasi model perubahan lahan dengan akurasi keseluruhan yang didominasi piksel permanen, tanpa evaluasi pada piksel yang benar-benar berubah.",
+  "Mengasumsikan semua lahan berpohon setara habitat hutan padahal struktur agroforest dan monokultur sawit berbeda secara ekologis."
+ ],
+ "conceptualSummary": "Pemodelan lanskap menghubungkan pola ruang dengan proses ekologis melalui metrik lanskap, model konektivitas, dan SDM yang dibangun dan dievaluasi dengan disiplin skala, bias sampel, dan ketidakpastian. Teori metapopulasi dan graf konektivitas menjelaskan mengapa ukuran, posisi, dan keterhubungan patch menentukan kelangsungan populasi, sehingga analisis node removal dan sirkuit mengungkap patch keystone serta pinch point. Simulasi perubahan lahan dan pemetaan jasa ekosistem memungkinkan penilaian skenario kebijakan dengan tradeoff yang eksplisit. Aplikasi Indonesia pada fragmentasi Sumatra-Kalimantan, koridor gajah dan orangutan, mosaik agroforest, serta integrasi RTRW menunjukkan bahwa analisis spasial bermakna bila terhubung ke kelembagaan, masyarakat, dan instrumen tata ruang. Kompetensi intinya adalah menghasilkan analisis konservasi yang dapat direplikasi, divalidasi lapangan, dan dipertahankan di forum kebijakan.",
+ "textbooks": [
+  "Turner, M. G., Gardner, R. H., & O'Neill, R. V. (2001). Landscape Ecology in Theory and Practice: Pattern and Process. Springer.",
+  "Forman, R. T. T. (1995). Land Mosaics: The Ecology of Landscapes and Regions. Cambridge University Press.",
+  "Franklin, J. (2010). Mapping Species Distributions: Spatial Inference and Prediction. Cambridge University Press.",
+  "Gergel, S. E., & Turner, M. G. (Eds.). (2017). Learning Landscape Ecology (2nd ed.). Springer."
+ ],
+ "software": [
+  "Fragstats",
+  "MaxEnt",
+  "Circuitscape",
+  "Dinamica EGO",
+  "R (landscapemetrics)"
+ ],
+ "competenciesId": [
+  "Mengukur pola lanskap pada beberapa skala",
+  "Membangun SDM dan mengevaluasi transferabilitasnya",
+  "Memodelkan konektivitas struktural untuk perancangan koridor",
+  "Menyimulasikan skenario perubahan lahan",
+  "Memetakan dan menilai jasa ekosistem"
+ ],
+ "finalCompetency": "Mahasiswa mampu mengintegrasikan metrik lanskap, model konektivitas, SDM, simulasi perubahan lahan, dan pemetaan jasa ekosistem menjadi analisis konservasi yang teruji dan dapat diterapkan pada kebijakan tata ruang Indonesia."
+}

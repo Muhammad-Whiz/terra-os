@@ -1,0 +1,338 @@
+{
+ "nameId": "Prinsip, Konsep, dan Pendekatan Geografi",
+ "descriptionId": "Mata kuliah ini menyistematisasi prinsip, konsep inti, dan pendekatan analisis yang memberi identitas metodologis geografi. Mahasiswa mengkaji triad didaktik klasik Indonesia, yaitu prinsip penyebaran, prinsip korrelasi, dan prinsip deskripsi, bersama kanon konsep spasial internasional. Konsep lokasi, jarak, arah, wilayah, skala, ruang, tempat, lanskap, pergerakan, aksesibilitas, dan interaksi dilatih menjadi variabel analisis yang dapat dioperasionalkan. Mahasiswa belajar memilih pendekatan analisis spasial, ekologis, kompleks kewilayahan (regional complex), dinamika fisik, dan dinamika sosial sesuai sifat masalahnya. Perumusan pertanyaan geografis yang eksplisit (apa, di mana, mengapa, lalu apa) dilatih melalui studi kasus Indonesia tentang urbanisasi, pertanian perkebunan, dan risiko bencana pesisir.",
+ "deepIntroduction": "Geografi sering dikritik hanya menumpuk deskripsi; jawaban metodologisnya justru terletak pada disiplin prinsip dan konsep yang memandu setiap langkah analisis. Ketika mahasiswa berpindah dari menyebut lokasi ke menjelaskan pola, ia sedang menerapkan prinsip penyebaran dan korrelasi secara sadar; ketika ia memilih menelaah masalah dari sisi proses fisik atau dari sisi proses sosial, ia sedang memilih pendekatan. Mata kuliah ini membuat pilihan-pilihan itu eksplisit, terukur, dan dapat dipertanggungjawabkan dalam tulisan ilmiah. Inilah kursus yang mengubah geografi dari cara melihat menjadi cara berargumen.\n\nKonteks Indonesia memberi manfaat tambahan karena triad prinsip geografi (penyebaran, korrelasi, deskripsi) yang diajarkan di sini adalah warisan didaktik geografi Indonesia yang kental dalam buku teks nasional dan pelatihan guru. Mahasiswa akan membandingkannya dengan konsep spasial internasional (lokasi relatif, distance decay, kompleks kewilayahan) agar fasih di dua bahasa metodologi sekaligus: yang dipakai forum nasional dan yang dipakai literatur global. Studi kasus pertumbuhan kota Indonesia, perubahan lahan sawah dan kebun, serta risiko bencana pesisir menyediakan bahan latihan yang nyata dan bermakna. Setelah kursus ini, mahasiswa siap masuk berpikir spasial (A-04) dengan kerangka konsep yang sudah kokoh.",
+ "objectivesId": [
+  "Menerapkan prinsip penyebaran, korrelasi, dan deskripsi pada kasus nyata.",
+  "Mengoperasionalkan konsep-konsep inti geografi sebagai variabel analisis.",
+  "Memilih pendekatan analisis yang tepat untuk masalah geografis tertentu.",
+  "Merumuskan pertanyaan dan hipotesis geografis secara eksplisit dan teruji.",
+  "Menyusun penjelasan sintesis yang memadukan beberapa pendekatan sekaligus."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)"
+ ],
+ "conceptsId": [
+  {"term": "Sebaran", "en": "Distribution", "def": "Susunan fenomena di ruang yang dideskripsikan dengan kepadatan, pola (regular, acak, berklaster), dan konsentrasi lokasinya."},
+  {"term": "Korelasi", "en": "Correlation", "def": "Keterkaitan antara dua atau lebih fenomena sebaran yang menjadi dasar pencarian hubungan sebab-akibat keruangan."},
+  {"term": "Lokasi", "en": "Location", "def": "Posisi fenomena di ruang, baik mutlak (koordinat) maupun relatif (terhadap tempat lain dan jaringan akses)."},
+  {"term": "Distance decay", "en": "Distance decay", "def": "Gejala menurunnya intensitas interaksi antara dua tempat seiring bertambahnya jarak di antara keduanya."},
+  {"term": "Wilayah", "en": "Region", "def": "Unit keruangan yang dibatasi menurut kriteria tertentu dan menjadi kerangka analisis serta perencanaan."},
+  {"term": "Skala", "en": "Scale", "def": "Tingkat luasan analisis, dari lokal sampai global, yang menentukan pola mana yang terlihat dan kesimpulan mana yang sah."},
+  {"term": "Ruang dan tempat", "en": "Space and place", "def": "Ruang adalah kontinum posisi yang diukur, tempat adalah ruang yang telah diisi makna dan identitas manusia."},
+  {"term": "Lanskap", "en": "Landscape", "def": "Wajah permukaan bumi hasil interaksi elemen fisik dan budaya yang dibaca sebagai dokumen proses."},
+  {"term": "Aksesibilitas", "en": "Accessibility", "def": "Kemudahan mencapai suatu lokasi dari lokasi lain, ditentukan jaringan jalan, biaya perjalanan, dan waktu."},
+  {"term": "Interaksi spasial", "en": "Spatial interaction", "def": "Aliran orang, barang, informasi, atau modal antarlokasi yang besarnya dipengaruhi ukuran tempat dan jarak."},
+  {"term": "Kompleks kewilayahan", "en": "Regional complex", "def": "Pendekatan khas geografi Indonesia yang menelaah wilayah sebagai kesatuan elemen fisik dan sosial yang saling terkait untuk tujuan perencanaan."}
+ ],
+ "theoriesId": [
+  "Hukum Pertama Geografi Tobler: segala sesuatu berkaitan dengan segala sesuatu yang lain, tetapi hal yang dekat lebih berkaitan daripada yang jauh.",
+  "Teori tempat sentral Christaller: menjelaskan sebaran dan hierarki pusat-pusat pelayaran berdasarkan rentang dan ambang pasar.",
+  "Model lokasi pertanian von Thunen: menjelaskan pola penggunaan lahan melingkar di sekitar pasar pusat akibat biaya transportasi.",
+  "Determinisme versus possibilisme: pasangan teori tentang kuasa lingkungan atas keputusan manusia yang membingkai pendekatan ekologis.",
+  "Kerangka sistem dan ekologis: memandang wilayah sebagai sistem elemen yang saling terhubung dan berganda umpan balik."
+ ],
+ "applicationsId": [
+  "Penyusunan profil spasial pemerintah daerah (kabupaten/kota) untuk dokumen perencanaan.",
+  "Perancangan pembelajaran geografi sekolah yang menerapkan triad prinsip pada konteks lokal.",
+  "Analisis masalah pembangunan wilayah dengan pendekatan yang tepat.",
+  "Kerangka penilaian lingkungan dan bahaya bencana untuk kajian AMDAL dan mitigasi."
+ ],
+ "indonesiaExamples": [
+  {"title": "Sebaran sawah basah di Jawa dan kebun kelapa sawit di Sumatra", "location": "Jawa versus pesisir timur Sumatra", "detail": "Prinsip penyebaran dioperasionalkan dengan membandingkan dua pola besar penggunaan lahan: sawah basah yang berkontinuitas pada lhan vulkanik subur Jawa dan kebun kelapa sawit yang berklaster di dataran rendah Sumatra. Perbedaan pola ini membuka analisis korrelasi terhadap tanah, iklim, sejarah, dan kebijakan."},
+  {"title": "Korrelasi lahan vulkanik dan intensitas pertanian di lereng Merapi", "location": "Sleman dan Magelang (kawasan Merapi)", "detail": "Lereng Merapi menampilkan korelasi khas antara material vulkanik muda yang subur dan kepadatan penggunaan lahan hortikultura serta permukiman. Kasus ini menunjukkan cara prinsip korrelasi diuji: apakah kesuburan benar menyebabkan kepadatan, ataukah faktor pasar dan warisan kolonial turut bekerja."},
+  {"title": "Kawasan agropolitan sebagai penerapan kompleks kewilayahan", "location": "Kabupaten Blitar (Jawa Timur)", "detail": "Konsep agropolitan yang diterapkan pemerintah di sejumlah kabupaten, antara lain Blitar, menuntut pembacaan wilayah sebagai kompleks kewilayahan: kesatuan potensi pertanian, jaringan pasar, kelembagaan, dan infrastruktur. Mahasiswa berlatih menyusun analisis wilayah yang utuh sebagai dasar program pembangunan."},
+  {"title": "Rob dan amblesan pesisir Semarang", "location": "Semarang (Jawa Tengah)", "detail": "Kawasan pesisir Semarang mengalami rob berkala dan amblesan tanah yang mengubah pola permukiman serta penggunaan lahan. Studi kasus ini melatih pendekatan dinamika fisik (proses geologi-hidrologi) sekaligus dinamika sosial (adaptasi penduduk, kebijakan tata ruang) dalam satu penjelasan."}
+ ],
+ "internationalExample": "Studi Christaller tentang wilayah Jerman selatan (1933) memakai data jaringan telepon dan pusat pelayaran untuk merumuskan teori tempat sentral, yang menjelaskan sebaran hierarkis kota berdasarkan ambang dan rentang pasar. Model ini keluasannya banyak diuji di berbagai negara, termasuk telaah hierarki kota di Pulau Jawa, dan tetap menjadi salah satu contoh terbaik kekuatan serta keterbatasan teori lokasi klasik.",
+ "topics": [
+  {
+   "topic_id": "A-03-T01",
+   "titleId": "Prinsip Geografi",
+   "introId": "Topik ini menghadirkan triad prinsip didaktik geografi Indonesia dan menautkannya dengan perumusan pertanyaan penelitian.",
+   "subtopics": [
+    {
+     "id": "A-03-T01-S01",
+     "titleId": "Prinsip penyebaran: sebaran fenomena",
+     "explanationId": "Prinsip penyebaran (distribution principle) menyuruh geograf menyatakan fenomena secara spasial: di mana ia terdapat, seberapa padat, dan bagaimana polanya (regular, acak, berklaster). Penyataan yang baik menyebut unit pengukuran dan sumber datanya, misalnya kepadatan penduduk per kabupaten menurut BPS. Tanpa prinsip ini, analisis mudah beralih ke sebab-akibat sebelum pola diakui.",
+     "misconception": "Kesalahan umum menyebut lokasi satu-dua titik sebagai penjelasan sebaran, padahal prinsip penyebaran menuntut gambaran pola keseluruhan dengan data yang jelas."
+    },
+    {
+     "id": "A-03-T01-S02",
+     "titleId": "Prinsip korrelasi: keterkaitan antarfenomena",
+     "explanationId": "Prinsip korrelasi menuntut penyelidikan hubungan antara fenomena yang disebar: apakah pola sebaran saling menyesuaikan, dan apakah hubungannya sebab-akibat atau sekadar beriringan. Geograf menguji korrelasi dengan data, peta overlay, dan penalaran proses, serta berhati-hati terhadap hubungan palsu (spurious correlation). Prinsip ini menjadi jembatan menuju penjelasan ilmiah yang teruji.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T01-S03",
+     "titleId": "Prinsip deskripsi: deskripsi sebelum penjelasan",
+     "explanationId": "Prinsip deskripsi menegaskan bahwa penjelasan hanya bermakna bila didasarkan pada deskripsi yang akurat dan sistematis. Deskripsi geografis modern bukan narasi bebas, melainkan penyusunan fakta spasial yang terstruktur menurut lokasi, karakter, dan waktu. Prinsip ini memelihara disiplin akademik agar kesimpulan tidak mendahului bukti.",
+     "misconception": "Banyak mahasiswa menganggap deskripsi bobot rendah; pada kenyataannya deskripsi yang buruk menghasilkan penjelasan yang tidak dapat dipertahankan."
+    },
+    {
+     "id": "A-03-T01-S04",
+     "titleId": "Triad didaktik Indonesia dalam buku teks",
+     "explanationId": "Prinsip penyebaran, korrelasi, dan deskripsi telah lama menjadi kerangka pengajaran geografi di Indonesia melalui buku teks nasional dan pelatihan guru. Triad ini memudahkan penerjemahan karya-karya asing ke bahasa metodologi lokal dan menjaga konsistensi kurikulum sekolah. Mahasiswa dituntut fasih memakai triad ini sekaligus mengenali padanan istilahnya dalam literatur internasional.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T01-S05",
+     "titleId": "Dari prinsip menuju pertanyaan geografis",
+     "explanationId": "Prinsip menjadi produktif bila diubah menjadi pertanyaan: penyebaran melahirkan pertanyaan apa dan di mana, korrelasi melahirkan pertanyaan mengapa, dan deskripsi menetapkan standar bukti. Latihan merumuskan pertanyaan dengan kerangka ini menyiapkan mahasiswa menyusun proposal penelitian yang jelas. Pertanyaan yang baik selalu menyebut variabel, lokasi, dan skala.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T02",
+   "titleId": "Konsep Inti I: Lokasi dan Jarak",
+   "introId": "Konsep lokasi dan jarak adalah pilar pertama bahasa keruangan geografi; topik ini melatih penggunaannya sebagai variabel analisis.",
+   "subtopics": [
+    {
+     "id": "A-03-T02-S01",
+     "titleId": "Lokasi mutlak versus lokasi relatif",
+     "explanationId": "Lokasi mutlak adalah koordinat yang tak berubah, sedangkan lokasi relatif adalah posisi terhadap tempat lain dan jaringan akses, yang dapat berubah bila infrastruktur berubah. Kota seperti Cirebon naik nilai lokasi relatifnya setelah dibuka jalur tol dan kereta cepat. Analisis pembangunan yang baik selalu memakai lokasi relatif, bukan hanya koordinat.",
+     "misconception": "Kesalahan umum menganggap lokasi hanya koordinat; padahal dalam geografi ekonomi, lokasi relatif jauh lebih menentukan perilaku keruangan."
+    },
+    {
+     "id": "A-03-T02-S02",
+     "titleId": "Jarak: metrik, biaya, kognitif",
+     "explanationId": "Jarak metrik diukur dalam kilometer, jarak biaya dalam waktu dan ongkos perjalanan, dan jarak kognitif dalam persepsi orang terhadap dekat-jauhnya tempat. Tiga ukuran ini bisa saling bertentangan: perkampungan 5 km tapi tanpa jalan bisa terasa lebih jauh daripada kota 30 km. Memilih ukuran jarak yang tepat adalah keputusan metodologis penting dalam analisis interaksi.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T02-S03",
+     "titleId": "Arah dan orientasi",
+     "explanationId": "Arah menyatakan posisi relatif terhadap titik acuan (azimuth atau kompas), dan orientasi menggambarkan keseluruhan susunan arah suatu pola. Dalam geografi Indonesia, orientasi penting untuk membaca pola seperti arah penyebaran urban Jakarta (utara-selatan mengikuti koridor transportasi) atau orientasi anggunan (rain shadow) di sisi gunung. Konsep ini sederhana tetapi sangat produktif dalam deskripsi pola.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T02-S04",
+     "titleId": "Aksesibilitas dan konektivitas",
+     "explanationId": "Aksesibilitas mengukur mudahnya mencapai suatu tempat, sedangkan konektivitas mengukur terhubungnya tempat itu dalam jaringan (jumlah jalur, simpul). Kedua ukuran menjelaskan mengapa kota simpul seperti Semarang atau Surabaya berkembang lebih cepat daripada wilayah pedalaman. Analisis aksesibilitas menjadi dasar program pembangunan jalan dan penempatan fasilitas publik.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T02-S05",
+     "titleId": "Site dan situasi",
+     "explanationId": "Site adalah karakter internal suatu lokasi (topografi, tanah, air), sedangkan situasi adalah posisinya terhadap lingkungan sekitarnya dan jaringan regional. Jakarta memiliki site rawa-delta yang menantang tetapi situasi yang menentukan sebagai pelabuhan dan pusat administrasi. Perbedaan site-situasi membantu mahasiswa memisahkan faktor lokal dan faktor regional dalam penjelasan pertumbuhan tempat.",
+     "misconception": "Banyak mahasiswa mencampur site dan situasi; site melihat ke dalam lokasi, situasi melihat keluar ke jaringan sekitarnya."
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T03",
+   "titleId": "Konsep Inti II: Ruang dan Wilayah",
+   "introId": "Topik ini menajamkan pemahaman ruang, tempat, wilayah, skala, dan lanskap sebagai unit pemikiran geografis.",
+   "subtopics": [
+    {
+     "id": "A-03-T03-S01",
+     "titleId": "Ruang: mutlak, relatif, relasional",
+     "explanationId": "Ruang mutlak adalah wadah koordinat yang stabil; ruang relatif ditentukan oleh jaringan akses dan waktu; ruang relasional dipahami sebagai relasi sosial yang meliputi tempat (misalnya ruang digital). Semakin maju analisis, semakin perlu fleksibilitas antar jenis ruang ini. Contoh relasionalnya: e-commerce mengubah ruang pasar tanpa mengubah koordinat kota-kota.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T03-S02",
+     "titleId": "Tempat dan rasa tempat (sense of place)",
+     "explanationId": "Tempat adalah ruang yang bermakna: orang memiliki memori, identitas, dan kelekatan pada tempat itu (sense of place). Konsep ini menjelaskan mengapa rencana pembangunan bisa ditolak penduduk bukan karena ekonomi, tetapi karena ikatan tempatnya. Analisis tempat melatih mahasiswa menghormati dimensi subjektif ruang dalam perencanaan.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T03-S03",
+     "titleId": "Wilayah: formal, fungsional, persepsi",
+     "explanationId": "Wilayah formal dibatasi keseragaman (misalnya wilayah iklim musim), wilayah fungsional dibatasi aliran interaksi ke simpul (misalnya wilayah pengaruh Surabaya), dan wilayah persepsi dibentuk cara orang memandang wilayah (misalnya Jawa bagian tengah sebagai wilayah kebudayaan). Tiga jenis ini dipakai bergantian sesuai tujuan analisis. Salah memilih jenis wilayah akan membuat analisis terasa tidak nyata.",
+     "misconception": "Kesalahan umum memperlakukan batas wilayah administratif sebagai batas fenomena; banyak proses (pasar kerja, banjir) mengikuti wilayah fungsional, bukan batas kecamatan."
+    },
+    {
+     "id": "A-03-T03-S04",
+     "titleId": "Skala: lokal hingga global",
+     "explanationId": "Skala menentukan apa yang terlihat: pada skala lokal tampak nuansa kampung dan warung, pada skala nasional tampak koridor urbanisasi Jawa, pada skala global tampak posisi Indonesia dalam rantai nilai. Pemindahan skala (rescaling) memunculkan pola baru dan wajib disebutkan dalam kesimpulan. Mahasiswa dilatih menetapkan skala analisis sejak perumusan pertanyaan.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T03-S05",
+     "titleId": "Lanskap sebagai objek integratif",
+     "explanationId": "Lanskap menyatukan elemen fisik (bentuk lahan, air, vegetasi) dan elemen budaya (pola ladang, jalan, arsitektur) dalam satu wajah yang dapat dibaca. Membaca lanskap, misalnya lanskap sawah terasering Bali dengan sistem Subak yang diakui UNESCO, melatih integrasi yang menjadi ciri geografi. Konsep ini juga menjadi jembatan menuju studi ekologi lanskap.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T04",
+   "titleId": "Konsep Inti III: Interaksi dan Pergerakan",
+   "introId": "Ruang hidup bukan dengan jalinan aliran; topik ini membahas konsep yang menjelaskan interaksi dan pergerakan antarlokasi.",
+   "subtopics": [
+    {
+     "id": "A-03-T04-S01",
+     "titleId": "Pergerakan dan aliran",
+     "explanationId": "Pergerakan (movement) mencakup aliran manusia (migrasi, komuting), barang (logistik), dan informasi, dan merupakan denyut kehidupan wilayah. Analisisnya menelusuri asal-tujuan, volume, jalur, dan motivasi aliran. Dalam konteks Indonesia, aliran penduduk Jakarta-Bandung dan logistik rute pesisir Timur memperlihatkan struktur ruang yang berbeda.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T04-S02",
+     "titleId": "Interaksi spasial dan gagasan gravitasi",
+     "explanationId": "Interaksi spasial dipengaruhi ukuran tempat (mass), jarak antar tempat, dan komplemen (kebutuhan yang saling melengkapi); gagasan gravitasi memodelkan besarnya interaksi sebanding ukuran dan berbanding terbalik jarak kuadrat. Model sederhana ini dipakai untuk menaksir pengunjung pasar atau perpindahan komuter. Batasannya jelas: model itu mekanistik dan harus diuji dengan data nyata.",
+     "misconception": "Banyak mahasiswa memperlakukan model gravitasi sebagai hukum mutlak; padahal parameter dan eksponen jaraknya harus diestimasi dari data lokasi masing-masing."
+    },
+    {
+     "id": "A-03-T04-S03",
+     "titleId": "Distance decay",
+     "explanationId": "Distance decay menyatakan penurunan intensitas interaksi seiring bertambahnya jarak, terlihat pada penurunan frekuensi kunjungan ke pasar atau jumlah komuter lintas kota. Laju penurunannya berbeda menurut jenis interaksi dan kualitas transportasi. Konsep ini menjadi dasar berbagai model lokasi dan analisis wilayah pengaruh.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T04-S04",
+     "titleId": "Difusi inovasi",
+     "explanationId": "Difusi inovasi menjelaskan cara gagasan, teknologi, dan praktik menyebar di ruang dari sumber ke pendukung awal hingga adopsi luas, dengan pola umum S-curve waktu dan aliran menuruti jaringan kota. Contoh klasik Hagerstrand tentang difusi praktik pertanian menginspirasi studi penyebaran aplikasi digital di Indonesia. Analisis difusi menggabungkan jaringan sosial dan jarak.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T04-S05",
+     "titleId": "Jaringan dan konektivitas",
+     "explanationId": "Kajian jaringan memperlakukan wilayah sebagai simpul dan sambungan, memakai ukuran seperti sentralitas dan medan akses. Pendekatan jaringan menyingkap kekuasaan simpul: kota dengan konektivitas tinggi menarik investasi dan tenaga kerja. Dalam konteks kepulauan Indonesia, jaringan pelabuhan dan penerbangan menjadi kerangka utama membaca integrasi wilayah.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T05",
+   "titleId": "Pendekatan dalam Analisis Geografis",
+   "introId": "Topik ini memperkenalkan lima pendekatan analisis besar yang digunakan geograf untuk mengorganisasi penjelasan.",
+   "subtopics": [
+    {
+     "id": "A-03-T05-S01",
+     "titleId": "Pendekatan analisis spasial",
+     "explanationId": "Pendekatan spasial memusatkan perhatian pada pola dan proses keruangan: sebaran, interaksi, hierarki, dan wilayah pengaruh. Ia menjawab pertanyaan lokasi (mengapa kegiatan itu di sana) dengan teori lokasi dan model keruangan. Pendekatan ini kuat untuk masalah pertumbuhan kota dan distribusi fasilitas.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T05-S02",
+     "titleId": "Pendekatan ekologis (manusia-lingkungan)",
+     "explanationId": "Pendekatan ekologis menelaah relasi manusia-lingkungan: cara masyarakat memanfaatkan, mengubah, dan beradaptasi terhadap lingkungan fisiknya. Ia cocok untuk masalah seperti pembukaan lahan gambut, kekeringan, atau permukiman di zona rawan bencana. Bahaya terbesarnya adalah kembali ke determinisme tanpa melihat pilihan kelembagaan masyarakat.",
+     "misconception": "Kesalahan umum menyederhanakan masalah lingkungan menjadi kesalahan penduduk, tanpa menganalisis struktur ekonomi dan kelembagaan yang membentuk perilaku mereka."
+    },
+    {
+     "id": "A-03-T05-S03",
+     "titleId": "Pendekatan kompleks kewilayahan",
+     "explanationId": "Pendekatan kompleks kewilayahan (regional complex) memperlakukan wilayah sebagai kesatuan elemen fisik, sosial, dan ekonomi yang saling terkait, umum dipakai dalam perencanaan wilayah Indonesia. Ia menghasilkan analisis wilayah yang utuh, dengan identifikasi potensi, masalah, dan arah pembangunan. Pendekatan ini adalah paduan langsung triad prinsip ke praktik perencanaan.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T05-S04",
+     "titleId": "Pendekatan dinamika fisik",
+     "explanationId": "Pendekatan dinamika fisik menelusuri proses-proses alam yang bergerak dalam waktu, seperti erosi, sedimentasi, pergeseran garis pantai, dan kebakaran lahan. Ia menuntut pemahaman mekanisme fisik dan data waktu (time series, citra satelit). Pendekatan ini dasar untuk analisis bencana dan evaluasi lingkungan.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T05-S05",
+     "titleId": "Pendekatan dinamika sosial",
+     "explanationId": "Pendekatan dinamika sosial menelaah perubahan proses manusia: migrasi, urbanisasi, perubahan struktur ekonomi, dan kebijakan. Ia memperhatikan aktor, kelembagaan, dan konflik kepentingan dalam perubahan ruang. Pendekatan ini penting untuk isu seperti peremajaan kawasan kumuh atau transisi ekonomi desa kelapa sawit.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T06",
+   "titleId": "Memilih dan Menggabungkan Pendekatan",
+   "introId": "Topik ini melatih pertandingan antara masalah, pertanyaan, dan pendekatan, dengan tiga kasus Indonesia sebagai latihan.",
+   "subtopics": [
+    {
+     "id": "A-03-T06-S01",
+     "titleId": "Merangkai pertanyaan apa-di mana-mengapa",
+     "explanationId": "Pertanyaan geografis yang baik menyusun rangkaian: apa fenomenanya, di mana polanya, dan mengapa proses itu terjadi, disusul lalu apa (implikasi). Rangkaian ini mencegah penelitian yang hanya deskriptif atau hanya normatif. Latihan menulis pertanyaan dengan kerangka ini menjadi keterampilan inti kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T06-S02",
+     "titleId": "Mencocokkan pendekatan dengan masalah penelitian",
+     "explanationId": "Setiap masalah meminta pendekatan berbeda: kekeringan bertani menuntut pendekatan ekologis, distribusi rumah sakit menuntut pendekatan spasial, dan konflik tata ruang menuntut pendekatan dinamika sosial. Kriteria pencocokan meliputi jenis proses, data yang tersedia, dan tujuan (deskripsi atau preskripsi). Latihan pencocokan membuat mahasiswa reflektif terhadap pilihan metodologisnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T06-S03",
+     "titleId": "Kasus: pertumbuhan perkotaan di kota Indonesia",
+     "explanationId": "Pertumbuhan perkotaan seperti di Jabodetabek atau Bandung Raya dipelajari dengan pendekatan spasial (pola penyebaran permukiman), dinamika sosial (migrasi, spekulasi tanah), dan dinamika fisik (amblesan tanah, banjir). Membandingkan hasil ketiga pendekatan menunjukkan kekayaan analisis yang multidimensi. Kasus ini menjadi latihan utama kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T06-S04",
+     "titleId": "Kasus: perubahan lahan sawah dan kebun",
+     "explanationId": "Perubahan lahan pertanian Indonesia, misalnya alih fungsi sawah menjadi permukiman atau perluasan kebun kelapa sawit, dianalisis dengan pendekatan ekologis (kesesuaian lahan) dan dinamika sosial (harga komoditas, kebijakan, dinamika lahan). Overlay citra satelit antarwaktu membuktikan pola perubahan. Kasus ini melatih integrasi data fisik dengan proses sosial.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T06-S05",
+     "titleId": "Kasus: risiko bencana kawasan pesisir",
+     "explanationId": "Risiko bencana pesisir Indonesia, seperti tsunami di pantai barat Sumatra dan rob di pesisir utara Jawa, menuntut pendekatan dinamika fisik (proses bahaya), ekologis (pemukiman di zona rawan), dan dinamika sosial (kapasitas adaptasi, kelembagaan mitigasi). Sintesis ketiganya menghasilkan penilaian risiko yang dapat dipakai perencanaan. Kasus ini menegaskan manfaat menggabungkan pendekatan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-03-T07",
+   "titleId": "Penjelasan dan Sintesis Geografis",
+   "introId": "Topik penutup menyiapkan mahasiswa menyusun argumen geografis utuh dari deskripsi sampai preskripsi.",
+   "subtopics": [
+    {
+     "id": "A-03-T07-S01",
+     "titleId": "Deskripsi, analisis, interpretasi, preskripsi",
+     "explanationId": "Penjelasan geografis berjenjang: deskripsi menyatakan pola, analisis menelusuri hubungan variabel, interpretasi memberi makna kontekstual, dan preskripsi menyarankan tindakan. Ketiadaan salah satu jenjang membuat tulisan terasa pincang, misalnya rekomendasi tanpa analisis. Mahasiswa dilatih mengenali jenjang mana yang lemah dalam tulisannya sendiri.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T07-S02",
+     "titleId": "Pemodelan dan generalisasi",
+     "explanationId": "Model menyederhanakan kenyataan untuk menguasai pola: dari skema sederhana sampai model matematis. Generalisasi hanya sah bila batas berlakunya disebut jelas, misalnya model tempat sentral yang bekerja di dataran seragam tetapi tidak di wilayah karst. Mahasiswa belajar menghormati model sekaligus batas-batasnya.",
+     "misconception": "Kesalahan umum menerapkan model asing tanpa uji konteks, misalnya memakai asumsi dataran datar untuk wilayah kepulauan."
+    },
+    {
+     "id": "A-03-T07-S03",
+     "titleId": "Tingkat analisis dari individu sampai global",
+     "explanationId": "Penjelasan dapat berangkat dari aktor individu (rumah tangga petani), kelompok (komunitas), institusi, sampai sistem global (pasar komoditas). Memilih tingkat analisis yang salah membuat temuan terkesan tidak relevan, misalnya menjelaskan urbanisasi hanya dengan keputusan individu tanpa kebijakan nasional. Penelitian yang matang menyebut tingkat analisisnya secara eksplisit.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T07-S04",
+     "titleId": "Menulis argumen geografis",
+     "explanationId": "Tulisan geografis yang baik menyusun argumen: klaim, bukti spasial (peta, tabel, statistik), penalaran proses, dan batasan. Peta bukan pelengkap melainkan bukti yang harus diintegrasikan ke kalimat argumen. Latihan menulis membuat mahasiswa memindahkan kemampuan membaca peta menjadi kemampuan meyakinkan pembaca.",
+     "misconception": null
+    },
+    {
+     "id": "A-03-T07-S05",
+     "titleId": "Etika dan nilai dalam penelitian geografis",
+     "explanationId": "Penelitian geografis menyentuh kehidupan manusia: data harus diambil dengan izin, identitas responden dilindungi, dan hasil tidak boleh memperlakukan kelompok rentan secara buruk. Nilai masuk dalam pemilihan topik, kerangka analisis, dan rekomendasi kebijakan. Kesadaran etis ini menjadi dasar integritas profesional geograf.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {"title": "Menerapkan triad prinsip pada satu kasus Indonesia", "task": "Pilih satu kasus (misalnya perluasan kebun kelapa sawit di satu kabupaten Sumatra): tulis bagian deskripsi sebaran, bagian korelasi dengan data pendukung, dan satu pertanyaan penelitian yang lahir dari kedua bagian itu."},
+  {"title": "Peta konsep konsep inti geografi", "task": "Bangun peta konsep yang menghubungkan lokasi, jarak, wilayah, skala, ruang, tempat, lanskap, interaksi, dan aksesibilitas; tandai panah relasi dengan label proses, lalu presentasikan dalam 5 menit."},
+  {"title": "Analisis kasus banding pendekatan", "task": "Untuk kasus pertumbuhan perkotaan satu kota Indonesia, tulis tiga paragraf penjelasan: satu dengan pendekatan spasial, satu dengan dinamika sosial, satu dengan dinamika fisik, lalu tuliskan paragraf sintesis yang menyatukan keduanya."},
+  {"title": "Perumusan pertanyaan geografis terstruktur", "task": "Susun sepuluh pertanyaan penelitian tentang wilayah pilihanmu: masing-masing menyebut fenomena, lokasi, skala, dan variabel, lalu kelompokkan menurut pendekatan yang paling cocok."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan prinsip penyebaran dan prinsip korrelasi beserta satu contoh penerapan masing-masing pada kasus Indonesia.", "type": "konsep"},
+  {"q": "Analisislah permasalahan alih fungsi lahan pertanian di suatu wilayah Indonesia dengan dua pendekatan berbeda (ekologis dan dinamika sosial), lalu bandingkan hasil penjelasannya.", "type": "esai"},
+  {"q": "Bedakan wilayah formal, fungsional, dan persepsi dengan satu contoh nyata untuk masing-masing.", "type": "konsep"},
+  {"q": "Diketahui dua kota dengan interaksi taksiran model gravitasi P1 x P2 / d^2: kota A berpenduduk 2 juta, kota B 500 ribu, jarak 50 km; hitung nilai indeks interaksinya dan jelaskan apa yang terjadi bila jarak dijadikan 200 km.", "type": "numerik"},
+  {"q": "Menurut Anda mengapa pendekatan kompleks kewilayahan tetap dominan dalam dokumen perencanaan wilayah di Indonesia? Uraikan kekuatan dan keterbatasannya.", "type": "esai"}
+ ],
+ "commonMistakes": [
+  "Melompat ke penjelasan sebab-akibat sebelum pola sebaran dideskripsikan dengan data yang jelas.",
+  "Menggunakan istilah wilayah tanpa menyebut jenisnya (formal, fungsional, persepsi) dan kriteria pembatasannya.",
+  "Menerapkan model atau konsep asing tanpa menguji kecocokannya dengan konteks geografis Indonesia.",
+  "Menganggap pendekatan-pendekatan saling meniadakan, padahal penjelasan terbaik sering memadukan beberapa pendekatan.",
+  "Lupa menyebut skala analisis sehingga kesimpulan salah diterapkan pada skala berbeda."
+ ],
+ "conceptualSummary": "Geografi memiliki bahasa metodologis yang terdiri dari prinsip (penyebaran, korrelasi, deskripsi), konsep inti (lokasi, jarak, wilayah, skala, ruang-tempat, lanskap, interaksi), dan pendekatan (spasial, ekologis, kompleks kewilayahan, dinamika fisik, dinamika sosial). Mahir mengoperasionalkan bahasa ini berarti mampu mengubah observasi menjadi pertanyaan, pertanyaan menjadi analisis teruji, dan analisis menjadi argumen yang utuh. Konteks Indonesia menyediakan triad didaktik nasional dan kasus nyata yang membumikan konsep-konsep tersebut. Penjelasan geografis terbaik biasanya sintesis lintas pendekatan yang menyebut skala dan batasan secara eksplisit. Kursus ini menyiapkan fondasi metodologis untuk semua analisis keruangan berikutnya.",
+ "competenciesId": [
+  "Menerapkan prinsip penyebaran, korrelasi, dan deskripsi secara sistematis.",
+  "Mengoperasionalkan konsep-konsep inti geografi dalam analisis nyata.",
+  "Memilih pendekatan analisis yang sesuai dengan sifat masalah geografis.",
+  "Merumuskan pertanyaan geografis yang ketat dan teruji.",
+  "Menyusun penjelasan sintesis lintas pendekatan untuk kasus Indonesia."
+ ],
+ "finalCompetency": "Mahasiswa mampu merancang analisis geografis utuh: merumuskan pertanyaan, memilih pendekatan yang tepat, mengoperasionalkan konsep inti, dan menyusun sintesis yang dapat dipertanggungjawabkan."
+}

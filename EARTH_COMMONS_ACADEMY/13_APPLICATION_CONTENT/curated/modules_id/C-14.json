@@ -1,0 +1,478 @@
+{
+  "code": "C-14",
+  "title": "Development Geography",
+  "nameId": "Geografi Pembangunan",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Pembangunan mengkaji secara kritis konsep, teori, ukuran, dan hasil spasial pembangunan. Mata kuliah ini membahas PDB, IPM, dan ukuran kemiskinan multidimensional; teori dari modernisasi dan dependency hingga world systems, neoliberalisme, dan post-development; pendekatan pembangunan manusia; serta analisis kemiskinan dan ketimpangan menggunakan koefisien Gini dan garis kemiskinan Indonesia. Tema spasial mencakup disparitas regional, kesenjangan Barat-Timur Indonesia, dan teori growth pole yang diterapkan pada perencanaan Indonesia. Topik perencanaan menelusuri kerangka Repelita, RPJMN, dan RPJPD, implementasi MDG dan SDG, pembangunan grassroots dan partisipatif, serta dampak spasial proyek pembangunan, mempersiapkan mahasiswa untuk analisis kebijakan, riset evaluasi, praktik perencanaan pembangunan, dan kerja sama internasional.",
+  "deepIntroduction": "Pembangunan bukan sekadar pertumbuhan ekonomi: ia adalah proses perubahan struktural yang menyangkut kesejahteraan, keadilan distribusi, kelembagaan, dan kebebasan manusia. Karena itu geografi pembangunan menuntut literasi ganda: kemampuan mengukur (PDB, IPM, Gini, garis kemiskinan, indeks multidimensional) dan kemampuan berpikir kritis atas teori (modernisasi, dependency, world systems, neoliberalisme, hingga post-development). Ukuran yang sama dapat mendukung narasi berbeda; PDB tinggi bisa hidup berdampingan dengan ketimpangan tajam, dan IPM yang baik pada tingkat provinsi bisa menyembunyikan jurang antarkabupaten. Di sinilah geografi berperan: membaca angka pembangunan secara spasial, mengungkap siapa yang berada di mana, dan menilai siapa yang mendapat manfaat serta siapa yang menanggung biaya.\n\nIndonesia menjadi ruang belajar yang sangat relevan. Disparitas antara kawasan barat yang terindustrialisasi dan kawasan timur yang kaya sumber daya namun tertinggal capaian manusia adalah persoalan klasik yang kini dijawab lewat kebijakan percepatan, dari MP3EI dengan enam koridor ekonominya hingga pengembangan IKN di Kalimantan. Alat perencanaan nasional berkembang dari Repelita era Orde Baru menuju RPJPN dan RPJMN yang diselaraskan SDGs, sementara instrumen kesejahteraan seperti PKH, BLT, dan Dana Desa menunjukkan pergeseran menuju perlindungan sosial dan pemberdayaan komunitas. Sementara itu proyek besar seperti bendungan, kebun industri, dan transmigrasi menyisakan persoalan relokasi dan kompensasi yang menuntut evaluasi dampak serius. Mata kuliah ini memadukan laboratorium kuantitatif (menghitung IPM, Gini, konvergensi disparitas) dengan riset lapangan pemberdayaan desa agar mahasiswa mampu bekerja di analisis kebijakan, evaluasi proyek, dan praktik perencanaan.",
+  "objectivesId": [
+    "Membandingkan konsep dan ukuran pembangunan",
+    "Mengevaluasi teori-teori pembangunan utama secara kritis",
+    "Menganalisis kemiskinan dan ketimpangan secara spasial",
+    "Menerapkan teori growth pole pada perencanaan Indonesia",
+    "Menilai implementasi MDG/SDG dan dampak proyek pembangunan"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Indeks Pembangunan Manusia",
+      "en": "HDI/IPM",
+      "def": "Indeks komposit PBB yang dirangkum dari dimensi pendidikan, kesehatan, dan pendapatan; BPS mengadaptasinya menjadi IPM untuk kabupaten dan kota di Indonesia."
+    },
+    {
+      "term": "Koefisien Gini",
+      "en": "Gini coefficient",
+      "def": "Ukuran ketimpangan distribusi berdasarkan kurva Lorenz dengan nilai nol menyatakan distribusi setara dan nilai satu menyatakan ketimpangan maksimum."
+    },
+    {
+      "term": "Garis kemiskinan",
+      "en": "Poverty line",
+      "def": "Ambang pengeluaran per kapita yang menghitung kebutuhan pangan dasar dan nonpangan; penduduk di bawahnya dikategorikan miskin oleh BPS."
+    },
+    {
+      "term": "Pusat pertumbuhan",
+      "en": "Growth pole",
+      "def": "Simpul ekonomi dengan industri pendorong yang mampu menyerap dan menyebarkan pertumbuhan ke wilayah sekitarnya sesuai teori Perroux."
+    },
+    {
+      "term": "Spread dan backwash",
+      "en": "Spread and backwash",
+      "def": "Dua efek regional menurut Myrdal dan Hirschman: spread menyerap manfaat ke pinggiran, backwash menguras sumber daya pinggiran ke pusat."
+    },
+    {
+      "term": "Dependency",
+      "en": "Dependency",
+      "def": "Pandangan bahwa keterbelakangan negara pinggiran dihasilkan relasi eksploitasi dengan negara inti dalam perdagangan dan investasi, bukan kegagalan internal semata."
+    },
+    {
+      "term": "RPJMN",
+      "en": "RPJMN",
+      "def": "Rencana Pembangunan Jangka Menengah Nasional, dokumen perencanaan lima tahunan Indonesia yang dijabarkan dari RPJPN dan mengikuti masa kepala pemerintahan."
+    },
+    {
+      "term": "SDGs",
+      "en": "SDGs",
+      "def": "Sustainable Development Goals, 17 tujuan global PBB periode 2016-2030 yang diartikulasikan Indonesia melalui perencanaan nasional dan daerah."
+    },
+    {
+      "term": "Perlindungan sosial",
+      "en": "Social protection",
+      "def": "Instrumen negara melindungi pendapatan dan kesejahteraan kelompok rentan, contohnya Program Keluarga Harapan dan bantuan tunai di Indonesia."
+    },
+    {
+      "term": "Pemberdayaan",
+      "en": "Empowerment",
+      "def": "Proses meningkatkan kapasitas komunitas untuk mengendalikan sumber daya dan keputusan yang memengaruhi hidupnya, dasar program pemberdayaan masyarakat."
+    }
+  ],
+  "theoriesId": [
+    "Tahap pertumbuhan Rostow: setiap negara melewati tahapan dari masyarakat tradisional hingga usia konsumsi massa, kerangka yang menjadi basis dogma modernisasi era Perang Dingin.",
+    "Teori dependency (Frank, Cardoso): keterbelakangan pinggiran adalah produk perkembangan kapitalisme global yang menguras surplus lewat relasi inti-pinggiran.",
+    "Teori sistem dunia Wallerstein: ekonomi dunia tersusun atas inti, semi-pinggiran, dan pinggiran yang saling mengunci dalam pembagian kerja global.",
+    "Teori pusat pertumbuhan Perroux: pertumbuhan muncul dari industri pendorong yang terkonsentrasi dan menyebarkan efek ke industri lain serta wilayah sekitar.",
+    "Kausalitas kumulatif sirkular Myrdal: ketimpangan regional membesar karena efek saling menguatkan antara pusat menarik tenaga dan modal dari pinggiran.",
+    "Pendekatan kapabilitas Sen: pembangunan adalah pelebaran kebebasan dan kapabilitas manusia, bukan sekadar peningkatan pendapatan."
+  ],
+  "applicationsId": [
+    "Diagnostik disparitas regional untuk penetapan prioritas kebijakan",
+    "Pemetaan indikator SDG menurut provinsi dan kabupaten",
+    "Penargetan program pengentasan kemiskinan berbasis data",
+    "Penilaian dampak proyek pembangunan terhadap ruang dan masyarakat"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Kesenjangan pembangunan Barat-Timur Indonesia",
+      "location": "Kawasan barat (Jawa, Sumatra) dan timur (Maluku, Papua, NTT) Indonesia",
+      "detail": "Diskursus pembangunan Indonesia lama menyoroti dominasi kawasan barat dalam ekonomi dan capaian manusia dibanding kawasan timur yang kaya sumber daya namun tertinggal infrastruktur. Data IPM dan PDRB per kapita menunjukkan jurang antara Jawa dan provinsi seperti Papua serta NTT. Kebijakan percepatan seperti pelayaran Tol Laut dan koridor MP3EI dirancang untuk meredakan jurang ini."
+    },
+    {
+      "title": "MP3EI dan enam koridor ekonomi",
+      "location": "Sumatra, Jawa, Kalimantan, Sulawesi, Bali-Nusa Tenggara, Papua-Maluku",
+      "detail": "Masterplan Percepatan dan Perluasan Pembangunan Ekonomi Indonesia 2011-2025 mengorganisasi pembangunan dalam enam koridor ekonomi dengan produk unggulan masing-masing dan simpul kota sebagai pusat pertumbuhan. Program ini adalah aplikasi nyata teori growth pole pada perencanaan nasional meski evaluasinya menunjukkan tantangan koordinasi investasi. Kasus ini memperlihatkan cara teori direlasikan ke dokumen kebijakan."
+    },
+    {
+      "title": "Program Keluarga Harapan dan bantuan tunai bersyarat",
+      "location": "Kabupaten dan kota di seluruh Indonesia",
+      "detail": "PKH memberi bantuan tunai bersyarat pada keluarga miskin dengan syarat kehadiran anak di sekolah dan layanan kesehatan, disusul BLT dan skema bantuan pangan yang berkembang menjadi perluasan perlindungan sosial. Desain program menuntut penargetan data penduduk miskin yang akurat, dan di sinilah analisis garis kemiskinan serta ketimpangan masuk. Evaluasi program banyak memakai metode dampak seperti difference-in-differences."
+    },
+    {
+      "title": "Dampak spasial Bendungan Jatigede dan relokasi",
+      "location": "Sumedang, Jawa Barat",
+      "detail": "Rencana Bendungan Jatigede berjalan puluhan tahun dengan persoalan relokasi ribuan rumah tangga dan kompensasi lahan sebelum akhirnya dioperasikan pada 2015. Kasus ini contoh nyata proyek pembangunan yang mengubah ruang agraris dan menuntut mekanisme resettlement yang adil. Pembahasan ini menghubungkan siklus proyek, partisipasi, dan dampak spasial dalam satu studi kasus."
+    }
+  ],
+  "internationalExample": "Program penyesuaian struktural (structural adjustment) yang didorong IMF dan Bank Dunia pada banyak negara Afrika dan Amerika Latin era 1980-1990an menjadi contoh internasional penerapan Washington Consensus, dengan privatisasi, liberalisasi, dan pengurangan subsidi sebagai syarat pinjaman. Evaluasi jangka panjang menunjukkan hasil campuran dan memicu kritik neoliberalisme yang kini menjadi bahan diskusi wajib studi pembangunan.",
+  "topics": [
+    {
+      "topic_id": "C14-T1",
+      "titleId": "Konsep dan Ukuran Pembangunan",
+      "introId": "Topik pembuka membahas makna dan paradigma pembangunan, keterbatasan PDB, konstruksi IPM BPS, indeks kemiskinan multidimensional, dan cara mengukur pembangunan antarwilayah.",
+      "subtopics": [
+        {
+          "id": "C14-T1-S1",
+          "titleId": "Makna dan paradigma pembangunan",
+          "explanationId": "Pembangunan dimaknai berbeda-beda: pertumbuhan ekonomi, perubahan struktural, pemenuhan kebutuhan dasar, kesejahteraan manusia, hingga kebebasan kapabilitas. Paradigma yang dominan pada suatu era menentukan arah kebijakan dan ukuran yang dipakai. Mahasiswa dilatih menyadari asumsi di balik setiap definisi sebelum mengukur.",
+          "misconception": "Menyamakan pembangunan dengan pertumbuhan ekonomi saja, padahal pertumbuhan bisa terjadi tanpa perbaikan kesejahteraan distribusi."
+        },
+        {
+          "id": "C14-T1-S2",
+          "titleId": "PDB dan keterbatasan neraca nasional",
+          "explanationId": "PDB menghitung nilai tambah produksi namun mengabaikan distribusi, pekerjaan tidak berbayar, degradasi lingkungan, dan kualitas hidup. PDB per kapita antarwilayah juga terdistorsi struktur harga dan komoditas migas. Karena itu PDB dipakai bersama ukuran sosial dan lingkungan, bukan sebagai ukuran tunggal pembangunan.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T1-S3",
+          "titleId": "HDI dan konstruksi IPM BPS",
+          "explanationId": "IPM BPS merangkum tiga dimensi: panjang harapan hidup, tahun bersekolah harapan dan rata-rata, serta pengeluaran per kapita yang disesuaikan. Metode komposisi dengan normalisasi minimum-maksimum membuat IPM dapat dihitung sampai kabupaten dan kota setiap tahun. Praktikum menghitung ulang IPM dari indikator mentah untuk memahami sensitivitas metode.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T1-S4",
+          "titleId": "Indeks kemiskinan multidimensional",
+          "explanationId": "Kemiskinan multidimensional menghitung deprivasi pada gizi, pendidikan, kesehatan, perumahan, dan aset yang ditumpuk menjadi indeks dengan ambang kemiskinan berdimensi. Pendekatan ini menangkap kemiskinan yang luput dari ukuran pengeluaran saja. Pemetaan multidimensional membantu menargetkan program pada jenis deprivasi spesifik.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T1-S5",
+          "titleId": "Mengukur pembangunan antarwilayah",
+          "explanationId": "Pembandingan antarwilayah menuntut perhatian pada deflator wilayah, struktur ekonomi, dan ketersediaan data yang tidak seragam, terutama di kabupaten kecil hasil pemekaran. Teknik umumnya meliputi skor komposit, ranking, dan indeks relatif terhadap rata-rata nasional. Hasilnya menjadi dasar peta prioritas pembangunan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T2",
+      "titleId": "Teori Pembangunan",
+      "introId": "Topik ini membangun kritik teoretis dari teori modernisasi dan dependency, world systems, neoliberalisme dan Washington Consensus, hingga kritik post-development.",
+      "subtopics": [
+        {
+          "id": "C14-T2-S1",
+          "titleId": "Teori modernisasi dan tahapan",
+          "explanationId": "Modernisasi memandang pembangunan sebagai jalan bertahap menuju masyarakat industri modern, diwakili tahapan Rostow dan dualisme sektor tradisional-modern. Teori ini mendominasi kebijakan era Perang Dingin dan memandang keterbelakangan sebagai kondisi internal yang harus dimodernisasi. Kritiknya menyoroti keabaikan konteks kolonial dan relasi kekuasaan global.",
+          "misconception": "Menganggap tahapan Rostow berlaku universal, padahal jalur pembangunan banyak negara menyimpang dari urutan tahapannya."
+        },
+        {
+          "id": "C14-T2-S2",
+          "titleId": "Teori dependency",
+          "explanationId": "Dependency, terutama lewat Frank dan Cardoso, menegaskan bahwa keterbelakangan pinggiran dibentuk oleh relasi eksploitasi dengan inti: surplus dikuras lewat perdagangan tidak setara dan investasi asing. Cardoso menambahkan variasi associated-dependent development di mana elite lokal ikut menanggung relasi itu. Teori ini menggeser pertanyaan dari kegagalan internal ke struktur global.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T2-S3",
+          "titleId": "Analisis sistem dunia",
+          "explanationId": "Wallerstein menyusun ekonomi dunia menjadi inti, semi-pinggiran, dan pinggiran yang saling mengunci dalam pembagian kerja: inti menangkap nilai tambah tinggi, pinggiran menjual bahan mentah. Indonesia dapat dibaca perpindahan posisinya dari penghasil bahan mentah menuju semi-pinggiran industri. Analisis ini menjelaskan posisi relatif dalam rantai nilai global.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T2-S4",
+          "titleId": "Neoliberalisme dan Washington Consensus",
+          "explanationId": "Washington Consensus merangkum resep neoliberal: privatisasi, deregulasi, liberalisasi perdagangan, dan disiplin fiskal, yang ditegakkan lewat syarat pinjaman IMF-Bank Dunia. Implementasinya di Amerika Latin dan Afrika era 1980-1990an memicu perdebatan dampak pada kemiskinan. Pembelajarannya penting untuk menilai reformasi ekonomi era krisis 1998 di Asia.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T2-S5",
+          "titleId": "Kritik post-development",
+          "explanationId": "Post-development, dipopulerkan antara lain oleh Escobar, membongkar wacana pembangunan sebagai proyek yang mendisiplinkan dunia Selatan ke citra Barat dan menghapus pengetahuan lokal. Kritik ini mendorong alternatif seperti pembangunan dari bawah, dekolonial, dan wellbeing alternatif. Mahasiswa dilatih membaca mana yang diambil dan ditolak dari warisan ini dalam kebijakan nyata.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T3",
+      "titleId": "Pendekatan Pembangunan Manusia",
+      "introId": "Topik ini menelaah pendekatan kapabilitas Sen, laporan pembangunan manusia, dimensi pendidikan dan kesehatan, gender dan pembangunan, serta kaitannya dengan pembangunan berkelanjutan.",
+      "subtopics": [
+        {
+          "id": "C14-T3-S1",
+          "titleId": "Pendekatan kapabilitas Sen",
+          "explanationId": "Amartya Sen mendefinisikan pembangunan sebagai pelebaran kapabilitas, yaitu kebebasan riil orang menjalani hidup yang mereka nilai, bukan sekadar kepemilikan barang. Pendapatan adalah alat, bukan tujuan, sehingga pendidikan, kesehatan, dan partisipasi menjadi pembangunan itu sendiri. Pendekatan ini menjadi fondasi indeks pembangunan manusia global.",
+          "misconception": "Mengira pendekatan Sen identik dengan mengukur kebahagiaan, padahal fokusnya kapabilitas dan kebebasan riil yang bisa dioperasionalkan."
+        },
+        {
+          "id": "C14-T3-S2",
+          "titleId": "Laporan pembangunan manusia",
+          "explanationId": "Human Development Report UNDP sejak 1990 menerbitkan HDI dan indeks turunannya seperti indeks ketimpangan HDI dan gender. Laporan tahunan menetapkan agenda global pembangunan manusia dan menjadi rujukan kebijakan lintas negara. Indonesia menerjemahkan kerangka ini ke IPM yang dihitung BPS untuk semua kabupaten.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T3-S3",
+          "titleId": "Dimensi pendidikan dan kesehatan",
+          "explanationId": "Pendidikan dan kesehatan adalah investasi kapabilitas yang menentukan produktivitas jangka panjang dan kesetaraan kesempatan. Indikatornya seperti harapan lama sekolah, angka harapan hidup, dan stunting diangkat dalam perencanaan Indonesia. Analisis spasial menunjukkan dimensi ini sering menjadi sumber ketimpangan terbesar antarwilayah.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T3-S4",
+          "titleId": "Gender dan pembangunan (GAD)",
+          "explanationId": "GAD memindahkan fokus dari perempuan semata ke relasi gender struktural yang membentuk akses sumber daya dan keputusan. Indeks pembangunan gender dan indeks pemberdayaan gender mengukur jurang capaian perempuan dan laki-laki. Kebijakan sensitif gender menuntut data terpilah dan partisipasi perempuan dalam perencanaan.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T3-S5",
+          "titleId": "Kaitan dengan pembangunan berkelanjutan",
+          "explanationId": "Pembangunan manusia dan keberlanjutan bertemu pada gagasan bahwa kebutuhan kini tidak boleh merusak kapasitas generasi datang, sebagaimana dirumuskan laporan Brundtland. Indikator SDG menggabungkan dimensi sosial, ekonomi, dan lingkungan dalam satu kerangka. Implementasinya menuntut integrasi lintas sektor yang sulit namun menentukan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T4",
+      "titleId": "Kemiskinan dan Ketimpangan",
+      "introId": "Topik ini melatih analisis kemiskinan dan ketimpangan: garis kemiskinan BPS, Gini dan Lorenz, perangkap kemiskinan spasial, kemiskinan desa-kota, serta perlindungan sosial PKH dan BLT.",
+      "subtopics": [
+        {
+          "id": "C14-T4-S1",
+          "titleId": "Garis kemiskinan dan metodologi BPS",
+          "explanationId": "BPS menghitung garis kemiskinan sebagai penjumlahan kebutuhan pangan dasar 2.100 kilokalori dan kebutuhan nonpangan minimal, berbeda per wilayah sesuai harga lokal. Angka kemiskinan resmi berbasis pengeluaran, sehingga kemiskinan dimensi lain seperti gizi dan pendidikan perlu ukuran tambahan. Pemahaman metodologi mencegah salah baca tren kemiskinan antarwilayah.",
+          "misconception": "Menganggap satu garis kemiskinan nasional berlaku sama di semua wilayah, padahal garis kemiskinan BPS dihitung per wilayah mengikuti harga lokal."
+        },
+        {
+          "id": "C14-T4-S2",
+          "titleId": "Koefisien Gini dan kurva Lorenz",
+          "explanationId": "Kurva Lorenz memplot kumulatif populasi terhadap kumulatif pendapatan, dan koefisien Gini mengukur luas antara diagonal kesetaraan dengan kurva tersebut. Nilai Gini Indonesia biasanya dilaporkan BPS pada level konsumsi, dengan kawasan perkotaan lebih timpang. Praktikum menghitung Gini dari data kelas pengeluaran melatih pemahaman metode ini.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T4-S3",
+          "titleId": "Perangkap kemiskinan spasial",
+          "explanationId": "Perangkap kemiskinan spasial terjadi bila lokasi terpencil, tanah miskin, dan akses pasar buruk saling menguatkan sehingga kemiskinan menetap antargenerasi. Peta kemiskinan yang konsisten menunjukkan kluster daerah miskin di kawasan tertentu. Kebijakan menanggapi ini lewat konektivitas, layanan dasar, dan migrasi yang aman.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T4-S4",
+          "titleId": "Kemiskinan desa versus kota",
+          "explanationId": "Kemiskinan desa ditandai akses lahan dan pasar yang terbatas, sementara kemiskinan kota dipengaruhi biaya hidup tinggi, pekerja informal, dan kampung padat. Garis kemiskinan kota lebih tinggi sehingga angka tidak boleh dibandingkan mentah-mentah antarkawasan. Kebijakan dua kawasan menuntut instrumen berbeda dari sekadar bantuan tunai.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T4-S5",
+          "titleId": "Perlindungan sosial: PKH dan BLT",
+          "explanationId": "PKH memberi bantuan tunai bersyarat untuk mendorong investasi kesehatan dan pendidikan keluarga miskin, sedangkan BLT dan turunannya memberi jaring pengaman konsumsi saat harga naik. Efektivitasnya bergantung pada penargetan data, cakupan, dan komitmen anggaran. Evaluasi program menilai dampak konsumsi, gizi, dan mobilitas sosial anak.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T5",
+      "titleId": "Disparitas Spasial dan Growth Pole",
+      "introId": "Topik ini menganalisis disparitas regional Indonesia, kesenjangan Barat-Timur, teori growth pole Perroux, efek spread dan backwash, serta kausalitas kumulatif Myrdal.",
+      "subtopics": [
+        {
+          "id": "C14-T5-S1",
+          "titleId": "Tren disparitas regional Indonesia",
+          "explanationId": "Disparitas regional Indonesia dibaca dari PDRB per kapita, IPM, dan infrastruktur antarprovinsi, dengan tren yang berubah era: desentralisasi dan komoditas mempercepat konvergensi sebagian kawasan. Analisis konvergensi menguji apakah wilayah miskin mengejar wilayah kaya seiring waktu. Hasilnya menginformasikan alokasi anggaran daerah tertinggal.",
+          "misconception": "Menganggap disparitas regional statis, padahal trennya berubah mengikuti siklus komoditas, kebijakan transfer, dan pembangunan infrastruktur."
+        },
+        {
+          "id": "C14-T5-S2",
+          "titleId": "Kesenjangan Barat-Timur Indonesia",
+          "explanationId": "Kawasan barat Indonesia terkonsentrasi penduduk, industri, dan layanan, sementara kawasan timur kaya sumber daya namun tertinggal dalam akses dan capaian manusia. Jurang ini berakar pada warisan pola investasi kolonial dan geografi kepulauan yang memahal biaya logistik. Kebijakan meratakan meliputi transfer daerah khusus, Tol Laut, dan koridor pembangunan timur.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T5-S3",
+          "titleId": "Teori pusat pertumbuhan Perroux",
+          "explanationId": "Perroux menekankan pertumbuhan tidak muncul merata melainkan di pusat yang memuat industri pendorong (propulsive industry) dengan jaringan pengganda. Teori ini memandu kebijakan membangun simpul industri untuk menarik pertumbuhan regional. Kegagalan menerapkannya biasanya terjadi bila industri pendorong tidak benar-benar terhubung dengan wilayah sekitarnya.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T5-S4",
+          "titleId": "Industri pendorong; spread dan backwash",
+          "explanationId": "Industri pendorong memicu dua arah: spread menyebarkan manfaat ke pinggiran lewat permintaan dan penyebaran teknologi, backwash menguras tenaga dan modal ke pusat. Saldo kedua efek menentukan apakah pusat tumbuh bersama pinggiran atau menindasnya. Kebijakan koridor dan penciptaan simpul menengah bertujuan menggeser saldo ke spread.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T5-S5",
+          "titleId": "Kausalitas kumulatif sirkular Myrdal",
+          "explanationId": "Myrdal menjelaskan ketimpangan membesar karena efek saling menguatkan: migrasi tenaga, modal, dan layanan mengalir ke tempat yang sudah maju. Prosese ini menjelaskan dominasi Jakarta dan jurang yang bertahan meski transfer fiskal mengalir. Kebijakan korektif menuntut intervensi yang memutus lingkar penumpukan, bukan hanya insentif parsial.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T6",
+      "titleId": "Perencanaan Pembangunan Indonesia",
+      "introId": "Topik ini menelusuri perencanaan Indonesia: sejarah Repelita, kerangka RPJMN dan RPJPD, peran Bappenas dan Bappeda, MP3EI, hingga proyek ibu kota baru IKN.",
+      "subtopics": [
+        {
+          "id": "C14-T6-S1",
+          "titleId": "Sejarah Repelita lima tahunan",
+          "explanationId": "Repelita menjadi kerangka perencanaan lima tahunan era Orde Baru sejak 1969, menyusun prioritas pangan, infrastruktur, dan stabilisasi ekonomi dengan dukungan penolong swastanasional. Repelita menggabungkan logika komando pusat dengan penyaluran subsidi dan program besar seperti transmigrasi. Warisannya masih terlihat pada tradisi perencanaan top-down dan lembaga perencana nasional.",
+          "misconception": "Menganggap perencanaan nasional Indonesia dimulai saat Reformasi, padahal tradisi perencanaan lima tahunan sudah terbangun sejak Repelita pertama 1969."
+        },
+        {
+          "id": "C14-T6-S2",
+          "titleId": "Kerangka RPJMN dan RPJPD",
+          "explanationId": "RPJMN adalah dokumen perencanaan lima tahunan yang dijabarkan dari RPJPN dua puluh tahunan dan diselaraskan dengan masa kepala pemerintahan, lalu dituangkan lebih lanjut dalam Renstra kementerian serta RPJMD dan RKPD di daerah. Sistem ini menuntut keselarasan dokumen vertikal dan horizontal agar anggaran berjalan efektif. Evaluasi tahunan menutup siklus perencanaan.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T6-S3",
+          "titleId": "Peran Bappenas dan Bappeda",
+          "explanationId": "Bappenas menyusun perencanaan nasional dan menyelaraskan anggaran besar, sedangkan Bappeda mewakilinya di provinsi dan kabupaten dengan Musyawarah Perencanaan Pembangunan dari desa. Relasi vertikal ini menentukan bagaimana prioritas nasional diterjemahkan menjadi proyek daerah. Pemahaman mekanisme ini penting bagi analis yang bekerja lintas jenjang.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T6-S4",
+          "titleId": "MP3EI dan percepatan pembangunan",
+          "explanationId": "MP3EI 2011-2025 merancang percepatan lewat enam koridor ekonomi dengan simpul kota dan produk unggulan, ditambah pembenahan peraturan dan mobilisasi investasi. Dokumen ini contoh perencanaan berbasis koridor yang mengadopsi logika growth pole nasional. Evaluasi terbuka menunjukkan capaian campuran antar koridor karena ketergantungan pada investasi swasta dan komoditas.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T6-S5",
+          "titleId": "Proyek ibu kota baru IKN",
+          "explanationId": "Keputusan memindahkan ibu kota ke Nusantara di Kalimantan Timur melalui undang-undang 2022 menjadi proyek pembangunan besar yang mengandung argumen keseimbangan wilayah, risiko lingkungan, dan keberlanjutan fiskal. IKN menyeret pertanyaan spasial: siapa yang akan menang, kawasan mana yang tumbuh, dan bagaimana dampaknya ke Kalimantan. Kasus ini mempertemukan teori growth pole dengan praktik perencanaan mutakhir.",
+          "misconception": "Memperlakukan IKN sebagai sekadar proyek konstruksi kota, padahal ia kebijakan pembangunan wilayah berimplikasi fiskal, lingkungan, dan migrasi besar."
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T7",
+      "titleId": "Tujuan Global dan Grassroots",
+      "introId": "Topik ini membahas capaian MDG Indonesia, implementasi dan lokalisasi SDG, pembangunan partisipatif grassroots, program pemberdayaan masyarakat, serta peran NGO dan CSO.",
+      "subtopics": [
+        {
+          "id": "C14-T7-S1",
+          "titleId": "Capaian MDG di Indonesia",
+          "explanationId": "Indonesia mencapai sejumlah target MDG 2015, termasuk penurunan kemiskinan ekstrem, perbaikan angka kematian ibu dan anak, serta perluasan pendidikan dasar, meski target tertentu belum tercapai merata antarwilayah. Pengalaman MDG membangun infrastruktur data dan pelaporan indikator nasional. Warisan ini melandasi transisi ke SDG yang lebih luas cakupan.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T7-S2",
+          "titleId": "Implementasi dan lokalisasi SDG",
+          "explanationId": "Indonesia melokalisasi 17 tujuan SDG ke RPJPN, RPJMN, dan RPJMD, dengan tim nasional dan indikator yang dilaporkan secara berkala. Lokalisasi menuntut sinkronisasi data, anggaran, dan regulasi daerah, tantangan yang sangat nyata pada daerah tertinggal. Pemetaan indikator SDG per wilayah menjadi alat pemantauan yang dipakai luas.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T7-S3",
+          "titleId": "Pembangunan grassroots dan partisipatif",
+          "explanationId": "Pembangunan partisipatif melibatkan masyarakat dalam identifikasi masalah, perencanaan, dan pengawasan melalui musyawarah desa dan forum seperti Musrenbang. Pendekatan ini lahir dari kritik atas perencanaan top-down yang tidak menjawab kebutuhan lokal. Efektivitasnya bergantung pada ruang keputusan nyata, bukan sekadar formalitas pertemuan.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T7-S4",
+          "titleId": "Program pemberdayaan komunitas",
+          "explanationId": "Program seperti P3DT dan PNPM Mandiri menyediakan dana langsung komunitas dengan pendampingan untuk proyek yang dipilih masyarakat sendiri, kini diteruskan semangat Dana Desa sejak 2015. Evaluasi menunjukkan dampak pada infrastruktur desa dan partisipasi, sambil menandai risiko penyalahgunaan dana. Program ini contoh penerapan new public management pada tingkat komunitas.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T7-S5",
+          "titleId": "Peran NGO dan CSO",
+          "explanationId": "NGO dan CSO menjalankan advokasi kebijakan, pendampingan komunitas, dan peningkatan akuntabilitas, dari pengawasan anggaran hingga perlindungan lingkungan. Kekuatan mereka ada pada kedekatan lapangan dan fleksibilitas, dengan tantangan pendanaan dan legitimasi representasi. Kolaborasi pemerintah-NGO menentukan kualitas program pemberdayaan di banyak wilayah.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C14-T8",
+      "titleId": "Proyek dan Dampak Spasial",
+      "introId": "Topik penutup membahas siklus proyek pembangunan, dampak spasial bendungan, kebun, dan transmigrasi, relokasi dan kompensasi, metode evaluasi dampak, serta alat partisipasi dan pemberdayaan.",
+      "subtopics": [
+        {
+          "id": "C14-T8-S1",
+          "titleId": "Siklus proyek pembangunan",
+          "explanationId": "Siklus proyek berjalan dari identifikasi, studi kelayakan, perencanaan, implementasi, hingga monitoring dan evaluasi pasca operasi. Kesalahan di tahap awal seperti proyeksi permintaan yang terlalu optimistis menghantui biaya di tahap berikutnya. Pemahaman siklus membantu analis menempatkan alat evaluasi pada titik yang tepat.",
+          "misconception": "Menganggap proyek selesai saat pembangunan rampung, padahal evaluasi dampak jangka panjang adalah bagian wajib siklusnya."
+        },
+        {
+          "id": "C14-T8-S2",
+          "titleId": "Dampak spasial: bendungan, kebun, transmigrasi",
+          "explanationId": "Proyek besar mengubah ruang: bendungan menggenangi lahan dan memindahkan permukiman, perluasan kebun mengubah tutupan hutan dan struktur tenurial, transmigrasi membentuk pola permukiman baru. Dampaknya menjangkau mata pencaharian, jaringan sosial, dan ekologi dalam skala yang berbeda-beda. Analisis spasial proyek membandingkan kondisi sebelum dan sesudah pada peta.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T8-S3",
+          "titleId": "Relokasi dan kompensasi",
+          "explanationId": "Relokasi penduduk akibat proyek menuntut kompensasi lahan, rumah, dan mata pencaharian yang layak, dengan standar internasional seperti penggantian setara dan partisipasi terdampak. Praktik Indonesia menunjukkan sebagian relokasi gagal karena lokasi baru jauh dari sumber penghidupan. Studi kasus seperti bendungan dan permukiman pengungsian bencana memperkaya pembelajaran ini.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T8-S4",
+          "titleId": "Metode evaluasi dampak",
+          "explanationId": "Evaluasi dampak membandingkan kondisi dengan dan tanpa program lewat metode seperti difference-in-differences, matching, dan randomized control trials bila memungkinkan. Pemilihan metode menyesuaikan desain program dan ketersediaan data. Hasil evaluasi yang sahih menjadi dasar keputusan melanjutkan, memperbaiki, atau menghentikan program.",
+          "misconception": null
+        },
+        {
+          "id": "C14-T8-S5",
+          "titleId": "Alat partisipasi dan pemberdayaan",
+          "explanationId": "Alat partisipasi meliputi PRA (Participatory Rural Appraisal), pemetaan partisipatif, dan pengawasan sosial yang menghadirkan pengetahuan lokal ke perencanaan. Alat ini menuntut fasilitasi yang adil agar suara kelompok rentan tidak tenggelam. Integrasi hasil partisipatif ke dokumen perencanaan resmi adalah ujian akhir keberhasilannya.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menghitung IPM dari indikator BPS",
+      "task": "Kumpulkan indikator harapan hidup, lama sekolah, dan pengeluaran per kapita beberapa kabupaten, hitung IPM dengan normalisasi minimum-maksimum mengikuti metode BPS, lalu bandingkan hasil hitungan Anda dengan IPM resmi dan jelaskan perbedaannya."
+    },
+    {
+      "title": "Latihan koefisien Gini dan kurva Lorenz",
+      "task": "Dari data pengeluaran per kapita berkelompok satu provinsi, gambar kurva Lorenz di Excel atau R, hitung koefisien Gini dengan pendekatan trapesium, dan bandingkan hasilnya antar provinsi atau antarwaktu."
+    },
+    {
+      "title": "Analisis konvergensi disparitas regional",
+      "task": "Ambil PDRB per kapita antarprovinsi selama dua periode yang tersedia, uji konvergensi dengan regresi pertumbuhan awal terhadap level awal (beta convergence), dan interpretasikan apakah wilayah miskin mengejar wilayah kaya."
+    },
+    {
+      "title": "Memetakan indikator SDG per provinsi",
+      "task": "Pilih tiga indikator SDG yang datanya tersedia publik per provinsi, buat peta choropleth di QGIS dengan klasifikasi yang tepat, dan tuliskan pola spasialnya beserta usulan prioritas daerah yang paling membutuhkan intervensi."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan ukuran pembangunan berbasis PDB dan berbasis kapabilitas, serta tunjukkan keterbatasan masing-masing dengan contoh.",
+      "type": "konsep"
+    },
+    {
+      "q": "Bandingkan teori modernisasi dan teori dependency dalam menjelaskan posisi Indonesia dalam ekonomi global, dan tunjukkan kekuatan serta kelemahan tiap kerangka.",
+      "type": "esai"
+    },
+    {
+      "q": "Jika pendapatan per kapita tumbuh rata-rata 5 persen per tahun, berapa perkiraan tahun yang dibutuhkan agar pendapatan menjadi dua kali lipat menggunakan aturan 70?",
+      "type": "numerik"
+    },
+    {
+      "q": "Analisis kesenjangan Barat-Timur Indonesia dengan kerangka growth pole, spread, backwash, dan kausalitas kumulatif, serta usulkan dua kebijakan korektifnya.",
+      "type": "esai"
+    },
+    {
+      "q": "Apakah yang dimaksud lokalisasi SDG di Indonesia, dan apa tantangan utamanya pada jenjang kabupaten atau kota?",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Menyamakan pertumbuhan PDB dengan pembangunan tanpa melihat distribusi, dimensi manusia, dan dampak lingkungan.",
+    "Membandingkan angka kemiskinan atau garis kemiskinan antarwilayah tanpa memperhatikan deflator dan perbedaan harga lokal.",
+    "Menghitung Gini atau IPM dengan rumus dan normalisasi yang keliru sehingga hasilnya tidak dapat dibandingkan dengan angka resmi.",
+    "Membaca disparitas regional sebagai masalah statis dan mengabaikan dinamika komoditas, migrasi, dan transfer fiskal antarperiode.",
+    "Menganggap partisipasi berakhir pada rapat perencanaan tanpa memastikan masukan masyarakat benar-benar masuk ke keputusan dan anggaran."
+  ],
+  "conceptualSummary": "Geografi pembangunan memadukan pengukuran dan kritik: ukuran seperti IPM, Gini, garis kemiskinan, dan indeks multidimensional harus dibaca bersama teori dari modernisasi hingga post-development agar tidak menipu. Pendekatan kapabilitas menggeser fokus dari pendapatan ke kebebasan dan kapabilitas manusia, sementara analisis spasial mengungkap disparitas regional dan perangkap kemiskinan lokasi. Teori growth pole, spread-backwash, dan kausalitas kumulatif menjelaskan mengapa pusat menarik sumber daya dan mengapa kebijakan korektif Indonesia seperti MP3EI, Tol Laut, hingga IKN dirancang. Perencanaan nasional berevolusi dari Repelita menuju RPJPN-RPJMN yang selaras SDG, didampingi instrumen perlindungan sosial dan pemberdayaan komunitas. Kompetensi inti mata kuliah ini adalah mampu mengukur, memetakan, dan mengevaluasi pembangunan secara kritis untuk praktik kebijakan yang lebih adil.",
+  "textbooks": [
+    "Peet, R. and Hartwick, E. (2015). Theories of Development. Guilford Press.",
+    "Todaro, M. and Smith, S. (2015). Economic Development. Pearson.",
+    "Potter, R., Binns, T., Elliott, J. and Smith, D. (2008). Geographies of Development. Pearson.",
+    "Desai, V. and Potter, R. (eds.) (2014). The Companion to Development Studies. Routledge."
+  ],
+  "software": [
+    "Excel",
+    "R",
+    "Stata",
+    "QGIS"
+  ],
+  "competenciesId": [
+    "Mengukur pembangunan dan ketimpangan dengan metode yang benar",
+    "Membandingkan teori pembangunan secara kritis",
+    "Menganalisis disparitas spasial dan perangkap kemiskinan",
+    "Mengevaluasi kerangka perencanaan pembangunan Indonesia",
+    "Merancang penilaian partisipatif untuk proyek dan program"
+  ],
+  "finalCompetency": "Mahasiswa mampu mengukur, memetakan, dan mengevaluasi pembangunan Indonesia secara kritis dari sisi teori, data spasial, dan kebijakan perencanaan."
+}

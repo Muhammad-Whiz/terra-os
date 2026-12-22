@@ -1,0 +1,149 @@
+{
+ "code": "D-10",
+ "title": "Geological Mapping (Pemetaan Geologi)",
+ "nameId": "Pemetaan Geologi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1 undergraduate core (field-intensive)",
+ "semester": "Typically Semester 5-6",
+ "credits": "2-3 SKS",
+ "descriptionId": "Pemetaan Geologi melatih keterampilan observasi, pencatatan, dan sintesis geologi di lapangan. Mata kuliah ini mengajarkan unsur peta geologi, yaitu peta dasar, simbol litologi dan struktur, legenda, serta penampang, disertai teknik lapangan berupa penggunaan kompas-klinometer, pengukuran strike-and-dip, deskripsi dan logging singkapan, pemilihan sampel, dan pemetaan traverse berbasis GPS. Mahasiswa belajar membedakan unit litologi dan struktur, menyusun penampang geologi dari data peta dengan kontur struktur dan masalah tiga titik, serta melakukan iterasi dari observasi lapangan menuju peta interpretatif dan laporan. Kuliah juga menelaah metode survei geologi dari program nasional sistematis hingga pemetaan skala sumberdaya, serta meninjau standar Indonesia termasuk pemetaan kuadran sistematis Pusat Survei Geologi dan program peta geologi resolusi tinggi 1:25.000 Badan Geologi, sebagai persiapan tanggung jawab pemetaan di industri dan pemerintahan.",
+ "deepIntroduction": "Peta geologi adalah produk khas disiplin geologi: satu lembar yang menyatukan observasi lapangan, penalaran stratigrafi, dan interpretasi struktur menjadi dokumen yang dapat digunakan oleh peneliti, insinyur, dan perencana. Mata kuliah ini melatih keahlian (craft) tersebut, karena pemetaan tidak dapat dipelajari hanya dari buku. Mahasiswa diajak menempuh siklus lengkap: menyiapkan peta dasar dan pramapping dari citra, melakukan traverse dan logging singkapan, mencatat dengan konvensi buku lapangan yang disiplin, mengukur orientasi dengan kompas-klinometer, lalu menyusun unit peta, penampang, dan laporan akhir. Perbedaan dengan mata kuliah lain adalah tekanan presisi: setiap garis kontak, setiap angka orientasi, dan setiap unit peta harus dapat dipertanggungjawabkan dengan bukti lapangan.\n\nKuliah ini juga menghubungkan mahasiswa dengan standar profesional Indonesia. Pusat Survei Geologi telah memetakan lembar kuadran sistematis di seluruh nusantara sebagai tulang punggung peta geologi nasional, sementara Badan Geologi mendorong program peta geologi resolusi tinggi skala 1:25.000 untuk daerah prioritas seperti kota besar, wilayah bencana, dan koridor infrastruktur. Industri tambang, panas bumi, dan geoteknik mengandalkan pemetaan permukaan sebagai tahap pertama setiap proyek. Dengan menyelesaikan proyek pemetaan berbobot lapangan, mahasiswa membangun portofolio kerja nyata dan kebiasaan kerja yang dituntut di dunia profesional: teliti, terdokumentasi, dan jujur terhadap ketidakpastian.",
+ "objectivesId": [
+  "Menghasilkan peta geologi pada skala dan standar yang ditetapkan.",
+  "Mengukur orientasi struktural secara akurat dengan kompas-klinometer.",
+  "Mendeskripsikan dan melakukan logging singkapan secara sistematis.",
+  "Menyusun penampang geologi dari data lapangan dan peta.",
+  "Menafsirkan peta untuk keperluan eksplorasi dan rekayasa."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Geologi Struktur (D-04)",
+  "Stratigrafi (D-06)"
+ ],
+ "conceptsId": [
+  {"term": "Peta geologi", "en": "geological map", "def": "Peta yang menampilkan sebaran unit batuan dan struktur geologi pada peta dasar topografi dengan legenda baku."},
+  {"term": "Strike dan dip", "en": "strike and dip", "def": "Notasi orientasi bidang geologi yang menjadi data dasar terbanyak dalam pemetaan."},
+  {"term": "Unit litologi", "en": "lithological unit", "def": "Kelompok batuan dengan karakter litologi seragam yang dipisahkan pada peta sebagai unit pemetaan."},
+  {"term": "Singkapan", "en": "outcrop", "def": "Tampak batuan di permukaan yang menjadi jendela utama observasi lapangan; kepadatan dan mutunya menentukan mutu peta."},
+  {"term": "Traverse", "en": "traverse", "def": "Jalur observasi sistematis yang dilalui untuk menutup area pemetaan secara efisien."},
+  {"term": "Kontur struktur", "en": "structure contour", "def": "Garis ketinggian pada bidang geologi yang dipakai untuk membaca geometri bawah permukaan."},
+  {"term": "Masalah tiga titik", "en": "three-point problem", "def": "Metode menghitung strike dan dip bidang dari ketinggian kontak pada tiga titik yang diketahui."},
+  {"term": "Penampang geologi", "en": "cross-section", "def": "Gambar potongan vertikal peta geologi yang menafsirkan geometri bawah permukaan secara konsisten dengan data orientasi."},
+  {"term": "Lembar kuadran", "en": "quadrangle sheet", "def": "Lembar peta geologi sistematis yang dibatasi grid koordinat baku, unit publikasi resmi survei geologi nasional."},
+  {"term": "Buku lapangan", "en": "field notebook", "def": "Catatan lapangan terstandar berisi lokasi, deskripsi, sketsa, dan data orientasi; dokumen bukti utama seluruh peta."}
+ ],
+ "theoriesId": [
+  "Penerapan superposisi dalam pemetaan: urutan relatif unit pada peta disusun dari prinsip stratigrafi dasar sebelum dipetakan sebagai kontak.",
+  "Metode kontur struktur: geometri bidang di bawah permukaan direkonstruksi dari kontur ketinggian kontak, dasar penyusunan penampang dan interpretasi.",
+  "Geometri masalah tiga titik: strike dan dip bidang dapat dihitung matematis dari ketinggian kontak tiga titik, alat baku penentuan orientasi dari peta.",
+  "Prinsip proyeksi peta dan georeferencing: pemilihan sistem koordinat dan proyeksi menentukan akurasi posisi, skala, dan integrasi data GIS.",
+  "Penalaran uniformitarianisme di lapangan: proses masa kini digunakan untuk menafsirkan unit dan struktur yang teramati pada singkapan."
+ ],
+ "applicationsId": [
+  "Pemetaan eksplorasi mineral untuk target inventory dan detailing.",
+  "Pemetaan geologi teknik untuk investigasi lokasi konstruksi.",
+  "Karakterisasi lapangan panas bumi berbasis pemetaan permukaan.",
+  "Pendukung pemetaan bahaya dan tata guna lahan."
+ ],
+ "indonesiaExamples": [
+  {"title": "Pemetaan kuadran sistematis Pusat Survei Geologi", "location": "Seluruh nusantara, contoh Lembar Bandung dan Lembar Jogjakarta", "detail": "Pusat Survei Geologi (sebelumnya Geological Survey Institute) telah menerbitkan lembar kuadran geologi skala 1:100.000 di seluruh Indonesia sebagai peta dasar nasional. Lembar-lembar ini menjadi rujukan mutlak mahasiswa sebelum memetakan suatu area dan contoh standar penulisan legenda serta marginalia resmi."},
+  {"title": "Program peta geologi resolusi tinggi 1:25.000 Badan Geologi", "location": "Kota besar dan daerah prioritas, antara lain Padang, Bandung, dan Yogyakarta", "detail": "Badan Geologi menjalankan program pemetaan geologi skala 1:25.000 untuk daerah padat penduduk dan rawan bencana agar tata ruang berbasis data. Program ini menunjukkan bagaimana skala pemetaan dipilih sesuai kebutuhan dan risiko area."},
+  {"title": "Pemetaan permukaan lapangan panas bumi", "location": "Contoh lapangan Kamojang, Jawa Barat dan Ulubelu, Lampung", "detail": "Eksplorasi panas bumi Indonesia selalu dimulai dari pemetaan geologi permukaan untuk menentukan zona teralterasi (altered zone), jalur struktur permeabel, dan target pengeboran. Kasus ini memperlihatkan konversi data peta menjadi keputusan investasi."},
+  {"title": "Pemetaan sesar aktif untuk mitigasi di Bandung", "location": "Sesar Lembang dan sekitarnya, Jawa Barat", "detail": "Pemetaan detail jejak Sesar Lembang oleh tim Badan Geologi menghasilkan data setback sesar yang digunakan dalam pengendalian pemanfaatan ruang kawasan Bandung. Kasus ini menegaskan nilai publik pemetaan geologi yang akurat."}
+ ],
+ "internationalExample": "British Geological Survey memetakan seluruh wilayah Inggris pada skala 1:50.000 dengan standar lembar baku dan kini berlanjut ke pemodelan geologi 3D nasional. Praktik survey sistematis semacam ini menjadi tolok ukur internasional yang dipandu dalam perbandingan dengan program kuadran dan 1:25.000 di Indonesia.",
+ "topics": [
+  {"topic_id": "D-10-T01", "titleId": "Unsur-Unsur Peta Geologi", "introId": "Topik pembuka membangun literasi membaca dan menyusun peta geologi. Mahasiswa menguasai komponen peta dari peta dasar hingga marginalia.",
+   "subtopics": [
+    {"id": "D-10-T01-S01", "titleId": "Peta dasar dan kendali topografi", "explanationId": "Peta geologi dibangun di atas peta topografi yang memberi konteks elevasi, drainase, dan akses; mutu peta dasar menentukan mutu kontak geologi. Pemilihan peta dasar disesuaikan dengan skala pemetaan.", "misconception": "Kesalahan umum adalah menggambar kontak geologi dengan mengabaikan kontur topografi, padahal jalur kontak batas pada lanskap bergelombang harus mengikuti aturan V pada lembah untuk membaca arah kemiringan."},
+    {"id": "D-10-T01-S02", "titleId": "Unit litologi dan simbolnya", "explanationId": "Unit litologi didefinisikan dari karakter batuan dan dilambangkan dengan kode warna plus pola; unit terkecil yang dipetakan ditentukan oleh skala. Konsistensi unit antar lembar sangat penting.", "misconception": null},
+    {"id": "D-10-T01-S03", "titleId": "Simbol struktur dan orientasi", "explanationId": "Simbol strike-and-dip, strike vertikal, foliasi, dan sesar dipasang pada titik pengukuran dengan angka orientasi. Kepadatan simbol menunjukkan kerapatan data dan mutu peta.", "misconception": null},
+    {"id": "D-10-T01-S04", "titleId": "Legenda, skala, dan marginalia", "explanationId": "Legenda menyusun unit dari muda ke tua beserta deskripsi singkat, sedangkan marginalia memuat skala, proyeksi, rujukan data, dan penulis. Kelengkapan ini adalah syarat peta resmi.", "misconception": null},
+    {"id": "D-10-T01-S05", "titleId": "Konvensi warna dan pola", "explanationId": "Konvensi warna mengikuti kebiasaan internasional seperti magenta untuk intrusi dan biru untuk samudra; pola membedakan litologi saat cetak hitam-putih. Konsistensi konvensi memudahkan pembaca lintas lembar.", "misconception": null}
+   ]},
+  {"topic_id": "D-10-T02", "titleId": "Teknik Pemetaan Lapangan", "introId": "Topik ini mengajarkan strategi bekerja di lapangan, dari rencana traverse hingga pencatatan. Mahasiswa belajar bekerja efisien tanpa kehilangan data.",
+   "subtopics": [
+    {"id": "D-10-T02-S01", "titleId": "Strategi traverse dan berbasis singkapan", "explanationId": "Traverse mengikuti jalur yang menutup area secara efisien, sementara strategi berbasis singkapan mengejar observasi berkualitas tinggi; kombinasi keduanya disesuaikan dengan tutupan vegetasi Indonesia. Perencanaan harian menentukan hasil akhir.", "misconception": null},
+    {"id": "D-10-T02-S02", "titleId": "Konvensi buku lapangan dan sketsa", "explanationId": "Buku lapangan memuat tanggal, lokasi, deskripsi, sketsa, dan data orientasi dengan penomoran stasiun yang jelas. Kebiasaan mencatat lengkap sejak hari pertama adalah kompetensi yang paling diuji industri.", "misconception": null},
+    {"id": "D-10-T02-S03", "titleId": "Penentuan posisi GPS dan smartphone", "explanationId": "GPS memastikan posisi stasiun akurat, sementara aplikasi smartphone menambah kemudahan namun perlu diwaspadai ketelitian dan baterai. Pendataan digital seperti FieldMove Clino mempercepat input data.", "misconception": null},
+    {"id": "D-10-T02-S04", "titleId": "Pramapping foto udara dan satelit", "explanationId": "Foto udara dan citra satelit dipakai untuk memetakan awal kontak, struktur, dan akses sebelum turun lapangan. Pramapping menekan waktu lapangan dan mengarahkan traverse ke singkapan penting.", "misconception": null},
+    {"id": "D-10-T02-S05", "titleId": "Pemilihan skala pemetaan", "explanationId": "Skala ditentukan tujuan: rekonaisansi 1:100.000, pemetaan detail 1:25.000, dan situs teknis 1:5.000. Kesalahan skala membuat unit terlalu besar atau terlalu kecil untuk dikelola.", "misconception": null}
+   ]},
+  {"topic_id": "D-10-T03", "titleId": "Kompas-Klinometer dan Pengukuran", "introId": "Topik ini menelusuri keterampilan pengukuran orientasi secara presisi. Mahasiswa dilatih mengurangi kesalahan melalui teknik dan cek silang.",
+   "subtopics": [
+    {"id": "D-10-T03-S01", "titleId": "Pengukuran strike dan dip", "explanationId": "Bidang geologi diukur pada bidang yang representatif dengan kompas-klinometer, baik dengan metode kontak maupun target. Repetisi pengukuran pada satu bidang menurunkan kesalahan acak.", "misconception": null},
+    {"id": "D-10-T03-S02", "titleId": "Trend dan plunge garis", "explanationId": "Garis seperti lineasi, axis lipatan, dan slickenside diukur trend dan plunge dengan kompas dipasang sejajar garis. Data garis melengkapi data bidang untuk analisis geometri.", "misconception": null},
+    {"id": "D-10-T03-S03", "titleId": "Sistem notasi lapangan", "explanationId": "Notasi lapangan menggabungkan simbol singkat dan angka, misalnya kelas batuan, jenis data, dan prioritas. Sistem pribadi yang konsisten mempercepat rekapitulasi malam hari.", "misconception": null},
+    {"id": "D-10-T03-S04", "titleId": "Konvensi azimut versus quadrant", "explanationId": "Azimut menulis sudut 0-360 derajat, quadrant menulis N60E dengan dip 35SE; pilihan konvensi harus konsisten dalam satu proyek. Peta resmi Indonesia umumnya memakai azimut.", "misconception": null},
+    {"id": "D-10-T03-S05", "titleId": "Sumber kesalahan dan cek silang", "explanationId": "Kesalahan berasal dari magnetik lokal, kompas tak dikoreksi deklinasi, bidang tidak representatif, dan kesalahan baca. Cek silang antar stasiun dan antar pengukur menjaga mutu data.", "misconception": null}
+   ]},
+  {"topic_id": "D-10-T04", "titleId": "Deskripsi Singkapan dan Pensiilan Sampel", "introId": "Topik ini melatih pencatatan singkapan yang sistematis dan pengambilan sampel yang bermakna. Mahasiswa belajar menilai kualitas observasi.",
+   "subtopics": [
+    {"id": "D-10-T04-S01", "titleId": "Struktur logging singkapan", "explanationId": "Logging singkapan menyusun urutan unit dari bawah ke atas dengan ketebalan, kontak, dan struktur; logging di lapangan mengikuti pola baku yang mudah direkap. Konsistensi format memudahkan perbandingan antar stasiun.", "misconception": null},
+    {"id": "D-10-T04-S02", "titleId": "Litologi, kontak, dan pelapukan", "explanationId": "Deskripsi litologi mencakup mineralogi, tekstur, dan struktur sedimentasi; kontak dicatat tajam, gradasional, atau tererosi. Perlu diperhatikan pelapukan tropika yang sering menutupi batuan asli di Indonesia.", "misconception": null},
+    {"id": "D-10-T04-S03", "titleId": "Pengumpulan data struktural", "explanationId": "Data struktural dicatat pada titik dengan simbol peta beserta relasi potong; prioritas diberikan pada data yang mengendalikan geometri. Kualitas seleksi lebih penting daripada kuantitas.", "misconception": null},
+    {"id": "D-10-T04-S04", "titleId": "Pemilihan dan pelabelan sampel", "explanationId": "Sampel dipilih representatif untuk analisis petrografi, fosil, atau usia, dilabeli dengan nomor stasiun dan koordinat. Sampel tanpa konteks lokasi kehilangan nilai ilmiah.", "misconception": null},
+    {"id": "D-10-T04-S05", "titleId": "Fotografi dengan rujukan skala", "explanationId": "Setiap foto dilengkapi objek skala seperti papan strike-and-dip, geologi hammer, atau orang; arah pandang dicatat. Foto terdokumentasi baik menjadi bukti penting dalam laporan.", "misconception": null}
+   ]},
+  {"topic_id": "D-10-T05", "titleId": "Penampang dan Interpretasi", "introId": "Topik ini menjembatani peta dengan geometri bawah permukaan. Mahasiswa menyusun penampang yang konsisten dan mengelola ketidakpastian.",
+   "subtopics": [
+    {"id": "D-10-T05-S01", "titleId": "Memilih garis penampang", "explanationId": "Garis penampang ideal sejajar arah deformasi atau menutup struktur penting; panjang dan skala harus seimbang. Penempatan yang tepat membuat penampang informatif dan efisien.", "misconception": null},
+    {"id": "D-10-T05-S02", "titleId": "Proyeksi dip dan kontur struktur", "explanationId": "Data dip diproyeksikan ke garis penampang dengan koreksi sudut apparent dip, dan kontur struktur menyusun geometri bidang. Kesalahan proyeksi adalah penyebab utama penampang yang menyesatkan.", "misconception": null},
+    {"id": "D-10-T05-S03", "titleId": "Menyusun geometri bawah permukaan", "explanationId": "Geometri bawah permukaan dibangun dari kontak, dip, dan ketebalan unit dengan prinsip konsistensi. Penampang harus dapat dijelaskan dengan bukti yang sama seperti peta.", "misconception": null},
+    {"id": "D-10-T05-S04", "titleId": "Latihan masalah tiga titik", "explanationId": "Masalah tiga titik dihitung dari ketinggian kontak tiga titik untuk menentukan strike dan dip secara matematis. Latihan berulang menjadikan metode ini semakin terlatih di lapangan.", "misconception": null},
+    {"id": "D-10-T05-S05", "titleId": "Ketidakpastian dan interpretasi alternatif", "explanationId": "Peta dan penampang selalu memuat ketidakpastian; alternatif interpretasi harus diakui dan ditandai. Transparansi inilah yang membedakan laporan profesional dari laporan asal-asalan.", "misconception": null}
+   ]},
+  {"topic_id": "D-10-T06", "titleId": "Metode Survei dan Standar Indonesia", "introId": "Topik penutup menelaah cara lembaga resmi memetakan Indonesia. Mahasiswa siap menghasilkan peta sesuai standar nasional.",
+   "subtopics": [
+    {"id": "D-10-T06-S01", "titleId": "Program survei geologi sistematis", "explanationId": "Survei geologi sistematis menutup wilayah dengan lembar baku pada skala tertentu untuk kebutuhan nasional. Prinsip prioritas, biaya, dan mutu data dipelajari dari praktik lembaga.", "misconception": null},
+    {"id": "D-10-T06-S02", "titleId": "Pemetaan kuadran Pusat Survei Geologi", "explanationId": "Lembar kuadran PSG menjadi tulang punggung peta geologi Indonesia dengan format legenda, marginalia, dan laporan penjelasan yang baku. Mahasiswa belajar membaca dan menilai lembar ini sebagai standar kerja.", "misconception": null},
+    {"id": "D-10-T06-S03", "titleId": "Pemetaan resolusi tinggi 1:25.000 Badan Geologi", "explanationId": "Program 1:25.000 menyasar kota besar dan daerah rawan bencana dengan data yang lebih detail untuk tata ruang. Program ini menunjukkan evolusi standar nasional mengikuti kebutuhan.", "misconception": null},
+    {"id": "D-10-T06-S04", "titleId": "Konvensi lembar dan standar publikasi", "explanationId": "Standar publikasi mengatur simbol, warna, marginalia, dan lampiran seperti penampang serta kolom stratigrafi. Kepatuhan standar menentukan apakah peta dapat diakui resmi.", "misconception": null},
+    {"id": "D-10-T06-S05", "titleId": "Pelaporan dan kompilasi peta", "explanationId": "Laporan penjelasan menyertai peta dengan narasi geologi, data dukungan, dan penampang; kompilasi akhir menggabungkan data lapangan, satelit, dan literatur. Sintesis ini adalah tahap yang paling menentukan nilai ilmiah peta.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Drill pengukuran strike-and-dip", "task": "Ukur 20 bidang pada objek latihan di kampus (dinding, tangga, permukaan curam) dengan kompas-klinometer dalam dua konvensi, catat dengan simbol, hitung rata-rata dan simpangan baku, lalu identifikasi sumber kesalahan utama Anda."},
+  {"title": "Latihan masalah tiga titik", "task": "Dari tiga titik ketinggian kontak pada peta topografi latihan, hitung strike dan dip bidang secara matematis, gambarkan hasilnya pada peta, dan verifikasi dengan metode kontur struktur."},
+  {"title": "Konstruksi penampang dari peta", "task": "Bangun penampang geologi skala sama pada peta kuadran latihan, proyeksikan dip dengan apparent dip, susun geometri bawah permukaan, dan tulis dua interpretasi alternatif untuk zona paling tidak pasti."},
+  {"title": "Proyek pemetaan mini multi-hari", "task": "Petakan area latihan sekitar 2-4 km persegi pada skala 1:25.000 dalam beberapa sesi lapangan terbimbing: pramapping dari citra, traverse berbasis GPS, logging singkapan, kompilasi peta akhir dengan legenda dan penampang, serta laporan singkat sesuai standar lembar resmi."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Uraikan unsur-unsur peta geologi resmi dan fungsi masing-masing, dari peta dasar hingga marginalia.", "type": "konsep"},
+  {"q": "Jelaskan prosedur pengukuran strike-and-dip pada singkapan dan langkah cek silang untuk meminimalkan kesalahan di lapangan.", "type": "esai"},
+  {"q": "Tiga titik pada kontak bidang berada di ketinggian 200 m, 320 m, dan 260 m dengan posisi yang diberikan. Hitung strike dan dip bidang tersebut.", "type": "numerik"},
+  {"q": "Diskusikan bagaimana perbedaan skala pemetaan antara lembar kuadran 1:100.000 dan program 1:25.000 Badan Geologi memengaruhi pilihan unit, presisi kontak, dan keputusan tata ruang.", "type": "esai"},
+  {"q": "Apa perbedaan antara kontak tajam, gradasional, dan tererosi pada logging singkapan, serta bagaimana masing-masing dinyatakan di peta?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Menggambar kontak geologi tanpa menimbang topografi, sehingga kontak tidak mematuhi aturan V pada lembah dan arah kemiringan salah dibaca.",
+  "Mencatat data orientasi tanpa konvensi yang konsisten, menyebabkan data tidak dapat direkap dan dibandingkan antar stasiun.",
+  "Mengabaikan koreksi deklinasi magnetik kompas sehingga seluruh data bergeser beberapa derajat secara sistematis.",
+  "Menyusun penampang tanpa proyeksi apparent dip, membuat geometri bawah permukaan meleset dan penampang tidak dapat dipertanggungjawabkan.",
+  "Mengambil sampel atau foto tanpa mencatat lokasi dan skala, sehingga data kehilangan konteks ilmiah saat direkap."
+ ],
+ "conceptualSummary": "Pemetaan geologi mengubah observasi lapangan menjadi dokumen ilmiah yang dapat digunakan lintas disiplin, melalui peta dasar yang baik, pengukuran yang presisi, pencatatan yang disiplin, dan interpretasi yang jujur. Teknik kompas-klinometer, logging singkapan, kontur struktur, dan masalah tiga titik membentuk perangkat teknis dasar setiap geolog. Penampang menafsirkan geometri bawah permukaan dengan ketidakpastian yang dinyatakan terbuka. Standar Indonesia, dari lembar kuadran Pusat Survei Geologi hingga program 1:25.000 Badan Geologi, memberi kerangka publikasi resmi yang menghubungkan pekerjaan lapangan dengan tata ruang dan industri. Kompetensi pemetaan adalah keterampilan tangan dan pikiran sekaligus yang hanya matang melalui latihan lapangan berulang.",
+ "textbooks": [
+  "Compton, R. R. (1985). Geology in the Field. Wiley.",
+  "Lisle, R. J., Brabham, P., & Barnes, J. W. (2011). Basic Geological Mapping (5th ed.). Wiley.",
+  "McClay, K. R. (1987). The Mapping of Geological Structures. Wiley.",
+  "Maltman, A. (1990). Geological Maps: An Introduction. Chapman & Hall.",
+  "Butler, B. C. M., & Bell, A. M. (1988). Interpretation of Geological Maps. Longman."
+ ],
+ "software": [
+  "QGIS",
+  "ArcGIS Pro",
+  "Stereonet (Allmendinger)",
+  "FieldMove Clino (digital field mapping)",
+  "Google Earth Pro"
+ ],
+ "competenciesId": [
+  "Menggunakan kompas-klinometer secara akurat dan meminimalkan kesalahan pengukuran.",
+  "Mendeskripsikan dan melakukan logging singkapan dengan format baku.",
+  "Menghasilkan peta geologi lapangan pada skala yang ditetapkan.",
+  "Menyusun penampang geologi yang konsisten dengan data orientasi.",
+  "Mengompilasi peta dan laporan sesuai standar survei geologi Indonesia."
+ ],
+ "finalCompetency": "Mahasiswa mampu melaksanakan proyek pemetaan geologi mandiri dari persiapan, observasi lapangan, hingga peta, penampang, dan laporan sesuai standar nasional sebagai dasar kerja profesional di industri dan pemerintahan."
+}

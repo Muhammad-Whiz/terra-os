@@ -1,0 +1,256 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  TERRA OS DESIGN SYSTEM
+  Swiss-grade cartographic palette. Tokens are centralized here; components
+  must consume tokens, never hardcode hex values.
+  Primary: Atlas Ivory / Terra Ink / Forest Core / Moss / Mineral Blue.
+  Accents (Contour Sand, Field Ochre, Earth Clay) are used sparingly.
+*/
+@theme inline {
+  /* Terra palette (raw tokens) */
+  --color-atlas-ivory: #F7F7F2;
+  --color-paper-white: #FFFFFF;
+  --color-terra-ink: #172B27;
+  --color-forest-core: #28483B;
+  --color-moss: #68816B;
+  --color-sage-mist: #E3EBE3;
+  --color-mineral-blue: #607F91;
+  --color-contour-sand: #D9C8A5;
+  --color-field-ochre: #C39253;
+  --color-earth-clay: #B66F59;
+  --color-border-stone: #E5E6DF;
+  --color-muted-text: #66716A;
+  --color-forest-deep: #1D3830;
+  --color-charcoal-green: #0F1D19;
+
+  /* shadcn/ui semantic mapping */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-dm-serif), Georgia, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", monospace;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 10px);
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Light: Atlas Ivory base */
+  --background: #F7F7F2;
+  --foreground: #172B27;
+  --card: #FFFFFF;
+  --card-foreground: #172B27;
+  --popover: #FFFFFF;
+  --popover-foreground: #172B27;
+  --primary: #28483B;
+  --primary-foreground: #F7F7F2;
+  --secondary: #E3EBE3;
+  --secondary-foreground: #28483B;
+  --muted: #EFEEE8;
+  --muted-foreground: #66716A;
+  --accent: #E3EBE3;
+  --accent-foreground: #28483B;
+  --destructive: #B66F59;
+  --destructive-foreground: #FFFFFF;
+  --border: #E5E6DF;
+  --input: #E5E6DF;
+  --ring: #68816B;
+  --chart-1: #28483B;
+  --chart-2: #607F91;
+  --chart-3: #C39253;
+  --chart-4: #68816B;
+  --chart-5: #B66F59;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #172B27;
+  --sidebar-primary: #28483B;
+  --sidebar-primary-foreground: #F7F7F2;
+  --sidebar-accent: #E3EBE3;
+  --sidebar-accent-foreground: #28483B;
+  --sidebar-border: #E5E6DF;
+  --sidebar-ring: #68816B;
+}
+
+.dark {
+  /* Dark: deep natural charcoal-green hierarchy, not a plain inversion */
+  --background: #0F1D19;
+  --foreground: #E9EDE6;
+  --card: #16251F;
+  --card-foreground: #E9EDE6;
+  --popover: #16251F;
+  --popover-foreground: #E9EDE6;
+  --primary: #68816B;
+  --primary-foreground: #0F1D19;
+  --secondary: #1D3830;
+  --secondary-foreground: #DCE4D8;
+  --muted: #1A2C26;
+  --muted-foreground: #9AA79C;
+  --accent: #1D3830;
+  --accent-foreground: #DCE4D8;
+  --destructive: #C98A75;
+  --destructive-foreground: #0F1D19;
+  --border: #24382F;
+  --input: #24382F;
+  --ring: #68816B;
+  --chart-1: #68816B;
+  --chart-2: #7FA0B4;
+  --chart-3: #D9C8A5;
+  --chart-4: #8FAF8F;
+  --chart-5: #D19A85;
+  --sidebar: #132019;
+  --sidebar-foreground: #E9EDE6;
+  --sidebar-primary: #68816B;
+  --sidebar-primary-foreground: #0F1D19;
+  --sidebar-accent: #1D3830;
+  --sidebar-accent-foreground: #DCE4D8;
+  --sidebar-border: #24382F;
+  --sidebar-ring: #68816B;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01" on;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: #C39253;
+    color: #172B27;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Gentle entrance cadence shared by animate-in utilities (tw-animate-css). */
+    .animate-in {
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  }
+}
+
+@layer utilities {
+  /* Editorial display type (DM Serif Display) */
+  .font-display {
+    font-family: var(--font-serif), Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+  /* Technical/mono annotations (IBM Plex Mono) */
+  .font-tech {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-variant-ligatures: none;
+  }
+  /* Subtle topographic contour background for hero/sections */
+  .bg-contours {
+    background-image:
+      radial-gradient(ellipse 900px 480px at 85% -10%, rgba(96, 127, 145, 0.10), transparent 60%),
+      radial-gradient(ellipse 700px 420px at -10% 110%, rgba(104, 129, 107, 0.12), transparent 60%),
+      repeating-radial-gradient(circle at 110% 20%, transparent 0px, transparent 34px, rgba(23, 43, 39, 0.035) 35px, transparent 36px);
+  }
+  .dark .bg-contours {
+    background-image:
+      radial-gradient(ellipse 900px 480px at 85% -10%, rgba(127, 160, 180, 0.08), transparent 60%),
+      radial-gradient(ellipse 700px 420px at -10% 110%, rgba(143, 175, 143, 0.07), transparent 60%),
+      repeating-radial-gradient(circle at 110% 20%, transparent 0px, transparent 34px, rgba(233, 237, 230, 0.03) 35px, transparent 36px);
+  }
+  /* Coordinate grid texture */
+  .bg-graticule {
+    background-image:
+      linear-gradient(rgba(23, 43, 39, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(23, 43, 39, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .dark .bg-graticule {
+    background-image:
+      linear-gradient(rgba(233, 237, 230, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(233, 237, 230, 0.035) 1px, transparent 1px);
+  }
+  /* Paper grain: very subtle fractal noise overlay for hero surfaces.
+     Use on an absolutely positioned layer with low opacity. */
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+  }
+  /* Gentle card lift on hover: consistent elevation across card grids.
+     Shadow tint derives from Terra Ink so it stays earthy, never gray-blue. */
+  .hover-lift {
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease,
+      border-color 0.25s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -14px rgba(23, 43, 39, 0.28);
+  }
+  .dark .hover-lift:hover {
+    box-shadow: 0 12px 28px -14px rgba(0, 0, 0, 0.65);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hover-lift,
+    .hover-lift:hover {
+      transform: none;
+      transition: none;
+    }
+  }
+  .text-balance { text-wrap: balance; }
+  /* Thin custom scrollbar (WebKit + Firefox) for long scrollable lists */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: var(--border); border-radius: 9999px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover { background: var(--muted-foreground); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* MapLibre container */
+.maplibregl-map { font-family: var(--font-sans); }
+.maplibregl-ctrl-attrib { font-size: 10px; }

@@ -1,0 +1,332 @@
+{
+ "nameId": "Geografi Regional dan Monografi",
+ "descriptionId": "Mata kuliah ini melatih kemampuan mendeskripsikan, membatasi, dan menyintesiskan kawasan. Mahasiswa mengkaji konsep wilayah, pembedaan wilayah formal (uniform), fungsional (nodal), dan persepsi (vernacular), serta metode regionalisasi mulai dari pembobotan indikator dan overlay sampai pengelompokan statistik. Bobot khusus diberikan pada metode monografik yang lama dipakai dalam pendidikan geografi Indonesia dan dokumentasi perencanaan wilayah, serta teknik penulisan sintesis regional yang mengintegrasikan kondisi fisik, sosial, dan ekonomi. Mahasiswa meninjau geografi regional dunia, lalu menerapkan metode monografik pada makro-wilayah Indonesia: Jawa, Sumatra, Kalimantan, Sulawesi, Papua, dan Bali-Nusa Tenggara, menghasilkan potret regional terstruktur yang mengaitkan kondisi alam, kependudukan, sistem penghidupan, dan kebijakan pembangunan wilayah.",
+ "deepIntroduction": "Wilayah adalah unit kerja paling khas geografi: cara berpikir yang memungkinkan geograf menangkap kompleksitas bumi dalam potret yang teratur namun tetap utuh. Mata kuliah ini melatih tiga kompetensi yang saling menopang: membatasi wilayah secara metodis (regionalisasi), mendokumentasikannya secara sistematis (monografi), dan menyintesiskannya secara analitis (penulisan sintesis regional). Ketiganya bukan warisan kuno yang usang; dokumen perencanaan Indonesia, dari profil kabupaten sampai RTRW, masih dibangun di atas logika yang sama. Mahasiswa yang menguasainya mampu menghasilkan dokumen wilayah yang rapi, terdata, dan dapat dipakai kebijakan.\n\nKursus ini menautkan teori wilayah (formal, fungsional, persepsi) dengan praktik regionalisasi statistik: pemilihan indikator, pembobotan, overlay, dan pengelompokan dengan perangkat lunak. Penerapan dilakukan langsung pada makro-wilayah Indonesia, sehingga mahasiswa membangun pengetahuan regional yang nyata: struktur vulkanik-demografis Jawa, poros Bukit Barisan dan pesisir perkebunan Sumatra, cekungan dan lahan gambut Kalimantan, lengan-lengan Sulawesi dengan garis Wallace, ketinggian dan otonomi Papua, serta tropis musiman Bali-Nusa Tenggara. Komparasi antarwilayah menghasilkan pembacaan ketimpangan dan relasi pusat-daerah. Latihan penulisan monografi pada satu wilayah pilihan mahasiswa menjadi ujian praktik utama, dilengkapi peta, tabel, dan referensi yang benar.",
+ "objectivesId": [
+  "Mendefinisikan dan membatasi wilayah formal, fungsional, dan persepsi dengan data.",
+  "Menerapkan metode regionalisasi berbasis indikator dan pengelompokan.",
+  "Menyusun dokumen monografi dengan metode monografik.",
+  "Menulis sintesis regional terintegrasi dengan dukungan kartografi.",
+  "Membandingkan makro-wilayah Indonesia dan mengaitkan analisis dengan kebijakan perencanaan."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)",
+  "Prinsip, konsep, dan pendekatan geografi (A-03)"
+ ],
+ "conceptsId": [
+  {"term": "Wilayah", "en": "Region", "def": "Unit keruangan yang dibatasi menurut kriteria tertentu dan menjadi kerangka deskripsi, analisis, dan perencanaan."},
+  {"term": "Regionalisasi", "en": "Regionalization", "def": "Proses membatasi dan mengelompokkan wilayah berdasarkan indikator terpilih dengan metode kuantitatif atau kualitatif."},
+  {"term": "Metode monografik", "en": "Monograph method", "def": "Metode penyusunan potret wilayah sistematis yang mencakup kondisi fisik, penduduk, ekonomi, dan kelembagaan dalam struktur baku."},
+  {"term": "Wilayah formal", "en": "Formal region", "def": "Wilayah yang dibatasi keseragaman satu atau lebih karakteristik, misalnya wilayah iklim musiman atau kesatuan jenis tanah."},
+  {"term": "Wilayah fungsional", "en": "Functional region", "def": "Wilayah yang dibatasi aliran interaksi menuju simpul, seperti wilayah pengaruh kota atau wilayah tangkapan pasar."},
+  {"term": "Wilayah persepsi", "en": "Perceptual region", "def": "Wilayah yang dibentuk cara orang memandang dan menamai ruang, seperti Jawa Barat sebagai citra kawasan di benak masyarakat."},
+  {"term": "Sintesis regional", "en": "Regional synthesis", "def": "Karya integratif yang menyatukan bukti fisik, sosial, dan ekonomi menjadi penjelasan karakter dan arah suatu wilayah."},
+  {"term": "Garis Wallace", "en": "Wallace's Line", "def": "Garis biogeografis yang memisahkan fauna Asia dan Australasia di sepanjang kepulauan Nusantara, penanda perbedaan wilayah hayati."},
+  {"term": "Ketimpangan regional", "en": "Regional disparity", "def": "Kesenjangan capaian pembangunan antarwilayah yang menjadi objek analisis dan target kebijakan."},
+  {"term": "Studi kawasan", "en": "Area studies", "def": "Tradisi kajian menyeluruh atas satu kawasan yang memadukan geografi, sejarah, budaya, dan ekonomi."}
+ ],
+ "theoriesId": [
+  "Taksonomi wilayah formal-fungsional-persepsi: kerangka klasifikasi wilayah yang menjadi dasar pemilihan unit analisis.",
+  "Sequence occupance Whittlesey: cara membaca perubahan penghunian suatu wilayah melalui tahapan penggunaan yang bergeser dalam sejarah.",
+  "Perspektif inti-pinggiran dan ketergantungan: pembacaan ketimpangan sebagai produk relasi pusat-daerah.",
+  "Teori sistem-dunia (pengantar): pembacaan posisi wilayah dalam struktur ekonomi global.",
+  "Model ketimpangan dan konvergensi regional: pemahaman apakah kesenjangan antarwilayah menutup atau melebar seiring waktu."
+ ],
+ "applicationsId": [
+  "Penyusunan profil wilayah kabupaten dan provinsi untuk dokumen perencanaan.",
+  "Dokumen pendukung penyusunan RTRW di instansi perencanaan.",
+  "Monografi kawasan pariwisata untuk kebijakan wisata.",
+  "Studi potensi investasi wilayah untuk agensi pengembangan investasi."
+ ],
+ "indonesiaExamples": [
+  {"title": "Jabodetabek sebagai wilayah fungsional", "location": "DKI Jakarta, Bogor, Depok, Tangerang, Bekasi", "detail": "Jabodetabek adalah contoh wilayah fungsional yang hidup: batas kerjanya mengikuti arus komuting, logistik, dan ekonomi, bukan batas administratif provinsi. Analisisnya melatih pembacaan wilayah pengaruh simpul metropolitan dan tantangan tata kelola lintas pemerintahan."},
+  {"title": "Poros Bukit Barisan dan pesisir perkebunan Sumatra", "location": "Sumatra (Jawa... provinsi Aceh sampai Lampung)", "detail": "Struktur regional Sumatra dibentuk poros pegunungan Bukit Barisan di barat dengan pesisir timur datar yang menjadi kawasan perkebunan besar (kelapa sawit, karet). Potret ini memperlihatkan cara kondisi fisik mengatur distribusi kota, jalan, dan ekonomi, materi monografi makro-wilayah yang klasik."},
+  {"title": "Ketimpangan provinsi dan otonomi khusus Papua", "location": "Papua dan kawasan timur Indonesia", "detail": "Perbandingan indikator pembangunan antar provinsi Indonesia memperlihatkan ketimpangan yang menonjol di kawasan timur, dengan Papua menjadi kasus yang memicu kebijakan otonomi khusus dan pemekaran wilayah. Kasus ini menjadi latihan regionalisasi berbasis indikator dan pembacaan relasi pusat-daerah."},
+  {"title": "Garis Wallace dan garis Weber di Nusantara", "location": "Antara Kalimantan/Sulawesi (Wallace) dan Sulawesi-Nusa Tenggara (Weber)", "detail": "Garis Wallace memisahkan fauna Asia dan Australasia, sedangkan garis Weber menandai peralihan fauna Australasia lebih ke timur; keduanya menjadi dasar pembagian biogeografis kepulauan Indonesia. Kasus ini memperlihatkan regionalisasi hayati yang diakui dunia dan relevansinya bagi konservasi."}
+ ],
+ "internationalExample": "Sistem NUTS (Nomenclature of Territorial Units for Statistics) di Uni Eropa menjadi contoh regionalisasi statistik paling matang: hierarki unit wilayah yang baku dipakai untuk membandingkan data ekonomi-sosial dan menyalurkan dana kawasan. Sistem ini menjadi pembanding berharga bagi praktik regionalisasi dan pembagian wilayah statistik di Indonesia.",
+ "topics": [
+  {
+   "topic_id": "A-07-T01",
+   "titleId": "Konsep dan Teori Wilayah",
+   "introId": "Topik awal menetapkan pemahaman wilayah sebagai unit analisis dan perencanaan beserta jenis-jenisnya.",
+   "subtopics": [
+    {
+     "id": "A-07-T01-S01",
+     "titleId": "Wilayah sebagai unit analitik dan perencanaan",
+     "explanationId": "Wilayah bekerja dalam dua peran: unit analisis yang mengorganisasi data dan penjelasan, serta unit perencanaan yang menjadi target kebijakan. Dua peran ini kadang bertabrakan, misalnya wilayah administratif yang nyaman untuk data tetapi tidak cocok untuk proses ekonomi. Analis yang matang menyebut peran mana yang dipakai dan mengapa.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T01-S02",
+     "titleId": "Wilayah formal (uniform)",
+     "explanationId": "Wilayah formal dibatasi keseragaman karakteristik, seperti kesatuan jenis tanah, wilayah iklim musim, atau kawasan bahaya gempa seragam. Batasnya ditarik dengan kriteria yang dinyatakan jelas dan dapat dipetakan. Kekuatan wilayah formal adalah kesederhanaan; kelemahannya adalah mengabaikan interaksi antarlokasi.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T01-S03",
+     "titleId": "Wilayah fungsional (nodal)",
+     "explanationId": "Wilayah fungsional dibatasi aliran interaksi yang menuju satu simpul, seperti wilayah tangkapan pasar, wilayah layanan rumah sakit, atau komuting metropolitan. Analisisnya memerlukan data aliran (mobilitas, jaringan) dan menghasilkan batas yang dinamis mengikuti perubahan transportasi. Jabodetabek adalah contoh fungsional yang paling terkenal di Indonesia.",
+     "misconception": "Kesalahan umum menganggap batas administratif batas wilayah fungsional; arus komuting dan pasar kerap melintasi batas kota dan provinsi."
+    },
+    {
+     "id": "A-07-T01-S04",
+     "titleId": "Wilayah persepsi (vernacular)",
+     "explanationId": "Wilayah persepsi dibentuk cara orang menamai dan memandang ruang, misalnya kawasan kota tua, wilayah pantura, atau citra kawasan tenggara. Data utamanya survei persepsi dan konten budaya. Wilayah ini penting untuk pariwisata, politik wilayah, dan pemahaman identitas tempat.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T01-S05",
+     "titleId": "Pembangunan wilayah dan identitas regional",
+     "explanationId": "Wilayah tidak hanya produk analisis tetapi juga produk perundingan sosial: aktor lokal, media, dan kebijakan membentuk identitas kawasan (region-building). Identitas memengaruhi investasi, pariwisata, dan politik. Analis perlu menyadari cara kerja pembangunan wilayah agar tidak menganggap wilayah sebagai entitas alamiah yang tak berubah.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T02",
+   "titleId": "Metode Regionalisasi",
+   "introId": "Topik ini melatih teknik membatasi wilayah secara metodis, dari indikator sampai pengelompokan statistik.",
+   "subtopics": [
+    {
+     "id": "A-07-T02-S01",
+     "titleId": "Pemilihan indikator dan pembobotan",
+     "explanationId": "Regionalisasi dimulai dari memilih indikator yang relevan dengan tujuan (ekonomi, risiko, layanan) dan menetapkan bobotnya secara terjelaskan. Pembobotan subjektif harus didukung argumen atau teknik formal seperti analisis komponen utama. Kualitas regionalisasi sangat bergantung pada kualitas indikatornya.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T02-S02",
+     "titleId": "Overlay dan indeks komposit",
+     "explanationId": "Overlay menyusun lapisan peta indikator menjadi satu indeks komposit, misalnya indeks kerawanan bencana dari bahaya, paparan, dan kapasitas. Indeks komposit memudahkan komunikasi tetapi bisa menyembunyikan komponen yang berbeda arah. Praktik yang baik menyertakan peta komponen selain peta indeks akhir.",
+     "misconception": "Kesalahan umum menyajikan indeks komposit tanpa peta komponen, sehingga pembaca tidak tahu mana faktor dominan pembentuknya."
+    },
+    {
+     "id": "A-07-T02-S03",
+     "titleId": "Pengelompokan statistik dan tipologi",
+     "explanationId": "Pengelompokan statistik (clustering) seperti k-means atau hierarki mengelompokkan unit wilayah menurut kemiripan profil indikatornya, menghasilkan tipologi wilayah. Tipologi berguna untuk menyusun strategi pembangunan berbeda per kelompok wilayah. Pilihan jumlah kelompok dan standardisasi data memengaruhi hasil dan harus dilaporkan.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T02-S04",
+     "titleId": "Masalah penarikan batas wilayah",
+     "explanationId": "Penarikan batas menghadapi dua masalah: kriteria yang berubah bertahap di ruang (gradual) dan unit data administratif yang tidak sesuai dengan fenomena. Tekniknya meliputi interpolasi antar batas, analisis patahan indikator, dan pendekatan wilayah transisi. Kejujuran mengenai ketidakpastian batas adalah bagian dari kualitas analisis.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T02-S05",
+     "titleId": "Efek skala dan agregasi",
+     "explanationId": "Hasil regionalisasi bergantung pada tingkat agregasi: pengelompokan pada level kabupaten bisa berbeda pada level kecamatan. Analis multiscale menguji kestabilan kelompok pada beberapa agregasi sebelum menetapkan unit final. Masalah ini terhubung dengan MAUP yang dibahas pada kursus berpikir spasial.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T03",
+   "titleId": "Metode Monografik",
+   "introId": "Topik ini memperkenalkan metode monografi yang lama hidup dalam geografi Indonesia dan perencanaan wilayah.",
+   "subtopics": [
+    {
+     "id": "A-07-T03-S01",
+     "titleId": "Penggunaan historis dalam geografi Indonesia",
+     "explanationId": "Metode monografik telah dipakai lama dalam pengajaran geografi dan dokumentasi wilayah di Indonesia, dari monografi desa sampai profil kawasan. Struktur bakunya memudahkan penyusunan yang konsisten dan perbandingan antarwilayah. Warisan ini menjelaskan dominasi format monografi pada dokumen pemerintah.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T03-S02",
+     "titleId": "Komponen monografi baku",
+     "explanationId": "Monografi baku tersusun dari bagian kondisi fisik (letak, topografi, iklim, tanah), kondisi penduduk dan penghidupan, ekonomi dan infrastruktur, serta kelembagaan dan masalah-potensi wilayah. Setiap bagian harus terhubung analitis, bukan sekadar daftar fakta. Latihan menyusun kerangka monografi menjadi tugas dasar kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T03-S03",
+     "titleId": "Bagian kondisi fisik",
+     "explanationId": "Bagian kondisi fisik mendeskripsikan letak dan batas, bentuk lahan, iklim, hidrologi, dan tanah, serta implikasinya bagi penggunaan lahan. Deskripsi harus selektif: elemen fisik disebut sejauh relevan dengan tema monografi. Peta dasar dan peta tema fisik menjadi dukungan wajib bagian ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T03-S04",
+     "titleId": "Bagian penduduk dan penghidupan",
+     "explanationId": "Bagian ini menyajikan jumlah, sebaran, komposisi, dan mobilitas penduduk beserta sistem penghidupan (pertanian, jasa, industri). Data dari sensus dan statistik daerah diinterpretasikan secara spasial, bukan sekadar tabel. Kaitan antara kondisi fisik dan penghidupan menjadi benang merah analitisnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T03-S05",
+     "titleId": "Bagian infrastruktur dan kelembagaan",
+     "explanationId": "Bagian ini menelaah jaringan transportasi, utilitas, layanan publik, serta kelembagaan dan regulasi yang mengatur wilayah. Infrastruktur dijelaskan sebagai pembentuk aksesibilitas, bukan daftar aset. Kelembagaan dijelaskan sebagai penentu kemampuan wilayah menangani masalah dan mengelola potensinya.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T04",
+   "titleId": "Penulisan Sintesis Regional",
+   "introId": "Topik ini melatih seni menulis potret wilayah yang integratif dan berargumentasi.",
+   "subtopics": [
+    {
+     "id": "A-07-T04-S01",
+     "titleId": "Organisasi sistematis versus tematik",
+     "explanationId": "Dokumen regional dapat disusun sistematis (per elemen: fisik, penduduk, ekonomi) atau tematik (per isu: penghidupan pesisir, transformasi kota). Organisasi sistematis rapi untuk referensi, tematik kuat untuk argumen. Praktik terbaik kerap menggabungkan: bab sistematis disusul bab tematik sintesis.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T04-S02",
+     "titleId": "Mengintegrasikan bukti fisik dan manusia",
+     "explanationId": "Integrasi terjadi ketika fakta fisik dan sosial disambung dengan proses, misalnya tanah vulkanik subur (fisik) yang menjelaskan intensitas sawah dan kepadatan penduduk (sosial). Latihan menulis kalimat penghubung yang menyebut mekanisme menjadi keterampilan inti. Tanpa penghubung proses, monografi hanyalah kumpulan bagian.",
+     "misconception": "Kesalahan umum menumpuk deskripsi fisik dan sosial berurutan tanpa menjelaskan keterkaitannya, sehingga dokumen tidak membentuk argumen."
+    },
+    {
+     "id": "A-07-T04-S03",
+     "titleId": "Masalah dan potensi wilayah",
+     "explanationId": "Setiap wilayah punya masalah (banjir, kemiskinan, degradasi lahan) dan potensi (lokasi strategis, sumberdaya, budaya) yang harus ditafsirkan bersama, bukan daftar terpisah. Tafsir yang baik menjelaskan cara masalah menghambat potensi dan cara potensi memungkinkan penyelesaian. Bagian ini menjadi dasar perumusan strategi pembangunan.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T04-S04",
+     "titleId": "Perumusan strategi pembangunan",
+     "explanationId": "Strategi pembangunan wilayah merumuskan prioritas, urutan, dan instrumen yang sesuai dengan masalah-potensi yang sudah ditafsirkan. Strategi harus menyebut aktor pelaksana, sumberdaya, dan indikator capaian. Latihan menyusun strategi singkat dari monografi melatih jembatan analisis kebijakan.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T04-S05",
+     "titleId": "Referensi dan dukungan kartografi",
+     "explanationId": "Dokumen regional yang baik menyertakan peta dasar, peta tematik, tabel data dengan sumber, dan daftar referensi yang benar. Kartografi diintegrasikan ke teks: setiap peta dirujuk dalam argumen. Standar kutipan dan etika data menjaga kredibilitas dokumen.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T05",
+   "titleId": "Ikhtisar Geografi Regional Dunia",
+   "introId": "Topik ini memberikan peta besar wilayah dunia sebagai pembanding sebelum masuk ke wilayah Indonesia.",
+   "subtopics": [
+    {
+     "id": "A-07-T05-S01",
+     "titleId": "Kawasan dunia utama dan kriteria penentuan",
+     "explanationId": "Kawasan dunia (world realms) dibatasi kombinasi kriteria fisik, budaya, dan ekonomi, seperti kawasan Asia Timur, Asia Selatan, Afrika Sub-Sahara, atau Amerika Latin. Setiap kawasan memiliki integrasi internal yang cukup kuat untuk dibahas sebagai kesatuan. Pembandingan kawasan melatih penilaian kriteria pembatasan.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T05-S02",
+     "titleId": "Kontras pembangunan dan tipologi",
+     "explanationId": "Kontras pembangunan antarkawasan dianalisis melalui indikator ekonomi, kesehatan, dan pendidikan, dengan tipologi seperti negara berpendapatan tinggi, menengah, dan berkembang. Tipologi membantu menyusun narasi pembangunan global yang terstruktur. Mahasiswa berlatih kritis terhadap bahaya stereotip kawasan.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T05-S03",
+     "titleId": "Globalisasi dan restrukturisasi regional",
+     "explanationId": "Globalisasi menggeser posisi kawasan: Asia Timur naik sebagai pusat manufaktur, koridor ekonomi lintas negara terbentuk, dan rantai nilai global mengatur produksi. Restrukturisasi ini menjelaskan perubahan peran pelabuhan dan kawasan industri di Asia Tenggara. Pembacaan dinamis ini melengkapi potret kawasan yang statis.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T05-S04",
+     "titleId": "Kawasan kasus: Asia Timur, Asia Selatan, Afrika",
+     "explanationId": "Tiga kawasan kasus dipelajari lebih dalam: Asia Timur dengan koridor manufaktur dan mega-kota, Asia Selatan dengan kepadatan dan demokrasi kependudukan besar, serta Afrika dengan diversifikasi pembangunan dan tantangan urbanisasi cepat. Kasus ini memberi bahan pembanding bagi analisis wilayah Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T05-S05",
+     "titleId": "Metode regional komparatif",
+     "explanationId": "Metode komparatif membandingkan wilayah dengan kerangka yang sama (indikator, tema, skala) untuk menemukan pola umum dan keunikan. Disiplin komparatif menuntut kesetaraan definisi indikator dan kesadaran konteks. Latihan membandingkan dua wilayah Indonesia dengan satu kerangka menjadi tugas kursus.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T06",
+   "titleId": "Geografi Regional Indonesia I",
+   "introId": "Topik ini membahas potret makro-wilayah Indonesia bagian pertama: Jawa, Sumatra, Kalimantan, dan Sulawesi.",
+   "subtopics": [
+    {
+     "id": "A-07-T06-S01",
+     "titleId": "Jawa: inti vulkanik dan bobot demografis",
+     "explanationId": "Jawa menyatukan busur vulkanik yang menyuburkan pertanian intensif dengan konsentrasi penduduk dan ekonomi terbesar di Indonesia, dari Jabodetabek sampai koridor Bandung dan Surabaya. Struktur ini menjelaskan dominasi Jawa dalam politik dan pembangunan serta tantangan kepadatan, kekeringan, dan amblesan pesisir utara. Monografi Jawa menjadi benchmark pembanding wilayah lain.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T06-S02",
+     "titleId": "Sumatra: poros Barisan dan pesisir perkebunan",
+     "explanationId": "Sumatra tersusun poros pegunungan Bukit Barisan di sisi barat dengan pesisir timur datar yang menjadi pangkalan perkebunan besar (kelapa sawit, karet) dan pelabuhan ekspor. Perbedaan struktur ini mengatur sebaran kota, jalan, dan konflik lahan. Analisisnya memperlihatkan cara bentuk lahan mengatur ekonomi regional.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T06-S03",
+     "titleId": "Kalimantan: cekungan, lahan gambut, ekonomi ekstraktif",
+     "explanationId": "Kalimantan dicirikan cekungan sedimen besar, lahan gambut luas, dan ekonomi ekstraktif (batubara, sawit, kayu) yang menekan ekosistem gambut melalui kebakaran dan perubahan lahan. Wilayahnya tersebar dengan jaringan kota yang lebih jarang dibanding Jawa. Potret ini menjadi dasar kajian konservasi dan transisi ekonomi hijau.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T06-S04",
+     "titleId": "Sulawesi: empat lengan, frontier nikel, garis Wallace",
+     "explanationId": "Sulawesi berbentuk empat lengan dengan kondisi geologi kompleks, menjadi frontier industri nikel dan pengolahan di kawasan tengah, serta menyusuri garis Wallace yang kaya fauna endemik. Perpaduan ekonomi ekstraktif dan keanekaragaman hayati menjadikan Sulawesi kasus tata ruang yang menantang. Monografi Sulawesi menuntut pembacaan geologi-biologi-ekonomi sekaligus.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-07-T07",
+   "titleId": "Geografi Regional Indonesia II",
+   "introId": "Topik ini melanjutkan potret makro-wilayah: Papua, Bali-Nusa Tenggara, garis biogeografi, ketimpangan, dan latihan monografi.",
+   "subtopics": [
+    {
+     "id": "A-07-T07-S01",
+     "titleId": "Papua: dataran tinggi, sabana selatan, isu otonomi",
+     "explanationId": "Papua menyimpan dataran tinggi tengah (Pegunungan Maoke) dengan permukiman ketinggian, dataran sabana selatan yang luas, dan isu otonomi khusus serta pemekaran wilayah. Kondisi geografisnya yang terpecah oleh relieff menjelaskan aksesibilitas yang rendah dan biaya pembangunan tinggi. Analisis Papua menuntut sensitivitas politik dan data yang cermat.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T07-S02",
+     "titleId": "Bali-Nusa Tenggara: tropis musiman dan pariwisata",
+     "explanationId": "Bali dan Nusa Tenggara mengalami iklim tropis musiman dengan kekeringan lebih jelas dibanding wilayah barat Indonesia, membentuk pola pertanian musiman dan pariwisata pesisir. Bali menonjol dengan ekonomi wisata budaya yang mengandalkan lanskap terasering dan sistem Subak. Nusa Tenggara menghadapi tantangan air dan ketahanan pangan musiman.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T07-S03",
+     "titleId": "Garis biogeografi Wallace dan Weber",
+     "explanationId": "Garis Wallace di antara Kalimantan-Sulawesi dan garis Weber di antara Sulawesi-Nusa Tenggara membagi fauna Nusantara ke domain Asia, transisi, dan Australasia. Pembagian ini diakui secara global dan menjadi dasar prioritas konservasi, misalnya endemik Sulawesi dan satwa Nusa Tenggara. Latihan memetakan kawasan hayati melatih regionalisasi lintas disiplin.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T07-S04",
+     "titleId": "Ketimpangan provinsi dan relasi pusat-daerah",
+     "explanationId": "Indikator pembangunan antar provinsi Indonesia memperlihatkan ketimpangan yang menonjol antara kawasan barat (Jawa-Sumatra) dan timur, dengan Papua sebagai capaian paling rendah. Kebijakan otonomi khusus, transfer fiskal, dan pembangunan wilayah menjadi instrumen yang diuji. Analisisnya melatih pembacaan data regional dan politik pusat-daerah.",
+     "misconception": null
+    },
+    {
+     "id": "A-07-T07-S05",
+     "titleId": "Studi monografik satu wilayah pilihan",
+     "explanationId": "Topik ditutup dengan latihan utama: mahasiswa menyusun monografi satu wilayah pilihan (kabupaten, kota, atau kawasan) mengikuti kerangka baku yang dipelajari. Dokumen dilengkapi peta, tabel, dan sumber yang benar, lalu dipresentasikan dan dinilai peer-review. Latihan ini menjadi capaian praktik utama mata kuliah.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {"title": "Regionalisasi indikator provinsi Indonesia", "task": "Dengan data indikator ekonomi-sosial provinsi (BPS), lakukan pengelompokan statistik (k-means atau hierarki di Excel/SPSS/R); laporkan pilihan indikator, jumlah kelompok, profil setiap kelompok, dan peta hasilnya."},
+  {"title": "Menyusun kerangka monografi", "task": "Pilih satu kabupaten/kota, susun kerangka monografi lengkap (fisik, penduduk-penghidupan, infrastruktur-kelembagaan, masalah-potensi, strategi) dan tentukan peta serta data yang dibutuhkan setiap bagian."},
+  {"title": "Workshop penulisan sintesis regional", "task": "Tulis bagian sintesis 800 kata yang menyambungkan kondisi fisik dan kehidupan masyarakat wilayah pilihan Anda; tandai setiap kalimat penghubung proses dan minta masukan peer-review."},
+  {"title": "Analisis komparatif kawasan dunia", "task": "Bandingkan dua kawasan dunia (misalnya Asia Timur dan Afrika Sub-Sahara) pada tiga tema (urbanisasi, pertanian, integrasi ekonomi) dalam tabel komparatif dan kesimpulan 300 kata."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan wilayah formal, fungsional, dan persepsi, dengan satu contoh nyata Indonesia untuk masing-masing.", "type": "konsep"},
+  {"q": "Analisislah struktur regional satu makro-wilayah Indonesia (misalnya Sumatra atau Kalimantan) dengan menautkan kondisi fisik, sistem penghidupan, dan isu keberlanjutannya.", "type": "esai"},
+  {"q": "Sebutkan komponen baku metode monografik dan jelaskan fungsi analitis masing-masing bagian dalam dokumen wilayah.", "type": "konsep"},
+  {"q": "Diberikan indeks kerawanan komposit yang dibentuk dari bahaya (bobot 40%), paparan (30%), dan kapasitas (30%); bila nilai kabupaten A adalah 0.8, 0.6, dan 0.5, hitung indeks kompositnya dan jelaskan maknanya.", "type": "numerik"},
+  {"q": "Evaluasilah kekuatan dan keterbatasan metode monografik sebagai alat perencanaan wilayah Indonesia saat ini, dengan menimbang alternatif analisis tematik dan kuantitatif.", "type": "esai"}
+ ],
+ "commonMistakes": [
+  "Menganggap wilayah sebagai entitas alamiah yang batasnya pasti, padahal batas adalah produk kriteria dan tujuan analisis.",
+  "Menyusun monografi sebagai daftar fakta fisik dan sosial tanpa kalimat penghubung proses yang menyatukannya.",
+  "Memakai batas administratif untuk semua jenis wilayah tanpa mempertimbangkan wilayah fungsional.",
+  "Menyajikan indeks komposit tanpa peta komponen dan tanpa penjelasan pembobotan indikator.",
+  "Menggeneralisasi potret wilayah tanpa menyebut skala data, sehingga kesimpulan kabupaten dianggap berlaku untuk desa."
+ ],
+ "conceptualSummary": "Wilayah adalah unit kerja geografi yang dibatasi secara metodis menurut kriteria formal, fungsional, atau persepsi, lalu didokumentasikan dan disintesis untuk kebutuhan analisis dan kebijakan. Metode regionalisasi modern (indikator, overlay, clustering) melengkapi metode monografik yang telah lama hidup di Indonesia. Penulisan sintesis regional yang baik menyambungkan bukti fisik dan manusia melalui proses, bukan sekadar menumpuk deskripsi. Potret makro-wilayah Indonesia, dari Jawa vulkanik-demografis, Sumatra barisan-perkebunan, Kalimantan gambut-ekstraktif, Sulawesi nikel-Wallace, sampai Papua dan Bali-Nusa Tenggara, menyediakan bahan pembanding yang kaya. Kursus ini melatih mahasiswa menghasilkan dokumen wilayah yang terstruktur, terdata, dan siap dipakai perencanaan.",
+ "competenciesId": [
+  "Membatasi dan mengklasifikasi wilayah dengan data secara tepat.",
+  "Menyusun dokumen monografi wilayah dengan metode monografik.",
+  "Menulis sintesis regional terintegrasi dengan dukungan kartografi.",
+  "Membandingkan makro-wilayah Indonesia secara sistematis.",
+  "Mengaitkan analisis regional dengan kebijakan perencanaan."
+ ],
+ "finalCompetency": "Mahasiswa mampu menghasilkan dokumen wilayah (monografi dan sintesis regional) yang metodis, terintegrasi, dan dapat mendukung perencanaan pembangunan wilayah Indonesia."
+}

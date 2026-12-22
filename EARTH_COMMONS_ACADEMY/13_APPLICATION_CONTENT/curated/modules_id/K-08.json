@@ -1,0 +1,453 @@
+{
+ "code": "K-08",
+ "title": "Geographic Information Science (Sains Informasi Geografis)",
+ "nameId": "Sains Informasi Geografis",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini memperlakukan informasi geografis sebagai objek kajian ilmiah, bukan sekadar artefak teknologi. Mahasiswa memeriksa agenda riset GIScience, ontologi dan semantik fenomena geografis, ketidakjelasan (vagueness) dan model kesalahan, serta persoalan skala dan agregasi termasuk modifiable areal unit problem (MAUP). Kajian meluas ke representasi ruang-waktu, geografi kognitif dan wayfinding, teori kualitas informasi geografis sukarela (VGI), interoperabilitas, hingga GIScience kritis. Seminar mingguan menyoroti relasi antara SIG sebagai alat dan GIScience sebagai sains dengan pembacaan literatur klasik dan mutakhir. Kasus Indonesia seperti penilaian kualitas OpenStreetMap pasca bencana, infrastruktur data geospasial nasional berdasarkan UU No. 4/2011, dan dampak MAUP pada statistik provinsi menjadi bahan analisis utama. Diskusi terstruktur dan debat terarah menajamkan kemampuan argumentasi akademik mahasiswa.",
+ "deepIntroduction": "Sains informasi geografis (Geographic Information Science, GIScience) lahir dari kesadaran bahwa sistem informasi geografis (SIG) bukan hanya perangkat lunak, melainkan pengetahuan sistematis tentang bagaimana dunia direpresentasikan, diukur, dan dipahami melalui data berlokasi. Goodchild pada 1992 merumuskan istilah GIScience untuk menggeser perhatian dari otomasi kartografi dan manajemen data menuju pertanyaan fundamental: bagaimana fenomena geografis dikonseptualisasikan sebagai lapangan (field) atau objek (object), bagaimana ketidakpastian muncul dan merambat dalam analisis, serta bagaimana skala dan unit agregasi membentuk temuan spasial. Orientasi ini menjadikan GIScience bidang yang bersentuhan dengan filsafat, kognisi, komputasi, dan studi sosial, sekaligus tetap berakar pada persoalan empiris pemetaan.\n\nBagi mahasiswa pascasarjana di Indonesia, GIScience memiliki relevansi yang sangat konkret. Infrastruktur Data Geospasial nasional yang diamanatkan UU No. 4 Tahun 2011 menuntut pemahaman tentang interoperabilitas, kualitas data, dan tata kelola metadata. Lonjakan informasi geografis sukarela, misalnya kontribusi OpenStreetMap pada tanggap darurat gempa Palu-Donggala 2018, memunculkan pertanyaan metodologis tentang kredibilitas, kebugaran penggunaan (fitness for use), dan integrasi VGI dengan data resmi. Pada saat yang sama, debat GIS-and-society mengingatkan bahwa teknologi pemetaan tidak netral: ia menentukan siapa yang terlihat, siapa yang terhitung, dan kepentingan siapa yang dilayani. Mata kuliah ini membekali mahasiswa dengan kerangka teoretis dan instrumen analisis untuk berpartisipasi dalam agenda riset internasional sekaligus menjawab persoalan geospasial Indonesia.",
+ "objectivesId": [
+  "Menjelaskan lingkup dan pertanyaan riset inti GIScience serta relasinya dengan SIG sebagai teknologi",
+  "Memodelkan fenomena geografis menggunakan ontologi dan semantik formal",
+  "Menganalisis vagueness, ketidakpastian, dan kesalahan dalam representasi geografis",
+  "Mendiagnosis efek skala, agregasi, dan MAUP dalam analisis spasial statistik",
+  "Mengevaluasi kualitas VGI dan kerangka interoperabilitas serta SDI",
+  "Menilai secara kritis dimensi sosial, etis, dan politik teknologi geoinformasi"
+ ],
+ "prerequisitesId": [
+  "Dasar sistem informasi geografis (SIG)",
+  "Pengantar GIScience",
+  "Metode penelitian"
+ ],
+ "conceptsId": [
+  {
+   "term": "Masalah unit wilayah yang dapat dimodifikasi",
+   "en": "modifiable areal unit problem (MAUP)",
+   "def": "Masalah statistik bahwa hasil analisis agregat berubah mengikuti pilihan zonasi dan skala unit wilayah. MAUP mencakup efek skala (scale effect) dan efek zonasi (zoning effect)."
+  },
+  {
+   "term": "Falasi ekologis",
+   "en": "ecological fallacy",
+   "def": "Kesalahan inferensi ketika kesimpulan tentang individu ditarik dari data agregat kelompok atau wilayah. Falasi ini kerap muncul bersama MAUP dalam analisis data sensus."
+  },
+  {
+   "term": "Wilayah kabur",
+   "en": "fuzzy region",
+   "def": "Wilayah yang batasnya tidak tegas sehingga keanggotaan lokasi dinyatakan secara bertahap, misalnya dengan derajat keanggotaan 0 sampai 1. Contohnya pesisir, wilayah perkotaan, atau kawasan rawan."
+  },
+  {
+   "term": "Ontologi",
+   "en": "ontology",
+   "def": "Spesifikasi formal konseptualisasi yang mendefinisikan kelas, relasi, dan kendala suatu domain. Dalam GIScience ontologi menjadi dasar interoperabilitas semantik antar data."
+  },
+  {
+   "term": "Informasi geografis sukarela",
+   "en": "volunteered geographic information (VGI)",
+   "def": "Data geografis yang dihasilkan sukarela oleh publik tanpa insentif formal, seperti OpenStreetMap. Kualitasnya heterogen sehingga memerlukan penilaian sistematis."
+  },
+  {
+   "term": "Interoperabilitas",
+   "en": "interoperability",
+   "def": "Kemampuan sistem dan data untuk bekerja bersama melalui kesepakatan teknis dan semantik. Dimensinya mencakup format, protokol layanan, dan makna konsep."
+  },
+  {
+   "term": "Infrastruktur data spasial",
+   "en": "spatial data infrastructure (SDI)",
+   "def": "Rangkaian kebijakan, standar, teknologi, dan jejaring manusia yang memfasilitasi pertukaran dan pemanfaatan data spasial antar lembaga. SDI nasional Indonesia diselenggarakan berdasarkan UU No. 4/2011."
+  },
+  {
+   "term": "Penemuan jalan",
+   "en": "wayfinding",
+   "def": "Proses kognitif dan perilaku menentukan serta mengikuti rute menuju tujuan di lingkungan yang tidak dikenal atau dikenal. Risetnya menghubungkan peta kognitif, petunjuk arah, dan desain navigasi."
+  },
+  {
+   "term": "Tempat",
+   "en": "place",
+   "def": "Ruang yang telah diberi makna oleh pengalaman, identitas, dan praktik manusia. Konsep place menantang representasi ruang absolut murni geometris dalam GIS."
+  },
+  {
+   "term": "Kualitas data",
+   "en": "data quality",
+   "def": "Kumpulan dimensi yang menggambarkan kecocokan data terhadap kebutuhan penggunaan: posisi, atribut, kelengkapan, konsistensi logis, linieritas temporal, dan sumber."
+  },
+  {
+   "term": "Geografi naif",
+   "en": "naive geography",
+   "def": "Rangkaian keyakinan spasial yang dipegang orang awam secara implisit tentang dunia, yang sering mengandung penyederhanaan dan distorsi. Egenhofer dan Mark menggunakannya sebagai basis desain sistem yang ramah pengguna."
+  },
+  {
+   "term": "GIScience kritis",
+   "en": "critical GIScience",
+   "def": "Arus kajian yang menganalisis implikasi sosial, politik, dan etis teknologi geoinformasi, berakar pada kritik Pickles dalam Ground Truth. Ia menyoroti kekuasaan, privasi, dan partisipasi dalam produksi peta."
+  }
+ ],
+ "theoriesId": [
+  "Hukum pertama geografi Tobler: segala sesuatu berkaitan dengan segala sesuatu yang lain, tetapi hal yang dekat lebih berkaitan daripada yang jauh, menjadi fondasi analisis spasial sekaligus objek kritik karena sifatnya yang konteks bergantung.",
+  "Dualitas lapangan-objek (field-object duality): fenomena geografis dapat dikonseptualisasikan sebagai bidang kontinu atau objek diskrit, dan pemilihan representasi menentukan struktur data serta analisis yang sah.",
+  "Agenda riset GIScience Goodchild: merumuskan pertanyaan fundamental tentang representasi, akuisisi, analisis, dan visualisasi informasi geografis yang mengangkat SIG dari alat menjadi sains.",
+  "Pendekatan teori kritis terhadap GIS (Pickles): menilai bahwa GIS bukan teknologi netral melainkan menanamkan kepentingan kelembagaan dan epistemologi tertentu dalam produksi pengetahuan wilayah.",
+  "Geografi naif dan teori spasial kognitif: memahami bagaimana manusia menyimpan, menarik, dan menggunakan pengetahuan spasial untuk merancang sistem yang selaras dengan cara berpikir pengguna."
+ ],
+ "applicationsId": [
+  "Penilaian kualitas OpenStreetMap untuk pemetaan kemanusiaan dan tanggap bencana",
+  "Perancangan unit pelaporan statistik yang sadar MAUP untuk data sensus dan statistik daerah",
+  "Pengembangan layanan gazetteer semantik untuk pemerintahan dan penelusuran nama geografis",
+  "Analisis kebijakan SDI Indonesia termasuk implementasi UU No. 4/2011 dan Kebijakan Satu Peta"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Respon OpenStreetMap pada gempa Palu-Donggala 2018",
+   "location": "Palu, Donggala, dan Sigi, Sulawesi Tengah",
+   "detail": "HUMANITARIAN OPENSTREETMAP. Setelah gempa 28 September 2018, komunitas HOT OSM Indonesia dan mapper global memetakan cepat bangunan, jaringan jalan, dan permukiman terdampak di Palu, Donggala, dan Sigi. Data ini dipakai tim tanggap darurat untuk menaksir populasi terdampak dan merencanakan distribusi bantuan, dan kemudian menjadi studi kasus kualitas VGI klasik: kelengkapan bangunan meningkat tajam di wilayah bencana tetapi atribut dan akurasi posisi bervariasi antar mapper."
+  },
+  {
+   "title": "Infrastruktur Data Geospasial nasional berbasis UU No. 4 Tahun 2011",
+   "location": "Nasional, diselenggarakan Badan Informasi Geospasial (BIG)",
+   "detail": "UU No. 4 Tahun 2011 tentang Informasi Geospasial menetapkan IGDS sebagai tata kelola data geospasial nasional dengan peran BIG sebagai penyelenggara. Implementasinya mencakup portal data nasional, tema data geospasial dasar, serta Kebijakan Satu Peta yang menyatukan data tematik lintas kementerian untuk mengatasi tumpang tindih data yang selama ini menghambat perizinan dan perencanaan."
+  },
+  {
+   "title": "Efek MAUP pada data statistik BPS antar tingkat administrasi",
+   "location": "Data sensus BPS di seluruh Indonesia",
+   "detail": "Data penduduk BPS disajikan pada unit administrasi desa, kecamatan, kabupaten, dan provinsi yang hierarkinya tidak selaras dengan pola fenomena yang dianalisis. Penelitian MAUP memperlihatkan bahwa koefisien korelasi dan klasifikasi wilayah prioritas dapat berubah signifikan hanya dengan memindahkan batas agregasi, sehingga penetapan wilayah tertinggal dan zona prioritas intervensi perlu uji sensitivitas skala."
+  },
+  {
+   "title": "Gazetteer nama geografis dan standar RBG nasional",
+   "location": "Nasional, BIG dan Badan Standarisasi",
+   "detail": "Racikan nama geografis Indonesia diformalkan melalui standar nama geografis dan pangkalan data gazetteer yang dikelola BIG, mencakup nama pulau, gunung, dan toponim daerah. Gazetter semantik ini menjadi infrastruktur rujukan untuk integrasi data lintas sektor, misalnya menyatukan basis data kebakaran, permukiman, dan administrasi yang memakai ejaan atau granularitas berbeda."
+  }
+ ],
+ "internationalExample": "Respon OpenStreetMap untuk gempa Haiti 2010 menjadi titik tolak internasional penelitian kualitas VGI: dalam hitungan hari mapper global menghasilkan peta jalan dan bangunan Port-au-Prince yang paling lengkap saat itu, dan studi Goodchild serta Glennon kemudian mengevaluasi kelengkapannya terhadap data referensi. Kasus ini melahirkan kerangka penilaian kredibilitas, kelengkapan, dan akurasi VGI yang kini dipakai untuk mengevaluasi OSM di berbagai negara, termasuk Indonesia.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "GIScience sebagai bidang riset",
+   "introId": "Topik ini menempatkan GIScience sebagai disiplin dengan pertanyaan riset sendiri yang melampaui penggunaan perangkat lunak SIG. Mahasiswa memahami genealogi, agenda riset, dan lanskap penelitiannya di Indonesia.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Asal mula dan pertanyaan riset inti GIScience",
+     "explanationId": "Istilah GIScience dirumuskan Goodchild pada awal 1990-an ketika komunitas menyadari bahwa pengembangan SIG memunculkan pertanyaan fundamental yang tidak bisa dijawab hanya dengan rekayasa perangkat lunak. Pertanyaan intinya menyangkut cara merepresentasikan fenomena geografis, cara mengukur dan mengambil sampel ruang, cara menganalisis ketidakpastian, serta cara membuat keputusan dari data spasial. Mahasiswa perlu membedakan pertanyaan riset (apa yang perlu dipahami) dari pertanyaan pengembangan (bagaimana membangun sistem).",
+     "misconception": "Mahasiswa sering menyamakan GIScience dengan studi fitur perangkat lunak SIG, padahal fokusnya adalah prinsip representasi dan analisis yang melintasi berbagai perangkat."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Relasi alat SIG dan GIScience sebagai sains",
+     "explanationId": "GIS sebagai sistem adalah kumpulan perangkat keras, perangkat lunak, data, dan manusia untuk menangani data berlokasi, sedangkan GIScience adalah tubuh pengetahuan yang menjelaskan mengapa operasi tersebut sah dan kapan ia gagal. Analogi yang lazim: GIS adalah mikroskop, GIScience adalah bidang yang memahami optik dan sampelnya. Relasi keduanya saling mengisi karena kebutuhan teknis memunculkan pertanyaan ilmiah dan temuan ilmiah memperbaiki desain sistem.",
+     "misconception": "Anggapan bahwa menguasai perangkat lunak otomatis berarti menguasai GIScience, sehingga analisis dilakukan tanpa pertimbangan asumsi representasi dan kesalahan."
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Keterhubungan antarbidang: kognisi, komputasi, dan masyarakat",
+     "explanationId": "GIScience mengambil konsep dari ilmu kognisi tentang bagaimana manusia mengenal ruang, dari ilmu komputer tentang struktur data dan algoritma, serta dari studi sosial tentang konteks pemanfaatan teknologi. Keterhubungan ini membuat agenda risetnya kaya tetapi juga menuntut kejelasan disiplin: kontribusi GIScience yang khas adalah persoalan representasi ruang dan ketidakpastian geografis. Mahasiswa dilatih membaca literatur lintas bidang tanpa kehilangan kerangka geografis.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Dokumen agenda riset dan kritiknya",
+     "explanationId": "Agenda riset klasik seperti USCGIS Research Agenda dan tulisan Goodchild 2010 menetapkan prioritas seperti akuisisi data otomatis, representasi spatiotemporal, analisis skala besar, dan visualisasi. Kritik menyatakan agenda tersebut terlalu berorientasi teknologi dan kurang menyentuh teori sosial serta konteks Global South. Membandingkan agenda dan kritiknya melatih kemampuan menilai arah pengembangan bidang secara akademik.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Lanskap riset GIScience Indonesia",
+     "explanationId": "Di Indonesia riset GIScience berkembang di universitas, BIG, BRIN, dan komunitas seperti HOT OSM Indonesia dengan tema VGI bencana, IGDS, satelit mikro, dan integrasi data tematik. Tantangan khasnya meliputi kesenjangan data antarwilayah, tata kelola lintas lembaga, dan kapasitas SDM analisis. Mengidentifikasi celah riset lokal terhadap agenda global menjadi latihan penting untuk disertasi dan tesis.",
+     "misconception": "Mahasiswa kerap menganggap tidak ada kontribusi ilmiah Indonesia dalam GIScience dan hanya mengutip literatur luar, padahal ada tradisi riset VGI bencana dan tata keloda IGDS yang kuat dan bisa dirujuk."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Ontologi dan semantik fenomena geografis",
+   "introId": "Topik ini membahas cara mendefinisikan secara formal apa yang ada di dunia geografis dan bagaimana maknanya dapat dibagi antar sistem. Ontologi menjadi fondasi interoperabilitas semantik dan desain data yang dapat diandalkan.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Lapangan, objek, peristiwa, dan proses sebagai jenis ontologis",
+     "explanationId": "Dalam ontologi geografis, fenomena dapat dikonseptualisasikan sebagai lapangan kontinu seperti suhu dan elevasi, objek diskrit seperti bangunan dan parsel, peristiwa yang berlangsung pada interval waktu, atau proses yang berkelanjutan seperti erosi. Jenis ontologis ini menentukan model data: lapangan cocok dengan raster atau fungsi, objek dengan geometri vektor, proses dengan model dinamis. Banyak fenomena, misalnya hujan atau kebakaran, memiliki dualitas dan bisa direpresentasikan keduanya tergantung tujuan.",
+     "misconception": "Mahasiswa sering menganggap pilihan field atau object murni soal format data, padahal ia adalah keputusan ontologis tentang sifat fenomena yang memengaruhi interpretasi hasil."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Komitmen ontologis dan pemodelan konseptual",
+     "explanationId": "Komitmen ontologis berarti pilihan eksplisit tentang kelas entitas dan relasi yang diakui suatu sistem ketika memodelkan dunia, misalnya apakah 'wilayah rawan banjir' diperlakukan sebagai objek tetap atau wilayah kabur probabilistik. Pemodelan konseptual formal dilakukan dengan bahasa seperti OWL dan editor Protege sehingga inferensi otomatis dapat dijalankan. Kejelasan komitmen mengurangi ambiguitas ketika data digabung dari sumber berbeda.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Interoperabilitas semantik dan ontologi domain",
+     "explanationId": "Interoperabilitas sintaksis hanya menjamin pertukaran struktur data, sedangkan interoperabilitas semantik menjamin makna data dipahami sama oleh sistem yang berbeda, misalnya definisi 'hutan' dari kementerian kehutanan dan statistik. Ontologi domain, glosarium bersama, dan pemetaan konsep (alignment) menjadi instrumen untuk menjembatani perbedaan makna. Tanpa lapisan semantik, integrasi data lintas lembaga rawan menghasilkan gabungan yang salah secara konsep.",
+     "misconception": "Kesalahan umum adalah menganggap data sudah interoperabel begitu formatnya bisa dibaca, padahal definisi atribut dan ambang klasifikasi bisa berbeda antar sumber."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Semantik tempat versus ruang",
+     "explanationId": "Representasi ruang formal memakai koordinat dan jarak metrik, sedangkan semantik tempat menangkap makna yang melekat pada nama, pengalaman, dan aktivitas, seperti 'kota lama' atau 'pinggir jalan pasar'. Penelitian place-based memperlihatkan bahwa cara orang merujuk lokasi sering tidak cocok dengan pembagian administratif, sehingga sistem berbasis tempat perlu model referensi campuran. Perbedaan ini penting untuk pencarian geografis, navigasi, dan analisis data media sosial.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Kosakata gazetteer untuk tempat-tempat Indonesia",
+     "explanationId": "Gazetteer adalah registri nama geografis beserta jenis, koordinat, dan relasi hierarkinya, dan Indonesia memeliharanya melalui standar racikan nama geografis serta pangkalan data BIG. Tantangan khasnya adalah variasi ejaan lokal, nama berganda pasca pemekaran wilayah, serta toponim adat yang belum terdokumentasi. Merancang ontologi gazetteer lokal yang menampung sinkonim dan historisitas nama melatih komitmen ontologis dalam praktik.",
+     "misconception": "Mahasiswa menganggap gazetteer sekadar daftar koordinat, padahal nilai utamanya adalah relasi semantik dan histori nama yang memungkinkan penyesuaian data lintas periode administrasi."
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Ketidakjelasan, ketidakpastian, dan kesalahan",
+   "introId": "Topik ini mengajarkan bahwa ketidakpastian adalah sifat inheren data geografis yang harus dimodelkan, bukan sekadar diabaikan. Mahasiswa membedakan vagueness, error, dan ambiguitas serta menelusuri perambatannya dalam analisis.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Wilayah kabur dan batas yang samar",
+     "explanationId": "Vagueness muncul ketika fenomena tidak memiliki batas tegas secara prinsip, seperti pesisir, kawasan perkotaan, atau zona genting habitat, berbeda dari ambiguitas yang bersumber dari penamaan ganda. Wilayah kabur dimodelkan dengan teori himpunan kabur melalui derajat keanggotaan atau dengan model probabilistik batas. Latihan praktisnya memetakan inti, buffer gradual, dan tepi kabur suatu fenomena lalu membandingkannya dengan klasifikasi biner konvensional.",
+     "misconception": "Mahasiswa sering mencampuradukkan vagueness dengan random error, padahal vagueness adalah ketidakpastian definisi yang tidak hilang dengan pengukuran lebih teliti."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Model kesalahan dan dimensi kualitas data",
+     "explanationId": "Kesalahan dipilah menjadi posisi, atribut, kelengkapan, konsistensi logis, dan ketepatan temporal, masing-masing dengan indikator seperti RMSE posisi atau matriks kebingungan klasifikasi. Standar seperti ISO 19157 merumuskan cara melaporkan kualitas agar pengguna dapat menilai kebugaran data untuk tujuan tertentu. Prinsip fitness for use menegaskan bahwa data berkualitas tinggi untuk satu keperluan bisa tidak layak untuk keperluan lain.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Ketidakpastian klasifikasi dan semantik",
+     "explanationId": "Ketidakpastian muncul bukan hanya pada nilai tetapi pada kategori itu sendiri, misalnya kelas 'mangrove sekunder' yang batas definisinya berbeda antar lembaga dan antar periode pemetaan. Pendekatan penanganannya mencakup probabilitas keanggotaan kelas, entropi peta kelulusan klasifikasi, dan dokumentasi definisi operasional. Kesadaran semantik ini penting ketika membandingkan peta tutupan lahan dari sumber berbeda untuk analisis perubahan.",
+     "misconception": "Kesalahan umum adalah memperlakukan perbedaan antar peta tutupan lahan sepenuhnya sebagai kesalahan teknis, padahal banyak yang bersumber dari perbedaan definisi kelas semantik."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Perambatan ketidakpastian melalui rangkaian analisis",
+     "explanationId": "Ketidakpastian masukan merambat dan sering membesar melalui operasi seperti overlay, interpolasi, dan penjumlahan lapisan, sehingga peta akhir dapat lebih tidak pasti daripada tiap masukan. Metode analisisnya meliputi perambatan berbasis persamaan untuk operasi sederhana, simulasi Monte Carlo untuk kasus kompleks, dan analisis sensitivitas untuk menguji pengaruh tiap masukan. Merancang rangkaian analisis dengan pertimbangan perambatan adalah kompetensi riset yang fundamental.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Visualisasi ketidakpastian bagi pengguna peta",
+     "explanationId": "Visualisasi ketidakpastian menyajikan kepastian bersama nilai, misalnya dengan saturasi warna, tekstur, hatching, atau lapisan tambahan, tanpa membuat peta menjadi tidak terbaca. Riset persepsi memperlihatkan pengguna cenderung mengabaikan indikator ketidakpastian yang terlalu halus, sehingga desain perlu menguji pemahaman pengguna. Prinsip etisnya: menyembunyikan ketidakpastian dalam peta keputusan dapat menyesatkan perencanaan.",
+     "misconception": "Mahasiswa menganggap menampilkan ketidakpastian melemahkan kredibilitas peta, padahal komunikasi yang jujur justru meningkatkan kualitas keputusan yang dibuat darinya."
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Skala, agregasi, dan MAUP",
+   "introId": "Topik ini membahas bagaimana pilihan unit wilayah dan skala membentuk hasil analisis statistik spasial. MAUP dan falasi ekologis dipelajari secara empiris menggunakan data statistik Indonesia.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Mekanisme masalah unit wilayah yang dapat dimodifikasi",
+     "explanationId": "Openshaw menunjukkan bahwa data agregat pada unit wilayah menghasilkan statistik yang bergantung pada dua keputusan yang semena-mena: skala unit (berapa banyak zona) dan cara zonasi (di mana batas ditarik). Karena tidak ada batas wilayah yang secara alami tetap, koefisien korelasi, rata-rata, dan pola klaster bisa berubah drastis hanya dengan rekonfigurasi unit. Demonstrasi kelasnya mengagregasi ulang data titik ke beberapa zonasi berbeda lalu membandingkan hasil.",
+     "misconception": "Mahasiswa sering menganggap hasil analisis agregat bersifat objektif dan stabil, padahal sebagian besar variasinya bisa berasal dari pilihan zonasi, bukan fenomena yang dianalisis."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Efek zonasi dan skala pada statistik Indonesia",
+     "explanationId": "Data BPS disajikan pada hierarki administrasi yang ditentukan oleh sejarah pemekaran, bukan oleh proses sosial yang dianalisis, sehingga perbandingan antar provinsi dengan luas dan populasi sangat bervariasi rawan efek skala. Contoh khasnya adalah indeks komposit pembangunan yang peringkatnya berubah ketika dihitung pada tingkat kabupaten versus tingkat desa. Latihan empiris menguji stabilitas korelasi indikator kemiskinan dan akses layanan pada beberapa tingkat administrasi.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Falasi ekologis dan risiko inferensi",
+     "explanationId": "Falasi ekologis terjadi ketika korelasi pada unit agregat disalahartikan sebagai hubungan pada tingkat individu, misalnya menyimpulkan penduduk desa miskin semuanya petani karena korelasi tingkat desa. Secara matematis, agregasi menghilangkan varians antar individu dan dapat membalik arah hubungan (Simpson paradox pada spasial). Solusinya adalah membatasi klaim pada unit analisis yang benar atau menggunakan data multilevel.",
+     "misconception": "Kesalahan umum adalah melaporkan korelasi wilayah sebagai kesimpulan tentang perilaku individu tanpa menyatakan unit analisis secara eksplisit."
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Resolusi, luasan, dan generalisasi kartografis",
+     "explanationId": "Skala analisis mencakup resolusi (ukuran unit terkecil), luasan (extent kajian), dan tingkat generalisasi saat visualisasi, dan ketiganya saling terkait namun berbeda efeknya. Resolusi kasar menghaluskan gradasi lokal, luasan kecil menghilangkan konteks proses regional, dan generalisasi kartografis dapat menyisihkan fitur kecil yang justru penting secara proses. Dokumentasi ketiganya wajib dalam laporan riset agar hasil dapat direplikasi.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Desain riset untuk meredam dampak MAUP",
+     "explanationId": "Strategi mitigasi meliputi analisis sensitivitas multi-skala, penggunaan unit berbasis proses seperti catchment atau grid regulier alih-alih administrasi, metode yang tidak bergantung batas seperti regresi geografis berbobot, dan pelaporan rentang hasil antar zonasi. Untuk statistik resmi, desain unit pelaporan dapat diuji dengan memaksimalkan homogenitas internal dan minimalkan varians antar unit. Tujuannya bukan menghilangkan MAUP yang memang tak mungkin, melainkan membuat temuan robust terhadapnya.",
+     "misconception": "Mahasiswa berharap ada satu zonasi 'benar', padahal praktik baik adalah transparansi multi-skala dan pengujian sensitivitas sebagai bagian dari desain riset."
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Representasi ruang-waktu dan kognisi",
+   "introId": "Topik ini memperluas representasi dari ruang statis ke dinamika ruang-waktu dan cara manusia memahami lingkungannya. Model trajektori, riset wayfinding, dan peta kognitif menjadi fokus utama.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Model waktu berbasis objek, lapangan, dan peristiwa",
+     "explanationId": "Representasi temporal diperluas dari tiga jenis ontologis: objek yang berpindah atau berubah (misalnya kendaraan), lapangan yang nilai per lokasinya berubah seiring waktu (misalnya suhu), dan peristiwa yang punya interval serta partisipan (misalnya banjir). Model data yang menampungnya meliputi snapshot berurutan, time series raster, dan model objek-waktu seperti kata peristiwa pada basis data spatiotemporal. Pemilihan model menentukan jenis pertanyaan yang bisa dijawab efisien.",
+     "misconception": "Mahasiswa sering menganggap deretan peta tahunan sudah merupakan analisis ruang-waktu, padahal snapshot tidak menangkap peristiwa antar waktu dan proses berkelanjutan."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Trajektori dan ruang aktivitas",
+     "explanationId": "Trajektori adalah lintasan berwaktu dari objek bergerak yang direkonstruksi dari titik-titik GPS, dan darinya dihitung kecepatan, arah, stop, serta ruang aktivitas seperti polygon waktu-jarak atau area keterjangkauan. Aplikasinya mencakup analisis mobilitas perkotaan, perikanan, dan penelitian epidemiologi. Isu metodologisnya adalah kepadatan sampel tak merata dan perlunya segmentasi perjalanan menjadi moda serta tujuan.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Geografi kognitif dan riset wayfinding",
+     "explanationId": "Geografi kognitif mempelajari bagaimana manusia memperoleh, menyimpan, dan menggunakan pengetahuan ruang, meliputi peta kognitif, pengetahuan rute versus survei, dan strategi navigasi. Riset wayfinding menguji perilaku orang menemukan jalan di lingkungan nyata maupun virtual dengan indikator kesalahan belok dan waktu tiba. Temuannya memandu desain bangunan publik, tata guna lahan pejalan kaki, dan antarmuka navigasi.",
+     "misconception": "Mahasiswa menganggap kesalahan navigasi semata-mata soal kualitas peta, padahal keterbatasan memori kerja dan perbedaan strategi kognitif antar individu turut menentukan."
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Teori titik jangkar dan peta mental",
+     "explanationId": "Teori titik jangkar Lynch memandang kota sebagai susunan landmark, jalur, simpul, tepian, dan kawasan yang diorganisasi manusia menjadi peta mental untuk orientasi. Peta mental dapat digambar (sketch map) atau diuji dengan penugasan arah, dan distorsinya seperti tidak proporsional jarak antar landmark memberi data tentang struktur kognisi wilayah. Untuk perencanaan kota, elemen citra kota membantu menjelaskan legibilitas lingkungan.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Bantuan navigasi dan bahasa spasial",
+     "explanationId": "Instruksi arah efektif memakai bahasa spasial yang selaras dengan kerangka referensi pengguna, baik egosentris (kiri-kanan relatif pengamat) maupun alozentris (utara-selatan absolut), serta titik rujukan yang dikenal. Penelitian menunjukkan kombinasi peta kecil, instruksi verbal, dan konteks tempat mengurangi beban kognitif. Untuk kasus Indonesia, penggunaan landmark lokal dan nama jalan umum lebih efektif daripada koordinat murni.",
+     "misconception": "Kesalahan umum adalah merancang instruksi navigasi murni metrik tanpa landmark, padahal sebagian besar pengguna menavigasi dengan referensi tempat yang dikenal."
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Kualitas VGI dan sains warga",
+   "introId": "Topik ini membahas teori dan praktik penilaian data geografis sukarela yang kini menjadi sumber data penting dalam krisis dan pemetaan partisipatif. Fokusnya kerangka kualitas, pola kontribusi, dan integrasi dengan data resmi.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Riset kualitas data OpenStreetMap",
+     "explanationId": "Literatur kualitas OSM membandingkan kelengkapan bangunan dan jalan dengan data referensi, menguji akurasi posisi terhadap data resmi, dan menganalisis pertumbuhan serta kemunduran data (data decay). Temuan umum: wilayah dengan mapper aktif memiliki kelengkapan tinggi dan akurasi jalan mendekati data komersial, tetapi atribut dan pembaruan sangat heterogen. Metode yang lazim adalah sampling acak per wilayah, pembanding citra satelit, dan ukuran kelengkapan progresif.",
+     "misconception": "Mahasiswa menganggap kualitas OSM seragam nasional, padahal sangat bergantung pada sejarah aktivitas mapper lokal dan program pemetaan spesifik."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Penilaian kredibilitas, kebugaran, dan kepercayaan",
+     "explanationId": "Kerangka penilaian VGI menyangkut kredibilitas kontributor (riwayat kontribusi dan konsistensi), kredibilitas data (kesesuaian internal dan lintas sumber), serta fitness for use terhadap tujuan tertentu. Indikator yang dipakai meliputi jumlah kontribusi, usia akun, hasil uji silang dengan citra, dan konsistensi topologis. Untuk penggunaan resmi, dokumen kualitas harus menyertai data agar keputusan dapat menimbang risiko.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Pola kontribusi dan ketimpangan partisipasi",
+     "explanationId": "Data VGI mengikuti kurva ketimpangan: sebagian kecil kontributor menyumbang mayoritas editan, dan distribusi spasialnya bias ke wilayah perkotaan dan wilayah yang lebih terhubung internet. Bias ini berarti ketiadaan data di peta VGI sering mencerminkan ketiadaan mapper, bukan ketiadaan objek nyata. Penelitian menyebutnya dark matter digital, dan mitigasinya lewat kampanye pemetaan terarah dan pemetaan jarak jauh.",
+     "misconception": "Kesalahan umum adalah menafsirkan wilayah kosong di OSM sebagai wilayah tanpa permukiman, padahal bisa berarti belum ada mapper yang memetakannya."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Pemetaan kemanusiaan pasca bencana Indonesia",
+     "explanationId": "Komunitas HOT OSM Indonesia dan tim respon bencana memanfaatkan OSM pada gempa Yogyakarta 2006, erupsi Merapi 2010, gempa Palu 2018, dan berbagai banjir besar, dengan workflow aktivasi HOT dan pemetaan jarak jauh oleh mapper global. Data yang dihasilkan dipakai untuk penilaian kerusakan, perencanaan evakuasi, dan pemulihan, dan sebagian menjadi input data resmi. Studi kasus ini menunjukkan bagaimana komunitas, protokol aktivasi, dan kebutuhan lembaga saling mengikat.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Integrasi VGI dengan dataset resmi",
+     "explanationId": "Integrasi VGI dengan data resmi menuntut penyelarasan skema, penyelesaian konflik atribut dan geometri, serta kejelasan pembobotan sumber saat data bertentangan. Pendekatan teknisnya meliputi matching berbasis geometri dan semantik, konfederasi data dengan provensi, dan aliran kerja penyaringan kualitas sebelum publikasi. Pengalaman bencana Indonesia menunjukkan VGI paling berguna sebagai lapisan cepat dan kelengkapan, bukan pengganti data topografi presisi.",
+     "misconception": "Mahasiswa sering menyalin atribut VGI ke data resmi tanpa pencocokan objek yang cermat, sehingga duplikasi dan konflik geometri merusak kualitas basis data resmi."
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Interoperabilitas, GIScience kritis, dan garis depan riset",
+   "introId": "Topik penutup ini menghubungkan standar dan tata kelola data dengan kritik sosial terhadap teknologi geoinformasi serta garis depan riset seperti GeoAI dan kembar digital. Mahasiswa belajar menilai kebijakan dan etika sekaligus peluang riset baru.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Standar OGC dan ISO serta teori SDI",
+     "explanationId": "Standar Open Geospatial Consortium seperti WMS, WFS, dan CSW serta seri ISO 191xx menyediakan kontrak teknis agar data dan layanan dapat saling dipanggil antar platform. Teori SDI membedakan SDI generasi pertama yang berfokus katalog data dengan generasi kedua yang menekankan layanan, kolaborasi, dan data sebagai infrastruktur berkelanjutan. Keberhasilan SDI ditentukan bukan hanya standar tetapi tata kelola kelembagaan dan insentif berbagi data.",
+     "misconception": "Mahasiswa menganggap implementasi standar otomatis menyelesaikan hambatan berbagi data, padahal kendala terbesar biasanya kelembagaan, lisensi, dan budaya kerja."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Infrastruktur data geospasial nasional berdasarkan UU No. 4/2011",
+     "explanationId": "UU No. 4 Tahun 2011 menetapkan arsitektur IGDS nasional dengan BIG sebagai penyelenggara, pembagian data dasar dan tematik, serta kewajiban metadata dan interoperabilitas bagi produsen data. Implementasinya tampak pada portal data geospasial nasional, jaringan IGDS daerah, dan Kebijakan Satu Peta yang mengatasi peta tumpang tindih antar kementerian. Evaluasi akademiknya menilai kesenjangan antara mandat normatif dan kemampuan lembaga daerah.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "GIS kritis dan debat GIS-dan-masyarakat",
+     "explanationId": "Debat Ground Truth yang dipicu Pickles 1995 menolak klaim netralitas GIS dan memunculkan arus GIS and society, partisipatory GIS, serta critical GIS yang kini menggabungkan analisis teknis dengan teori sosial. Pertanyaan kuncinya: siapa yang dihitung, siapa yang menguasai infrastruktur data, dan akibat keputusan yang dibuat dari peta. Bagi peneliti pascasarjana, refleksivitas ini menuntut keterbukaan tentang posisi dan konsekuensi risetnya.",
+     "misconception": "Kesalahan umum adalah memandang GIS kritis sebagai penolakan teknologi, padahal tujuannya adalah penggunaan yang lebih reflektif dan berkeadilan."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Privasi, pengawasan, dan etika data lokasi",
+     "explanationId": "Trajektori dan data lokasi bersifat identifikasi kuat karena pola gerak individu mudah direidentifikasi, sehingga riset mobilitas dan data telekomunikasi menuntut protokol anonimisasi, agregasi spasial, dan persetujuan. Regulasi seperti UU PDP menetapkan kewajiban perlindungan data pribadi, termasuk lokasi. Etika riset mencakup pula penggunaan data warga tanpa persetujuan eksplisit dan risiko profil terhadap kelompok rentan.",
+     "misconception": "Mahasiswa menganggap data lokasi agregat otomatis aman, padahal agregasi terlalu halus atau filter terlalu spesifik masih bisa mengidentifikasi individu."
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Garis depan riset: GeoAI dan kembar digital",
+     "explanationId": "Garis depan GIScience mencakup pembelajaran mesin untuk akuisisi dan analisis data, kembar digital kota dan bencana yang menyatukan model simulasi dengan data real-time, serta semantik web geografis. Isu risetnya bukan hanya akurasi tetapi penjelasan model, bias data pelatihan, dan tata kelola infrastruktur komputasi. Agenda riset mahasiswa dapat memilih ke arah ini dengan tetap berakar pada pertanyaan GIScience fundamental tentang representasi dan ketidakpastian.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Eksperimen MAUP dengan poligon sensus Indonesia",
+   "task": "Ambil data penduduk atau kemiskinan BPS pada tingkat desa untuk satu provinsi, agregasikan ke kecamatan, kabupaten, dan tiga variasi zonasi buatan (grid, watershed, klaster k-means), lalu bandingkan korelasi antar indikator dan susun grafik efek skala. Tulis laporan singkat tentang seberapa besar kesimpulan berubah antar zonasi."
+  },
+  {
+   "title": "Pemodelan wilayah kabur",
+   "task": "Pilih satu fenomena berbatas samar seperti kawasan perkotaan atau pesisir di daerah penelitianmu, bangun derajat keanggotaan 0-1 dari minimal dua indikator (misalnya kepadatan bangunan dan jarak ke pusat), gabungkan dengan operasi fuzzy, lalu bandingkan peta kabur dengan klasifikasi biner dan tuliskan implikasi pengambilan keputusan."
+  },
+  {
+   "title": "Penilaian kualitas OSM terhadap data referensi",
+   "task": "Pilih satu kabupaten/kota, unduh bangunan dan jalan OSM via Overpass API, bandingkan kelengkapannya dengan data referensi (citra satelit terbaru atau data resmi yang tersedia), hitung kelengkapan, akurasi posisi sampel acak, dan konsistensi atribut, kemudian laporkan secara memenuhi standar ISO 19157."
+  },
+  {
+   "title": "Desain ontologi gazetteer lokal dan pemetaan lapangan OSM",
+   "task": "Rancang ontologi kecil di Protege untuk gazetteer wilayah penelitianmu (kelas tempat, relasi hierarki, sinkonim, nama historis) dan isi minimal 30 entitas hasil survei lapangan singkat, termasuk kontribusi dan verifikasi ke OSM; presentasikan komitmen ontologis dan kendala semantik yang kamu temui."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan GIS sebagai sistem teknologi dan GIScience sebagai sains, dan berikan satu contoh pertanyaan riset yang hanya masuk akal dalam kerangka GIScience.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan antara vagueness, ambiguitas, dan error pada data geografis? Berikan contoh masing-masing dari konteks Indonesia.",
+   "type": "konsep"
+  },
+  {
+   "q": "Dalam satu wilayah, korelasi antara proporsi lahan sawah dan kemiskinan pada tingkat desa adalah 0,62, tetapi pada tingkat kabupaten menjadi 0,18. Jelaskan fenomena ini dan risiko inferensinya.",
+   "type": "numerik"
+  },
+  {
+   "q": "Rancang protokol penilaian kualitas untuk data bangunan OSM yang akan dipakai dalam estimasi populasi terdampak bencana, menyebutkan dimensi kualitas dan metrik pengukurannya.",
+   "type": "esai"
+  },
+  {
+   "q": "Mengapa MAUP tidak dapat dihilangkan, dan strategi apa saja yang dapat membuat kesimpulan analisis agregat menjadi robust terhadapnya?",
+   "type": "konsep"
+  }
+ ],
+ "commonMistakes": [
+  "Menyamakan penguasaan perangkat lunak SIG dengan penguasaan GIScience sehingga analisis dilakukan tanpa membahas asumsi representasi, skala, dan ketidakpastian.",
+  "Mengabaikan efek skala dan zonasi (MAUP) saat menganalisis data administratif dan melaporkan satu hasil agregat sebagai kebenaran stabil.",
+  "Mencampuradukkan vagueness definisi dengan kesalahan pengukuran acak, lalu menangani keduanya dengan cara yang sama.",
+  "Menyalin data VGI atau lintas sumber tanpa pencocokan objek dan pemetaan semantik atribut, menghasilkan duplikasi dan konflik makna.",
+  "Mengklaim inferensi tingkat individu dari data agregat wilayah (falasi ekologis) tanpa menyatakan unit analisis secara eksplisit."
+ ],
+ "conceptualSummary": "GIScience memandang informasi geografis sebagai objek kajian ilmiah yang menuntut kejelasan ontologis tentang apa yang direpresentasikan dan bagaimana maknanya dibagi. Ketidakpastian, baik vagueness maupun kesalahan pengukuran, harus dimodelkan dan dilaporkan karena ia merambat melalui setiap langkah analisis. Skala dan unit agregasi membentuk hasil statistik melalui MAUP, sehingga desain riset perlu uji sensitivitas dan transparansi multi-skala. VGI memperkaya ketersediaan data namun menuntut penilaian kualitas dan integrasi yang disiplin dengan data resmi. Akhirnya, standar, SDI, dan refleksi kritis memastikan bahwa teknologi geoinformasi melayani keputusan yang akurat, interoperabel, dan berkeadilan.",
+ "textbooks": [
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+  "Worboys, M., & Duckham, M. (2004). GIS: A Computing Perspective (2nd ed.). CRC Press.",
+  "Duckham, M., Goodchild, M. F., & Worboys, M. F. (Eds.). (2003). Foundations of Geographic Information Science. Taylor & Francis.",
+  "Pickles, J. (Ed.). (1995). Ground Truth: The Social Implications of Geographic Information Systems. Guilford Press."
+ ],
+ "software": [
+  "QGIS",
+  "R",
+  "PostGIS",
+  "Protege ontology editor",
+  "Python (GeoPandas)"
+ ],
+ "competenciesId": [
+  "Merancang ontologi untuk fenomena geografis dan gazetteer lokal",
+  "Menganalisis efek MAUP dan skala secara empiris pada data statistik Indonesia",
+  "Menilai kualitas VGI secara sistematis mengikuti dimensi kualitas data",
+  "Mengevaluasi kebijakan SDI dan interoperabilitas nasional",
+  "Melakukan analisis kritis terhadap penerapan GIS dalam kebijakan dan masyarakat"
+ ],
+ "finalCompetency": "Mahasiswa mampu melakukan riset GIScience tingkat lanjut yang mengintegrasikan ontologi, model ketidakpastian, analisis skala, penilaian VGI, dan refleksi kritis untuk menjawab persoalan informasi geospasial Indonesia."
+}

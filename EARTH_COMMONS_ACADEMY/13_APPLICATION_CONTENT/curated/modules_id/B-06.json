@@ -1,0 +1,152 @@
+{
+  "code": "B-06",
+  "title": "Biogeography (Biogeografi)",
+  "nameId": "Biogeografi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Biogeografi menganalisis distribusi organisme dalam ruang dan waktu dengan menyatukan penjelasan ekologis dan historis. Mata kuliah membangun pemahaman dari konsep ekosistem, yaitu aliran energi, tingkat trofik, jaring makanan, dan relung, melalui proses populasi dan komunitas seperti kompetisi serta suksesi primer dan sekunder, hingga bioma besar dunia. Inti mata kuliah adalah kepulauan Indonesia sebagai kawasan Wallace: garis Wallace, Weber, dan Lydekker serta pembagian tiga wilayah Sundaland, Wallacea, dan Sahul. Zoogeografi kawasan Indomalaya dan fitogeografi hutan hujan tropis, hutan monsun, serta mangrove mengantar pada teori biogeografi pulau MacArthur-Wilson dan aplikasi konservasinya. Endemik Indonesia seperti komodo, orangutan, anoa, dan burung cendrawasih menggambarkan spesiasi dan endemisme, sementara deforestasi, fragmentasi, dan spesies invasif memperkenalkan biogeografi konservasi.",
+  "deepIntroduction": "Biogeografi menjawab pertanyaan mendasar mengapa organisme hidup di tempatnya berada, dengan menyatukan bukti ekologi masa kini dan sejarah bumi masa lalu. Bidang ini menghubungkan evolusi, tektonik lempeng, perubahan iklim kuarter, dan proses populasi menjadi satu kerangka penjelasan distribusi kehidupan. Keterampilan yang dilatih mencakup pembacaan pola distribusi, pengambilan sampel vegetasi, dan penerapan model seperti hubungan spesies-luas. Bagi geografi, biogeografi menjelaskan lapisan biosfer yang menyelimuti bentang alam dan menjadi dasar konservasi berbasis ruang.\n\nIndonesia adalah panggung paling terkenal dalam sejarah biogeografi dunia karena karya Alfred Russel Wallace yang menandai garis pemisah fauna Asia dan Australia tepat di wilayah kepulauan ini. Kontras Sundaland yang terhubung daratan Asia, Wallacea yang terisolasi kaya endemik, dan Sahul yang menghadap benua Australia menjadikan Indonesia laboratorium alami spesiasi. Di sisi lain, deforestasi dan fragmentasi di Sumatra, Kalimantan, dan Papua menempatkan biogeografi konservasi pada pusat kebijakan nasional. Mata kuliah ini menyiapkan mahasiswa membaca pola distribusi secara ilmiah dan merancang solusi konservasi yang berbasis bukti.",
+  "objectivesId": [
+    "Menjelaskan pendekatan biogeografi dari dispersalisme hingga vikarians.",
+    "Menganalisis proses ekosistem: aliran energi, struktur trofik, relung, dan suksesi.",
+    "Mendeskripsikan bioma dan formasi vegetasi tropis.",
+    "Menafsirkan garis Wallace, Weber, dan Lydekker serta wilayah biogeografi Indonesia.",
+    "Menerapkan teori biogeografi pulau dan prinsip konservasi pada masalah biodiversitas Indonesia."
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi Fisik",
+    "Ekologi Dasar",
+    "Geomorfologi (B-01, disarankan)"
+  ],
+  "conceptsId": [
+    {"term": "Dispersal", "en": "Dispersal", "def": "Perpindahan individu atau propagul organisme dari tempat asalnya ke lokasi baru yang menentukan kemampuan spesies menjangkau habitat."},
+    {"term": "Vikarians", "en": "Vicariance", "def": "Terpisahnya populasi yang dahulu bersambung akibat munculnya hambatan geografis, menghasilkan pola distribusi saudara pada sisi berlawanan hambatan."},
+    {"term": "Spesies Endemik", "en": "Endemic species", "def": "Spesies yang sebarannya terbatas pada wilayah tertentu, biasanya akibat isolasi geografis yang memicu spesiasi lokal."},
+    {"term": "Garis Wallace", "en": "Wallace Line", "def": "Batas fauna yang memisahkan fauna Asia dan fauna Australia melalui Selat Lombok dan Makassar, mengikuti tepi rak benua yang tak pernah tersambung daratan."},
+    {"term": "Tingkat Trofik", "en": "Trophic level", "def": "Posisi organisme dalam aliran energi ekosistem, dari produsen, konsumen, hingga dekomposer, dengan efisiensi transfer energi yang menurun tiap tingkat."},
+    {"term": "Suksesi Ekologis", "en": "Ecological succession", "def": "Perubahan komunitas yang terarah dalam waktu sejak gangguan atau permukaan baru, dibedakan menjadi suksesi primer pada tanah kosong dan sekunder pada lahan terganggu."},
+    {"term": "Hubungan Spesies-Luas", "en": "Species-area relationship", "def": "Pola bertambahnya jumlah spesies seiring bertambah luas habitat, dipakai menaksir kehilangan spesies akibat deforestasi dan menentukan ukuran kawasan konservasi."},
+    {"term": "Bioma", "en": "Biome", "def": "Kelompok ekosistem luas dengan formasi vegetasi dan fauna yang khas menurut iklim, seperti hutan hujan tropis, savana, dan gurun."},
+    {"term": "Metapopulasi", "en": "Metapopulation", "def": "Kumpulan populasi lokal satu spesies yang saling terhubung melalui dispersal dan bertahan lewat keseimbangan ekstinsi lokal dengan kolonisasi ulang."},
+    {"term": "Spesies Invasif", "en": "Invasive species", "def": "Spesies yang diperkenalkan di luar sebaran alaminya dan menyebar agresif menekan spesies asli melalui kompetisi atau perubahan habitat."},
+    {"term": "Titik Panas Biodiversitas", "en": "Biodiversity hotspot", "def": "Wilayah dengan keanekaragaman endemik yang sangat tinggi sekaligus terancam kehilangan habitat, menjadikannya prioritas konservasi global."}
+  ],
+  "theoriesId": [
+    "Teori biogeografi pulau MacArthur-Wilson: menjelaskan keanekaragaman pulau sebagai keseimbangan imigrasi dan ekstinsi yang dipengaruhi ukuran serta jarak pulau.",
+    "Teori suksesi Clements versus Gleason: menghadapkan pandangan komunitas organisme super pada pandangan asosiasi individualistik yang lebih dipakai kini.",
+    "Biogeografi vikarians: menjelaskan distribusi dengan pemisahan geografis populasi yang didukung bukti filogenetik dan tektonik.",
+    "Model spesies-luas Arrhenius: merumuskan hubungan pangkat antara jumlah spesies dan luas habitat sebagai dasar konservasi kuantitatif.",
+    "Konsep pusat asal (centre-of-origin): menjelaskan distribusi organisme dari titik asal evolusinya melalui jalur penyebaran."
+  ],
+  "applicationsId": [
+    "Zonasi kawasan lindung dan taman nasional",
+    "Perencanaan koridor biodiversitas di Sumatra dan Kalimantan",
+    "Pengelolaan lanskap perkebunan kelapa sawit",
+    "Pemantauan dan pengendalian spesies invasif",
+    "Perencanaan ekowisata"
+  ],
+  "indonesiaExamples": [
+    {"title": "Garis Wallace dan fauna Wallacea", "location": "Selat Lombok hingga Selat Makassar (Sulawesi, Nusa Tenggara)", "detail": "Garis Wallace memisahkan fauna khas Asia seperti gajah dan harimau dari fauna khas Australia seperti marsupial, dengan Wallacea sebagai zona transisi kaya endemik. Fauna seperti komodo, anoa, dan maleo hanya dijumpai di sisi Wallacea dan menjadi bukti hidup sejarah biogeografis kepulauan."},
+    {"title": "Orangutan dan fragmentasi hutan di Sumatra dan Kalimantan", "location": "Sumatra (termasuk Tapanuli) dan Kalimantan", "detail": "Orangutan Sumatra, orangutan Kalimantan, dan orangutan Tapanuli yang baru dideskripsi resmi menunjukkan endemisme pada tingkat spesies yang berbeda. Konversi hutan menjadi perkebunan memecah populasi menjadi fragmen yang menuntut koridor ekologis agar pertukaran genetik tetap berlangsung."},
+    {"title": "Savana Komodo dan Taman Nasional Komodo", "location": "Pulau Komodo, Rinca, dan sekitarnya, Nusa Tenggara Timur", "detail": "Taman Nasional Komodo melindungi kadal terbesar dunia yang hidup di lanskap savana kering khas Nusa Tenggara. Kawasan ini menggambarkan bioma savana Indonesia yang terbentuk musim kemarau panjang dan menjadi contoh konservasi spesies unggulan berbasis habitat."},
+    {"title": "Badak Jawa di Ujung Kulon", "location": "Taman Nasional Ujung Kulon, Banten", "detail": "Badak Jawa kini hanya bertahan di Ujung Kulon sebagai populasi terakhir spesiesnya di dunia, menggambarkan risiko endemisme pada wilayah sempit. Kasus ini menuntut pengelolaan habitat dan pemantauan ketat yang menjadi latihan nyata biogeografi konservasi."}
+  ],
+  "internationalExample": "Kepulauan Galapagos di Ekuador merupakan laboratorium klasik biogeografi pulau: isolasi kepulauan vulkanik melahirkan spesies endemik seperti finch dan kura-kura raksasa yang menginspirasi pemikiran evolusi Darwin, dan kini menjadi rujukan utama penerapan teori biogeografi pulau pada desain kawasan konservasi.",
+  "topics": [
+    {"topic_id": "B06-T1", "titleId": "Ruang Lingkup dan Perkembangan Biogeografi", "introId": "Topik ini menelusuri akar keilmuan biogeografi dan perdebatan besar tentang penyebab distribusi organisme.",
+      "subtopics": [
+        {"id": "B06-T1-S1", "titleId": "Tradisi zoogeografi dan fitogeografi", "explanationId": "Zoogeografi memetakan distribusi hewan, sedangkan fitogeografi memetakan distribusi tumbuhan, dan keduanya berkembang dari karya Wallace serta pionir abad ke-19. Integrasi keduanya menghasilkan pemahaman distribusi biota yang lebih utuh.", "misconception": null},
+        {"id": "B06-T1-S2", "titleId": "Debat dispersalisme versus vikarians", "explanationId": "Dispersalisme menjelaskan distribusi lewat perpindahan organisme melintasi hambatan, sedangkan vikarians menjelaskan lewat pemisahan populasi oleh perubahan geografis. Perdebatan keduanya membentuk biogeografi modern yang kini didukung bukti filogenetik molekuler.", "misconception": null},
+        {"id": "B06-T1-S3", "titleId": "Biogeografi dalam konteks kepulauan", "explanationId": "Kepulauan adalah laboratorium alami biogeografi karena isolasi mempercepat spesiasi dan endemisme. Indonesia sebagai kepulauan besar menampilkan pola distribusi paling terkenal dalam sejarah ilmu ini.", "misconception": null},
+        {"id": "B06-T1-S4", "titleId": "Biogeografi sebagai jembatan ekologi dan geografi", "explanationId": "Biogeografi menyatukan penjelasan ekologis berbasis kondisi lingkungan saat ini dan penjelasan historis berbasis evolusi, tektonik, serta iklim lampau. Posisi ini menjadikannya dasar kuat konservasi dan perencanaan spasial.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T2", "titleId": "Konsep Ekosistem", "introId": "Topik ini meletakkan dasar ekologi tentang aliran energi dan interaksi yang menopang distribusi organisme.",
+      "subtopics": [
+        {"id": "B06-T2-S1", "titleId": "Aliran energi dan tingkat trofik", "explanationId": "Energi matahari ditangkap produsen lalu mengalir ke konsumen dan dekomposer dengan efisiensi transfer yang menurun pada tiap tingkat trofik. Piramida energi menjelaskan mengapa predator puncak selalu lebih sedikit jumlahnya.", "misconception": null},
+        {"id": "B06-T2-S2", "titleId": "Jaring makanan dan piramida ekologis", "explanationId": "Jaring makanan menggambarkan jalinan hubungan saling makan yang kompleks dalam ekosistem, dengan spesies kunci yang penghilangannya mengubah struktur keseluruhan. Piramida jumlah, biomasa, dan energi menyajikan hierarki trofik dari sudut pandang berbeda.", "misconception": null},
+        {"id": "B06-T2-S3", "titleId": "Relung ekologis dan habitat", "explanationId": "Relung menyatakan peran serta rentang kondisi yang ditoleransi spesies, sedangkan habitat menyatakan tempat hidupnya. Prinsip pengecualian kompetitif menyatakan dua spesies tidak dapat menduduki relung yang sama persis dalam jangka panjang.", "misconception": "Menyamakan relung (niche) dengan habitat, padahal relung adalah peran dan rentang kondisi, bukan sekadar tempat."},
+        {"id": "B06-T2-S4", "titleId": "Gradien produktivitas", "explanationId": "Produktivitas primer tinggi pada hutan hujan tropis dan terumbu karang lalu menurun menuju gurun dan laut dalam. Gradien ini menjelaskan pola keanekaragaman dan biomassa pada skala global.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T3", "titleId": "Ekologi Populasi dan Komunitas", "introId": "Topik ini membahas dinamika populasi dan komunitas yang membentuk komposisi serta perkembangan vegetasi dan fauna.",
+      "subtopics": [
+        {"id": "B06-T3-S1", "titleId": "Pertumbuhan dan pengaturan populasi", "explanationId": "Populasi tumbuh eksponensial tanpa batas namun mendekati kurva logistik ketika sumber daya membatasi, dengan faktor densitas-dependen mengatur keseimbangan. Kurva pertumbuhan menjadi dasar memahami dinamika satwa liar dan hama.", "misconception": null},
+        {"id": "B06-T3-S2", "titleId": "Kompetisi dan predasi", "explanationId": "Kompetisi interspesifik memengaruhi distribusi dan kelimpahan spesies, sedangkan predasi membentuk struktur komunitas melalui kontrol top-down dan bottom-up. Hubungan predator-mangsa klasik menunjukkan osilasi populasi yang saling mengatur.", "misconception": null},
+        {"id": "B06-T3-S3", "titleId": "Suksesi primer dan sekunder", "explanationId": "Suksesi primer berlangsung pada permukaan tanpa tanah seperti aliran lava, sedangkan suksesi sekunder terjadi pada lahan terganggu yang masih menyimpan benih dan tanah. Di Indonesia, pembukaan hutan dan letusan gunung api menyediakan banyak contoh alur suksesi.", "misconception": null},
+        {"id": "B06-T3-S4", "titleId": "Konsep klimaks dan gangguan", "explanationId": "Klimaks dipandang komunitas akhir yang stabil, namun teori modern menekankan mosaik dinamis karena gangguan terus menyegarkan komunitas. Hipotesis gangguan menengah menyatakan gangguan berkekuatan sedang menjaga keanekaragaman maksimum.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T4", "titleId": "Bioma dan Sabuk Vegetasi", "introId": "Topik ini memetakan formasi vegetasi besar dunia dan Indonesia, termasuk zonasi ketinggian gunung tropis.",
+      "subtopics": [
+        {"id": "B06-T4-S1", "titleId": "Hutan hujan tropis, hutan monsun, dan savana", "explanationId": "Hutan hujan tropis berciri bertingkat dan keanekaragaman tertinggi, hutan monsun menggugurkan daun mengikuti musim kering, dan savana didominasi rumput dengan pohon jarang. Ketiga formasi tampil berdampingan di Indonesia mengikuti kontras basah-kering.", "misconception": null},
+        {"id": "B06-T4-S2", "titleId": "Mangrove dan vegetasi pesisir", "explanationId": "Mangrove beradaptasi dengan air asin dan substrat anoksik melalui akar napas dan sistem propagul, membentuk sabuk hijau pelindung pesisir. Vegetasi pesisir lain seperti nipah melengkapi zona transisi antara darat dan laut.", "misconception": null},
+        {"id": "B06-T4-S3", "titleId": "Zonasi ketinggian gunung tropis", "explanationId": "Vegetasi berubah mengikuti ketinggian dari hutan dataran rendah, hutan pegunungan, hutan kabut, hingga padang subalpin di puncak. Gunung tertinggi di Papua bahkan menampilkan sabuk berturut-turut hingga lingkungan hampir alpin.", "misconception": null},
+        {"id": "B06-T4-S4", "titleId": "Formasi vegetasi Indonesia", "explanationId": "Formasi vegetasi Indonesia membentang dari hutan hujan Kalimantan dan Sumatra, hutan monsun Jawa dan Nusa Tenggara, hingga savana Komodo dan Sumba. Pola ini mengikuti gradien hujan barat-timur yang dipengaruhi monsun.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T5", "titleId": "Kawasan Wallace dan Batas Fauna", "introId": "Topik ini membahas inti biogeografi Indonesia: batas-batas fauna dan pembagian Sundaland, Wallacea, dan Sahul.",
+      "subtopics": [
+        {"id": "B06-T5-S1", "titleId": "Garis Wallace dan diskontinuitas fauna", "explanationId": "Garis Wallace memisahkan fauna Asia seperti gajah, harimau, dan kera dari fauna Australia seperti marsupial melalui Selat Lombok dan Makassar, mengikuti tepi rak benua yang tak pernah tersambung daratan. Diskontinuitas ini menjadi salah satu pola biogeografi paling terkenal di dunia.", "misconception": null},
+        {"id": "B06-T5-S2", "titleId": "Garis Weber dan Lydekker", "explanationId": "Garis Weber menyatakan batas rata-rata kedalaman selat yang masih mampu dilewati fauna Asia dan Australia dan berada di antara garis Wallace dan Lydekker. Garis Lydekker menandai tepi rak Sahul tempat fauna khas Australia mulai dominan.", "misconception": null},
+        {"id": "B06-T5-S3", "titleId": "Sundaland, Wallacea, dan Sahul", "explanationId": "Sundaland yang meliputi Sumatra, Jawa, Kalimantan, dan Bali tersambung daratan pada masa gletser Pleistosen sehingga fauna Asia masuk, sedangkan Sahul meliputi Papua dan sekitarnya dengan fauna Australia. Wallacea di antara keduanya berupa gugusan pulau yang tak pernah tersambung dan melahirkan endemisme tinggi.", "misconception": null},
+        {"id": "B06-T5-S4", "titleId": "Transisi fauna di Wallacea", "explanationId": "Wallacea menampung campuran elemen fauna Asia dan Australia dengan banyak genus endemik seperti komodo, anoa, dan maleo. Kondisi ini menjadikan Wallacea prioritas konservasi global dengan pusat endemisme burung dan mamalia.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T6", "titleId": "Teori Biogeografi Pulau", "introId": "Topik ini membahas model kuantitatif keanekaragaman pulau dan penerapannya pada desain kawasan konservasi.",
+      "subtopics": [
+        {"id": "B06-T6-S1", "titleId": "Model imigrasi-ekstinsi MacArthur-Wilson", "explanationId": "Teori biogeografi pulau menyatakan keanekaragaman pulau ditentukan keseimbangan imigrasi dari daratan utama dan ekstinsi lokal, dengan pulau dekat dan besar menampung lebih banyak spesies. Model ini menjadi salah satu teori paling berpengaruh dalam ekologi abad ke-20.", "misconception": null},
+        {"id": "B06-T6-S2", "titleId": "Hubungan spesies-luas", "explanationId": "Jumlah spesies bertambah dengan luas habitat mengikuti kurva pangkat yang pada skala log-log membentuk garis lurus. Hubungan ini dipakai menaksir hilangnya spesies akibat deforestasi dan menentukan ukuran kawasan konservasi.", "misconception": null},
+        {"id": "B06-T6-S3", "titleId": "Ukuran, isolasi, dan pergantian (turnover)", "explanationId": "Ukuran pulau memengaruhi ukuran populasi dan risiko ekstinsi, sementara jarak dari sumber kolonisasi menurunkan laju imigrasi. Pergantian spesies menandai bahwa komposisi pulau terus berubah meskipun jumlahnya mendekati keseimbangan.", "misconception": null},
+        {"id": "B06-T6-S4", "titleId": "Aplikasi pada desain suaka alam", "explanationId": "Prinsip biogeografi pulau memandu desain kawasan konservasi: kawasan besar, kompak, dan saling terhubung lebih baik daripada fragmen kecil terisolasi. Debat SLOSS mengenai satu kawasan besar atau beberapa kawasan kecil menjadi diskusi klasik perencanaan konservasi.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T7", "titleId": "Wilayah Biogeografi Indonesia dan Endemisme", "introId": "Topik ini merinci fauna kawasan Indomalaya, spesies endemik Indonesia, dan proses historis di balik pola megabiodiversitasnya.",
+      "subtopics": [
+        {"id": "B06-T7-S1", "titleId": "Karakteristik fauna kawasan Indomalaya", "explanationId": "Kawasan Indomalaya memuat fauna khas Asia seperti gajah, harimau, badak, dan beragam kera yang tersebar di Sundaland. Sifat fauna ini mencerminkan koneksi historis dengan benua Asia melalui rak Sunda.", "misconception": null},
+        {"id": "B06-T7-S2", "titleId": "Spesies endemik: Komodo, orangutan, anoa, burung cendrawasih", "explanationId": "Komodo hanya hidup di beberapa pulau Nusa Tenggara, orangutan di Sumatra dan Kalimantan, anoa endemik Sulawesi, dan burung cendrawasih khas Papua. Daftar ini menggambarkan kekayaan endemisme pada tiap subwilayah biogeografi Indonesia.", "misconception": null},
+        {"id": "B06-T7-S3", "titleId": "Refugia Pleistosen dan jalur penyebaran", "explanationId": "Saat permukaan laut turun pada masa gletser, rak benua terbuka menjadi jembatan darat dan hutan yang terisolasi menyimpan keanekaragaman sebagai refugia. Pola refugia dan jalur penyebaran menjelaskan banyak pola distribusi spesies Indonesia masa kini.", "misconception": null},
+        {"id": "B06-T7-S4", "titleId": "Pola megabiodiversitas", "explanationId": "Indonesia termasuk negara megabiodiversitas dengan keanekaragaman puncak pada pusat endemisme Wallacea, Papua, dan hutan hujan Sunda. Kombinasi letak tropis, kepulauan, dan sejarah tektonik menjadi alasan pola tersebut.", "misconception": null}
+      ]},
+    {"topic_id": "B06-T8", "titleId": "Biogeografi Konservasi dan Perubahan", "introId": "Topik ini menerapkan biogeografi pada masalah deforestasi, spesies invasif, dan rancangan jaringan konservasi di Indonesia.",
+      "subtopics": [
+        {"id": "B06-T8-S1", "titleId": "Deforestasi dan fragmentasi di Indonesia", "explanationId": "Konversi hutan menjadi perkebunan dan permukiman memecah tutupan hutan menjadi fragmen terpisah yang mengurangi populasi spesies hutan dalam. Fragmentasi di Kalimantan dan Sumatra menjadi contoh utama dampak biogeografis perubahan lahan.", "misconception": null},
+        {"id": "B06-T8-S2", "titleId": "Spesies asing invasif", "explanationId": "Spesies asing invasif seperti eceng gondok pada danau-danau Indonesia menekan spesies asli melalui kompetisi dan perubahan habitat. Pengendalian spesies invasif menjadi bagian penting biogeografi konservasi yang menuntut pemantauan berkelanjutan.", "misconception": null},
+        {"id": "B06-T8-S3", "titleId": "Desain jaringan kawasan lindung", "explanationId": "Jaringan kawasan lindung dirancang agar merepresentasikan seluruh tipe ekosistem dan saling terhubung bagi pergerakan spesies. Sistem taman nasional dan cagar alam Indonesia menjangkau hutan hujan, karst, savana, dan laut.", "misconception": null},
+        {"id": "B06-T8-S4", "titleId": "Koridor ekologis dan restorasi", "explanationId": "Koridor ekologis menghubungkan fragmen hutan agar satwa dapat bergerak dan bertukar gen, sebagaimana inisiatif koridor gajah dan orangutan di Sumatra. Restorasi memulihkan struktur dan fungsi hutan pada lahan terdegradasi sebagai kelanjutan koridor.", "misconception": null}
+      ]}
+  ],
+  "practicalExercises": [
+    {"title": "Penyusunan kurva spesies-luas", "task": "Mahasiswa mengumpulkan data jumlah spesies pada petak berbeda luas atau dari literatur, memfit kurva spesies-luas pada skala log-log, lalu menaksir kehilangan spesies bila luas habitat berkurang."},
+    {"title": "Analisis jaring makanan dan diagram trofik", "task": "Mahasiswa menyusun jaring makanan ekosistem pilihan dari data lapangan atau literatur, mengidentifikasi tingkat trofik dan spesies kunci, serta menafsirkan konsekuensi hilangnya komponen tertentu."},
+    {"title": "Pemetaan regionalisasi biogeografi", "task": "Mahasiswa memetakan batas Sundaland, Wallacea, dan Sahul beserta garis Wallace, Weber, dan Lydekker pada peta Indonesia, serta menilai kesesuaian batas dengan kedalaman selat."},
+    {"title": "Analisis kronosekuensi suksesi", "task": "Dari data vegetasi pada lahan usia gangguan berbeda, mahasiswa menyusun kronosekuensi suksesi dan menginterpretasikan arah perubahan komposisi serta struktur komunitas."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan penjelasan dispersalisme dan vikarians atas distribusi organisme beserta contoh masing-masing.", "type": "konsep"},
+    {"q": "Analisislah signifikansi garis Wallace, Weber, dan Lydekker bagi pemahaman distribusi fauna Indonesia dan bagaimana sejarah rak benua menjelaskannya.", "type": "esai"},
+    {"q": "Dari data jumlah spesies pada beberapa luas fragmen, fit kurva spesies-luas dan estimasi kehilangan spesies bila luas habitat berkurang 50 persen, sertakan langkah perhitungan.", "type": "numerik"},
+    {"q": "Uraikan model imigrasi-ekstinsi MacArthur-Wilson dan aplikasinya pada desain kawasan konservasi termasuk debat SLOSS.", "type": "konsep"},
+    {"q": "Evaluasi strategi koridor ekologis untuk mengatasi dampak fragmentasi hutan di Sumatra dan hambatan implementasinya.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap garis Wallace garis sembarangan yang lurus tanpa konteks tepi rak benua dan sejarah permukaan laut.",
+    "Menyamakan relung (niche) dengan habitat padahal keduanya konsep berbeda.",
+    "Mengira suksesi selalu berakhir pada satu klimaks tunggal yang stabil tanpa memperhitungkan gangguan.",
+    "Menganggap spesies endemik otomatis berarti terancam punah, atau sebaliknya mengira spesies luas pasti aman.",
+    "Menerapkan hubungan spesies-luas tanpa memperhatikan skala dan konteks data sehingga estimasi menyesatkan."
+  ],
+  "conceptualSummary": "Biogeografi menjelaskan distribusi organisme dengan menyatukan proses ekologis masa kini dan sejarah geografis masa lalu. Konsep ekosistem, populasi, dan suksesi memberi dasar fungsional, sementara bioma dan formasi vegetasi memetakan pola skala global dan regional. Kepulauan Indonesia menyediakan contoh terbaik interaksi dispersal dan vikarians melalui garis Wallace, Weber, Lydekker serta tripartite Sundaland-Wallacea-Sahul. Teori biogeografi pulau mengubah pola tersebut menjadi alat kuantitatif bagi desain kawasan konservasi dan koridor. Pada akhirnya, biogeografi konservasi menjadi jawaban ilmiah atas deforestasi, fragmentasi, dan spesies invasif yang menekan megabiodiversitas Indonesia.",
+  "textbooks": [
+    "Cox, C. B., Moore, P. D. and Ladle, R. J. (2016). Biogeography: An Ecological Approach. Wiley-Blackwell.",
+    "Lomolino, M. V., Riddle, B. R. and Brown, J. H. (2017). Biogeography. Sinauer Associates.",
+    "Whittaker, R. J. (1998). Island Biogeography: Ecology, Evolution and Conservation. Oxford University Press.",
+    "Whitmore, T. C. (1998). An Introduction to Tropical Rain Forests. Oxford University Press."
+  ],
+  "software": ["ArcGIS", "QGIS", "MaxEnt", "R (vegan)", "DIVA-GIS"],
+  "competenciesId": [
+    "Menjelaskan distribusi dengan bukti ekologis dan historis sekaligus",
+    "Mengambil sampel vegetasi dan fauna secara sistematis di lapangan",
+    "Memetakan wilayah dan batas biogeografi",
+    "Menerapkan model spesies-luas dan biogeografi pulau",
+    "Merancang proposal konservasi dan koridor berbasis bukti"
+  ],
+  "finalCompetency": "Mahasiswa mampu menjelaskan pola distribusi organisme secara ekologis-historis dan merancang strategi konservasi berbasis biogeografi untuk wilayah Indonesia."
+}

@@ -1,0 +1,200 @@
+{
+  "moduleId": "span-m2",
+  "lessons": [
+    {
+      "id": "span-m2-l1",
+      "title": "Pola Titik: Mengukur Kerumunan dan Penyebaran",
+      "minutes": 25,
+      "objectives": [
+        "Menjelaskan konsep pola titik (point pattern) dan pertanyaan yang dijawabnya.",
+        "Membedakan pola mengelompok (clustered), acak (random), dan menyebar (dispersed).",
+        "Menghitung dan menafsirkan nearest neighbor index beserta asumsi wilayah studinya.",
+        "Menjelaskan konsep kerapatan titik dan pengaruh wilayah studi pada hasil.",
+        "Menerapkan pembacaan pola titik pada kasus fasilitas dan kejadian di Indonesia."
+      ],
+      "prerequisites": [
+        "Menguasai kueri dan buffer dasar (gisf-m8-l1)",
+        "Memahami CRS proyeksi dan satuan meter (gisf-m3-l2)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Pola titik",
+          "definition": "Himpunan lokasi kejadian diskret yang dianalisis untuk menilai proses yang menghasilkan sebarannya."
+        },
+        {
+          "term": "Pola acak (random)",
+          "definition": "Pola hasil proses independen dengan peluang sama di seluruh wilayah studi; acuan pembanding bagi dua pola ekstrem."
+        },
+        {
+          "term": "Pola mengelompok dan menyebar",
+          "definition": "Dua kutub sebaran: titik bergerombol lebih rapat daripada acuan, atau terdorong berjauhan lebih longgar daripada acuan."
+        },
+        {
+          "term": "Nearest neighbor index (R)",
+          "definition": "Rasio jarak tetangga terdekat rata-rata terhadap harapan pola acak; R di bawah 1 menunjuk kecenderungan mengelompok, di atas 1 menyebar."
+        },
+        {
+          "term": "Wilayah studi",
+          "definition": "Ruang analisis yang batasnya menentukan harapan acak; batas yang salah mengubah kesimpulan secara diam."
+        },
+        {
+          "term": "Kerapatan titik",
+          "definition": "Jumlah kejadian per satuan luas atau permukaan kerapatan halus (kernel density) untuk membaca intensitas lokal."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Pertanyaan yang Dijawab Statistik Pola Titik",
+          "level": 1,
+          "contentMd": "Lokasi dapat dianalisis tiga cara: sebagai daftar alamat, sebagai peta kejadian, dan sebagai pola yang menyimpan proses. Statistik pola titik bekerja pada cara ketiga: dari lokasi kejadian (kasus demam berdarah, sumur, tempat usaha, titik kebakaran) kita menanyakan apakah sebarannya menyiratkan proses, misalnya faktor lingkungan atau kebijakan, ataukah sekadar kebetulan.\n\nPertanyaan dasarnya tiga: seberapa rapat (kerapatan), apakah mengelompok atau menyebar (pola), dan di mana kelompok itu berada (deteksi klaster). Ketiganya bergantung pada definisi wilayah studi: kejadian hanya diamati di dalam batas, dan harapan pola acak dihitung untuk batas itu. Maka batas wilayah studi bukan administrasi belaka; ia bagian dari model statistik.\n\nDua kata kunci yang sering dicampur: kerapatan (intensitas: berapa banyak per luas) dan pola (susunan relatif antar titik). Dua kecamatan dengan kerapatan sama dapat berpola berbeda: satu tersebar merata, satu menggerombol di sekitar pasar. Keduanya diukur dengan alat berbeda dan dijawab dengan narasi berbeda.\n\nKaitan analisis lain: buffer dan overlay dari gisf-m8 menjawab apa yang ada di sekitar; statistik pola titik menjawab apakah susunannya menyiratkan proses. Keduanya saling melengkapi, bukan saling menggantikan; analisis yang matang memakai keduanya secara bergantian mulai dari deskripsi hingga uji."
+        },
+        {
+          "id": "s2",
+          "heading": "Tiga Pola Acuan dan Peran Keacakan",
+          "level": 2,
+          "contentMd": "Statistik pola titik membandingkan pola teramati dengan pola acuan. Acuannya proses titik acak homogen (complete spatial randomness, CSR): setiap lokasi di wilayah studi sama berpeluang menerima titik, dan titik tidak memengaruhi titik lain. Dari acuan itu lahir dua kutub: pola mengelompok (clustered) saat titik lebih rapat daripada acuan, dan pola menyebar (dispersed) saat titik lebih berjauhan daripada acuan, misalnya karena saling menolak atau pembagian lahan yang teratur.\n\nKesalahan interpretasi yang umum: menyebut pola mengelompok hanya karena matanya melihat gerombolan. Mata manusia selalu menemukan pola di keacakan; itulah sebabnya pengujian statistik diperlukan, bukan impresi. Pertanyaan yang tepat bukan apakah tampak berkelompok, melainkan seberapa jarang pola seperti ini muncul bila prosesnya acak.\n\nFaktor yang paling menyesatkan: heterogenitas latar. Kejadian manusia jarang mengikuti CSR murni karena penduduk sendiri tidak tersebar seragam; pola mengelompok pada kasus penyakit sering kali sekadar cermin pola permukiman. Maka interpretasi selalu dibandingkan dengan latar populasi atau wilayah berpenghuni, dan perbedaan itu ditulis di keterbatasan analisis.\n\nDisiplin yang dihasilkan: setiap klaim pola disertai acuan pembandingnya (acak terhadap wilayah apa), ukurannya (indeks apa dengan parameter apa), dan latar kontrolnya. Tanpa ketiganya, klaim pola hanya cerita tentang mata pembaca, bukan tentang fenomena."
+        },
+        {
+          "id": "s3",
+          "heading": "Nearest Neighbor Index: Rumus dan Interpretasi",
+          "level": 3,
+          "contentMd": "Ukuran pola paling dasar adalah nearest neighbor index (R; Clark dan Evans). Langkahnya: hitung jarak tiap titik ke tetangga terdekatnya dan rata-ratakan (d teramati); hitung jarak tetangga terdekat yang diharapkan bila titik acak homogen di wilayah studi (d harapan, bergantung kepadatan n/A); lalu R = d teramati dibagi d harapan. Perhitungan memakai CRS proyeksi meter agar jarak bermakna fisik, disiplin yang sama dengan buffer pada gisf-m8-l1.\n\nInterpretasi: R mendekati 1 menunjuk pola mendekati acak; R kurang dari 1 menunjuk kecenderungan mengelompok (titik lebih rapat daripada acuan); R lebih dari 1 menunjuk kecenderungan menyebar. Nilai ekstrem teoretis: R mendekati 0 saat semua titik menumpuk di satu tempat, dan sekitar 2,15 untuk pola heksagonal paling menyebar.\n\nDua penyakit hasil yang salah. Pertama, wilayah studi yang salah: memasukkan area luas tanpa kejadian (laut, hutan tak berpenghuni) menurunkan kepadatan dan menaikkan R secara palsu; batas harus dipikulkan sebagai model wilayah kejadian, bukan sekadar batas administrasi yang kebetulan ada. Kedua, efek tepi: titik dekat tepi kehilangan tetangga yang berada di luar batas, dan efek ini mengoreksi indeks bila wilayah sempit.\n\nPraktik pelaporan: sebut n (jumlah titik), luas A, d teramati, d harapan, dan R, lengkap dengan interpretasi kategori dan asumsi wilayah studi. Angka R tanpa keempat pelengkap itu mudah dipakai salah."
+        },
+        {
+          "id": "s4",
+          "heading": "Kerapatan Titik dan Peta Intensitas",
+          "level": 4,
+          "contentMd": "Kerapatan menjawab di mana kejadian banyak dengan membagi wilayah menjadi sel atau satuan: jumlah kejadian per km2 per kecamatan adalah kerapatan sederhana yang sudah dikuasai pada gisf-m9-l1. Keterbatasannya: hasil terikat batas administrasi dan bisa berubah tajam antar wilayah, meskipun fenomena aslinya berangsur halus.\n\nPermukaan kerapatan halus (kernel density estimation) menghaluskan: setiap titik menyebar bukit kecil sesuai jendela (bandwidth), lalu bukit dijumlahkan menjadi permukaan intensitas. Bandwidth adalah keputusan analitis terpenting: terlalu kecil menghasilkan lubang-lubang sepi yang menyesatkan; terlalu besar menutup gerombolan kecil. Bandwidth dinyatakan dan dinalar, bukan dipakai default alat begitu saja.\n\nPeta kerapatan menyesatkan bila dianggap peta jumlah: warna gelap bukan berarti kejadian mutlak banyak, melainkan intensitas lokal tinggi. Laporan yang baik menampilkan keduanya: peta kerapatan untuk pola dan tabel jumlah untuk magnitudo, mirip disiplin normalisasi pada choropleth.\n\nKaitan dengan pola: kerapatan menjawab di mana; indeks tetangga menjawab seberapa tidak acak. Analisis lengkap memakai keduanya lalu mendeteksi lokasi klaster dengan uji lokal pada pelajaran berikutnya (Moran lokal). Ingat pula bahwa kerapatan dihitung pada CRS meter atau disajikan dengan satuan yang jelas, dan piksel tanpa data tidak boleh ikut mengaburkan permukaan."
+        },
+        {
+          "id": "s5",
+          "heading": "Kasus Indonesia: Membaca Pola Fasilitas dan Kejadian",
+          "level": 5,
+          "contentMd": "Contoh 1: titik puskesmas di satu kabupaten. Bila R dihitung pada batas kabupaten penuh, hasilnya cenderung R besar (menyebar) karena puskesmas sengaja didistribusikan pemerintah ke tiap kecamatan; itu temuan kebijakan, bukan kebetulan. Interpretasi yang benar menyebut proses perencanaan pelayanan sebagai penjelas pola, dan area tak berpenghuni diperlakukan hati-hati dalam menetapkan wilayah studi.\n\nContoh 2: titik kejadian kebakaran permukiman di kota. R dihitung pada poligon permukiman (wilayah kejadian yang masuk akal), bukan batas kota penuh. Bila R jauh di bawah 1, pola mengelompok; langkah berikut adalah memeriksa apa yang berkolokasi (kepadatan bangunan, kelistrikan, akses pemadam) sebelum menarik simpulan sebab. Statistik menunjuk di mana harus dilihat; penjelasan sebab tetap tugas penalaran geografis.\n\nContoh 3: titik sumur bor dari data OpenStreetMap. Kelompok di peta sering cermin aktivitas pemetaan komunitas, bukan geologi; kepadatan kontributor adalah latar yang wajib dicek (pengingat data sekunder dari gisf-m5-l2). Analisis yang baik memisahkan pola fenomena dari pola data sebelum melaporkan angka.\n\nKesimpulan metodologis: statistik pola titik kuat untuk menyaring impresi, tetapi hasilnya hanya sebaik model wilayah studi dan latar yang dipakai. Setiap angka R dilaporkan lengkap dengan n, luas, asumsi wilayah, dan sumber data; tiga contoh di atas menunjukkan bahwa angka yang sama bisa bermakna berbeda menurut proses di baliknya."
+        },
+        {
+          "id": "s6",
+          "heading": "Menyusun Laporan Analisis Pola Titik",
+          "level": 6,
+          "contentMd": "Laporan analisis pola titik yang dapat dipertanggungjawabkan memuat enam bagian. Pertama, pertanyaan dan unit analisis: kejadian apa, wilayah apa, dan kenapa batas itu dipilih. Kedua, data: sumber, tanggal, CRS (selalu proyeksi meter untuk jarak), dan pembersihan (duplikat titik, titik di luar wilayah). Ketiga, deskripsi kerapatan: peta kerapatan beserta bandwidth dan tabel jumlah.\n\nKeempat, pengukuran pola: R beserta n, luas A, d teramati, d harapan, dan interpretasi kategori (mengelompok, acak, menyebar), dengan kesadaran bahwa R adalah satu angka ringkas yang menyembunyikan struktur pada skala berbeda; pola bisa mengelompok pada skala kota namun merata pada skala kecamatan. Kelima, interpretasi dengan latar: bandingkan dengan permukiman, populasi, atau kebijakan; nyatakan hipotesis alternatif. Keenam, keterbatasan: sensitivitas terhadap wilayah studi, bias pelaporan kejadian, dan skala pengamatan.\n\nPraktik penamaan hasil mengikuti gisf-m6-l1: berkas dan gambar diberi awalan tanggal dan parameter (misalnya 20240715_r_puskesmas_kabx) supaya versi terlacak. Laporan yang baik juga menampatkan kembali hasilnya ke pertanyaan awal: apakah pola menjawab pertanyaan perencanaan, dan tindakan apa yang dianjurkan.\n\nTake-away: angka R tanpa cerita wilayah studi mudah dipakai salah; statistik menyelamatkan analisis dari kesan mata, dan wilayah studi yang dinyatakan menyelamatkan statistik dari salah model. Keduanya berjalan bersama dalam laporan yang jujur."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Menghitung dan Menafsirkan Nearest Neighbor Index",
+        "prompt": "Di sebuah kecamatan (luas 42 km2, dipakai sebagai wilayah studi) terdapat 120 titik warung; jarak tetangga terdekat rata-rata teramati 240 m. Untuk pola acak homogen, jarak tetangga terdekat harapan kira-kira 0,5 dibagi akar dari n/A, dengan n jumlah titik dan A luas wilayah. Tugas: (a) hitung d harapan dan R; (b) interpretasikan kategori pola; (c) sebutkan dua hal yang bisa membuat R salah interpretasi bila wilayah studi diganti; (d) tuliskan bagaimana Anda memeriksa apakah gerombolan di peta adalah pola data (bias pemetaan), bukan pola fenomena.",
+        "hints": [
+          "Kepadatan lambda = n/A dengan A dalam meter persegi; 42 km2 = 42.000.000 m2.",
+          "R di bawah 1 berarti lebih rapat daripada acuan; sebut asumsi wilayah saat menafsirkan."
+        ],
+        "solution": "(a) n = 120; A = 42.000.000 m2; lambda = 120/42.000.000 = 2,86 x 10 pangkat minus 6 titik per m2. d harapan = 0,5 dibagi akar lambda = 0,5 / 0,00169 = sekitar 296 m. R = 240/296 = sekitar 0,81. (b) R di bawah 1 menunjuk kecenderungan mengelompok: warung lebih rapat daripada yang diharapkan bila tersebar acak di seluruh kecamatan; masih jauh dari ekstrem nol sehingga gerombolannya moderat, dan kategori dilaporkan sebagai kecenderungan, bukan kepastian. (c) Dua hal: memasukkan area tanpa kejadian (sawah luas, hutan) menurunkan kepadatan dan menaikkan R ke arah menyebar secara palsu; sebaliknya membatasi wilayah hanya di sekitar permukiman menaikkan kepadatan dan menurunkan R ke arah mengelompok. Batas wilayah studi adalah bagian dari model, sehingga harus dipilih menurut proses kejadian dan dinyatakan dalam laporan. (d) Periksa latar data: bandingkan kerapatan warung dengan kerapatan penduduk atau bangunan; bila sumbernya VGI/OSM, bandingkan juga dengan kerapatan aktivitas kontributor; titik yang rapat di jalan arteri yang banyak difoto bisa jadi cermin pemetaan; lalu uji bila setelah dikontrol latar (misalnya hanya di area permukiman) pola tetap tidak acak atau berubah; laporkan asumsi dan keterbatasan."
+      },
+      "references": [
+        "Clark, P. J., & Evans, F. C. (1954). Distance to nearest neighbor as a measure of spatial relationships in populations. Ecology, 35(4), 445-453.",
+        "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Troubador.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+        "Badan Pusat Statistik. Sensus Penduduk dan data wilayah: bps.go.id."
+      ]
+    },
+    {
+      "id": "span-m2-l2",
+      "title": "Autokorelasi Spasial, MAUP, dan Konsep Interpolasi",
+      "minutes": 30,
+      "objectives": [
+        "Menjelaskan konsep autokorelasi spasial positif dan negatif beserta implikasinya pada analisis.",
+        "Menguraikan logika Moran's I sebagai korelasi nilai dengan nilai tetangga.",
+        "Menjelaskan masalah unit area yang dimodifikasi (MAUP) dan dampaknya pada peta statistik wilayah.",
+        "Membandingkan konsep interpolasi IDW dan kriging beserta asumsi dasarnya.",
+        "Merancang validasi interpolasi dan melaporkan keterbatasannya secara jujur."
+      ],
+      "prerequisites": [
+        "Menyelesaikan span-m2-l1 (pola titik dan kerapatan)",
+        "Memahami choropleth dan normalisasi (gisf-m9-l1)"
+      ],
+      "keyConcepts": [
+        {
+          "term": "Autokorelasi spasial",
+          "definition": "Korelasi nilai suatu variabel dengan nilai variabel yang sama pada lokasi tetangga; sifat dasar sebagian besar data geografis."
+        },
+        {
+          "term": "Moran's I",
+          "definition": "Statistik ringkas autokorelasi spasial global: membandingkan penyimpangan nilai dengan penyimpangan nilai tetangga yang dibobot kedekatan."
+        },
+        {
+          "term": "Hukum Geografi Pertama",
+          "definition": "Pernyataan Tobler bahwa hal yang berdekatan lebih berkaitan daripada yang berjauhan; landasan autokorelasi positif dan interpolasi."
+        },
+        {
+          "term": "MAUP",
+          "definition": "Masalah unit area yang dimodifikasi: pola dan hasil statistik berubah menurut pembagian unit (zoning) dan tingkat agregasi (scale) yang dipilih."
+        },
+        {
+          "term": "Interpolasi",
+          "definition": "Pendugaan nilai di lokasi tanpa pengukuran berdasarkan nilai titik sampel berdekatan."
+        },
+        {
+          "term": "IDW",
+          "definition": "Interpolasi bobot kebalikan jarak: titik dekat diberi pengaruh besar; deterministik, cepat, tanpa estimasi galat."
+        },
+        {
+          "term": "Kriging",
+          "definition": "Interpolasi geostatistik yang memodelkan struktur autokorelasi (variogram) dan menyertakan permukaan estimasi galat."
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "heading": "Hukum Geografi Pertama dan Autokorelasi Spasial",
+          "level": 1,
+          "contentMd": "Waldo Tobler merumuskan hukum geografi pertama: segala sesuatu berkaitan dengan segala sesuatu yang lain, tetapi hal yang berdekatan lebih berkaitan daripada yang berjauhan. Implikasinya untuk data: nilai di lokasi berdekatan cenderung serupa. Sifat ini disebut autokorelasi spasial positif, dan ia ada di hampir semua data geografis: suhu, harga tanah, kepadatan penduduk, dan curah hujan.\n\nAutokorelasi negatif lebih jarang: lokasi berdekatan justru berbeda ekstrem, seperti petak papan catur. Ketiadaan autokorelasi (nilai acak terhadap lokasi) adalah acuan nol yang dipakai uji statistik spasial.\n\nAutokorelasi punya dua wajah bagi analis. Wajah pertama adalah aset: karena nilai berdekatan serupa, kita bisa menduga nilai di lokasi tanpa sampel; inilah dasar interpolasi dan alasan peta penuh bisa dibangun dari titik terbatas. Wajah kedua adalah bahaya statistik: asumsi klasik statistik (observasi saling bebas) dilanggar, sehingga uji pada data spasial bisa terlalu percaya diri bila autokorelasi diabaikan.\n\nKarena itu literatur geospasial menuntut dua disiplin: pahami struktur autokorelasi data Anda (diukur, dilaporkan), dan gunakan metode yang mengakuinya (kriging, model spasial) atau nyatakan keterbatasannya secara eksplisit. Mengabaikan autokorelasi tidak menghapusnya; ia hanya berpindah dari laporan menjadi bias yang tersembunyi di dalam kesimpulan."
+        },
+        {
+          "id": "s2",
+          "heading": "Moran's I: Logika dan Pembacaan",
+          "level": 2,
+          "contentMd": "Moran's I adalah ukuran ringkas autokorelasi global. Logikanya: ambil penyimpangan tiap wilayah dari rata-rata (nilai tinggi positif, rendah negatif), kalikan dengan penyimpangan rata-rata tetangganya yang dibobot kedekatan, jumlahkan, lalu normalisasi. Bila wilayah bernilai tinggi bertetangga dengan wilayah tinggi dan rendah dengan rendah, hasilnya positif; bila bertetangga justru berlawanan, hasilnya negatif.\n\nRentang nilai tidak ditetapkan antara minus 1 dan 1 seperti korelasi biasa, melainkan bergantung struktur tetangga; nilai harapan di bawah keacakan mendekati minus 1 dibagi (n-1). Praktik membacanya: bandingkan dengan harapan acak dan perhatikan signifikansinya, bukan menafsirkan nilai mentah semata.\n\nTetangga didefinisikan lewat matriks bobot: berbatas langsung (adjacency untuk poligon), jarak ambang, atau k tetangga terdekat. Pilihan matriks mengubah nilai I, maka laporan menyebut matriks yang dipakai. Untuk melihat di mana klaster berada, Moran lokal (LISA) menguji tiap wilayah: wilayah tinggi berkeliling tinggi (hot spot) atau rendah berkeliling rendah (cold spot).\n\nKaitan praktik Indonesia: Moran's I dipakai pada peta kemiskinan, kasus dengue, dan harga tanah untuk memastikan pola bukan kebetulan sebelum kebijakan spasial disusun. Angka I tanpa matriks bobot dan uji signifikansi adalah angka yang tidak dapat dibandingkan antar studi, karena dua studi pada kota berbeda memakai definisi tetangga berbeda."
+        },
+        {
+          "id": "s3",
+          "heading": "MAUP: Ketika Batas Menentukan Hasil",
+          "level": 3,
+          "contentMd": "Statistik wilayah teragregasi (desa, kecamatan, grid) bergantung pada dua keputusan yang tampak teknis tetapi menentukan hasil: pembagian unit (zoning) dan tingkat agregasi (scale). Fenomena yang sama dapat tampak berbeda, bahkan berlawanan, bila unit digeser atau diperbesar; itu disebut masalah unit area yang dimodifikasi (modifiable areal unit problem, MAUP) yang diperkenalkan Openshaw.\n\nDua efeknya: efek skala (pola menghilang saat unit makin besar; varians menurun) dan efek zona (pola berubah bila batas digeser pada jumlah unit yang sama). Contoh nyata: kepadatan penduduk per kecamatan berbeda wajah daripada per desa; koridor kemiskinan bisa menguat atau melemah tergantung penggabungan unit. Kaitan choropleth dari gisf-m9-l1: peta yang menampilkan nilai seragam per poligon selalu menyembunyikan variasi di dalam poligon, dan MAUP adalah bentuk agregat dari masalah itu.\n\nMAUP tidak bisa dihilangkan, hanya dikelola. Cara praktis: laporkan unit dan tingkat agregasinya; ulangi analisis pada dua tingkat (desa dan kecamatan) dan bandingkan; hindari mengubah unit hanya untuk menguatkan kesimpulan; dan sadari bahwa pemilihan unit harus mengikuti proses fenomena serta unit keputusan kebijakan (gisf-m10-l1), bukan ketersediaan data semata.\n\nBila data hanya tersedia pada unit administratif tertentu, presisi palsu harus dinyatakan sebagai keterbatasan: nilai per poligon bukan nilai di setiap titik poligon, dan laporan yang jujur menyebut hal itu sejak awal, bukan setelah dikritik."
+        },
+        {
+          "id": "s4",
+          "heading": "Interpolasi: Dari Titik Sampel ke Permukaan",
+          "level": 4,
+          "contentMd": "Data lapangan sering berupa titik: sumur dengan ketinggian muka air, stasiun hujan dengan curah, titik sampel tanah. Pertanyaan berapa nilai di antara titik-titik itu dijawab interpolasi: menduga nilai di lokasi tanpa pengukuran berdasarkan kedekatan dan keserupaan, memanfaatkan autokorelasi spasial sebagai aset.\n\nMetode deterministik paling lazim adalah Inverse Distance Weighting (IDW): nilai di lokasi baru adalah rata-rata tertimbang nilai sampel berdekatan, dengan bobot kebalikan pangkat jarak; titik dekat berbicara paling keras. Parameter penting: pangkat (lazimnya 2) dan jendela tetangga. IDW sederhana, cepat, dan tidak menghasilkan estimasi galat; ia juga menghasilkan pola noktah di sekitar titik sampel ekstrem (sapi lembu: gerombolan puncak mengelilingi titik data).\n\nKriging mengambil jalan geostatistik: ia memodelkan struktur autokorelasi data melalui variogram (bagaimana beda nilai bertumbuh dengan jarak), lalu menetapkan bobot yang meminimalkan varians galat duga. Hasilnya dua permukaan: dugaan dan variansnya, sehingga ketidakpastian terpetakan, bukan disembunyikan. Komprominya: butuh lebih banyak sampel dan keputusan pemodelan yang disiplin.\n\nPrinsip memilih: bila sampel sedikit dan tujuan penyaringan awal, IDW dengan parameter yang dinyatakan cukup; bila keputusan menuntut ketidakpastian (perizinan, penanganan pencemaran), kriging lebih patut. Keduanya bukan sihir: kualitas hasil dibatasi kerapatan, mutu, dan sebaran sampel yang ada di lapangan."
+        },
+        {
+          "id": "s5",
+          "heading": "Validasi dan Pelaporan Interpolasi",
+          "level": 5,
+          "contentMd": "Interpolasi tanpa validasi adalah dugaan yang menawan. Validasi paling sederhana: sisakan sebagian titik (cross validation, misalnya leave-one-out), interpolasi tanpa mereka, lalu bandingkan dugaan dengan nilai sebenarnya dan ringkas galat (bias rata-rata dan akar galat kuadrat rata-rata). Uji ulang dengan parameter berbeda (pangkat IDW, bandwidth, model variogram) menunjukkan kestabilan hasil.\n\nTiga jebakan yang wajib dicatat. Pertama, extrapolasi ke luar jangkauan sampel (tepi wilayah jauh dari titik apa pun) jauh lebih tidak dapat dipercaya daripada interpolasi di dalam kelompok titik; tepi peta diberi tanda keterbatasan. Kedua, fenomena yang dipetakan harus cocok dengan prosesnya: curah hujan dipengaruhi orografi, sehingga interpolasi tanpa informasi elevasi bisa salah arah; metode berbantu variabel sekunder tersedia untuk itu. Ketiga, satuan dan CRS proyeksi meter memengaruhi bobot jarak; disiplin yang sama dengan buffer pada gisf-m8-l1.\n\nPelaporan yang layak menyebut: metode dan parameter, jumlah titik, rentang jarak yang benar-benar didukung data, hasil validasi, dan keterbatasan. Peta dugaan dilengkapi peta galat bila metodenya kriging, sehingga pembaca melihat sekaligus di mana dugaan paling rapuh.\n\nTake-away: interpolasi mengubah titik menjadi permukaan dengan mengambil untung dari autokorelasi; tanggung jawab analis adalah mengukur seberapa besar untung itu benar-benar ada, dan melaporkannya dalam angka, bukan dalam keyakinan."
+        },
+        {
+          "id": "s6",
+          "heading": "Menyusun Analisis Spasial yang Jujur",
+          "level": 6,
+          "contentMd": "Pelajaran ini menyatukan dua keterampilan: mengukur pola (R, kerapatan, Moran's I) dan menduga permukaan (IDW, kriging). Keduanya berbagi satu tuntutan jujur: hasil bergantung pada pilihan model (wilayah studi, matriks tetangga, unit agregasi, parameter interpolasi), dan pilihan itu harus dinyatakan, bukan disembunyikan di dalam default alat.\n\nKerangka laporan analisis statistik spasial: pertanyaan; data dan pembersihan; deskripsi kerapatan; ukuran pola beserta parameter (n, A, matriks bobot); interpolasi beserta validasi; pengulangan pada dua tingkat unit untuk menguji MAUP; keterbatasan. Setiap angka dilengkapi satuan, CRS, dan parameter.\n\nSikap kritis yang dibawa keluar dari modul ini: bila laporan menyebut data menunjukkan klaster tanpa menyebut wilayah studi, metode, dan signifikansi, perlakukan klaim itu sebagai impresi mata, bukan statistik. Sebaliknya, saat Anda menyusunnya, tulis lengkap supaya klaim Anda dapat diuji ulang orang lain; reproduksibilitas dari gisf-m5-l1 berlaku penuh di sini, karena statistik tanpa parameter tertulis tidak dapat diuji ulang.\n\nTake-away penutup: statistik spasial tidak menggantikan penalaran geografis; ia memberi angka yang dapat diuji untuk penalaran itu, dengan syarat modelnya dinyatakan dan keterbatasannya diakui sejak awal, bukan setelah ditanya."
+        }
+      ],
+      "exercise": {
+        "title": "Latihan: Membaca Moran's I, MAUP, dan Memilih Interpolasi",
+        "prompt": "Kepadatan kasus dengue dihitung pada 20 kecamatan sebuah kota; Moran's I global = 0,42 dengan matriks adjacency (tetangga berbatas langsung) dan signifikan terhadap keacakan. Tugas: (a) interpretasikan nilai tersebut dan sebutkan apa yang wajib dilaporkan bersamanya; (b) jelaskan dua cara MAUP bisa mengubah kesimpulan bila analisis diulang pada tingkat desa (unit lebih banyak); (c) Anda memiliki 15 titik sampel ketinggian muka air tanah untuk kabupaten yang luas: pilih IDW atau kriging dengan alasan, dan tulis dua keterbatasan yang wajib dilaporkan; (d) tuliskan bagaimana cross validation dilakukan pada kasus (c).",
+        "hints": [
+          "Laporan Moran's I wajib menyebut matriks bobot dan signifikansi, bukan angka mentah.",
+          "Banyaknya sampel menentukan kelayakan pemodelan variogram pada kriging."
+        ],
+        "solution": "(a) I = 0,42 positif berarti kecamatan berkasus tinggi cenderung bertetangga dengan kecamatan berkasus tinggi (dan rendah dengan rendah): autokorelasi positif sedang yang menunjuk proses spasial (misalnya mobilitas, habitat nyamuk) alih-alih kebetulan. Wajib dilaporkan: variabel dan normalisasinya, jumlah unit, matriks bobot yang dipakai (adjacency), hasil uji terhadap keacakan, dan batasan bahwa I global tidak menunjukkan lokasi klaster sehingga perlu Moran lokal (LISA) untuk menandai hot spot. (b) Cara pertama (efek skala): dengan unit berubah dari 20 kecamatan menjadi puluhan desa, variasi antar unit bisa muncul kembali dan klaster yang tadinya tenggelam dalam agregasi dapat terlihat, sehingga kesimpulan klaster ada bisa berubah. Cara kedua (efek zona): kepadatan per unit berubah karena penyebut luas berbeda per unit; koridor tinggi bisa menghilang bila desa besar bercampur kecil dalam satu kecamatan; karenanya hasil pada tingkat desa dan kecamatan sebaiknya dibandingkan dan keduanya dilaporkan. (c) Dengan 15 titik pada kabupaten luas, kriging berisiko: pemodelan variogram butuh pasangan sampel yang cukup pada rentang jarak; pilihan yang patut adalah IDW dengan pangkat dinyatakan (misalnya 2) dan jendela tetangga tetap, sebagai penyaringan awal. Dua keterbatasan wajib: (1) sampel jarang dan tidak merata sehingga tepi wilayah dan area jauh dari titik adalah extrapolasi yang tidak dapat dipercaya; (2) muka air tanah dipengaruhi geologi dan curah hujan yang tidak dimodelkan, sehingga hasil hanya indikatif dan bukan pengganti pengukuran. (d) Cross validation leave-one-out: sisakan satu titik, interpolasi menggunakan 14 titik sisanya, bandingkan dugaan dengan nilai sebenarnya; ulangi untuk semua titik; ringkas bias rata-rata dan akar galat kuadrat rata-rata; lalu ulangi dengan parameter lain (pangkat 1, 2, 3; jendela tetangga) untuk melihat kestabilan dan pilih parameter yang galatnya kecil serta stabil."
+      },
+      "references": [
+        "Tobler, W. R. (1970). A computer movie simulating urban growth in the Detroit region. Economic Geography, 46, 234-240.",
+        "Openshaw, S. (1984). The Modifiable Areal Unit Problem. CATMOG 38. Geo Books.",
+        "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Troubador.",
+        "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+        "Badan Pusat Statistik. Statistik wilayah administratif: bps.go.id."
+      ]
+    }
+  ]
+}

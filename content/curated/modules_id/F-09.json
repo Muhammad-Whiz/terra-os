@@ -1,0 +1,399 @@
+{
+  "code": "F-09",
+  "title": "Spatial Modeling and Decision Support (Pemodelan Spasial dan Sistem Pendukung Keputusan)",
+  "nameId": "Pemodelan Spasial dan Sistem Pendukung Keputusan",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "Postgraduate/advanced",
+  "semester": "Typically Semester 7-8",
+  "credits": "3 SKS",
+  "descriptionId": "Persoalan spasial yang kompleks menuntut model eksplisit dan keputusan yang terstruktur. Mata kuliah ini memperkenalkan konsep pemodelan (deterministik versus stokastik, kalibrasi dan validasi, pemodelan berbasis agen) lalu mengembangkan alur kerja pemodelan kesesuaian dari definisi kriteria, masker kendala, hingga validasi. Evaluasi multikriteria diperlakukan formal: weighted linear combination, pembobotan berpasangan AHP Saaty, ordered weighted averaging, dan sensitivitas bobot. Logika fuzzy membawa keanggotaan kontinu ke analisis tumpang susun, disertai propagasi galat dan visualisasi ketidakpastian. Model penggunaan lahan cellular automata (konsep SLEUTH/CLUE) mendukung simulasi pertumbuhan kota berbasis skenario, sedangkan sistem pendukung keputusan spasial (SDSS) dirancang mengelilingi pemangku kepentingan dan analisis skenario. Aplikasi kasus menjangkar seluruh materi pada praktik Indonesia: alokasi lahan, perencanaan konservasi dengan pengantar Marxan, zonasi bahaya, dan pendukung perencanaan RTRW.",
+  "deepIntroduction": "Pada tingkat lanjut, nilai seorang analis geospasial diukur dari kemampuannya membuat model berpikir menjadi eksplisit: kriteria apa yang dipakai, seberapa bobot, seberapa pasti, dan seberapa kuat kesimpulan terhadap asumsi. Mata kuliah ini menuntun mahasiswa melalui teori dan praktik pemodelan spasial formal, dimulai dari pembedaan model deterministik dan stokastik, disiplin kalibrasi dan validasi, hingga pemodelan berbasis agen yang memodelkan perilaku aktor. Alur kerja kesesuaian dibangun utuh: definisi kriteria dari kebijakan dan literatur, masker kendala yang menyaring wilayah yang dilarang, standardisasi skor, pembobotan, agregasi, dan validasi lapangan. Evaluasi multikriteria diperlakukan dengan ketat: weighted linear combination sebagai dasar, AHP Saaty untuk menyusun bobot dari perbandingan berpasangan yang diuji konsistensinya, ordered weighted averaging untuk mengendalikan kompromi antar kriteria, serta pengujian sensitivitas bobot sebagai kewajiban akademik.\n\nParuh kedua memperluas perangkat: logika fuzzy yang menggantikan kelas tegas dengan keanggotaan kontinu, propagasi galat dan visualisasi ketidakpastian yang menyatakan seberapa yakin peta itu, serta pengantar Monte Carlo untuk merambat ketidakpastian input. Model pertumbuhan kota cellular automata dengan konsep SLEUTH dan CLUE memperkenalkan simulasi skenario masa depan ruang, keterampilan yang krusial bagi perencanaan kota di Jawa yang tumbuh cepat. Seluruh perangkat disatukan dalam desain SDSS yang menempatkan pemangku kepentingan sebagai pengguna model, bukan penonton. Aplikasi kasus Indonesia menjangkarkan materi pada praktik nyata: alokasi lahan pertanian kabupaten, zonasi bahaya longsor, prioritisasi kawasan konservasi dengan pengantar Marxan, dan analisis pendukung RTRW. Mahasiswa menyelesaikan mata kuliah dengan satu studi pemodelan lengkap yang dilaporkan dengan transparansi penuh atas asumsi dan ketidakpastiannya.",
+  "objectivesId": [
+    "Membedakan jenis model dan memvalidasi model spasial",
+    "Membangun alur kerja pemodelan kesesuaian yang lengkap",
+    "Menerapkan AHP, WLC, dan OWA dalam evaluasi multikriteria",
+    "Menggunakan logika fuzzy serta menganalisis ketidakpastian dan sensitivitas",
+    "Merancang skenario SDSS untuk alokasi lahan dan zonasi bahaya"
+  ],
+  "prerequisitesId": [
+    "Analisis Spasial (Spatial Analysis)",
+    "Pengantar Statistika (Introduction to Statistics)"
+  ],
+  "conceptsId": [
+    {
+      "term": "Indeks kesesuaian",
+      "en": "suitability index",
+      "def": "Skor agregat yang menyatakan derajat kesesuaian setiap unit ruang untuk suatu penggunaan, dihitung dari kombinasi terbobot kriteria."
+    },
+    {
+      "term": "Weighted linear combination",
+      "en": "weighted linear combination (WLC)",
+      "def": "Metode agregasi yang menjumlahkan skor kriteria ternormalisasi dikalikan bobot masing-masing, menjadi dasar evaluasi multikriteria spasial."
+    },
+    {
+      "term": "AHP",
+      "en": "Analytic Hierarchy Process",
+      "def": "Metode Saaty untuk menyusun bobot dari perbandingan berpasangan kriteria yang diuji konsistensinya dengan rasio konsistensi."
+    },
+    {
+      "term": "Ordered weighted averaging",
+      "en": "ordered weighted averaging (OWA)",
+      "def": "Keluarga operator agregasi yang mengurutkan skor kriteria lalu menimbangnya sehingga dapat mengatur sikap optimis atau pesimis keputusan."
+    },
+    {
+      "term": "Keanggotaan fuzzy",
+      "en": "fuzzy membership",
+      "def": "Derajat keanggotaan kontinu antara 0 dan 1 yang menggantikan batas kelas tegas, misalnya kesesuaian bertahap terhadap ketinggian ideal."
+    },
+    {
+      "term": "Cellular automata",
+      "en": "cellular automata",
+      "def": "Kerangka simulasi di mana keadaan sel berubah mengikuti aturan tetangga sepanjang waktu, dipakai untuk memodelkan pertumbuhan ruang."
+    },
+    {
+      "term": "SDSS",
+      "en": "spatial decision support system",
+      "def": "Sistem terintegrasi data, model, dan antarmuka yang membantu pengambil keputusan mengeksplorasi alternatif spasial beserta konsekuensinya."
+    },
+    {
+      "term": "Marxan",
+      "en": "Marxan",
+      "def": "Perangkat lunak optimisasi perencanaan konservasi yang memilih himpunan unit perencanaan memenuhi target fitur dengan biaya minimum."
+    },
+    {
+      "term": "Analisis skenario",
+      "en": "scenario analysis",
+      "def": "Penyusunan alternatif masa depan yang koheren lalu menjalankan model pada tiap skenario untuk membandingkan konsekuensi kebijakan."
+    },
+    {
+      "term": "Propagasi galat",
+      "en": "error propagation",
+      "def": "Perambatan galat input melalui operasi model hingga hasil akhir, yang harus diukur agar klaim hasil dapat dipertanggungjawabkan."
+    }
+  ],
+  "theoriesId": [
+    "Teori keputusan multikriteria Saaty: prioritas diturunkan dari perbandingan berpasangan yang diuji konsistensi, memberi dasar formal pembobotan kriteria.",
+    "Teori himpunan fuzzy Zadeh: keanggotaan parsial menggantikan logika dua nilai sehingga ketidaktegasan batas kelas dapat dimodelkan.",
+    "Cellular automata dan sistem kompleks: pola ruang besar muncul dari aturan lokal sederhana yang berulang, menjadi dasar simulasi pertumbuhan kota.",
+    "Analisis keputusan di bawah ketidakpastian: pilihan dinilai atas sebaran hasil yang mungkin, bukan nilai tunggal, sehingga ketidakpastian menjadi bagian keputusan."
+  ],
+  "applicationsId": [
+    "Alokasi lahan pertanian di tingkat kabupaten",
+    "Zonasi prioritas konservasi",
+    "Zonasi bahaya tanah longsor",
+    "Skenario pertumbuhan kota untuk kota-kota Jawa",
+    "Analisis pendukung perencanaan RTRW"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Alokasi lahan pertanian kabupaten",
+      "location": "Kabupaten sentra pangan di berbagai provinsi",
+      "detail": "Pemodelan kesesuaian lahan yang memadukan kriteria tanah, ketinggian, kemiringan, dan akses dipakai perencana kabupaten untuk mengarahkan alokasi lahan pertanian dan perlindungan lahan pangan. Kerangka evaluasi lahan FAO menjadi rujukan standar yang disesuaikan kondisi lokal. Kasus ini menjadi laboratorium utama tugas pemodelan kesesuaian."
+    },
+    {
+      "title": "Zonasi bahaya tanah longsor",
+      "location": "Wilayah lereng vulkanik dan perbukitan di Jawa dan Sumatera",
+      "detail": "Zonasi kerentanan gerakan tanah yang disusun lembaga kebencanaan memadukan kriteria terrain, litologi, curah hujan, dan tutupan lahan dengan pembobotan yang didokumentasikan. Hasilnya menjadi dasar peta kawasan rawan bencana dan prioritas mitigasi daerah. Mahasiswa meniru alur ini dengan data terbuka pada wilayah uji."
+    },
+    {
+      "title": "Skenario pertumbuhan kota di Jawa",
+      "location": "Kota-kota besar Jawa seperti aglomerasi Jakarta, Bandung, dan Surabaya",
+      "detail": "Aglomerasi di Jawa tumbuh cepat dengan konversi lahan pertanian yang menuntut simulasi masa depan ruang. Model cellular automata menjalankan skenario kebijakan seperti pembatasan konversi sawah atau pengembangan kota baru untuk membandingkan bentuk pertumbuhan. Latihan menjalankan demo CA sederhana memperkenalkan logika ini."
+    },
+    {
+      "title": "Analisis pendukung penyusunan RTRW",
+      "location": "Bappeda kabupaten/kota dan kementerian terkait tata ruang",
+      "detail": "Penyusunan rencana tata ruang memanfaatkan model kesesuaian, analisis daya dukung, dan zonasi bahaya sebagai masukan analitis, bukan sekadar peta kondisi eksisting. Struktur pendukung seperti masker kendala kawasan lindung dan bobot preferensi kebijakan membuat analisis dapat diaudit. Kasus ini menghubungkan mata kuliah dengan praktik kelembagaan nyata."
+    }
+  ],
+  "internationalExample": "Marxan dikembangkan di University of Queensland dan dipakai luas untuk perencanaan kawasan konservasi dunia, termasuk pada proses penataan ulang zona Taman Laut Karang Penghalang Besar Australia yang terkenal. Perangkat ini memilih unit perencanaan yang memenuhi target fitur dengan biaya minimum, dan kini juga menjadi rujukan dalam pembahasan prioritisasi kawasan konservasi laut Indonesia.",
+  "topics": [
+    {
+      "topic_id": "spatial-modeling-concepts",
+      "titleId": "Konsep Pemodelan Spasial",
+      "introId": "Pemahaman konsep model menjadi fondasi sebelum menyusun model nyata.",
+      "subtopics": [
+        {
+          "id": "deterministic-versus-stochastic-models",
+          "titleId": "Model deterministik versus stokastik",
+          "explanationId": "Model deterministik menghasilkan output tunggal dari input tertentu, sedangkan model stokastik menyertakan komponen keacakan yang menghasilkan sebaran output. Pilihan jenis model mengikuti sifat fenomena dan pertanyaan keputusan. Contoh kontras disajikan pada pemodelan aliran dan penilaian risiko.",
+          "misconception": "Umum menganggap model yang menghasilkan satu angka pasti lebih baik padahal sebaran hasil justru lebih jujur bagi keputusan berisiko."
+        },
+        {
+          "id": "calibration-and-validation",
+          "titleId": "Kalibrasi dan validasi",
+          "explanationId": "Kalibrasi menyetel parameter model terhadap data pengamatan, sedangkan validasi menguji model pada data yang tidak dipakai kalibrasi. Pemisahan data kalibrasi dan validasi menjaga kejujuran evaluasi. Mahasiswa melatih keduanya pada model kesesuaian sederhana.",
+          "misconception": "Kesalahan umum menguji model pada data yang sama dengan data kalibrasi sehingga akurasi tampak tinggi secara palsu."
+        },
+        {
+          "id": "model-scale-and-aggregation",
+          "titleId": "Skala model dan agregasi",
+          "explanationId": "Hasil model bergantung pada ukuran unit analisis dan tingkat agregasi data, sebagaimana ditunjukkan masalah unit area yang dapat diubah. Deklarasi skala model menjadi bagian dari transparansi. Praktik menjalankan model pada dua resolusi untuk menilai pergeseran hasil.",
+          "misconception": null
+        },
+        {
+          "id": "agent-based-modeling-introduction",
+          "titleId": "Pengantar pemodelan berbasis agen",
+          "explanationId": "Pemodelan berbasis agen menyusun aktor dengan aturan perilaku yang berinteraksi di ruang sehingga pola makro muncul dari aksi mikro. Pendekatan ini cocok untuk migrasi, penebangan, dan pilihan lokasi pelaku kecil. Demo sederhana memperkenalkan logikanya tanpa alat berat.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "suitability-modeling-workflows",
+      "titleId": "Alur Kerja Pemodelan Kesesuaian",
+      "introId": "Alur kesesuaian adalah kerangka kerja paling terstruktur dalam SIG untuk keputusan penggunaan ruang.",
+      "subtopics": [
+        {
+          "id": "criteria-definition-and-constraint-masks",
+          "titleId": "Definisi kriteria dan masker kendala",
+          "explanationId": "Kriteria diturunkan dari kebijakan, literatur, dan konsultasi pakar, lalu dibedakan dari kendala yang bersifat mutlak seperti kawasan lindung. Masker kendala disusun lebih dulu agar wilayah terlarang tidak ikut dinilai. Keterpisahan ini menjaga kejelasan argumentasi model.",
+          "misconception": "Umum mencampur kriteria preferensi dengan kendala mutlak dalam satu pembobotan sehingga wilayah terlarang bisa lolos dengan skor tinggi."
+        },
+        {
+          "id": "standardization-and-scoring",
+          "titleId": "Standardisasi dan pemberian skor",
+          "explanationId": "Kriteria dengan satuan berbeda distandardisasi ke skala bersama, misalnya 0 hingga 100, dengan fungsi linear atau non-linear sesuai pengetahuan proses. Pemilihan fungsi standardisasi harus berdasar dan terdokumentasi. Praktik membandingkan standardisasi linear dan kelas pada kriteria kemiringan.",
+          "misconception": null
+        },
+        {
+          "id": "weighting-and-aggregation",
+          "titleId": "Pembobotan dan agregasi",
+          "explanationId": "Bobot menyatakan kepentingan relatif kriteria dan disusun dari metode formal seperti AHP atau konsensus kebijakan yang tercatat. Agregasi memilih WLC, minimum, atau OWA sesuai sikap keputusan yang dikehendaki. Seluruh bobot dilaporkan pada tabel transparan.",
+          "misconception": "Umum memilih bobot karena selera padahal bobot adalah pernyataan kebijakan yang harus diuji dan dilaporkan."
+        },
+        {
+          "id": "fao-land-evaluation-linkage",
+          "titleId": "Kaitan dengan evaluasi lahan FAO",
+          "explanationId": "Kerangka evaluasi lahan FAO menyediakan logika kesesuaian tanah untuk penggunaan tertentu dengan kelas kesesuaian yang jelas. Implementasi SIG modern menerjemahkan kerangka itu menjadi operasi raster dan tabel atribut. Kaitan ini membuat model kesesuaian akademik terhubung ke praktik perencanaan lahan Indonesia.",
+          "misconception": null
+        },
+        {
+          "id": "validating-suitability-maps",
+          "titleId": "Validasi peta kesesuaian",
+          "explanationId": "Validasi membandingkan kelas kesesuaian dengan bukti lapangan atau kejadian nyata seperti titik kegagalan panen atau kejadian longsor. Tanpa validasi, peta kesesuaian hanyalah hipotesis berpeta. Praktik menguji sampel kelas dengan data kejadian yang disediakan.",
+          "misconception": "Umum menganggap konsistensi internal model cukup padahal hanya bukti lapangan yang menyatakan kesahihan hasil."
+        }
+      ]
+    },
+    {
+      "topic_id": "multi-criteria-evaluation",
+      "titleId": "Evaluasi Multikriteria",
+      "introId": "Metode formal multikriteria menjadikan keputusan spasial dapat diaudit dan diuji.",
+      "subtopics": [
+        {
+          "id": "weighted-linear-combination",
+          "titleId": "Weighted linear combination",
+          "explanationId": "WLC menjumlahkan skor ternormalisasi dikalikan bobot, mudah dipahami dan diimplementasikan sebagai map algebra. Asumsi kompensasi penuh membuat kriteria lemah dapat ditutupi kriteria kuat. Kesadaran asumsi ini penting pada kriteria keselamatan yang tidak boleh dikompensasi.",
+          "misconception": "Umum memakai WLC untuk semua kasus padahal pada kendala keselamatan, kompensasi penuh berbahaya dan kendala harus dipisah."
+        },
+        {
+          "id": "ahp-pairwise-comparison-saaty",
+          "titleId": "Perbandingan berpasangan AHP (Saaty)",
+          "explanationId": "AHP meminta pakar membandingkan kriteria dua-dua pada skala Saaty, lalu menurunkan bobot dari matriks perbandingan yang diuji konsistensinya dengan rasio konsistensi di bawah ambang. Metode ini menjadikan pembobotan pakar dapat direproduksi. Lab menyusun bobot dari sesi perbandingan mahasiswa sendiri.",
+          "misconception": "Umum mengabaikan uji rasio konsistensi padahal penilaian yang inkonsisten menghasilkan bobot tidak bermakna."
+        },
+        {
+          "id": "ordered-weighted-averaging",
+          "titleId": "Ordered weighted averaging",
+          "explanationId": "OWA mengurutkan skor kriteria pada setiap lokasi lalu menimbang urutan tersebut, sehingga keputusan dapat digeser dari optimis ke pesimis. Ketentuan orde memberi kontrol langsung atas sikap kompromi. Praktik menjalankan tiga sikap OWA pada data kesesuaian yang sama.",
+          "misconception": null
+        },
+        {
+          "id": "weight-sensitivity-testing",
+          "titleId": "Pengujian sensitivitas bobot",
+          "explanationId": "Sensitivitas diuji dengan menggeser bobot dalam rentang yang wajar dan mengamati perubahan peta keputusan. Kriteria yang membalik rekomendasi dengan geseran kecil ditandai sebagai titik kritis perdebatan kebijakan. Laporan akhir mata kuliah wajib menyertakan analisis ini.",
+          "misconception": "Umum menyajikan satu peta hasil tanpa sensitivitas padahal keputusan nyata menuntut pengetahuan mana rekomendasi yang rapuh."
+        },
+        {
+          "id": "group-decision-aggregation",
+          "titleId": "Agregasi keputusan kelompok",
+          "explanationId": "Ketika banyak pemangku kepentingan memberi bobot berbeda, agregasi kelompok dapat dilakukan pada tingkat bobot atau tingkat peta dengan menyatakan perbedaan secara eksplisit. Metode harus melindungi suara minoritas yang sah. Simulasi kelompok kecil dilakukan di kelas untuk merasakan dinamika ini.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "fuzzy-and-uncertainty-methods",
+      "titleId": "Metode Fuzzy dan Ketidakpastian",
+      "introId": "Realitas ruang bertahap, dan perangkat fuzzy serta analisis ketidakpastian menyatakan itu secara jujur.",
+      "subtopics": [
+        {
+          "id": "fuzzy-membership-functions",
+          "titleId": "Fungsi keanggotaan fuzzy",
+          "explanationId": "Fungsi keanggotaan memetakan nilai kriteria ke derajat 0 hingga 1 dengan bentuk linear, sigmoid, atau trapesium sesuai pengetahuan proses. Pemilihan bentuk harus berdasar, bukan estetika. Praktik menyusun fungsi keanggotaan untuk ketinggian dan jarak pada kasus kesesuaian.",
+          "misconception": "Umum menganggap fuzzy sama dengan reklasifikasi lembut padahal fuzzy menyatakan keanggotaan kontinu dengan logika tersendiri."
+        },
+        {
+          "id": "fuzzy-overlay-operators",
+          "titleId": "Operator tumpang susun fuzzy",
+          "explanationId": "Operator fuzzy seperti AND tegas, OR tegas, perkalian, dan gamma menyediakan rentang kompromi antara keketatan dan kelapangan. Pemilihan operator menyatakan sikap terhadap kriteria dalam model. Praktik membandingkan hasil beberapa operator pada data yang sama.",
+          "misconception": null
+        },
+        {
+          "id": "error-propagation",
+          "titleId": "Propagasi galat",
+          "explanationId": "Galat pada input berambat melalui operasi model ke hasil akhir, dan operasi perkalian serta pembagian cenderung memperbesarnya. Perkiraan propagasi membantu menilai apakah peta layak jadi dasar keputusan. Diskusi memakai contoh galat elevasi pada model kemiringan.",
+          "misconception": "Umum menganggap galat hilang setelah diolah padahal galat justru dapat menumpuk dan membalik kesimpulan."
+        },
+        {
+          "id": "uncertainty-visualization",
+          "titleId": "Visualisasi ketidakpastian",
+          "explanationId": "Ketidakpastian dapat ditampilkan sebagai peta pendamping, gradasi warna ganda, atau simbologi kejelasan sehingga pengguna melihat batas kepercayaan hasil. Desain visual harus jujur tanpa menghantam keputusan menjadi lumpuh. Praktik menyajikan peta kesesuaian berdampingan dengan peta kepastiannya.",
+          "misconception": null
+        },
+        {
+          "id": "monte-carlo-introduction",
+          "titleId": "Pengantar Monte Carlo",
+          "explanationId": "Simulasi Monte Carlo mengacaukan input sesuai sebaran galatnya ribuan kali lalu merangkum sebaran hasil menjadi probabilitas kelas. Pendekatan ini mengubah klaim pasti menjadi klaim peluang yang lebih dapat dipertahankan. Demo ringan menjalankan Monte Carlo pada model kesesuaian sederhana.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "cellular-automata-land-use-models",
+      "titleId": "Model Penggunaan Lahan Cellular Automata",
+      "introId": "Simulasi pertumbuhan ruang membuka kemampuan menguji kebijakan sebelum diterapkan di lapangan.",
+      "subtopics": [
+        {
+          "id": "ca-states-and-neighborhood-rules",
+          "titleId": "Keadaan CA dan aturan tetangga",
+          "explanationId": "CA mendefinisikan keadaan sel seperti sawah, terbangun, dan hutan, lalu mengatur transisi keadaan dari keadaan tetangga pada setiap langkah waktu. Aturan tetangga menyatakan efek aglomerasi dan aksesibilitas. Demo sederhana membuat logika ini terlihat nyata.",
+          "misconception": "Umum menganggap CA hanya permainan matematis padahal versi kalibrasinya dipakai serius untuk perencanaan kota dunia."
+        },
+        {
+          "id": "sleuth-and-clue-concepts",
+          "titleId": "Konsep SLEUTH dan CLUE",
+          "explanationId": "SLEUTH memodelkan urbanisasi dengan koefisien pertumbuhan dan grid resistansi, sedangkan CLUE memodelkan alokasi antar jenis penggunaan lahan dari permintaan dan kesesuaian. Keduanya menjadi keluarga model yang banyak dirujuk literatur pertumbuhan ruang. Pemahaman konsep memadai tanpa implementasi penuh.",
+          "misconception": null
+        },
+        {
+          "id": "transition-potential",
+          "titleId": "Potensi transisi",
+          "explanationId": "Potensi transisi menghitung kemungkinan sel berubah keadaan dari faktor kesesuaian, akses, dan kebijakan. Perhitungan potensi yang benar menentukan realisme simulasi. Praktik menurunkan potensi transisi dari peta kesesuaian yang dibuat sebelumnya.",
+          "misconception": null
+        },
+        {
+          "id": "scenario-definition",
+          "titleId": "Definisi skenario",
+          "explanationId": "Skenario yang baik koheren antara kebijakan, permintaan lahan, dan aturan kendala, misalnya skenario pertumbuhan terkendali versus pertumbuhan bebas. Skenario bukan ramalan melainkan alat perbandingan konsekuensi. Kelas menyusun dua skenario untuk satu kota uji di Jawa.",
+          "misconception": "Umum membuat skenario yang hanya berbeda angka permintaan padahal perbedaan kebijakan harus mempengaruhi aturan model."
+        },
+        {
+          "id": "calibration-basics",
+          "titleId": "Dasar kalibrasi",
+          "explanationId": "Kalibrasi model CA menyamakan pola historis pertumbuhan dengan hasil simulasi pada periode uji, diukur dengan ukuran kesesuaian pola. Kalibrasi yang lemah membuat skenario masa depan tidak layak. Dasar kalibrasi dipraktikkan dengan menyetel satu parameter pada demo.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "sdss-and-case-applications",
+      "titleId": "SDSS dan Aplikasi Kasus",
+      "introId": "Topik penutup menyatukan model dalam sistem pendukung keputusan dan kasus kelembagaan Indonesia.",
+      "subtopics": [
+        {
+          "id": "sdss-components-and-design",
+          "titleId": "Komponen dan desain SDSS",
+          "explanationId": "SDSS menyatukan basis data, perpustakaan model, antarmuka skenario, dan pelaporan yang memudahkan pengguna menguji alternatif. Desain dimulai dari keputusan yang harus diambil, bukan dari teknologi. Praktik menyusun desain SDSS singkat untuk kasus alokasi lahan kabupaten.",
+          "misconception": "Umum menganggap SDSS sekadar peta interaktif padahal intinya adalah model alternatif yang bisa diuji pengguna keputusan."
+        },
+        {
+          "id": "scenario-analysis-with-stakeholders",
+          "titleId": "Analisis skenario dengan pemangku kepentingan",
+          "explanationId": "Pemangku kepentingan terlibat menetapkan kriteria, bobot, dan skenario sehingga model menjadi bahasa perundingan bersama. Fasilitasi yang baik menangkap preferensi tanpa memaksakan teknis. Simulasi lokakarya kecil dilatihkan di kelas dengan peran yang dibagikan.",
+          "misconception": "Umum menjalankan model dahulu baru mengundang pemangku kepentingan memilih, padahal keterlibatan awal menentukan legitimasi hasil."
+        },
+        {
+          "id": "conservation-planning-marxan-introduction",
+          "titleId": "Perencanaan konservasi (pengantar Marxan)",
+          "explanationId": "Marxan memilih unit perencanaan yang memenuhi target fitur konservasi dengan biaya minimum melalui optimisasi berulang. Konsep unit, fitur, target, dan biaya diperkenalkan dengan kasus prioritisasi kawasan. Lab menjalankan Marxan pada studi kasus unit perencanaan sederhana.",
+          "misconception": "Umum menganggap hasil optimisasi sebagai jawaban tunggal padahal Marxan menghasilkan himpunan alternatif yang menunggu penilaian kebijakan."
+        },
+        {
+          "id": "hazard-zonation-practice",
+          "titleId": "Praktik zonasi bahaya",
+          "explanationId": "Zonasi bahaya memadukan kriteria model kesesuaian dengan klasifikasi tingkat bahaya yang dipakai kebijakan, lalu divalidasi dengan kejadian. Produk akhir harus memenuhi format peta kawasan rawan agar dipakai resmi. Praktik menyusun zonasi longsor pada wilayah uji dari data terbuka.",
+          "misconception": null
+        },
+        {
+          "id": "indonesian-cases-rtrw-protected-areas-landslide-zonation",
+          "titleId": "Kasus Indonesia: RTRW, kawasan lindung, zonasi longsor",
+          "explanationId": "Tiga kasus Indonesia disandingkan: analisis pendukung RTRW dengan masker kawasan lindung, prioritisasi kawasan lindung baru, dan zonasi longsor kelembagaan. Perbandingan menunjukkan bagaimana satu perangkat metode melayani keputusan kelembagaan berbeda. Tugas akhir memilih satu kasus untuk studi pemodelan lengkap.",
+          "misconception": "Umum menyalin pendekatan antar kasus tanpa menyesuaikan kerangka kelembagaan yang berbeda pada tiap keputusan."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Weighted overlay terbobot AHP",
+      "task": "Untuk kasus kesesuaian lahan pertanian yang diberikan, susun matriks perbandingan berpasangan AHP bersama kelompok Anda, hitung bobot dan rasio konsistensi, jalankan WLC di QGIS atau ArcGIS dengan masker kendala, klasifikasikan hasil, dan laporkan bobot beserta dasarnya secara transparan."
+    },
+    {
+      "title": "Perbandingan overlay fuzzy",
+      "task": "Susun fungsi keanggotaan fuzzy untuk tiga kriteria pada kasus yang sama, jalankan tiga operator fuzzy (AND tegas, perkalian, gamma) di TerrSet/IDRISI atau QGIS, bandingkan peta hasilnya, dan tulis analisis singkat bagaimana pilihan operator mengubah keputusan."
+    },
+    {
+      "title": "Demo pertumbuhan kota cellular automata",
+      "task": "Jalankan demo CA pertumbuhan kota sederhana pada kota uji di Jawa, kalibrasikan satu parameter terhadap pola historis yang diberikan, jalankan dua skenario kebijakan berbeda, bandingkan bentuk pertumbuhan, dan tulis kesimpulan konsekuensi kebijakan."
+    },
+    {
+      "title": "Latihan unit perencanaan Marxan",
+      "task": "Siapkan unit perencanaan dan file fitur target pada studi kasus konservasi yang diberikan, jalankan Marxan dengan beberapa skenario target, bandingkan solusi terbaik dan kelompok best, lalu tulis satu halaman penilaian implikasi kebijakan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan kriteria preferensi dan kendala mutlak dalam pemodelan kesesuaian serta risiko mencampurnya.",
+      "type": "konsep"
+    },
+    {
+      "q": "Uraikan langkah menyusun bobot dengan AHP dan mengapa rasio konsistensi harus dilaporkan.",
+      "type": "esai"
+    },
+    {
+      "q": "Sebuah WLC memakai dua kriteria dengan skor 4 dan 2 serta bobot 0,6 dan 0,4. Berapa skor agregatnya?",
+      "type": "numerik"
+    },
+    {
+      "q": "Mengapa analisis sensitivitas bobot dan propagasi galat menjadi kewajiban pada pemodelan keputusan spasial?",
+      "type": "esai"
+    },
+    {
+      "q": "Jelaskan peran Marxan pada perencanaan konservasi dan mengapa hasilnya bukan jawaban tunggal.",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Mencampur kriteria preferensi dengan kendala mutlak dalam satu pembobotan sehingga wilayah terlarang lolos.",
+    "Memilih bobot tanpa metode formal dan tanpa laporan dasar sehingga model tak dapat diaudit.",
+    "Menguji model pada data yang sama dengan data kalibrasi sehingga akurasi dibesar-besarkan.",
+    "Menyajikan satu peta hasil tanpa analisis sensitivitas dan ketidakpastian.",
+    "Mengundang pemangku kepentingan belakangan sehingga model kehilangan legitimasi kebijakan."
+  ],
+  "conceptualSummary": "Pemodelan spasial tingkat lanjut menjadikan keputusan ruang eksplisit: jenis model dinyatakan, kriteria dan kendala dipisah, bobot disusun dengan metode formal seperti AHP, dan agregasi dipilih sesuai sikap keputusan. Perangkat fuzzy dan analisis ketidakpastian menyatakan kejujuran model, sementara cellular automata membuka simulasi skenario pertumbuhan ruang yang krusial bagi kota-kota Jawa. SDSS menyatukan data, model, dan pemangku kepentingan sehingga model menjadi bahasa perundingan kebijakan, bukan artefak teknis. Kasus Indonesia pada alokasi lahan kabupaten, zonasi longsor, prioritisasi konservasi dengan Marxan, dan pendukung RTRW menjangkarkan seluruh metode pada praktik nyata. Mahasiswa yang menyelesaikan mata kuliah ini mampu membangun model yang transparan, tervalidasi, dan siap dipertahankan di forum kebijakan.",
+  "textbooks": [
+    "Malczewski, J. (1999). GIS and Multicriteria Decision Analysis. Wiley.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+    "O'Sullivan, D., & Unwin, D. J. (2010). Geographic Information Analysis (2nd ed.). Wiley.",
+    "Openshaw, S., & Abrahart, R. J. (Eds.). (2000). GeoComputation. Taylor & Francis.",
+    "De Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis: A Comprehensive Guide (6th ed.). Winchelsea Press."
+  ],
+  "software": [
+    "QGIS",
+    "ArcGIS Spatial Analyst",
+    "TerrSet/IDRISI",
+    "Marxan",
+    "R"
+  ],
+  "competenciesId": [
+    "Merumuskan model spasial secara transparan",
+    "Menerapkan metode MCE dengan bobot terdokumentasi",
+    "Mengintegrasikan fuzzy dan analisis ketidakpastian",
+    "Menjalankan simulasi skenario cellular automata",
+    "Memfasilitasi keputusan berbasis model bersama pemangku kepentingan"
+  ],
+  "finalCompetency": "Mahasiswa mampu membangun dan mempertahankan model spasial multikriteria yang transparan, tervalidasi, dan memadukan pemangku kepentingan untuk keputusan ruang di tingkat kelembagaan."
+}

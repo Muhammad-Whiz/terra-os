@@ -1,0 +1,409 @@
+{
+  "code": "G-04",
+  "title": "Photogrammetry and Aerial Photography (Fotogrametri dan Foto Udara)",
+  "nameId": "Fotogrametri dan Foto Udara",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2-3 SKS",
+  "descriptionId": "Fotogrametri tetap menjadi tulang punggung geometris pemetaan topografi Indonesia, dan mata kuliah ini mengembangkannya dari era foto film hingga stasiun kerja digital. Mahasiswa mempelajari geometri kamera udara, pencitraan film versus digital, penentuan skala, dan perpindahan relief, dengan membedakan foto vertikal dari miring. Penglihatan stereo dilatih langsung melalui stereoskop, pengukuran paralaks, dan penentuan tinggi. Rantai orientasi interior, relative, dan absolute diikuti hingga triangulasi udara menuju produksi ortofoto dan DEM pada stasiun fotogrametri digital. Aplikasi mencakup pemetaan skala besar dan pemutakhiran peta dasar nasional, serta pemanfaatan arsip foto udara historis Indonesia yang dibuat untuk pemetaan topografi sejak 1940-an dan bernilai tinggi untuk riset perubahan garis pantai, kota, dan penggunaan lahan.",
+  "deepIntroduction": "Fotogrametri adalah disiplin mengukur dunia dari gambar. Satu foto udara menyimpan geometri proyeksi sentral yang dapat diuraikan menjadi skala, perpindahan relief, dan tinggi objek bila diketahui parameter kamera dan ketinggian terbang. Mata kuliah ini membangun pemahaman itu dari dasar: geometri kamera metrik dan tanda fidusial, perbedaan emulsi film dan sensor digital, hingga perhitungan skala sebagai rasio jarak fokus dan tinggi terbang. Mahasiswa kemudian menyusun perencanaan penerbangan dengan tumpang tindih end lap 60 persen dan side lap 30 persen sehingga setiap titik tampak di dua foto atau lebih untuk kebutuhan stereo.\n\nBagian kedua membawa mahasiswa ke rantai produksi kartografi nyata. Stereo dilatih dengan stereoskop dan paralaks bar untuk penentuan tinggi, lalu rantai orientasi interior, relative, dan absolute dijalankan menuju triangulasi udara dan penyesuaian blok. Hasil akhirnya berupa ortofoto tanpa distorsi, DEM hasil ekstraksi stereo, garis kontur, dan vektor fitur topografi. Konteks Indonesia dihadirkan di seluruh proses: pemetaan dasar nasional oleh BIG dan lembaga daerah, foto udara historis sejak era 1940-an yang kini menjadi sumber data perubahan garis pantai dan kawasan kota, serta integrasi fotogrametri dalam alur kerja geospasial modern bersama LiDAR dan citra satelit.",
+  "objectivesId": [
+    "Menjelaskan geometri kamera udara dan pencitraan film versus digital",
+    "Menentukan skala foto dan memprediksi perpindahan relief",
+    "Merancang garis penerbangan dengan tumpang tindih dan cakupan stereo yang benar",
+    "Melakukan pengukuran paralaks dan penentuan tinggi stereoskopik",
+    "Menjelaskan orientasi interior, relative, absolute dan triangulasi udara",
+    "Menghasilkan ortofoto dan DEM pada stasiun fotogrametri digital"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Dasar Kartografi dan Survei"
+  ],
+  "conceptsId": [
+    {
+      "term": "Kamera metrik",
+      "en": "Metric camera",
+      "def": "Kamera yang geometri internalnya stabil dan terkalibrasi sehingga koordinat citra dapat dipakai untuk pengukuran presisi."
+    },
+    {
+      "term": "Tanda fidusial",
+      "en": "Fiducial mark",
+      "def": "Tanda tetap pada bingkai foto atau frame digital yang menjadi acuan menentukan titik utama dan sistem koordinat internal kamera."
+    },
+    {
+      "term": "Skala foto",
+      "en": "Photo scale",
+      "def": "Rasio jarak pada foto terhadap jarak di lapangan, mendekati rasio jarak fokus dan tinggi terbang, dan berubah mengikuti tinggi permukaan."
+    },
+    {
+      "term": "Perpindahan relief",
+      "en": "Relief displacement",
+      "def": "Geseran posisi gambar objek pada foto vertikal yang disebabkan perbedaan tinggi, sebanding jarak dari titik utama, dan menjadi dasar pengukuran tinggi dari foto tunggal."
+    },
+    {
+      "term": "End lap dan side lap",
+      "en": "End lap and side lap",
+      "def": "Tumpang tindih antar foto sepanjang garis terbang sekitar 60 persen dan antar garis terbang sekitar 30 persen untuk menjamin cakupan stereo penuh."
+    },
+    {
+      "term": "Paralaks X",
+      "en": "X-parallax",
+      "def": "Selisih posisi objek sepanjang jalur terbang antara dua foto berurutan; besarnya tergantung tinggi objek sehingga menjadi dasar perhitungan tinggi stereoskopik."
+    },
+    {
+      "term": "Orientasi interior",
+      "en": "Interior orientation",
+      "def": "Rekonstruksi geometri internal kamera saat ekspose menggunakan kalibrasi kamera dan tanda fidusial untuk memulihkan berkas cahaya aslinya."
+    },
+    {
+      "term": "Orientasi relative",
+      "en": "Relative orientation",
+      "def": "Proses menyusun posisi relatif dua foto agar pasangan stereo tampak tiga dimensi menggunakan titik ikat (tie points)."
+    },
+    {
+      "term": "Orientasi absolute",
+      "en": "Absolute orientation",
+      "def": "Penempatan model stereo ke sistem koordinat dunia nyata menggunakan titik kontrol darat sehingga hasilnya memiliki datum yang benar."
+    },
+    {
+      "term": "Ortofoto",
+      "en": "Orthophoto",
+      "def": "Citra yang telah dihilangkan distorsi proyeksi sentral dan relief sehingga bersifat seperti peta dan dapat diukur langsung."
+    },
+    {
+      "term": "Triangulasi udara",
+      "en": "Aerial triangulation",
+      "def": "Penyesuaian statistik blok foto menggunakan titik kontrol dan titik ikat untuk menentukan posisi dan orientasi seluruh ekspose sekaligus."
+    },
+    {
+      "term": "Stasiun fotogrametri digital",
+      "en": "Digital photogrammetric workstation",
+      "def": "Sistem perangkat lunak untuk orientasi stereo, ekstraksi DEM, pengeditan ortofoto, dan pengukuran vektor dari pasangan citra digital."
+    }
+  ],
+  "theoriesId": [
+    "Geometri proyeksi sentral pada citra perspektif",
+    "Persamaan kolinearitas dan penyesuaian blok bundle",
+    "Relasi paralaks-tinggi dalam model stereo",
+    "Geometri epipolar pasangan tumpang tindih"
+  ],
+  "applicationsId": [
+    "Pemutakhiran peta dasar topografi oleh BIG dan lembaga daerah",
+    "Ortofoto sebagai latar data perencanaan",
+    "Analisis perubahan historis dari arsip foto udara",
+    "Pemetaan teknik dan koridor infrastruktur"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Arsip foto udara historis nasional",
+      "location": "Seluruh Indonesia (arsip BIG/Bakosurtanal)",
+      "detail": "Sejak era 1940-an Indonesia telah mengoleksi foto udara skala besar untuk pemetaan topografi dan kadastral. Arsip ini kini dimanfaatkan peneliti untuk membandingkan garis pantai, perluasan kota seperti Jakarta dan Surabaya, dan perubahan penggunaan lahan lintasan beberapa dekade sebelum era satelit."
+    },
+    {
+      "title": "Produksi ortofoto nasional",
+      "location": "Seluruh wilayah Indonesia",
+      "detail": "BIG memproduksi dan memutakhirkan ortofoto nasional sebagai peta dasar untuk perencanaan dan program pertanahan. Rantai orientasi, triangulasi udara, dan koreksi dengan DEM menjadikan produk ini dapat diukur dan digabung dengan data vektor."
+    },
+    {
+      "title": "Pemetaan cepat pasca bencana Palu 2018",
+      "location": "Palu dan Donggala, Sulawesi Tengah",
+      "detail": "Gempa, likuefaksi, dan tsunami Palu 2018 memicu pemetaan cepat berbasis foto udara dan drone oleh tim BIG, universitas, dan relawan. Hasilnya berupa ortofoto dan model permukaan yang digunakan untuk mengukur deformasi, merencanakan relokasi, dan menilai kerusakan."
+    },
+    {
+      "title": "Fotogrametri untuk penataan pertanahan desa",
+      "location": "Program PTSL di berbagai kabupaten",
+      "detail": "Program Pendaftaran Tanah Sistematis Lengkap (PTSL) di berbagai daerah memanfaatkan foto udara dan orthorektifikasi untuk mempercepat pengukuran bidang tanah. Praktik ini menunjukkan nilai ekonomi fotogrametri dalam layanan pertanahan massal."
+    }
+  ],
+  "internationalExample": "Program pemetaan nasional Amerika Serikat dan negara-negara Eropa sejak pertengahan abad ke-20 membangun arsip foto udara standar yang kini dipindai untuk studi perubahan garis pantai dan kota, sejalan dengan warisan fotogrametri analitik dari Konferensi Internasional Fotogrametri. Stasiun kerja digital modern di seluruh dunia menerapkan rantai orientasi yang sama untuk produksi ortofoto nasional.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Kamera udara dan media",
+      "introId": "Geometri dan mutu media akuisisi menentukan presisi seluruh rantai fotogrametri.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Geometri kamera metrik dan tanda fidusial",
+          "explanationId": "Kamera metrik memiliki geometri internal stabil dengan tanda fidusial yang menentukan titik utama foto. Kalibrasi kamera mencatat jarak fokus, titik utama, dan distorsi lensa.",
+          "misconception": "Kamera non-metrik dipakai tanpa kalibrasi sering menghasilkan pengukuran bias; setiap kamera harus dikalibrasi sebelum digunakan untuk pengukuran."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Emulsi film: pan, warna, inframerah",
+          "explanationId": "Film pankromatik menangkap tingkat keabuan, film warna menyimpan informasi spektral sederhana, dan film inframerah warna mengungkap vegetasi sehat. Pemilihan film memengaruhi kegunaan interpretasi.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Kamera bingkai digital dan line scanner",
+          "explanationId": "Kamera bingkai digital merekam area penuh sekaligus sedangkan line scanner merekam baris demi baris saat pesawat bergerak. Keduanya menghadirkan keunggulan berbeda untuk kecepatan dan mutu geometri.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Kalibrasi dan distorsi lensa",
+          "explanationId": "Distorsi radian dan tangensial lensa dikalibrasi agar dapat dikoreksi numerik. Tanpa koreksi, pengukuran koordinat bergeser terutama di tepi foto.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Geometri foto dan skala",
+      "introId": "Pemahaman proyeksi sentral menjadi kunci membaca skala dan distorsi foto udara.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Foto vertikal versus miring",
+          "explanationId": "Foto vertikal diambil dengan sumbu kamera mendekati tegak lurus sehingga lebih mudah diukur, foto miring memberi perspektif samping yang berguna untuk interpretasi namun sulit diukur.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Skala sebagai f/H dan variabilitasnya",
+          "explanationId": "Skala rata-rata foto mendekati rasio jarak fokus dan tinggi terbang di atas datum. Karena permukaan bervariasi tinggi, skala lokal berubah dan harus diperhitungkan saat pengukuran.",
+          "misconception": "Menyebut foto memiliki satu skala tunggal adalah kesalahan; skala berubah mengikuti tinggi permukaan di tiap bagian foto."
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Perpindahan relief dan kemiringan",
+          "explanationId": "Objek tinggi bergeser keluar dari titik utama pada foto vertikal, dan kemiringan sumbu kamera menambah perpindahan tilt. Kedua distorsi ini dikoreksi saat orthorektifikasi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Perhitungan ketinggian terbang dan cakupan",
+          "explanationId": "Ketinggian terbang ditentukan dari skala target dan jarak fokus, lalu cakupan tiap foto dihitung untuk merencana jumlah ekspose. Perhitungan ini menjadi input perencanaan penerbangan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Perencanaan penerbangan",
+      "introId": "Rencana penerbangan yang benar menjamin cakupan stereo dan efisiensi biaya.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "End lap dan side lap (konvensi 60/30)",
+          "explanationId": "Tumpang tindih sepanjang jalur sekitar 60 persen dan antar jalur sekitar 30 persen menjadi konvensi standar untuk stereo tiga fold dan cakupan penuh. Nilai ini menjaga ketahanan terhadap kegagalan ekspose dan angin.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Garis terbang, crab, dan drift",
+          "explanationId": "Angin menyebabkan pesawat menghadap miring terhadap jalur (crab) dan bergeser dari jalur (drift) yang mengganggu pola tumpang tindih. Perencanaan menghitung kompensasi sudut dan offset.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Peta cakupan dan jumlah ekspose",
+          "explanationId": "Peta cakupan menggambarkan posisi tiap foto dan jumlah ekspose dihitung dari panjang area dan interval kamera. Dokumen ini menjadi kontrak teknis antara klien dan operator.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Penjadwalan cuaca dan sudut matahari",
+          "explanationId": "Penerbangan dijadwalkan saat langit cerah, awan rendah minimal, dan sudut matahari cukup untuk bayangan informatif namun tidak berlebihan. Di Indonesia musim kemarau menjadi jendela utama.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Penglihatan stereo dan paralaks",
+      "introId": "Stereo mengubah dua foto menjadi model tiga dimensi yang dapat diukur.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Pandangan stereoskopik dan persepsi kedalaman",
+          "explanationId": "Menatap pasangan tumpang tindih dengan stereoskop menghasilkan ilusi kedalaman karena otak menggabungkan dua sudut pandang. Kedalaman itu sebanding dengan perbedaan paralaks.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Paralaks X dan relasi tinggi",
+          "explanationId": "Selisih paralaks sepanjang jalur terbang proporsional dengan tinggi objek di atas datum. Rumus tinggi dari paralaks memungkinkan pengukuran tanpa titik kontrol di setiap objek.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Pengukuran paralaks bar",
+          "explanationId": "Paralaks bar menyediakan tanda bantu yang digeser untuk mencocokkan tanda mengambang pada titik sama di dua foto. Selisih pembacaan menghasilkan paralaks untuk perhitungan tinggi.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Prinsip tanda mengambang",
+          "explanationId": "Tanda mengambang terbentuk saat dua tanda pada tiap foto digabungkan secara stereo, dan posisinya dapat digerakkan di atas permukaan model. Teknik ini menjadi dasar digitasi kontur dan titik DEM.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Orientasi dan triangulasi udara",
+      "introId": "Rantai orientasi memulihkan geometri nyata dari foto sebelum produksi kartografi.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Orientasi interior dan kalibrasi kamera",
+          "explanationId": "Langkah pertama memulihkan berkas cahaya saat ekspose memakai koordinat fidusial dan parameter kalibrasi. Kesalahan di tahap ini merambat ke seluruh model.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Orientasi relative dan titik ikat",
+          "explanationId": "Titik ikat pada area tumpang tindih menyusun posisi relatif pasangan foto hingga model stereo terbentuk tanpa y-paralaks. Kualitas titik ikat menentukan kekuatan model.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Orientasi absolute dengan titik kontrol darat",
+          "explanationId": "Titik kontrol darat hasil GNSS memindahkan model ke sistem koordinat peta. Distribusi titik yang merata penting untuk akurasi seluruh blok.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Penyesuaian blok bundle dan model",
+          "explanationId": "Triangulasi udara menyesuaikan ribuan ekspose sekaligus menggunakan persamaan kolinearitas. Hasilnya koordinat orientasi semua foto yang konsisten untuk produksi ortofoto dan DEM.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Produk pemetaan",
+      "introId": "Rantai fotogrametri bermuara pada produk kartografi yang dapat diukur dan dipakai lintas disiplin.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Produksi ortofoto dan orthomosaic",
+          "explanationId": "Ortofoto dihasilkan dengan koreksi relief menggunakan DEM, lalu beberapa foto digabung menjadi orthomosaic mulus. Produk ini menjadi latar standar banyak SIG.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Ekstraksi DEM dari pasangan stereo",
+          "explanationId": "Pencocokan stereo otomatis menghasilkan DEM dari pasangan tumpang tindih, ditambah titik manual di area sulit. Mutu DEM diuji dengan titik kontrol independen.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Stasiun fotogrametri digital",
+          "explanationId": "Perangkat lunak DPW menyediakan orientasi stereo, digitasi 3D, pengeditan DEM, dan produksi ortofoto dalam satu alur. Migrasi dari analog ke digital menaikkan produktivitas drastis.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Kontur, pengambilan fitur, pemetaan topografi",
+          "explanationId": "Garis kontur dan vektor jalan, bangunan, dan sungai didigitasi pada model stereo. Hasilnya menjadi inti peta topografi skala besar.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Aplikasi dan arsip",
+      "introId": "Fotogrametri melayani pemetaan operasional sekaligus riset perubahan dari arsip historis.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Pemetaan kadastral dan teknik skala besar",
+          "explanationId": "Skala besar foto udara mendukung pengukuran bidang tanah dan perancangan infrastruktur. Presisi fotogrametri memenuhi standar survei teknik.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Arsip foto udara historis Indonesia",
+          "explanationId": "Indonesia memiliki arsip foto udara luas sejak 1940-an untuk pemetaan topografi. Pemindaian dan orthorektifikasi arsip membuka studi perubahan jangka panjang sebelum era satelit.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Perbandingan multi-temporal garis pantai dan kota",
+          "explanationId": "Menyandingkan arsip lama dengan citra baru mengungkap migrasi garis pantai dan perluasan kota. Metode ini banyak dipakai untuk memahami erosi dan tren urbanisasi.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Fotogrametri dalam alur kerja geospasial",
+          "explanationId": "Produk fotogrametri terintegrasi dengan LiDAR, citra satelit, dan SIG dalam satu lingkungan kerja. Fotogrametri tetap menjadi penyedia geometri presisi dalam ekosistem geospasial modern.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Pengukuran skala dan perpindahan relief",
+      "task": "Dari foto udara kelas dengan ketinggian terbang diketahui, ukur skala pada beberapa titik dan perkirakan perpindahan relief bangunan atau pohon, lalu bandingkan dengan perhitungan rumus."
+    },
+    {
+      "title": "Penentuan tinggi stereoskopik dengan paralaks bar",
+      "task": "Gunakan stereoskop dan paralaks bar untuk membaca paralaks titik puncak dan kaki objek, hitung tinggi objek, dan bandingkan dengan pengukuran lapangan atau data referensi."
+    },
+    {
+      "title": "Simulasi rencana penerbangan",
+      "task": "Susun rencana penerbangan untuk area 10 km x 10 km dengan end lap 60 persen, side lap 30 persen, dan kamera tertentu; hitung jumlah ekspose, jumlah garis, dan durasi perkiraan."
+    },
+    {
+      "title": "Orientasi model stereo dan digitasi",
+      "task": "Jalankan orientasi interior, relative, dan absolute pada perangkat lunak fotogrametri atau SfM, digitasi beberapa fitur vektor, dan laporkan residu RMS serta akurasi pada titik kontrol."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan mengapa foto udara mengandung perpindahan relief dan bagaimana sifat ini dimanfaatkan sekaligus dikoreksi.",
+      "type": "konsep"
+    },
+    {
+      "q": "Uraikan tiga tahap orientasi (interior, relative, absolute) dan peran masing-masing dalam pemulihan geometri model stereo.",
+      "type": "konsep"
+    },
+    {
+      "q": "Kamera memiliki jarak fokus 152 mm dan terbang pada ketinggian 3000 m; hitung skala foto rata-rata dan tuliskan dalam format 1:N.",
+      "type": "numerik"
+    },
+    {
+      "q": "Evaluasi nilai arsip foto udara historis Indonesia untuk analisis perubahan garis pantai dan kota dibandingkan arsip satelit modern.",
+      "type": "esai"
+    },
+    {
+      "q": "Rancang strategi produksi ortofoto dan DEM untuk satu kabupaten, mencakup perencanaan penerbangan, titik kontrol, triangulasi, dan mutu akhir.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Menganggap foto udara bersifat seperti peta sehingga skala dan jarak langsung dapat diukur tanpa koreksi.",
+    "Menghitung skala dengan tinggi di atas permukaan lokal padahal skala rata-rata menggunakan tinggi di atas datum.",
+    "Mengabaikan kalibrasi kamera dan distorsi lensa pada pengukuran presisi.",
+    "Menyusun tumpang tindih terlalu kecil sehingga gap stereo muncul dan area tidak tercover.",
+    "Menggunakan titik kontrol yang tersebar buruk sehingga penyesuaian blok terdistorsi di tepi blok."
+  ],
+  "conceptualSummary": "Fotogrametri mengubah foto perspektif menjadi pengukuran geometris yang presisi melalui pemahaman proyeksi sentral, skala, dan perpindahan relief. Perencanaan penerbangan dengan tumpang tindih yang benar menjamin cakupan stereo, sedangkan paralaks menjadi pintu menuju pengukuran tinggi. Rantai orientasi interior, relative, dan absolute disempurnakan oleh triangulasi udara sehingga seluruh blok foto dapat diortorektifikasi. Produk akhir berupa ortofoto, DEM, kontur, dan vektor topografi yang mendukung pemetaan nasional dan kadastral. Bagi Indonesia, arsip foto udara historis sejak 1940-an menjadikan fotogrametri juga disiplin studi perubahan lintas generasi data.",
+  "textbooks": [
+    "Wolf, P. R., Dewitt, B. A., & Wilkinson, B. E. (2014). Elements of Photogrammetry with Air Photography and LiDAR (4th ed.). McGraw-Hill.",
+    "Kraus, K. (2007). Photogrammetry: Geometry from Images and Laser Scans (2nd ed.). De Gruyter.",
+    "Avery, T. E., & Berlin, G. L. (1992). Fundamentals of Remote Sensing and Airphoto Interpretation (5th ed.). Macmillan.",
+    "Konecny, G. (2014). Geoinformation: Remote Sensing, Photogrammetry and Geographical Information Systems (2nd ed.). CRC Press.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley."
+  ],
+  "software": [
+    "Agisoft Metashape",
+    "Pix4D",
+    "ERDAS Imagine (LPS)",
+    "QGIS"
+  ],
+  "competenciesId": [
+    "Menghitung skala foto, cakupan, dan perpindahan relief dengan benar",
+    "Merancang misi udara yang memenuhi kebutuhan stereo",
+    "Melakukan orientasi stereo dan mengukur tinggi dari paralaks",
+    "Menghasilkan ortofoto dan DEM dengan perangkat lunak fotogrametri",
+    "Memanfaatkan arsip historis untuk analisis multi-temporal"
+  ],
+  "finalCompetency": "Mahasiswa mampu menjalankan rantai fotogrametri dari perencanaan penerbangan hingga ortofoto dan DEM dengan akurasi yang dapat dipertanggungjawabkan."
+}

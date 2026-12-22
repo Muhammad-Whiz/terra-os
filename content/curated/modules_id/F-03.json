@@ -1,0 +1,348 @@
+{
+  "code": "F-03",
+  "title": "Spatial Databases (Basis Data Spasial)",
+  "nameId": "Basis Data Spasial",
+  "division": "GIS and Geospatial Technology",
+  "divisionId": "Sistem Informasi Geografis",
+  "level": "S1-S2 bridging",
+  "semester": "Typically Semester 4-5",
+  "credits": "3 SKS",
+  "descriptionId": "SIG yang serius berjalan di atas basis data. Mata kuliah ini menanamkan konsep basis data relasional, mencakup tabel, kunci, relasi, dan normalisasi hingga bentuk normal ketiga, serta dasar SQL dari SELECT dan JOIN hingga agregasi GROUP BY. Materi dilanjutkan dengan ekstensi spasial, terutama PostGIS dan SpatiaLite: tipe geometri, SRID, dan fungsi spasial inti seperti ST_Intersects, ST_Buffer, ST_Area, ST_Distance, serta spatial join. Kinerja dibahas melalui indeks R-tree dan GiST, rencana kueri, dan optimasi. Mahasiswa merancang skema geodatabase, menulis metadata ISO 19115, dan berlatih katalogisasi data. Sesi lanjutan membahas transaksi, locking, penyuntingan multi pengguna berbasis versi, peran keamanan, serta keterhubungan SIG dengan sistem korporat, dengan lab PostGIS mingguan yang mengonsolidasikan setiap konsep menjadi kebiasaan teknis.",
+  "deepIntroduction": "Selama bertahun-tahun data SIG hidup sebagai kumpulan berkas shapefile yang disalin antar komputer, dan akibatnya mutu, keamanan, serta konsistensi data sangat rentan. Basis data spasial menyelesaikan masalah ini dengan menyimpan geometri dan atribut dalam satu sistem manajemen basis data yang menegakkan integritas, menyediakan kueri deklaratif, dan melayani banyak pengguna sekaligus. Mahasiswa akan mempelajari model relasional sebagai fondasi: bagaimana entitas menjadi tabel, bagaimana kunci utama dan kunci asing mengikat relasi, dan bagaimana normalisasi mencegah anomali data. Di atas fondasi itu, ekstensi spasial seperti PostGIS menyuntikkan pemahaman geometri ke dalam mesin basis data sehingga pertanyaan seperti alasan wilayah yang bersinggungan dengan zona rawan dapat dijawab dengan satu kueri SQL.\n\nBagi Indonesia, keterampilan ini sangat strategis karena basis data nasional tumbuh cepat: statistik desa dari BPS dapat diikat dengan poligon batas desa dari BIG, metadata ISO 19115 diunggah ke katalog InaGeoportal, dan simpul JIGN menyajikan data sebagai layanan dari basis data yang sama. Lab mingguan menggunakan PostgreSQL/PostGIS dan QGIS DB Manager agar setiap konsep diuji langsung: mahasiswa menulis kueri atribut dan spasial, melakukan spatial join, membuat indeks GiST, membandingkan waktu kueri sebelum dan sesudah indeks, serta mengelola transaksi multi pengguna. Kompetensi yang terbentuk bukan hanya menjalankan perintah, melainkan merancang basis data yang aman, cepat, dan terdokumentasi untuk kebutuhan organisasi nyata.",
+  "objectivesId": [
+    "Merancang skema relasial ternormalisasi untuk data spasial",
+    "Menulis kueri SQL termasuk join dan agregasi",
+    "Menggunakan fungsi spasial PostGIS dan spatial join",
+    "Membuat dan mengevaluasi indeks spasial R-tree/GiST",
+    "Mendokumentasikan dataset spasial dengan metadata ISO 19115"
+  ],
+  "prerequisitesId": [
+    "Model Data Spasial (Spatial Data Models)",
+    "Pengantar Basis Data (Introduction to Databases)"
+  ],
+  "conceptsId": [
+    {"term": "Normalisasi", "en": "normalization", "def": "Proses menata atribut ke dalam tabel yang tidak redundan melalui bentuk normal, dengan bentuk normal ketiga sebagai standar praktis."},
+    {"term": "Kunci utama dan kunci asing", "en": "primary and foreign key", "def": "Kunci utama mengidentifikasi baris secara unik, sedangkan kunci asing menautkan baris antar tabel dan menegakkan integritas referensial."},
+    {"term": "Spatial join", "en": "spatial join", "def": "Operasi menggabungkan tabel berdasarkan hubungan spasial antar geometri, misalnya menautkan titik kepolangan dengan poligon wilayah tempatnya berada."},
+    {"term": "SRID", "en": "Spatial Reference Identifier", "def": "Pengenal sistem referensi spasial yang menyatakan datum dan proyeksi geometri, wajib benar agar fungsi spasial memberi hasil yang sah."},
+    {"term": "R-tree", "en": "R-tree", "def": "Struktur indeks hierarkis berbasis kotak batas yang mempercepat pencarian spasial dengan memangkas wilayah pemeriksaan."},
+    {"term": "Indeks GiST", "en": "GiST index", "def": "Kerangka indeks generalisasi di PostgreSQL yang menjadi mesin di balik indeks spasial PostGIS pada data geometri."},
+    {"term": "ST_Intersects", "en": "ST_Intersects", "def": "Fungsi spasial yang menguji apakah dua geometri berbagi bagian ruang yang sama, menjadi pertanyaan dasar dalam analisis tumpang susun."},
+    {"term": "Metadata ISO 19115", "en": "ISO 19115 metadata", "def": "Standar internasional untuk mendeskripsikan data geografis mencakup asal, mutu, referensi spasial, dan batasan penggunaan."},
+    {"term": "Transaksi", "en": "transaction", "def": "Unit kerja basis data yang dijamin atomik, konsisten, terisolasi, dan tahan gagal, sehingga penyuntingan bersama tidak saling merusak."},
+    {"term": "Geodatabase", "en": "geodatabase", "def": "Basis data yang menata geometri, atribut, aturan, dan metadata data spasial dalam satu kerangka yang dikelola sistematis."}
+  ],
+  "theoriesId": [
+    "Model relasional Codd: data disusun sebagai relasi dengan aljabar relasional yang menjamin kueri deklaratif dan integritas terstruktur.",
+    "Teori kueri spasial: pertanyaan geografis dinyatakan sebagai predikat atas geometri dan jarak, dievaluasi melalui filter kasar kotak batas lalu uji presisi.",
+    "Teori indeks R-tree: pengelompokan rekursif kotak batas memangkas ruang pencarian sehingga kueri spasial berjalan sublinear terhadap ukuran data.",
+    "Teori bentuk normal: normalisasi menghilangkan ketergantungan parsial dan transitif untuk mencegah anomali penyisipan, pembaruan, dan penghapusan."
+  ],
+  "applicationsId": [
+    "PostGIS sebagai backend SIG kota untuk layanan perizinan dan pelayanan ruang",
+    "Menyimpan statistik desa BPS lengkap dengan geometri untuk analisis wilayah",
+    "Layanan kueri bagi perencanaan daerah melalui API dari basis data yang sama",
+    "Katalog riset dengan metadata ISO 19115 yang terhubung ke InaGeoportal"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Mengikat statistik PODES dengan batas desa di PostGIS",
+      "location": "Analisis kampus dan kantor statistik daerah",
+      "detail": "Data Potensi Desa (PODES) dari BPS berupa tabel atribut per desa dapat dimuat ke PostgreSQL lalu dijoin spasial dengan poligon batas desa resmi dari BIG menggunakan spatial join. Hasilnya adalah peta tematik sosial-ekonomi yang siap dianalisis per wilayah. Latihan ini mengajarkan langsung nilai gabungan data statistik dan geometri resmi."
+    },
+    {
+      "title": "PostGIS sebagai basis backend layanan data kota",
+      "location": "Unit SIG pemerintah kota/kabupaten",
+      "detail": "Sejumlah unit pengelola data ruang di kota dan kabupaten membangun sistem informasi perizinan dan pelayanan ruang di atas PostgreSQL/PostGIS karena mendukung banyak pengguna, transaksi, dan riwayat. QGIS terhubung langsung sebagai editor, sementara aplikasi web menyajikan data melalui layanan. Kasus ini menunjukkan arsitektur basis data yang benar untuk institusi."
+    },
+    {
+      "title": "Metadata ISO 19115 pada katalog InaGeoportal",
+      "location": "Nasional, infrastruktur BIG",
+      "detail": "Setiap dataset yang terdaftar pada InaGeoportal dideskripsikan dengan metadata selaras ISO 19115 mencakup identitas, mutu, referensi spasial, dan distribusi. Mahasiswa berlatih menulis rekaman metadata untuk dataset sendiri agar dapat dicari dan dipercaya lintas lembaga. Latihan ini menghubungkan disiplin basis data dengan tata kelola data nasional."
+    },
+    {
+      "title": "Data OpenStreetMap Indonesia di PostGIS",
+      "location": "Komunitas OSM Indonesia dan aplikasi turunannya",
+      "detail": "Ekspor data OpenStreetMap untuk wilayah Indonesia lazim dimuat ke PostGIS melalui alat seperti osm2pgsql sehingga jalan, bangunan, dan fasilitas dapat dikueri SQL penuh. Aplikasi logistik dan pemetaan komunitas memakai susunan ini sebagai basis analisis. Contoh nyata dari pemakaian basis data spasial pada data terbuka skala besar."
+    }
+  ],
+  "internationalExample": "Basis data global OpenStreetMap disimpan dan dikelola pada PostgreSQL dengan PostGIS, melayani kueri dari jutaan kontributor dan konsumen data di seluruh dunia. Arsitektur ini membuktikan bahwa basis data spasial terbuka sanggup menangani beban masif sekaligus menjadi rujukan praktik nyata bagi perencanaan kapasitas sistem di banyak organisasi.",
+  "topics": [
+    {
+      "topic_id": "relational-database-concepts",
+      "titleId": "Konsep Basis Data Relasional",
+      "introId": "Fondasi basis data relasional menentukan mutu seluruh sistem informasi yang dibangun di atasnya.",
+      "subtopics": [
+        {
+          "id": "tables-rows-primary-and-foreign-keys",
+          "titleId": "Tabel, baris, kunci utama, dan kunci asing",
+          "explanationId": "Data relasional disusun dalam tabel dengan baris sebagai rekaman dan kolom sebagai atribut. Kunci utama mengidentifikasi baris secara unik, sedangkan kunci asing menautkan tabel dan menegakkan integritas referensial. Kombinasi ini mencegah baris yatim dan duplikasi identitas.",
+          "misconception": "Pemula sering menyimpan semua data dalam satu tabel lebar padahal relasi yang tertata justru menurunkan redundansi dan kesalahan."
+        },
+        {
+          "id": "one-to-many-and-many-to-many-relations",
+          "titleId": "Relasi satu-ke-banyak dan banyak-ke-banyak",
+          "explanationId": "Relasi satu-ke-banyak dinyatakan dengan kunci asing, misalnya satu kecamatan memiliki banyak desa. Relasi banyak-ke-banyak diselesaikan dengan tabel jembatan, misalnya parcela dan pemilik. Pemahaman relasi menentukan bentuk kueri dan laporan yang mungkin dibangun.",
+          "misconception": null
+        },
+        {
+          "id": "entity-relationship-diagrams",
+          "titleId": "Diagram hubungan entitas",
+          "explanationId": "Diagram hubungan entitas (ERD) memetakan entitas, atribut, dan relasi sebelum implementasi. ERD menjadi alat komunikasi antara perancang data, pengguna, dan pengembang. Desain yang baik pada tahap ini menghemat biaya besar di kemudian hari.",
+          "misconception": null
+        },
+        {
+          "id": "normalization-to-third-normal-form",
+          "titleId": "Normalisasi hingga bentuk normal ketiga",
+          "explanationId": "Normalisasi bertahap menghilangkan atribut berulang dan ketergantungan yang salah: bentuk normal pertama menuntut nilai atomik, kedua menghilangkan ketergantungan parsial pada kunci gabungan, ketiga menghilangkan ketergantungan transitif. Hasilnya tabel bersih dari anomali penyisipan, pembaruan, dan penghapusan. Praktiknya diterapkan pada tabel atribut wilayah yang nyata.",
+          "misconception": "Umum dianggap normalisasi hingga bentuk normal ketiga membuat sistem lambat, padahal desain yang benar umumnya mempercepat kueri dan menyelamatkan mutu data."
+        },
+        {
+          "id": "data-integrity-constraints",
+          "titleId": "Kendala integritas data",
+          "explanationId": "Kendala seperti NOT NULL, UNIQUE, CHECK, dan kunci asing menegakkan aturan bisnis di tingkat basis data. Dengan kendala, kesalahan entri tertahan sebelum masuk data. Pada data spasial, kendala juga mencakup jenis geometri yang sah dan rentang nilai seperti ketinggian.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "sql-fundamentals",
+      "titleId": "Dasar SQL",
+      "introId": "SQL adalah bahasa kueri standar yang menjadi alat kerja harian pengelola data spasial.",
+      "subtopics": [
+        {
+          "id": "select-where-order-by",
+          "titleId": "SELECT, WHERE, dan ORDER BY",
+          "explanationId": "SELECT memilih kolom, WHERE memfilter baris berdasar kondisi, dan ORDER BY mengurutkan hasil. Tiga klausa ini adalah vocabular dasar yang dipakai pada setiap kueri lanjutan. Mahasiswa berlatih pada tabel demografi nyata seperti data kecamatan.",
+          "misconception": "Kesalahan umum menulis kondisi WHERE pada kolom agregat padahal harus ditulis pada klausa HAVING setelah pengelompokan."
+        },
+        {
+          "id": "joins-across-tables",
+          "titleId": "JOIN antar tabel",
+          "explanationId": "JOIN menggabungkan baris dari dua tabel berdasar kunci yang cocok, dengan variasi inner, left, dan right yang menentukan baris mana yang dipertahankan. Penggunaan yang benar mencegah duplikasi baris dan kehilangan data senyap. Latihan dilakukan pada tabel statistik wilayah dan tabel master.",
+          "misconception": null
+        },
+        {
+          "id": "group-by-and-aggregate-functions",
+          "titleId": "GROUP BY dan fungsi agregat",
+          "explanationId": "GROUP BY mengelompokkan baris lalu fungsi agregat seperti COUNT, SUM, dan AVG merangkum tiap kelompok. Kombinasi ini menghasilkan ringkasan per wilayah seperti jumlah penduduk per kecamatan. Kelalaian menyebut kolom kelompok adalah sumber error klasik.",
+          "misconception": null
+        },
+        {
+          "id": "views-and-subqueries",
+          "titleId": "Views dan subquery",
+          "explanationId": "View menyimpan kueri sebagai objek bernama sehingga logika kompleks dapat dipakai ulang dengan aman. Subquery menempelkan kueri di dalam kueri untuk penyaringan bertingkat. Keduanya menata kueri panjang menjadi unit yang dapat diuji.",
+          "misconception": null
+        },
+        {
+          "id": "querying-census-attribute-tables",
+          "titleId": "Mengkueri tabel atribut sensus",
+          "explanationId": "Tabel statistik seperti hasil sensus dan PODES menjadi objek latihan karena kaya dimensi wilayah, waktu, dan topik. Mahasiswa menyusun kueri bertingkat dari daftar, ringkasan, hingga pebandingan antar tahun. Keterampilan ini langsung dipakai saat membangun peta tematik dari data statistik resmi.",
+          "misconception": "Sering dianggap kueri statistik sama dengan pembacaan angka manual, padahal SQL memungkinkan ringkasan ribuan wilayah seketika tanpa kesalahan ketik."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatial-extensions",
+      "titleId": "Ekstensi Spasial",
+      "introId": "Ekstensi spasial mengubah basis data biasa menjadi mesin analisis geografis.",
+      "subtopics": [
+        {
+          "id": "postgis-and-spatialite-architecture",
+          "titleId": "Arsitektur PostGIS dan SpatiaLite",
+          "explanationId": "PostGIS adalah ekstensi PostgreSQL yang menambah tipe geometri, fungsi spasial, dan indeks, sementara SpatiaLite membawa kemampuan serupa ke SQLite untuk kebutuhan ringan dan portabel. Keduanya mengikuti standar OGC sehingga keterampilan mudah dipindahkan. Pilihan antara keduanya mengikuti skala proyek dan lingkungan kerja.",
+          "misconception": "Umum menganggap SpatiaLite pengganti penuh PostGIS padahal keduanya menempati posisi berbeda pada skala dan kebutuhan multi pengguna."
+        },
+        {
+          "id": "geometry-types-and-srids",
+          "titleId": "Tipe geometri dan SRID",
+          "explanationId": "Tipe geometri mencakup point, linestring, polygon hingga koleksi dan multipolygon, masing-masing dengan aturan validitas. SRID menyatakan sistem referensi dan wajib konsisten antar tabel yang dibandingkan. Fungsi transformasi seperti ST_Transform menangani konversi antar SRID dengan benar.",
+          "misconception": "Kesalahan klasik adalah menghitung jarak pada geometri dengan proyeksi geografis (derajat) sehingga hasil tidak bermakna; seharusnya memakai geometri meter atau fungsi geodetik."
+        },
+        {
+          "id": "creating-spatial-tables",
+          "titleId": "Membuat tabel spasial",
+          "explanationId": "Tabel spasial dibuat dengan kolom geometri bertipe dan SRID tertentu, ditambah kendala integritas atribut. Register geometri pada metadata ekstensi mengikat tabel ke sistem referensi. Praktik yang baik menetapkan notasi dan presisi sejak awal.",
+          "misconception": null
+        },
+        {
+          "id": "loading-shapefiles-and-geojson",
+          "titleId": "Memuat shapefile dan GeoJSON",
+          "explanationId": "Alat seperti shp2pgsql dan DB Manager QGIS memuat shapefile ke tabel spasial, sedangkan GeoJSON dapat diimpor langsung. Pemuatan yang benar menetapkan SRID tujuan, charset, dan skema atribut. Langkah ini adalah gerbang masuk seluruh data eksternal ke basis data organisasi.",
+          "misconception": null
+        },
+        {
+          "id": "desktop-connection-via-qgis",
+          "titleId": "Koneksi desktop via QGIS",
+          "explanationId": "QGIS menyambung ke PostgreSQL/PostGIS atau SpatiaLite melalui panel browser dan DB Manager sehingga lapisan basis data muncul seperti lapisan berkas biasa. Penyuntingan dilakukan langsung pada basis data dengan kontrol versi dan transaksi. Pola kerja ini menghilangkan salin-tempel berkas antar komputer.",
+          "misconception": "Sering dianggap QGIS mengunduh dan menyalin data saat koneksi padahal lapisan tetap hidup di basis data dan ditampilkan secara langsung."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatial-functions",
+      "titleId": "Fungsi Spasial",
+      "introId": "Fungsi spasial SQL adalah kotak peralatan analisis yang dieksekusi di sisi data, bukan di desktop.",
+      "subtopics": [
+        {
+          "id": "st-intersects-st-within-st-contains",
+          "titleId": "ST_Intersects, ST_Within, ST_Contains",
+          "explanationId": "Fungsi predikat menjawab hubungan antar geometri: intersects menyatakan berbagi ruang, within menyatakan geometri berada di dalam geometri lain, dan contains kebalikannya. Ketepatan memilih predikat menentukan benar-salahnya hasil seleksi. Latihan memakai kasus titik fasilitas di dalam poligon kawasan.",
+          "misconception": "Umum mencampuradukkan within dan intersects padahal perbedaannya mengubah jumlah baris hasil secara signifikan pada data nyata."
+        },
+        {
+          "id": "st-buffer-and-st-distance",
+          "titleId": "ST_Buffer dan ST_Distance",
+          "explanationId": "ST_Buffer membuat zona radius di sekitar fitur, misalnya 500 meter di sekitar sungai untuk kawasan sempadan, sedangkan ST_Distance menghitung jarak terdekat antar geometri. Keduanya inti analisis kedekatan dan penetrasi layanan. Perhatian pada unit jarak adalah keharusan mutlak.",
+          "misconception": null
+        },
+        {
+          "id": "st-area-and-st-length",
+          "titleId": "ST_Area dan ST_Length",
+          "explanationId": "ST_Area menghitung luas poligon dan ST_Length menghitung panjang garis dalam unit SRID. Hasil hanya bermakna bila geometri berada pada proyeksi yang terkalibrasi jarak. Kedua fungsi menjadi tulang punggung laporan seperti luas lahan per penggunaan.",
+          "misconception": "Kesalahan umum menghitung luas pada proyeksi geografis sehingga hasil keliru; harus transformasi ke proyeksi meter terlebih dahulu."
+        },
+        {
+          "id": "spatial-joins",
+          "titleId": "Spatial join",
+          "explanationId": "Spatial join menggabungkan atribut dua tabel berdasar relasi spasial, misalnya menempelkan nama kelurahan ke setiap titik kasus. Implementasi PostGIS menyediakan penggabungan efisien dengan indeks dan agregasi seperti COUNT di dalam GROUP BY. Ini adalah operasi yang paling sering dipakai pada pekerjaan lapangan ke kantor.",
+          "misconception": null
+        },
+        {
+          "id": "geometry-construction-and-validation",
+          "titleId": "Konstruksi dan validasi geometri",
+          "explanationId": "Geometri dapat dibangun dari teks WKT, dari titik koordinat, atau hasil operasi seperti persimpangan. Fungsi validasi seperti ST_IsValid dan ST_MakeValid memperbaiki poligon bengkok seperti bowtie. Data yang valid adalah prasyarat fungsi spasial lain berjalan benar.",
+          "misconception": "Sering dianggap geometri hasil impor pasti valid, padahal data lapangan sering memuat poligon bengkok yang diam-diam merusak analisis."
+        }
+      ]
+    },
+    {
+      "topic_id": "spatial-indexing-and-performance",
+      "titleId": "Indeks Spasial dan Kinerja",
+      "introId": "Basis data besar menuntut pemahaman indeks dan rencana kueri agar layanan tetap responsif.",
+      "subtopics": [
+        {
+          "id": "r-tree-structure-and-logic",
+          "titleId": "Struktur dan logika R-tree",
+          "explanationId": "R-tree mengelompokkan kotak batas objek secara hierarkis sehingga kueri spasial hanya memeriksa cabang yang mungkin bersinggungan. Logika filter kasar lalu uji presisi menjelaskan mengapa indeks memangkas pekerjaan raksasa. Pemahaman struktur ini membantu menafsirkan perilaku kueri nyata.",
+          "misconception": "Umum mengira indeks mempercepat semua kueri, padahal manfaat terbesar ada pada kueri selektif spasial dan atribut yang terindeks."
+        },
+        {
+          "id": "gist-indexes-in-postgresql",
+          "titleId": "Indeks GiST di PostgreSQL",
+          "explanationId": "GiST adalah kerangka indeks generalisasi yang di PostGIS dipakai untuk membangun indeks pada kolom geometri. Membuat indeks dengan CREATE INDEX USING GIST adalah langkah standar setelah memuat data besar. Statistik tabel perlu diperbarui agar perencana kueri memanfaatkan indeks.",
+          "misconception": null
+        },
+        {
+          "id": "explain-and-query-plans",
+          "titleId": "EXPLAIN dan rencana kueri",
+          "explanationId": "Perintah EXPLAIN menampilkan rencana eksekusi: bagian yang memindai tabel, bagian yang memakai indeks, dan estimasi biaya. Membaca rencana adalah keterampilan diagnostik utama untuk melambatnya layanan. Mahasiswa dilatih membandingkan rencana sebelum dan sesudah indeks.",
+          "misconception": null
+        },
+        {
+          "id": "query-optimization-strategies",
+          "titleId": "Strategi optimasi kueri",
+          "explanationId": "Strategi mencakup indeks yang tepat, pembatasan kolom yang diambil, filter awal yang selektif, dan penghindaran fungsi non-SARGable pada kolom terindeks. Penataan data seperti partisi tabel besar juga berkontribusi. Optimasi dilakukan terukur, bukan berdasarkan dugaan.",
+          "misconception": "Kesalahan umum menambah indeks tanpa dasar hingga memperlambat penyisipan; setiap indeks adalah biaya pada operasi tulis."
+        },
+        {
+          "id": "measuring-query-performance",
+          "titleId": "Mengukur kinerja kueri",
+          "explanationId": "Kinerja diukur dengan waktu eksekusi nyata, jumlah baris diproses, dan sumber daya yang dipakai, disertai pengulangan yang adil. Perbandingan sebelum dan sesudah perbaikan dituliskan sebagai bukti. Kebiasaan mengukur melatih keputusan teknis berbasis data.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "design-metadata-and-multi-user-practice",
+      "titleId": "Desain, Metadata, dan Praktik Multi Pengguna",
+      "introId": "Topik penutup menaungi desain institusional: skema, metadata, keamanan, dan penyuntingan bersama.",
+      "subtopics": [
+        {
+          "id": "geodatabase-schema-design",
+          "titleId": "Desain skema geodatabase",
+          "explanationId": "Desain skema menetapkan tabel, kolom geometri, kendala, domain nilai, dan relasi sebelum data mengalir masuk. Skema yang baik menegakkan standar klasifikasi dan memudahkan migrasi. Dokumen desain menjadi kontrak antara pengelola data dan pengguna.",
+          "misconception": "Umum mengubah skema sewaktu-waktu tanpa catatan versi sehingga aplikasi dan laporan lama rusak diam-diam."
+        },
+        {
+          "id": "iso-19115-metadata-and-catalogs",
+          "titleId": "Metadata ISO 19115 dan katalog",
+          "explanationId": "Rekaman metadata ISO 19115 mendeskripsikan dataset secara lengkap sehingga dapat dicari, dinilai, dan dipercaya. Katalog seperti InaGeoportal menyimpan rekaman tersebut dan menyediakan pencarian tematik maupun wilayah. Menulis metadata adalah kewajiban profesional, bukan pelengkap.",
+          "misconception": null
+        },
+        {
+          "id": "transactions-locking-versioned-editing",
+          "titleId": "Transaksi, locking, dan penyuntingan berbasis versi",
+          "explanationId": "Transaksi menjamin serangkaian suntingan diterapkan utuh atau dibatalkan seluruhnya, sementara mekanisme locking mencegah dua petugas menimpa data satu sama lain. Penyuntingan berbasis versi memungkinkan cabang kerja yang digabung setelah ditinjau. Ketiganya menjaga mutu pada tim besar.",
+          "misconception": "Sering dianggap edit bersama sepele, padahal tanpa transaksi dan versi konflik penyuntingan menghasilkan data korup yang sulit ditelusuri."
+        },
+        {
+          "id": "roles-and-database-security",
+          "titleId": "Peran dan keamanan basis data",
+          "explanationId": "Peran mengatur siapa boleh membaca, menyunting, atau menghapus, dengan prinsip hak seminimal mungkin. Penyalinan cadangan terjadwal dan pencatatan aktivitas melengkapi keamanan. Data seperti batas wilayah dan informasi individu menuntut kehati-hatian tambahan.",
+          "misconception": null
+        },
+        {
+          "id": "linking-gis-with-enterprise-systems",
+          "titleId": "Menautkan SIG dengan sistem korporat",
+          "explanationId": "Basis data spasial dapat beroperasi bersama sistem keuangan, perizinan, dan administrasi melalui kunci bersama, tampilan, dan sinkronisasi. Keterhubungan ini mengubah peta dari produk akhir menjadi bagian alur kerja organisasi. Contoh umum adalah status permit yang tampil langsung pada peta layanan publik.",
+          "misconception": "Umum menganggap SIG sistem terpisah padahal nilai terbesar muncul saat data spasial mengalir di dalam sistem informasi inti organisasi."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Latihan SQL pada tabel demografi",
+      "task": "Muat tabel statistik kecamatan yang diberikan ke PostgreSQL, tulis minimal lima kueri: penyaringan kondisi, join dengan tabel master wilayah, agregasi GROUP BY per provinsi, subquery untuk peringkat, dan view bernama untuk laporan bulanan. Serahkan berkas skrip SQL beserta hasil eksekusi."
+    },
+    {
+      "title": "Spatial join titik dalam poligon",
+      "task": "Di PostGIS, lakukan spatial join antara dataset titik fasilitas dan poligon batas desa resmi, gunakan ST_Within dan indeks GiST, hitung jumlah fasilitas per desa dengan GROUP BY, lalu tampilkan hasilnya sebagai lapisan tematik di QGIS dan jelaskan perbedaan waktu kueri dengan dan tanpa indeks."
+    },
+    {
+      "title": "Kueri pemilihan lokasi buffer-intersect",
+      "task": "Rancang kueri SQL untuk menemukan poligon lahan yang: berjarak lebih dari 200 meter dari sungai namun dalam 1000 meter dari jalan utama. Gunakan ST_Buffer, ST_Distance, dan ST_Intersects dalam satu kueri terstruktur, dokumentasikan alasan setiap predikat, dan laporkan jumlah serta luas hasil."
+    },
+    {
+      "title": "Indeks dan pengukuran waktu kueri",
+      "task": "Pada dataset besar yang disediakan, ukur waktu kueri spasial tanpa indeks, buat indeks GiST, jalankan ANALYZE, dan ukur ulang; salin rencana EXPLAIN sebelum dan sesudah, lalu tulis satu halaman analisis faktor yang menyebabkan percepatan."
+    }
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan kunci utama dan kunci asing serta bagaimana normalisasi hingga bentuk normal ketiga mencegah anomali data.", "type": "esai"},
+    {"q": "Apa fungsi SRID pada kolom geometri dan apa risiko menghitung ST_Distance pada geometri proyeksi geografis?", "type": "konsep"},
+    {"q": "Bandingkan ST_Within dan ST_Intersects serta berikan contoh kasus di mana keduanya memberi hasil berbeda.", "type": "konsep"},
+    {"q": "Kueri pemindaian 1.000.000 baris selesai dalam 20 detik; setelah indeks R-tree hanya 2.000 baris dipindai dan selesai dalam 0,5 detik. Berapa percepatan dalam kali lipat?", "type": "numerik"},
+    {"q": "Uraikan langkah menulis metadata ISO 19115 untuk satu dataset wilayah Anda dan hubungkan dengan katalog InaGeoportal.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menyimpan seluruh data dalam satu tabel lebar tanpa normalisasi sehingga redundansi dan anomali menumpuk.",
+    "Menghitung jarak atau luas pada geometri dengan SRID derajat sehingga hasil tidak bermakna.",
+    "Lupa membuat indeks GiST dan ANALYZE setelah memuat data besar sehingga layanan lambat.",
+    "Menganggap fungsi WITHIN dan INTERSECTS sama padahal hasil seleksinya berbeda signifikan.",
+    "Membiarkan penyuntingan bersama tanpa transaksi dan versi sehingga konflik menimpa data sah."
+  ],
+  "conceptualSummary": "Basis data spasial menyatukan disiplin relasional dan geografis: model relasional menyatakan struktur dan integritas, ekstensi spasial menyuntikkan geometri dan predikat geografis, sedangkan indeks dan rencana kueri menjamin kinerja pada skala nyata. SQL menjadi bahasa kerja yang sama dari kueri atribut sederhana hingga analisis buffer dan spatial join yang kompleks. Praktik institusional seperti desain skema, metadata ISO 19115, transaksi multi pengguna, dan keterhubungan sistem korporat mengubah basis data dari penyimpan menjadi tulang punggung layanan. Di Indonesia, susunan ini menopang penggabungan data statistik resmi dengan geometri batas wilayah serta partisipasi pada katalog nasional. Mahasiswa yang menguasai materi ini siap menjadi pengelola data geospasial yang andal di organisasi mana pun.",
+  "textbooks": [
+    "Obe, R. O., & Hsu, L. S. (2015). PostGIS in Action (2nd ed.). Manning Publications.",
+    "Shekhar, S., & Chawla, S. (2003). Spatial Databases: A Tour. Prentice Hall.",
+    "Rigaux, P., Scholl, M., & Voisard, A. (2002). Spatial Databases with Application to GIS. Morgan Kaufmann.",
+    "Yeung, A. K. W., & Hall, G. B. (2007). Spatial Database Systems: Design, Implementation and Project Management. Springer.",
+    "Longley, P. A., et al. (2015). Geographic Information Science and Systems (4th ed.). Wiley."
+  ],
+  "software": [
+    "PostgreSQL/PostGIS",
+    "SpatiaLite",
+    "QGIS DB Manager",
+    "pgAdmin"
+  ],
+  "competenciesId": [
+    "Menulis SQL untuk kueri atribut dan spasial",
+    "Mengelola basis data PostGIS",
+    "Menyetel kueri dengan indeks spasial",
+    "Merancang skema geodatabase yang terdokumentasi",
+    "Mengelola data spasial multi pengguna dengan aman"
+  ],
+  "finalCompetency": "Mahasiswa mampu merancang, mengelola, dan menyetel basis data spasial yang aman, cepat, dan terdokumentasi sebagai backend sistem informasi geografis organisasi."
+}

@@ -1,0 +1,157 @@
+{
+ "code": "D-08",
+ "title": "Seismology (Seismologi)",
+ "nameId": "Seismologi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 6-7",
+ "credits": "3 SKS",
+ "descriptionId": "Seismologi mengkaji fisika gempa bumi, perambatan gelombang seismik, dan bahaya seismotektonik. Mata kuliah ini membahas teori rebound elastis dan perengkahan sesar, gelombang badan dan gelombang permukaan, serta instrumen dan jaringan seismik yang merekamnya. Mahasiswa membedakan skala magnitudo (magnitudo lokal Richter dan momen seismik) dari skala intensitas, termasuk Modified Mercalli yang dipakai dalam praktik Indonesia (MMI-56), serta mempelajari lokasi gempa dan dasar mekanisme fokus. Segmen regional menganalisis bahaya seismik Indonesia: megathrust Sumatra dengan gempa besar 2004-2010, gempa sesar dangkal di Jawa seperti Cianjur 2022 dan Yogyakarta 2006, serta sistem strike-slip Palu-Koro yang pada 2018 memicu likuefaksi bencana. Mata kuliah menghubungkan seismologi dengan rekayasa melalui efek lokasi, respons bangunan, mikrozonasi seismik, dan peringatan dini tsunami dalam kerangka InaTEWS.",
+ "deepIntroduction": "Seismologi adalah ilmu yang paling dekat dengan keselamatan publik di negara seperti Indonesia: hampir seluruh wilayah kami berada dalam zona seismogenik aktif, dari megathrust Jawa-Sumatra hingga sesar dangkal yang menembus kota. Mata kuliah ini membangun pemahaman dari dua arah. Pertama, fisika sumber gempa: akumulasi tegangan, perilaku gesek sesar, teori rebound elastis Reid, momen seismik, dan deret gempa susulan. Kedua, fisika perambatan: gelombang P dan S, gelombang permukaan Rayleigh dan Love, dispersi, atenuasi, serta kurva waktu tempuh yang mengungkap struktur interior bumi. Mahasiswa belajar menggunakan instrumen, menentukan lokasi gempa, membaca mekanisme fokus, dan membaca katalog internasional dengan kritis.\n\nBagian penerapan menempatkan seluruh teori pada kasus nyata Indonesia: rangkaian gempa megathrust Sumatra 2004 hingga 2010 yang mencakup bencana tsunami Aceh; gempa sesar dangkal Yogyakarta 2006 dan Cianjur 2022 yang menunjukkan bahaya sesar lokal; dan gempa Palu-Koro 2018 yang menghadirkan likuefaksi paling merusak dalam sejarah modern Indonesia. Mahasiswa juga belajar jembatan menuju rekayasa: efek lokasi yang mengamplifikasi getaran, respons bangunan, mikrozonasi seismik kota, dukungan kode bangunan SNI 1726, serta operasi peringatan dini InaTEWS dan pembandingnya di Jepang. Hasil akhirnya adalah kemampuan menganalisis bahaya gempa secara kuantitatif sekaligus mengkomunikasikannya untuk mitigasi.",
+ "objectivesId": [
+  "Menjelaskan fisika sumber gempa dan perilaku perambatan gelombang seismik.",
+  "Menentukan lokasi gempa dan membedakan magnitudo dari intensitas beserta penggunaannya.",
+  "Menafsirkan mekanisme fokus (beachball) dan katalog gempa bumi.",
+  "Menganalisis kasus bahaya seismik Indonesia dari megathrust, sesar dangkal, hingga likuefaksi.",
+  "Menghubungkan seismologi dengan respons bangunan, mikrozonasi, dan sistem peringatan dini."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Tektonik Lempeng dan Geodinamika (D-05)",
+  "Fisika: gelombang dan mekanika"
+ ],
+ "conceptsId": [
+  {"term": "Rebound elastis", "en": "elastic rebound", "def": "Teori Reid yang menjelaskan gempa sebagai pelepasan energi elastis yang terakumulasi di batuan sekitar sesar saat sesar meluncur mendadak."},
+  {"term": "Momen seismik", "en": "seismic moment", "def": "Ukuran fisik kekuatan sumber gempa berupa produk kekakuan batuan, luas perengkahan, dan rata-rata slip; dasar skala magnitudo momen (Mw)."},
+  {"term": "Gelombang P dan S", "en": "P wave and S wave", "def": "Gelombang badan seismik; P adalah kompresional tercepat yang dapat menembus cairan, S adalah geseran yang lebih lambat dan tidak menembus cairan."},
+  {"term": "Magnitudo", "en": "magnitude", "def": "Ukuran energi sumber gempa yang objektif, dari ML Richter hingga Mw momen seismik yang baku untuk gempa besar."},
+  {"term": "Intensitas (MMI)", "en": "intensity (MMI)", "def": "Ukuran tingkat guncangan yang dirasakan di suatu tempat berdasarkan kerusakan dan persepsi, pada skala Modified Mercalli yang dipakai Indonesia (MMI-56)."},
+  {"term": "Mekanisme fokus", "en": "focal mechanism", "def": "Deskripsi geometri sesar dan arah gerak sumber gempa yang disajikan sebagai diagram beachball."},
+  {"term": "Megathrust", "en": "megathrust", "def": "Bidang subduksi besar pada batas konvergen yang mampu menghasilkan gempa raksasa dan tsunami."},
+  {"term": "Likuefaksi", "en": "liquefaction", "def": "Perubahan tanah lembut berair menjadi seperti cairan akibat guncangan, menyebabkan bangunan tenggelam dan bergeser."},
+  {"term": "Amplifikasi lokasi", "en": "site amplification", "def": "Penguatan guncangan pada tanah lunak atau lembah sedimen dibanding tanah keras, kendali utama kerusakan lokal."},
+  {"term": "InaTEWS", "en": "Indonesian Tsunami Early Warning System", "def": "Sistem peringatan dini tsunami Indonesia yang dioperasikan BMKG dengan jaringan seismometer, buoy, tide gauge, dan pemodelan."},
+  {"term": "Paleoseismologi", "en": "paleoseismology", "def": "Studi gempa prasejarah melalui jejak geologi seperti parit sesar dan offset stratigrafi untuk menaksir periode ulang gempa."}
+ ],
+ "theoriesId": [
+  "Teori rebound elastis (Reid): gempa terjadi ketika tegangan elastis yang menumpuk di sekitar sesar melampaui kekuatan gesek dan dilepas dalam perengkahan mendadak.",
+  "Teori sumber dan tensor momen seismik: menggambarkan sumber gempa sebagai pasangan gaya ganda (double couple) yang memancarkan energi secara terarah sesuai geometri sesar.",
+  "Hukum frekuensi-magnitudo Gutenberg-Richter: jumlah gempa menurun logaritmik seiring naiknya magnitudo, dasar statistik bahaya seismik.",
+  "Hukum peluruhan gempa susulan Omori: laju gempa susulan menurun sebanding dengan inversi waktu sejak gempa utama, dasar penilaian risiko pasca-gempa."
+ ],
+ "applicationsId": [
+  "Mikrozonasi seismik untuk kota-kota Indonesia seperti Jakarta, Padang, dan Palu.",
+  "Dukungan kode bangunan tahan gempa SNI 1726 berbasis peta bahaya nasional.",
+  "Operasi peringatan dini gempa dan tsunami BMKG.",
+  "Penilaian kerusakan pasca-gempa untuk tanggap darurat."
+ ],
+ "indonesiaExamples": [
+  {"title": "Rangkaian megathrust Sumatra 2004-2010", "location": "Aceh, Nias, Bengkulu, dan Mentawai", "detail": "Gempa Aceh-Andaman 2004 dengan tsunami besar menjadi peristiwa pembuka serangkaian gempa megathrust yang diikuti Nias 2005, Bengkulu 2007, dan Mentawai 2010. Rangkaian ini mengubah kebijakan mitigasi nasional dan melahirkan InaTEWS serta peta bahaya megathrust yang menjadi rujukan kelas kuliah ini."},
+  {"title": "Gempa sesar dangkal Jawa: Yogyakarta 2006 dan Cianjur 2022", "location": "Yogyakarta (Sesar Opak) dan Cianjur, Jawa Barat", "detail": "Gempa Yogyakarta 2006 M6.3 dikaitkan dengan sesar Opak dangkal dan merusak ribuan bangunan, sedangkan gempa Cianjur 2022 M5.6 yang dangkal dan dekat pemukiman menimbulkan korban jiwa besar meski magnitudonya tidak ekstrem. Kedua kasus menunjukkan bahwa kedalaman, jarak, dan kualitas bangunan sering lebih menentukan daripada angka magnitudo."},
+  {"title": "Gempa Palu-Koro 2018 dan bencana likuefaksi", "location": "Palu dan Donggala, Sulawesi Tengah", "detail": "Gempa strike-slip M7.4 pada Patahan Palu-Koro memicu gelombang tsunami kecil di Teluk Palu dan likuefaksi masif di Petobo, Balaroa, dan Jono Oge yang menelan ribuan korban. Kasus ini menjadi studi utama interaksi sesar, tanah lembut, dan tata ruang kota."},
+  {"title": "InaTEWS dan mikrozonasi seismik", "location": "BMKG Jakarta dan kota-kota besar Indonesia", "detail": "InaTEWS menggabungkan deteksi cepat gempa, jaringan tide gauge dan buoy, serta pemodelan tsunami untuk memberi peringatan dini pesisir Indonesia. Pengalaman InaTEWS memperlihatkan pentingnya integrasi seismologi, oseanografi, dan diseminasi publik dalam mitigasi."}
+ ],
+ "internationalExample": "Jepang mengoperasikan sistem peringatan dini gempa bumi nasional (Earthquake Early Warning) yang memanfaatkan deteksi gelombang P untuk memberi peringatan beberapa detik hingga puluhan detik sebelum gelombang S tiba, dan sistem serupa diterapkan di Meksiko. Pengalaman Tohoku 2011 menunjukkan kekuatan sekaligus keterbatasan peringatan dini menghadapi gempa raksasa, pembanding penting untuk InaTEWS.",
+ "topics": [
+  {"topic_id": "D-08-T01", "titleId": "Fisika Gempa Bumi", "introId": "Topik pembuka menjelaskan mengapa dan bagaimana gempa terjadi. Mahasiswa memahami akumulasi tegangan, gesekan sesar, dan pelepasan energi.",
+   "subtopics": [
+    {"id": "D-08-T01-S01", "titleId": "Teori rebound elastis", "explanationId": "Teori Reid menjelaskan gempa sebagai pelepasan regangan elastis yang terakumulasi di batuan sekitar sesar, dibuktikan dari offset triangulasi pasca-gempa San Francisco 1906. Konsep ini menjadi fondasi fisika sumber gempa.", "misconception": "Kesalahan umum adalah membayangkan sesar selalu menggelincir perlahan, padahal banyak sesar terkunci oleh gesekan dan hanya melepas energi dalam peristiwa gempa yang memengaruhi kedua sisi sekaligus."},
+    {"id": "D-08-T01-S02", "titleId": "Gesekan sesar dan perilaku stick-slip", "explanationId": "Perilaku stick-slip berarti sesar menahan geseran lalu meluncur mendadak; laju gerak dan kondisi mineral menentukan apakah sesar aseismik atau seismogenik. Segmen sesar yang mengunci menjadi sumber gempa besar.", "misconception": null},
+    {"id": "D-08-T01-S03", "titleId": "Akumulasi tegangan dan perengkahan", "explanationId": "Tegangan menumpuk selama puluhan hingga ratusan tahun lalu dilepaskan dalam perengkahan yang merambat dengan kecepatan mendekati kecepatan gelombang S. Perambatan perengkahan menentukan durasi dan distribusi getaran.", "misconception": null},
+    {"id": "D-08-T01-S04", "titleId": "Momen seismik dan slip", "explanationId": "Momen seismik menghubungkan luas bidang sesar, slip rata-rata, dan kekakuan batuan, memberi ukuran energi yang konsisten untuk gempa kecil hingga raksasa. Dari momen inilah Mw dihitung.", "misconception": null},
+    {"id": "D-08-T01-S05", "titleId": "Deret gempa susulan dan hukum Omori", "explanationId": "Gempa utama menurunkan tegangan di sekitarnya dan memicu gempa susulan yang lajunya menurun mengikuti hukum Omori. Pemahaman ini penting untuk perencanaan tanggap darurat dan penilaian risiko pasca-gempa.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T02", "titleId": "Gelombang Seismik", "introId": "Topik ini membahas jenis gelombang seismik dan perambatannya. Mahasiswa menghubungkan sifat gelombang dengan struktur interior bumi.",
+   "subtopics": [
+    {"id": "D-08-T02-S01", "titleId": "Gelombang badan P dan S", "explanationId": "Gelombang P kompresional tercepat dan menembus cairan, gelombang S geser lebih lambat dan terhenti pada cairan; perbedaan waktu datangnya menjadi dasar penentuan lokasi gempa. Sifat ini juga membuktikan inti bumi berupa cairan.", "misconception": null},
+    {"id": "D-08-T02-S02", "titleId": "Gelombang permukaan: Rayleigh dan Love", "explanationId": "Gelombang Rayleigh bergulir secara retrogradi dan Love bergeser lateral, keduanya merambat di permukaan dengan amplitudo besar sehingga paling merusak bangunan. Rekaman permukaan juga dipakai untuk penentuan struktur kerak.", "misconception": null},
+    {"id": "D-08-T02-S03", "titleId": "Dispersi dan atenuasi", "explanationId": "Dispersi menyebabkan gelombang panjang tiba lebih dulu di jarak jauh, sedangkan atenuasi melemahkan amplitudo karena perambatan geometrik dan gesekan internal. Keduanya menentukan desain jaringan dan interpretasi rekaman.", "misconception": null},
+    {"id": "D-08-T02-S04", "titleId": "Jalur gelombang dan kurva waktu tempuh", "explanationId": "Kurva waktu tempuh (travel-time curve) menyusun waktu kedatangan fasa gelombang terhadap jarak, menjadi peta kerja penentuan lokasi gempa. Kurva ini dibangun dari jutaan pengamatan global.", "misconception": null},
+    {"id": "D-08-T02-S05", "titleId": "Struktur interior dari seismologi", "explanationId": "Bayang-bayang gelombang S, refleksi, dan refraksi mengungkap inti luar cairan, inti dalam padat, dan diskontinuitas mantel. Seismologi adalah satu-satunya alat yang melihat interior bumi secara langsung.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T03", "titleId": "Magnitudo dan Intensitas", "introId": "Topik ini menegaskan perbedaan dua ukuran gempa yang sering tertukar: magnitudo sebagai energi sumber dan intensitas sebagai guncangan yang dirasakan.",
+   "subtopics": [
+    {"id": "D-08-T03-S01", "titleId": "Magnitudo lokal Richter (ML)", "explanationId": "ML mengukur amplitudo maksimum pada seismograf lokal dikoreksi jarak, praktis namun jenuh pada gempa besar. Skala ini tetap dipakai untuk gempa regional moderat.", "misconception": null},
+    {"id": "D-08-T03-S02", "titleId": "Magnitudo momen (Mw)", "explanationId": "Mw dihitung dari momen seismik sehingga tidak jenuh dan konsisten lintas seismograf; gempa besar internasional selalu dilaporkan dalam Mw. Perbedaan ML dan Mw pada gempa besar dapat mencapai satu unit atau lebih.", "misconception": "Kesalahan umum adalah memperlakukan magnitudo sebagai skala sederhana yang linier, padahal tiap tambahan satu unit Mw berarti perengkahan dan energi yang jauh lebih besar, bukan sekadar angka yang naik satu."},
+    {"id": "D-08-T03-S03", "titleId": "Intensitas Modified Mercalli (MMI)", "explanationId": "MMI menilai guncangan dari I hingga XII berdasarkan kerusakan dan persepsi manusia, bervariasi menurut lokasi meski satu gempa. Peta isoseismal menjadi data penting untuk mitigasi.", "misconception": null},
+    {"id": "D-08-T03-S04", "titleId": "Praktik intensitas Indonesia (MMI-56)", "explanationId": "Indonesia menerapkan versi MMI-56 dalam laporan BMKG dan penilaian pasca-gempa. Latihan penetapan intensitas dari laporan kerusakan melatih konsistensi penilai.", "misconception": null},
+    {"id": "D-08-T03-S05", "titleId": "Relasi magnitudo-intensitas", "explanationId": "Intensitas maksimum berkaitan dengan magnitudo, kedalaman, dan jarak, tetapi dimodifikasi efek lokasi. Relasi empiris digunakan untuk estimasi kerusakan cepat (shake map) ketika data terbatas.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T04", "titleId": "Instrumen dan Jaringan", "introId": "Topik ini memperkenalkan perangkat keras seismologi. Mahasiswa memahami desain seismometer, jaringan, dan cara lokasi gempa dihitung.",
+   "subtopics": [
+    {"id": "D-08-T04-S01", "titleId": "Desain seismometer dan seismograf", "explanationId": "Seismometer modern mengukur gerak tanah melalui massa digantung dan transduser, kemudian seismograf merekamnya secara digital. Pemahaman respons instrumen penting agar amplitudo tidak salah baca.", "misconception": null},
+    {"id": "D-08-T04-S02", "titleId": "Susunan broadband dan strong-motion", "explanationId": "Stasiun broadband menangkap sinyal lebar frekuensi untuk penelitian sumber, sementara accelerometer strong-motion dipasang di bangunan untuk rekaman guncangan kuat. Kombinasi keduanya mengisi kebutuhan sains dan rekayasa.", "misconception": null},
+    {"id": "D-08-T04-S03", "titleId": "Metode penentuan lokasi gempa", "explanationId": "Lokasi gempa dihitung dari waktu datang gelombang di beberapa stasiun melalui inversi nonlinear dengan model kecepatan. Ketelitian lokasi bergantung pada kepadatan stasiun dan kualitas model kerak.", "misconception": null},
+    {"id": "D-08-T04-S04", "titleId": "Mekanisme fokus (beachball)", "explanationId": "Distribusi polaritas gelombang P pertama menghasilkan diagram beachball yang menunjukkan bidang sesar, slip, dan tipe gerak. Mekanisme fokus adalah identitas tektonik sebuah gempa.", "misconception": null},
+    {"id": "D-08-T04-S05", "titleId": "Katalog dan basis data internasional", "explanationId": "Katalog seperti ISC, USGS, dan EMSC menyediakan parameter gempa global yang menjadi bahan analisis statistik bahaya. Mahasiswa belajar membaca ketidakpastian dan perbedaan antar lembaga.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T05", "titleId": "Distribusi Gempa dan Tektonik", "introId": "Topik ini memetakan gempa di permukaan bumi dan menafsirkannya secara tektonik. Mahasiswa juga belajar paleoseismologi dan seismisitas terinduksi.",
+   "subtopics": [
+    {"id": "D-08-T05-S01", "titleId": "Sabuk seismik global", "explanationId": "Gempa terkonsentrasi di sabuk lingkar Pasifik, Alpide, dan punggungan tengah samudra, meniru batas lempeng. Peta seismisitas global adalah bukti terbaik tektonik lempeng.", "misconception": null},
+    {"id": "D-08-T05-S02", "titleId": "Peristiwa megathrust dan periode ulang", "explanationId": "Megathrust menghasilkan gempa raksasa dengan periode ulang ratusan tahun yang dapat diestimasi dari laju slip dan paleoseismologi. Konsep seismic gap mengarahkan perhatian pada segmen yang belum pecah.", "misconception": null},
+    {"id": "D-08-T05-S03", "titleId": "Gempa kerak dangkal dan intraplate", "explanationId": "Gempa kerak dangkal seperti di Jawa terjadi pada sesar lokal aktif dan sering paling merusak karena dekat permukaan dan pemukiman. Gempa intraplate mengingatkan bahwa lempeng interior juga dapat bergerak.", "misconception": null},
+    {"id": "D-08-T05-S04", "titleId": "Seismisitas terinduksi (ringkas)", "explanationId": "Penambangan, penurunan tanah, dan injeksi fluida dapat menginduksi gempa lokal. Pemahaman ini penting untuk tata kelola industri dan panas bumi.", "misconception": null},
+    {"id": "D-08-T05-S05", "titleId": "Paleoseismologi dan parit sesar", "explanationId": "Parit sesar mengungkap offset strata dan horizon peristiwa (event horizon) seperti lapisan arang yang menandai gempa prasejarah. Paleoseismologi melengkapi katalog instrumental yang pendek untuk estimasi periode ulang.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T06", "titleId": "Bahaya Seismik Indonesia", "introId": "Topik inti regional menelaah kasus gempa besar Indonesia dan peta bahaya nasional. Mahasiswa belajar membaca bahaya dari bukti nyata.",
+   "subtopics": [
+    {"id": "D-08-T06-S01", "titleId": "Megathrust Sumatra: peristiwa 2004, 2005, 2007, 2010", "explanationId": "Peristiwa Aceh-Andaman 2004, Nias 2005, Bengkulu 2007, dan Mentawai 2010 menunjukkan perilaku megathrust yang pecah bersegmen dan menimbulkan tsunami. Rangkaian ini menjadi basis sejarah untuk model bahaya Sumatra.", "misconception": null},
+    {"id": "D-08-T06-S02", "titleId": "Gempa sesar Jawa: Cianjur 2022 dan Yogyakarta 2006", "explanationId": "Gempa Yogyakarta 2006 pada sesar Opak dan Cianjur 2022 pada sesar lokal menunjukkan bahaya kerak dangkal yang dekat kota. Kedalaman dangkal membuat guncangan maksimum terjadi di area sempit namun sangat kuat.", "misconception": null},
+    {"id": "D-08-T06-S03", "titleId": "Palu-Koro 2018 dan bencana likuefaksi", "explanationId": "Gempa Palu-Koro 2018 menghadirkan likuefaksi aliran (flow liquefaction) yang menenggelamkan permukiman dalam bentuk longsoran tanah bergerak. Kasus ini memperkenalkan risiko aliran tanah likuefaksi yang jarang diakui sebelumnya di Indonesia.", "misconception": null},
+    {"id": "D-08-T06-S04", "titleId": "Seismisitas busur Banda", "explanationId": "Busur Banda memproduksi seismisitas dalam dan dangkal dari tumbukan Australia, termasuk gempa dalam di bawah Banda Sea. Pola zona Benioff di sana menjadi latihan membaca seismisitas 3D.", "misconception": null},
+    {"id": "D-08-T06-S05", "titleId": "Peta bahaya nasional (PUPR)", "explanationId": "Peta sumber dan bahaya gempa Indonesia yang dipublikasikan PUPR menjadi basis kode bangunan SNI 1726 dan perencanaan. Mahasiswa belajar membaca peta PGA dan penggunaannya dalam desain.", "misconception": null}
+   ]},
+  {"topic_id": "D-08-T07", "titleId": "Bahaya, Respons Bangunan, dan Peringatan Dini", "introId": "Topik penutup menjembatani seismologi dengan rekayasa mitigasi. Mahasiswa mempelajari efek lokasi, mikrozonasi, dan sistem peringatan dini.",
+   "subtopics": [
+    {"id": "D-08-T07-S01", "titleId": "Efek lokasi dan amplifikasi tanah", "explanationId": "Tanah lunak, lembah sedimen, dan puncak bukit dapat mengamplifikasi guncangan beberapa kali, seperti terlihat pada kerusakan Palu 2018 dan di Jawa. Pemetaan kecepatan gelombang Vs30 menjadi standar klasifikasi lokasi.", "misconception": null},
+    {"id": "D-08-T07-S02", "titleId": "Respons dan kerentanan bangunan", "explanationId": "Frekuensi guncangan yang mendekati frekuensi alam bangunan memicu resonansi dan amplifikasi, sementara kualitas material dan konstruksi menentukan kerentanan. Sebagian besar korban gempa Indonesia berasal dari keruntuhan bangunan non-engineered.", "misconception": null},
+    {"id": "D-08-T07-S03", "titleId": "Mikrozonasi seismik", "explanationId": "Mikrozonasi membagi kota menjadi zona guncangan berbeda berbasis geologi, geofisika, dan model respons tanah, menjadi dasar tata ruang. Kota seperti Jakarta dan Palu memiliki studi mikrozonasi yang dipakai dalam kuliah.", "misconception": null},
+    {"id": "D-08-T07-S04", "titleId": "Peringatan dini tsunami: InaTEWS", "explanationId": "InaTEWS mendeteksi gempa cepat, menaksir potensi tsunami, dan menyebarluaskan peringatan lewat BMKG dalam hitungan menit. Keberhasilan sistem bergantung pada jaringan seismik, sensor laut, dan kesiapan masyarakat.", "misconception": null},
+    {"id": "D-08-T07-S05", "titleId": "Peringatan dini gempa: pembanding Jepang", "explanationId": "Sistem Jepang mengirim peringatan dari deteksi gelombang P sebelum guncangan kuat tiba, memberi jendela beberapa detik untuk melindungi kereta, rumah sakit, dan pabrik. Kuliah menimbang penerapan serupa di Indonesia dengan mempertimbangkan kepadatan jaringan.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Penentuan lokasi gempa dari waktu tempuh", "task": "Gunakan data waktu datang P dan S dari lima stasiun yang disediakan, hitung selang S-P, plot pada kurva waktu tempuh, dan tentukan episetrum untuk menemukan episenter gempa latihan; laporkan ketidakpastian lokasi Anda."},
+  {"title": "Membaca mekanisme fokus", "task": "Dari sebaran polaritas gelombang P pertama yang diberikan, gambar beachball dengan stereonet, tentukan bidang nodal, dan tafsirkan tipe sesar serta arah tegangan tektoniknya."},
+  {"title": "Perhitungan magnitudo dan energi", "task": "Hitung ML dari amplitudo dan jarak yang diberikan, bandingkan energi dua gempa yang berbeda satu unit Mw untuk menunjukkan skala logaritmik; jelaskan implikasinya bagi kebijakan mitigasi."},
+  {"title": "Penetapan intensitas dari laporan kerusakan", "task": "Baca laporan kerusakan gempa Cianjur 2022 yang dipilih, tetapkan intensitas MMI-56 per lokasi, gambar peta isoseismal kasar, dan bandingkan pola Anda dengan efek lokasi tanah."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan teori rebound elastis dan hubungannya dengan perilaku stick-slip pada sesar aktif.", "type": "esai"},
+  {"q": "Apa perbedaan mendasar antara magnitudo dan intensitas, serta mengapa satu gempa hanya punya satu magnitudo tetapi banyak intensitas?", "type": "konsep"},
+  {"q": "Dua gempa berbeda satu unit Mw. Kira-kira berapa perbandingan energi yang dilepas keduanya, dan apa artinya bagi perbedaan ukuran perengkahan sesar?", "type": "numerik"},
+  {"q": "Analisis mengapa gempa Cianjur 2022 dengan M5.6 menimbulkan korban lebih besar daripada banyak gempa yang lebih besar magnitudonya, dengan mempertimbangkan kedalaman, jarak, dan kerentanan bangunan.", "type": "esai"},
+  {"q": "Bagaimana InaTEWS menentukan peringatan tsunami, dan komponen apa yang paling menentukan keberhasilan sistem tersebut?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Mencampur magnitudo dengan intensitas, misalnya melaporkan gempa berintensitas VII MMI sebagai gempa berkekuatan 7.",
+  "Menganggap perbedaan satu unit magnitudo kecil, padahal energi dan ukuran perengkahan naik berlipat secara logaritmik.",
+  "Menafsirkan beachball tanpa mengidentifikasi bidang nodal yang benar, sehingga tipe sesar salah dilaporkan.",
+  "Mengabaikan efek lokasi tanah saat menafsirkan kerusakan, padahal tanah lunak dapat mengamplifikasi guncangan beberapa kali lipat.",
+  "Mengasumsikan peta bahaya nasional menjamin keamanan lokasi, padahal bahaya lokal seperti likuefaksi dapat menyimpang dari nilai PGA regional."
+ ],
+ "conceptualSummary": "Seismologi menjelaskan gempa dari sumber hingga dampak: tegangan menumpuk di sesar, melepas sebagai perengkahan, dan merambat sebagai gelombang P, S, serta permukaan yang direkam jaringan seismometer global. Magnitudo mengukur sumber lewat momen seismik, sedangkan intensitas mengukur guncangan yang dirasakan, dua ukuran yang harus dibedakan dengan disiplin. Katalog, mekanisme fokus, dan paleoseismologi menyusun statistik bahaya mengikuti hukum Gutenberg-Richter. Kasus Indonesia, dari megathrust Sumatra, sesar Jawa, hingga likuefaksi Palu, menunjukkan bahwa bahaya ditentukan bersama oleh sumber, jalur, dan kerentanan lokasi. Integrasi seismologi dengan rekayasa melalui mikrozonasi, SNI 1726, dan InaTEWS menjadikan ilmu ini langsung menyelamatkan nyawa.",
+ "textbooks": [
+  "Stein, S., & Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Shearer, P. M. (2009). Introduction to Seismology (2nd ed.). Cambridge University Press.",
+  "Mussett, A. E., & Khan, M. A. (2000). Looking into the Earth: An Introduction to Geological Geophysics. Cambridge University Press.",
+  "Bolt, B. A. (1999). Earthquakes (4th ed.). W. H. Freeman.",
+  "Scholz, C. H. (2002). The Mechanics of Earthquakes and Faulting (2nd ed.). Cambridge University Press."
+ ],
+ "software": [
+  "SeisComP (introductory)",
+  "SWARM (USGS)",
+  "Python or MATLAB wave analysis",
+  "QGIS",
+  "SAC (introductory)"
+ ],
+ "competenciesId": [
+  "Menjelaskan fisika sumber gempa dan perambatan gelombang secara kuantitatif.",
+  "Menentukan lokasi gempa dari data waktu tempuh dan menghitung magnitudo.",
+  "Membedakan magnitudo dan intensitas serta menerapkan skala MMI-56 dalam praktik.",
+  "Menganalisis kasus bahaya seismik Indonesia berbasis bukti instrumental dan geologis.",
+  "Menghubungkan hasil seismologi dengan mitigasi: kode bangunan, mikrozonasi, dan peringatan dini."
+ ],
+ "finalCompetency": "Mahasiswa mampu menganalisis gempa bumi dari sumber hingga dampak secara kuantitatif dan menggunakannya untuk penilaian bahaya, mikrozonasi, dan dukungan sistem peringatan dini di Indonesia."
+}

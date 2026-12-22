@@ -1,0 +1,240 @@
+   936→    "Layanan citra Sentinel-2: Copernicus Data Space Ecosystem (dataspace.copernicus.eu)",
+   937→    "Layanan citra Landsat: EarthExplorer (usgs.gov)"
+   938→   ]
+   939→  },
+   940→  {
+   941→   "id": "qgis-overpass-data",
+   942→   "title": "Pengambilan Data Terkurasi dengan Overpass Turbo",
+   943→   "difficulty": "menengah",
+   944→   "minutes": 75,
+   945→   "software": [
+   946→    "QGIS",
+   947→    "Peramban web"
+   948→   ],
+   949→   "objectives": [
+   950→    "Memahami struktur tag OpenStreetMap pada kunci amenity, highway, dan natural sebagai dasar penyaringan data",
+   951→    "Menyusun dan menjalankan kueri sederhana dengan wizard serta mengenali bahasa Overpass QL dasar pada overpass-turbo.eu",
+   952→    "Membatasi cakupan kueri untuk wilayah Indonesia tertentu menggunakan filter bounding box atau area",
+   953→    "Menelaah hasil kueri pada peta interaktif dan mengekspornya sebagai GeoJSON",
+   954→    "Memuat hasil ke QGIS, menyimpannya ke GeoPackage, dan menguraikan ketentuan lisensi ODbL untuk data turunan"
+   955→   ],
+   956→   "scenario": "Perangkat daerah atau tim riset meminta daftar lokasi fasilitas publik untuk sebuah wilayah di Indonesia, tetapi pengumpulan manual dengan menjelajahi peta memakan waktu. OpenStreetMap menyimpan data geometri dan tag secara terbuka dan dapat dikueri langsung melalui Overpass API, dengan antarmuka web Overpass Turbo sebagai ruang kerjanya. Anda diminta mengambil data tag tertentu untuk wilayah kajian, menyimpannya sebagai berkas vektor yang tertata di QGIS, dan menyebutkan atribusi serta ketentuan lisensi yang menyertai data tersebut.",
+   957→   "prerequisites": [
+   958→    "Lab qgis-03-load-data selesai",
+   959→    "Lab qgis-08-attributes selesai atau terbiasa membaca tabel atribut"
+   960→   ],
+   961→   "dataset": "Data diambil langsung dari OpenStreetMap melalui Overpass API pada overpass-turbo.eu, sehingga tidak diperlukan berkas unduhan awal; daftar kunci dan nilai tag dijelaskan pada wiki.openstreetmap.org (halaman Map Features) dan dapat ditelusuri pada taginfo.openstreetmap.org. Pilih wilayah kajian berukuran kota atau kabupaten agar kueri berjalan cepat dan hasilnya mudah ditelaah.",
+   962→   "steps": [
+   963→    "Pahami model tag OpenStreetMap terlebih dahulu: buka wiki.openstreetmap.org dan baca halaman Map Features; perhatikan bahwa setiap objek menyimpan pasangan kunci dan nilai, misalnya amenity untuk fasilitas publik (hospital, school), highway untuk jaringan jalan, dan natural untuk fitur alam (water, forest); kualitas pelengkapan tag berbeda antar wilayah karena data dibangun komunitas, sehingga jumlah hasil kueri mencerminkan kondisi pemetaan di wilayah itu.",
+   964→    "Buka overpass-turbo.eu pada peramban dan biarkan pada pengaturan bawaan; geser dan perbesar peta sampai wilayah kajian Anda di Indonesia mengisi tampilan; perhatikan bahwa peta dasar yang ditampilkan memakai data OpenStreetMap.",
+   965→    "Jalankan kueri pertama dengan wizard: klik tombol Wizard, ketik ungkapan sederhana seperti amenity=school, lalu jalankan; wizard menerjemahkan ungkapan itu menjadi kueri Overpass QL dan menandai kotaknya pada peta; baca teks kueri yang muncul pada panel kiri untuk mulai mengenali strukturnya.",
+   966→    "Bedah sintaks Overpass QL dasar dari hasil wizard: baris pengaturan [out:json][timeout:...] mengatur format dan batas waktu, pernyataan node, way, dan relation memilih jenis elemen, filter dalam tanda kurung siku seperti [\"amenity\"=\"school\"] menyaring tag, filter dalam tanda kurung biasa membatasi wilayah, dan pernyataan out mengatur keluaran; lakukan modifikasi kecil, misalnya mengganti nilai amenity menjadi hospital, lalu jalankan ulang dan bandingkan hasilnya.",
+   967→    "Kendalikan cakupan wilayah secara sadar: makro {{bbox}} pada kueri otomatis diganti dengan batas peta yang sedang dilihat, jadi arahkan peta persis ke wilayah kajian sebelum menjalankan kueri; bila perlu wilayah tetap yang dapat direproduksi, gunakan pernyataan area berdasarkan nama wilayah administratif (baca halaman Overpass QL di wiki.openstreetmap.org untuk sintaksnya) atau angka batas dalam urutan selatan, barat, utara, timur yang Anda ambil sendiri dari peta; jangan menyalin angka bbox dari contoh pihak lain karena angka itu hanya sah untuk wilayah penulisnya.",
+   968→    "Telaah hasil pada peta interaktif: Overpass Turbo menampilkan setiap hasil sebagai simbol pada peta; klik simbol untuk membaca tag lengkap satu objek, buka panel Data untuk melihat daftar hasil, dan catat jumlah fiturnya; ulangi kueri dengan satu kunci lain pada wilayah yang sama (misalnya highway atau natural) dan bandingkan sifat hasilnya, karena kunci highway umumnya menghasilkan way berbentuk garis, sedangkan amenity dapat berupa node maupun way.",
+   969→    "Ekspor hasil sebagai GeoJSON: buka tab Export, pilih unduhan data dalam format GeoJSON, dan simpan berkasnya ke folder proyek Anda; perhatikan bahwa node menjadi geometri titik pada ekspor, sedangkan way menjadi garis atau poligon sesuai konten tag dan pernyataan out pada kueri.",
+   970→    "Muat hasil ke QGIS dan simpan ke GeoPackage: gunakan Layer > Add Layer > Add Vector Layer atau seret berkas ke panel Layers; periksa properti layer dan pastikan CRS-nya WGS 84 (EPSG:4326) sebagaimana lazimnya GeoJSON dari Overpass; klik kanan layer > Export > Save Features As, pilih format GeoPackage, tetapkan nama berkas dan nama layer, lalu aktifkan opsi memuat layer hasil.",
+   971→    "Tutup dengan telaah atribut dan lisensi: buka tabel atribut di QGIS dan cocokkan kolom hasil ekspor dengan tag yang Anda telaah pada langkah enam; tulis atribusi baku OpenStreetMap contributors pada peta atau laporan yang memakai data ini; baca halaman hak cipta dan lisensi di osm.org/copyright, catat bahwa data OpenStreetMap berlisensi Open Database License (ODbL) dengan kewajiban atribusi serta ketentuan share-alike bagi yang mendistribusikan data turunan."
+   972→   ],
+   973→   "scientificExplanation": "Overpass API adalah mesin kueri untuk basis data OpenStreetMap; Overpass Turbo adalah antarmuka web resmi di atasnya yang menyediakan editor kueri, wizard, dan peta pratinjau interaktif. Data OSM tersusun atas elemen node, way, dan relation yang masing-masing dapat membawa tag berupa pasangan kunci dan nilai; kueri Overpass QL memilih elemen dengan kombinasi filter jenis elemen, filter tag dalam tanda kurung siku, dan filter spasial seperti bounding box atau area. Makro {{bbox}} adalah fitur Overpass Turbo yang diganti dengan batas tampilan peta sebelum kueri dikirim, sehingga cakupan kueri mengikuti pandangan pengguna alih-alih mengeksekusi kueri seluruh planet yang berat bagi server. Hasil kueri dapat diekspor menjadi GeoJSON, format pertukaran vektor berbasis JSON yang lazimnya memakai CRS WGS 84 (EPSG:4326), lalu dimuat ke QGIS dan disatukan dalam GeoPackage, kontainer data OGC berbasis SQLite yang menampung banyak layer dalam satu berkas. Dari sisi legal, keseluruhan data OpenStreetMap berlisensi Open Database License (ODbL); pengguna wajib mencantumkan atribusi yang ditentukan dan, bila mendistribusikan basis data turunan, mengikuti ketentuan share-alike sebagaimana dirinci pada osm.org/copyright. Karena pelengkapan data komunitas tidak seragam antar wilayah, hasil kueri Overpass harus dibaca sebagai cerminan kondisi pemetaan OSM, bukan sebagai inventarisasi lapangan yang lengkap.",
+   974→   "expectedOutput": "Berkas GeoJSON hasil ekspor dari Overpass Turbo dan satu GeoPackage QGIS berisi layer hasil; ditambah catatan singkat yang memuat teks kueri akhir, jumlah fitur per kueri, contoh tag yang tampil di tabel atribut, baris atribusi OpenStreetMap contributors, dan ringkasan poin ketentuan ODbL yang relevan untuk laporan Anda.",
+   975→   "commonMistakes": [
+   976→    "Menyalin angka bounding box dari contoh pihak lain tanpa memeriksa apakah wilayahnya memang wilayah kajian Anda",
+   977→    "Menulis kunci atau nilai tag dari ingatan tanpa memeriksa wiki.openstreetmap.org sehingga kueri sah secara sintaks tetapi menghasilkan nol fitur",
+   978→    "Menjalankan kueri saat peta masih menampilkan cakupan luas sehingga waktu tunggu habis karena volume data",
+   979→    "Mempublikasikan peta hasil tanpa atribusi OpenStreetMap contributors",
+   980→    "Menganggap hasil kueri sebagai daftar fasilitas yang lengkap di lapangan, padahal kelengkapannya mengikuti pemetaan komunitas"
+   981→   ],
+   982→   "troubleshooting": [
+   983→    "Kueri berakhir timeout: perbesar zoom sehingga wilayah lebih kecil, batasi jenis elemen atau kombinasi tag, dan naikkan nilai timeout pada baris pengaturan bila perlu.",
+   984→    "Hasil kueri kosong padahal objek seharusnya ada: periksa ejaan kunci dan nilai tag, lalu telusuri taginfo.openstreetmap.org untuk menemukan nilai yang benar-benar dipakai mapper di wilayah Anda.",
+   985→    "GeoJSON gagal dimuat di QGIS: pastikan berkas berekstensi .geojson dan pilih jenis berkas GeoJSON pada dialog muat; bila geometrinya bermasalah, periksa dengan alur lab qgis-geometri-validasi.",
+   986→    "Overpass Turbo lambat atau tidak merespons: muat ulang halaman dan coba beberapa saat kemudian, atau ganti endpoint server pada pengaturan Overpass Turbo."
+   987→   ],
+   988→   "challenge": "Bangun kueri gabungan (union) untuk dua kelas fasilitas sekaligus pada wilayah yang sama, misalnya amenity=hospital dan amenity=pharmacy, dengan membungkus dua pernyataan elemen dalam satu pasang kurung; ekspor sebagai GeoJSON, simpan ke satu GeoPackage yang sama, lalu tulis perbandingan jumlah dan sebaran kedua kelas beserta atribusi dan keterangan lisensinya.",
+   989→   "assessment": "Jelaskan struktur tag OpenStreetMap dan perbedaan peran kunci amenity, highway, serta natural; uraikan bagian-bagian kueri Overpass QL yang Anda jalankan beserta fungsi filter wilayah dan makro {{bbox}}; jelaskan alasan mengekspor ke GeoJSON lalu menyimpannya ke GeoPackage; serta tuliskan ketentuan ODbL yang wajib Anda patuhi bila peta hasil dipublikasikan.",
+   990→   "references": [
+   991→    "Overpass Turbo, antarmuka web resmi Overpass API: overpass-turbo.eu",
+   992→    "Wiki OpenStreetMap: halaman Map Features, Overpass API, dan Overpass turbo (wiki.openstreetmap.org)",
+   993→    "Taginfo OpenStreetMap untuk penelusuran tag: taginfo.openstreetmap.org",
+   994→    "Hak cipta dan lisensi OpenStreetMap (ODbL): osm.org/copyright",
+   995→    "QGIS User Guide: memuat data vektor dan menyimpan ke GeoPackage (docs.qgis.org)"
+   996→   ]
+   997→  },
+   998→  {
+   999→   "id": "qgis-kernel-density",
+  1000→   "title": "Analisis Kerapatan Kernel (Peta Heatmap)",
+  1001→   "difficulty": "menengah",
+  1002→   "minutes": 70,
+  1003→   "software": [
+  1004→    "QGIS"
+  1005→   ],
+  1006→   "objectives": [
+  1007→    "Menjelaskan konsep estimasi kerapatan kernel (KDE) beserta peran kernel, radius atau bandwidth, dan ukuran piksel keluaran",
+  1008→    "Menjalankan algoritma Heatmap dari Processing Toolbox QGIS untuk mengubah layer titik menjadi raster kepadatan",
+  1009→    "Merender raster kepadatan dengan Singleband pseudocolor agar pusat kerapatan mudah dibaca",
+  1010→    "Menguraikan konsekuensi pemilihan kernel dan radius terhadap bentuk permukaan kepadatan",
+  1011→    "Membandingkan KDE dengan interpolasi IDW dan menentukan kapan masing-masing metode tepat dipakai"
+  1012→   ],
+  1013→   "scenario": "Unit kerja Anda meminta satu peta heatmap yang menunjukkan pusat kepadatan dari kumpulan titik fasilitas, misalnya sebaran lokasi fasilitas publik pada wilayah kota, untuk mendukung gambaran awal perencanaan. Data titik memang tersedia, tetapi pertanyaannya bukan nilai terukur di setiap titik melainkan seberapa rapat titik berkumpul di suatu tempat. Anda diminta menghitung kerapatan kernel di QGIS, menyetel parameter yang masuk akal, merender hasilnya dengan baik, dan menjelaskan batasan interpretasi peta heatmap kepada pembaca laporan.",
+  1014→   "prerequisites": [
+  1015→    "Lab qgis-10-raster-intro selesai atau pemahaman dasar raster",
+  1016→    "Memahami konsep CRS proyeksi meter dari lab qgis-04-crs",
+  1017→    "Lab qgis-idw-interpolasi selesai untuk dapat membandingkan kedua metode"
+  1018→   ],
+  1019→   "dataset": "Satu layer titik dari sumber yang Anda miliki secara sah: hasil digitasi sendiri, data proyek, atau data terbuka yang berlisensi jelas; titik fasilitas dari OpenStreetMap yang diambil pada lab qgis-overpass-data dapat dipakai dengan mencantumkan atribusi dan mematuhi ketentuan lisensinya. Lab ini tidak menyediakan angka contoh tertentu karena penekanannya pada prosedur, pengaturan parameter, dan interpretasi.",
+  1020→   "steps": [
+  1021→    "Siapkan layer titik: muat layer melalui Layer > Add Layer > Add Vector Layer dan pastikan proyek memakai CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs, karena radius heatmap dihitung dalam satuan peta; buka tabel atribut untuk memastikan jumlah fitur masuk akal dan, bila tersedia, kenali satu kolom numerik yang dapat dipakai sebagai bobot.",
+  1022→    "Kenali dua jalur kerapatan pada QGIS: jalur penuh adalah algoritma Heatmap pada Processing Toolbox yang menghasilkan berkas raster, sedangkan pratinjau cepat adalah render type Heatmap pada Properties > Symbology layer titik yang hanya menggambar gaya tanpa menghasilkan berkas; latih keduanya untuk wilayah yang sama dan catat perbedaannya.",
+  1023→    "Jalankan percobaan pertama dengan algoritma Heatmap: pada dialog algoritma tetapkan radius dan ukuran piksel keluaran (pixels), biarkan kernel pada pilihan bawaan, dan pastikan extent output mencakup wilayah kajian; jalankan algoritma, lalu amati bahwa raster muncul dengan nilai terbesar di sekitar kelompok titik yang rapat.",
+  1024→    "Render hasil dengan benar: klik kanan raster hasil > Properties > Symbology, pilih render Singleband pseudocolor, tekan Classify agar rentang nilai dihitung dari raster, dan pilih color ramp gradasi yang intuitif dari kerapatan rendah ke tinggi; coba jumlah kelas dan mode interpolasi warna berbeda, lalu tetapkan satu pilihan yang paling mudah dibaca.",
+  1025→    "Uji sensitivitas radius: jalankan ulang algoritma dengan radius kecil dan radius besar sambil mempertahankan parameter lain; radius kecil membuat puncak sempit yang mengikuti titik individual, sedangkan radius besar menghasilkan permukaan halus yang dapat menyatukan pusat kerapatan yang sebenarnya terpisah; rangkum temuan dalam tabel perbandingan parameter.",
+  1026→    "Uji kernel dan opsi keluaran: ganti kernel lain yang tersedia pada dropdown algoritma (makna masing-masing dijelaskan pada panel bantuan) dan bandingkan bentuk permukaannya; perhatikan juga opsi nilai keluaran yang tersedia, misalnya kepadatan mentah berbanding nilai yang diskalakan, dan catat pengaruhnya terhadap rentang angka raster; parameter tambahan yang hanya berlaku untuk kernel tertentu, seperti penurunan bobot pada kernel triangular, juga dijelaskan pada panel bantuan.",
+  1027→    "Uji ukuran piksel: bandingkan ukuran piksel kasar dan halus dengan radius yang sama; piksel halus menajamkan tampilan namun memperbesar berkas tanpa selalu menambah informasi, terutama bila radiusnya kecil; pilih ukuran piksel yang sepadan dengan ketelitian data titik Anda.",
+  1028→    "Bandingkan dengan IDW: jalankan IDW interpolation pada layer titik yang sama seperti pada lab qgis-idw-interpolasi atau gunakan hasil lab tersebut; bandingkan sifat keduanya secara konseptual, yaitu KDE menghitung kepadatan keberadaan titik per satuan luas dan tidak memerlukan atribut nilai terukur, sedangkan IDW memperkirakan nilai atribut sampel di lokasi tanpa sampel; keduanya sama-sama permukaan perkiraan, bukan pengukuran lapangan.",
+  1029→    "Susun keluaran akhir: rapikan tampilan peta dan tambahkan atribusi sumber data titik (komposisi penuh dapat mengikuti lab qgis-09-maplayout), lalu tulis paragraf interpretasi yang menyebut parameter akhir (kernel, radius, ukuran piksel), lokasi pusat kerapatan yang stabil, serta batasan bahwa peta heatmap sensitif terhadap parameter dan bergantung pada kelengkapan data titik."
+  1030→   ],
+  1031→   "scientificExplanation": "Kernel density estimation (KDE) menempatkan satu fungsi kernel di sekitar setiap titik dan menjumlahkan kontribusinya: nilai pada suatu piksel merupakan akumulasi bobot dari semua titik yang berjarak dalam radius, dengan bobot menurun seiring jarak menurut bentuk kernel yang dipilih. Kernel quartic memberi penurunan bobot yang halus dan menjadi pilihan bawaan pada QGIS, kernel triangular menurun secara linier hingga nol pada tepi radius, dan kernel uniform memberi bobot sama di seluruh radius sehingga tepi permukaannya lebih tegas; bentuk lain tersedia pada dropdown algoritma dan dijelaskan pada panel bantuan. Radius atau bandwidth mengatur neraca antara detail dan penghalusan: radius kecil menonjolkan kerapatan lokal namun membuat peta tampak seperti gumpalan di sekitar titik, sedangkan radius besar menonjolkan struktur luas namun dapat menyamarkan pusat yang berdekatan. Ukuran piksel keluaran memengaruhi kualitas tampilan dan ukuran berkas tanpa mengubah konsep perhitungan. Keluaran KDE berupa kepadatan titik per satuan luas, bukan nilai atribut terukur, sehingga peta heatmap menjawab pertanyaan seberapa rapat keberadaan titik, bukan berapa besar suatu besaran di lokasi tanpa sampel; kebutuhan yang kedua lebih tepat dijawab interpolasi seperti IDW yang menimbang nilai sampel menurut jarak. Interpretasi heatmap juga bergantung pada kelengkapan data: wilayah yang tampak jarang bisa jadi wilayah yang minim pemetaan, bukan wilayah yang benar-benar kosong.",
+  1032→   "expectedOutput": "Raster KDE yang dirender dengan Singleband pseudocolor dan color ramp yang mudah dibaca, tabel perbandingan variasi radius, kernel, dan ukuran piksel, satu pembanding singkat dengan hasil IDW dari lab qgis-idw-interpolasi, serta paragraf interpretasi yang mencantumkan parameter akhir, batasan interpretasi, dan atribusi sumber data titik.",
+  1033→   "commonMistakes": [
+  1034→    "Menghitung heatmap saat CRS masih derajat sehingga radius yang dimaksudkan dalam meter menjadi tidak bermakna",
+  1035→    "Membaca nilai tinggi sebagai besaran atribut seperti harga atau curah hujan, padahal nilai itu kepadatan keberadaan titik",
+  1036→    "Memakai radius terlalu kecil sehingga peta hanya menampilkan gumpalan di sekitar tiap titik, atau terlalu besar sehingga semua pusat menyatu, tanpa uji sensitivitas",
+  1037→    "Menafsirkan wilayah dengan kepadatan rendah sebagai wilayah yang kosong tanpa mempertimbangkan kelengkapan data",
+  1038→    "Memilih ukuran piksel terlalu halus sehingga berkas membengkak tanpa menambah informasi"
+  1039→   ],
+  1040→   "troubleshooting": [
+  1041→    "Algoritma Heatmap tidak ditemukan: pastikan provider QGIS aktif pada pengaturan Processing dan ketik kata kunci Heatmap pada kotak pencarian Processing Toolbox.",
+  1042→    "Raster hasil kosong atau extent salah: periksa bahwa layer berisi fitur, extent output memuat wilayah kajian, serta kombinasi radius dan ukuran piksel menghasilkan dimensi raster yang masuk akal.",
+  1043→    "Raster tampil hampir seragam: radius terlalu besar relatif terhadap luas wilayah sehingga kontribusi titik tercampur merata; kecilkan radius atau perkecil wilayah kajian.",
+  1044→    "Hasil sulit dibaca: gunakan render Singleband pseudocolor dengan Classify, naikkan jumlah kelas, atau coba color ramp lain agar gradasi kerapatan terlihat."
+  1045→   ],
+  1046→   "challenge": "Buat dua raster KDE dari layer titik yang sama dengan dua radius berbeda namun kernel dan ukuran piksel identik, render keduanya dengan color ramp yang persis sama, lalu tulis satu paragraf analisis sensitivitas: pusat kerapatan mana yang muncul stabil pada kedua radius, mana yang hanya muncul pada satu radius, dan radius mana yang lebih sesuai untuk tujuan analisis Anda.",
+  1047→   "assessment": "Jelaskan cara KDE membentuk nilai pada setiap piksel serta fungsi kernel, radius, dan ukuran piksel keluaran; uraikan perbedaan mendasar antara KDE dan interpolasi IDW beserta contoh tujuan analisis yang cocok untuk masing-masing; dan jelaskan mengapa kelengkapan data titik harus disebutkan ketika mempresentasikan peta heatmap.",
+  1048→   "references": [
+  1049→    "QGIS User Guide: algoritma Heatmap (kernel density estimation) pada Processing (docs.qgis.org)",
+  1050→    "QGIS User Guide: render type Heatmap pada simbologi layer titik (docs.qgis.org)",
+  1051→    "QGIS User Guide: render Singleband pseudocolor untuk raster (docs.qgis.org)",
+  1052→    "QGIS User Guide: algoritma IDW interpolation pada Processing (docs.qgis.org)"
+  1053→   ]
+  1054→  },
+  1055→  {
+  1056→   "id": "python-rasterio-01-baca-raster",
+  1057→   "title": "Membaca Raster dengan Rasterio pada Python",
+  1058→   "difficulty": "menengah",
+  1059→   "minutes": 70,
+  1060→   "software": [
+  1061→    "Python",
+  1062→    "Rasterio",
+  1063→    "Jupyter"
+  1064→   ],
+  1065→   "objectives": [
+  1066→    "Menyiapkan lingkungan Python dan menginstal Rasterio beserta NumPy melalui pip atau conda",
+  1067→    "Membuka dataset raster dengan rasterio.open() serta menelaah metadata, CRS, transform, dan bounds",
+  1068→    "Membaca nilai band ke array NumPy dengan dataset.read() dan menangani nilai nodata",
+  1069→    "Menggunakan context manager with serta rasterio.Env dan menutup dataset dengan benar",
+  1070→    "Menjelaskan kaitan antara transform, resolusi piksel, dan koordinat peta pada raster yang dibaca"
+  1071→   ],
+  1072→   "scenario": "Anda menerima satu tile DEM untuk wilayah kajian tugas akhir Anda dalam format GeoTIFF, dan laporan meminta ringkasan teknis berkas tersebut: dimensi, resolusi, CRS, cakupan koordinat, dan rentang nilai elevasi. Pemeriksaan semacam ini juga akan diulang untuk banyak berkas pada bab berikutnya, sehingga dilakukan secara terprogram dengan Rasterio pada Python dan didokumentasikan sebagai notebook, bukan pemeriksaan klik satu kali pada perangkat lunak desktop. Anda diminta membaca raster, merangkum karakteristiknya, menampilkan cuplikannya, dan mencatat batasan bacaan Anda.",
+  1073→   "prerequisites": [
+  1074→    "Pemahaman dasar Python: fungsi print, tipe data, dan array NumPy tingkat dasar",
+  1075→    "Konsep CRS dan resolusi piksel dari lab qgis-04-crs atau lab qgis-10-raster-intro dipersilakan, tetapi tidak wajib"
+  1076→   ],
+  1077→   "dataset": "Satu berkas raster GeoTIFF untuk latihan, misalnya satu tile DEM Nasional (DEMNAS) dari BIG yang tersedia pada portal tanahair.indonesia.go.id dengan resolusi sekitar 8 meter (identifier katalog data TerraOS: big-demnas), atau satu band citra Landsat 30 meter dari USGS Earth Explorer pada earthexplorer.usgs.gov (identifier katalog data TerraOS: landsat); pilih tile atau potongan kecil di wilayah yang Anda kenal agar pembacaan, statistik, dan visualisasi berjalan ringan.",
+  1078→   "steps": [
+  1079→    "Siapkan lingkungan Python terpisah: pada terminal jalankan python -m venv .venv lalu aktifkan (.venv/Scripts/activate pada Windows PowerShell; source .venv/bin/activate pada Linux/macOS), atau gunakan conda: conda create -n gis python=3.11 kemudian conda activate gis. Lingkungan terpisah mencegah konflik dengan paket sistem.",
+  1080→    "Instal pustaka: pip install rasterio numpy jupyter, atau jalur yang lebih stabil untuk berkas raster: conda install -c conda-forge rasterio numpy jupyter karena Rasterio bergantung pada pustaka GDAL yang lebih mudah diperoleh melalui conda-forge. Verifikasi dengan python -c 'import rasterio; print(rasterio.__version__)' dan catat versi di buku kerja Anda.",
+  1081→    "Jalankan jupyter lab, buat notebook baru, dan tulis import rasterio serta import numpy as np pada sel pertama; unduh satu raster latihan (tile DEMNAS atau satu band Landsat sesuai bagian dataset) dan simpan pada folder data/ dengan nama tanpa spasi, misalnya dem_tile.tif.",
+  1082→    "Buka dataset dengan rasterio.open('data/dem_tile.tif') dan simpan sebagai src; telaah metadata melalui src.meta dan src.profile yang memuat driver, dtype, width, height, count, crs, dan transform; perhatikan bahwa objek dataset ini baru menyimpan metadata, piksel belum dimuat seluruhnya ke memori sampai Anda memanggil read.",
+  1083→    "Telaah georeferensi: cetak src.crs untuk mengenal sistem koordinat berkas (misalnya EPSG:4326 pada tile DEMNAS), src.transform untuk matriks afin yang memuat resolusi piksel dan koordinat titik asal, serta src.bounds untuk batas koordinat kiri, bawah, kanan, atas; hubungkan komponen transform dengan width dan height sehingga Anda dapat menjelaskan cakupan wilayah berkas dalam satuan CRS-nya.",
+  1084→    "Baca band ke NumPy: band1 = src.read(1); periksa band1.shape dan band1.dtype, lalu hitung ringkasan nilai untuk DEM seperti band1.min(), band1.max(), dan band1.mean(); bandingkan dengan src.read() tanpa argumen yang mengembalikan array tiga dimensi berbentuk (band, baris, kolom) bila berkasnya multispektral; baca pula dengan src.read(1, masked=True) sehingga nilai nodata menjadi mask dan tidak ikut mengacaukan statistik.",
+  1085→    "Kenali context manager lingkungan kerja: dokumentasi Rasterio memperkenalkan rasterio.Env sebagai context manager yang mengatur lingkungan kerja driver GDAL, misalnya menerapkan opsi konfigurasi GDAL hanya dalam blok tertentu; praktikkan pola with rasterio.open(...) as src: sebagai pola baku, jalankan selnya, lalu sengaja buka nama berkas yang salah dan biasakan membaca pengecualian yang dikeluarkan Rasterio.",
+  1086→    "Tutup dataset secara sadar: bila membuka tanpa pola with, panggil src.close() setelah selesai dan periksa atribut src.closed yang bernilai True setelah dataset ditutup; bandingkan pola with dengan pola manual yang menuntut pemanggilan close, dan catat risiko dataset dibiarkan terbuka pada notebook yang panjang; jadikan pola with kebiasaan baku pada seluruh notebook Anda.",
+  1087→    "Visualisasi sederhana dan penyusunan keluaran: tampilkan band dengan matplotlib.pyplot melalui imshow(band1) untuk gambar cepat, atau rasterio.plot.show(src) yang memakai transform sehingga sumbu gambar berada dalam koordinat peta; tambahkan judul dan colorbar, simpan notebook, lalu catat ringkasan teknis berkas (dimensi, resolusi, CRS, bounds, rentang nilai) sebagai bahan laporan."
+  1088→   ],
+  1089→   "scientificExplanation": "Rasterio adalah pustaka Python untuk membaca dan menulis data raster geospasial yang bekerja di atas pustaka GDAL: rasterio.open() mengembalikan objek dataset yang menyimpan metadata (driver, dimensi, jumlah band, dtype, CRS, transform) tanpa memuat seluruh piksel, sedangkan dataset.read() mengambil band sebagai array NumPy secara tertunda sehingga pembacaan dapat dibatasi band, jendela, atau bentuk keluaran tertentu. Transform adalah matriks afin enam angka yang memetakan indeks piksel (kolom, baris) ke koordinat peta dan menentukan resolusi serta orientasi berkas, bounds diturunkan dari transform dan dimensi, sedangkan CRS menjelaskan sistem koordinat yang dirujuk; ketiganya harus dibaca bersama karena angka piksel tanpa CRS dan transform tidak bermakna geografis. Context manager adalah pola baku Rasterio: with rasterio.open(...) menjamin dataset ditutup segera setelah blok selesai atau galat terjadi, dan rasterio.Env bekerja senada pada lingkungan GDAL dengan menerapkan konfigurasi hanya dalam blok itu; pola ini mencegah berkas terkunci dan memori menumpuk. Nilai nodata dikelola melalui atribut dataset dan argumen masked pada read, yang menghasilkan masked array NumPy sehingga statistik seperti minimum, maksimum, dan rata-rata dihitung hanya atas piksel valid.",
+  1090→   "expectedOutput": "Notebook Jupyter yang berjalan mulus dari sel pertama sampai terakhir berisi pembukaan raster, cetakan metadata (profile), CRS, transform, dan bounds, ringkasan statistik satu band (bentuk array, tipe data, nilai minimum, maksimum, dan rata-rata), satu gambar band dengan sumbu koordinat peta, bukti dataset tertutup (src.closed bernilai True), serta catatan ringkasan teknis berkas siap ditempel ke laporan.",
+  1091→   "commonMistakes": [
+  1092→    "Membuka dataset tanpa pola with dan lupa memanggil close sehingga berkas tetap terkunci dan memori menumpuk pada notebook panjang",
+  1093→    "Mengira rasterio.open memuat seluruh piksel ke memori, padahal piksel baru dibaca saat dataset.read() dipanggil",
+  1094→    "Menghitung statistik tanpa menangani nodata sehingga nilai pola nodata ikut terhitung pada minimum, maksimum, atau rata-rata",
+  1095→    "Mengartikan indeks baris dan kolom array NumPy sebagai bujur dan lintang tanpa memakai transform dan CRS",
+  1096→    "Menginstal Rasterio dengan campuran pip dan conda pada satu lingkungan sehingga ketergantungan GDAL rusak"
+  1097→   ],
+  1098→   "troubleshooting": [
+  1099→    "Instalasi Rasterio gagal karena GDAL: gunakan conda-forge atau perbarui pip agar roda bawaan tersedia, dan jangan campur pip dengan conda pada satu lingkungan.",
+  1100→    "rasterio.open gagal membuka berkas: periksa path relatif terhadap direktori kerja notebook, pastikan berkas tidak rusak, dan pastikan formatnya didukung driver GDAL.",
+  1101→    "Array berisi nilai ekstrem yang tidak masuk akal: itu kemungkinan pola nodata; bandingkan dengan src.nodatavals dan baca ulang dengan src.read(1, masked=True).",
+  1102→    "Hasil imshow tampak terbalik atau sumbunya salah: imshow tidak mengetahui georeferensi; gunakan rasterio.plot.show yang memakai transform agar sumbu mengikuti koordinat peta."
+  1103→   ],
+  1104→   "challenge": "Baca dua raster berbeda di wilayah yang sama (misalnya tile DEMNAS dan satu band Landsat), bandingkan dimensi, jumlah band, dtype, transform, CRS, dan bounds keduanya dalam satu tabel kecil, tampilkan keduanya dengan rasterio.plot.show pada sel terpisah, lalu tulis satu paragraf tentang perbedaan karakter kedua raster serta alasan resolusi dan cakupannya tidak sama.",
+  1105→   "assessment": "Jelaskan apa yang disimpan objek dataset hasil rasterio.open dan mengapa piksel tidak langsung dimuat; uraikan makna transform dan kaitannya dengan resolusi serta koordinat peta; tunjukkan cara membaca satu band ke array NumPy beserta penanganan nodata; dan bandingkan pola with rasterio.open(...) as src dengan pembukaan manual yang menuntut pemanggilan close.",
+  1106→   "references": [
+  1107→    "Dokumentasi resmi Rasterio: Quickstart (rasterio.readthedocs.io)",
+  1108→    "Dokumentasi resmi Rasterio: Topics Datasets dan Topics Reading (rasterio.readthedocs.io)",
+  1109→    "Dokumentasi resmi Rasterio: Topics Configuration untuk context manager rasterio.Env (rasterio.readthedocs.io)",
+  1110→    "Dokumentasi resmi Rasterio: Topics Plotting (rasterio.readthedocs.io)",
+  1111→    "Dokumentasi resmi NumPy (numpy.org)",
+  1112→    "Portal DEMNAS BIG: tanahair.indonesia.go.id; citra Landsat: EarthExplorer USGS (earthexplorer.usgs.gov)"
+  1113→   ]
+  1114→  },
+  1115→  {
+  1116→   "id": "qgis-statistik-spasial",
+  1117→   "title": "Statistik Spasial Dasar pada QGIS",
+  1118→   "difficulty": "menengah",
+  1119→   "minutes": 65,
+  1120→   "software": [
+  1121→    "QGIS"
+  1122→   ],
+  1123→   "objectives": [
+  1124→    "Menjalankan algoritma Basic statistics for fields untuk merangkum nilai minimum, maksimum, rata-rata, median, dan simpangan baku atribut numerik",
+  1125→    "Menghitung pusat rata-rata (mean center) dengan algoritma Mean coordinate(s), termasuk versi berbobot dan versi per kategori",
+  1126→    "Menurunkan standard distance dari kolom koordinat X dan Y menggunakan statistik kolom",
+  1127→    "Membandingkan statistik keseluruhan dengan statistik per kategori melalui algoritma Statistics by categories",
+  1128→    "Menguraikan makna dan batasan ringkasan statistik spasial sederhana pada peta dan laporan"
+  1129→   ],
+  1130→   "scenario": "Tim penelitian Anda telah memetakan titik lokasi fasilitas pada satu wilayah kota dan kini diminta memberi gambaran awal sebarannya dalam satu halaman ringkasan: kecenderungan lokasi pusat, seberapa menyebar titik dari pusat itu, dan ringkasan angka atribut seperti kapasitas atau luas. Anda diminta menghitung statistik spasial dasar tersebut di QGIS dengan alat baku Processing, menggambarkan pusat dan lingkaran standard distance pada peta, serta menjelaskan batasan interpretasi ringkasan semacam ini kepada pembaca non teknis.",
+  1131→   "prerequisites": [
+  1132→    "Lab qgis-08-attributes selesai atau terbiasa bekerja dengan tabel atribut dan field calculator",
+  1133→    "Memahami konsep CRS proyeksi meter dari lab qgis-04-crs",
+  1134→    "Lab qgis-overpass-data selesai bila memakai titik fasilitas dari OpenStreetMap"
+  1135→   ],
+  1136→   "dataset": "Satu layer titik dengan satu kolom atribut numerik (misalnya kapasitas) dan satu kolom kategori untuk pembandingan: titik fasilitas dari OpenStreetMap hasil lab qgis-overpass-data (identifier katalog data TerraOS: osm, wajib atribusi dan mematuhi ketentuan ODbL) atau titik hasil digitasi sendiri; simpan sebagai GeoPackage, proyeksikan ke CRS proyeksi meter sesuai lab qgis-04-crs, dan pilih wilayah kecil agar pengujian cepat.",
+  1137→   "steps": [
+  1138→    "Siapkan layer titik: muat layer melalui Layer > Add Layer > Add Vector Layer, buka tabel atribut, pastikan ada satu kolom numerik untuk statistik dan satu kolom kategori, lalu pastikan CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs karena mean center dan standard distance dihitung dalam satuan peta.",
+  1139→    "Jalankan Basic statistics for fields: buka Processing Toolbox, cari algoritma itu pada kelompok Vector analysis (menu bawaan Vector > Analysis Tools juga tersedia), pilih layer dan kolom numerik, jalankan, lalu buka hasilnya melalui Processing > Results viewer; catat Count, Minimum, Maximum, Mean, Median, Standard deviation, dan Sum untuk kolom pilihan Anda.",
+  1140→    "Baca hasil secara kritis: bandingkan mean dengan median untuk menandai kecondongan sebaran nilai, periksa Range, dan cocokkan Count dengan jumlah fitur; ulangi algoritma pada kolom kategori bertipe teks untuk melihat bahwa jenis statistik yang dihitung QGIS menyesuaikan tipe kolom.",
+  1141→    "Tambahkan kolom koordinat: pastikan layer dalam CRS meter, lalu gunakan field calculator untuk membuat kolom x berisi $x dan kolom y berisi $y; dua kolom ini menjadi bahan menurunkan standard distance pada langkah berikutnya.",
+  1142→    "Hitung mean center: jalankan Mean coordinate(s) pada kelompok Vector analysis dengan layer titik Anda dan amati satu titik pusat hasil; ulangi dengan Weight field berupa kolom numerik dan bandingkan pergeseran pusatnya; ulangi pula dengan Unique ID field diisi kolom kategori sehingga menghasilkan satu pusat untuk tiap kategori sebagaimana dijelaskan pada dokumentasi algoritma.",
+  1143→    "Turunkan standard distance: dari langkah empat ambil nilai rata-rata kolom x dan y, buat kolom baru bernama kuadrat_jarak berisi (x dikurangi rata-rata x) dikuadratkan ditambah (y dikurangi rata-rata y) dikuadratkan melalui field calculator, jalankan Basic statistics for fields pada kolom itu, lalu hitung akar dari Sum dibagi Count; angka itulah standard distance, yaitu jarak standar titik terhadap mean center.",
+  1144→    "Gambarkan ringkasan pada peta: muat layer mean center di atas layer titik, lalu buat lingkaran berpusat di titik itu dengan radius sebesar standard distance memakai algoritma buffer dalam satuan meter (praktik buffer mengikuti lab qgis-05-buffer); bandingkan lingkaran standard distance dengan sebaran titik sesungguhnya dan catat bagian wilayah yang berada di luar lingkaran.",
+  1145→    "Bandingkan per kategori: jalankan Statistics by categories untuk merangkum kolom numerik per kategori, bandingkan pusat per kategori dari langkah lima dengan pusat keseluruhan, dan catat kategori dengan pusat paling menyimpang; renungkan apakah perbedaan itu mencerminkan pola nyata atau sekadar perbedaan jumlah titik per kategori.",
+  1146→    "Susun ringkasan laporan: satu tabel statistik (minimum, maksimum, rata-rata, median, simpangan baku), satu peta dengan mean center dan lingkaran standard distance, atribusi sumber data bila memakai OpenStreetMap, serta paragraf batasan yang menyatakan bahwa satu titik dan satu lingkaran menyederhanakan sebaran dan tidak menunjukkan bentuk, arah, atau klaster sebaran."
+  1147→   ],
+  1148→   "scientificExplanation": "Mean center adalah titik rata-rata koordinat: nilai x dan y seluruh titik dirata-ratakan, sehingga algoritma Mean coordinate(s) pada QGIS menghitung pusat massa geometri input dengan opsi bobot dan pengelompokan menurut kolom kategori. Standard distance adalah padanan dua dimensi dari simpangan baku, yaitu akar dari jumlah kuadrat jarak setiap titik terhadap mean center dibagi jumlah titik; karena kelompok Vector analysis pada QGIS tidak menyediakan algoritma khusus bernama standard distance, nilai itu diturunkan secara transparan dari statistik kolom koordinat sehingga pengguna memahami rumusnya, bukan hanya tombolnya. Algoritma Basic statistics for fields merangkum satu kolom dengan statistik yang menyesuaikan tipe kolom; untuk kolom numerik dihasilkan antara lain Count, Minimum, Maximum, Sum, Mean, Median, dan Standard deviation, yang dapat dikeluarkan sebagai tabel maupun berkas HTML dan dibuka melalui Processing Results viewer. Pasangan mean center dan standard distance meringkas lokasi dan penyebaran ke dalam satu titik dan satu lingkaran: sangat sensitif terhadap pencilan dan kelengkapan data, tidak menangkap bentuk sebaran, dan harus dibaca sebagai gambaran awal, bukan analisis klaster; algoritma Nearest neighbour analysis pada kelompok yang sama dapat menjadi pembanding tahap lanjut.",
+  1149→   "expectedOutput": "Tabel ringkasan statistik kolom numerik (Count, Minimum, Maximum, Mean, Median, Standard deviation, Sum), layer titik mean center keseluruhan, versi berbobot, dan versi per kategori, angka standard distance beserta catatan langkah perhitungannya, satu peta berisi titik pusat dan lingkaran standard distance, tabel Statistics by categories, serta paragraf batasan interpretasi.",
+  1150→   "commonMistakes": [
+  1151→    "Menghitung mean center dan standard distance saat layer masih CRS derajat sehingga hasil jarak tidak bermakna fisik",
+  1152→    "Mengabaikan pencilan: satu titik jauh dapat menggeser mean center dan membesarkan standard distance tanpa terlihat pada tabel statistik",
+  1153→    "Membaca rata-rata dan median sebagai angka yang selalu hampir sama tanpa memeriksa kecondongan sebaran nilai",
+  1154→    "Lupa mengisi Unique ID field saat ingin pusat per kategori sehingga QGIS hanya menghasilkan satu titik untuk seluruh layer",
+  1155→    "Menginterpretasikan lingkaran standard distance sebagai batas wilayah yang memuat semua titik, padahal banyak titik dapat berada di luar lingkaran"
+  1156→   ],
+  1157→   "troubleshooting": [
+  1158→    "Algoritma tidak ditemukan: pastikan provider QGIS aktif pada pengaturan Processing dan ketik nama persis seperti di Processing Toolbox (Basic statistics for fields, Mean coordinate(s), Statistics by categories).",
+  1159→    "Kolom $x dan $y berisi derajat: layer masih CRS geografis; reproyeksikan melalui klik kanan layer > Export > Save Features As dengan CRS proyeksi meter sebelum menghitung.",
+  1160→    "Hasil Basic statistics tidak muncul: buka Processing > Results viewer dan pastikan keluaran HTML maupun tabel tidak diatur Skip Output pada dialog algoritma.",
+  1161→    "Angka standard distance tidak masuk akal: periksa kembali nilai rata-rata x dan y yang dipakai pada ekspresi, pastikan kolom koordinat tidak berisi nilai kosong, dan pastikan jumlah fitur lebih dari nol."
+  1162→   ],
+  1163→   "challenge": "Hitung mean center dan standard distance untuk dua kategori berbeda pada data yang sama, gambar kedua lingkaran standard distance pada satu peta dengan simbol yang mudah dibedakan, lalu tulis perbandingan singkat: pusat mana yang lebih menyimpang dari pusat keseluruhan, lingkaran mana yang lebih lebar, dan apa indikasi itu untuk pertanyaan penelitian Anda.",
+  1164→   "assessment": "Jelaskan statistik apa saja yang dihasilkan Basic statistics for fields untuk kolom numerik dan makna mean, median, serta simpangan baku pada konteks data Anda; uraikan cara Mean coordinate(s) menghitung pusat termasuk opsi bobot dan pengelompokan; dan tunjukkan langkah menurunkan standard distance dari kolom koordinat beserta makna dan batasan lingkaran standard distance pada peta.",
+  1165→   "references": [
+  1166→    "QGIS User Guide: algoritma Basic statistics for fields pada kelompok Vector analysis (docs.qgis.org)",
+  1167→    "QGIS User Guide: algoritma Mean coordinate(s) pada kelompok Vector analysis (docs.qgis.org)",
+  1168→    "QGIS User Guide: algoritma Statistics by categories pada Processing (docs.qgis.org)",
+  1169→    "QGIS User Guide: algoritma Nearest neighbour analysis pada kelompok Vector analysis (docs.qgis.org)",
+  1170→    "Hak cipta dan lisensi OpenStreetMap (ODbL): osm.org/copyright"
+  1171→   ]
+  1172→  }
+  1173→ ]
+  1174→}
+  1175→

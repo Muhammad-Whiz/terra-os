@@ -1,0 +1,303 @@
+{
+ "nameId": "Mineralogi",
+ "descriptionId": "Mata kuliah ini menelaah komposisi, struktur kristal, dan sifat fisik mineral sebagai blok pembangun batuan dan bijih. Kursus mencakup kristalografi (gitter, tujuh sistem kristal, indeks Miller) dan kimia mineral, dengan penekanan pada substitusi ionik, solid solution, dan kelompok silikat dari nesosilikat hingga tektosilikat. Mahasiswa menguasai identifikasi spesimen tangan melalui kekerasan, cleavage, fracture, kilap, streak, habit, dan bobot jenis, lalu memperluasnya ke identifikasi optik dan instrumen: mikroskop polarisasi, difraksi sinar-X, dan mikroanalisis. Kursus menelaah mineral pembentuk batuan, mineral aksesori, dan mineral bijih yang bernilai ekonomis, lalu menempatkannya dalam endowment mineral Indonesia: laterit nikel Sulawesi dan Halmahera, placer timah Bangka-Belitung, bauksit Bintan, emas epithermal, serta sistem porfiri tembaga-emas Grasberg dan Batu Hijau.",
+ "deepIntroduction": "Mineral adalah huruf-huruf alfabet geologi: tanpa mengenal mineral, tidak ada kalimat geologi yang dapat dibaca. Petrologi, geokimia, eksplorasi, dan petrografi semuanya bertumpu pada kemampuan mengenali mineral dan struktur kristalnya. Kursus ini menuntut dua modal berbeda yang saling melengkapi: pengetahuan kimiawi-kristalografis (mengapa mineral tertentu stabil di lingkungan tertentu) dan keterampilan tangan (mengenali mineral dari sifat fisiknya). Mahasiswa juga belajar mengoperasikan alur identifikasi bertingkat: mulai spesimen tangan, lanjut mikroskop polarisasi pada thin section, hingga konfirmasi instrumen seperti XRD ketika kesimpulan optik kurang meyakinkan.\n\nKonteks Indonesia menjadikan mineralogi mata kuliah bernilai ekonomi tinggi: negara ini menyimpan laterit nikel Sulawesi dan Halmahera yang menjadi tulang punggung industri baterai, placer timah (kassiterit) Bangka-Belitung yang terkenal sejak kolonial, bauksit Bintan, serta sistem porfiri tembaga-emas dunia seperti Grasberg di Papua dan Batu Hijau di Sumbawa. Setiap kelas endapan ini menyimpan cerita mineralogi yang berbeda: laterit adalah hasil pelapukan intensif tropis yang memperkaya nikel; placer timah adalah produk konsentrasi kassiterit yang tahan pelapukan; porfiri adalah produk magmatisme busur yang membawa tembaga dan emas dari kedalaman. Mempelajarinya menghubungkan struktur kristal dengan kebijakan energi dan ekonomi nasional.",
+ "objectivesId": [
+  "Menjelaskan struktur kristal dan kimia mineral dengan tepat.",
+  "Mengklasifikasikan kelompok silikat menurut struktur.",
+  "Mengidentifikasi mineral dari sifat fisik dan optik.",
+  "Membedakan mineral pembentuk batuan dan mineral bijih.",
+  "Menilai sumberdaya mineral Indonesia beserta lingkungan terbentuknya."
+ ],
+ "prerequisitesId": [
+  "Geologi Umum (D-01)",
+  "Kimia dasar"
+ ],
+ "conceptsId": [
+  {"term": "Struktur kristal", "en": "Crystal structure", "def": "Susunan teratur atom dalam mineral yang menentukan bentuk kristal, sifat fisik, dan kestabilannya."},
+  {"term": "Solid solution", "en": "Solid solution", "def": "Serangkaian komposisi antara dua ujung (end-member) yang terjadi bila ion ter substitusi dalam struktur tanpa mengubah kerangkanya."},
+  {"term": "Tetrahedron silikat", "en": "Silicate tetrahedron", "def": "Unit dasar SiO4 yang menautkan oksigen dengan silikon dan menyusun keluarga besar mineral silikat menurut cara berpautnya."},
+  {"term": "Kekerasan Mohs", "en": "Mohs hardness", "def": "Skala relatif kekerasan 1-10 (talc sampai diamond) yang dipakai sebagai uji cepat identifikasi mineral."},
+  {"term": "Cleavage", "en": "Cleavage", "def": "Kemampuan mineral memecah sepanjang bidang lemah struktur kristal, salah satu sifat diagnostik terpenting identifikasi."},
+  {"term": "Kilap", "en": "Luster", "def": "Cara permukaan mineral memantulkan cahaya (metalik, sub-metalik, vitreous, dll.) yang membantu membedakan kelompok bijih dan non-bijih."},
+  {"term": "Polimorf", "en": "Polymorph", "def": "Dua atau lebih mineral dengan komposisi sama tetapi struktur kristal berbeda, misalnya diamond dan graphite."},
+  {"term": "Mineral bijih", "en": "Ore mineral", "def": "Mineral yang mengandung logam bernilai ekonomis sehingga layak ditambang, seperti kassiterit, pirite, dan galena."},
+  {"term": "Laterit", "en": "Laterite", "def": "Tanah keras hasil pelapukan intensif tropis yang memperkaya elemen tertentu, dasar endapan nikel dan bauksit Indonesia."},
+  {"term": "Endapan porfiri", "en": "Porphyry deposit", "def": "Endapan tembaga-emas skala besar yang terbentuk dari fluida magmatik intrusi porfiri di zona subduksi."}
+ ],
+ "theoriesId": [
+  "Seri reaksi Bowen: urutan kristalisasi mineral dari magma yang menjelaskan asosiasi mineral dan kestabilannya.",
+  "Crystal field theory: penjelasan warna dan magnetisme mineral dari lingkungan elektron ion transisi seperti Fe dan Mn.",
+  "Solid solution dan fase (aturan fase): kerangka memahami rentang komposisi mineral dan fase yang stabil pada suhu-tekkan tertentu.",
+  "Klasifikasi geokimia Goldschmidt: pengelompokan elemen menurut kecenderungan menyebar (lithophile, siderophile, dll.) yang menjelaskan distribusi elemen."
+ ],
+ "applicationsId": [
+  "Eksplorasi mineral dan karakterisasi bijih untuk industri tambang.",
+  "Penilaian mineral industri (kaolin, kalsit, batu gamping).",
+  "Pengujian material konstruksi dan keramik.",
+  "Kurasi museum dan pengembangan geoheritage."
+ ],
+ "indonesiaExamples": [
+  {"title": "Laterit nikel Sulawesi dan Halmahera", "location": "Sulawesi Tengah/Tenggara dan Maluku Utara (Halmahera)", "detail": "Pelapukan intensif iklim tropis pada batuan ultramafik menghasilkan laterit nikel yang kaya limonit dan garnierite, kini menjadi bahan baku utama industri baterai Indonesia. Kasus ini menunjukkan cara iklim, batuan induk, dan topografi bekerja bersama membentuk endapan residu."},
+  {"title": "Placer timah Bangka-Belitung", "location": "Kepulauan Bangka-Belitung", "detail": "Kassiterit (SnO2) yang tahan pelapukan terkonsentrasi di sedimen sungai dan pesisir Bangka-Belitung, menjadikan pulau-pulau ini salah satu sumber timah dunia sejak era kolonial. Kasus ini memperlihatkan cara proses pelapukan dan transportasi membentuk endapan placer yang bernilai tinggi."},
+  {"title": "Bauksit Bintan", "location": "Kepulauan Riau (Pulau Bintan)", "detail": "Pelapukan kuat batuan aluminosilikat tropis di Bintan menghasilkan bauksit (alumina) sebagai endapan residu, melengkapi pola laterit Indonesia maritim. Kasus ini melatih pembacaan hubungan iklim, batuan induk, dan keberlanjutan cadangan."},
+  {"title": "Sistem porfiri Cu-Au Grasberg dan Batu Hijau", "location": "Papua (Grasberg) dan Nusa Tenggara Barat (Batu Hijau)", "detail": "Grasberg di Papua dan Batu Hijau di Sumbawa adalah sistem porfiri tembaga-emas skala dunia yang terbentuk dari magmatisme busur yang kaya fluida. Membandingkan keduanya melatih pembacaan mineralogi bijih (kalkopirite, bornite) dan alterasi yang menyertainya."}
+ ],
+ "internationalExample": "Chuquicamata di gurun Atacama, Chile, adalah salah satu deposit porfiri tembaga terbesar dunia dengan mineralogi kalkopirite-kolkosin yang kaya dan alterasi hidrotermal berjenjang. Deposit ini menjadi rujukan internasional standar model porfiri yang juga dipakai untuk menilai sistem sejenis di Indonesia seperti Batu Hijau.",
+ "topics": [
+  {
+   "topic_id": "D-02-T01",
+   "titleId": "Kristalografi",
+   "introId": "Topik ini memberi fondasi struktur kristal yang menjadi dasar semua sifat mineral.",
+   "subtopics": [
+    {
+     "id": "D-02-T01-S01",
+     "titleId": "Gitter kristal dan unit cell",
+     "explanationId": "Kristal tersusun dari gitter atom yang berulang secara periodik; unit cell adalah blok terkecil yang menggambarkan pola ulang seluruh kristal. Parameter unit cell (a, b, c, sudut) menentukan simetri dan sifat fisik mineral. Pemahaman gitter menjadi dasar XRD yang membaca jarak antar bidang kristal.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T01-S02",
+     "titleId": "Tujuh sistem kristal dan 32 kelas",
+     "explanationId": "Semua kristal tergolong ke tujuh sistem (isometric/kubik, tetragonal, orthorhombic, monoclinic, triclinic, hexagonal, trigonal) dengan 32 kelas simetri. Sistem membantu mengorganisasi mineral dan memperkirakan sifat optiknya, misalnya mineral triclinic umumnya birefringence lebih menonjol. Mahasiswa belajar mengenali sistem dari habit dan sudut kristal.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T01-S03",
+     "titleId": "Indeks Miller dan bentuk kristal",
+     "explanationId": "Indeks Miller (hkl) menandai bidang kristal dengan angka bulat, menjadi bahasa standar untuk menyebut cleavage dan bidang refleksi XRD. Bentuk kristal (crystal form) seperti piramida, prisma, dan pinacoid tersusun dari bidang yang serupa simetri. Latihan membaca indeks Miller menjadi latihan dasar kristalografi.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T01-S04",
+     "titleId": "Elemen simetri",
+     "explanationId": "Elemen simetri (center, mirror plane, axis rotasi) mendefinisikan kelas kristal dan membatasi bentuk yang mungkin. Simetri juga menjelaskan sifat isotropi atau anisotropi yang terlihat di mikroskop polarisasi. Kosakata simetri menjadi jembatan antara kristalografi teoritis dan pengamatan optik praktis.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T01-S05",
+     "titleId": "Polimorfisme dan pseudomorfisme",
+     "explanationId": "Polimorf terjadi bila satu komposisi mengkristal dalam beberapa struktur berbeda pada kondisi tekanan-suhu berbeda (diamond vs graphite, quartz vs tridymite). Pseudomorf terjadi bila satu mineral menggantikan bentuk mineral lain tanpa mengubah bentuk luar. Keduanya menunjukkan struktur kristal sebagai fungsi kondisi terbentuknya.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-02-T02",
+   "titleId": "Kimia Mineral",
+   "introId": "Topik ini membahas cara atom menata diri dalam mineral dan bagaimana komposisi bervariasi.",
+   "subtopics": [
+    {
+     "id": "D-02-T02-S01",
+     "titleId": "Substitusi ionik dan solid solution",
+     "explanationId": "Ion dengan ukuran dan muatan serupa dapat menggantikan satu sama lain dalam struktur (Fe-Mg dalam olivine, Ca-Na dalam plagioclase), menghasilkan solid solution dengan komposisi berjenjang. Pengetahuan ini menjelaskan variasi komposisi mineral dalam satu spesies dan penting untuk penanggalan serta interpretasi geokimia. Dua seri plagioclase (Albite-Anorthite) adalah contoh klasiknya.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T02-S02",
+     "titleId": "Koordinasi dan keseimbangan muatan",
+     "explanationId": "Setiap atom menuntut koordinasi tertentu (jumlah ligand yang mengelilinginya) dan keseimbangan muatan keseluruhan mineral. Pelanggaran keseimbangan muatan menyebabkan mineral tidak stabil atau membutuhkan substitusi majemuk untuk menetralkan. Konsep ini menunjukkan cara kimia mengatur struktur mineral.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T02-S03",
+     "titleId": "Membaca formula mineral",
+     "explanationId": "Formula mineral seperti CaMgSi2O6 (diopside) menyatakan proporsi atom dan hubungan struktur (tetrahedra dan kation). Mahasiswa dilatih membaca formula menurut kelompok silikat dan menghitung rasio oksigen-silikon sebagai penanda struktur. Keterampilan ini wajib sebelum masuk kelompok silikat.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T02-S04",
+     "titleId": "Perilaku elemen pembentuk batuan utama",
+     "explanationId": "Elemen pembentuk batuan utama (Si, Al, Fe, Mg, Ca, Na, K) memiliki kecenderungan masuk mineral tertentu menurut radius ionik dan valensi. Perilaku ini mengatur asosiasi mineral pada tiap kelas batuan. Pemahamannya menjadi dasar geokimia batuan pada kursus petrologi.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T02-S05",
+     "titleId": "Relasi kestabilan (pengantar)",
+     "explanationId": "Setiap mineral stabil pada rentang suhu, tekanan, dan aktivitas fluida tertentu; di luar rentang itu ia bereaksi menjadi mineral lain. Diagram fasa sederhana menjadi alat pertama untuk memahami kestabilan ini. Pengetahuan ini menjadi fondasi petrologi metamorf dan eksperimen petrologi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-02-T03",
+   "titleId": "Kelompok Mineral Silikat",
+   "introId": "Topik ini menata keluarga silikat menurut cara tetrahedron berpaut, kosakata inti semua mineral pembentuk batuan.",
+   "subtopics": [
+    {
+     "id": "D-02-T03-S01",
+     "titleId": "Nesosilikat: olivine dan garnet",
+     "explanationId": "Nesosilikat menyusun tetrahedron yang berdiri sendiri tanpa berbagi oksigen, menghasilkan struktur padat (olivine, garnet, zircon, kyanite). Olivine menjadi mineral utama mantel dan batuan ultramafik, sedangkan garnet diagnostik metamorfisme grade tinggi. Mengenali keduanya menjadi kunci identifikasi batuan gelap dan metamorfik.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T03-S02",
+     "titleId": "Sorosilikat dan siklosilikat",
+     "explanationId": "Sorosilikat menyusun pasangan tetrahedron (epidote), sedangkan siklosilikat menyusun cincin tetrahedron (beryl, tourmaline). Jumlah kecil dibanding kelompok lain tetapi beberapa mineralnya penting secara diagnostik dan gemologi. Kelompok ini menuntut kecermatan karena habitnya kadang menyesatkan.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T03-S03",
+     "titleId": "Inosilikat: piroksen dan amphibole",
+     "explanationId": "Inosilikat menyusun rantai tetrahedron tunggal (piroksen) dan rangkap (amphibole), dua kelompok utama batuan beku gelap. Pembeda klasiknya adalah sudut cleavage: piroksen menunjukkan dua arah hampir tegak lurus, amphibole dua arah miring 56/124 derajat. Kemampuan membedakan keduanya penting untuk pengelompokan batuan beku.",
+     "misconception": "Kesalahan umum menyamakan piroksen dengan amphibole karena warna sama; pembeda yang benar adalah sudut cleavage dan struktur, bukan warna."
+    },
+    {
+     "id": "D-02-T03-S04",
+     "titleId": "Filosilikat: mika dan mineral lempung",
+     "explanationId": "Filosilikat menyusun lembar tetrahedron (mika, talc, chlorite, mineral lempung seperti kaolinite dan smectite), menghasilkan cleavage sepatu dan sifat pembengkakan pada lempung tertentu. Mineral lempung menjadi pilar geomaterial, teknologi seramik, dan sains tanah. Kelompok ini juga diagnostik alterasi hidrotermal pada eksplorasi.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T03-S05",
+     "titleId": "Tektosilikat: quartz, feldspar, feldspathoid",
+     "explanationId": "Tektosilikat menyusun kerangka tiga dimensi tetrahedron (quartz, feldspar, feldspathoid), kelompok yang paling dominan di kerak bumi. Feldspar terbagi plagioclase (Na-Ca) dan alkali feldspar (Na-K) yang menjadi dasar klasifikasi batuan beku QAPF. Feldspathoid muncul bila silica kurang, menjadi indikator batuan alkaline.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-02-T04",
+   "titleId": "Sifat Fisik dan Identifikasi",
+   "introId": "Topik ini melatih identifikasi mineral dengan tangan: keterampilan yang diuji di setiap kelulusan geologi.",
+   "subtopics": [
+    {
+     "id": "D-02-T04-S01",
+     "titleId": "Kekerasan Mohs dan uji gosok",
+     "explanationId": "Skala Mohs (1-10) menyediakan referensi cepat: talc lembut, quartz keras, diamond paling keras. Uji gosok dengan pisau, kaca, atau mineral standar memberi rentang kekerasan yang menuntun identifikasi. Praktik yang baik menggabungkan beberapa sifat, bukan mengandalkan satu uji.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T04-S02",
+     "titleId": "Cleavage, fracture, parting",
+     "explanationId": "Cleavage adalah kecenderungan pecah sepanjang bidang kristal (1, 2, 3, atau 4 arah), fracture adalah pecahan tidak teratur, parting adalah pecah sepanjang bidang lemah tertentu. Sudut cleavage menjadi diagnostik piroksen vs amphibole. Mengamati dengan cahaya datang yang tepat membuat cleavage terlihat jelas.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T04-S03",
+     "titleId": "Kilap, streak, warna",
+     "explanationId": "Kilap (metalik, submetalik, vitreous, resinous) membedakan bijih dari silikat; streak (warna serbuk di lempung porselen) lebih stabil daripada warna permukaan; warna hanyalah petunjuk awal karena banyak mineral memiliki variasi warna. Kombinasi ketiganya menjadi alat cepat identifikasi di lapangan.",
+     "misconception": "Kesalahan umum mengandalkan warna sebagai penanda utama; banyak mineral memiliki variasi warna yang luas, sedangkan streak dan kilap jauh lebih diagnostik."
+    },
+    {
+     "id": "D-02-T04-S04",
+     "titleId": "Habit dan twinning",
+     "explanationId": "Habit adalah bentuk khas mineral (prismatik, tabular, acicular, botryoidal) yang membantu mengenali spesies pada spesimen tangan. Twinning (kristal kembar) seperti twin plagioclase albite memberi pola garis pada thin section. Keduanya menjadi pintu masuk identifikasi optik.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T04-S05",
+     "titleId": "Bobot jenis dan magnetisme",
+     "explanationId": "Bobot jenis (specific gravity) menandai kelompok berat seperti bijih besi dan sulfide; magnetisme membedakan magnetite (ferro-magnetik kuat) dari hematite (paramagnetik lemah). Uji magnet dan perbandingan bobot menjadi cepat dan murah di lapangan. Sifat ini juga relevan untuk pemisahan gravitasi-magnetik pada eksplorasi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-02-T05",
+   "titleId": "Metode Identifikasi Analitis",
+   "introId": "Topik ini memperkenalkan alat identifikasi lanjutan ketika sifat fisik tidak cukup.",
+   "subtopics": [
+    {
+     "id": "D-02-T05-S01",
+     "titleId": "Dasar mikroskop polarisasi",
+     "explanationId": "Mikroskop polarisasi membaca thin section (30 mikron) dengan cahaya terpolasi, menyediakan sifat optik seperti relief, pleochroism, dan birefringence. Alat ini menjadi standar identifikasi mineral pada petrologi. Pengenalan dasarnya di kursus ini menyusul kursus petrologi (D-03) yang memperdalamnya.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T05-S02",
+     "titleId": "Difraksi sinar-X (XRD)",
+     "explanationId": "XRD membaca pola refleksi sinar-X dari jarak antar bidang kristal, menghasilkan fingerprint yang mencocokkan mineral dengan database. Alat ini penting untuk mineral halus seperti lempung yang sulit diidentifikasi optik. Latihan interpretasi pola XRD sederhana menjadi tugas kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T05-S03",
+     "titleId": "Mikroskopi elektron dan microprobe",
+     "explanationId": "Electron microprobe mengukur komposisi kimiawi titik sangat kecil pada mineral, menjadi alat kunci penelitian modern. Scanning electron microscopy menambahkan pencitraan morfologi dan komposisi permukaan. Pengenalan alat ini menunjukkan arah riset mineralogi lanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T05-S04",
+     "titleId": "Teknik spektroskopi",
+     "explanationId": "Spektroskopi (infra merah, Raman, XRF portabel) menyediakan identifikasi cepat tanpa preparasi rumit, dipakai di lapangan dan laboratorium. XRF portabel menjadi alat umum eksplorasi untuk menaksir kandungan logam. Pemahaman prinsip dasarnya cukup pada tingkat kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T05-S05",
+     "titleId": "Alur identifikasi spesimen tangan sistematis",
+     "explanationId": "Alur sistematis menggabungkan tahapan: observasi kilap dan warna, uji kekerasan dan streak, pengamatan cleavage, perbandingan bobot, lalu konfirmasi dengan alat bila perlu. Mahasiswa dilatih mendokumentasikan setiap langkah agar kesimpulan dapat diperiksa ulang. Alur ini menjadi standar praktikum identifikasi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-02-T06",
+   "titleId": "Mineral Pembentuk Batuan dan Bijih; Sumberdaya Indonesia",
+   "introId": "Topik penutup menyambungkan mineral dengan batuan dan endowment mineral Indonesia.",
+   "subtopics": [
+    {
+     "id": "D-02-T06-S01",
+     "titleId": "Silikat kerangka pada batuan umum",
+     "explanationId": "Batuan umum tersusun dari silikat kerangka: granit (quartz, feldspar alkali, plagioclase, mika), basal (plagioclase, piroksen, olivine), dan sedimen detrital (quartz, feldspar, mika). Mengenal asosiasi ini menjadikan mahasiswa dapat membaca nama batuan langsung dari mineral dominannya. Latihan identifikasi pada batuan umum menjadi tugas praktikum.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T06-S02",
+     "titleId": "Mineral aksesori",
+     "explanationId": "Mineral aksesori hadir dalam jumlah kecil tetapi bermakna diagnostik: zircon (penanggalan U-Pb), apatite, sphene, magnetite, dan tourmaline. Kehadirannya menyimpan informasi tentang asal magma, metamorfisme, atau alterasi. Mengenali aksesori menandai kemampuan observasi yang lebih halus.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T06-S03",
+     "titleId": "Mineral bijih: sulfide, oksida, hidroksida",
+     "explanationId": "Mineral bijih utama tergolong sulfide (pyrite, chalcopyrite, galena), oksida (magnetite, hematite, cassiterite), dan hidroksida (limonite, gibbsite). Kelas endapan berbeda menyimpan kombinasi berbeda; porfiri kaya sulfide Cu, sedangkan laterit kaya oksida-hidroksida. Pemahaman ini menjadi dasar penilaian endapan bijih.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T06-S04",
+     "titleId": "Laterit nikel Sulawesi dan Halmahera",
+     "explanationId": "Pelapukan tropis pada batuan ultramafik menghasilkan laterit nikel dengan dua horizon utama: limonit (goethite yang memuat nikel) dan saprolit (garnierite). Indonesia kini menjadi salah satu pemasok nikel terbesar dunia yang menggerakkan industri baterai. Kasus ini memperlihatkan cara iklim dan batuan induk bekerja membentuk endapan residu.",
+     "misconception": null
+    },
+    {
+     "id": "D-02-T06-S05",
+     "titleId": "Timah Bangka-Belitung dan bauksit Bintan",
+     "explanationId": "Kassiterit tahan pelapukan terkonsentrasi menjadi placer timah di Bangka-Belitung, sedangkan bauksit Bintan lahir dari pelapukan aluminosilikat tropis. Keduanya menjadi endapan residu-placer yang klasik, dengan sejarah tambang yang menuntut pembahasan keberlanjutan. Kasus ini melatih pembacaan proses pelapukan sebagai mesin pemusatan mineral."},
+    {
+     "id": "D-02-T06-S06",
+     "titleId": "Sistem porfiri Cu-Au: Grasberg dan Batu Hijau",
+     "explanationId": "Sistem porfiri menghasilkan deposit tembaga-emas skala besar yang terbentuk dari intrusi porfiri busur yang kaya fluida, dengan mineral bijih kalkopirite dan bornite beserta alterasi filicik-potassic. Grasberg di Papua dan Batu Hijau di Sumbawa adalah contoh terbesar Indonesia. Membandingkan keduanya melatih pembacaan model endapan porfiri standar dunia."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {"title": "Identifikasi 20 mineral umum", "task": "Dengan set spesimen tangan yang disediakan, identifikasi 20 mineral umum menggunakan alur sistematis (kilap, kekerasan, streak, cleavage, bobot); laporkan sifat diagnostik yang menjadi dasar tiap keputusan."},
+  {"title": "Drill pengukuran cleavage dan kekerasan", "task": "Ukur sudut cleavage (dua arah) pada 5 spesimen piroksen/amphibole/feldspar dengan contact goniometer atau pengukuran manual, dan uji kekerasan dengan set standar Mohs; laporkan dalam tabel."},
+  {"title": "Observasi thin section (pengantar)", "task": "Amati 3 thin section di mikroskop polarisasi: identifikasi mineral dominan, catat birefringence dan twinning yang terlihat, dan tuliskan dugaan batuan induknya."},
+  {"title": "Interpretasi pola XRD", "task": "Terima satu pola XRD sampel lempung; cocokkan puncak utama dengan database (misalnya Mindat atau ICDD yang disediakan) dan tuliskan mineral yang teridentifikasi beserta kepercayaannya."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan nesosilikat, inosilikat, filosilikat, dan tektosilikat dari sisi struktur tetrahedron, dengan satu contoh mineral untuk masing-masing.", "type": "konsep"},
+  {"q": "Analisislah cara pelapukan tropis membentuk laterit nikel di Sulawesi-Halmahera dan bauksit di Bintan, dengan menimbang peran batuan induk, iklim, dan topografi.", "type": "esai"},
+  {"q": "Bedakan piroksen dan amphibole dari sisi struktur, cleavage, dan lingkungan geologis yang khas.", "type": "konsep"},
+  {"q": "Suatu isotop peluruhan memiliki taha waktu 700 juta tahun; bila dalam sampel mineral tersisa 25% isotop induk, hitung jumlah taha waktu yang telah lewat dan estimasikan usianya.", "type": "numerik"},
+  {"q": "Evaluasilah alur identifikasi spesimen tangan: langkah mana yang paling sering salah dilakukan mahasiswa, dan bagaimana penggunaan alat (XRD, mikroskop) memperbaiki kesimpulan?", "type": "esai"}
+ ],
+ "commonMistakes": [
+  "Mengandalkan warna sebagai penanda utama identifikasi mineral, padahal streak, kilap, dan cleavage lebih diagnostik.",
+  "Menganggap setiap kristal transparan adalah quartz tanpa mengecek birefringence dan bentuknya.",
+  "Mencampur mineral menjadi satu identitas karena habit mirip, tanpa menguji sifat fisik yang berbeda.",
+  "Menganggap porfiri, placer, dan laterit memiliki proses terbentuk yang sama.",
+  "Melaporkan identifikasi mineral tanpa menyebut bukti sifat yang mendukung keputusan."
+ ],
+ "conceptualSummary": "Mineralogi menyediakan kosakata material geologi: struktur kristal menentukan sifat fisik dan kestabilan, dan kelompok silikat menyusun batuan utama kerak. Identifikasi mineral bergerak bertingkat dari spesimen tangan (kekerasan, cleavage, kilap) ke optik dan instrumen (XRD, microprobe). Kelompok bijih menyimpan nilai ekonomi yang membedakan endapan porfiri, placer, dan laterit. Endowment Indonesia, dari laterit nikel Sulawesi-Halmahera dan timah Bangka-Belitung sampai bauksit Bintan dan porfiri Grasberg-Batu Hijau, memberi konteks praktis yang kaya. Kursus ini menjadi fondasi petrologi, eksplorasi, dan sains material geologis.",
+ "competenciesId": [
+  "Mengidentifikasi mineral umum berdasarkan sifat fisiknya.",
+  "Mengklasifikasikan struktur silikat dengan tepat.",
+  "Menafsirkan data XRD dasar untuk identifikasi mineral.",
+  "Mengaitkan mineral dengan jenis batuan dan endapan bijihnya.",
+  "Menilai sumberdaya mineral Indonesia menurut lingkungan terbentuknya."
+ ],
+ "finalCompetency": "Mahasiswa mampu mengidentifikasi mineral secara sistematis dari sifat fisik dan optik, mengklasifikasikan kelompok silikat, dan mengaitkan mineral dengan endapan mineral Indonesia."
+}

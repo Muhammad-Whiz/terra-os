@@ -1,0 +1,448 @@
+{
+ "code": "D-03",
+ "title": "Petrology (Petrologi)",
+ "nameId": "Petrologi",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 3-4",
+ "credits": "3 SKS",
+ "descriptionId": "Mata kuliah ini mempelajari asal-usul, klasifikasi, dan evolusi batuan beku, sedimen, dan metamorf. Bagian beku membahas pembangkitan magma dan diferensiasi, seri reaksi Bowen, klasifikasi berdasarkan mineralogi dan kimia (skema QAPF dan TAS), serta tekstur diagnostik. Bagian sedimen meliputi pelapukan, transportasi, deposisi, dan diagenesis, dari batuan siliklastik detrital hingga karbonat dan sedimen kimia. Bagian metamorf menganalisis kendali panas-tekanan-fluida, grade metamorfisme, dan fasies dari zeolite hingga eclogite. Latihan berpusat pada mikroskop petrografi dengan sifat optik (relief, pleochroism, birefringence, extinction) untuk mengidentifikasi mineral dan tekstur pada thin section. Contoh Indonesia mencakup andesit dan basal busur Sunda, piroklastik kaldera Toba dan Krakatau, serta tanah metamorf grade tinggi di Indonesia timur.",
+ "deepIntroduction": "Petrologi adalah disiplin yang menjawab pertanyaan inti geologi: dari mana batuan berasal dan bagaimana ia terbentuk. Tiga kelas batuan menyimpan tiga cerita yang berbeda: beku menyimpan sejarah magma dan kerak baru, sedimen menyimpan sejarah permukaan bumi (iklim, air, kehidupan), dan metamorf menyimpan sejarah panas-tekanan kerak dalam. Menguasai ketiganya berarti mampu membaca kerak sebagai buku yang ditulis dalam bahasa mineral dan tekstur. Keterampilan mikroskop petrografi menjadi inti kursus ini karena sebagian besar informasi petrogenesis tersimpan pada skala mikron yang tidak terlihat di spesimen tangan.\n\nIndonesia memberi konteks petrologi yang sangat kaya: busur Sunda menghasilkan andesit kals-alkali sebagai batuan dominan gunung aktif; kaldera Toba dan Krakatau menyimpan piroklastik silicic yang mengubah lanskap dan iklim regional; wilayah timur menyimpan metamorfisme grade tinggi di zona tabrakan Banda. Kursus ini memadukan teori (seri reaksi Bowen, model diferensiasi, fasies metamorf) dengan praktik (identifikasi thin section, klasifikasi QAPF-TAS, interpretasi seri magma). Mahasiswa yang lulus kursus ini siap masuk geokimia batuan, petrologi eksperimen, dan karakterisasi batuan untuk geothermal, agregat, dan reservoir hidrokarbon.",
+ "objectivesId": [
+  "Mengklasifikasikan batuan beku, sedimen, dan metamorf dengan standar internasional.",
+  "Menjelaskan evolusi magma dan seri reaksi Bowen.",
+  "Mendeskripsikan diagenesis dan fasies metamorfisme.",
+  "Mengidentifikasi mineral dan tekstur pada thin section.",
+  "Menafsirkan petrogenesis batuan vulkanik Indonesia."
+ ],
+ "prerequisitesId": [
+  "Geologi Umum (D-01)",
+  "Mineralogi (D-02)",
+  "Kimia dasar"
+ ],
+ "conceptsId": [
+  {
+   "term": "Magma",
+   "en": "Magma",
+   "def": "Cairan silikat panas dengan kristal dan gas terlarut yang membentuk batuan beku saat membeku, baik intrusi maupun ekstrusi."
+  },
+  {
+   "term": "Kristalisasi fraksinasi",
+   "en": "Fractional crystallization",
+   "def": "Pemisahan kristal awal dari cairan yang mengubah komposisi magma secara bertahap menuju lebih evolusi."
+  },
+  {
+   "term": "Diagram QAPF",
+   "en": "QAPF diagram",
+   "def": "Skema klasifikasi batuan beku berbasis proporsi mineral (quartz, alkali feldspar, plagioclase, feldspathoid)."
+  },
+  {
+   "term": "Diagenesis",
+   "en": "Diagenesis",
+   "def": "Proses kimia-fisika sedimen setelah deposisi (kompaksi, sementasi, rekristalisasi) yang mengubah sedimen menjadi batuan."
+  },
+  {
+   "term": "Fasies metamorf",
+   "en": "Metamorphic facies",
+   "def": "Kelompok asosiasi mineral yang menandai kombinasi suhu-tekanan tertentu pada metamorfisme, dari zeolite hingga eclogite."
+  },
+  {
+   "term": "Thin section",
+   "en": "Thin section",
+   "def": "Lempengan batuan tebal sekitar 30 mikron yang dipasang di kaca untuk pengamatan optik di mikroskop polarisasi."
+  },
+  {
+   "term": "Birefringence",
+   "en": "Birefringence",
+   "def": "Perbedaan indeks bias dua arah pada mineral anisotropik yang menghasilkan warna interferensi di bawah cahaya terpolasi silang."
+  },
+  {
+   "term": "Andesit",
+   "en": "Andesite",
+   "def": "Batuan beku vulkanik menengah (silica 52-63%) yang khas busur vulkanik dan menjadi batuan dominan busur Sunda."
+  },
+  {
+   "term": "Pumice",
+   "en": "Pumice",
+   "def": "Batuan vulkanik silicic berpori gas yang terbentuk dari magma gas kaya yang menggelembung saat erupsi."
+  },
+  {
+   "term": "Tekstur porphyritic",
+   "en": "Porphyritic texture",
+   "def": "Tekstur beku dengan fenocrystal besar di dalam matriks halus, menyatakan dua tahap kristalisasi pada kecepatan pendinginan berbeda."
+  },
+  {
+   "term": "Mineral indeks",
+   "en": "Index mineral",
+   "def": "Mineral tertentu (chlorite, biotite, garnet, staurolite) yang kehadirannya menandai grade metamorfisme tertentu."
+  }
+ ],
+ "theoriesId": [
+  "Seri reaksi Bowen: urutan kristalisasi mineral beku yang menjelaskan evolusi magma dan asosiasi mineral.",
+  "Teori diferensiasi magmatik: mekanisme (fraksinasi, asimilasi, pencampuran) yang mengubah komposisi magma.",
+  "Konsep fasies metamorf: asosiasi mineral sebagai penanda kombinasi suhu-tekanan.",
+  "Sistem klasifikasi TAS dan QAPF: standar internasional pengelompokan batuan beku berbasis kimia dan mineralogi.",
+  "Hukum fasies Walther: hubungan vertikal dan horizontal fasies sedimen dalam satu lingkungan deposisi."
+ ],
+ "applicationsId": [
+  "Evaluasi sumberdaya geothermal (karakterisasi alterasi dan batuan wadah).",
+  "Sourcing agregat dan batu bangunan (dimension stone).",
+  "Karakterisasi produk bahaya vulkanik untuk mitigasi.",
+  "Petrografi reservoir hidrokarbon untuk karakterisasi porositas-permeabilitas."
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Andesit kals-alkali busur Sunda",
+   "location": "Gunung Merapi (Yogyakarta/Jawa Tengah) dan busur Sunda",
+   "detail": "Andesit kals-alkali yang kaya piroksen dan plagioclase menjadi batuan dominan busur Sunda, termasuk Merapi, akibat subduksi yang menyuburkan magma hidrat. Studi petrografinya memperlihatkan fenocrystal plagioclase dan glomerocryst yang merekam sejarah pendinginan dalam reservoir."
+  },
+  {
+   "title": "Piropiklastik kaldera Toba dan Krakatau",
+   "location": "Toba (Sumatra Utara) dan Krakatau (Selat Sunda)",
+   "detail": "Erupsi kaldera Toba dan Krakatau meninggalkan deposit pumice dan tuff silicic yang luas, dengan tekstur vesicular dan asam paling khas silicic vulkanisme Indonesia. Analisis tekstur dan komposisinya melatih pembacaan sejarah erupsi dan jarak dispersi produknya."
+  },
+  {
+   "title": "Basalt pengaturan back-arc dan samudra",
+   "location": "Wilayah Indonesia timur (basin back-arc dan lempeng samudra)",
+   "detail": "Basalt tholeiitic pada pengaturan back-arc dan lempeng samudra di Indonesia timur menandai kerak baru yang lahir dari ekspansi, berbeda dari magma kals-alkali busur. Perbandingan keduanya melatih diskriminasi tektonik berbasis petrologi dan geokimia."
+  },
+  {
+   "title": "Lahar dan deposit vulkanik terlapuk ulang",
+   "location": "Lereng Merapi dan gunung api Jawa",
+   "detail": "Deposit lahar dan sedimen vulkanik yang terlapuk ulang di lereng gunung api Jawa menunjukkan cara produk erupsi diproses ulang menjadi material sedimen. Kasus ini menjembatani petrologi beku dengan sedimentologi di konteks busur vulkanik aktif."
+  }
+ ],
+ "internationalExample": "Islandia menampilkan petrologi beku samudra secara utuh: basal tholeiitic dari ridge dan hotspot, shield volcano, serta fenomena rift aktif di mana lempeng Amerika dan Eurasia menyebar. Daerah ini menjadi laboratorium klasik petrologi kerak samudra yang menjadi pembanding bagi vulkanisme busur Indonesia.",
+ "topics": [
+  {
+   "topic_id": "D-03-T01",
+   "titleId": "Batuan Beku dan Magma",
+   "introId": "Topik awal menjelaskan cara magma terbentuk, berevolusi, dan membeku.",
+   "subtopics": [
+    {
+     "id": "D-03-T01-S01",
+     "titleId": "Mekanisme pelelehan di mantel dan kerak",
+     "explanationId": "Magma terbentuk lewat tiga mekanisme utama: pelelehan dekompresi (ridge, rift), pelelehan flux oleh air dari lempeng yang menyelam (busur), dan pelelehan transfer panas (intrusi yang melelehkan kerak). Masing-masing menghasilkan komposisi magma yang berbeda. Pengetahuan ini menjadi dasar menghubungkan batuan dengan pengaturan tektoniknya.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T01-S02",
+     "titleId": "Komposisi magma dan kandungan volatil",
+     "explanationId": "Magma diklasifikasi menurut kandungan silica (basaltik, andesitik, rhyolitic) dan volatil (H2O, CO2, S) yang mengendalikan viskositas dan kekuatan erupsi. Magma silicic kaya gas menjadi eksplosif, magma basaltik miskin gas menjadi efusif. Pemahaman ini menjadi jembatan ke vulkanologi (D-09).",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T01-S03",
+     "titleId": "Kristalisasi dan proses fraksinasi",
+     "explanationId": "Saat magma mendingin, kristal berbeda muncul pada suhu berbeda; pemisahan kristal (fraksinasi) mengubah komposisi cairan yang tersisa, menghasilkan rentang batuan dari satu magma induk. Proses lain seperti asimilasi dinding dan pencampuran magma menambah variasi. Fraksinasi adalah penjelasan inti variasi batuan beku.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T01-S04",
+     "titleId": "Seri reaksi Bowen",
+     "explanationId": "Seri reaksi Bowen menyusun urutan kristalisasi dua jalur: mafik kontinu (plagioclase Na ke Ca) dan diskontinu (olivine ke pyroxene ke amphibole ke biotite), berakhir quartz dan alkali feldspar pada suhu rendah. Seri ini menjelaskan asosiasi mineral yang teramati dan dasar klasifikasi batuan. Menghafal urutan tetap penting untuk interpretasi petrogenesis.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T01-S05",
+     "titleId": "Pengaturan intrusif versus ekstrusif",
+     "explanationId": "Magma yang membeku di bawah permukaan (intrusif, seperti pluton dan sill) mendingin lambat dan menghasilkan tekstur phaneritic; magma yang mencapai permukaan (ekstrusif) mendingin cepat dan menghasilkan tekstur aphanitic atau kaca. Pemilihan pengaturan ini menjelaskan dua wajah batuan yang berkomposisi sama. Peta geologi memperlihatkan keduanya sebagai unit berbeda.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T02",
+   "titleId": "Klasifikasi dan Tekstur Batuan Beku",
+   "introId": "Topik ini melatih penamaan batuan beku dengan standar internasional dan membaca teksturnya.",
+   "subtopics": [
+    {
+     "id": "D-03-T02-S01",
+     "titleId": "Klasifikasi mineralogis (QAPF)",
+     "explanationId": "Diagram QAPF menata batuan beku phaneritic menurut proporsi quartz, alkali feldspar, plagioclase, dan feldspathoid, menghasilkan nama seperti granit, granodiorit, tonalit, dan syenit. Skema ini menjadi standar internasional yang wajib diuasai. Latihan menempatkan spesimen pada diagram menjadi praktikum utama.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T02-S02",
+     "titleId": "Klasifikasi kimia (TAS)",
+     "explanationId": "Skema TAS (total alkali vs silica) mengklasifikasi batuan vulkanik (terutama yang tidak punya mineral terlihat) berdasarkan kadar SiO2 dan Na2O+K2O. TAS cocok untuk data geokimia dan batuan kaca. Perbedaan TAS-QAPF menjelaskan mengapa seorang petrolog perlu menguasai dua bahasa klasifikasi.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T02-S03",
+     "titleId": "Tekstur: aphanitic, phaneritic, porphyritic",
+     "explanationId": "Tekstur aphanitic (matriks halus) menunjukkan pendinginan cepat di permukaan, phaneritic (kristal kasar) menunjukkan pendinginan lambat di kedalaman, dan porphyritic menunjukkan dua tahap: kristal tumbuh lambat lalu pendinginan cepat. Tekstur adalah sejarah pendinginan yang tercatat fisik. Latihan mendeskripsikan tekstur menjadi dasar deskripsi petrografi.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T02-S04",
+     "titleId": "Tekstur vesicular, kaca, piroklastik",
+     "explanationId": "Tekstur vesicular (pori gas) menyatakan magma gas kaya yang membeku cepat; tekstur kaca (obsidian) menyatakan pendinginan sangat cepat tanpa kristalisasi; tekstur piroklastik menyatakan produk letusan eksplosif yang akumulasi dari aliran piroklastik atau jatuh. Ketiganya menyimpan sejarah erupsi yang berbeda. Kemampuan membaca tekstur ini penting untuk mitigasi vulkanik.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T02-S05",
+     "titleId": "Penamaan dari basalt ke rhyolite",
+     "explanationId": "Pengelompokan nama batuan beku berjalan dari basalt (silica rendah, mafik) ke andesit (menengah) dan rhyolite (silica tinggi, felsik) pada versi vulkanik, dengan padanan plutonik gabbro-diorite-granite. Mengetahui padanan ini membuat mahasiswa lancar membaca peta dan literatur. Latihan penamaan dari spesimen tangan dan thin section menjadi praktikum wajib.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T03",
+   "titleId": "Batuan Sedimen dan Diagenesis",
+   "introId": "Topik ini menjelaskan siklus sedimen dari pelapukan sampai menjadi batuan.",
+   "subtopics": [
+    {
+     "id": "D-03-T03-S01",
+     "titleId": "Pelapukan, transportasi, deposisi",
+     "explanationId": "Pelapukan memecah batuan induk menjadi material detrital dan larutan; air, angin, dan es mengangkutnya dengan sortir yang makin baik seiring jarak; deposisi menghasilkan beding dan struktur sedimen. Proses ini mengatur tekstur, komposisi, dan fasies batuan sedimen. Pemahaman siklusnya menjadi dasar sedimentologi lanjutan.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T03-S02",
+     "titleId": "Kelas siliklastik dan tekstur",
+     "explanationId": "Batuan siliklastik diklasifikasi menurut ukuran butir: conglomerate (kasar), sandstone (pasir), mudstone (halus), dengan subkinds seperti arkose dan litharenite menurut komposisi. Tekstur (roundness, sorting) menyimpan sejarah transportasi. Latihan identifikasi spesimen sedimen menuntut kemampuan mengukur ukuran butir.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T03-S03",
+     "titleId": "Karbonat dan evaporit",
+     "explanationId": "Batuan karbonat (limestone, dolomite) terbentuk dari biologi dan kimia air laut hangat, sedangkan evaporit (gypsum, halite) terbentuk dari penguapan air di baseng tertutup. Kedua kelas menyimpan informasi iklim dan sejarah laut yang unik. Karbonat juga menjadi reservoir hidrokarbon penting di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T03-S04",
+     "titleId": "Diagenesis: kompaksi, sementasi, rekristalisasi",
+     "explanationId": "Diagenesis mengubah sedimen menjadi batuan lewat kompaksi (tekanan berat), sementasi (precipitasi sement antar butir), dan rekristalisasi (perubahan mineral). Proses ini mengubah porositas dan permeabilitas, kunci bagi reservoir dan akuifer. Pemahaman diagenesis menjadi dasar petrologi reservoir.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T03-S05",
+     "titleId": "Struktur sedimen",
+     "explanationId": "Struktur sedimen seperti beding silang, ripple, graded bedding, dan bioturbasi menyimpan sejarah energi dan lingkungan deposisi. Membaca struktur adalah cara paling cepat menafsirkan lingkungan (sungai, pantai, delta, laut dalam). Latihan pada foto core dan outcrop menjadi praktikum kursus ini.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T04",
+   "titleId": "Metamorfisme",
+   "introId": "Topik ini menjelaskan perubahan batuan di bawah panas, tekanan, dan fluida.",
+   "subtopics": [
+    {
+     "id": "D-03-T04-S01",
+     "titleId": "Agen: panas, tekanan, fluida",
+     "explanationId": "Metamorfisme digerakkan tiga agen: panas (mempercepat reaksi), tekanan (menyusun struktur baru), dan fluida (mengangkut ion dan memicu hidrasi/dehidrasi). Kombinasi tiga agen menghasilkan asosiasi mineral yang berbeda per lingkungan. Pemahaman ini menjelaskan mengapa batuan metamorf menyimpan sejarah panas-tekanan yang kompleks.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T04-S02",
+     "titleId": "Grade metamorfisme dan mineral indeks",
+     "explanationId": "Grade metamorfisme dinyatakan dengan mineral indeks yang muncul berturutan: chlorite, biotite, garnet, staurolite, kyanite, sillimanite. Kehadiran mineral tertentu menjadi penanda kondisi panas-tekanan. Latihan menetapkan grade dari asosiasi mineral menjadi tugas inti praktikum.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T04-S03",
+     "titleId": "Fasies dari zeolite hingga eclogite",
+     "explanationId": "Fasies metamorf (zeolite, prehnite-pumpellyite, greenschist, amphibolite, granulite, eclogite, blueschist) menandai kombinasi suhu-tekanan spesifik. Fasies memudahkan komunikasi kondisi metamorfisme lintas wilayah dan literatur. Diagram fasies menjadi alat wajib petrologi metamorf.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T04-S04",
+     "titleId": "Foliasi dan porphyroblast",
+     "explanationId": "Foliasi (orientasi mineral lembaran) menyatakan deformasi; porphyroblast adalah kristal besar yang tumbuh dalam matriks foliated dan dapat menyimpan sejarah rotasi. Relasi porphyroblast-foliasi menjadi kunci menafsirkan urutan deformasi-metamorfisme. Konsep ini menjadi dasar geologi struktur metamorfik.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T04-S05",
+     "titleId": "Reaksi metamorfisme",
+     "explanationId": "Reaksi metamorf adalah perubahan mineral sebagai respons suhu-tekanan-fluida, dengan prinsip keseimbangan fase dan jaringan reaksi (AFM, etc.). Menafsirkan reaksi memudahkan menaksir kondisi (geothermobarometry lanjutan). Kursus ini memperkenalkan reaksi sederhana sebelum masuk ke kursus lanjutan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T05",
+   "titleId": "Mikroskop Petrografi",
+   "introId": "Topik ini melatih alat inti petrologi: membaca thin section secara optik.",
+   "subtopics": [
+    {
+     "id": "D-03-T05-S01",
+     "titleId": "Preparasi thin section",
+     "explanationId": "Thin section disiapkan dengan memotong batuan menjadi lempengan 30 mikron yang dipasang di kaca dan dilapisi cover glass. Ketebalan yang tepat menjamin warna interferensi yang standar. Memahami proses ini membuat mahasiswa sadar sumber kesalahan pada pengamatan.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T05-S02",
+     "titleId": "Relief dan pleochroism",
+     "explanationId": "Relief menunjukkan perbedaan indeks bias mineral terhadap medium; pleochroism adalah perubahan warna saat panggung diputar, diagnostik untuk mineral seperti biotite, amphibole, dan tourmaline. Kedua sifat ini membantu mempersempit identifikasi sebelum memeriksa birefringence. Latihan membaca keduanya menjadi langkah pertama praktikum.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T05-S03",
+     "titleId": "Birefringence dan warna interferensi",
+     "explanationId": "Birefringence menghasilkan warna interferensi yang diukur pada Michel-Levy chart; warna ini menjadi penanda penting mineral seperti quartz (abu-abu intermediet) dan plagioclase (abu-abu ke putih). Teks kaca (isotropic) tidak menunjukkan warna interferensi. Kecermatan warna interferensi menuntut penyesuaian ketebalan thin section.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T05-S04",
+     "titleId": "Sudut extinction dan twinning",
+     "explanationId": "Sudut extinction (posisi mineral gelap saat panggung diputar) menjadi diagnostik piroksen vs amphibole; twinning seperti twin albite pada plagioclase terlihat sebagai garis silang. Keduanya menjadi alat identifikasi cepat pada thin section. Latihan mengukur sudut extinction menjadi keterampilan praktikum utama.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T05-S05",
+     "titleId": "Chart Michel-Levy dan zonasi plagioclase",
+     "explanationId": "Chart Michel-Levy menautkan ketebalan thin section dengan warna interferensi dan birefringence; zonasi plagioclase (kristal dengan zona komposisi berturutan) menyimpan sejarah kristalisasi. Mengenali zonasi memberi informasi evolusi magma yang tidak terlihat di spesimen tangan. Keterampilan ini menjadi standar deskripsi petrografi beku.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T06",
+   "titleId": "Batuan Vulkanik Indonesia",
+   "introId": "Topik ini menerapkan petrologi pada batuan vulkanik nyata Indonesia.",
+   "subtopics": [
+    {
+     "id": "D-03-T06-S01",
+     "titleId": "Andesit kals-alkali busur Sunda",
+     "explanationId": "Andesit kals-alkali busur Sunda muncul dari pelelehan flux oleh air subduksi, kaya plagioclase dan piroksen dengan matriks kaca. Petrografi Merapi dan gunung Jawa lain menunjukkan fenocrystal plagioclase berzona yang menyimpan sejarah reservoir. Kasus ini menjadi contoh utama magma busur di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T06-S02",
+     "titleId": "Basalt pengaturan back-arc dan samudra",
+     "explanationId": "Basalt tholeiitic back-arc dan samudra di Indonesia timur lahir dari ekspansi kerak, dengan komposisi mafik dan tekstur aphanitic. Perbandingan dengan andesit busur melatih diskriminasi lingkungan tektonik. Kasus ini menjadi dasar memahami kerak samudra Indonesia timur.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T06-S03",
+     "titleId": "Pumice dan deposit piroklastik Toba dan Krakatau",
+     "explanationId": "Deposit pumice dan tuff silicic Toba dan Krakatau menyimpan bukti erupsi kaldera besar dengan tekstur vesicular dan lapisan jatuh-aliran. Analisis tekstur dan stratigrafi depositnya menuntun ke biaya erupsi dan jarak dispersi. Kasus ini menunjukkan cara petrologi menyumbang vulkanologi.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T06-S04",
+     "titleId": "Lava silicic dan obsidian",
+     "explanationId": "Lava silicic seperti rhyolite dome dan obsidian menunjukkan magma evolusi tinggi yang kental dan kaca. Kehadirannya di Indonesia lebih jarang dibanding andesit busur tetapi tetap penting untuk kaldera besar. Identifikasi tekstur kaca dan spherulite menjadi latihan praktikum.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T06-S05",
+     "titleId": "Lahar dan deposit vulkanik reworked",
+     "explanationId": "Lahar dan deposit vulkanik reworked (terlapuk ulang) di lereng gunung api Indonesia memperlihatkan cara produk erupsi diproses ulang menjadi sedimen dengan struktur seperti bedding dan gradasi. Kasus ini menjembatani petrologi beku dengan sedimentologi di lingkungan busur. Analisisnya penting untuk mitigasi lahar di Merapi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "D-03-T07",
+   "titleId": "Interpretasi Petrogenetik",
+   "introId": "Topik penutup menyatukan observasi petrografi dan geokimia menjadi penjelasan petrogenesis.",
+   "subtopics": [
+    {
+     "id": "D-03-T07-S01",
+     "titleId": "Seri magma: tholeiitik, kals-alkali, alkaline",
+     "explanationId": "Seri magma (tholeiitik, kals-alkali, alkaline) didefinisikan dari relasi Fe-Mg dan alkaline menurut silica, dan menjadi indikator lingkungan tektonik: tholeiitik pada ridge dan back-arc, kals-alkali pada busur subduksi, alkaline pada intraplate dan rift. Menetapkan seri magma menjadi langkah pertama interpretasi petrogenesis. Latihan plotting data TAS menjadi praktikum utama.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T07-S02",
+     "titleId": "Diagram diskriminasi tektonik",
+     "explanationId": "Diagram diskriminasi tektonik (Ti-Zr, Nb-Y) membandingkan komposisi batuan dengan referensi lingkungan yang diketahui untuk menebak pengaturan tektoniknya. Alat ini bukan bukti mutlak, melainkan petunjuk yang harus disandingkan dengan bukti lapangan. Diskusi batasannya melatih kecermatan ilmiah.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T07-S03",
+     "titleId": "Asimilasi dan pencampuran magma",
+     "explanationId": "Asimilasi batuan sekitar dan pencampuran magma (magma mixing) menambah variasi komposisi selain fraksinasi, sering terlihat sebagai enklav mafik dalam batuan felsik. Mengenali bukti tekstur dan kimia proses ini memperhalus penafsiran petrogenesis. Kasus Indonesia menunjukkan proses ini pada batuan busur kompleks.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T07-S04",
+     "titleId": "Bukti dari asosiasi fenocrystal",
+     "explanationId": "Asosiasi fenocrystal (plagioclase-piroksen-hornblende-Fe-Ti oxide) menyimpan sejarah kristalisasi dan reservoir; kombinasi tertentu menandai magma busur, back-arc, atau intraplate. Membaca asosiasi pada thin section menjadi bukti petrogenesis pertama sebelum geokimia. Latihan menghubungkan asosiasi dengan lingkungan menjadi tugas kursus.",
+     "misconception": null
+    },
+    {
+     "id": "D-03-T07-S05",
+     "titleId": "Menautkan petrografi dengan pengaturan lempeng",
+     "explanationId": "Interpretasi akhir menautkan petrografi (mineral, tekstur, struktur), geokimia (TAS, seri magma, trace element), dan konteks regional menjadi narasi petrogenesis yang utuh. Kemampuan ini menjadi standar lulusan petrologi yang membedakan laporan ilmiah dari deskripsi. Tugas akhir kursus menuntut penafsiran satu batuan vulkanik Indonesia lengkap.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Suite identifikasi thin section",
+   "task": "Identifikasi 6 thin section (beau, sedimen, metamorf): sebutkan mineral utama, tekstur, dan dugaan nama batuan; tuliskan tabel bukti tiap keputusan."
+  },
+  {
+   "title": "Latihan klasifikasi QAPF",
+   "task": "Hitung proporsi mineral pada 3 spesimen beku phaneritic dan tempatkan pada diagram QAPF; tuliskan nama batuan yang dihasilkan beserta tahap penghitungan."
+  },
+  {
+   "title": "Identifikasi batuan sedimen",
+   "task": "Identifikasi 6 spesimen sedimen (siliklastik dan karbonat), ukur ukuran butir, sorting, dan struktur sedimen yang terlihat, lalu tafsirkan lingkungan deposisi awal."
+  },
+  {
+   "title": "Penetapan fasies metamorf dari asosiasi mineral",
+   "task": "Dengan 3 thin section metamorf, identifikasi mineral indeks dan asosiasinya, lalu tetapkan fasies metamorf beserta dasar keputusannya pada diagram fasies."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan urutan seri reaksi Bowen dan bagaimana ia menjelaskan asosiasi mineral pada batuan beku dari basalt hingga granit.",
+   "type": "konsep"
+  },
+  {
+   "q": "Analisislah petrogenesis andesit busur Sunda dengan menautkan mekanisme pelelehan, tekstur fenocrystal, dan konteks subduksi lempeng di selatan Indonesia.",
+   "type": "esai"
+  },
+  {
+   "q": "Sebutkan tiga proses diagenesis utama dan jelaskan bagaimana masing-masing mengubah porositas sedimen.",
+   "type": "konsep"
+  },
+  {
+   "q": "Bila mineral metamorf di sampel menunjukkan asosiasi garnet + staurolite, tetapkan grade metamorfisme dan fasies yang paling mungkin, lalu jelaskan dasar keputusan berdasarkan mineral indeks.",
+   "type": "numerik"
+  },
+  {
+   "q": "Evaluasilah perbedaan skema klasifikasi QAPF dan TAS: kapan masing-masing dipakai, dan apa risiko memakai skema yang salah?",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Mengklasifikasi batuan hanya dari warna tanpa mengidentifikasi mineral utamanya.",
+  "Menggunakan nama plutonik dan vulkanik secara tertukar untuk satu komposisi mineral yang sama.",
+  "Menafsirkan birefringence tanpa menyesuaikan ketebalan thin section dan membaca chart Michel-Levy dengan benar.",
+  "Menganggap satu pola fenocrystal sama dengan satu lingkungan tektonik tanpa dukungan geokimia dan konteks lapangan.",
+  "Menyebut fasies metamorf hanya dari satu mineral tanpa memeriksa asosiasi mineral keseluruhan."
+ ],
+ "conceptualSummary": "Petrologi menjelaskan asal-usul dan evolusi batuan beku, sedimen, dan metamorf melalui mineral, tekstur, dan kimia. Seri reaksi Bowen dan diferensiasi magma menjadi kerangka batuan beku; pelapukan-deposisi-diagenesis menjadi kerangka sedimen; panas-tekanan-fluida dan fasies menjadi kerangka metamorf. Mikroskop petrografi adalah alat inti yang mengubah observasi lapangan menjadi analisis mineralogis presisi. Batuan vulkanik Indonesia, dari andesit busur Sunda, piroklastik Toba-Krakatau, sampai lahar Merapi, menjadi laboratorium nyata penerapan kursus ini. Kemampuan interpretasi petrogenetik yang menyatukan petrografi, geokimia, dan tektonik adalah capaian inti lulusannya.",
+ "textbooks": [
+  "Winter, J. D. (2014). An Introduction to Igneous and Metamorphic Petrology (2nd ed.). Prentice Hall.",
+  "Blatt, H., Tracy, R. J., & Owens, B. E. (2006). Petrology: Igneous, Sedimentary, and Metamorphic (3rd ed.). W. H. Freeman.",
+  "Boggs, S. (2009). Petrology of Sedimentary Rocks (2nd ed.). Cambridge University Press.",
+  "Best, M. G. (2003). Igneous and Metamorphic Petrology (2nd ed.). Blackwell.",
+  "MacKenzie, W. S., & Guilford, C. (1980). Atlas of Rock-Forming Minerals in Thin Section. Longman."
+ ],
+ "software": [
+  "Digital petrographic microscopy systems",
+  "TAS/QAPF plotting tools",
+  "ImageJ (texture analysis)",
+  "Mindat.org database",
+  "Microsoft Excel"
+ ],
+ "competenciesId": [
+  "Mengklasifikasikan batuan beku menurut mineralogi dan kimia.",
+  "Mengidentifikasi batuan sedimen dan metamorf dengan bukti tekstur dan mineral.",
+  "Menggunakan mikroskop petrografi secara percaya diri.",
+  "Menafsirkan sejarah petrogenetik dari data mineral dan tekstur.",
+  "Mengkarakterisasi batuan vulkanik Indonesia."
+ ],
+ "finalCompetency": "Mahasiswa mampu mengklasifikasi dan menafsirkan batuan beku, sedimen, dan metamorf menggunakan petrografi, serta menyusun interpretasi petrogenesis batuan vulkanik Indonesia."
+}

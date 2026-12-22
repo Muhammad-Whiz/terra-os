@@ -1,0 +1,598 @@
+[
+  [
+    "abrasion",
+    "Coastal erosion process in which waves, currents and entrained sediment wear away cliffs and beaches, severe on Java's eroding north coast."
+  ],
+  [
+    "agglomeration",
+    "Concentration of people, firms and activities in contiguous urban areas, generating scale economies beyond individual city boundaries, as in Jabodetabek."
+  ],
+  [
+    "alluvial fan",
+    "Triangular deposit of stream-transported sediment spreading where a steep mountain channel exits onto a plain, common at volcanic and faulted margins."
+  ],
+  [
+    "AMDAL",
+    "Analisis Mengenai Dampak Lingkungan; Indonesia's statutory environmental impact assessment required for major projects before licensing."
+  ],
+  [
+    "aquifer",
+    "Subsurface geological formation storing and transmitting usable groundwater, supplying Indonesian cities, irrigation and, problematically, Jakarta's subsiding districts."
+  ],
+  [
+    "archipelagic state",
+    "State constituted wholly by one or more archipelagos whose baselines enclose inter-island seas as archipelagic waters, a status recognised by UNCLOS 1982."
+  ],
+  [
+    "archipelago",
+    "Group or chain of islands, with their intervening seas, forming a distinct geographic unit; Indonesia is the world's largest example."
+  ],
+  [
+    "attribute data",
+    "Non-spatial descriptive information, names, statistics, classifications, attached to geographic features in a database and linked to their locations."
+  ],
+  [
+    "bencana",
+    "Indonesian term for disaster; in Law 24/2007 an event or series threatening lives, livelihoods and facilities, classed as natural, non-natural or social."
+  ],
+  [
+    "baseline",
+    "Reference data layer against which change is measured; in maritime law, the line from which territorial seas are measured."
+  ],
+  [
+    "biodiversity",
+    "Variety of life at genetic, species and ecosystem levels; Indonesia ranks among the world's megadiverse countries."
+  ],
+  [
+    "biodiversity hotspot",
+    "Region with exceptional endemic species that has lost most of its original habitat; Sundaland and Wallacea are recognised examples."
+  ],
+  [
+    "biogeography",
+    "Study of the spatial distribution of species and ecosystems across space and through time, framed in Indonesia by Wallace's work."
+  ],
+  [
+    "biome",
+    "Large climatically defined biotic community, such as tropical rainforest, savanna or mangrove forest, mapped across broad regions."
+  ],
+  [
+    "buffer",
+    "GIS zone of specified distance around a feature, used for analysing proximity, protection strips and service coverage."
+  ],
+  [
+    "built-up area",
+    "Land occupied by buildings and impervious surfaces, delineated by remote sensing for urban growth and planning analyses."
+  ],
+  [
+    "cadastral map",
+    "Large-scale map registering land parcels, boundaries and ownership, forming the legal basis of Indonesia's land administration system."
+  ],
+  [
+    "carrying capacity",
+    "Maximum population or activity an environment or area can sustain without irreversible degradation, applied to tourism and DAS planning."
+  ],
+  [
+    "cartography",
+    "Science, technology and art of mapmaking, covering data selection, design, symbolisation and the communication of spatial information."
+  ],
+  [
+    "census",
+    "Periodic complete count of population and housing; Indonesia's BPS conducts decennial censuses, most recently SP2020."
+  ],
+  [
+    "choropleth map",
+    "Thematic map shading administrative units according to data values, the standard tool for visualising census statistics."
+  ],
+  [
+    "climate change",
+    "Long-term shift in temperature, precipitation and variability attributed mainly to greenhouse gas emissions, intensifying Indonesian droughts, floods and heat."
+  ],
+  [
+    "contour line",
+    "Line on a map joining points of equal elevation, whose spacing indicates slope steepness; intervals are standardised on Indonesian topographic maps."
+  ],
+  [
+    "conurbation",
+    "Coalescence of neighbouring urban areas into a continuous built-up region functioning as a single system, exemplified by Jabodetabek."
+  ],
+  [
+    "coordinate system",
+    "Framework of reference lines and parameters assigning unique positions to locations, essential for integrating Indonesian geospatial datasets."
+  ],
+  [
+    "counter-magnet",
+    "Development centre planned to divert growth away from a dominant metropolis, conceptually applied to Nusantara and regional hubs."
+  ],
+  [
+    "cultural landscape",
+    "Landscape modified by human activity reflecting cultural values and practices, from Bali's subak terraces to Gunung Sewu settlements."
+  ],
+  [
+    "DAS",
+    "Daerah Aliran Sungai; watershed bounded by topographic divides, the operational unit of Indonesian river basin and land management."
+  ],
+  [
+    "datum",
+    "Reference surface and set of parameters defining a coordinate system; Indonesian geodesy uses DGN95 alongside global WGS84."
+  ],
+  [
+    "delta",
+    "Landform of river-borne sediment deposited at a river mouth, building distributary networks, wetlands and fertile but flood-prone land."
+  ],
+  [
+    "DEM",
+    "Digital elevation model; raster representation of terrain heights forming the analytical base for slope, hydrology and visibility modelling."
+  ],
+  [
+    "demographic transition",
+    "Historical shift from high mortality and fertility to low levels, producing population growth, ageing and changing dependency structures."
+  ],
+  [
+    "density",
+    "Ratio of a quantity to its area, most often persons per square kilometre, revealing spatial concentration or dispersion."
+  ],
+  [
+    "determinism",
+    "Environmental determinism: doctrine that the physical environment decisively shapes human society, now rejected but historically influential in geography."
+  ],
+  [
+    "disaster risk reduction",
+    "Systematic policies and practices designed to minimise hazard impacts, institutionalised in Indonesia by Law 24/2007 and BNPB."
+  ],
+  [
+    "drainage basin",
+    "Area contributing runoff to a common outlet, defined by divides and nested hierarchies; synonymous with watershed or DAS."
+  ],
+  [
+    "ecosystem",
+    "Interactive system of organisms and their physical environment, functioning through energy flow and nutrient cycling."
+  ],
+  [
+    "ecosystem services",
+    "Benefits humans obtain from ecosystems, including provisioning, regulating, cultural and supporting services, increasingly valued in Indonesian planning."
+  ],
+  [
+    "El Nino",
+    "Warm phase of the Pacific ENSO cycle suppressing Indonesian rainfall, driving drought, failed harvests and catastrophic fire years."
+  ],
+  [
+    "endemism",
+    "Ecological state in which a species is native and restricted to one defined area, extreme in Sulawesi's ancient lakes."
+  ],
+  [
+    "erosion",
+    "Detachment and transport of soil and rock by water, wind or ice, accelerated in Indonesia by deforestation on steep slopes."
+  ],
+  [
+    "estuary",
+    "Partially enclosed coastal water where river freshwater mixes with seawater, tidally influenced and ecologically productive, as at the Musi mouth."
+  ],
+  [
+    "evapotranspiration",
+    "Combined return of water to the atmosphere by evaporation and plant transpiration, linking climate, vegetation and water balance."
+  ],
+  [
+    "exposure",
+    "People, assets and infrastructure situated in hazard-prone locations, a core component of disaster risk alongside hazard and vulnerability."
+  ],
+  [
+    "fault",
+    "Fracture in crustal rock along which blocks displace, generating earthquakes; active examples include the Great Sumatran and Palu-Koro faults."
+  ],
+  [
+    "fieldwork",
+    "Direct observation and data collection in the real environment, survey, interview, measurement, remaining fundamental to geographical training."
+  ],
+  [
+    "floodplain",
+    "Low, flat land adjacent to a river subject to periodic inundation, densely settled in Indonesia and repeatedly flooded."
+  ],
+  [
+    "FOLU",
+    "Forestry and Other Land Use; Indonesia's Net Sink 2030 programme targets net-zero emissions from this sector."
+  ],
+  [
+    "food estate",
+    "State-led large-scale crop production programme on frontier land, revived recently in Central Kalimantan and Merauke with contested results."
+  ],
+  [
+    "forest estate",
+    "State-designated kawasan hutan of roughly 120 million hectares allocated by law to production, protection and conservation functions."
+  ],
+  [
+    "functional region",
+    "Area organised around flows and interactions centred on a node, such as a metropolitan commuting field or market region."
+  ],
+  [
+    "geomorphology",
+    "Science of landforms, their processes, evolution and materials, from karst cones to volcanic slopes and river systems."
+  ],
+  [
+    "geopark",
+    "Territory of geological heritage managed holistically for conservation, education and sustainable development, including UNESCO sites at Toba and Gunung Sewu."
+  ],
+  [
+    "geospatial data infrastructure",
+    "Coordinated framework of data, standards, metadata and services enabling discovery and sharing of geographic information across agencies."
+  ],
+  [
+    "GIS",
+    "Geographic Information System: integrated computer system for capturing, storing, analysing and displaying spatially referenced data."
+  ],
+  [
+    "GNSS",
+    "Global Navigation Satellite Systems such as GPS and Galileo providing positioning, navigation and timing for surveying and navigation."
+  ],
+  [
+    "GPS",
+    "Global Positioning System, the United States satellite constellation providing precise coordinates for navigation, geodetic survey and mapping."
+  ],
+  [
+    "groundwater",
+    "Water stored in saturated subsurface formations, critical for Indonesian domestic supply but over-abstracted beneath subsiding Jakarta."
+  ],
+  [
+    "hazard",
+    "Potentially damaging physical event or condition, earthquake, flood, eruption, whose interaction with exposure and vulnerability produces risk."
+  ],
+  [
+    "HDI",
+    "Human Development Index; composite UNDP measure of life expectancy, education and income, published for Indonesian provinces by BPS."
+  ],
+  [
+    "hilirisasi",
+    "Indonesian policy of downstreaming minerals into domestic processing before export, exemplified by nickel smelting in Sulawesi."
+  ],
+  [
+    "hinterland",
+    "Region economically oriented toward and served by a port or city, shaped by transport networks and trade flows."
+  ],
+  [
+    "hydrology",
+    "Science of water occurrence, movement and distribution on Earth, underpinning Indonesian river basin and flood management."
+  ],
+  [
+    "hydropower",
+    "Electricity generated from flowing water; Indonesian schemes include the Citarum cascade, Brantas dams and planned Papua capacity."
+  ],
+  [
+    "immigration",
+    "Movement of people into an area from elsewhere, inflating the growth of Indonesian destination provinces and cities."
+  ],
+  [
+    "Indonesian Throughflow",
+    "Net east-to-west transfer of warm Pacific water through Indonesian straits into the Indian Ocean, modulating global climate."
+  ],
+  [
+    "informal settlement",
+    "Housing constructed without formal tenure or permits, concentrated in kampung riverside and rail-side zones of Indonesian cities."
+  ],
+  [
+    "isohyet",
+    "Line on a map connecting points of equal rainfall, fundamental to Indonesian climatic and agro-climatic mapping."
+  ],
+  [
+    "isotherm",
+    "Line connecting points of equal temperature, used to map altitudinal and latitudinal thermal patterns across the archipelago."
+  ],
+  [
+    "ITCZ",
+    "Intertropical Convergence Zone; near-equatorial belt of converging winds and deep convection whose migration drives Indonesian wet seasons."
+  ],
+  [
+    "Jabodetabek",
+    "Continuous megacity agglomeration of Jakarta, Bogor, Depok, Tangerang and Bekasi, exceeding 31 million residents; among Earth's largest urban regions."
+  ],
+  [
+    "karst",
+    "Landscape on soluble rock, usually limestone, characterised by dolines, caves and underground rivers; extensive in Gunung Sewu and Sulawesi."
+  ],
+  [
+    "kawasan hutan",
+    "State forest estate legally classified into production, protection and conservation forest, totalling roughly 120 million hectares."
+  ],
+  [
+    "kecamatan",
+    "Subdistrict, the administrative tier between regency or city and village, the standard unit for local statistics."
+  ],
+  [
+    "kelurahan",
+    "Urban village, the lowest urban administrative unit governed by a lurah, counterpart of the rural desa."
+  ],
+  [
+    "Koppen classification",
+    "Empirical climate classification using temperature and precipitation thresholds; Indonesian climates range from equatorial Af to savanna Aw types."
+  ],
+  [
+    "La Nina",
+    "Cold phase of ENSO enhancing Indonesian rainfall and monsoon intensity, associated with flood-rich years such as 2020-2021."
+  ],
+  [
+    "land cover",
+    "Physical material on Earth's surface, forest, paddy, settlement, water, mapped by remote sensing and monitored nationally by KLHK."
+  ],
+  [
+    "land use",
+    "Human purpose applied to land, such as agriculture, industry or residence; conversion between uses drives Indonesian environmental change."
+  ],
+  [
+    "Landsat",
+    "United States satellite series observing Earth since 1972, whose archive underpins Indonesian deforestation and land-cover change analysis."
+  ],
+  [
+    "landslide",
+    "Downslope mass movement of soil and rock triggered by rainfall, earthquakes or undercutting, frequent in Indonesian volcanic uplands."
+  ],
+  [
+    "latitude",
+    "Angular distance north or south of the equator measured in degrees, placing Indonesia between about 6 degrees N and 11 degrees S."
+  ],
+  [
+    "LiDAR",
+    "Light Detection and Ranging; active remote sensing measuring reflected laser pulses to produce precise terrain and canopy models."
+  ],
+  [
+    "longitude",
+    "Angular distance east or west of the prime meridian, defining Indonesian positions roughly between 95 degrees E and 141 degrees E."
+  ],
+  [
+    "LP2B",
+    "Lahan Pertanian Pangan Berkelanjutan; protected sustainable food agriculture land designated under Law 41/2009 to restrain paddy conversion."
+  ],
+  [
+    "mangrove",
+    "Salt-tolerant intertidal forest ecosystem storing exceptional carbon, buffering storms and serving as fish nursery; extensive across Indonesian coasts."
+  ],
+  [
+    "meander",
+    "Sinuous loop in a low-gradient river channel that migrates across floodplains, leaving oxbow lakes such as on Bengawan Solo."
+  ],
+  [
+    "megacity",
+    "Urban agglomeration exceeding ten million inhabitants; Jakarta qualifies, with Jabodetabek among the world's largest metropolitan concentrations."
+  ],
+  [
+    "migration",
+    "Movement of people across administrative boundaries with residence change, reshaping Indonesian regional populations through transmigration and urban flows."
+  ],
+  [
+    "monsoon",
+    "Seasonally reversing wind system switching Indonesia between the wet northwest monsoon (December-February) and dry southeast monsoon (June-August)."
+  ],
+  [
+    "Moran's I",
+    "Spatial autocorrelation statistic testing whether nearby values are more similar than expected by chance, widely used in Indonesian regional analysis."
+  ],
+  [
+    "moratorium",
+    "Presidential instruction suspending new licences in primary forest and peatland, first issued in 2011 and made permanent in 2019."
+  ],
+  [
+    "Musrenbang",
+    "Musyawarah Perencanaan Pembangunan; participatory planning forum cascading community proposals from neighbourhoods into local government budgeting."
+  ],
+  [
+    "national park",
+    "Protected area of national significance managed for ecosystem conservation and limited sustainable use; Indonesia maintains more than fifty."
+  ],
+  [
+    "NDVI",
+    "Normalised Difference Vegetation Index; ratio of near-infrared to red reflectance indicating vegetation vigour and change in satellite imagery."
+  ],
+  [
+    "net migration",
+    "Difference between in-migration and out-migration for an area, determining much of the population change of Indonesian provinces."
+  ],
+  [
+    "new town",
+    "Planned self-contained settlement built on rural land, engine of Jabodetabek expansion since Bumi Serpong Damai in the 1980s."
+  ],
+  [
+    "oceanography",
+    "Scientific study of the oceans' physics, chemistry, biology and geology, central to Indonesian throughflow and fisheries research."
+  ],
+  [
+    "One Map Policy",
+    "Kebijakan Satu Peta; mandate harmonising all official thematic maps into a single authoritative reference for planning and licensing."
+  ],
+  [
+    "orographic rainfall",
+    "Precipitation produced when moist air ascends terrain, generating windward maxima such as Sumatra's west coast and lee rain shadows."
+  ],
+  [
+    "overlay",
+    "GIS operation combining multiple spatial layers to derive new information, fundamental to land suitability and zoning analysis."
+  ],
+  [
+    "paddy field",
+    "Bunded field for wet rice cultivation, irrigated sawah or rainfed, the dominant agricultural landform of Java and Bali."
+  ],
+  [
+    "peatland",
+    "Waterlogged ecosystem accumulating deep organic soil; Indonesian domes store vast carbon but subside and burn when drained."
+  ],
+  [
+    "penginderaan jauh",
+    "Indonesian term for remote sensing: acquiring information about Earth's surface from aircraft or satellites without physical contact."
+  ],
+  [
+    "perencanaan",
+    "Indonesian term for planning: systematic, future-oriented processes of setting goals and allocating resources, spatial and developmental."
+  ],
+  [
+    "plate tectonics",
+    "Theory that the lithosphere comprises moving plates whose interactions at boundaries produce earthquakes, volcanoes and mountain belts."
+  ],
+  [
+    "population pyramid",
+    "Paired bar graph displaying age-sex composition, revealing growth momentum, ageing and gender structure of a population."
+  ],
+  [
+    "primate city",
+    "City overwhelmingly larger and more dominant than other national cities in population and functions, often applied to Jakarta."
+  ],
+  [
+    "priority watershed",
+    "DAS designated nationally for rehabilitation owing to critical land, erosion or strategic water functions, numbering more than one hundred."
+  ],
+  [
+    "projection",
+    "Mathematical transformation converting the curved Earth's surface onto a planar map, necessarily distorting shape, area, distance or direction."
+  ],
+  [
+    "pyroclastic flow",
+    "Fast, hot, gravity-driven current of volcanic ash, pumice and gas, the principal lethal hazard of Merapi-type eruptions."
+  ],
+  [
+    "QGIS",
+    "Free, open-source geographic information system software widely used in Indonesian universities, government offices and participatory mapping."
+  ],
+  [
+    "Quaternary",
+    "Most recent geological period, spanning the last 2.6 million years, within which Toba erupted and Sundaland was exposed."
+  ],
+  [
+    "raster data",
+    "Grid-based spatial data model of uniform cells holding values, typical of satellite imagery and elevation models."
+  ],
+  [
+    "RDTR",
+    "Rencana Detail Tata Ruang; detailed spatial plan assigning land-use zoning and building regulations within regencies and cities."
+  ],
+  [
+    "regional autonomy",
+    "Devolution of governmental affairs, finances and authority to provinces, regencies and cities under Law 23/2014."
+  ],
+  [
+    "remote sensing",
+    "Acquisition of Earth-surface information from airborne or spaceborne sensors without contact, spanning optical, radar and thermal systems."
+  ],
+  [
+    "resilience",
+    "Capacity of a community or system to absorb hazards and reorganise while retaining function, central to Indonesian disaster risk reduction."
+  ],
+  [
+    "RTRW",
+    "Rencana Tata Ruang Wilayah; statutory regional spatial plan established at provincial and regency or city levels under Law 26/2007."
+  ],
+  [
+    "RZWP3K",
+    "Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil; statutory zoning plan for coastal areas and small islands."
+  ],
+  [
+    "sea level rise",
+    "Long-term increase in global mean sea level from warming and ice loss, locally intensified by land subsidence."
+  ],
+  [
+    "SKS",
+    "Sistem Koordinat Seragam; Indonesian term for a uniform projected coordinate grid, in practice the UTM zones used across Indonesian topographic mapping."
+  ],
+  [
+    "soil",
+    "Dynamic natural body of weathered minerals, organic matter, water and air supporting plant life, highly variable across volcanic Indonesian islands."
+  ],
+  [
+    "spatial analysis",
+    "Set of techniques analysing location, distance, distribution and interaction in geographic data, from density surfaces to network routing."
+  ],
+  [
+    "stratovolcano",
+    "Steep, conical volcano of alternating lava and pyroclastic layers typical of subduction arcs, exemplified by Merapi and Agung."
+  ],
+  [
+    "subsidence",
+    "Gradual lowering of the ground surface from groundwater withdrawal, compaction or mining, extreme in North Jakarta."
+  ],
+  [
+    "Sundaland",
+    "Biogeographic region on the Sunda Shelf, Sumatra, Java, Kalimantan, Bali and the Malay Peninsula, with rich Asian biota."
+  ],
+  [
+    "tambak",
+    "Brackish-water pond aquaculture, historically for milkfish and shrimp, dominant along Java's north coast and Sulawesi's tidally flooded plains."
+  ],
+  [
+    "tectonics",
+    "Study of large-scale crustal deformation, plate motions, faults, folds, that structures Indonesia's islands, basins and mountain arcs."
+  ],
+  [
+    "topographic map",
+    "Map representing relief and surface features at large scale through contours and symbols; Indonesian series uses scales such as 1:25,000 to 1:250,000."
+  ],
+  [
+    "transboundary haze",
+    "Smoke pollution from Indonesian land and peat fires crossing borders into Singapore and Malaysia during drought years."
+  ],
+  [
+    "transmigration",
+    "State programme relocating settlers from Java and Bali to the outer islands, reshaping Indonesia's population geography for a century."
+  ],
+  [
+    "tsunami",
+    "Series of ocean waves generated by sudden seafloor displacement, typically great subduction earthquakes, devastating low Indonesian coasts."
+  ],
+  [
+    "UNCLOS",
+    "United Nations Convention on the Law of the Sea (1982), whose Part IV recognises archipelagic states such as Indonesia."
+  ],
+  [
+    "urban heat island",
+    "Phenomenon whereby urban areas are warmer than their surroundings due to surface materials, reduced vegetation and anthropogenic heat."
+  ],
+  [
+    "urban sprawl",
+    "Uncontrolled low-density expansion of built-up areas into farmland, characteristic of Jabodetabek's toll-oriented growth."
+  ],
+  [
+    "urbanization",
+    "Rising share of population living in urban settlements, reaching about 57 percent in Indonesia by 2020."
+  ],
+  [
+    "UTM",
+    "Universal Transverse Mercator; cylindrical projected coordinate system dividing Earth into 60 zones, standard for Indonesian large-scale mapping."
+  ],
+  [
+    "vector data",
+    "Spatial data model representing features as points, lines and polygons with attributes, suited to parcels, roads and boundaries."
+  ],
+  [
+    "volcanic arc",
+    "Chain of volcanoes parallel to a subduction trench, forming the Sunda, Banda and Halmahera arcs of Indonesia."
+  ],
+  [
+    "vulnerability",
+    "Degree to which exposed people and assets are susceptible to harm, shaped by poverty, construction quality and preparedness."
+  ],
+  [
+    "Wallace Line",
+    "Faunal boundary between Bali and Lombok and through deep channels toward Sulawesi, marking the easternmost extent of Sundaic Asian animals."
+  ],
+  [
+    "Weber Line",
+    "Line of approximate balance between Asian and Australian faunal elements, running east of the Wallace Line through the Moluccas."
+  ],
+  [
+    "watershed",
+    "Land area draining to a common outlet; in Indonesian usage daerah aliran sungai (DAS), the unit of river management."
+  ],
+  [
+    "wetland",
+    "Ecosystem inundated or saturated by water, swamps, peat, marshes, mangroves, storing carbon and buffering floods across Indonesia."
+  ],
+  [
+    "X-band radar",
+    "Radar frequency band near 8-12 GHz used in high-resolution weather observation and satellite sensors for cloud and rain detection."
+  ],
+  [
+    "yield",
+    "Quantity of agricultural output per unit land area, a core indicator of Indonesian food security and intensification."
+  ],
+  [
+    "zoning",
+    "Statutory designation of permitted land uses and intensities within areas, applied in Indonesian spatial plans and permits."
+  ],
+  [
+    "zoogeography",
+    "Branch of biogeography studying animal distribution patterns, framed in Indonesia by the Wallace, Weber and Lydekker lines."
+  ]
+]

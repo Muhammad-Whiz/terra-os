@@ -1,0 +1,422 @@
+{
+  "code": "G-02",
+  "title": "Electromagnetic Radiation and Sensor Interactions (Radiasi Elektromagnetik)",
+  "nameId": "Radiasi Elektromagnetik dan Interaksi Sensor",
+  "division": "Remote Sensing",
+  "divisionId": "Penginderaan Jauh",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2-3 SKS",
+  "descriptionId": "Mata kuliah ini menyajikan inti fisika penginderaan jauh, yaitu radiasi elektromagnetik dan interaksinya dengan atmosfer serta permukaan Bumi. Mahasiswa menjelajahi spektrum dari ultraviolet hingga mikro gelombang, hukum radiasi (Planck, Stefan-Boltzmann, Wien, Kirchhoff), perilaku benda hitam, serta hamburan dan penyerapan atmosfer yang menentukan jendela pengamatan. Tanda tangan spektral air, vegetasi (tepian merah dan konsep NDVI), tanah, batuan, dan salju dikembangkan bersama jenis pantulan seperti pantulan spekulair, difus, dan Lambertian, pancaran termal, dan besaran radiometrik beserta satuannya. Fisika ini menjelaskan mengapa citra tropis Indonesia mengalami kabut hamburan Rayleigh dan penyerapan uap air. Pemahaman tersebut mendasari pemilihan pita untuk vegetasi, perairan keruh pesisir, dan pemantauan termal vulkanik.",
+  "deepIntroduction": "Di balik setiap citra satelit terdapat fisika radiasi yang dapat diprediksi dan dihitung. Matahari memancarkan energi yang spektrumnya paling kuat pada daerah tampak, Bumi memancarkan ulang energi tersebut sekaligus memancarkan energi termalnya sendiri yang puncaknya berada di inframerah termal, dan atmosfer menyaring perjalanan keduanya melalui hamburan serta penyerapan. Mata kuliah ini menuntun mahasiswa menguasai hukum-hukum radiasi dari fungsi Planck, hukum Stefan-Boltzmann, hukum geseran Wien, hingga hukum Kirchhoff, lalu menerapkannya untuk menjelaskan perilaku benda hitam, emisivitas permukaan, dan pemilihan pita sensor. Pada tataran permukaan, mahasiswa menganalisis pantulan spekulair, difus, dan Lambertian serta tanda tangan spektral penutup utama Bumi.\n\nKonteks Indonesia membuat materi ini sangat aplikatif. Lintasan tropis yang lembap menghasilkan kabut Rayleigh pada pita biru, penyerapan uap air yang kuat di beberapa pita SWIR, dan sifat optik awan yang membatasi sistem pasif. Pemahaman fisika memungkinkan mahasiswa menjelaskan mengapa pita NIR sangat menyerap pada air sehingga ideal untuk memetakan perairan, mengapa tepian merah menjadi indikator vitalitas vegetasi, dan mengapa pita termal dipakai untuk mengawasi dome lava di gunung api seperti Merapi. Dengan landasan ini mahasiswa siap membaca metadata citra secara kritis dan merancang pengukuran spektroskopi lapangan untuk penutupan lahan Indonesia.",
+  "objectivesId": [
+    "Menjelaskan spektrum elektromagnetik dan jendela atmosfer untuk penginderaan jauh",
+    "Menerapkan hukum radiasi pada perilaku benda hitam dan emisivitas",
+    "Menjelaskan hamburan Rayleigh, Mie, dan non-selektif serta penyerapan atmosfer",
+    "Menafsirkan tanda tangan spektral air, vegetasi, tanah, batuan, dan salju",
+    "Menghitung fluks radiasi, irradiansi, radiansi, dan pantulan beserta satuannya",
+    "Mendiagnosis efek atmosfer pada citra wilayah tropis Indonesia"
+  ],
+  "prerequisitesId": [
+    "Dasar Penginderaan Jauh",
+    "Fisika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Benda hitam",
+      "en": "Blackbody",
+      "def": "Permukaan ideal yang menyerap seluruh radiasi yang jatuh padanya dan memancarkan energi maksimum pada setiap panjang gelombang sesuai suhunya, menjadi acuan bagi objek nyata."
+    },
+    {
+      "term": "Emisivitas",
+      "en": "Emissivity",
+      "def": "Rasio pancaran suatu permukaan terhadap pancaran benda hitam pada suhu sama, bernilai antara 0 dan 1, dan menentukan akurasi pengukuran suhu termal dari jarak jauh."
+    },
+    {
+      "term": "Jendela atmosfer",
+      "en": "Atmospheric window",
+      "def": "Rentang panjang gelombang yang tembus cahaya oleh atmosfer sehingga pita sensor ditempatkan di sana agar energi target dapat mencapai sensor."
+    },
+    {
+      "term": "Hamburan Rayleigh",
+      "en": "Rayleigh scattering",
+      "def": "Hamburan oleh partikel jauh lebih kecil dari panjang gelombang yang kekuatannya naik cepat pada gelombang pendek, menyebabkan kabut biru pada citra pita tampak."
+    },
+    {
+      "term": "Hamburan Mie",
+      "en": "Mie scattering",
+      "def": "Hamburan oleh partikel dengan ukuran sebanding panjang gelombang seperti aerosol dan asap, memengaruhi mutu citra pada saat kebakaran dan polusi udara."
+    },
+    {
+      "term": "Tanda tangan spektral",
+      "en": "Spectral signature",
+      "def": "Kurva pantulan atau pancaran khas objek sepanjang spektrum yang menjadi dasar identifikasi penutupan lahan dan mineral."
+    },
+    {
+      "term": "Tepian merah",
+      "en": "Red edge",
+      "def": "Kenaikan tajam pantulan vegetasi sehat antara pita merah dan inframerah dekat akibat penyerapan klorofil, menjadi indikator kondisi tumbuhan dan dasar banyak indeks vegetasi."
+    },
+    {
+      "term": "Konsep NDVI",
+      "en": "NDVI concept",
+      "def": "Ide memanfaatkan kontras merah dan NIR vegetasi dalam indeks selisih ternormalisasi untuk mengukur kelimpahan dan kesehatan vegetasi."
+    },
+    {
+      "term": "Permukaan Lambertian",
+      "en": "Lambertian surface",
+      "def": "Permukaan difus ideal yang memantulkan energi sama kuat ke segala arah sehingga pantulannya tidak bergantung sudut pandang, menjadi asumsi dasar banyak koreksi citra."
+    },
+    {
+      "term": "Radiansi",
+      "en": "Radiance",
+      "def": "Fluks radiasi per satuan sudut padat per satuan luas proyeksi yang keluar dari permukaan, menjadi besaran fisik dasar yang direkam sensor dan dilaporkan pada metadata citra."
+    },
+    {
+      "term": "BRDF",
+      "en": "Bidirectional reflectance distribution function",
+      "def": "Fungsi yang menggambarkan pantulan permukaan sebagai fungsi arah datang dan arah pantul, penting untuk normalisasi sudut pada citra multi-tanggal."
+    },
+    {
+      "term": "Inersia termal",
+      "en": "Thermal inertia",
+      "def": "Ketahanan material terhadap perubahan suhu harian; material dengan inersia tinggi seperti batuan basah berubah suhu lebih lambat dan dapat dibedakan dari siklus termalnya."
+    }
+  ],
+  "theoriesId": [
+    "Teori radiasi benda hitam Planck",
+    "Hukum Stefan-Boltzmann dan geseran Wien",
+    "Hukum radiasi Kirchhoff dan emisivitas",
+    "Persamaan transfer radiasi untuk sistem atmosfer-permukaan",
+    "Teori hamburan Mie dan Rayleigh"
+  ],
+  "applicationsId": [
+    "Pemilihan pita untuk pemetaan vegetasi dan perairan pesisir",
+    "Perancangan koreksi atmosfer untuk citra tropis",
+    "Pemantauan termal gunung api Indonesia",
+    "Pembangunan pustaka spektral penutupan lahan Indonesia"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Kabut Rayleigh dan koreksi atmosfer citra tropis",
+      "location": "Pantai barat Sumatra dan seluruh Jawa",
+      "detail": "Citra optik lintasan tropis sering tampak kebiruan dan pudar karena hamburan Rayleigh pada pita biru ditambah aerosol dan uap air. Prosedur koreksi atmosfer seperti dark object subtraction hingga model radiasi menjadi rutinitas sebelum klasifikasi penutupan lahan, terutama pada musim hujan."
+    },
+    {
+      "title": "Pita NIR untuk membedakan air dan lahan basah",
+      "location": "Pesisir Aceh dan delta Mahakam, Kalimantan Timur",
+      "detail": "Karena air jelas menyerap hampir seluruh radiasi NIR, peta air dapat dibuat sederhana dari threshold pita NIR, teknik yang banyak dipakai untuk memetakan mangrove, tambak, dan wilayah banjir di pesisir Aceh maupun delta Mahakam. Perairan keruh muara menurunkan pantulan NIR dan harus dikaji dengan pita tambahan."
+    },
+    {
+      "title": "Pemantauan termal dome lava Gunung Merapi",
+      "location": "Gunung Merapi, Jawa Tengah-Yogyakarta",
+      "detail": "Pancaran termal pada pita TIR Landsat dan data MODIS digunakan untuk mendeteksi anomali suhu dome lava dan fumarol Merapi, didampingi sistem pemantauan termal darat lembaga pengamat Merapi. Prinsip emisivitas dan inersia termal menentukan mutu estimasi suhunya."
+    },
+    {
+      "title": "Pustaka spektral gambut dan perkebunan",
+      "location": "Kalimantan Tengah",
+      "detail": "Pengukuran spektrometer lapangan atas vegetasi gambut, semak, dan perkebunan di Kalimantan Tengah membangun pustaka spektral lokal untuk memperbaiki klasifikasi dan indeks kelembapan gambut yang berkaitan dengan risiko kebakaran."
+    }
+  ],
+  "internationalExample": "Teori benda hitam Planck menjadi dasar penentuan pita termal sensor Landsat TIRS dan ASTER yang dipakai global untuk memetakan suhu permukaan tanah dan pulau panas kota. Penerapan klasiknya adalah pemetaan urban heat island di kota-kota besar dunia yang menggunakan hukum Wien untuk memastikan puncak pancaran Bumi pada suhu lingkungan jatuh di pita termal 8-14 mikrometer.",
+  "topics": [
+    {
+      "topic_id": "T1",
+      "titleId": "Spektrum elektromagnetik dalam penginderaan jauh",
+      "introId": "Topik ini memetakan daerah spektrum yang dipakai penginderaan jauh dan alasan penempatan pita sensor.",
+      "subtopics": [
+        {
+          "id": "T1-S1",
+          "titleId": "Daerah UV, tampak, NIR, SWIR, TIR, dan mikro gelombang",
+          "explanationId": "Setiap daerah spektrum memberi informasi berbeda: UV dan tampak untuk warna dan sediment, NIR untuk vegetasi, SWIR untuk kelembapan dan mineral, TIR untuk suhu, dan mikro gelombang untuk struktur serta permukaan lembap. Penguasaan pembagian ini menjadi bahasa dasar semua analisis citra.",
+          "misconception": "Mahasiswa sering menganggap inframerah berwarna selalu sama; inframerah dekat berperilaku seperti pantulan sedangkan inframerah termal merekam pancaran suhu."
+        },
+        {
+          "id": "T1-S2",
+          "titleId": "Jendela atmosfer dan penempatan pita",
+          "explanationId": "Atmosfer tembus cahaya hanya pada jendela tertentu sehingga pita sensor harus ditempatkan di sana, misalnya 0.4-2.5 mikrometer dan 8-14 mikrometer. Penempatan di luar jendela membuat energi target tidak pernah mencapai sensor.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S3",
+          "titleId": "Panjang gelombang, frekuensi, dan energi foton",
+          "explanationId": "Ketiganya terhubung relasi c = lambda * f dan energi foton E = h * f, sehingga gelombang pendek membawa foton berenergi tinggi. Relasi ini menjelaskan mengapa daerah UV dan tampak memicu reaksi kuantum sedangkan mikro gelombang berinteraksi sebagai gelombang.",
+          "misconception": null
+        },
+        {
+          "id": "T1-S4",
+          "titleId": "Kurva irradiansi matahari versus pancaran terestrial",
+          "explanationId": "Matahari berperilaku seperti benda hitam sekitar 5800 K dengan puncak di daerah tampak, sedangkan Bumi berperilaku seperti benda hitam sekitar 300 K dengan puncak di inframerah termal. Dua kurva ini hampir tidak saling tumpang tindih dan menjadi dasar pemisahan sumber pasif pantulan dan termal.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T2",
+      "titleId": "Hukum radiasi dan perilaku benda hitam",
+      "introId": "Hukum-hukum klasik radiasi menyediakan alat kuantitatif untuk memprediksi pancaran objek.",
+      "subtopics": [
+        {
+          "id": "T2-S1",
+          "titleId": "Fungsi Planck dan eksitansi spektral",
+          "explanationId": "Fungsi Planck memberikan pancaran spektral benda hitam pada tiap panjang gelombang dan suhu. Bentuk kurvanya menjadi acuan untuk memahami distribusi energi matahari dan Bumi.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S2",
+          "titleId": "Hukum Stefan-Boltzmann dan energi total",
+          "explanationId": "Energi total yang dipancarkan benda hitam sebanding pangkat empat suhu mutlak. Relasi inilah yang membuat perubahan suhu kecil pada kawah gunung api dapat terdeteksi secara radiometrik.",
+          "misconception": null
+        },
+        {
+          "id": "T2-S3",
+          "titleId": "Geseran Wien dan pemilihan pita",
+          "explanationId": "Panjang gelombang puncak pancaran berbanding terbalik dengan suhu menurut hukum Wien. Untuk suhu Bumi sekitar 300 K puncak jatuh di sekitar 9.7 mikrometer sehingga pita termal 8-14 mikrometer dipilih.",
+          "misconception": "Kesalahan umum adalah menempatkan pita termal pada puncak pancaran matahari; pita termal harus mengikuti puncak pancaran Bumi menurut Wien."
+        },
+        {
+          "id": "T2-S4",
+          "titleId": "Hukum Kirchhoff, emisivitas, dan permukaan greybody",
+          "explanationId": "Hukum Kirchhoff menyatakan emisivitas sama dengan absorptansi, sehingga permukaan yang menyerap baik juga memancarkan baik. Objek nyata berperilaku sebagai greybody dengan emisivitas kurang dari satu yang harus dikoreksi pada estimasi suhu.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T3",
+      "titleId": "Interaksi atmosfer",
+      "introId": "Atmosfer adalah penyaring utama yang membentuk mutu dan kandungan informasi citra.",
+      "subtopics": [
+        {
+          "id": "T3-S1",
+          "titleId": "Hamburan Rayleigh dan kabut biru",
+          "explanationId": "Hamburan Rayleigh oleh molekul udara paling kuat pada gelombang pendek sehingga citra pita biru tampak berkabut terutama di lintasan rendah. Efek ini dioreksi sebelum analisis warna dan indeks.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S2",
+          "titleId": "Hamburan Mie dari aerosol",
+          "explanationId": "Aerosol seperti asap kebakaran dan debu menyebabkan hamburan Mie yang membuat citra pudar dan warna menyimpang. Pada musim karhutla mutu citra optik di Kalimantan dan Sumatra menurun drastis.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S3",
+          "titleId": "Hamburan non-selektif pada awan",
+          "explanationId": "Tetesan awan lebih besar dari panjang gelombang tampak sehingga menghamburkan semua warna sama kuat dan awan tampak putih. Karena itu sistem optik pasif praktis tidak dapat menembus awan tebal.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S4",
+          "titleId": "Penyerapan oleh uap air, CO2, dan ozon",
+          "explanationId": "Uap air menyerap kuat di beberapa pita SWIR dan TIR, CO2 menyerap pada pita inframerah tertentu, dan ozon menyerap UV. Pita sensor dirancang menghindari puncak penyerapan ini.",
+          "misconception": null
+        },
+        {
+          "id": "T3-S5",
+          "titleId": "Transmitansi dan radiansi lintasan",
+          "explanationId": "Transmitansi menggambarkan proporsi energi yang lolos atmosfer, sedangkan radiansi lintasan adalah hamburan atmosfer yang masuk sensor tanpa menyentuh target. Keduanya menjadi parameter kunci persamaan koreksi atmosfer.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T4",
+      "titleId": "Pantulan permukaan",
+      "introId": "Cara permukaan memantulkan energi menentukan tampilan citra dan strategi koreksi sudut.",
+      "subtopics": [
+        {
+          "id": "T4-S1",
+          "titleId": "Pantulan spekulair air tenang",
+          "explanationId": "Permukaan air tenang bertindak seperti cermin sehingga matahari atau langit dapat terpantul langsung ke sensor sebagai sunglint. Fenomena ini mengganggu di peta laut namun dapat dipakai untuk membedakan gelombang permukaan air.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S2",
+          "titleId": "Pemantul difus dan Lambertian",
+          "explanationId": "Permukaan kasar seperti tanah gersang dan kanopi padat mendekati pemantul Lambertian yang pantulannya seragam ke segala arah. Asumsi ini menyederhanakan koreksi dan konversi radiansi ke pantulan.",
+          "misconception": null
+        },
+        {
+          "id": "T4-S3",
+          "titleId": "Pantulan dua arah dan BRDF",
+          "explanationId": "Pantulan nyata bergantung pada arah datang matahari dan arah pandang sensor sebagaimana dijelaskan BRDF. Perbedaan geometri lintasan antar tanggal dapat menimbulkan beda nilai pantulan yang bukan perubahan lahan.",
+          "misconception": "Perbedaan nilai NDVI antar tanggal sering dikira semata perubahan vegetasi padahal bisa berasal dari efek sudut BRDF."
+        },
+        {
+          "id": "T4-S4",
+          "titleId": "Kekasaran permukaan dan ketergantungan panjang gelombang",
+          "explanationId": "Permukaan yang kasar relatif terhadap panjang gelombang memantulkan difus, permukaan halus memantulkan spekulair. Sifat ini berubah antar pita sehingga objek dapat tampak berbeda pada pita mikro gelombang versus optik.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T5",
+      "titleId": "Tanda tangan spektral penutup utama",
+      "introId": "Setiap kelompok penutupan lahan memiliki kurva spektral yang dapat dibaca sebagai sidik jari.",
+      "subtopics": [
+        {
+          "id": "T5-S1",
+          "titleId": "Vegetasi: penyerapan pigmen dan tepian merah",
+          "explanationId": "Klorofil menyerap merah dan biru kuat, sementara struktur daun memantulkan NIR tinggi sehingga membentuk tepian merah. Bentuk inilah dasar NDVI dan seluruh keluarga indeks vegetasi.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S2",
+          "titleId": "Air: penyerapan NIR dan efek kekeruhan",
+          "explanationId": "Air jelas menyerap NIR dan SWIR hampir sempurna sehingga tampak gelap pada pita tersebut. Sedangan terampung dan klorofil menaikkan pantulan pita tampak dan mengubah nilai indeks air.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S3",
+          "titleId": "Tanah: kelembapan, bahan organik, oksida besi",
+          "explanationId": "Pantulan tanah meningkat dengan panjang gelombang dan turun saat basah atau kaya bahan organik, oksida besi menurunkan pantulan pita tertentu. Ciri ini dipakai untuk memetakan erosi dan lahan terbuka.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S4",
+          "titleId": "Ciri diagnostik batuan dan mineral",
+          "explanationId": "Mineral tertentu memiliki pita absorpsi khas pada SWIR dan TIR yang memungkinkan identifikasi dengan sensor hiperspektral. Ciri ini menjadi dasar eksplorasi geologi dari citra.",
+          "misconception": null
+        },
+        {
+          "id": "T5-S5",
+          "titleId": "Tanda tangan salju dan es",
+          "explanationId": "Salju sangat terang di tampak, menyerap SWIR kuat, dan berperilaku berbeda dari awan yang tetap terang di SWIR. Kontras ini menjadi kunci membedakan salju dan es dari tutupan awan di puncak pegunungan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T6",
+      "titleId": "Pancaran termal",
+      "introId": "Pengukuran panas dari jarak jauh menuntut pemahaman suhu radian, inersia, dan emisivitas.",
+      "subtopics": [
+        {
+          "id": "T6-S1",
+          "titleId": "Suhu kinetik versus suhu radian",
+          "explanationId": "Suhu kinetik adalah suhu fisik material yang diukur kontak, sedangkan suhu radian disimpulkan dari pancaran yang direkam sensor. Keduanya berbeda ketika emisivitas tidak diketahui dengan benar.",
+          "misconception": "Nilai suhu dari citra termal sering dianggap suhu sebenarnya; tanpa koreksi emisivitas suhu radian bisa menyimpang dari suhu kinetik."
+        },
+        {
+          "id": "T6-S2",
+          "titleId": "Inersia termal dan siklus harian",
+          "explanationId": "Material dengan inersia termal berbeda menunjukkan pola pemanasan dan pendinginan harian berbeda. Selisih suhu siang dan malam menjadi kunci pemetaan litologi dan kelembapan permukaan.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S3",
+          "titleId": "Efek emisivitas pada pengukuran TIR",
+          "explanationId": "Emisivitas yang bervariasi antar material membuat estimasi suhu permukaan bias jika tidak dikoreksi. Koreksi emisivitas menjadi prosedur standar pada pemrosesan pita termal.",
+          "misconception": null
+        },
+        {
+          "id": "T6-S4",
+          "titleId": "Aplikasi termal gunung api dan perkotaan",
+          "explanationId": "Data termal dipakai untuk mendeteksi anomali dome lava dan fumarol serta memetakan pulau panas kota. Kedua aplikasi mengandalkan perbedaan suhu yang cukup besar antara target dan latar.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "T7",
+      "titleId": "Besaran radiometrik",
+      "introId": "Konvensi besaran dan satuan radiasi memastikan nilai citra dapat dibandingkan dan direproduksi.",
+      "subtopics": [
+        {
+          "id": "T7-S1",
+          "titleId": "Fluks radiasi, intensitas, irradiansi, radiansi",
+          "explanationId": "Empat besaran ini membentuk hierarki pengukuran energi dari total yang keluar permukaan hingga energi per sudut padat yang tiba di sensor. Metadata citra umumnya memakai radiansi sebagai besaran utama.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S2",
+          "titleId": "Pantulan, transmitansi, absorptansi",
+          "explanationId": "Energi yang tiba di permukaan terbagi menjadi pantulan, transmitansi, dan absorptansi yang jumlahnya satu. Pantulan adalah fraksi yang paling informatif untuk identifikasi penutupan lahan.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S3",
+          "titleId": "Besaran spektral versus terintegrasi",
+          "explanationId": "Besaran spektral didefinisikan per panjang gelombang sedangkan besaran terintegrasi menjumlahkan seluruh spektrum. Konfusi keduanya menimbulkan kesalahan satuan pada perhitungan radiometrik.",
+          "misconception": null
+        },
+        {
+          "id": "T7-S4",
+          "titleId": "Satuan dan konvensi pada metadata citra",
+          "explanationId": "Metadata citra memuat gain, offset, skala reflectance, dan satuan radiansi yang berbeda antar misi. Membaca konvensi ini dengan benar adalah prasyarat konversi DN menjadi nilai fisik.",
+          "misconception": "Mengalikan DN tanpa membaca gain dan offset membuat nilai radiance atau reflectance salah total, kesalahan yang sering muncul pada tugas praktikum."
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menggambar kurva benda hitam",
+      "task": "Plot kurva pancaran Planck untuk suhu matahari sekitar 5800 K dan Bumi sekitar 300 K menggunakan Python atau R, lalu tandai jendela atmosfer yang relevan dan jelaskan posisi pita sensor utama."
+    },
+    {
+      "title": "Menghitung pantulan dari spektrum lapangan",
+      "task": "Dari data spektrometer lapangan vegetasi, tanah, dan air, hitung pantulan spektral dan bandingkan bentuk kurvanya, kemudian jelaskan posisi tepian merah pada spektrum vegetasi."
+    },
+    {
+      "title": "Simulasi efek hamburan pada radiansi pita",
+      "task": "Tambahkan komponen hamburan Rayleigh dan Mie sederhana ke radiansi permukaan hipotesis, lalu bandingkan efeknya antara pita biru, NIR, dan SWIR serta hubungkan dengan kondisi tropis."
+    },
+    {
+      "title": "Perbandingan tanda tangan spektral penutupan Indonesia",
+      "task": "Susun kurva pantulan hutan lahan kering, mangrove, sawah, dan tanah terbuka dari pustaka spektral atau citra, lalu identifikasi pita terbaik untuk membedakan setiap pasangan penutupan."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan tiga mekanisme hamburan atmosfer dan dampak masing-masing terhadap mutu citra tropis Indonesia.",
+      "type": "konsep"
+    },
+    {
+      "q": "Mengapa tepian merah muncul pada vegetasi sehat dan bagaimana konsep ini mendasari NDVI?",
+      "type": "konsep"
+    },
+    {
+      "q": "Suhu permukaan diestimasi 300 K; hitung panjang gelombang puncak pancaran menggunakan hukum Wien dengan konstanta 2897.8 mikrometer-kelvin, lalu jelaskan implikasinya bagi pemilihan pita termal.",
+      "type": "numerik"
+    },
+    {
+      "q": "Uraikan perbedaan pantulan spekulair, difus, dan Lambertian beserta implikasinya terhadap interpretasi citra air, tanah, dan kanopi.",
+      "type": "esai"
+    },
+    {
+      "q": "Evaluasi pentingnya koreksi emisivitas dalam estimasi suhu permukaan dari citra termal dengan contoh aplikasi gunung api dan perkotaan.",
+      "type": "esai"
+    }
+  ],
+  "commonMistakes": [
+    "Mengira semua pita inframerah merekam hal yang sama dan tidak membedakan NIR sebagai pantulan dari TIR sebagai pancaran.",
+    "Mengalikan DN dengan gain tanpa offset atau melupakan skala reflectance sehingga konversi radiometrik salah.",
+    "Mengabaikan efek BRDF ketika membandingkan nilai indeks antar tanggal akuisisi.",
+    "Menganggap citra termal langsung memberi suhu fisik tanpa koreksi emisivitas.",
+    "Menempatkan pita sensor sembarang tanpa memeriksa jendela atmosfer dan pita absorpsi uap air."
+  ],
+  "conceptualSummary": "Radiasi elektromagnetik adalah mata uang informasi penginderaan jauh, dan hukum Planck, Stefan-Boltzmann, Wien, serta Kirchhoff memberi alat kuantitatif untuk memprediksi perilakunya. Atmosfer menyaring radiasi melalui hamburan Rayleigh, Mie, non-selektif, dan penyerapan uap air sehingga hanya jendela tertentu dapat dipakai untuk pita sensor. Permukaan Bumi menanggapi energi dengan pantulan spekulair, difus, dan Lambertian yang membentuk tanda tangan spektral vegetasi, air, tanah, batuan, dan salju. Pada pita termal, emisivitas dan inersia termal menentukan akurasi estimasi suhu. Penguasaan fisika ini memungkinkan mahasiswa mendiagnosis efek atmosfer pada citra tropis Indonesia dan merancang pengukuran spektral yang valid.",
+  "textbooks": [
+    "Rees, W. G. (2013). Physical Principles of Remote Sensing (3rd ed.). Cambridge University Press.",
+    "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing: Environmental, Geographical and Geological Applications (2nd ed.). CRC Press.",
+    "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+    "Jones, H. G., & Vaughan, R. A. (2010). Remote Sensing of Vegetation: Principles, Techniques, and Applications. Oxford University Press.",
+    "Campbell, J. B., & Wynne, R. H. (2011). Introduction to Remote Sensing (5th ed.). Guilford Press."
+  ],
+  "software": [
+    "R (spectral plotting)",
+    "ENVI",
+    "SNAP",
+    "Python (NumPy/Matplotlib)"
+  ],
+  "competenciesId": [
+    "Menerapkan hukum radiasi untuk menjelaskan perilaku pita sensor",
+    "Menjelaskan efek hamburan dan penyerapan pada citra tropis",
+    "Mengenali tanda tangan diagnostik penutupan lahan dan air",
+    "Mengonversi besaran radiometrik dan menafsirkan satuan metadata",
+    "Merancang pengukuran spektral untuk mengarakterisasi penutupan lokal"
+  ],
+  "finalCompetency": "Mahasiswa mampu menerapkan fisika radiasi elektromagnetik untuk menjelaskan interaksi atmosfer dan permukaan serta menafsirkan nilai radiometrik citra secara benar."
+}

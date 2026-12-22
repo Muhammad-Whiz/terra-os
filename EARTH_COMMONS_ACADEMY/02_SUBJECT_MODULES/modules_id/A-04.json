@@ -1,0 +1,447 @@
+{
+ "code": "A-04",
+ "title": "Spatial Thinking and Basic Spatial Analysis (Berpikir Spasial dan Analisis Keruangan Dasar)",
+ "nameId": "Berpikir Spasial dan Analisis Keruangan Dasar",
+ "division": "Foundations of Geography",
+ "divisionId": "Dasar-dasar Geografi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1-2",
+ "credits": "2-3 SKS",
+ "descriptionId": "Mata kuliah ini membangun inti kognitif penalaran geografis: kemampuan mempersepsi, merepresentasikan, dan menganalisis pola serta proses di ruang. Mahasiswa mempelajari konsep spasial dasar seperti lokasi, jarak, arah, perbatasan (adjacency), dan kontiguitas, peta kognitif dan mental, serta pembedaan pola spasial dan proses spasial. Fenomena titik, garis, area, dan permukaan diklasifikasikan dan dianalisis melalui distance decay, aglomerasi, aksesibilitas, dan interaksi spasial. Pengantar statistik spasial mencakup konsep autocorrelation keruangan dengan Moran's I, statistik tetangga terdekat, hot spot, dan batas-batas inferensi spasial. Latihan laboratorium menekankan pembacaan peta koroplet, efek skala dan generalisasi, serta masalah unit areal yang dapat dimodifikasi (MAUP), dengan aplikasi pada data Indonesia mulai dari klaster pasar kota sampai peta kemiskinan kabupaten.",
+ "deepIntroduction": "Berpikir spasial adalah kemampuan kognitif yang melintasi disiplin: dokter, ahli logistik, perencana, dan geolog semuanya membutuhkannya, tetapi geografi menjadikannya objek pelatihan yang sistematis. Riset pendidikan internasional, termasuk laporan National Research Council Learning to Think Spatially, menempatkan berpikir spasial sebagai gaya berpikir fundamental sejajar dengan numerasi dan literasi. Mahasiswa geografi yang terlatih melihat pola (klaster, garis, gradient) sebelum data diolah akan jauh lebih cepat menemukan pertanyaan yang bernilai. Kursus ini sengaja menempatkan intuisi dan statistik berdampingan: mahasiswa harus bisa menebak pola dari peta, lalu mengujinya dengan Moran's I dan statistik tetangga terdekat.\n\nKonteks Indonesia menyediakan medan latihan yang kaya dan nyata. Data kemiskinan kabupaten memperlihatkan klaster wilayah timur yang jelas; klaster perdagangan seperti Tanah Abang di Jakarta atau komunitas pasar di Solo menunjukkan aglomerasi yang hidup; peta kepadatan penduduk Jawa memamerkan efek skala yang dramatis antara level kabupaten dan provinsi. Kursus ini juga menanamkan skeptisisme metodologis yang sehat: peta koroplet bisa menipu lewat pilihan klasifikasi dan warna, MAUP bisa mengubah kesimpulan dengan sekadar mengubah batas wilayah, dan kesalahan ekologis bisa membuat analis menyalahkan individu atas temuan agregat. Setelah kursus ini, mahasiswa siap mengikuti GIS lanjutan, geostatistika, dan analisis spasial kuantitatif dengan fondasi konsep yang mantap.",
+ "objectivesId": [
+  "Menalar secara spasial tentang pola, proses, dan hubungan keruangan.",
+  "Membaca dan mengkritik peta tematik, termasuk skema klasifikasi koroplet.",
+  "Menghitung dan menafsirkan statistik spasial dasar seperti Moran's I.",
+  "Menganalisis distance decay, aglomerasi, dan interaksi spasial dengan data nyata.",
+  "Mengenali efek skala, MAUP, dan kesalahan ekologis dalam analisis keruangan."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)",
+  "Statistika dasar"
+ ],
+ "conceptsId": [
+  {
+   "term": "Peta kognitif",
+   "en": "Cognitive map",
+   "def": "Representasi mental seseorang tentang susunan ruang sekitarnya yang memengaruhi navigasi dan keputusan keruangan."
+  },
+  {
+   "term": "Distance decay",
+   "en": "Distance decay",
+   "def": "Penurunan intensitas interaksi atau pengaruh seiring bertambahnya jarak antarlokasi."
+  },
+  {
+   "term": "Aglomerasi",
+   "en": "Agglomeration",
+   "def": "Pengelompokan aktivitas ekonomi pada satu lokasi yang menghasilkan keuntungan bersama (eksternalitas aglomerasi)."
+  },
+  {
+   "term": "Autocorrelation keruangan",
+   "en": "Spatial autocorrelation",
+   "def": "Korelasi nilai suatu variabel dengan nilai variabel yang sama pada lokasi tetangga; fondasi banyak statistik spasial."
+  },
+  {
+   "term": "Pola dan proses",
+   "en": "Pattern and process",
+   "def": "Pola adalah susunan yang terlihat pada ruang, proses adalah mekanisme yang menghasilkannya; analisis geografis menghubungkan keduanya."
+  },
+  {
+   "term": "Titik, garis, area, permukaan",
+   "en": "Point, line, area, surface",
+   "def": "Empat jenis geometri fenomena spasial yang menentukan cara pengukuran dan pemetaannya."
+  },
+  {
+   "term": "Skala",
+   "en": "Scale",
+   "def": "Tingkat agregasi analisis yang menentukan pola mana yang tampak dan kesimpulan mana yang sah."
+  },
+  {
+   "term": "Generalisasi",
+   "en": "Generalization",
+   "def": "Penyederhanaan detail geometri dan atribut agar data tetap terbaca pada skala peta tertentu."
+  },
+  {
+   "term": "Masalah unit areal yang dapat dimodifikasi",
+   "en": "Modifiable areal unit problem (MAUP)",
+   "def": "Ketidakstabilan hasil statistik akibat pilihan batas dan ukuran unit areal agregasi."
+  },
+  {
+   "term": "Aksesibilitas",
+   "en": "Accessibility",
+   "def": "Kemudahan mencapai suatu fasilitas atau lokasi dari titik-titik asal, biasanya diukur dengan waktu atau biaya perjalanan."
+  },
+  {
+   "term": "Peta mental",
+   "en": "Mental map",
+   "def": "Peta subjektif tentang dunia yang dipegang individu atau kelompok, menyingkap preferensi dan pengetahuan keruangan."
+  }
+ ],
+ "theoriesId": [
+  "Hukum Pertama Geografi Tobler: kedekatan ruang menyiratkan keterkaitan yang lebih kuat, menjadi dasar mengharapkan autocorrelation spasial.",
+  "Model gravitasi interaksi spasial: volume interaksi tumbuh dengan ukuran tempat dan menurun dengan jarak.",
+  "Kerangka imageability Lynch: elemen jalur (paths), tepi (edges), distrik, simpul (nodes), dan penanda (landmarks) yang menyusun citra kota.",
+  "Teori agregasi dan MAUP: hasil statistik bergantung pada unit areal yang dipilih, sehingga kesimpulan agregat harus diuji multiscale.",
+  "Logika tempat sentral (pengantar): hierarki dan jarak antarpusat pelayaran sebagai dasar latihan penalaran spasial."
+ ],
+ "applicationsId": [
+  "Pemetaan kemiskinan dan kesejahteraan tingkat kabupaten untuk perencanaan pembangunan daerah.",
+  "Analisis wilayah tangkapan (catchment) ritel dan pasar untuk kajian komersial.",
+  "Penilaian aksesibilitas fasilitas kesehatan untuk perencanaan layanan publik.",
+  "Perencanaan jangkauan layanan evakuasi dan cakupan layanan publik berbasis jarak-waktu."
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Autocorrelation spasial data kemiskinan kabupaten",
+   "location": "Seluruh Indonesia (data BPS tingkat kabupaten/kota)",
+   "detail": "Peta koroplet tingkat kemiskinan BPS menunjukkan klaster yang terlihat: kabupaten-kabupaten berpendapatan rendah terkonsentrasi di kawasan timur Indonesia dan pedalaman, bukan tersebar acak. Menghitung Moran's I pada data ini melatih mahasiswa mengubah intuisi peta menjadi angka yang diuji statistik."
+  },
+  {
+   "title": "Aglomerasi perdagangan di Tanah Abang",
+   "location": "Jakarta Pusat (DKI Jakarta)",
+   "detail": "Pasar grosir Tanah Abang merupakan contoh aglomerasi perdagangan tekstil terbesar di Indonesia: ribuan pedagang berkelompok karena keuntungan jaringan pembeli, pemasok, dan logistik yang berbagi lokasi. Studi kasus ini memperlihatkan ekonofi aglomerasi secara nyata dan tantangan ruang yang menyertainya, seperti kemacetan dan kepadatan."
+  },
+  {
+   "title": "Peta kognitif dan elemen Lynch di Malioboro",
+   "location": "Yogyakarta (Kota Yogyakarta)",
+   "detail": "Jalan Malioboro beserta keraton, Pasar Beringharjo, dan Tugu menjelaskan elemen citra kota Lynch secara hidup: jalur utara-selatan yang kuat, penanda monumental, dan distrik niaga. Mahasiswa membuat peta kognitif responden lokal dan membandingkannya dengan kerangka Lynch untuk membaca persepsi ruang kota."
+  },
+  {
+   "title": "Pola sebaran penduduk antarprovinsi",
+   "location": "Pulau Jawa versus kawasan timur Indonesia",
+   "detail": "Peta kepadatan penduduk pada level provinsi dan kabupaten menunjukkan pola yang sangat berbeda tergantung unit areal yang dipilih, ilustrasi MAUP yang nyata di Indonesia. Mahasiswa membandingkan rasio penduduk Jawa terhadap luas pada dua tingkat agregasi untuk melihat bagaimana pilihan batas mengubah gambaran ketimpangan."
+  }
+ ],
+ "internationalExample": "Peta John Snow tentang wabah kolera di Soho, London (1854), yang menandai kasus di sekitar pompa air Broad Street, adalah contoh klasik analisis spasial: pola klaster kasus mengarahkan Snow pada sumber wabah jauh sebelum mekanisme mikrobiologinya diketahui. Kasus ini tetap menjadi teladan bagaimana berpikir spasial menghasilkan temuan kausal yang kuat.",
+ "topics": [
+  {
+   "topic_id": "A-04-T01",
+   "titleId": "Fondasi Berpikir Spasial",
+   "introId": "Topik awal membangun kosakata konseptual dan latihan kognitif dasar penalaran keruangan.",
+   "subtopics": [
+    {
+     "id": "A-04-T01-S01",
+     "titleId": "Konsep spasial: lokasi, jarak, perbatasan",
+     "explanationId": "Berpikir spasial berdiri di atas konsep dasar: lokasi (di mana), jarak (seberapa jauh), arah, perbatasan (adjacency, siapa tetangga siapa), dan kontiguitas. Konsep ini menjadi prasyarat untuk setiap analisis lanjutan dan selalu perlu didefinisikan eksplisit, misalnya jarak dapat berarti kilometer, waktu, atau biaya. Mahasiswa dilatih menyebut operasionalisasi konsepnya dalam setiap latihan.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T01-S02",
+     "titleId": "Penalaran spasial dalam pemecahan masalah",
+     "explanationId": "Penalaran spasial adalah kemampuan menghubungkan lokasi, relasi, dan proses untuk menjawab masalah, misalnya memilih lokasi fasilitas kesehatan dengan menimbang distribusi penduduk dan jalan. Latihannya serupa teka-teki: mempertimbangkan kendala ruang, mencari pola, dan menguji alternatif. Riset pendidikan menunjukkan bahwa kemampuan ini dapat dilatih dan berdampak pada prestasi lintas mata pelajaran.",
+     "misconception": "Kesalahan umum menganggap kemampuan spasial bakat bawaan; latihan terstruktur terbukti meningkatkannya secara signifikan."
+    },
+    {
+     "id": "A-04-T01-S03",
+     "titleId": "Peta kognitif dan kognisi spasial",
+     "explanationId": "Kognisi spasial meneliti bagaimana manusia menyerap, menyimpan, dan memakai informasi ruang, dan peta kognitif adalah representasi mentalnya. Sketsa yang diminta dari responden menyingkap distorsi sistemik: jarak yang dianggap penting terasa lebih pendek, wilayah asing menyusut. Pemahaman ini penting bagi perencana yang membaca perilaku pemilihan lokasi warga.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T01-S04",
+     "titleId": "Peta mental dan persepsi tempat",
+     "explanationId": "Peta mental (mental map) memperluas peta kognitif ke citra wilayah yang lebih luas: gambaran seseorang tentang kota, provinsi, bahkan negara. Persepsi ini menjelaskan preferensi migrasi dan citra kawasan, misalnya wilayah yang dianggap terpencil meski jaraknya moderat. Latihan survei peta mental kampus menjadi praktikum klasik kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T01-S05",
+     "titleId": "Elemen Lynch: paths, edges, districts, nodes, landmarks",
+     "explanationId": "Kevin Lynch (1960) mengidentifikasi lima elemen yang menyusun citra kota: jalur (paths), tepi (edges), distrik, simpul (nodes), dan penanda (landmarks). Kerangka ini memungkinkan analisis citra kota yang sistematis dan masih dipakai dalam desain kota serta kajian wayfinding. Pada latihan, mahasiswa memetakan elemen Lynch di kawasan kota mereka sendiri.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T02",
+   "titleId": "Pola dan Proses Spasial",
+   "introId": "Topik ini memisahkan pola yang terlihat dari proses yang menyebabkannya, lalu mengklasifikasikan fenomena menurut geometrinya.",
+   "subtopics": [
+    {
+     "id": "A-04-T02-S01",
+     "titleId": "Pembedaan pola dan proses",
+     "explanationId": "Pola adalah konfigurasi yang diamati (klaster, garis, acak), proses adalah mekanisme yang menghasilkannya (adopsi bertetangga, kebijakan, ekonomi). Satu pola dapat lahir dari beberapa proses berbeda, sehingga kesimpulan proses dari pola saja berbahaya. Disiplin ini melatih mahasiswa mengajukan hipotesis proses lalu mengujinya dengan data independen.",
+     "misconception": "Kesalahan umum menyimpulkan proses langsung dari peta pola, misalnya menganggap seluruh klaster kemiskinan disebabkan satu faktor yang sama."
+    },
+    {
+     "id": "A-04-T02-S02",
+     "titleId": "Pola titik: dispersi dan klastering",
+     "explanationId": "Pola titik dianalisis dengan ukuran dispersi dan klastering: sebaran reguler menunjukkan repulsi atau pengejaran pasar, klaster menunjukkan penarikan bersama, acak menunjukkan proses acak. Latihan dengan statistik tetangga terdekat (nearest neighbor) memberi angka untuk membandingkan pola dengan ekspektasi acak. Contoh Indonesia: sebaran ATM, SPBU, atau klaster kios pasar.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T02-S03",
+     "titleId": "Pola garis: jaringan dan aliran",
+     "explanationId": "Fenomena garis mencakup jalan, sungai, jalur komuting, dan aliran barang; analisisnya memeriksa struktur jaringan (simpul, sambungan, sentralitas) dan arah aliran. Jaringan yang terhubung baik menaikkan aksesibilitas dan mempercepat difusi. Latihan umumnya memetakan aliran komuter antarwilayah atau jaringan bus kota.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T02-S04",
+     "titleId": "Pola area: kepadatan dan fragmentasi",
+     "explanationId": "Pola area dianalisis lewat kepadatan (jumlah per luas), bentuk dan kompaktnya, serta fragmentasi (pecahnya blok lahan). Fragmentasi lahan pertanian di Jawa akibat warisan turun-temurun adalah contoh nyata pola area yang berdampak ekonomi. Latihan menggunakan peta penggunaan lahan untuk menghitung ukuran dan keterhubungan blok.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T02-S05",
+     "titleId": "Permukaan: bidang kontinu dan gradient",
+     "explanationId": "Fenomena permukaan (surface) adalah bidang kontinu seperti elevasi, suhu, atau curah hujan yang punya nilai di setiap titik. Analisis permukaan menelusuri gradient, arah penurunan, dan interpolasi antartitik sampel. Konsep ini jembatan menuju DEM (digital elevation model) dan interpolasi spasial pada GIS lanjutan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T03",
+   "titleId": "Jarak, Interaksi, Aglomerasi",
+   "introId": "Topik ini membahas gaya-gaya dasar yang mengatur perilaku keruangan: gesekan jarak, interaksi gravitasi, dan kecenderungan berkumpul.",
+   "subtopics": [
+    {
+     "id": "A-04-T03-S01",
+     "titleId": "Distance decay dan gesekan jarak",
+     "explanationId": "Gesekan jarak (friction of distance) menyatakan bahwa setiap pergerakan menanggung biaya yang tumbuh dengan jarak, sehingga interaksi menurun seiring jarak (distance decay). Laju penurunannya berbeda antar jenis perjalanan: kunjungan harian pasar terjadi pada jarak pendek, migrasi permanen pada jarak jauh. Konsep ini fondasi banyak model lokasi dan wilayah pengaruh.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T03-S02",
+     "titleId": "Model gravitasi dan potensial",
+     "explanationId": "Model gravitasi memperkirakan interaksi antar tempat sebanding ukuran keduanya dan berbanding terbalik jarak, sedangkan model potensial menghitung tarikan total satu lokasi terhadap semua tempat lain. Model ini dipakai untuk menaksir catchment pasar atau pasar kerja lintas kota. Mahasiswa belajar memilih eksponen jarak dan menguji model dengan data aktual.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T03-S03",
+     "titleId": "Ekonomi aglomerasi dan klastering",
+     "explanationId": "Aglomerasi memberi keuntungan karena berbagi infrastruktur, pasar tenaga kerja, dan pengetahuan (eksternalitas), sehingga kegiatan serupa saling menarik satu lokasi. Contoh Indonesia: kawasan perdagangan Tanah Abang, sentra garmen Bandung, atau sentra mebel Jepara. Analisisnya menjelaskan mengapa persaingan berdampingan tetap menguntungkan.",
+     "misconception": "Kesalahan umum menganggap kepadatan selalu menguntungkan; aglomerasi juga menimbulkan kongesti, harga tanah tinggi, dan polusi yang membatasi pertumbuhan."
+    },
+    {
+     "id": "A-04-T03-S04",
+     "titleId": "Kecenderungan inti-pinggiran",
+     "explanationId": "Kecenderungan inti-pinggiran (core-periphery) menggambarkan konsentrasi aktivitas di inti dan ketergantungan pinggiran, terlihat pada dominasi Jawa dalam ekonomi Indonesia. Mekanisme penariknya meliputi aglomerasi, migrasi tenaga kerja, dan konsentrasi kelembagaan. Pemahaman ini penting untuk membaca kebijakan pembangunan kawasan timur Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T03-S05",
+     "titleId": "Ukuran aksesibilitas",
+     "explanationId": "Aksesibilitas dapat diukur sederhana (jarak ke fasilitat terdekat) atau kompleks (ukuran potensial gravitasi, isochrone waktu tempuh). Pilihan ukuran mengubah kesimpulan kebijakan: fasilitat yang dekat secara kilometer bisa jauh secara waktu bila jalan rusak. Latihan menghitung ukuran aksesibilitas fasilitas kesehatan dengan data nyata menjadi tugas praktikum.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T04",
+   "titleId": "Pengantar Statistik Spasial",
+   "introId": "Topik ini memberi alat statistik pertama untuk menguji intuisi pola: autocorrelation keruangan dan analisis titik.",
+   "subtopics": [
+    {
+     "id": "A-04-T04-S01",
+     "titleId": "Konsep autocorrelation keruangan",
+     "explanationId": "Autocorrelation keruangan mengukur korelasi nilai suatu variabel dengan nilai tetangganya; positif berarti serupa berdekatan, negatif berarti papan catur. Gejala ini lazim dalam data geografis dan melanggar asumsi independensi statistik klasik, sehingga harus diperhitungkan dalam setiap analisis. Ignoring autocorrelation bisa membuat interval kepercayaan terlalu optimis.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T04-S02",
+     "titleId": "Intuisi dan interpretasi Moran's I",
+     "explanationId": "Moran's I membandingkan kesamaan nilai tetangga dengan ekspektasi acak: nilai mendekati +1 menunjukkan klaster kuat, mendekati 0 menunjukkan acak, negatif menunjukkan pola disperse. Interpretasinya selalu disertai uji signifikansi (biasanya dengan permutasi) dan definisi bobot tetangga yang dipakai. Latihan menghitung Moran's I pada data kemiskinan kabupaten membuat konsep ini konkret.",
+     "misconception": "Kesalahan umum menafsirkan Moran's I tanpa menyebut bobot tetangga; nilai statistik bergantung pada definisi tetangga yang dipilih."
+    },
+    {
+     "id": "A-04-T04-S03",
+     "titleId": "Statistik tetangga terdekat",
+     "explanationId": "Statistik tetangga terdekat (nearest neighbor) membandingkan jarak rata-rata antarpasangan titik terdekat dengan ekspektasi pola acak, menghasilkan indeks R. Nilai R di bawah 1 menandakan klaster, di atas 1 menandakan dispersi. Uji ini pertama yang dilatih untuk data titik seperti sebaran kios, pompa air, atau kasus penyakit.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T04-S04",
+     "titleId": "Hot spot dan outlier",
+     "explanationId": "Analisis lokal (seperti local Moran atau Getis-Ord) mengidentifikasi hot spot (klaster nilai tinggi), cold spot (nilai rendah), dan outlier (nilai tinggi di kelompok rendah dan sebaliknya). Analisis lokal lebih berguna untuk kebijakan daripada statistik global karena menyebut lokasi persisnya. Contoh: mengenali kabupaten kemiskinan tinggi yang justru dikelilingi wilayah makmur.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T04-S05",
+     "titleId": "Batas inferensi spasial",
+     "explanationId": "Data spasial menuntut kehati-hatian: hasil bergantung pada unit areal (MAUP), sampel tidak independen, dan ekstrapolasi ke wilayah tanpa data berisiko. Analis yang baik menyebut bobot tetangga, skala, dan ketidakpastian data dalam laporannya. Kesadaran batas ini membedakan analisis serius dari aplikasi mesin buta konteks.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T05",
+   "titleId": "Membaca Peta Tematik",
+   "introId": "Topik ini melatih pembacaan dan kritik peta tematik, khususnya peta koroplet yang paling banyak dipakai dalam laporan pembangunan.",
+   "subtopics": [
+    {
+     "id": "A-04-T05-S01",
+     "titleId": "Skema klasifikasi koroplet",
+     "explanationId": "Peta koroplet membagi data menjadi kelas dengan metode seperti interval sama, kuantil, natural breaks (Jenks), dan standar deviasi. Pilihan metode mengubah gambaran pola: data kemiskinan yang sama bisa tampak merata atau sangat timpang tergantung klasifikasinya. Latihan membandingkan peta yang sama dengan tiga metode klasifikasi menjadi praktikum inti.",
+     "misconception": "Kesalahan umum menganggap satu peta koroplet satu-satunya kebenaran; peta adalah interpretasi data yang bergantung pada pilihan pembuatnya."
+    },
+    {
+     "id": "A-04-T05-S02",
+     "titleId": "Simbol proporsional dan peta titik",
+     "explanationId": "Simbol proporsional mengukur ukuran lingkaran sesuai nilai (misalnya jumlah penduduk kota), sementara peta titik menghitung satu titik mewakili jumlah tertentu. Keduanya efektif untuk data jumlah, tetapi menuntut aturan konsisten agar tidak menipu pembaca. Latihan menilai peta penduduk kota Indonesia dengan kedua teknik.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T05-S03",
+     "titleId": "Warna, persepsi, dan salah baca",
+     "explanationId": "Skema warna harus sesuai jenis data: sekuensial untuk data terurut, diverging untuk data di sekitar titik netral, kategorial untuk kelas diskrit. Warna merah-hijau berisiko bagi penderita buta warna dan dapat mengundang bias emosional. Kartografi modern menuntut peta yang dapat dibaca semua pembaca.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T05-S04",
+     "titleId": "Latihan kritik peta",
+     "explanationId": "Kritik peta menilai sumber data, tahun, klasifikasi, warna, legenda, dan pesan implisit yang disampaikan. Latihan menggunakan peta risiko bencana atau peta pembangunan yang beredar publik di Indonesia untuk menemukan kelemahan komunikasinya. Keterampilan ini membuat mahasiswa menjadi konsumen peta yang cerdas sekaligus pembuat yang bertanggung jawab.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T05-S05",
+     "titleId": "Etika komunikasi peta",
+     "explanationId": "Peta berkuasa membentuk pandangan; pilihan klasifikasi dan warna bisa menonjolkan atau menyangkal masalah suatu wilayah. Etika kartografi menuntut kejujuran data, keterbukaan metode, dan kehati-hatian terhadap kelompok rentan. Mahasiswa berlatih menulis pernyataan batasan (limitations) untuk setiap peta yang mereka buat.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T06",
+   "titleId": "Skala dan Generalisasi",
+   "introId": "Topik ini membahas cara skala mengubah pola dan kesimpulan, beserta bahaya agregasi data.",
+   "subtopics": [
+    {
+     "id": "A-04-T06-S01",
+     "titleId": "Efek skala terhadap ketampakan pola",
+     "explanationId": "Pola yang terlihat pada satu skala bisa lenyap pada skala lain: agregasi kabupaten menyembunyikan klaster desa, dan peta provinsi menyembunyikan variasi intra-kota. Aturan kerjanya: simpulan hanya sah pada skala data yang dipakai. Mahasiswa membandingkan peta kepadatan penduduk pada level provinsi dan kabupaten untuk melihat efek ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T06-S02",
+     "titleId": "Masalah unit areal yang dapat dimodifikasi (MAUP)",
+     "explanationId": "MAUP menyatakan bahwa hasil statistik area berubah bila batas unit digeser (masalah zonasi) atau ukuran unit berubah (masalah skala), tanpa ada perubahan fenomena sebenarnya. Analisis yang serius menguji kestabilan hasil pada beberapa pembagian areal. Contoh klasik: rerata kemiskinan kabupaten berubah ketika kabupaten digabung menurut definisi berbeda.",
+     "misconception": "Banyak analis menganggap hasil statistik area stabil; MAUP menunjukkan bahwa kesimpulan bisa berbalik hanya karena perubahan batas administratif."
+    },
+    {
+     "id": "A-04-T06-S03",
+     "titleId": "Kesalahan ekologis",
+     "explanationId": "Kesalahan ekologis terjadi bila kesimpulan tentang individu ditarik dari data agregat wilayah, misalnya menyimpulkan penduduk suatu kabupaten miskin semuanya karena rerata kabupaten rendah. Hubungan agregat bisa berbeda bahkan berlawanan dengan hubungan individual. Analis harus menegaskan unit analisisnya sejak awal.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T06-S04",
+     "titleId": "Generalisasi dan simbolisasi",
+     "explanationId": "Generalisasi menyederhanakan geometri (smooth garis pantai, menghapus pulau kecil) dan simbolisasi mengganti detail dengan simbol agar peta tetap terbaca. Setiap generalisasi memindahkan posisi dan luas, sehingga data peta kecil tidak boleh dipakai untuk pengukuran presisi. Latihan membandingkan peta topografi dua skala menunjukkan efeknya.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T06-S05",
+     "titleId": "Strategi analisis multiscale",
+     "explanationId": "Analisis multiscale menguji temuan pada beberapa skala dan bobot tetangga untuk menilai kestabilannya. Strategi ini menjadi standar dalam analisis kesehatan, kriminalitas, dan kemiskinan modern. Mahasiswa berlatih melaporkan hasil Moran's I pada tiga definisi tetangga berbeda untuk satu dataset yang sama.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-04-T07",
+   "titleId": "Pemecahan Masalah Spasial Terapan",
+   "introId": "Topik penutup memindahkan alat analisis ke masalah praktik: lokasi fasilitas, wilayah tangkapan, dan keadilan akses.",
+   "subtopics": [
+    {
+     "id": "A-04-T07-S01",
+     "titleId": "Penalaran lokasi fasilitas",
+     "explanationId": "Penalaran lokasi fasilitas menimbang distribusi permintaan, jarak-waktu, dan kendala lahan untuk memilih titik layanan terbaik, misalnya pusat kesehatan atau pos evakuasi. Pendekatan sederhana menggunakan pusat gravitasi permintaan; pendekatan lanjutan menggunakan model lokasi-lokasi. Latihan kasus memilih lokasi pos kesehatan di satu kecamatan melatih penalaran ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T07-S02",
+     "titleId": "Analisis wilayah layanan dan catchment",
+     "explanationId": "Analisis wilayah layanan menentukan area yang dilayani suatu fasilitat berdasarkan jarak-waktu (buffer, isochrone) dan menaksir jumlah penduduk di dalamnya. Analisis ini dipakai ritel untuk menaksir pasar dan pemerintah untuk menilai jangkauan layanan. Ketepatan hasil sangat bergantung pada kualitas data jaringan jalan.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T07-S03",
+     "titleId": "Studi kasus keadilan dan akses",
+     "explanationId": "Studi akses menilai apakah layanan publik terdistribusi adil antar kelompok wilayah, misalnya akses sekolah menengah antar desa atau akses rumah sakit antar kabupaten. Ketimpangan akses adalah bentuk ketimpangan pembangunan yang terukur dan dapat dikoreksi. Latihan membandingkan aksesibilitas dua kecamatan menjadi bahan argumen kebijakan.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T07-S04",
+     "titleId": "Pemetaan kemiskinan kabupaten Indonesia",
+     "explanationId": "Data kemiskinan kabupaten BPS dianalisis dengan peta koroplet, Moran's I, dan analisis lokal untuk mengenali klaster kemiskinan di kawasan timur dan pedalaman Indonesia. Analisis menunjukkan bagaimana alat kursus ini dipakai dalam kebijakan nyata penanggulangan kemiskinan. Tugas praktikum meminta mahasiswa menulis ringkasan kebijakan dari hasil analisisnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-04-T07-S05",
+     "titleId": "Taksiran wilayah tangkapan pasar ritel",
+     "explanationId": "Taksiran catchment menggunakan model gravitasi dan isochrone untuk menaksir jumlah pembeli yang mungkin datang ke satu lokasi ritel, memperhitungkan pesaing di sekitar. Praktiknya lazim dalam studi kelayakan toko dan pasar modern di Indonesia. Mahasiswa menghitung catchment sederhana dengan data penduduk kecamatan dan jaringan jalan.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Kritik peta koroplet",
+   "task": "Ambil tiga peta koroplet dari laporan resmi Indonesia (misalnya laporan BPS atau dokumen perencanaan daerah); analisis metode klasifikasi, skema warna, dan pesan yang muncul, lalu tulis catatan kritik per peta."
+  },
+  {
+   "title": "Menghitung Moran's I pada data kabupaten",
+   "task": "Gunakan GeoDa atau R (spdep) untuk menghitung Moran's I tingkat kemiskinan kabupaten satu provinsi; lakukan dengan dua definisi bobot tetangga dan bandingkan hasil serta interpretasinya."
+  },
+  {
+   "title": "Sketsa peta kognitif",
+   "task": "Minta lima responden menggambar sketsa kawasan kampus; bandingkan dengan kerangka Lynch, tandai distorsi sistemik, dan tulis analisis persepsi ruang 400 kata."
+  },
+  {
+   "title": "Analisis pola titik pasar",
+   "task": "Digitalkan lokasi kios atau warung di satu pasar, jalankan statistik tetangga terdekat, dan tuliskan kesimpulan pola (klaster/acak/reguler) beserta proses ekonomi yang mungkin menjelaskannya."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan pola spasial dan proses spasial, serta mengapa kesimpulan proses tidak boleh ditarik hanya dari peta pola.",
+   "type": "konsep"
+  },
+  {
+   "q": "Evaluasilah kelemahan-kelemahan potensial peta koroplet kemiskinan yang beredar di media, dari klasifikasi sampai skema warna, dan usulkan perbaikannya.",
+   "type": "esai"
+  },
+  {
+   "q": "Sebutkan arti nilai Moran's I positif tinggi, mendekati nol, dan negatif pada data kabupaten, beserta syarat interpretasinya.",
+   "type": "konsep"
+  },
+  {
+   "q": "Dengan model gravitasi sederhana, jika ukuran kota A = 1.000.000, kota B = 250.000, dan jarak 100 km, hitung indeks interaksinya; lalu hitung ulang bila jarak 25 km dan jelaskan implikasinya bagi catchment.",
+   "type": "numerik"
+  },
+  {
+   "q": "Uraikan bagaimana MAUP dan kesalahan ekologis dapat mengubah kesimpulan analisis kemiskinan kabupaten di Indonesia, dan bagaimana seorang analis menangkalnya.",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Menyimpulkan proses sebab-akibat langsung dari pola pada peta tanpa pengujian independen.",
+  "Memakai statistik klasik tanpa memeriksa autocorrelation keruangan data.",
+  "Menafsirkan Moran's I atau statistik titik tanpa menyebut definisi tetangga dan uji signifikansi.",
+  "Menarik kesimpulan tentang individu dari data agregat (kesalahan ekologis).",
+  "Membaca peta koroplet tanpa memeriksa metode klasifikasi dan skema warna yang dipilih pembuatnya."
+ ],
+ "conceptualSummary": "Berpikir spasial adalah kemampuan menghubungkan lokasi, pola, dan proses; ia dilatih lewat konsep dasar, peta kognitif, dan klasifikasi geometri fenomena. Alat analisis dasar, dari model gravitasi sampai Moran's I, mengubah intuisi peta menjadi pengujian statistik yang dapat dilaporkan. Kewaspadaan metodologis (MAUP, kesalahan ekologis, efek skala) menjaga kesimpulan tetap sah pada skala data yang dipakai. Aplikasi pada data Indonesia, dari klaster kemiskinan kabupaten sampai aglomerasi pasar, membuktikan relevansi praktisnya. Kursus ini adalah fondasi langsung bagi GIS lanjutan, geostatistika, dan analisis kebijakan berbasis data.",
+ "textbooks": [
+  "Golledge, R. G., & Stimson, R. J. (1997). Spatial Behavior: A Geographic Perspective. Guilford Press.",
+  "de Smith, M. J., Goodchild, M. F., & Longley, P. A. (2018). Geospatial Analysis (6th ed.). Winchelsea Press.",
+  "National Research Council. (2006). Learning to Think Spatially. National Academies Press.",
+  "Longley, P. A., Goodchild, M. F., Maguire, D. J., & Rhind, D. W. (2015). Geographic Information Science and Systems (4th ed.). Wiley.",
+  "Kitchin, R., & Freundschuh, S. (Eds.). (2000). Cognitive Mapping: Past, Present and Future. Routledge."
+ ],
+ "software": [
+  "QGIS",
+  "GeoDa",
+  "R (sf, spdep packages)",
+  "Google Earth Pro",
+  "Microsoft Excel"
+ ],
+ "competenciesId": [
+  "Menalar secara spasial tentang pola dan proses dengan disiplin konseptual.",
+  "Menafsirkan peta koroplet dan tematik secara kritis.",
+  "Menghitung statistik spasial dasar dengan perangkat lunak.",
+  "Mengenali efek skala dan agregasi dalam hasil analisis.",
+  "Menerapkan penalaran spasial pada masalah lokasi dan akses layanan."
+ ],
+ "finalCompetency": "Mahasiswa mampu menganalisis pola keruangan dengan statistik spasial dasar, menafsirkan hasil secara kritis terhadap efek skala dan agregasi, dan menerjemahkannya menjadi rekomendasi praktis."
+}

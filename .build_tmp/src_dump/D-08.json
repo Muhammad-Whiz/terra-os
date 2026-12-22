@@ -1,0 +1,154 @@
+{
+ "code": "D-08",
+ "division": "Geology and Earth Sciences",
+ "title": "Seismology (Seismologi)",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 6-7",
+ "credits": "3 SKS",
+ "description": "Seismology examines earthquake physics, wave propagation, and seismotectonic hazard. The course covers elastic rebound and fault rupture, body and surface seismic waves, and the instruments and networks that record them. Students distinguish magnitude scales (Richter local magnitude, moment magnitude) from intensity scales, including Modified Mercalli intensity as applied in Indonesian practice (MMI-56), and learn earthquake location and focal mechanism basics. The regional segment analyzes Indonesian seismic hazard: the Sumatra megathrust and its great earthquakes of 2004-2010, shallow fault earthquakes on Java such as Cianjur 2022 and Yogyakarta 2006, and strike-slip systems such as Palu-Koro, whose 2018 event produced catastrophic liquefaction. The course connects seismology to engineering through site effects, building response, seismic microzonation, and tsunami early warning within InaTEWS.",
+ "objectives": [
+  "Explain earthquake physics and seismic wave behavior",
+  "Locate earthquakes and distinguish magnitude from intensity",
+  "Interpret focal mechanisms and earthquake catalogs",
+  "Analyze Indonesian seismic hazard cases",
+  "Connect seismology to building response and early warning"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Plate Tectonics",
+  "Physics (waves and mechanics)"
+ ],
+ "topics": [
+  {
+   "title": "Earthquake Physics",
+   "subtopics": [
+    "Elastic rebound theory",
+    "Fault friction and stick-slip behavior",
+    "Stress accumulation and rupture",
+    "Seismic moment and slip",
+    "Aftershock sequences and Omori law"
+   ]
+  },
+  {
+   "title": "Seismic Waves",
+   "subtopics": [
+    "P and S body waves",
+    "Surface waves: Rayleigh, Love",
+    "Dispersion and attenuation",
+    "Wave paths and travel-time curves",
+    "Interior structure from seismology"
+   ]
+  },
+  {
+   "title": "Magnitude and Intensity",
+   "subtopics": [
+    "Richter local magnitude (ML)",
+    "Moment magnitude (Mw)",
+    "Modified Mercalli intensity (MMI)",
+    "Indonesian intensity practice (MMI-56)",
+    "Magnitude-intensity relations"
+   ]
+  },
+  {
+   "title": "Instruments and Networks",
+   "subtopics": [
+    "Seismometer and seismograph design",
+    "Broadband and strong-motion arrays",
+    "Earthquake location methods",
+    "Focal mechanisms (beachballs)",
+    "Catalogs and international databases"
+   ]
+  },
+  {
+   "title": "Earthquake Distribution and Tectonics",
+   "subtopics": [
+    "Global seismic belts",
+    "Megathrust events and recurrence",
+    "Shallow crustal and intraplate earthquakes",
+    "Induced seismicity (brief)",
+    "Paleoseismology and trenching"
+   ]
+  },
+  {
+   "title": "Indonesian Seismic Hazard",
+   "subtopics": [
+    "Sumatra megathrust: 2004, 2005, 2007, 2010 events",
+    "Java fault earthquakes: Cianjur 2022, Yogyakarta 2006",
+    "Palu-Koro 2018 and the liquefaction disaster",
+    "Banda arc seismicity",
+    "National hazard maps (Ministry of PUPR)"
+   ]
+  },
+  {
+   "title": "Hazard, Building Response, Early Warning",
+   "subtopics": [
+    "Site effects and ground amplification",
+    "Building response and vulnerability",
+    "Seismic microzonation",
+    "Tsunami early warning: InaTEWS",
+    "Earthquake early warning compared (Japan)"
+   ]
+  }
+ ],
+ "concepts": [
+  "Elastic rebound",
+  "Seismic moment",
+  "P wave and S wave",
+  "Magnitude",
+  "Intensity (MMI)",
+  "Focal mechanism",
+  "Megathrust",
+  "Liquefaction",
+  "Site amplification",
+  "InaTEWS",
+  "Paleoseismology"
+ ],
+ "theories": [
+  "Elastic rebound theory (Reid)",
+  "Seismic source and moment tensor theory",
+  "Gutenberg-Richter frequency-magnitude law",
+  "Omori aftershock decay law"
+ ],
+ "applications": [
+  "Seismic microzonation for Indonesian cities",
+  "Building code support (SNI 1726)",
+  "Tsunami warning operations",
+  "Post-earthquake damage assessment"
+ ],
+ "labs": [
+  "Earthquake location from travel times",
+  "Focal mechanism plotting",
+  "Magnitude computation exercise",
+  "Intensity assignment from damage reports"
+ ],
+ "fieldwork": [
+  "Post-earthquake reconnaissance (when feasible)",
+  "Active fault trace mapping locally"
+ ],
+ "software": [
+  "SeisComP (introductory)",
+  "SWARM (USGS)",
+  "Python or MATLAB wave analysis",
+  "QGIS",
+  "SAC (introductory)"
+ ],
+ "textbooks": [
+  "Stein, S., & Wysession, M. (2003). An Introduction to Seismology, Earthquakes, and Earth Structure. Blackwell.",
+  "Shearer, P. M. (2009). Introduction to Seismology (2nd ed.). Cambridge University Press.",
+  "Mussett, A. E., & Khan, M. A. (2000). Looking into the Earth: An Introduction to Geological Geophysics. Cambridge University Press.",
+  "Bolt, B. A. (1999). Earthquakes (4th ed.). W. H. Freeman.",
+  "Scholz, C. H. (2002). The Mechanics of Earthquakes and Faulting (2nd ed.). Cambridge University Press."
+ ],
+ "competencies": [
+  "Explain earthquake source physics",
+  "Locate earthquakes and compute magnitudes",
+  "Distinguish magnitude from intensity",
+  "Analyze Indonesian seismic hazard cases",
+  "Link seismology to engineering mitigation"
+ ],
+ "advanced": [
+  "Seismic tomography",
+  "Source inversion research",
+  "Earthquake early warning engineering"
+ ]
+}

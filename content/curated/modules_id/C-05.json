@@ -1,0 +1,183 @@
+{
+  "code": "C-05",
+  "title": "Rural Geography",
+  "nameId": "Geografi Pedesaan",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Pedesaan mengkaji wilayah pedesaan, mata pencaharian, dan lanskapnya, dengan desa Indonesia sebagai kasus sentral. Mata kuliah ini membahas konsep ruralitas, struktur agraria dan tenurial termasuk UUPA 1960 dan reforma agraria, ekonomi pertanian dan nonpertanian, serta kaitan desa-kota melalui pasar periodik dan mobilitas. Topik mencakup tata kelola desa, musyawarah dan Dana Desa, pengembangan pedesaan dan kemiskinan, serta transformasi perdesaan seperti komoditisasi, konversi lahan, dan desa wisata. Mahasiswa belajar menganalisis strategi nafkah rumah tangga, memetakan kemiskinan pedesaan, dan mengevaluasi program pembangunan desa. Kompetensi diarahkan pada kemampuan merancang usulan pembangunan desa berbasis analisis spasial dan institusi lokal.",
+  "deepIntroduction": "Pedesaan adalah ruang yang sering digambarkan sebagai sisa perkotaan, padahal lebih dari separuh penduduk Indonesia masih hidup di atau berakar pada desa dan produksi pangan nasional sepenuhnya bergantung pada wilayah pedesaan. Geografi Pedesaan menolak menganggap desa statis: desa adalah ruang dinamis yang berubah oleh migrasi, komoditisasi lahan, dana pembangunan, dan keterhubungan dengan kota. Konsep ruralitas menuntut definisi yang hati-hati karena batas desa-kota di Indonesia kabur, ditandai desa pinggiran yang padat dan ekonomi campuran. UUPA 1960, hak ulayat, dan reforma agraria menunjukkan bahwa pertanyaan siapa memiliki dan mengakses tanah menjadi inti geografi pedesaan Indonesia.\nMata kuliah ini menyusun pemahaman berlapis: mahasiswa belajar kerangka nafkah Scoones untuk membaca strategi rumah tangga, memahami teori involusi Geertz dan pola intensifikasi sawah, menganalisis kaitan desa-kota melalui pasar periodik dan komuting, lalu menelaah kelembagaan desa mulai dari kepala desa, BPD, musyawarah, hingga mekanisme Dana Desa dan warisan PNPM. Pemetaan kemiskinan, Indeks Desa Membangun, dan evaluasi program menjadi keterampilan praktis yang dikaitkan dengan kebutuhan Bappeda dan pemerintah desa. Pada akhirnya mata kuliah mengarahkan mahasiswa untuk membaca transformasi pedesaan Indonesia secara kritis: desa yang semakin terhubung, semakin terkomodifikasi, dan menuntut perencanaan yang menghormati kelembagaan lokal.",
+  "objectivesId": [
+    "Menjelaskan konsep ruralitas dan karakteristik ruang pedesaan Indonesia",
+    "Menganalisis struktur agraria, tenurial, dan isu reforma agraria",
+    "Mengidentifikasi strategi nafkah rumah tangga pedesaan beserta diversifikasinya",
+    "Menganalisis kaitan desa-kota melalui arus, pasar periodik, dan komuting",
+    "Mengevaluasi kelembagaan desa dan mekanisme Dana Desa",
+    "Memetakan kemiskinan pedesaan dan merancang usulan pembangunan desa"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Geografi Penduduk"
+  ],
+  "conceptsId": [
+    {"term": "Ruralitas", "en": "Rurality", "def": "Kualitas wilayah pedesaan yang mencakup kepadatan rendah, dominasi lahan terbuka, ketergantungan pada pertanian, dan jaringan sosial yang kuat."},
+    {"term": "Desa", "en": "Desa", "def": "Satuan wilayah pemerintahan dan komunitas pedesaan terkecil di Indonesia yang bersifat otonom menurut UU Desa dengan kelembagaan sendiri."},
+    {"term": "Tenurial tanah", "en": "Land tenure", "def": "Sistem aturan yang mengatur kepemilikan, pengelolaan, dan akses atas tanah oleh individu, kelompok, atau negara."},
+    {"term": "Reforma agraria", "en": "Agrarian reform", "def": "Kebijakan restrukturisasi kepemilikan dan akses tanah untuk pemerataan, dalam Indonesia dikenal melalui UUPA 1960 dan program redistribusi tanah."},
+    {"term": "Hak ulayat", "en": "Ulayat rights", "def": "Hak komunal masyarakat hukum adat atas tanah dan sumber daya tradisional yang diakui konstitusi namun sering bertabrakan dengan konsesi formal."},
+    {"term": "Dana Desa", "en": "Dana Desa", "def": "Anggaran negara yang dialokasikan langsung untuk desa sejak 2015 guna mendanai pembangunan dan pemberdayaan masyarakat melalui rencana kerja desa."},
+    {"term": "Kaitan desa-kota", "en": "Rural-urban linkage", "def": "Arus manusia, barang, modal, dan informasi yang menghubungkan desa dengan kota sehingga keduanya membentuk satu sistem ruang."},
+    {"term": "Pluriaktivitas", "en": "Pluriactivity", "def": "Kondisi rumah tangga pedesaan yang memperoleh nafkah dari kombinasi pertanian, pekerjaan nonpertanian, dan remitan anggota keluarga."},
+    {"term": "Peri-urbanisasi", "en": "Peri-urbanization", "def": "Proses menyebar pengaruh kota ke desa pinggiran yang mengubah penggunaan lahan, mata pencaharian, dan struktur sosial desa."},
+    {"term": "Pembangunan dari komunitas", "en": "Community-driven development", "def": "Paradigm pembangunan yang menempatkan komunitas sebagai perencana dan pelaksana, seperti warisan program PNPM di Indonesia."}
+  ],
+  "theoriesId": [
+    "Kerangka Nafkah (Scoones)",
+    "Involusi Pertanian (Geertz)",
+    "Model Kontraurbanisasi",
+    "Restrukturisasi Pedesaan Inti-Pinggiran",
+    "Paradigm Pembangunan dari Komunitas"
+  ],
+  "applicationsId": [
+    "Penilaian status Indeks Desa Membangun",
+    "Pemetaan kemiskinan untuk penargetan program",
+    "Dukungan perencanaan dana desa",
+    "Penyusunan rencana pengembangan desa wisata"
+  ],
+  "indonesiaExamples": [
+    {"title": "Dana Desa dan perencanaan desa", "location": "Nasional, seluruh desa Indonesia sejak 2015", "detail": "Dana Desa dialokasikan langsung ke desa melalui musyawarah dan rencana kerja desa, mengubah kapasitas kelembagaan desa secara besar. Kasus ini menjadi contoh mekanisme keuangan desa untuk dianalisis dari sisi perencanaan, akuntabilitas, dan dampak lokalnya."},
+    {"title": "UUPA 1960 dan reforma agraria", "location": "Nasional, BPN/ATR dan masyarakat adat", "detail": "UUPA 1960 meletakkan prinsip fungsi sosial tanah dan hak ulayat masyarakat adat, sementara reforma agraria era kini berupaya redistribusi tanah dan penataan akses. Konflik agraria di banyak daerah menunjukkan antara prinsip hukum dan praktik tenurial di lapangan."},
+    {"title": "Pasar periodik desa-kota di Jawa", "location": "Antara lain pasar minggon di Jawa Tengah dan Jawa Timur", "detail": "Pasar periodik yang berpindah hari antardesa memfasilitasi arus barang dan pedagang keliling antara desa dan kota kecil. Fenomena ini memperlihatkan kaitan desa-kota yang hidup dan rotasi permintaan wilayah pedesaan."},
+    {"title": "Desa wisata di Bali dan Jawa", "location": "Antara lain Pentingsari (Yogyakarta), Penglipuran (Bali)", "detail": "Desa wisata seperti Pentingsari di Yogyakarta dan Penglipuran di Bali mengembangkan homestay dan paket budaya yang dikelola komunitas. Kasus ini menunjukkan diversifikasi nafkah desa dan pergeseran lanskap pedesaan menuju ekonomi layanan."}
+  ],
+  "internationalExample": "Konsep counterurbanisasi di Eropa Barat, di mana penduduk kota berpindah ke desa dan mengubah pasar lahan serta komposisi sosial desa, menjadi pembanding klasik untuk membaca perubahan perdesaan. Kasus perkembangan kawasan peri-urban di sekitar kota-kota Asia seperti pinggiran Bangkok juga sering dipakai untuk membandingkan gradien desa-kota.",
+  "topics": [
+    {
+      "topic_id": "C05-T1",
+      "titleId": "Ruralitas dan Ruang Pedesaan",
+      "introId": "Topik pembuka mengasah definisi pedesaan dari pandangan demografis dan fungsional, konsep dan representasi ruralitas, kontinum desa-kota, statistik desa Indonesia, serta elemen lanskap pedesaan.",
+      "subtopics": [
+        {"id": "C05-T1-S1", "titleId": "Mendefinisikan pedesaan: pandangan demografis dan fungsional", "explanationId": "Definisi demografis pedesaan menitikberatkan kepadatan penduduk rendah, sedangkan definisi fungsional menekankan ketergantungan pada pertanian dan struktur sosial komunitas. Di Indonesia, administrasi membedakan desa dan kota dengan indikator BPS yang menggabungkan keduanya. Perdebatan definisi ini penting karena kebijakan pembangunan menargetkan wilayah berdasarkan klasifikasi tersebut.", "misconception": null},
+        {"id": "C05-T1-S2", "titleId": "Konsep dan representasi ruralitas", "explanationId": "Ruralitas tidak hanya kategori statistik tetapi juga representasi budaya tentang desa sebagai tempat yang tenang dan tradisional. Representasi ini memengaruhi kebijakan, pariwisata, dan citra desa di media. Geografi pedesaan kritis menyingkap bahwa gambaran idilis sering menutupi kemiskinan dan konflik agraria.", "misconception": null},
+        {"id": "C05-T1-S3", "titleId": "Kontinum desa-kota", "explanationId": "Kontinum desa-kota memandang wilayah sebagai gradien dari inti kota hingga pedesaan terdalam tanpa batas tegas. Di Indonesia, gradien ini tampak pada kawasan peri-urban Jabodetabek yang berstatus desa namun berfungsi perkotaan. Konsep ini membantu menganalisis perubahan tanpa terjebak dikotomi desa versus kota.", "misconception": null},
+        {"id": "C05-T1-S4", "titleId": "Pedesaan Indonesia: statistik desa", "explanationId": "Indonesia memiliki lebih dari 80 ribu desa dan kelurahan yang tercatat BPS dengan klasifikasi status perkembangan seperti swadaya hingga swakarya. Indeks Desa Membangun mengukur kemajuan desa dari dimensi ketahanan sosial, ekonomi, dan ekologi. Statistik desa menjadi data dasar untuk menargetkan program dan memantau kemajuan pembangunan pedesaan.", "misconception": null},
+        {"id": "C05-T1-S5", "titleId": "Elemen lanskap pedesaan", "explanationId": "Lanskap pedesaan terbentuk dari sawah, kebun, permukiman, jalan desa, bangunan ibadah, dan elemen alam seperti sungai serta hutan. Elemen-elemen ini merekam sejarah agraria dan kelembagaan desa. Membaca lanskap dengan cermat menjadi keterampilan dasar sebelum analisis data dan kebijakan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T2",
+      "titleId": "Struktur Agraria",
+      "introId": "Topik ini membahas sistem tenurial dan akses tanah, UUPA 1960 dan reforma agraria, hak ulayat komunal, penggarapan dan paroan, serta dinamika konflik agraria.",
+      "subtopics": [
+        {"id": "C05-T2-S1", "titleId": "Sistem tenurial dan akses tanah", "explanationId": "Sistem tenurial di Indonesia mencakup hak milik, hak guna, sewa, maro, dan penggarapan informal yang menentukan siapa dapat mengakses tanah dan berapa lama. Ketidakjelasan sertifikasi dan tenurial menjadi sumber ketidakpastian bagi petani kecil. Analisis tenurial adalah langkah awal setiap kajian pedesaan yang serius.", "misconception": null},
+        {"id": "C05-T2-S2", "titleId": "UUPA 1960 dan reforma agraria", "explanationId": "UUPA 1960 menetapkan fungsi sosial tanah, pembatasan luas kepemilikan, dan pengakuan hak ulayat, lalu melahirkan program reforma agraria era Orde Lama. Program redistribusi kini dilanjutkan Kementerian ATR dengan penataan aset dan akses. Kasus ini memperlihatkan perjuangan panjang pemerataan agraria di Indonesia.", "misconception": null},
+        {"id": "C05-T2-S3", "titleId": "Hak ulayat (komunal)", "explanationId": "Hak ulayat adalah penguasaan komunal masyarakat hukum adat atas wilayah dan sumber daya tradisionalnya, tercatat dalam Putusan MK 35/PUU-X/2012. Realisasi pengakuan melalui penetapan hutan adat dan data WinA masih terbatas dibanding klaim. Topik ini menantang mahasiswa menimbang hubungan negara, pasar, dan masyarakat adat atas tanah.", "misconception": null},
+        {"id": "C05-T2-S4", "titleId": "Penggarapan dan penggarapan paroan", "explanationId": "Perjanjian penggarapan dan paroan memungkinkan petani tanpa tanah mengusahakan lahan pemilik dengan pembagian hasil, seperti maro di Jawa dan gogolan di daerah lain. Susunan ini menyeimbangkan akses lahan dengan keamanan pemilik namun sering menekan hasil petani penggarap. Pemahaman relasi ini penting untuk menganalisis struktur agraria secara nyata.", "misconception": null},
+        {"id": "C05-T2-S5", "titleId": "Dinamika konflik agraria", "explanationId": "Konflik agraria di Indonesia melibatkan konsesi sawit, hutan, tambang, dan infrastruktur terhadap masyarakat lokal, sebagaimana dicatat konsorsium pemantauan agraria setiap tahun. Konflik sering berakar pada tumpang tindih penguasaan formal dan hak tradisional. Analisis spasial sertifikasi dan klaim menjadi alat penting untuk memahami dan mendamaikan konflik ini.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T3",
+      "titleId": "Nafkah dan Ekonomi Pedesaan",
+      "introId": "Topik ini menganalisis sistem pertanian dan diversifikasi, aktivitas nonpertanian desa, pluriaktivitas dan remitan, pasar kerja pedesaan, serta ketahanan pangan rumah tangga.",
+      "subtopics": [
+        {"id": "C05-T3-S1", "titleId": "Sistem pertanian dan diversifikasi", "explanationId": "Rumah tangga pedesaan mengelola portofolio nafkah yang memadukan padi, palawija, kebun, ternak kecil, dan pekerjaan sampingan untuk mengurangi risiko. Kerangka nafkah Scoones membagi strategi menjadi pertanian, diversifikasi, dan migrasi. Diversifikasi menjelaskan mengapa penghasilan nonpertanian sering melebihi pertanian di banyak desa.", "misconception": null},
+        {"id": "C05-T3-S2", "titleId": "Aktivitas nonpertanian pedesaan", "explanationId": "Ekonomi nonpertanian desa mencakup warung, jasa transportasi, konstruksi, pengolahan hasil, dan usaha mikro lain yang kini menyumbang porsi besar penghasilan desa. Aktivitas ini terhubung dengan pasar kota melalui rantai pasok dan pekerja harian. Mengabaikan sektor ini membuat analisis pedesaan tampak agraris semu.", "misconception": null},
+        {"id": "C05-T3-S3", "titleId": "Pluriaktivitas dan remitan", "explanationId": "Pluriaktivitas menggambarkan rumah tangga yang menggabungkan pekerjaan pertanian, nonpertanian, dan remitan anggota keluarga yang bekerja di kota atau luar negeri. Remitan dari pekerja migran TKI menjadi sumber penghasilan besar bagi banyak desa di Jawa Timur dan Nusa Tenggara. Strategi ini memperlihatkan keterhubungan desa dengan ekonomi nasional dan global.", "misconception": null},
+        {"id": "C05-T3-S4", "titleId": "Pasar kerja pedesaan", "explanationId": "Pasar kerja pedesaan dibentuk oleh buruh tani harian, pekerja musiman saat panen, pekerja harian di kota terdekat, dan pertukaran kerja gotong royong. Mobilitas musiman mengikuti kalender sawah dan proyek konstruksi. Analisis pasar kerja membantu menjelaskan kemiskinan musiman dan pola migrasi siklikal.", "misconception": null},
+        {"id": "C05-T3-S5", "titleId": "Ketahanan pangan rumah tangga", "explanationId": "Ketahanan pangan rumah tangga pedesaan bergantung pada produksi sendiri, penghasilan untuk membeli pangan, dan akses program seperti bantuan pangan. Risiko gagal panen, harga pangan, dan bencana menguji ketahanan ini. Geografi pedesaan menilai ketahanan dengan menghubungkan agroekologi, tenurial, dan nafkah.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T4",
+      "titleId": "Kaitan Desa-Kota",
+      "introId": "Topik ini menelaah arus orang, barang, modal, dan informasi, pasar periodik dan layanan kota kecil, komuting dan mobilitas siklikal, peran kota kecil dalam pembangunan desa, serta gradien interaksi desa-kota.",
+      "subtopics": [
+        {"id": "C05-T4-S1", "titleId": "Arus orang, barang, modal dan informasi", "explanationId": "Kaitan desa-kota berjalan melalui arus produk pertanian ke pasar kota, arus barang konsumsi dan masukan pertanian ke desa, remitan, dan informasi pasar serta peluang kerja. Arus ini membuat desa dan kota menjadi satu sistem fungsional, bukan dua dunia terpisah. Analisisnya memakai data arus, survei, dan pemetaan jaringan.", "misconception": null},
+        {"id": "C05-T4-S2", "titleId": "Pasar periodik dan layanan kota kecil", "explanationId": "Pasar periodik seperti pasar minggon berpindah antardesa mengikuti siklus mingguan, menghubungkan pedagang kota kecil dengan konsumen desa. Kota kecil menyediakan layanan sekolah menengah, puskesmas, dan bank yang menopang ekonomi desa sekitarnya. Peran ini menegaskan pentingnya kota kecil dalam pembangunan pedesaan.", "misconception": null},
+        {"id": "C05-T4-S3", "titleId": "Komuting dan mobilitas siklikal", "explanationId": "Banyak penduduk desa bekerja di kota namun tetap tinggal di desa, membentuk komuting harian atau mobilitas mingguan yang terlihat pada terminal dan angkutan desa. Mobilitas siklikal menjaga hubungan sosial dan lahan pertanian di desa. Fenomena ini mengaburkan klasifikasi penduduk desa-kota berdasarkan tempat tinggal semata.", "misconception": null},
+        {"id": "C05-T4-S4", "titleId": "Kota kecil dalam pembangunan pedesaan", "explanationId": "Kota kecil menjadi titik temu layanan, pengolahan hasil pertanian, dan pasar kerja sehingga menjadi motor pembangunan wilayah perdesaan. Kebijakan pengembangan kota kecil berupaya menyeimbangkan konsentrasi di kota besar. Analisis fungsi kota kecil melengkapi teori tempat pusat dengan konteks pembangunan.", "misconception": null},
+        {"id": "C05-T4-S5", "titleId": "Gradien interaksi desa-kota", "explanationId": "Intensitas interaksi desa-kota menurun seiring jarak dan meningkat dengan akses jalan serta transportasi. Kawasan peri-urban menunjukkan interaksi paling padat dengan konversi lahan dan pekerja campuran. Pemetaan gradien membantu memprediksi wilayah yang akan berubah paling cepat.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T5",
+      "titleId": "Tata Kelola Desa dan Kelembagaan",
+      "introId": "Topik ini membahas desa sebagai satuan otonom, kepala desa, BPD, dan musyawarah, mekanisme Dana Desa, warisan pembangunan dari komunitas PNPM, serta perubahan kelembagaan desa.",
+      "subtopics": [
+        {"id": "C05-T5-S1", "titleId": "Desa sebagai satuan administrasi otonom", "explanationId": "UU Desa 2014 menempatkan desa sebagai satuan pemerintahan otonom dengan hak menentukan urusan pemerintahan dan pembangunan sendiri, bukan sekadar perpanjangan tangan kabupaten. Status ini memperkuat kewenangan desa atas anggaran dan rencana. Pemahaman kelembagaan ini menjadi dasar analisis tata kelola pedesaan.", "misconception": null},
+        {"id": "C05-T5-S2", "titleId": "Kepala desa, BPD dan musyawarah", "explanationId": "Kepala desa dipilih langsung oleh penduduk, Badan Permusyawaratan Desa mengawasi dan mewakili aspirasi, dan musyawarah desa menjadi arena pengambilan keputusan. Kelembagaan ini menggabungkan demokrasi lokal dengan tradisi gotong royong. Kualitas musyawarah menentukan apakah rencana desa benar-benar menanggapi kebutuhan warga.", "misconception": null},
+        {"id": "C05-T5-S3", "titleId": "Mekanisme Dana Desa", "explanationId": "Dana Desa mengalir dari APBN ke kas desa berdasarkan rencana kerja dan pendapatan desa yang sah, dengan tahap perencanaan, pelaksanaan, dan evaluasi yang dipertanggungjawabkan. Dana ini digunakan untuk pembangunan infrastruktur, pemberdayaan, dan layanan. Analisis belanja Dana Desa menjadi latihan data yang kaya untuk menilai arah pembangunan desa.", "misconception": null},
+        {"id": "C05-T5-S4", "titleId": "Warisan pembangunan dari komunitas PNPM", "explanationId": "Program PNPM dan pendahulunya Kecamatan Development Project membangun tradisi perencanaan partisipatif dan kelompok swadaya masyarakat di desa. Warisan kelembagaan ini memengaruhi cara desa menyusun rencana hingga kini. Studi evaluasi menunjukkan keberhasilan infrastruktur dasar beserta tantangan keberlanjutan pasca program berakhir.", "misconception": null},
+        {"id": "C05-T5-S5", "titleId": "Perubahan kelembagaan desa", "explanationId": "Kelembagaan desa terus berubah melalui pemekaran desa, perubahan status kota, dinamika kepemimpinan lokal, dan pengaruh investasi luar. Perubahan ini menggeser relasi adat, negara, dan pasar di tingkat lokal. Analisis kelembagaan menuntut pembacaan historis dan sosial, bukan sekadar struktur administratif.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T6",
+      "titleId": "Pembangunan Pedesaan dan Kemiskinan",
+      "introId": "Topik ini membahas pemetaan kemiskinan pedesaan Indonesia, pergeseran pendekatan dari kebutuhan dasar ke partisipatif, konsep desa megapolitan, infrastruktur dan elektrifikasi pedesaan, serta evaluasi dampak program desa.",
+      "subtopics": [
+        {"id": "C05-T6-S1", "titleId": "Pemetaan kemiskinan pedesaan Indonesia", "explanationId": "Kemiskinan di Indonesia terkonsentrasi di wilayah pedesaan, dengan tingkat kemiskinan desa secara konsisten lebih tinggi daripada kota menurut Susenas. Pemetaan kemiskinan tingkat desa menggunakan metode small area estimation untuk menargetkan program. Peta ini menjadi alat kerja utama perencanaan pembangunan pedesaan yang berbasis bukti.", "misconception": null},
+        {"id": "C05-T6-S2", "titleId": "Dari kebutuhan dasar ke pendekatan partisipatif", "explanationId": "Pendekatan pembangunan desa bergeser dari penyediaan kebutuhan dasar top-down pada era Repelita menuju pendekatan partisipatif melalui P3M, PDP, dan PNPM. Pergeseran ini menempatkan komunitas sebagai subjek, bukan penerima pasif. Perdebatan tentang efektivitas kedua pendekatan menjadi bahan diskusi kritis topik ini.", "misconception": null},
+        {"id": "C05-T6-S3", "titleId": "Konsep desa megapolitan", "explanationId": "Konsep desa megapolitan di Jawa menggambarkan desa yang padat penduduk dan padat pertanian dalam megapolitan Jawa, berbeda dengan desa terisolasi di wilayah lain. Densitas tinggi membuat desa Jawa lebih terhubung ke pasar dan layanan. Konsep ini membantu menjelaskan variasi struktur pedesaan antarwilayah Indonesia.", "misconception": null},
+        {"id": "C05-T6-S4", "titleId": "Infrastruktur dan elektrifikasi pedesaan", "explanationId": "Pembangunan jalan desa, irigasi, dan elektrifikasi menjadi fondasi ekonomi pedesaan dan telah mencapai cakupan elektrifikasi yang tinggi di era terkini. Infrastruktur menurunkan biaya transaksi dan membuka akses pasar namun juga mempercepat konversi lahan. Analisisnya menuntut penilaian dua sisi antara akses dan dampak lingkungan.", "misconception": null},
+        {"id": "C05-T6-S5", "titleId": "Evaluasi dampak program desa", "explanationId": "Evaluasi program desa membandingkan kelompok penerima dan bukan dengan metode kuantitatif seperti difference-in-differences atau studi kasus kualitatif. Banyak evaluasi menunjukkan keberhasilan infrastruktur tetapi lemahnya keberlanjutan pasca pendanaan. Keterampilan evaluasi menjadi kompetensi penting bagi perencana pembangunan pedesaan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C05-T7",
+      "titleId": "Transformasi Pedesaan",
+      "introId": "Topik penutup membahas perubahan agraria dan komoditisasi, perubahan lanskap dan konversi lahan, desa wisata dan merek desa, tekanan peri-urbanisasi, serta masa depan desa Indonesia.",
+      "subtopics": [
+        {"id": "C05-T7-S1", "titleId": "Perubahan agraria dan komoditisasi", "explanationId": "Desa Indonesia mengalami komoditisasi ketika lahan, tenaga kerja, dan produk masuk pasar luas, menggantikan ekonomi subsisten dan pertukaran komunal. Ekspansi sawit dan sayuran komersial di banyak daerah memperlihatkan proses ini. Komoditisasi membawa pertumbuhan sekaligus ketimpangan akses tanah dan pasar.", "misconception": null},
+        {"id": "C05-T7-S2", "titleId": "Perubahan lanskap dan konversi lahan", "explanationId": "Sawah berubah menjadi perumahan, jalan, dan kebun komersial di kawasan peri-urban, mengubah lanskap pedesaan secara drastis. Konversi mengurangi lahan pangan dan menggeser nafkah petani ke ekonomi kota. Pemantauan konversi dengan penginderaan jauh menjadi alat penting perencanaan pedesaan.", "misconception": null},
+        {"id": "C05-T7-S3", "titleId": "Desa wisata dan merek desa", "explanationId": "Desa wisata mengemas budaya, lanskap, dan aktivitas komunitas menjadi produk wisata dengan homestay dan paket pengalaman, seperti banyak desa di Bali dan Yogyakarta. Penjenamaan desa menjanjikan tambahan penghasilan namun menuntut kelembagaan agar manfaat tidak terkonsentrasi. Kasus ini menautkan geografi pedesaan dengan geografi pariwisata.", "misconception": null},
+        {"id": "C05-T7-S4", "titleId": "Tekanan peri-urbanisasi", "explanationId": "Peri-urbanisasi menekan desa pinggiran kota dengan permintaan lahan hunian, perubahan nilai tanah, dan masuknya penduduk kota. Petani menjual lahan dan bergeser ke pekerjaan nonpertanian sehingga struktur sosial desa berubah. Topik ini menghubungkan transformasi pedesaan dengan dinamika perkotaan yang dipelajari di mata kuliah sejajar.", "misconception": null},
+        {"id": "C05-T7-S5", "titleId": "Masa depan desa Indonesia", "explanationId": "Masa depan desa Indonesia dipengaruhi penuaan penduduk desa, digitalisasi ekonomi, perubahan iklim, dan kebijakan desa yang menempatkan desa sebagai subjek pembangunan. Skenario desa bergerak dari desa agraris murni menuju desa multiproduktif yang terhubung digital. Perencanaan desa harus membaca variasi jalur transformasi ini, bukan satu resep tunggal.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Profil desa dengan Indeks Desa Membangun", "task": "Unduh data Indeks Desa Membangun BPS untuk satu kecamatan, petakan status tiap desa di QGIS, dan analisis pola spasial kemunduran dan kemajuan desa beserta faktor yang menjelaskannya."},
+    {"title": "Analisis strategi nafkah rumah tangga", "task": "Wawancara lima rumah tangga di satu desa tentang sumber penghasilan selama setahun, susun diagram portofolio nafkah dengan kerangka Scoones, dan diskusikan peran pertanian, diversifikasi, dan remitan."},
+    {"title": "Pemetaan perubahan penggunaan lahan desa", "task": "Bandingkan citra satelit dua waktu, misalnya 2010 dan 2020, untuk satu desa peri-urban, petakan perubahan sawah menjadi hunian atau kebun komersial, dan hitung tingkat konversi lahan."},
+    {"title": "Observasi pasar periodik", "task": "Datangi satu pasar periodik, catat jadwal rotasi, jenis pedagang, arus barang dari kota ke desa, dan wawancara singkat pedagang, lalu analisis fungsi pasar dalam kaitan desa-kota."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan definisi pedesaan demografis dan fungsional serta implikasinya bagi kebijakan pembangunan di Indonesia.", "type": "konsep"},
+    {"q": "Analisislah struktur tenurial satu desa hipotetis yang terdiri dari 40 persen petani penggarap, 30 persen pemilik kecil, dan 30 persen buruh tani, lalu identifikasi isu agraria yang mungkin muncul.", "type": "numerik"},
+    {"q": "Evaluasilah mekanisme Dana Desa dari sisi perencanaan partisipatif, akuntabilitas, dan risiko penyalahgunaan dengan merujuk pengalaman PNPM.", "type": "esai"},
+    {"q": "Jelaskan bagaimana pasar periodik mencerminkan kaitan desa-kota dan mengapa kota kecil penting bagi pembangunan pedesaan.", "type": "konsep"},
+    {"q": "Diskusikan dampak peri-urbanisasi terhadap lanskap, nafkah, dan struktur sosial desa pinggiran kota dengan contoh nyata di Indonesia.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap desa seragam agraris dan statis tanpa memperhatikan diversifikasi nafkah dan keterhubungan kota.",
+    "Mengabaikan struktur tenurial dan relasi penggarapan saat menganalisis kemiskinan pedesaan.",
+    "Mencampur konsep ruralitas sebagai kategori statistik dengan ruralitas sebagai representasi budaya.",
+    "Menganalisis Dana Desa hanya dari sisi anggaran tanpa membaca mekanisme musyawarah dan kelembagaan lokal.",
+    "Menganggap konversi lahan semata masalah pertanian tanpa membaca tekanan permintaan kota dan peri-urbanisasi."
+  ],
+  "conceptualSummary": "Geografi Pedesaan membaca desa sebagai ruang dinamis yang dibentuk oleh agraria, nafkah, kelembagaan, dan keterhubungan dengan kota. Konsep ruralitas dan kontinum desa-kota mengingatkan bahwa batas pedesaan tidak tegas, sementara UUPA 1960, hak ulayat, dan reforma agraria menunjukkan bahwa tanah adalah persoalan sentral desa Indonesia. Kerangka nafkah dan pluriaktivitas menjelaskan bagaimana rumah tangga bertahan melalui kombinasi pertanian, pekerjaan nonpertanian, dan remitan. Dana Desa, musyawarah, dan warisan PNPM menandai era kelembagaan baru yang menempatkan desa sebagai subjek pembangunan. Transformasi pedesaan kini berjalan melalui komoditisasi, konversi lahan, dan desa wisata sehingga perencanaan desa menuntut analisis spasial dan kelembagaan yang cermat.",
+  "textbooks": [
+    "Woods, M. (2005). Rural Geography. Sage.",
+    "Cloke, P., Marsden, T. and Mooney, P. (eds.) (2006). Handbook of Rural Studies. Sage.",
+    "Geertz, C. (1963). Agricultural Involution: The Processes of Ecological Change in Indonesia. University of California Press.",
+    "Potter, R., Binns, T., Elliott, J. and Smith, D. (2008). Geographies of Development. Pearson."
+  ],
+  "software": [
+    "QGIS",
+    "Excel",
+    "SPSS",
+    "Stata"
+  ],
+  "competenciesId": [
+    "Menganalisis strategi nafkah pedesaan",
+    "Menilai kelembagaan desa dan dana desa",
+    "Memetakan kemiskinan dan sumber daya pedesaan",
+    "Mengevaluasi program pembangunan pedesaan",
+    "Merancang usulan pembangunan desa"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis masyarakat, agraria, dan kelembagaan desa Indonesia serta menyusun usulan pembangunan pedesaan berbasis bukti spasial dan partisipatif."
+}

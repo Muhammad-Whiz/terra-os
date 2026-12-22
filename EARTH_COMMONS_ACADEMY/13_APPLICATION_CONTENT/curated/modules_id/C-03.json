@@ -1,0 +1,184 @@
+{
+  "code": "C-03",
+  "title": "Settlement Geography",
+  "nameId": "Geografi Pemukiman",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 3-4",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Pemukiman mengkaji asal-usul, bentuk, lokasi, dan perkembangan permukiman manusia, dari desa yang tersebar hingga kampung kota yang padat. Mata kuliah ini membahas faktor site dan situasi, pola dan morfologi permukiman pedesaan, hierarki permukiman dan prinsip tempat pusat, dengan contoh Indonesia seperti pola desa sepanjang sungai dan jalan, KIP, serta transmigrasi. Mahasiswa belajar mengklasifikasi pola permukiman dari citra satelit, menganalisis morfologi desa di lapangan, dan menilai faktor lokasi permukiman. Topik juga mencakup permukiman tidak terencana, upaya perbaikan lingkungan, dan perencanaan permukiman baru. Kompetensi diarahkan pada kemampuan membaca lanskap pemukiman sebagai hasil interaksi manusia dengan lingkungan dan menerjemahkannya menjadi usulan perencanaan.",
+  "deepIntroduction": "Permukiman adalah artefak spasial paling fundamental dari kehidupan manusia: setiap rumah, kampung, dan desa merupakan titik temu antara kebutuhan manusia dan kondisi lingkungan. Geografi Pemukiman bertanya mengapa manusia memilih lokasi tertentu, mengapa pola hunian tersebar di satu daerah namun menggerombol di daerah lain, dan bagaimana permukiman berevolusi dari pemukiman Neolitik hingga kota kolonial dan permukiman modern. Di kepulauan Indonesia, jawaban atas pertanyaan ini sangat bervariasi: desa-desa linear di sepanjang sungai Kalimantan, pola gerombolan di pegunungan Jawa, dan permukiman pantai di Sulawesi menunjukkan cara lingkungan membentuk pilihan lokasi. Pengetahuan ini menjadi dasar bagi perencanaan permukiman baru, penataan desa, dan perbaikan kampung kota.\nMata kuliah ini membekali mahasiswa dengan kerangka analisis bertingkat, mulai dari konsep site dan situasi untuk membaca lokasi, klasifikasi pola permukiman untuk membaca bentuk, teori tempat pusat untuk membaca hierarki layanan, hingga studi kasus intervensi seperti Kampung Improvement Programme dan transmigrasi. Mahasiswa berlatih membaca citra satelit untuk mengidentifikasi pola, melakukan pemetaan morfologi desa di lapangan, dan mengevaluasi program pemukiman dari sisi keberhasilan dan kritik sosialnya. Pada akhirnya, kemampuan membaca lanskap pemukiman diarahkan menjadi kemampuan merancang: menilai kelayakan lokasi, menyusun usulan penataan, dan menimbang kebijakan permukiman yang berpihak pada kualitas hidup penghuninya.",
+  "objectivesId": [
+    "Menjelaskan asal-usul dan evolusi permukiman di kepulauan Indonesia",
+    "Menganalisis faktor site dan situasi dalam pemilihan lokasi permukiman",
+    "Mengklasifikasi pola dan morfologi permukiman pedesaan Indonesia",
+    "Menerapkan konsep hierarki permukiman dan teori tempat pusat",
+    "Mengevaluasi program perbaikan permukiman seperti KIP dan transmigrasi",
+    "Menyusun usulan perencanaan permukiman berbasis analisis spasial"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Dasar-Dasar Kartografi"
+  ],
+  "conceptsId": [
+    {"term": "Site", "en": "Site", "def": "Karakteristik fisik internal lokasi permukiman seperti ketersediaan air, relief, tanah, dan drainase yang memengaruhi kelayakan pembangunan."},
+    {"term": "Situasi", "en": "Situation", "def": "Posisi relatif permukiman terhadap wilayah sekitarnya, misalnya dekat persimpangan jalan atau pelabuhan, yang menentukan keunggulan fungsionalnya."},
+    {"term": "Pola tersebar", "en": "Dispersed settlement", "def": "Pola permukiman dengan rumah-rumah yang terpisah jauh mengikuti lahan garapan, umum di wilayah perbukitan dan area pertanian basah yang luas."},
+    {"term": "Pola terkumpul", "en": "Nucleated settlement", "def": "Pola permukiman dengan rumah-rumah berkelompok padat di satu inti, sering di sekitar alun-alun, pasar, atau persimpangan."},
+    {"term": "Pola linear", "en": "Linear settlement", "def": "Pola permukiman yang berkembang mengikuti garis seperti tepi sungai, jalan raya, atau pantai, sehingga rumah-rumah berderet memanjang."},
+    {"term": "Kampung", "en": "Kampung", "def": "Satuan permukiman khas Indonesia dengan jaringan gang sempit dan kehidupan sosial padat, baik di desa maupun di dalam kota."},
+    {"term": "Hierarki permukiman", "en": "Settlement hierarchy", "def": "Susunan permukiman dari desa kecil hingga ibu kota provinsi berdasarkan ukuran dan kelengkapan fungsi pelayanan yang dimilikinya."},
+    {"term": "Kampung Improvement Programme", "en": "Kampung Improvement Programme", "def": "Program perbaikan kampung yang dijalankan pemerintah Indonesia sejak era 1960-an dengan prioritas infrastruktur dasar seperti jalan gang, drainase, dan air bersih."},
+    {"term": "Unit transmigrasi", "en": "Transmigration unit", "def": "Satuan lahan permukiman pertanian yang direncanakan pemerintah untuk keluarga transmigran, biasanya terdiri dari petak rumah dan lahan garapan."},
+    {"term": "Arsitektur vernakular", "en": "Vernacular architecture", "def": "Bentuk bangunan tradisional yang tumbuh dari pengetahuan lokal, iklim, dan bahan setempat, seperti rumah panggung dan rumah adat nusantara."}
+  ],
+  "theoriesId": [
+    "Teori Tempat Pusat Christaller",
+    "Klasifikasi Pola Permukiman Pedesaan",
+    "Determinan Bentuk Rumah Rapoport",
+    "Teori Pasar Periodik (Stine)",
+    "Model Permukiman Frontir Kolonisasi"
+  ],
+  "applicationsId": [
+    "Perencanaan lokasi desa baru di wilayah pedesaan",
+    "Perancangan skema peningkatan lingkungan ala KIP",
+    "Evaluasi lokasi transmigrasi",
+    "Perencanaan pusat layanan desa dan kawasan permukiman"
+  ],
+  "indonesiaExamples": [
+    {"title": "Kampung Improvement Programme (KIP)", "location": "Jakarta, lalu diperluas ke kota-kota lain di Indonesia", "detail": "KIP yang dimulai di Jakarta pada era 1969-an memperbaiki jalan gang, drainase, air bersih, dan MCK di kampung padat tanpa memindahkan penghuni. Program ini menjadi contoh peningkatan permukiman informal yang diakui internasional dan dikembangkan ke banyak kota Indonesia."},
+    {"title": "Desa transmigrasi di Lampung", "location": "Lampung, Sumatera", "detail": "Lampung menjadi tujuan transmigrasi sejak era kolonial 1905 dan bergelombang pada masa Repelita, menghasilkan unit transmigrasi berpetak dengan rumah dan lahan garapan. Komposisi penduduk dan lanskap agraris Lampung kini merupakan hasil akumulasi permukiman terencana tersebut."},
+    {"title": "Permukiman linear tepi sungai Kalimantan", "location": "Sungai Kapuas dan sungai-sungai besar Kalimantan", "detail": "Rumah panjang dan rumah-rumah desa di Kalimantan berkembang berderet di tepi sungai karena sungai menjadi jalan utama, sumber air, dan makna kosmologis. Pola ini adalah contoh klasik pengaruh lingkungan terhadap pilihan bentuk permukiman."},
+    {"title": "Kampung kota di Jakarta", "location": "Jakarta, misalnya kampung di sepanjang Ciliwung", "detail": "Kampung kota berkembang padat di sela kawasan modern Jakarta dengan gang sempit dan kepadatan tinggi. Kasus ini memperlihatkan kontras morfologi permukiman formal dan informal serta risiko seperti banjir dan longsor di pinggir sungai."}
+  ],
+  "internationalExample": "Desa-desa nucleated di Eropa abad pertengahan dan pola dispersed di wilayah pertanian Amerika Utara sering dipakai sebagai pembanding klasifikasi pola permukiman. Kasus perbaikan permukiman informal seperti proyek Kampung Improvement di Surabaya dan pembanding internasional seperti Orangi Pilot Project di Karachi, Pakistan, dipelajari untuk membandingkan strategi perbaikan kumuh.",
+  "topics": [
+    {
+      "topic_id": "C03-T1",
+      "titleId": "Asal-Usul dan Evolusi Permukiman",
+      "introId": "Topik ini menelusuri akar permukiman tetap sejak Neolitik, evolusi permukiman di kepulauan Indonesia, pengaruh kolonial pada kota-kota Indonesia, perkembangan struktur desa, serta ekspansi permukiman pasca kemerdekaan.",
+      "subtopics": [
+        {"id": "C03-T1-S1", "titleId": "Akar Neolitik kehidupan menetap", "explanationId": "Permukiman tetap muncul bersama revolusi pertanian Neolitik ketika manusia mulai membudidayakan tanaman dan ternak sehingga tidak perlu berpindah. Munculnya desa pertanian menjadi titik awal lanskap hunian manusia permanen. Logika dasarnya, yaitu kedekatan dengan lahan produksi dan air, tetap relevan membaca pola permukiman hingga kini.", "misconception": null},
+        {"id": "C03-T1-S2", "titleId": "Evolusi permukiman di kepulauan", "explanationId": "Permukiman kepulauan Indonesia berevolusi dari pemukiman pesisir pelaut Austronesia, pemukiman pegunungan yang menumpu pada sawah, hingga kerajaan maritim dengan pelabuhan. Bentuk seperti kampung pesisir dan desa sawah mencerminkan adaptasi terhadap laut dan tanah. Sejarah ini menjelaskan keanekaragaman pola permukiman yang tercatat hingga sekarang.", "misconception": null},
+        {"id": "C03-T1-S3", "titleId": "Pengaruh kolonial pada kota Indonesia", "explanationId": "Kota-kota Indonesia seperti Jakarta, Semarang, dan Surabaya menyimpan jejak perencanaan kolonial: benteng, kota tua Eropa, kampung penduduk pribumi, dan wilayah pentadbiran yang dipisahkan. Struktur ganda ini melahirkan pola morfologi kota yang terlihat hingga kini. Analisisnya menunjukkan bagaimana kekuasaan membentuk ruang permukiman.", "misconception": null},
+        {"id": "C03-T1-S4", "titleId": "Evolusi struktur desa", "explanationId": "Desa di Indonesia berkembang dengan struktur inti berupa rumah, pekarangan, sawah, dan tanah basah atau kebun, yang dikelola dengan adat dan gotong royong. Bentuk inti desa bervariasi antara desa sawah Jawa yang terkumpul dan desa masyarakat hukum adat di luar Jawa yang lebih tersebar. Pemahaman struktur ini menjadi dasar membaca morfologi desa di lapangan.", "misconception": null},
+        {"id": "C03-T1-S5", "titleId": "Ekspansi permukiman pasca kemerdekaan", "explanationId": "Pasca kemerdekaan permukiman Indonesia berkembang pesat melalui program transmigrasi, pembangunan desa, dan urbanisasi yang melahirkan kampung kota dan permukiman pinggiran. Pertumbuhan populasi dan mobilitas membuat permukiman informal menjadi bagian besar pasokan hunian. Dinamika ini menjadi latar bagi topik perencanaan dan perbaikan permukiman di bab-bab berikutnya.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T2",
+      "titleId": "Site dan Situasi",
+      "introId": "Topik ini membedakan site dan situasi sebagai dua kunci membaca lokasi permukiman, meliputi faktor air, relief, dan tanah, keunggulan lokasi relatif, pertimbangan pertahanan, pilihan pinggir sungai dan pantai, serta potensi pertanian.",
+      "subtopics": [
+        {"id": "C03-T2-S1", "titleId": "Faktor site: air, relief, tanah", "explanationId": "Site mengacu pada karakter fisik titik lokasi: sumber air, kemiringan, drainase, kesuburan tanah, dan keamanan dari bencana. Desa-desa awal di Indonesia hampir selalu berdiri dekat sungai atau mata air dengan tanah yang memungkinkan pertanian. Evaluasi site tetap menjadi langkah pertama dalam perencanaan permukiman baru hingga sekarang.", "misconception": null},
+        {"id": "C03-T2-S2", "titleId": "Situasi dan keunggulan lokasi relatif", "explanationId": "Situasi memandang posisi permukiman terhadap wilayah di sekitarnya, misalnya di persimpangan jalan, muara sungai, atau jalur perdagangan. Sebuah desa bisa memiliki site biasa namun situasi unggul sehingga tumbuh menjadi pasar atau kota kecil. Konsep ini menjelaskan mengapa lokasi strategis terus memunculkan permukiman baru sepanjang sejarah.", "misconception": null},
+        {"id": "C03-T2-S3", "titleId": "Penempatan defensif dan strategis", "explanationId": "Banyak permukiman tradisional dipilih untuk pertahanan: di puncak bukit, dikelilingi jurang, atau berbenteng. Contohnya kampung adat seperti kampung berbenteng di kepulauan dan permukiman di lereng yang sulit dijangkau. Logika pertahanan ini menjelaskan lokasi permukiman yang tampak tidak efisien dari sisi ekonomi namun aman secara strategis.", "misconception": null},
+        {"id": "C03-T2-S4", "titleId": "Pilihan permukiman sungai dan pesisir", "explanationId": "Sungai dan pantai menarik permukiman karena menyediakan transportasi, air, dan sumber protein, tetapi juga menghadirkan risiko banjir dan abrasi. Permukiman tepi sungai di Kalimantan dan kampung nelayan di pesisir adalah contoh seimbang antara manfaat dan risiko. Analisisnya melatih mahasiswa menimbang trade-off lokasi permukiman secara kritis.", "misconception": null},
+        {"id": "C03-T2-S5", "titleId": "Potensi pertanian dan lokasi permukiman", "explanationId": "Permukiman pedesaan hampir selalu terikat pada potensi lahan: desa sawah di lembah subur, desa perkebunan di dataran tinggi, dan desa berladang di hutan sekunder. Jarak rumah ke lahan garapan memengaruhi pola tersebar atau terkumpul. Topik ini menghubungkan geografi permukiman dengan geografi pertanian secara langsung.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T3",
+      "titleId": "Pola Permukiman Pedesaan",
+      "introId": "Topik ini mengklasifikasi pola permukiman desa menjadi tersebar, terkumpul, dan linear, membahas morfologi kampung dan desa Indonesia, kelinearan desa tepi sungai dan jalan, pengaruh ekologis pilihan pola, serta pemetaan pola dari citra satelit.",
+      "subtopics": [
+        {"id": "C03-T3-S1", "titleId": "Pola tersebar, terkumpul dan linear", "explanationId": "Pola tersebar menempatkan rumah terpisah di tengah lahan garapan, pola terkumpul mengelompokkannya di satu inti, dan pola linear menjejerkannya di sepanjang sungai atau jalan. Tiap pola mencerminkan kombinasi lingkungan, sistem pertanian, dan keamanan. Klasifikasi ini menjadi alat dasar untuk membaca peta dan citra permukiman pedesaan.", "misconception": "Tiga pola sering dianggap kategori tegas; kenyataannya banyak desa berbentuk campuran atau bergeser pola seiring pembangunan jalan dan konversi lahan."},
+        {"id": "C03-T3-S2", "titleId": "Morfologi kampung dan desa Indonesia", "explanationId": "Morfologi kampung Indonesia ditandai jaringan gang sempit, rumah berhimpit dengan pekarangan kecil, dan fasilitas umum bersama. Di desa, rumah menumpu pada inti desa dengan pekarangan, sawah, dan kebun mengelilinginya. Perbedaan kepadatan dan struktur ini mencerminkan perbedaan fungsi dan kepadatan penduduk.", "misconception": null},
+        {"id": "C03-T3-S3", "titleId": "Kelinearan desa tepi sungai dan jalan", "explanationId": "Desa di tepi sungai seperti di Kalimantan dan Sumatera berkembang linear mengikuti jalur transportasi air, sementara desa di sepanjang jalan raya seperti di Sumatera mengikuti jalur darat. Kelinearan membuat akses mudah namun menimbulkan perpanjangan infrastruktur dan risiko banjir di pinggir sungai. Kasus ini memperlihatkan hubungan antarjaringan transportasi dengan bentuk permukiman.", "misconception": null},
+        {"id": "C03-T3-S4", "titleId": "Pengaruh ekologis pilihan pola", "explanationId": "Pilihan pola permukiman berakar pada ekologi lokal: daerah perbukitan dan lahan sawah basah mendorong pola tersebar, wilayah berbahaya atau pasar menarik pola terkumpul, dan jalur air atau jalan menghasilkan pola linear. Pola juga memengaruhi efisiensi pengelolaan air dan konflik lahan. Analisis ekologis ini menegaskan bahwa pola bukan kebetulan melainkan adaptasi.", "misconception": null},
+        {"id": "C03-T3-S5", "titleId": "Pemetaan pola dari citra satelit", "explanationId": "Citra satelit dan citra udara memungkinkan identifikasi pola permukiman secara cepat dengan melihat susunan atap, jalan, dan sungai. Mahasiswa berlatih mengklasifikasi pola desa Indonesia dari Google Earth atau citra Landsat dan memetakan hasilnya di QGIS. Keterampilan ini menjadi jembatan antara kajian permukiman dan penginderaan jauh.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T4",
+      "titleId": "Morfologi Permukiman dan Perumahan",
+      "introId": "Topik ini membedah bentuk permukiman dari sisi rencana dan rumah: bentuk padat, memanjang, dan terpisah, elemen rencana desa, perumahan pedesaan dan bahan bangunan, aturan orientasi vernakular, serta zona fungsional dalam kampung.",
+      "subtopics": [
+        {"id": "C03-T4-S1", "titleId": "Bentuk padat, memanjang dan terpisah", "explanationId": "Bentuk permukiman dibedakan menjadi padat dengan rumah rapat, memanjang mengikuti jalur, dan terpisah dengan jarak antarrumah besar. Bentuk padat lebih efisien untuk infrastruktur namun padat penduduk, bentuk terpisah memberi ruang garapan tapi mahal untuk jaringan. Kombinasi bentuk dan pola ini melengkapi pembacaan morfologi permukiman.", "misconception": null},
+        {"id": "C03-T4-S2", "titleId": "Elemen rencana desa: rumah, pekarangan, ladang", "explanationId": "Rencana desa klasik terdiri dari rumah sebagai inti hunian, pekarangan untuk berkebun dan ternak kecil, lalu sawah dan ladang sebagai lahan produksi. Susunan ini menciptakan gradien intensitas penggunaan lahan dari pusat desa ke luar. Pemahaman elemen ini membantu membaca struktur desa dan mengidentifikasi perubahan penggunaan lahan.", "misconception": null},
+        {"id": "C03-T4-S3", "titleId": "Perumahan pedesaan dan bahan bangunan", "explanationId": "Rumah pedesaan Indonesia memakai bahan lokal seperti bambu, kayu, dan daun di sisi konstruksi modern bata dan seng yang kini banyak menggantikannya. Pilihan bahan mencerminkan keterjangkauan, iklim, dan tren gaya hidup. Perubahan bahan bangunan menjadi indikator kesejahteraan dan modernisasi desa yang bisa dibaca dari lapangan.", "misconception": null},
+        {"id": "C03-T4-S4", "titleId": "Aturan orientasi dan tata letak vernakular", "explanationId": "Banyak rumah adat mengikuti aturan orientasi terhadap mata angin, sungai, atau gunung yang diwarnai kosmologi lokal. Contoh orientasi tongkonan Toraja yang menghadap arah tertentu dan rumah gadang yang terbuka ke depan dengan tata ruang komunal. Aturan ini menunjukkan bahwa bentuk permukiman juga dibentuk budaya, bukan hanya iklim.", "misconception": null},
+        {"id": "C03-T4-S5", "titleId": "Zona fungsional dalam kampung", "explanationId": "Kampung memiliki zona fungsional halus: gang utama yang ramai dengan warung, zona hunian padat, area MCK dan cuci bersama, serta tepi sungai atau tanah kosong untuk kebun kecil. Zona ini lahir dari penyesuaian penghuni, bukan dari perencanaan formal. Membaca zona kampung melatih keterampilan studi morfologi di lapangan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T5",
+      "titleId": "Hierarki dan Dasar Tempat Pusat",
+      "introId": "Topik ini menjelaskan hierarki permukiman menurut ukuran dan layanan, dasar teori tempat pusat, penyediaan layanan di wilayah pedesaan Indonesia, peran pusat desa, kecamatan, dan kabupaten, serta pasar periodik dan siklusnya.",
+      "subtopics": [
+        {"id": "C03-T5-S1", "titleId": "Ukuran permukiman dan hierarki layanan", "explanationId": "Permukiman membentuk hierarki dari dusun kecil dengan layanan minimal hingga ibu kota kabupaten dengan rumah sakit dan pasar besar. Semakin tinggi jenjang, semakin langka dan spesialis layanan yang disediakan. Hierarki ini membantu membaca struktur ruang pedesaan dan menempatkan desa studi dalam sistem wilayahnya.", "misconception": null},
+        {"id": "C03-T5-S2", "titleId": "Dasar teori tempat pusat", "explanationId": "Teori tempat pusat Christaller menjelaskan ukuran dan jarak permukiman dari logika layanan: barang dengan range rendah tersebar banyak, barang dengan range tinggi hanya ada di pusat besar. Modelnya menghasilkan pola heksagonal yang idealis namun berguna membaca struktur layanan. Keterbatasannya di wilayah kepulauan dan medan kasar dibahas sebagai kritik penting.", "misconception": null},
+        {"id": "C03-T5-S3", "titleId": "Penyediaan layanan di pedesaan Indonesia", "explanationId": "Layanan pedesaan Indonesia seperti puskesmas, sekolah, dan pasar desa terdistribusi mengikuti hierarki administrasi dan kapasitas anggaran daerah. Desa terpencil sering bergantung pada pusat kecamatan sehingga akses menjadi isu utama. Analisis kecukupan layanan menjadi salah satu aplikasi paling praktis dari teori tempat pusat di Indonesia.", "misconception": null},
+        {"id": "C03-T5-S4", "titleId": "Pusat desa, kecamatan dan kabupaten", "explanationId": "Ibu desa, ibu kecamatan, dan ibu kabupaten membentuk jenjang pusat layanan yang mengatur arus penduduk, barang, dan administrasi. Kecamatan sering menjadi titik temu layanan pendidikan menengah dan kesehatan tingkat dua. Memahami jenjang ini penting untuk menilai aksesibilitas dan mengusulkan penempatan fasilitas baru.", "misconception": null},
+        {"id": "C03-T5-S5", "titleId": "Pasar periodik dan siklus pasar", "explanationId": "Pasar periodik seperti pasar minggon atau pasar yang berpindah hari di antara desa merupakan bentuk khas penyediaan barang di wilayah jarang penduduk. Teori Stine menjelaskan pola rotasi sebagai strategi pedagang untuk menyapu permintaan yang tersebar. Pasar periodik di Jawa dan luar Jawa menjadi objek observasi lapangan yang kaya untuk topik ini.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T6",
+      "titleId": "Permukiman Tidak Terencana dan Peningkatan",
+      "introId": "Topik ini membahas pertumbuhan kampung informal dan permukiman liar, program Kampung Improvement Programme, peningkatan infrastruktur dan partisipasi, risiko permukiman pinggir sungai dan rawan longsor, serta evaluasi hasil KIP.",
+      "subtopics": [
+        {"id": "C03-T6-S1", "titleId": "Pertumbuhan kampung informal dan permukiman liar", "explanationId": "Kampung informal tumbuh cepat karena urbanisasi yang melebihi pasokan perumahan formal dan harga lahan kota yang tinggi. Penghuninya mengembangkan hunian bertahap di tanah negara, tanah kas desa, atau pinggir sungai dan rel. Memahami logika pertumbuhannya penting agar kebijakan tidak berhenti pada penggusuran semata.", "misconception": null},
+        {"id": "C03-T6-S2", "titleId": "Kampung Improvement Programme (KIP)", "explanationId": "KIP dimulai di Surabaya dan Jakarta pada era 1960-1970-an dengan memperbaiki jalan gang, drainase, air bersih, dan sanitasi di kampung padat tanpa memindahkan penghuni. Program ini menjadi contoh peningkatan permukiman informal berskala besar yang diakui dunia. Prinsip utamanya adalah berinvestasi pada infrastruktur dasar di tempat orang sudah tinggal.", "misconception": null},
+        {"id": "C03-T6-S3", "titleId": "Peningkatan infrastruktur dan partisipasi", "explanationId": "Keberhasilan peningkatan kampung bergantung pada partisipasi penghuni dalam merancang dan merawat fasilitas, bukan hanya pada anggaran. Model partisipatif seperti gotong royong dan kelompok swadaya menjadi kunci keberlanjutan. Topik ini menegaskan dimensi sosial dari perencanaan permukiman.", "misconception": null},
+        {"id": "C03-T6-S4", "titleId": "Risiko permukiman tepi sungai dan rawan longsor", "explanationId": "Permukiman informal sering menempati tanah paling berbahaya seperti pinggir sungai yang banjir dan lereng rawan longsor karena tersedia dan murah. Kasus kampung di sepanjang Ciliwung dan di lereng kota hilly seperti Semarang memperlihatkan risiko ini. Analisis risiko menjadi masukan penting untuk kebijakan relokasi atau peningkatan di tempat.", "misconception": null},
+        {"id": "C03-T6-S5", "titleId": "Evaluasi hasil KIP", "explanationId": "Evaluasi KIP menunjukkan keberhasilan memperbaiki lingkungan fisik dan kesehatan, namun juga keterbatasan dalam menangani kepemilikan tanah dan kepadatan berlebih. Program berlanjut menjadi KIP lanjutan dan menyebar ke banyak kota dengan hasil bervariasi. Pembelajarannya adalah bahwa perbaikan fisik harus disertai solusi kepemilikan dan pengelolaan berkelanjutan.", "misconception": null}
+      ]
+    },
+    {
+      "topic_id": "C03-T7",
+      "titleId": "Transmigrasi dan Perencanaan Permukiman",
+      "introId": "Topik penutup membahas kriteria pemilihan lokasi transmigrasi, rencana unit dan desainnya, capaian dan kritik transmigrasi, perencanaan penggunaan lahan permukiman baru, serta kebijakan pengembangan permukiman pedesaan.",
+      "subtopics": [
+        {"id": "C03-T7-S1", "titleId": "Kriteria pemilihan lokasi transmigrasi", "explanationId": "Lokasi transmigrasi dipilih berdasarkan ketersediaan lahan, air irigasi, akses jalan, dan potensi tanaman utama, dengan pemeriksaan risiko bencana dan konflik lahan. Kriteria ini menunjukkan penerapan analisis site yang formal dan besar skala. Ketidaktepatan pemilihan di beberapa lokasi menjadi sumber masalah yang dibahas di subtopik evaluasi.", "misconception": null},
+        {"id": "C03-T7-S2", "titleId": "Rencana unit dan desain transmigrasi", "explanationId": "Unit transmigrasi dirancang standar berupa rumah sederhana dan lahan garapan tertentu untuk tiap keluarga, disusun dalam blok permukiman dengan fasilitas bersama. Desain ini menciptakan lanskap grid yang mudah dikenali di citra satelit. Bentuk terencana ini kontras dengan permukiman organik desa asli dan menjadi objek studi morfologi yang menarik.", "misconception": null},
+        {"id": "C03-T7-S3", "titleId": "Capaian dan kritik transmigrasi", "explanationId": "Transmigrasi berhasil memindahkan jutaan keluarga dan membuka kawasan pertanian baru seperti di Lampung, namun dikritik atas konflik lahan dengan masyarakat adat, deforestasi, dan masalah pendampingan ekonomi. Evaluasi menunjukkan keberhasilan sangat bervariasi antarlokasi. Kasus ini melatih mahasiswa menimbang program besar dari sisi capaian dan biaya sosial-lingkungan.", "misconception": null},
+        {"id": "C03-T7-S4", "titleId": "Perencanaan penggunaan lahan permukiman baru", "explanationId": "Perencanaan permukiman baru mengalokasikan lahan hunian, pertanian, fasilitas umum, dan ruang terbuka dengan mempertimbangkan kapasitas lingkungan dan aksesibilitas. Peta kelayakan dan analisis kesesuaian menjadi alat utama. Mahasiswa berlatih menyusun usulan tata lahan permukiman baru sederhana berbasis analisis spasial.", "misconception": null},
+        {"id": "C03-T7-S5", "titleId": "Kebijakan pengembangan permukiman pedesaan", "explanationId": "Kebijakan permukiman pedesaan Indonesia mencakup pembangunan desa dengan Dana Desa, program peningkatan hunian dan permukiman desa, serta pengembangan kawasan perdesaan. Kebijakan kini lebih menekankan kemandirian dan kapasitas lokal daripada relokasi penduduk. Topik ini menutup mata kuliah dengan melihat arah masa depan permukiman Indonesia.", "misconception": null}
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {"title": "Klasifikasi pola permukiman dari citra satelit", "task": "Pilih sepuluh desa di satu kabupaten pada Google Earth, klasifikasikan pola permukimannya sebagai tersebar, terkumpul, atau linear, gambarkan batas pola di QGIS, dan jelaskan faktor lingkungan yang menjelaskan tiap pola."},
+    {"title": "Peta morfologi desa hasil kunjungan lapangan", "task": "Lakukan pemetaan jalan kaki di satu desa atau kampung: gambar sketsa rumah, gang, pekarangan, fasilitas bersama, dan zona fungsional, lalu analisis struktur morfologinya dengan konsep site, pola, dan zona."},
+    {"title": "Menyusun hierarki permukiman dari data layanan", "task": "Kumpulkan data keberadaan fasilitas seperti pasar, puskesmas, dan sekolah menengah untuk seluruh desa di satu kecamatan, bangun hierarki permukiman dari kelengkapan layanan, dan bandingkan dengan teori tempat pusat."},
+    {"title": "Kunjungan desa transmigrasi", "task": "Kunjungi atau telusuri dokumentasi satu desa transmigrasi, petakan tata unit dan fasilitasnya, wawancara singkat penghuni atau perangkat desa, dan evaluasi capaian serta tantangan permukiman terencana tersebut."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan konsep site dan situasi serta berikan contoh permukiman Indonesia yang unggul karena situasinya meskipun site-nya biasa saja.", "type": "konsep"},
+    {"q": "Klasifikasikan tiga pola permukiman pedesaan dan jelaskan faktor ekologis yang menghasilkan masing-masing pola dengan contoh dari Indonesia.", "type": "konsep"},
+    {"q": "Evaluasilah keberhasilan dan kritik terhadap program transmigrasi dari sisi perencanaan permukiman dan dampak sosial-lingkungannya.", "type": "esai"},
+    {"q": "Diberikan peta permukiman sebuah wilayah, tentukan urutan pusat layanan menurut logika teori tempat pusat dan jelaskan asumsi yang dipakai.", "type": "numerik"},
+    {"q": "Usulkan skema peningkatan permukiman untuk satu kampung padat di tepi sungai dengan mempertimbangkan prinsip KIP dan risiko bencana.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Mencampur aduk konsep site dengan situasi sehingga analisis lokasi permukiman menjadi tidak terarah.",
+    "Menganggap pola permukiman sebagai kategori tegas padahal banyak desa berbentuk campuran dan berubah waktu.",
+    "Membaca morfologi permukiman hanya dari citra tanpa verifikasi lapangan sehingga fungsi ruang salah ditafsirkan.",
+    "Menganggap transmigrasi seragam berhasil tanpa menimbang variabilitas lokasi dan konflik lahan.",
+    "Menyusun usulan perencanaan permukiman tanpa analisis risiko bencana seperti banjir dan longsor."
+  ],
+  "conceptualSummary": "Geografi Pemukiman membaca permukiman sebagai hasil interaksi manusia dan lingkungan yang direkam dalam lokasi, pola, dan morfologi. Konsep site dan situasi menjelaskan pemilihan lokasi, sementara klasifikasi pola tersebar, terkumpul, dan linear mengungkap cara lingkungan membentuk bentuk hunian. Hierarki permukiman dan teori tempat pusat menjelaskan distribusi layanan dari desa hingga kabupaten, termasuk fenomena pasar periodik. Pengalaman Indonesia dengan KIP dan transmigrasi memperlihatkan bahwa intervensi permukiman menuntut keseimbangan antara infrastruktur, partisipasi, dan keadilan lahan. Keterampilan akhir mata kuliah ini adalah membaca lanskap permukiman secara kritis dan menerjemahkannya menjadi usulan perencanaan yang realistis.",
+  "textbooks": [
+    "Rapoport, A. (1969). House Form and Culture. Prentice-Hall.",
+    "Woods, M. (2005). Rural Geography. Sage.",
+    "Pacione, M. (2009). Urban Geography: A Global Perspective. Routledge.",
+    "Hardjono, R. (1977). Transmigration in Indonesia. Oxford University Press.",
+    "Koentjaraningrat (ed.) (1967). Villages in Indonesia. Cornell University Press."
+  ],
+  "software": [
+    "Google Earth",
+    "QGIS",
+    "ArcGIS",
+    "SketchUp"
+  ],
+  "competenciesId": [
+    "Mengklasifikasi pola permukiman secara akurat",
+    "Menganalisis faktor lokasi permukiman",
+    "Menafsirkan lanskap perumahan vernakular",
+    "Mengevaluasi program peningkatan permukiman",
+    "Menyusun usulan perencanaan permukiman"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis lokasi, pola, dan morfologi permukiman Indonesia serta menyusun evaluasi dan usulan perencanaan permukiman yang berpihak pada kualitas hidup penghuni."
+}

@@ -1,0 +1,1988 @@
+{
+  "projects": [
+    {
+      "id": "proj-urban-expansion",
+      "title": "Memetakan Ekspansi Perkotaan dengan Citra Landsat",
+      "category": "Urban Geography",
+      "difficulty": "menengah",
+      "hours": 14,
+      "problem": "Kota di Indonesia tumbuh cepat, tetapi siswa jarang melihat bukti spasialnya sendiri. Proyek ini membuat perbandingan visual bangunan/areal terbangun antara dua tahun di satu kota pilihan Anda.",
+      "context": "Pilih satu kota/kabupaten (mis. Palu, Padang, atau kota Anda). Ekspansi perkotaan adalah isu utama tata ruang Indonesia.",
+      "question": "Seberapa besar areal terbangun bertambah antara tahun A dan tahun B di kota X, dan di arah mana ekspansi terjadi?",
+      "objectives": [
+        "Mengunduh dua scene Landsat/Sentinel tahun berbeda",
+        "Membuat komposit dan interpretasi areal terbangun",
+        "Digitasi atau klasifikasi sederhana areal terbangun dua tahun",
+        "Menghitung perubahan luas dan arah",
+        "Menulis keterbatasan metode"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-10-raster-intro",
+        "Pathway gisf modul 1-5"
+      ],
+      "datasets": [
+        "landsat",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh scene dua tanggal bebas awan",
+        "Komposit warna alami",
+        "Digitasi areal terbangun dengan polygon tool (atau klasifikasi NDVI+spectral sederhana)",
+        "Overlay dan hitung perubahan",
+        "Susun peta perbandingan dua panel"
+      ],
+      "methodology": "Perbandingan dua-tanggal dengan digitasi manual (valid secara konsep untuk latihan) atau klasifikasi threshold sederhana. Sebutkan bahwa ini bukan produk resmi penggunaan lahan.",
+      "limitations": "Digitasi manual subjektif; klasifikasi sederhana terpengaruh awan dan musim; tidak menggantikan data resmi BPS/BIG.",
+      "deliverables": [
+        "Peta perbandingan dua tanggal dengan legenda dan sumber",
+        "Tabel luas per tahun",
+        "Laporan 2 halaman: metode, temuan, keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Data dan sumber terdokumentasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Metode dijelaskan dan dapat direproduksi",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta kartografis lengkap dan jujur",
+          "weight": 25
+        },
+        {
+          "criterion": "Interpretasi dan keterbatasan",
+          "weight": 20
+        },
+        {
+          "criterion": "Kerapian dan organisasi file",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "Landsat Collection 2 (USGS)",
+        "QGIS Documentation"
+      ]
+    },
+    {
+      "id": "proj-terrain-slope",
+      "title": "Analisis Terrain untuk Kawasan Rawan Longsor Sederhana",
+      "category": "Natural Hazards",
+      "difficulty": "menengah",
+      "hours": 10,
+      "problem": "Kemiringan lereng adalah salah satu faktor risiko longsor. Proyek ini membuat peta kelas kemiringan dan menandai area yang menuntut kehati-hatian, dengan batasan jelas.",
+      "context": "Pilih area vulkanik atau berbukit di Indonesia (mis. lereng Merapi, Padang Pariaman).",
+      "question": "Berapa proporsi area dengan kemiringan di atas 30 persen di wilayah kajian?",
+      "objectives": [
+        "Memproses DEMNAS menjadi slope",
+        "Mengklasifikasi slope",
+        "Menghitung proporsi kelas",
+        "Memetakan hasil dengan sumber jelas"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-07-dem"
+      ],
+      "datasets": [
+        "big-demnas"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh tile DEMNAS",
+        "Reproject ke UTM",
+        "Hitung slope",
+        "Klasifikasi 4 kelas",
+        "Zonal statistics per desa (opsional)",
+        "Layout peta"
+      ],
+      "methodology": "Slope dari DEM dengan algoritma GDAL; klasifikasi manual 0-8-15-30 persen.",
+      "limitations": "Kemiringan hanyalah satu faktor longsor (tanah, hujan, pemangkasan akar tidak dimodelkan). Bukan peta risiko resmi.",
+      "deliverables": [
+        "Peta slope terklasifikasi lengkap elemen",
+        "Statistik proporsi kelas",
+        "Catatan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "CRS dan unit benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Klasifikasi logis",
+          "weight": 20
+        },
+        {
+          "criterion": "Peta lengkap elemen",
+          "weight": 25
+        },
+        {
+          "criterion": "Keterbatasan jujur",
+          "weight": 20
+        },
+        {
+          "criterion": "File rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "DEMNAS (BIG)",
+        "QGIS Slope docs"
+      ]
+    },
+    {
+      "id": "proj-accessibility",
+      "title": "Aksesibilitas Fasilitas Kesehatan dengan Buffer",
+      "category": "Accessibility",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Tidak semua kecamatan mudah menjangkau fasilitas kesehatan. Analisis buffer sederhana memberi gambaran awal akses (bukan ukuran waktu tempuh).",
+      "context": "Pilih satu kabupaten/kota dengan data fasilitas kesehatan (OSM) yang layak.",
+      "question": "Seberapa banyak permukiman berada dalam radius 3 km dari puskesmas?",
+      "objectives": [
+        "Mengambil data fasilitas dari OSM",
+        "Buffer 3 km pada CRS meter",
+        "Overlay dengan permukiman/desa",
+        "Menghitung persentase tertangkap buffer"
+      ],
+      "skills": [
+        "gis-query",
+        "gis-analysis",
+        "data-mgmt"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh OSM area via Geofabrik",
+        "Filter node/point amenity=clinic/hospital/healthcare",
+        "Buffer 3000 m",
+        "Overlay areal permukiman",
+        "Hitung persentase"
+      ],
+      "methodology": "Buffer euclidean; jelaskan bahwa jarak lurus berbeda dari jarak tempuh nyata (jaringan jalan).",
+      "limitations": "Buffer mengabaikan jalan, medan, dan jam operasional; untuk akses nyata diperlukan analisis jaringan.",
+      "deliverables": [
+        "Peta buffer",
+        "Tabel persentase per desa/kecamatan",
+        "Refleksi keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Data OSM diambil dan difilter benar",
+          "weight": 25
+        },
+        {
+          "criterion": "CRS meter dan buffer benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Interpretasi dan keterbatasan",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta rapi",
+          "weight": 15
+        },
+        {
+          "criterion": "Dokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OSM ODbL",
+        "QGIS Buffer docs"
+      ]
+    },
+    {
+      "id": "proj-landcover-change",
+      "title": "Perubahan Tutupan Lahan dengan ESA WorldCover",
+      "category": "Environmental Geography",
+      "difficulty": "menengah-tinggi",
+      "hours": 14,
+      "problem": "Tutupan lahan berubah cepat di Indonesia (hutan, sawah, permukiman). Proyek membandingkan peta tutupan lahan global dengan interpretasi citra terkini.",
+      "context": "Pilih area dengan perubahan menonjol (mis. bekas kebakaran gambut, ekspansi sawit).",
+      "question": "Kelas tutupan lahan mana yang berubah paling besar menurut peta global, dan apakah citra terbaru mendukungnya?",
+      "objectives": [
+        "Unduh WorldCover tile dua periode (atau bandingkan dengan citra terkini)",
+        "Hitung luas kelas",
+        "Identifikasi area perubahan",
+        "Validasi visual dengan Sentinel-2",
+        "Menulis kritik akurasi peta global"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-10-raster-intro"
+      ],
+      "datasets": [
+        "copernicus-land",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh dua tile tahun berbeda",
+        "Raster calculator perubahan kelas",
+        "Tabulasi luas",
+        "Cek visual Sentinel-2 pada 3 titik perubahan besar",
+        "Layout"
+      ],
+      "methodology": "Perbandingan raster kategori; validasi visual bukan survei lapangan.",
+      "limitations": "Peta global punya akurasi terbatas di agroforestri tropika; bukan data resmi nasional.",
+      "deliverables": [
+        "Peta perubahan",
+        "Tabel luas kelas dua tahun",
+        "Catatan validasi titik"
+      ],
+      "rubric": [
+        {
+          "criterion": "Alur raster benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Validasi visual dilakukan",
+          "weight": 25
+        },
+        {
+          "criterion": "Kritik akurasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Peta lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Dokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "ESA WorldCover",
+        "Copernicus Data Space"
+      ]
+    },
+    {
+      "id": "proj-thematic-map",
+      "title": "Peta Tematik Kepadatan Penduduk Kabupaten/Kota",
+      "category": "Cartography",
+      "difficulty": "pemula-menengah",
+      "hours": 8,
+      "problem": "Choropleth yang salah (jumlah mentah tanpa normalisasi) adalah kesalahan paling umum mahasiswa. Proyek ini memaksa praktik benar sejak awal.",
+      "context": "Satu provinsi pilihan; data SP2020 BPS.",
+      "question": "Distribusi kepadatan penduduk provinsi X dan apa pola dominannya?",
+      "objectives": [
+        "Join data BPS ke shapefile batas",
+        "Menghitung kepadatan",
+        "Memilih klasifikasi yang tepat dan menjelaskan pilihannya",
+        "Layout peta lengkap"
+      ],
+      "skills": [
+        "cartography",
+        "data-mgmt",
+        "gis-query"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes",
+        "Pathway gisf modul 9"
+      ],
+      "datasets": [
+        "glottolog-pop",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh data penduduk BPS",
+        "Bersihkan kode wilayah",
+        "Join ke batas",
+        "Hitung kepadatan",
+        "Graduated + natural breaks vs quantile (bandingkan)",
+        "Layout final"
+      ],
+      "methodology": "Choropleth kepadatan; perbandingan dua metode klasifikasi sebagai latihan kejujuran kartografi.",
+      "limitations": "Nilai rata-rata kabupaten menyembunyikan variasi internal (masalah modifiable areal unit problem).",
+      "deliverables": [
+        "Peta choropleth final",
+        "Satu paragraf justifikasi klasifikasi",
+        "Tabel data"
+      ],
+      "rubric": [
+        {
+          "criterion": "Join data benar",
+          "weight": 20
+        },
+        {
+          "criterion": "Choropleth dinormalisasi",
+          "weight": 25
+        },
+        {
+          "criterion": "Klasifikasi dijustifikasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Layout lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "BPS SP2020",
+        "QGIS Symbology docs"
+      ]
+    },
+    {
+      "id": "proj-webgis-basic",
+      "title": "Peta Web Interaktif Sederhana dengan MapLibre",
+      "category": "WebGIS",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Peta statis tidak cukup untuk menjelajah. Proyek pertama WebGIS memublikasikan satu dataset sebagai peta interaktif ringan.",
+      "context": "Gunakan hasil proyek sebelumnya (atau dataset titik fasilitas dari OSM) untuk satu wilayah kecil.",
+      "question": "Bagaimana membuat peta web yang cepat dibuka pada koneksi lambat?",
+      "objectives": [
+        "Menyiapkan GeoJSON ringan",
+        "Memuat peta MapLibre dengan basemap tile",
+        "Styling berdasar atribut dan popup",
+        "Menerapkan prinsip performa (tanpa data besar, lazy)"
+      ],
+      "skills": [
+        "web-mapping",
+        "web-data",
+        "web-publish"
+      ],
+      "prerequisites": [
+        "Pathway gisf modul 1-6"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "Editor kode",
+        "Browser"
+      ],
+      "workflow": [
+        "Ekspor GeoJSON area kecil",
+        "Tulis HTML+MapLibre (contoh disediakan di pelajaran webgis-m2-l1)",
+        "Styling dan popup",
+        "Uji pada mode throttle lambat di DevTools"
+      ],
+      "methodology": "Klien-side GeoJSON kecil; diskusikan kapan perlu server tile (Vector tiles/PostGIS).",
+      "limitations": "GeoJSON klien-side hanya untuk data kecil; peta publik sebaiknya dihosting dengan izin lisensi data yang benar.",
+      "deliverables": [
+        "Link peta web berjalan (hosting gratis pilihan Anda)",
+        "Kode dengan komentar",
+        "Catatan performa"
+      ],
+      "rubric": [
+        {
+          "criterion": "Peta berjalan dan interaktif",
+          "weight": 30
+        },
+        {
+          "criterion": "Styling informatif",
+          "weight": 20
+        },
+        {
+          "criterion": "Performa pada koneksi lambat",
+          "weight": 25
+        },
+        {
+          "criterion": "Atribusi data benar",
+          "weight": 15
+        },
+        {
+          "criterion": "Kode rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "MapLibre GL JS docs",
+        "OSM ODbL"
+      ]
+    },
+    {
+      "id": "proj-local-infrastructure",
+      "title": "Pemetaan Infrastruktur Lokal dari OpenStreetMap",
+      "category": "Urban Geography",
+      "difficulty": "pemula-menengah",
+      "hours": 8,
+      "problem": "Kualitas OSM di kota kecil sering dianggap buruk tanpa bukti. Proyek ini mengevaluasi kelengkapan data fasilitas di kota/kabupaten Anda sendiri.",
+      "context": "Kota atau kabupaten pilihan Anda.",
+      "question": "Seberapa lengkap fasilitas pendidikan dan kesehatan tercatat di OSM untuk wilayah ini, dibanding daftar resmi yang tersedia?",
+      "objectives": [
+        "Menarik data OSM per kategori",
+        "Menghitung jumlah per kecamatan (spatial join)",
+        "Membandingkan dengan daftar resmi bila tersedia publik",
+        "Menilai kelengkapan dan menulis laporan"
+      ],
+      "skills": [
+        "gis-query",
+        "data-quality",
+        "fieldwork"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Geofabrik ekstrak provinsi",
+        "Filter amenity",
+        "Spatial join kecamatan",
+        "Perbandingan daftar (opsional: verifikasi lapangan sederhana di 5 titik)",
+        "Peta dan laporan"
+      ],
+      "methodology": "Audit kelengkapan data crowdsourcing; diskusi bias digital (kota besar lebih lengkap).",
+      "limitations": "Perbandingan hanya bila daftar resmi tersedia publik; verifikasi lapangan kecil bukan audit penuh.",
+      "deliverables": [
+        "Peta titik per kategori",
+        "Tabel per kecamatan",
+        "Laporan kelengkapan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Ekstraksi dan filter benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Spatial join benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Analisis kelengkapan logis",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta rapi",
+          "weight": 15
+        },
+        {
+          "criterion": "Dokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OSM ODbL",
+        "Geofabrik"
+      ]
+    },
+    {
+      "id": "proj-flood-exposure-orient",
+      "title": "Orientasi Paparan Banjir: Wilayah Rendah di Sekitar Sungai (Latihan Konsep)",
+      "category": "Disaster Management",
+      "difficulty": "menengah-tinggi",
+      "hours": 12,
+      "problem": "Banjir adalah bencana paling sering di Indonesia. Latihan ini memperkenalkan gagasan paparan (exposure): permukiman yang berada di area rendah dekat sungai, dengan penekanan kuat bahwa ini BUKAN pemodelan banjir.",
+      "context": "Satu kota di dataran rendah (mis. Bagian hilir sungai besar).",
+      "question": "Seberapa banyak areal permukiman berada di elevasi rendah dan dekat sungai (indikator orientasi paparan)?",
+      "objectives": [
+        "Menyiapkan DEM dan sungai",
+        "Memilih ambang elevasi rendah dengan justifikasi lokal",
+        "Buffer sungai",
+        "Irisan permukiman dengan zona rendah",
+        "Menyusun peta orientasi dengan disclaimer jelas"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-07-dem"
+      ],
+      "datasets": [
+        "big-demnas",
+        "osm"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "DEM ke UTM",
+        "Ambang elevasi rendah (mis. p95 sesuai konteks; justifikasi)",
+        "Buffer sungai 500 m (justifikasi)",
+        "Intersect permukiman",
+        "Peta + disclaimer"
+      ],
+      "methodology": "Indikator paparan sederhana dua kriteria (elevasi, jarak sungai).",
+      "limitations": "Bukan pemodelan genangan; hidrodinamika, drainase, dan vertikal datum tidak dimodelkan. Bukan peta risiko resmi.",
+      "deliverables": [
+        "Peta indikator dengan disclaimer mencolok",
+        "Justifikasi ambang",
+        "Keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Justifikasi ambang",
+          "weight": 25
+        },
+        {
+          "criterion": "Alur overlay benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Disclaimer dan etika",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta lengkap",
+          "weight": 15
+        },
+        {
+          "criterion": "Dokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "DEMNAS (BIG)",
+        "BNPB DIBI (konteks kejadian)"
+      ]
+    },
+    {
+      "id": "proj-das-hidrologi",
+      "title": "Delineasi Daerah Aliran Sungai dan Karakteristik Hidrologi dari DEM",
+      "category": "Hydrology",
+      "difficulty": "lanjutan",
+      "hours": 18,
+      "problem": "Batas DAS adalah unit analisis dasar pengelolaan air, sedimen, dan erosi, tetapi delineasi manual dari peta topografi memakan waktu dan menuntut pengalaman. DEM nasional yang tersedia gratis memungkinkan delineasi otomatis, dan hasilnya dapat dihubungkan dengan karakteristik fisik DAS seperti luas, kemiringan, dan pola drainase untuk menafsirkan kerentanan erosi.",
+      "context": "Pilih satu DAS kecil hingga menengah di Indonesia, misalnya DAS di hulu waduk atau sungai berbatu di daerah berbukit. Sumber DEM utama adalah DEMNAS dari portal tanahair.indonesia.go.id; alternatifnya SRTM 30 m melalui USGS EarthExplorer bila DEMNAS sulit diunduh. Pemrosesan dilakukan di QGIS melalui Processing Toolbox dengan algoritma SAGA atau GRASS.",
+      "question": "Bagaimana batas, luas, kemiringan, dan pola drainase DAS X, dan apa implikasinya terhadap kerentanan erosi di DAS tersebut?",
+      "objectives": [
+        "Mengunduh dan pra-proses DEM: mosaik tile, clip area kajian, dan reproyeksi ke UTM",
+        "Menjalankan pengisian depresi (fill sinks), arah aliran, dan akumulasi aliran",
+        "Mendelineasi batas DAS dengan menetapkan outlet pada sungai utama",
+        "Menghitung luas DAS dan proporsi kelas kemiringan",
+        "Mengekstrak jaringan sungai dari akumulasi aliran dan mengidentifikasi pola drainase",
+        "Menginterpretasi bahaya erosi secara kualitatif dan menuliskan keterbatasan metode"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-07-dem",
+        "Lab qgis-10-raster-intro"
+      ],
+      "datasets": [
+        "big-demnas"
+      ],
+      "software": [
+        "QGIS (Processing: SAGA/GRASS)"
+      ],
+      "workflow": [
+        "Unduh tile DEMNAS di portal tanahair.indonesia.go.id (cari DEMNAS di portal) (alternatif: SRTM 30 m di USGS EarthExplorer)",
+        "Mosaik tile, clip area kajian, reproyeksi ke UTM meter, jalankan fill sinks",
+        "Hitung flow direction dan flow accumulation, tetapkan outlet DAS pada titik sungai utama",
+        "Hasilkan batas watershed, ekstrak stream network dengan ambang akumulasi yang dijustifikasi",
+        "Hitung slope dan klasifikasikan; tabulasi luas per kelas; identifikasi pola drainase (mis. dendritik atau trellis)",
+        "Susun layout peta DAS lengkap elemen, tulis interpretasi erosi dan keterbatasan"
+      ],
+      "methodology": "Delineasi otomatis berbasis flow routing (mis. algoritma D8 atau multiple flow pada SAGA/GRASS) di QGIS Processing. Ambang pembentukan sungai ditetapkan manual dan dibandingkan dengan sungai pada peta referensi. Interpretasi erosi bersifat kualitatif, bukan pemodelan kuantitatif seperti RUSLE.",
+      "limitations": "Resolusi dan datum vertikal DEM membatasi delineasi DAS sangat kecil; delineasi otomatis perlu dicek terhadap peta topografi; kuantifikasi laju erosi tidak dilakukan karena memerlukan data tanah, erosivitas hujan, dan pengelolaan lahan yang tidak tersedia dalam proyek ini.",
+      "deliverables": [
+        "Peta DAS lengkap: batas, jaringan sungai, dan slope terklasifikasi",
+        "Tabel luas DAS dan proporsi kelas kemiringan",
+        "Interpretasi pola drainase dan bahaya erosi",
+        "Laporan singkat metode dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Pra-proses DEM dan delineasi benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Perhitungan luas dan slope benar",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi pola drainase dan erosi logis",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta lengkap elemen kartografi",
+          "weight": 20
+        },
+        {
+          "criterion": "Dokumentasi dan keterbatasan jujur",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "DEMNAS BIG (tanahair.indonesia.go.id)",
+        "SRTM 30 m (USGS EarthExplorer)",
+        "QGIS Processing SAGA/GRASS docs"
+      ]
+    },
+    {
+      "id": "proj-kesesuaian-pertanian",
+      "title": "Analisis Kesesuaian Lahan Pertanian Multi-Kriteria Sederhana",
+      "category": "Land Use Planning",
+      "difficulty": "lanjutan",
+      "hours": 16,
+      "problem": "Alih fungsi lahan menekan lahan pertanian di banyak daerah, sementara analisis kesesuaian lahan sering dipraktikkan tanpa bobot yang eksplisit dan tanpa validasi. Proyek ini membangun versi pendidikan yang transparan: setiap skor dan bobot dijustifikasi tertulis, sebagian hasil divalidasi, dan keterbatasan dinyatakan terbuka.",
+      "context": "Pilih satu kecamatan atau kabupaten dengan aktivitas pertanian menonjol. Kriteria spasial: slope dari DEMNAS, tutupan lahan dari ESA WorldCover 10 m, dan jarak ke jalan dari data OSM. Iklim diperlakukan deskriptif berdasarkan data BMKG, tanpa dimasukkan sebagai lapisan model.",
+      "question": "Area mana yang berpotensi sesuai untuk pertanian menurut kombinasi kemiringan, tutupan lahan, dan aksesibilitas jalan, dan seberapa sesuai hasilnya dengan kondisi nyata di lapangan?",
+      "objectives": [
+        "Menyiapkan kriteria raster: slope terklasifikasi dari DEM, tutupan lahan WorldCover, dan jarak dari jalan OSM",
+        "Menetapkan skor tiap kelas kriteria dan bobot antarkriteria secara eksplisit dengan justifikasi tertulis",
+        "Menjalankan overlay tertimbang dengan raster calculator menghasilkan peta skor kesesuaian",
+        "Menambahkan deskripsi iklim umum wilayah dari data BMKG sebagai konteks, bukan lapisan model",
+        "Memvalidasi sebagian hasil melalui pemeriksaan citra terkini atau pengecekan lapangan sederhana pada beberapa titik",
+        "Melakukan uji sensitivitas bobot sederhana dan menuliskan keterbatasan analisis"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "fieldwork",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-07-dem",
+        "Lab qgis-10-raster-intro",
+        "Lab qgis-05-buffer"
+      ],
+      "datasets": [
+        "big-demnas",
+        "copernicus-land",
+        "osm",
+        "bmkg"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh DEMNAS, hitung slope, klasifikasi menjadi tiga kelas dengan ambang terjustifikasi",
+        "Unduh tile ESA WorldCover 10 m dan reklasifikasi kelas tutupan lahan menjadi skor kesesuaian",
+        "Ambil jaringan jalan OSM melalui Geofabrik, buat peta jarak dari jalan (buffer bertingkat atau raster distance)",
+        "Tetapkan skor per kelas dan bobot antarkriteria yang totalnya 100 persen; jalankan raster calculator",
+        "Susun peta skor kesesuaian tiga kelas; pilih lima titik skor tinggi untuk validasi citra atau lapangan",
+        "Uji sensitivitas dengan mengubah bobot satu kriteria, bandingkan peta, dan tulis laporan beserta keterbatasan"
+      ],
+      "methodology": "Overlay tertimbang sederhana pada skala ordinal dengan bobot yang dijustifikasi terbuka. Metode ini bukan AHP dan bukan prosedur kesesuaian lahan FAO lengkap; tujuannya melatih transparansi penilaian, bukan menghasilkan rekomendasi perencanaan resmi.",
+      "limitations": "Bobot tetap subjektif meskipun dijustifikasi; kesesuaian pertanian sesungguhnya memerlukan data tanah (tekstur, kedalaman efektif), iklim kuantitatif, dan pertimbangan ekonomi yang tidak dimodelkan; iklim hanya deskriptif; hasil bukan pengganti peta kesesuaian lahan resmi.",
+      "deliverables": [
+        "Peta skor kesesuaian dengan legenda dan sumber data",
+        "Tabel skor kelas dan bobot beserta justifikasi",
+        "Catatan validasi lima titik (citra atau lapangan)",
+        "Hasil uji sensitivitas dan keterbatasan analisis"
+      ],
+      "rubric": [
+        {
+          "criterion": "Kriteria disiapkan benar (CRS, resolusi, ambang)",
+          "weight": 20
+        },
+        {
+          "criterion": "Skor dan bobot eksplisit terjustifikasi",
+          "weight": 25
+        },
+        {
+          "criterion": "Overlay tertimbang dan peta skor benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Validasi titik dan uji sensitivitas dilakukan",
+          "weight": 20
+        },
+        {
+          "criterion": "Keterbatasan jujur dan dokumentasi rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "ESA WorldCover (esa-worldcover.org)",
+        "DEMNAS BIG",
+        "OSM ODbL via Geofabrik",
+        "Data online BMKG (konteks iklim)"
+      ]
+    },
+    {
+      "id": "proj-kualitas-udara",
+      "title": "Audit Kualitas Udara Kota dari Sumber Data Publik",
+      "category": "Environmental Geography",
+      "difficulty": "menengah",
+      "hours": 14,
+      "problem": "Isu polusi udara sering diperdebatkan dengan angka yang sumbernya tidak jelas. Proyek ini melatih audit sumber data: mengidentifikasi stasiun pemantau publik, membaca time-series PM2.5, memetakan lokasi stasiun, membaca pola harian dan musiman, serta menyatakan keterbatasan data secara kritis.",
+      "context": "Pilih satu kota dengan stasiun pemantau kualitas udara publik. Kandidat sumber: arsip terbuka OpenAQ (openaq.org) yang mengumpulkan data stasiun publik, atau ringkasan indeks SPKU dari Direktorat Jenderal PPKL, Kementerian Lingkungan Hidup dan Kehutanan. Bila data tingkat stasiun tidak tersedia, gunakan time-series publik yang ada dan perlakukan hasil sebagai interpretasi, bukan pemodelan.",
+      "question": "Bagaimana pola harian dan musiman PM2.5 di kota X menurut data stasiun publik, dan apa keterbatasan representasi spasial data tersebut?",
+      "objectives": [
+        "Mengidentifikasi stasiun pemantau kualitas udara publik yang datanya tersedia untuk kota pilihan",
+        "Mengunduh atau merangkum data PM2.5 historis dari sumber publik dan mendokumentasikan periode data",
+        "Memetakan lokasi stasiun terhadap konteks kota (permukiman, jalan utama)",
+        "Menganalisis pola temporal: rata-rata per bulan dan, bila tersedia, per jam",
+        "Membandingkan level pengamatan dengan baku mutu udara ambien nasional secara deskriptif",
+        "Menyusun audit keterbatasan: jumlah stasiun, data hilang, dan representasi paparan kota"
+      ],
+      "skills": [
+        "data-mgmt",
+        "data-quality",
+        "gis-analysis",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "openaq",
+        "spku-ppkl"
+      ],
+      "software": [
+        "QGIS",
+        "Spreadsheet"
+      ],
+      "workflow": [
+        "Telusuri stasiun pemantau publik untuk kota pilihan di OpenAQ atau SPKU ditjen PPKL; catat periode data dan parameter",
+        "Unduh atau salin data PM2.5 historis; bersihkan nilai kosong dan duplikat di spreadsheet",
+        "Hitung rata-rata bulanan dan, bila data memungkinkan, profil rata-rata per jam",
+        "Buat grafik pola temporal dan bandingkan dengan baku mutu nasional secara deskriptif",
+        "Petakan lokasi stasiun di QGIS dengan konteks permukiman dan jaringan jalan OSM",
+        "Susun peta, grafik, dan audit keterbatasan data dalam laporan singkat"
+      ],
+      "methodology": "Analisis deskriptif time-series dari satu atau beberapa stasiun publik; pemetaan bersifat lokasional. Proyek ini bukan pemodelan spasial polusi dan bukan jaringan sensor berbiaya rendah; fokusnya pada kejujuran sumber data dan keterbatasannya.",
+      "limitations": "Satu atau sedikit stasiun tidak mewakili seluruh kota; data publik sering memiliki celah (data hilang) dan bergantung pada kalibrasi alat; paparan individu tidak dapat diturunkan dari data stasiun; status portal data publik dapat berubah sehingga periode data wajib didokumentasikan.",
+      "deliverables": [
+        "Peta lokasi stasiun pemantau dengan konteks kota",
+        "Grafik pola bulanan dan/atau harian PM2.5",
+        "Tabel ringkasan data: sumber, periode, kelengkapan",
+        "Laporan audit keterbatasan data"
+      ],
+      "rubric": [
+        {
+          "criterion": "Sumber data publik teridentifikasi dan terdokumentasi",
+          "weight": 25
+        },
+        {
+          "criterion": "Analisis pola temporal benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta lokasi stasiun lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Audit keterbatasan kritis",
+          "weight": 20
+        },
+        {
+          "criterion": "Kerapian file dan dokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OpenAQ (openaq.org)",
+        "SPKU Ditjen PPKL KLHK",
+        "Baku mutu udara ambien nasional (PP No. 22 Tahun 2021)",
+        "OSM ODbL (konteks jalan)"
+      ]
+    },
+    {
+      "id": "proj-webgis-dual-layer",
+      "title": "WebGIS Dua Layer Tematik dengan MapLibre dan Deploy Statis",
+      "category": "WebGIS",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Peta web satu layer hanya mampu menjelaskan satu tema. Proyek lanjutan WebGIS menyatukan dua layer tematik yang saling melengkapi, memberi kontrol tampilkan dan sembunyikan, popup atribut, dan legenda HTML, lalu memublikasikannya sebagai situs statis agar dapat dibuka siapa pun tanpa server khusus.",
+      "context": "Pilih dua layer tematik yang saling melengkapi untuk satu wilayah, misalnya titik kejadian bencana dari DIBI BNPB dengan batas provinsi, atau tutupan lahan dengan jaringan sungai dari OSM. Peta disebarkan melalui GitHub Pages dengan biaya nol.",
+      "question": "Bagaimana merancang peta web dua layer yang ringan, informatif, dan mudah dibaca pengguna awam, lalu memublikasikannya secara statis?",
+      "objectives": [
+        "Menyiapkan dua dataset GeoJSON tematik yang ringan untuk satu wilayah",
+        "Memuat kedua layer pada peta MapLibre dengan styling yang berbeda dan terbaca",
+        "Membangun kontrol toggle layer (tampilkan dan sembunyikan) dengan antarmuka sederhana",
+        "Menambahkan popup atribut pada tiap fitur dan legenda HTML",
+        "Mencantumkan atribusi sumber data dengan benar (mis. ODbL untuk data OSM)",
+        "Men-deploy peta ke GitHub Pages dan menguji performa pada koneksi lambat"
+      ],
+      "skills": [
+        "web-mapping",
+        "web-data",
+        "web-publish"
+      ],
+      "prerequisites": [
+        "Pathway gisf modul 1-6"
+      ],
+      "datasets": [
+        "bnpb-dibi",
+        "gadm-id",
+        "osm"
+      ],
+      "software": [
+        "Editor kode",
+        "Browser",
+        "Git dan GitHub Pages"
+      ],
+      "workflow": [
+        "Pilih dua layer tematik dan siapkan GeoJSON ringan (filter atribut, generalisasi bila perlu)",
+        "Tulis HTML dan skrip MapLibre yang memuat kedua layer dengan styling berbeda",
+        "Tambahkan tombol toggle layer dan popup atribut pada interaksi klik",
+        "Buat legenda HTML dan blok atribusi sumber data",
+        "Optimalkan ukuran data, uji di DevTools dengan mode throttle lambat",
+        "Push ke repositori GitHub dan aktifkan GitHub Pages; uji peta di perangkat lain"
+      ],
+      "methodology": "Peta klien-side dengan dua layer GeoJSON dan kontrol visibilitas; diskusikan batas pendekatan statis dan kapan perlu server tile (vector tiles atau PostGIS).",
+      "limitations": "Data statis, bukan arus langsung (live); GeoJSON klien-side hanya layak untuk data kecil; atribusi dan lisensi sumber data wajib dicantumkan; GitHub Pages menyajikan situs publik sehingga data sensitif tidak boleh dipublikasikan.",
+      "deliverables": [
+        "Tautan peta web berjalan di GitHub Pages",
+        "Kode dengan komentar yang dapat direproduksi",
+        "Legenda dan atribusi sumber data pada peta",
+        "Catatan singkat pilihan data dan performa"
+      ],
+      "rubric": [
+        {
+          "criterion": "Dua layer tampil dan toggle berfungsi",
+          "weight": 25
+        },
+        {
+          "criterion": "Popup dan legenda informatif",
+          "weight": 25
+        },
+        {
+          "criterion": "Performa dan ukuran data terjaga",
+          "weight": 20
+        },
+        {
+          "criterion": "Atribusi sumber data benar",
+          "weight": 20
+        },
+        {
+          "criterion": "Kode rapi dan terdokumentasi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "MapLibre GL JS docs",
+        "GitHub Pages docs",
+        "OSM ODbL",
+        "DIBI BNPB (titik kejadian bencana)"
+      ]
+    },
+    {
+      "id": "proj-faskes-aksesibilitas",
+      "title": "Analisis Aksesibilitas Fasilitas Kesehatan Berbasis Jaringan Jalan",
+      "category": "Accessibility",
+      "difficulty": "lanjutan",
+      "hours": 16,
+      "problem": "Akses terhadap fasilitas kesehatan memengaruhi kecepatan penanganan kasus dan mutu layanan kesehatan masyarakat, tetapi analisis buffer berbasis jarak lurus sering menyesatkan karena penduduk menempuh perjalanan melalui jaringan jalan. Analisis jaringan memperhitungkan konektivitas jalan sehingga ukuran aksesibilitas lebih dekat dengan kondisi nyata, meskipun tetap bukan model perjalanan yang lengkap.",
+      "context": "Pilih satu kabupaten atau kota yang jaringan jalannya relatif lengkap pada OpenStreetMap. Titik fasilitas kesehatan (rumah sakit, puskesmas, klinik) diambil dari OSM melalui Overpass Turbo (overpass-turbo.eu) atau dari portal tanahair.indonesia.go.id, lalu kelengkapannya dicek terhadap daftar fasilitas kesehatan wilayah tersebut. Jaringan jalan sederhana dibangun dari data jalan OSM. Data penduduk per desa dari BPS (bps.go.id) dapat dipakai sebagai konteks beban layanan, bukan sebagai input model utama.",
+      "question": "Wilayah mana yang paling jauh dari fasilitas kesehatan bila diukur melalui jaringan jalan, dan seberapa berbeda hasilnya dengan ukuran jarak lurus?",
+      "objectives": [
+        "Mengambil titik fasilitas kesehatan dari OSM (Overpass Turbo) atau tanahair.indonesia.go.id dan membersihkan atributnya",
+        "Membangun jaringan jalan sederhana dari data OSM: pemilihan kelas jalan, pemeriksaan topologi, dan penetapan biaya per segmen",
+        "Menjalankan analisis jalan terpendek dan service area dengan algoritma network analysis di QGIS Processing, atau GRASS v.net sebagai alternatif",
+        "Menghitung matriks jarak jaringan dari pusat desa atau permukiman ke fasilitas terdekat",
+        "Membandingkan hasil jaringan dengan buffer euclidean dan distance matrix sebagai pembanding",
+        "Mengidentifikasi wilayah dengan aksesibilitas terburuk dan menuliskan keterbatasan data jaringan maupun fasilitas"
+      ],
+      "skills": [
+        "gis-analysis",
+        "gis-query",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "osm"
+      ],
+      "software": [
+        "QGIS (Processing: network analysis atau GRASS)"
+      ],
+      "workflow": [
+        "Unduh titik fasilitas kesehatan dan jaringan jalan untuk area kajian (Overpass Turbo dengan filter misalnya amenity=hospital, amenity=clinic, amenity=doctors, atau POI dari tanahair.indonesia.go.id)",
+        "Filter kelas jalan yang relevan, jadikan satu layer garis pada CRS meter, dan periksa sambungan jaringan (mis. dengan Topology Checker dan algoritma Snap geometries)",
+        "Tetapkan biaya per segmen (panjang segmen, atau kecepatan sederhana per kelas jalan) dan dokumentasikan pilihan tersebut",
+        "Jalankan Shortest path (point to point) dan Service area (from layer) dari Processing Toolbox QGIS, atau v.net.distance dan v.net.iso pada GRASS",
+        "Hitung jarak jaringan dari pusat desa atau permukiman ke fasilitas terdekat, lalu bandingkan dengan buffer euclidean dan distance matrix",
+        "Petakan wilayah dengan jarak jaringan terjauh, tumpangkan jumlah penduduk per desa dari BPS sebagai konteks, dan susun laporan keterbatasan"
+      ],
+      "methodology": "Analisis jaringan sederhana berbasis jarak (atau biaya kecepatan manual per kelas jalan) menggunakan algoritma service area dan shortest path pada QGIS Processing, dengan GRASS v.net sebagai alternatif. Buffer euclidean dan distance matrix dihitung sebagai pembanding untuk menunjukkan bias jarak lurus. Proyek ini bukan model akses lengkap yang memperhitungkan moda transportasi, jam layanan, dan kondisi jalan.",
+      "limitations": "Kelengkapan OSM terhadap jalan dan fasilitas berbeda antarwilayah sehingga hasil tidak dapat digeneralisasi tanpa pemeriksaan; koreksi topologi sederhana tidak menjamin jaringan bebas galat; biaya kecepatan ditetapkan manual, bukan dari data lalu lintas; ukuran jarak jaringan bukan waktu tempuh nyata dan tidak memperhitungkan moda, medan, serta kapasitas layanan fasilitas.",
+      "deliverables": [
+        "Peta service area dan wilayah terjauh dari fasilitas kesehatan",
+        "Tabel matriks jarak jaringan per desa atau permukiman",
+        "Perbandingan jarak jaringan dan jarak lurus (buffer atau distance matrix)",
+        "Laporan metode, keputusan biaya jaringan, dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Jaringan jalan dibangun dan topologinya diperiksa",
+          "weight": 25
+        },
+        {
+          "criterion": "Service area dan jarak jaringan dihitung benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Pembanding buffer atau distance matrix dilakukan",
+          "weight": 20
+        },
+        {
+          "criterion": "Identifikasi wilayah terjauh logis dan terpetakan",
+          "weight": 15
+        },
+        {
+          "criterion": "Dokumentasi keputusan dan keterbatasan jujur",
+          "weight": 15
+        }
+      ],
+      "references": [
+        "OpenStreetMap (openstreetmap.org) dan Overpass Turbo (overpass-turbo.eu)",
+        "Portal tanahair.indonesia.go.id (BIG)",
+        "Data penduduk per desa BPS (bps.go.id)",
+        "Dokumentasi algoritma Processing QGIS (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-lulc-change",
+      "title": "Analisis Perubahan Tutupan Lahan Dua Waktu dengan Tabel Transisi",
+      "category": "Environmental Geography",
+      "difficulty": "lanjutan",
+      "hours": 18,
+      "problem": "Perubahan tutupan lahan, misalnya lahan pertanian yang berubah menjadi areal terbangun, berdampak pada pangan, hidrologi, dan tata ruang, tetapi perbandingan dua peta kategori sering berhenti pada luas tiap kelas tanpa tabel transisi. Aljabar raster dua waktu menghasilkan kode transisi yang menjelaskan dari kelas apa ke kelas apa perubahan terjadi, sehingga arah perubahan dapat diinterpretasikan secara eksplisit.",
+      "context": "Pilih satu wilayah yang Anda yakini mengalami perubahan lahan, misalnya pinggiran kota yang berkembang atau areal perkebunan yang meluas. Dua peta tutupan lahan dua tanggal dapat diperoleh dari ESA WorldCover tahun 2020 dan 2021 (esa-worldcover.org), atau diklasifikasi sendiri dari dua citra Sentinel-2 dua periode yang diunduh melalui Copernicus Data Space Ecosystem (dataspace.copernicus.eu) dengan plugin Semi-Automatic Classification (SCP) di QGIS.",
+      "question": "Dari kelas tutupan lahan apa ke kelas apa perubahan terjadi di wilayah X antara dua tanggal, dan apa arti arah perubahan tersebut bagi penggunaan lahan wilayah itu?",
+      "objectives": [
+        "Memperoleh dua peta tutupan lahan dua tanggal: WorldCover dua tahun, atau klasifikasi SCP dari dua citra Sentinel-2",
+        "Menyelaraskan kelas, sistem koordinat, resolusi, dan cakupan kedua raster sebelum aljabar raster",
+        "Menjalankan deteksi perubahan dengan Raster Calculator berupa kode transisi dari pasangan kelas lama dan kelas baru",
+        "Menyusun tabel transisi sederhana: luas per pasangan kelas dan prosentase terhadap luas wilayah",
+        "Menginterpretasi arah perubahan utama (mis. pertanian menjadi terbangun) beserta lokasinya",
+        "Menuliskan keterbatasan: akurasi klasifikasi, piksel campuran, dan perbedaan definisi kelas antarproduk"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-10-raster-intro",
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "copernicus-land",
+        "sentinel2"
+      ],
+      "software": [
+        "QGIS (plugin SCP bila klasifikasi mandiri)"
+      ],
+      "workflow": [
+        "Tetapkan wilayah kajian dan dua tanggal; unduh tile WorldCover 2020 dan 2021, atau dua citra Sentinel-2 bebas awan dari dataspace.copernicus.eu",
+        "Bila klasifikasi mandiri: siapkan komposit citra, buat poligon pelatihan (ROI) di SCP, dan klasifikasikan kedua tanggal dengan skema kelas yang sama",
+        "Sejajarkan kedua raster (CRS, resolusi, extent, penjajakan piksel) agar perbandingan sel per sel sah",
+        "Hitung kode transisi di Raster Calculator, misalnya kelas lama dikali 100 ditambah kelas baru (A*100+B), lalu reklasifikasi menjadi peta perubahan",
+        "Susun tabel transisi dari laporan nilai unik raster perubahan: luas per pasangan kelas dan prosentase terhadap luas wilayah",
+        "Susun peta perubahan (kelas utama dan lokasinya), interpretasi arah perubahan, dan tulis keterbatasan analisis"
+      ],
+      "methodology": "Deteksi perubahan post-klasifikasi berbasis aljabar raster: pasangan kelas dua tanggal dikodekan pada satu raster perubahan, lalu dirangkum menjadi tabel transisi. Untuk jalur SCP, kualitas klasifikasi dilaporkan dengan matriks konfusi sederhana bila titik uji disiapkan. Pendekatan ini bukan analisis tren multi-tanggal dan bukan pemodelan perubahan lahan.",
+      "limitations": "Perbandingan dua produk kategori dapat memuat perbedaan definisi kelas dan ambang sensor sehingga sebagian perubahan dapat merupakan artefak; piksel campuran umum pada resolusi 10 sampai 20 m; klasifikasi mandiri bergantung pada kualitas poligon pelatihan dan ketersediaan citra bebas awan; tabel transisi tidak menjelaskan sebab perubahan dan tidak menggantikan data penggunaan lahan resmi (mis. BIG atau BPS).",
+      "deliverables": [
+        "Peta tutupan lahan dua tanggal dan peta perubahan berkode transisi",
+        "Tabel transisi (luas per pasangan kelas) dan prosentase perubahan",
+        "Interpretasi arah perubahan utama beserta lokasinya",
+        "Laporan metode, akurasi klasifikasi (bila jalur SCP), dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Kedua raster dua waktu selaras dan siap dianalisis",
+          "weight": 20
+        },
+        {
+          "criterion": "Aljabar raster kode transisi benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Tabel transisi dan prosentase tepat",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi arah perubahan logis dan berbasis lokasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Dokumentasi dan keterbatasan jujur",
+          "weight": 15
+        }
+      ],
+      "references": [
+        "ESA WorldCover 2020 dan 2021 (esa-worldcover.org)",
+        "Copernicus Data Space Ecosystem (dataspace.copernicus.eu)",
+        "Dokumentasi Raster Calculator QGIS (docs.qgis.org)",
+        "Panduan plugin Semi-Automatic Classification (SCP)"
+      ]
+    },
+    {
+      "id": "proj-spatial-inequality",
+      "title": "Pemetaan Kesenjangan Spasial Sosial-Ekonomi",
+      "category": "Urban Geography",
+      "difficulty": "lanjutan",
+      "hours": 14,
+      "problem": "Kesenjangan sosial-ekonomi antarwilayah sering dibahas secara naratif tanpa dasar peta, padahal peta choropleth indikator per wilayah administratif dapat menunjukkan pola spasialnya secara eksplisit. Masalahnya, tampilan dan pembacaan choropleth sangat bergantung pada pilihan metode klasifikasi: data yang sama dapat terlihat berbeda bila dipetakan dengan equal interval, quantile, atau natural breaks. Tanpa membandingkan metode secara sadar, pola kesenjangan mudah dibaca keliru.",
+      "context": "Pilih satu provinsi sebagai wilayah kajian. Ambil satu indikator sosial-ekonomi per kabupaten/kota dari publikasi BPS (bps.go.id), misalnya persentase penduduk miskin atau rata-rata lama sekolah penduduk 15 tahun ke atas, dengan tahun data yang seragam. Nilai indikator diambil sendiri oleh mahasiswa langsung dari situs BPS dan disalin ke tabel (CSV atau spreadsheet); proyek tidak menyertakan tabel angka. Batas administrasi kabupaten/kota diperoleh dari GADM level 2 (gadm.org) atau sumber batas wilayah lain yang kredibel.",
+      "question": "Bagaimana pola spasial kesenjangan sosial-ekonomi di provinsi X bila dipetakan per kabupaten/kota, dan bagaimana pilihan metode klasifikasi mengubah pembacaan pola tersebut?",
+      "objectives": [
+        "Mengunduh batas administrasi kabupaten/kota dan menyiapkan satu indikator sosial-ekonomi per wilayah yang nilainya diambil langsung dari situs BPS (bps.go.id)",
+        "Menggabungkan tabel indikator ke layer batas administrasi melalui join atribut berbasis kode wilayah dan menangani wilayah yang tidak cocok",
+        "Membuat peta choropleth dengan tiga metode klasifikasi (equal interval, quantile, natural breaks/Jenks) pada jumlah kelas yang sama dan membandingkan pengaruhnya terhadap pembacaan peta",
+        "Menerapkan simbologi kartografis yang benar: color ramp sekuensial untuk data berurutan, legenda yang akurat terhadap kategori, judul, skala, dan sumber data",
+        "Menginterpretasi pola spasial kesenjangan (klaster wilayah dengan nilai ekstrem, wilayah transisi, arah ketimpangan) berdasarkan peta terpilih",
+        "Menuliskan keterbatasan indikator tunggal, risiko salah baca akibat klasifikasi, dan sumber data yang dipakai"
+      ],
+      "skills": [
+        "gis-analysis",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes",
+        "Pathway gisf modul 1-5"
+      ],
+      "datasets": [
+        "gadm-id",
+        "bps"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh batas administrasi kabupaten/kota provinsi pilihan (GADM level 2 atau sumber setara), simpan pada CRS meter, dan periksa kelengkapan wilayahnya",
+        "Buka publikasi BPS (bps.go.id) untuk provinsi pilihan, pilih satu indikator (mis. persentase penduduk miskin atau rata-rata lama sekolah) satu tahun, lalu salin nilainya per kabupaten/kota ke tabel dengan kode wilayah yang konsisten",
+        "Gabungkan tabel indikator ke layer batas dengan Join attributes by field name; daftar wilayah yang gagal bergabung dicek dan nilai kosong ditangani secara eksplisit",
+        "Buat simbologi graduated dengan tiga metode klasifikasi (equal interval, quantile, natural breaks) pada jumlah kelas yang sama, lalu susun tiga peta sebanding untuk dibandingkan",
+        "Pilih satu peta utama dengan color ramp sekuensial, lengkapi legenda, judul, skala, dan atribusi BPS; jelaskan alasan metode klasifikasi dan jumlah kelas yang dipilih",
+        "Interpretasi pola spasial kesenjangan berdasarkan peta utama (lokasi wilayah ekstrem, klaster, wilayah transisi) dan tulis keterbatasan analisis beserta rujukan data"
+      ],
+      "methodology": "Peta choropleth univariat per wilayah administratif dengan perbandingan tiga metode klasifikasi (equal interval, quantile, natural breaks/Jenks) pada jumlah kelas yang sama, dilanjutkan interpretasi pola spasial. Perbandingan metode bersifat eksploratif kartografis; proyek tidak melakukan analisis statistik spasial formal dan tidak menyertakan tabel angka karena nilai indikator dikumpulkan sendiri oleh mahasiswa dari situs BPS (bps.go.id).",
+      "limitations": "Satu indikator tidak menggambarkan kesenjangan secara menyeluruh dan definisi atau metode pengukuran BPS dapat berubah antarperiode; nilai per kabupaten/kota menyembunyikan variasi di dalam wilayah sehingga kesimpulan tingkat agregat tidak boleh diperlakukan seolah berlaku ke setiap titik; metode klasifikasi mengubah tampilan pola sehingga kesimpulan bergantung pada pilihan yang didokumentasikan; choropleth pada wilayah dengan luas sangat bervariasi menimbulkan persepsi bias; perbandingan antarwilayah hanya sah bila tahun data seragam.",
+      "deliverables": [
+        "Tiga peta choropleth sebanding dari metode klasifikasi berbeda (equal interval, quantile, natural breaks) pada jumlah kelas yang sama",
+        "Peta utama dengan simbologi lengkap: color ramp sekuensial, legenda akurat, judul, skala, dan sumber data BPS",
+        "Narasi interpretasi pola spasial kesenjangan beserta catatan keputusan klasifikasi (metode, jumlah kelas, alasan)",
+        "Laporan sumber data (indikator, tahun, halaman BPS yang dirujuk), proses join atribut, dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Tabel indikator BPS digabung ke batas administrasi dengan benar dan wilayah yang tidak cocok ditangani",
+          "weight": 20
+        },
+        {
+          "criterion": "Tiga metode klasifikasi dibandingkan secara adil pada jumlah kelas yang sama",
+          "weight": 25
+        },
+        {
+          "criterion": "Simbologi kartografis benar: color ramp sekuensial, legenda akurat, judul, skala, dan sumber data",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi pola spasial kesenjangan logis, merujuk lokasi, dan konsisten dengan peta terpilih",
+          "weight": 20
+        },
+        {
+          "criterion": "Dokumentasi sumber data dan keterbatasan jujur",
+          "weight": 15
+        }
+      ],
+      "references": [
+        "Badan Pusat Statistik, indikator sosial-ekonomi per kabupaten/kota (bps.go.id)",
+        "Batas administrasi GADM level 2 (gadm.org)",
+        "Dokumentasi QGIS: Graduated renderer dan mode klasifikasi (docs.qgis.org)",
+        "ColorBrewer untuk pemilihan color ramp sekuensial (colorbrewer2.org)"
+      ]
+    },
+    {
+      "id": "proj-riverbank-conformity",
+      "title": "Konformitas Bantaran Sungai terhadap Tata Ruang",
+      "category": "Land Use Planning",
+      "difficulty": "lanjutan",
+      "hours": 16,
+      "problem": "Bangunan di bantaran sungai kerap menjadi isu tata ruang karena berpotensi mengganggu aliran dan memperbesar kerentanan bencana, tetapi pembahasannya sering berhenti pada narasi tanpa dasar spasial. Overlay sederhana antara zona bantaran dan peta terbangun memungkinkan keberadaan bangunan di dalam zona batasan diperiksa secara objektif, dengan penilaian yang tetap kualitatif dan tidak menggantikan penetapan resmi RTRW maupun keputusan instansi.",
+      "context": "Pilih satu potongan sungai di wilayah yang Anda kenal. Garis sungai diambil dari OpenStreetMap melalui Overpass Turbo (overpass-turbo.eu), sedangkan areal terbangun diambil dari ESA WorldCover (esa-worldcover.org) kelas Built-up. Lebar bantaran sungai yang berlaku ditetapkan melalui RTRW dan peraturan daerah; dokumen tersebut tidak dijadikan data proyek, sehingga analisis memakai dua skenario metodologis lebar buffer (mis. 30 m dan 100 m) untuk membandingkan sensitivitas hasil. Angka lebar tersebut harus ditandai eksplisit sebagai skenario metodologis, bukan batas hukum. Kaitan dengan UU No. 26 Tahun 2007 tentang Penataan Ruang dibahas secara konseptual.",
+      "question": "Sejauh mana areal terbangun berada di dalam zona bantaran sungai pada dua skenario lebar, dan apa implikasi kualitatifnya bila dinilai terhadap kewajiban kesesuaian pemanfaatan ruang menurut peraturan penataan ruang?",
+      "objectives": [
+        "Mengambil garis sungai dari OSM melalui Overpass Turbo dan memeriksa kelengkapan serta geometrinya untuk potongan sungai pilihan",
+        "Mengunduh ESA WorldCover dan menyiapkan raster kelas Built-up untuk wilayah kajian pada CRS meter",
+        "Membuat zona bantaran dari buffer garis sungai dengan dua skenario metodologis lebar (mis. 30 m dan 100 m) yang ditandai eksplisit sebagai parameter contoh, bukan batas hukum",
+        "Meng-overlay zona bantaran dengan raster Built-up dan membedakan keberadaan terbangun di dalam zona dan di luar zona",
+        "Menyusun penilaian konformitas kualitatif per segmen bantaran (mis. dominan terbangun, sebagian terbangun, tidak terbangun) tanpa menambahkan angka yang tidak berasal dari data",
+        "Mengaitkan temuan secara konseptual dengan UU No. 26 Tahun 2007 dan RTRW, lalu menuliskan keterbatasan analisis"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-10-raster-intro"
+      ],
+      "datasets": [
+        "osm",
+        "copernicus-land"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Tetapkan potongan sungai dan wilayah kajian; unduh garis sungai via Overpass Turbo (mis. waterway=river) dan periksa garis putus atau duplikasi sebelum digunakan",
+        "Unduh tile ESA WorldCover (esa-worldcover.org) untuk wilayah kajian, potong sesuai batas kajian, dan pastikan seluruh layer berada pada CRS meter untuk analisis buffer",
+        "Buat buffer dari garis sungai dengan dua skenario metodologis lebar (mis. 30 m dan 100 m) sebagai layer terpisah; beri penanda eksplisit 'skenario metodologis' pada nama layer, judul peta, dan laporan karena lebar hukum mengikuti RTRW atau Perda yang tidak dijadikan data proyek",
+        "Ekstrak kelas Built-up WorldCover di dalam zona buffer (clip atau Raster Calculator) dan bandingkan secara deskriptif antara dua skenario untuk menilai sensitivitas hasil terhadap pilihan lebar",
+        "Bagi bantaran menjadi segmen (mis. per kelurahan atau per potongan tetap) dan klasifikasikan secara kualitatif tiap segmen: dominan terbangun, sebagian terbangun, atau tidak terbangun, berdasarkan peta dan pemeriksaan visual, tanpa fabrikasi angka",
+        "Susun peta akhir (sungai, dua zona skenario, terbangun di dalam zona, legenda berpenanda skenario metodologis), tabel kualitatif per segmen, dan pembahasan konseptual UU No. 26 Tahun 2007 serta RTRW"
+      ],
+      "methodology": "Overlay biner sederhana: zona bantaran hasil buffer garis sungai OSM dengan dua skenario metodologis lebar (mis. 30 m dan 100 m untuk perbandingan sensitivitas, ditandai eksplisit sebagai parameter contoh metodologi) disilangkan dengan raster kelas Built-up ESA WorldCover. Penilaian konformitas bersifat kualitatif kategorial per segmen bantaran dan bukan penetapan hukum; lebar bantaran yang berlaku ditetapkan melalui RTRW dan peraturan daerah yang tidak dijadikan data proyek, sedangkan kaitan dengan UU No. 26 Tahun 2007 dibahas secara konseptual. Proyek bukan verifikasi kepatuhan resmi dan tidak menyertakan angka yang tidak diukur dari data.",
+      "limitations": "Garis sungai OSM dapat tidak lengkap atau bergeser dari kondisi nyata sehingga zona buffer bergeser pula; resolusi WorldCover (10 m) tidak menangkap bangunan kecil dan tanggal produk dapat berbeda dari kondisi terkini; lebar buffer pada proyek adalah skenario metodologis untuk membandingkan sensitivitas, bukan lebar hukum dari RTRW atau Perda; penilaian kualitatif per segmen bergantung pada pemeriksaan visual dan tidak menggantikan penilaian resmi instansi; tanpa data elevasi dan hidrologi, analisis tidak menyentuh risiko banjir maupun daya tampung aliran.",
+      "deliverables": [
+        "Peta zona bantaran dua skenario metodologis dan areal terbangun di dalam zona dengan legenda berpenanda 'skenario metodologis'",
+        "Tabel kualitatif per segmen bantaran (dominan terbangun, sebagian terbangun, tidak terbangun)",
+        "Ringkasan deskriptif perbandingan sensitivitas dua skenario lebar buffer",
+        "Laporan metode, kaitan konseptual UU No. 26 Tahun 2007 dan RTRW, serta keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Garis sungai OSM diperiksa dan zona buffer dua skenario dibangun dengan benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Overlay kelas Built-up ESA WorldCover dengan zona bantaran benar",
+          "weight": 20
+        },
+        {
+          "criterion": "Penilaian kualitatif per segmen konsisten dan bebas angka fabrikasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Peta dan tabel kualitatif kartografis baik dengan penanda eksplisit skenario metodologis",
+          "weight": 20
+        },
+        {
+          "criterion": "Kaitan UU No. 26 Tahun 2007 dan RTRW konseptual serta keterbatasan jujur",
+          "weight": 15
+        }
+      ],
+      "references": [
+        "OpenStreetMap (openstreetmap.org) dan Overpass Turbo (overpass-turbo.eu)",
+        "ESA WorldCover (esa-worldcover.org)",
+        "Undang-Undang Nomor 26 Tahun 2007 tentang Penataan Ruang",
+        "Dokumentasi Buffer dan Raster Calculator QGIS (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-das-crossboundary",
+      "title": "Analisis DAS Lintas Batas Administrasi dari DEM Nasional",
+      "category": "Hydrology",
+      "difficulty": "lanjutan",
+      "hours": 16,
+      "problem": "Sungai dan DAS tidak mengikuti batas administrasi, sedangkan keputusan pengelolaan air diambil per kabupaten dan provinsi. Ketidaksesuaian antara unit hidrologis dan unit administratif inilah akar banyak persoalan tata kelola air. Proyek ini membuat ketidaksesuaian tersebut terlihat secara spasial: satu DAS hasil delineasi dari DEM nasional dianalisis sejauh mana terpotong oleh batas kabupaten/provinsi, lalu implikasinya bagi tata kelola dibahas secara kualitatif.",
+      "context": "Pilih satu DAS menengah di Indonesia yang hasil delineasi menunjukkan melintasi lebih dari satu kabupaten atau provinsi, misalnya DAS pada hulu sungai besar. DEM utama adalah DEMNAS dari portal tanahair.indonesia.go.id; batas administrasi kabupaten/provinsi diperoleh dari GADM level 2 (gadm.org) atau sumber kredibel lain. Delineasi sungai utama dan batas DAS dilakukan di QGIS Processing (algoritma SAGA atau GRASS: fill sinks, flow direction, flow accumulation). Kaitan dengan UU No. 7 Tahun 2004 tentang Sumber Daya Air dibahas pada tingkat prinsip umum pengelolaan sumber daya air, tanpa penafsiran pasal per pasal.",
+      "question": "Bagaimana DAS hasil delineasi dari DEM terpotong oleh batas administrasi kabupaten/provinsi, dan apa implikasi kualitatifnya bagi tata kelola sumber daya air lintas administrasi?",
+      "objectives": [
+        "Mengunduh dan pra-proses DEMNAS: mosaik tile, clip area kajian, dan reproyeksi ke UTM",
+        "Mendelineasi batas DAS dan jaringan sungai utama dengan fill sinks, flow direction, dan flow accumulation pada Processing Toolbox QGIS (SAGA atau GRASS), lalu memvalidasi hasil terhadap sungai pada peta referensi",
+        "Meng-overlay batas DAS dengan batas administrasi kabupaten/provinsi dan menghitung proporsi luas DAS per unit administrasi dari hasil delineasi sendiri",
+        "Memetakan DAS, sungai utama, dan batas administrasi dalam satu komposisi yang menonjolkan pertemuan kedua sistem batas",
+        "Menyusun pembahasan kualitatif tata kelola DAS lintas administrasi yang merujuk prinsip umum UU No. 7 Tahun 2004 tanpa mengarang pasal",
+        "Menuliskan keterbatasan delineasi otomatis, data batas, dan cakupan analisis"
+      ],
+      "skills": [
+        "gis-analysis",
+        "remote-sensing",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-07-dem",
+        "Lab qgis-08-attributes",
+        "Lab qgis-10-raster-intro"
+      ],
+      "datasets": [
+        "big-demnas",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS (Processing: SAGA/GRASS)"
+      ],
+      "workflow": [
+        "Unduh tile DEMNAS di portal tanahair.indonesia.go.id, lakukan mosaik, clip wilayah kajian, dan reproyeksi ke UTM meter",
+        "Jalankan fill sinks, flow direction, dan flow accumulation; tetapkan outlet pada sungai utama dan hasilkan batas watershed di Processing Toolbox QGIS (SAGA atau GRASS)",
+        "Periksa hasil delineasi: bandingkan jaringan sungai hasil ekstraksi dengan sungai pada peta topografi atau OSM dan catat ketidaksesuaian utama",
+        "Unduh batas administrasi kabupaten/provinsi (GADM level 2 atau sumber setara), pastikan CRS selaras dengan layer DAS, lalu silangkan batas DAS dengan batas administrasi (Intersection) untuk memperoleh potongan DAS per unit administrasi",
+        "Hitung luas tiap potongan DAS per unit administrasi dan proporsinya terhadap luas DAS total dari hasil delineasi sendiri; seluruh angka berasal dari komputasi proyek, tidak ada statistik DAS yang dikutip dari luar tanpa sumber",
+        "Susun peta DAS lintas batas lengkap elemen kartografi, tabel proporsi luas per unit administrasi, dan pembahasan kualitatif tata kelola yang merujuk prinsip umum UU No. 7 Tahun 2004 beserta keterbatasan"
+      ],
+      "methodology": "Delineasi hidrologi otomatis standar (fill sinks, flow direction, flow accumulation, watershed) pada Processing Toolbox QGIS dengan algoritma SAGA atau GRASS, dilanjutkan overlay geometris batas DAS dengan batas administrasi dan perhitungan luas per potongan dari hasil delineasi proyek sendiri. Pembahasan tata kelola bersifat kualitatif dan konseptual: prinsip umum pengelolaan sumber daya air menurut UU No. 7 Tahun 2004 dijadikan pisau pembaca, bukan penafsiran hukum pasal per pasal. Proyek bukan dokumen perencanaan resmi dan tidak memodelkan kuantitas air.",
+      "limitations": "Resolusi dan datum vertikal DEMNAS membatasi akurasi delineasi DAS kecil; delineasi otomatis perlu dicek terhadap peta topografi dan outlet yang dipilih mengubah hasil; batas administrasi GADM digeneralisasi sehingga dapat berbeda dari batas resmi BIG atau BPS; luas per unit administrasi hanya bermakna pada tingkat potongan DAS yang dianalisis dan tidak menggambarkan kuantitas air maupun banjir; analisis tidak menyentuh kelembagaan, anggaran, dan kebijakan daerah yang menentukan tata kelola sesungguhnya.",
+      "deliverables": [
+        "Peta DAS lintas batas administrasi dengan jaringan sungai utama, batas kabupaten/provinsi, dan legenda lengkap",
+        "Tabel luas dan proporsi tiap potongan DAS per unit administrasi dari hasil delineasi sendiri",
+        "Narasi pembahasan tata kelola DAS lintas administrasi merujuk prinsip umum UU No. 7 Tahun 2004",
+        "Laporan metode, validasi delineasi, dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Pra-proses DEM dan delineasi DAS benar serta divalidasi terhadap peta referensi",
+          "weight": 25
+        },
+        {
+          "criterion": "Overlay DAS dengan batas administrasi dan perhitungan proporsi luas benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta kartografis lengkap dan menonjolkan pertemuan DAS dengan batas administrasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Pembahasan tata kelola kualitatif merujuk prinsip umum UU tanpa fabrikasi pasal",
+          "weight": 20
+        },
+        {
+          "criterion": "Keterbatasan jujur dan dokumentasi rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "DEMNAS BIG (tanahair.indonesia.go.id)",
+        "Batas administrasi GADM level 2 (gadm.org)",
+        "Undang-Undang Nomor 7 Tahun 2004 tentang Sumber Daya Air",
+        "Dokumentasi QGIS Processing SAGA/GRASS (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-openaq-air",
+      "title": "Indikator Kualitas Udara Terbuka dari Stasiun Publik OpenAQ",
+      "category": "Environmental Geography",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Data kualitas udara terbuka memungkinkan siapa pun memeriksa pengukuran stasiun publik, tetapi diskusi publik sering menganggap data tersedia merata di semua tempat. Kenyataannya jumlah stasiun tidak merata dan tidak semua stasiun mengukur parameter yang sama. Proyek ini menyusun indikator ringkas dari arsip terbuka OpenAQ sekaligus melatih kejujuran membaca cakupan: lokasi stasiun apa saja yang ada, parameter apa yang benar-benar tersedia, dan bagian wilayah mana yang kosong data.",
+      "context": "Pilih satu kota atau satu provinsi sebagai wilayah kajian. Sumber data adalah OpenAQ (openaq.org), platform data terbuka yang mengagregasi pengukuran stasiun pemantau publik dari berbagai sumber pemerintah. Kehadiran parameter (mis. PM2.5, PM10, O3, NO2, SO2, CO) bervariasi antarstasiun dan antarperiode; daftar parameter dicek per stasiun dan tidak diasumsikan sama. Batas administrasi wilayah untuk konteks peta diambil dari GADM (gadm.org). Seluruh angka indikator dihitung dari data yang diunduh sendiri, bukan dikutip dari ringkasan pihak lain.",
+      "question": "Stasiun publik mana saja di wilayah X yang memiliki pengukuran terbuka pada periode yang dipilih, parameter apa yang tersedia di tiap stasiun, dan apa keterbatasan cakupannya bila dibaca sebagai indikator kualitas udara wilayah?",
+      "objectives": [
+        "Menginventarisasi stasiun pemantau publik wilayah pilihan di OpenAQ beserta koordinat, periode data, dan parameter yang tersedia di tiap stasiun",
+        "Mengunduh pengukuran untuk setiap stasiun dan parameter yang benar-benar tersedia, lalu mendokumentasikan tanggal unduhan dan periode data",
+        "Menyusun tabel indikator per stasiun, misalnya rentang nilai terendah dan tertinggi per parameter, yang seluruh angkanya berasal dari data terunduh",
+        "Menilai kualitatif keterbatasan cakupan: jumlah dan sebaran stasiun, parameter yang tidak tersedia di sebagian stasiun, serta periode tanpa data",
+        "Membuat peta sederhana lokasi stasiun terhadap batas administrasi dengan simbologi yang jujur terhadap parameter yang tersedia",
+        "Mendokumentasikan atribusi sumber data serta menuliskan keterbatasan indikator"
+      ],
+      "skills": [
+        "data-mgmt",
+        "data-quality",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "openaq",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS",
+        "Spreadsheet"
+      ],
+      "workflow": [
+        "Telusuri stasiun publik wilayah pilihan di OpenAQ (openaq.org); catat nama, koordinat, periode data, dan daftar parameter per stasiun tanpa mengasumsikan keseragaman antarstasiun",
+        "Unduh pengukuran untuk parameter yang tersedia di tiap stasiun; simpan tanggal unduhan dan sumber data tiap stasiun, lalu catat parameter yang tidak tersedia sebagai kosong, bukan nol",
+        "Bersihkan dan rangkum data di spreadsheet: rentang nilai terendah dan tertinggi per stasiun per parameter beserta jumlah hari teramati",
+        "Buat peta lokasi stasiun di QGIS di atas batas administrasi GADM; simbologi (mis. warna per parameter atau ukuran per rentang nilai) hanya menerapkan parameter yang benar-benar teramati",
+        "Nilai kualitatif cakupan: bagian wilayah tanpa stasiun, parameter yang hilang di banyak stasiun, dan perbedaan periode data antarstasiun yang membatasi perbandingan",
+        "Susun tabel indikator, peta, dan laporan keterbatasan cakupan beserta atribusi sumber sesuai ketentuan penggunaan OpenAQ"
+      ],
+      "methodology": "Inventarisasi stasiun dan statistik deskriptif sederhana per stasiun (rentang nilai, jumlah hari teramati) dari data terunduh, dilanjutkan pemetaan lokasional dan penilaian cakupan kualitatif. Proyek ini bukan interpolasi spasial polutan, bukan pemodelan paparan, dan bukan penyusunan indeks gabungan antarpolutan; fokusnya adalah representasi jujur atas apa yang tersedia dan apa yang tidak.",
+      "limitations": "Cakupan stasiun tidak merata sehingga kawasan tanpa stasiun tidak dapat diinterpretasi; parameter bervariasi antarstasiun sehingga perbandingan antarlokasi hanya sah untuk parameter yang sama-sama teramati; rentang nilai sangat dipengaruhi perbedaan periode dan kelengkapan data antarstasiun; data agregat bergantung pada sumber pemerintah yang dapat berubah, terputus, atau direvisi; indikator titik stasiun tidak mewakili paparan wilayah dan bukan penetapan baku mutu resmi.",
+      "deliverables": [
+        "Tabel inventaris stasiun: koordinat, periode data, dan parameter tersedia per stasiun",
+        "Peta lokasi stasiun dengan konteks batas administrasi dan legenda yang membedakan parameter yang teramati",
+        "Ringkasan indikator rentang pengukuran per stasiun per parameter dari data terunduh",
+        "Laporan penilaian kualitatif cakupan, atribusi sumber, dan keterbatasan"
+      ],
+      "rubric": [
+        {
+          "criterion": "Inventaris stasiun dan parameter terdokumentasi akurat tanpa asumsi keseragaman",
+          "weight": 25
+        },
+        {
+          "criterion": "Indikator dihitung murni dari data terunduh dan sel kosong diperlakukan jujur",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta lokasi stasiun kartografis baik dan jujur terhadap ketersediaan parameter",
+          "weight": 20
+        },
+        {
+          "criterion": "Penilaian keterbatasan cakupan kritis dan berbasis peta",
+          "weight": 20
+        },
+        {
+          "criterion": "Atribusi sumber dan kerapian file",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OpenAQ (openaq.org)",
+        "Batas administrasi GADM (gadm.org)",
+        "Dokumentasi QGIS (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-walkability-osm",
+      "title": "Profil Walkability Kota dari Jaringan Jalan OpenStreetMap",
+      "category": "Urban Geography",
+      "difficulty": "menengah-tinggi",
+      "hours": 14,
+      "problem": "Kata walkability sering dipakai dalam diskusi kota Indonesia tanpa bukti spasial yang jelas, padahal pengukurannya menuntut data trotoar, penetrasi lintasan, dan perilaku pejalan kaki yang jarang tersedia terbuka. Proyek ini membangun profil walkability yang sengaja dibatasi pada satu proksi yang dapat dihitung sendiri: kepadatan jaringan jalan dan simpul per kelurahan dari jaringan jalan OpenStreetMap. Mahasiswa belajar mengekstraksi jaringan, mengklasifikasi kelas jalan, mengagregasi statistik per kelurahan, dan yang terpenting menahan diri dari interpretasi berlebihan: panjang jalan bukan kepadatan trotoar, dan kelengkapan OSM tidak merata antarkota.",
+      "context": "Pilih satu kota yang jaringan jalannya relatif lengkap pada OpenStreetMap. Jaringan jalan diekstraksi dengan kunci highway melalui Overpass Turbo (overpass-turbo.eu) atau dari ekstrak Geofabrik, lalu diklasifikasi menurut kelas jalan (mis. residential, living_street, pedestrian, footway, service, tertiary, secondary) untuk pembacaan kualitatif. Kepadatan simpul dan panjang jalan dihitung per kelurahan dengan algoritma ringkasan QGIS (mis. Statistics by Categories atau Join attributes by location (summary)) atau pendekatan buffer sederhana, dengan batas kelurahan/desa dari GADM (gadm.org) atau sumber kredibel lain. Pembahasan walkability bersifat kualitatif dan eksplisit menyebut keterbatasan proksi; proyek bukan penilaian pejalan kaki resmi.",
+      "question": "Bagaimana kepadatan simpul dan panjang jalan per kelurahan di kota X menurut kelas jalan dari OSM, dan sejauh mana proksi tersebut dapat dibaca sebagai indikasi awal walkability dengan segala keterbatasannya?",
+      "objectives": [
+        "Mengekstraksi jaringan jalan OSM wilayah kota melalui Overpass Turbo (overpass-turbo.eu) atau ekstrak Geofabrik beserta dokumentasi tanggal unduhan dan query yang dipakai",
+        "Mengklasifikasi kelas jalan berdasarkan kunci highway dan mengelompokkannya untuk pembacaan kualitatif jaringan",
+        "Menghitung kepadatan simpul dan panjang jalan per kelurahan (buffer atau dasbor statistik QGIS) dengan seluruh angka berasal dari komputasi proyek sendiri",
+        "Memetakan kepadatan per kelurahan dalam peta choropleth sederhana yang menonjolkan variasi antarwilayah kota",
+        "Menilai kualitatif keterbatasan proksi: panjang jalan bukan kepadatan trotoar, jaringan OSM tidak lengkap merata, dan kepadatan tinggi tidak otomatis berarti ramah pejalan kaki",
+        "Menyusun pembahasan walkability yang jujur terhadap sifat proksi dan batas interpretasinya"
+      ],
+      "skills": [
+        "gis-analysis",
+        "gis-query",
+        "data-quality",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "osm",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS",
+        "Browser"
+      ],
+      "workflow": [
+        "Tentukan area kota dan jalankan query highway=* pada Overpass Turbo (overpass-turbo.eu) atau gunakan ekstrak Geofabrik; ekspor hasil ke GeoJSON/SHP dan catat tanggal unduhan serta query",
+        "Unduh batas kelurahan/desa dari GADM atau sumber kredibel lain, selaraskan CRS ke UTM meter, dan periksa kesesuaian cakupan wilayah",
+        "Klasifikasi kelas jalan dari kunci highway (mis. residential, living_street, pedestrian, footway, service, tertiary, secondary) dan pisahkan lapisan untuk pembacaan kualitatif",
+        "Hitung panjang jalan dan jumlah simpul per kelurahan dengan algoritma ringkasan QGIS (mis. Statistics by Categories atau Join attributes by location (summary)) atau buffer sederhana; normalisasi per luas kelurahan dan pastikan seluruh angka berasal dari komputasi sendiri",
+        "Susun peta choropleth kepadatan per kelurahan lengkap elemen kartografi beserta peta klasifikasi kelas jalan sebagai pendamping",
+        "Nilai kualitatif keterbatasan: keterwakilan trotoar yang tidak tercakup, ketidakmerataan kelengkapan OSM antarbagian kota, dan jalan berkelas utama yang padat lalu lintas justru kurang ramah pejalan kaki"
+      ],
+      "methodology": "Ekstraksi jaringan jalan OSM berbasis kunci highway, klasifikasi kelas jalan, lalu agregasi statistik deskriptif per kelurahan (panjang jalan dan jumlah simpul, dinormalisasi per luas kelurahan) menggunakan algoritma ringkasan QGIS atau buffer sederhana. Proksi ini sengaja tidak diklaim sebagai ukuran walkability sesungguhnya: tidak ada data trotoar, penetrasi jalan pejalan kaki, maupun pemodelan aksesibilitas; hasil dibaca sebagai indikasi awal yang wajib disertai pembahasan keterbatasan kualitatif.",
+      "limitations": "Panjang jalan dan jumlah simpul bukan ukuran trotoar, lebar jalan, kenyamanan, maupun keselamatan pejalan kaki sehingga kepadatan tinggi tidak otomatis berarti walkable; kelengkapan OSM bervariasi antarkota dan antarbagian kota (kawasan lebih padat cenderung lebih lengkap) sehingga perbandingan antarkota menyesatkan; jalan arteri berkelas utama dapat mendorong kepadatan naik justru saat keramahan pejalan kaki turun; batas kelurahan dari GADM digeneralisasi dan dapat berbeda dari batas resmi; proyek bukan penilaian walkability resmi dan tidak menggantikan survei lapangan.",
+      "deliverables": [
+        "Peta choropleth kepadatan simpul dan panjang jalan per kelurahan dengan legenda dan sumber data",
+        "Peta klasifikasi kelas jalan wilayah kota sebagai pendamping pembacaan kualitatif",
+        "Tabel statistik kepadatan per kelurahan dari komputasi sendiri",
+        "Laporan pembahasan kualitatif walkability beserta keterbatasan proksi"
+      ],
+      "rubric": [
+        {
+          "criterion": "Ekstraksi OSM dan klasifikasi kelas jalan benar serta terdokumentasi",
+          "weight": 25
+        },
+        {
+          "criterion": "Perhitungan kepadatan simpul dan panjang jalan per kelurahan benar dan seluruh angka dari komputasi sendiri",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta choropleth dan peta klasifikasi kartografis baik",
+          "weight": 20
+        },
+        {
+          "criterion": "Pembahasan walkability kualitatif dan jujur terhadap sifat proksi",
+          "weight": 20
+        },
+        {
+          "criterion": "Keterbatasan jujur dan dokumentasi rapi",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OpenStreetMap (openstreetmap.org)",
+        "Overpass Turbo (overpass-turbo.eu)",
+        "Batas administrasi GADM (gadm.org)",
+        "Dokumentasi QGIS (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-agri-profile-bps",
+      "title": "Profil Pertanian Kota/Kabupaten dari Statistik BPS",
+      "category": "Agricultural Geography",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Profil pertanian sebuah kota atau kabupaten sering dikutip mahasiswa dari ringkasan pihak lain tanpa mengetahui publikasi asalnya, definisi angkanya, dan tahun datanya. Proyek ini melatih prosedur yang jujur dari hulu ke hilir: statistik pertanian resmi (misalnya luas panen dan produksi per komoditas utama) diunduh langsung dari Badan Pusat Statistik, disusun menjadi tabel dan kartogram, dibandingkan antarkecamatan atau antarkabupaten, lalu dikaitkan secara kualitatif dengan tutupan lahan dari ESA WorldCover. Ketentuan utamanya adalah mengutip angka apa adanya: tidak ada angka yang dikarang, dan jika angka tertentu tidak dapat diakses, mahasiswa menuliskan prosedur unduhannya alih-alih mengisi kolom secara sewenang-wenang.",
+      "context": "Pilih satu kota atau kabupaten dengan aktivitas pertanian menonjol, atau satu provinsi dengan beberapa kabupaten untuk perbandingan antarwilayah. Sumber statistik adalah publikasi pertanian BPS (bps.go.id), misalnya luas panen dan produksi komoditas utama seperti padi dan jagung; API BPS tersedia bagi yang ingin mengotomasi dan tata pakainya dijelaskan pada dokumentasi resmi (webapi.bps.go.id/documentation/), tetapi unduhan manual dari publikasi juga sah. Batas administrasi kecamatan/kabupaten diperoleh dari GADM (gadm.org) atau sumber kredibel lain. Tutupan lahan ESA WorldCover (esa-worldcover.org) dipakai sebagai pembanding visual kualitatif, bukan untuk menghitung ulang statistik. Seluruh angka dikutip apa adanya lengkap dengan publikasi, tahun, dan tanggal unduhan.",
+      "question": "Bagaimana struktur komoditas pertanian wilayah X menurut statistik BPS pada tahun yang dipilih, bagaimana variasinya antarkecamatan atau antarkabupaten, dan sejauh mana pola tersebut dapat dikaitkan secara kualitatif dengan tutupan lahan ESA WorldCover?",
+      "objectives": [
+        "Mengunduh statistik pertanian (luas panen dan produksi per komoditas utama) dari bps.go.id dengan mencatat judul publikasi, tabel, tahun, dan tanggal unduhan",
+        "Menyusun tabel per komoditas per unit wilayah dengan kode wilayah yang konsisten dan angka yang dikutip apa adanya",
+        "Menghitung proporsi komoditas per unit wilayah dari tabel terkumpul sendiri dengan pemisahan jelas antara angka kutipan dan angka hasil hitung",
+        "Menyusun kartogram (peta choropleth) komoditas utama di atas batas administrasi dengan sumber data tercantum",
+        "Membandingkan struktur komoditas antarkecamatan atau antarkabupaten secara deskriptif dan berbasis peta",
+        "Mengaitkan kualitatif pola komoditas dengan kelas tutupan lahan ESA WorldCover dan menuliskan keterbatasan pembacaannya"
+      ],
+      "skills": [
+        "data-mgmt",
+        "data-quality",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "bps",
+        "gadm-id",
+        "copernicus-land"
+      ],
+      "software": [
+        "QGIS",
+        "Spreadsheet"
+      ],
+      "workflow": [
+        "Telusuri publikasi statistik pertanian wilayah pilihan di bps.go.id (misalnya luas panen dan produksi per komoditas utama); catat judul publikasi, tabel, tahun, dan tanggal unduhan; bila mengotomasi, ikuti prosedur resmi pada dokumentasi API BPS (webapi.bps.go.id/documentation/)",
+        "Salin angka apa adanya ke spreadsheet dengan kode wilayah konsisten; sel yang tidak tersedia dibiarkan kosong dengan catatan, bukan ditulis nol; bila angka tertentu tidak dapat diakses, tuliskan prosedur unduhannya alih-alih mengarang",
+        "Hitung proporsi komoditas per unit wilayah dari tabel terkumpul dan tandai mana angka kutipan langsung dan mana hasil hitung sendiri",
+        "Unduh batas administrasi dari GADM atau sumber kredibel lain, lalu gabungkan tabel statistik ke layer batas melalui join berdasarkan kode atau nama wilayah yang cocok",
+        "Susun kartogram choropleth per komoditas utama beserta tabel perbandingan struktur komoditas antarkecamatan atau antarkabupaten",
+        "Tampilkan kelas tutupan lahan ESA WorldCover (esa-worldcover.org) wilayah yang sama, kaitkan kualitatif dengan pola komoditas dominan tanpa menghitung ulang statistik, dan tulis laporan keterbatasan serta atribusi sumber"
+      ],
+      "methodology": "Deskriptif-kualitatif: statistik pertanian resmi BPS dikumpulkan langsung dari publikasinya (atau melalui API mengikuti dokumentasi resmi), disusun ke tabel dengan kode wilayah konsisten, dipetakan menjadi kartogram choropleth, dan dibandingkan antarunit administratif. Kaitan dengan tutupan lahan ESA WorldCover bersifat pembandingan visual kualitatif, bukan korelasi terukur. Proyek bukan pemodelan produksi dan bukan analisis ekonomi kuantitatif; seluruh angka adalah kutipan dari BPS atau hasil hitung langsung dari kutipan tersebut.",
+      "limitations": "Definisi, cakupan, dan unit statistik pertanian BPS bervariasi antarwilayah dan antartahun sehingga perbandingan hanya sah untuk definisi dan tahun yang sama; luas panen dan produksi tidak mencakup seluruh aktivitas pertanian (hortikultura, peternakan, dan perikanan tersedia pada publikasi berbeda); angka statistik resmi dapat direvisi sehingga tanggal unduhan wajib dicatat; kelas tutupan lahan WorldCover bukan data komoditas sehingga kaitannya dengan pola statistik bersifat indikatif visual dan tidak dapat diuji kuantitatif dalam proyek ini; batas GADM digeneralisasi dan kartogram tidak menerangkan kesuburan lahan, kelembagaan, maupun kesejahteraan petani.",
+      "deliverables": [
+        "Tabel statistik pertanian per komoditas per unit wilayah dengan atribusi publikasi, tahun, dan tanggal unduhan",
+        "Kartogram choropleth komoditas utama dengan legenda dan sumber data",
+        "Ringkasan perbandingan struktur komoditas antarkecamatan atau antarkabupaten beserta kaitan kualitatif dengan tutupan lahan WorldCover",
+        "Laporan prosedur unduhan (termasuk angka yang tidak dapat diakses), keterbatasan, dan atribusi sumber"
+      ],
+      "rubric": [
+        {
+          "criterion": "Statistik BPS dikutip apa adanya dengan atribusi publikasi, tahun, dan tanggal unduhan lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Tabel dan kartogram tersusun benar dengan pemisahan jelas antara angka kutipan dan hasil hitung",
+          "weight": 25
+        },
+        {
+          "criterion": "Perbandingan struktur komoditas antarunit deskriptif dan berbasis peta",
+          "weight": 20
+        },
+        {
+          "criterion": "Kaitan kualitatif dengan tutupan lahan WorldCover tepat dan tidak melebih-lebihkan",
+          "weight": 20
+        },
+        {
+          "criterion": "Prosedur unduhan, keterbatasan, dan kerapian file",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "Badan Pusat Statistik (bps.go.id)",
+        "Dokumentasi API BPS (webapi.bps.go.id/documentation/)",
+        "ESA WorldCover (esa-worldcover.org)",
+        "Batas administrasi GADM (gadm.org)"
+      ]
+    },
+    {
+      "id": "proj-idd-village",
+      "title": "Peta Perkembangan Desa dari Indeks Desa Membangun BPS",
+      "category": "Regional Development",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Klasifikasi perkembangan desa sering dikutip mahasiswa dari peta atau infografis pihak lain tanpa mengetahui edisi datanya, definisi indeksnya, dan batas wilayah yang dipakai. Proyek ini melatih prosedur yang jujur dari hulu ke hilir: data Indeks Desa Membangun (IDD) dari publikasi resmi BPS diunduh langsung, disusun menjadi tabel per desa dengan kode wilayah konsisten, dipetakan menjadi kartogram choropleth dengan acuan batas administrasi, dan dibaca secara kualitatif antarwilayah. Mahasiswa belajar memisahkan angka kutipan dari hasil hitung sendiri, mencantumkan atribusi publikasi dan tanggal unduhan, serta menyatakan keterbatasan perbandingan antaredisi.",
+      "context": "Pilih satu kabupaten atau kota dengan banyak desa, atau satu provinsi dengan beberapa kabupaten untuk perbandingan antarwilayah. Sumber data adalah publikasi Indeks Desa Membangun (IDD) Badan Pusat Statistik (bps.go.id) yang mengklasifikasikan perkembangan desa menurut edisi terbitannya; API BPS tersedia bagi yang ingin mengotomasi unduhan mengikuti dokumentasi resmi. Acuan batas administrasi diambil dari GADM (gadm.org) sesuai ketentuan lisensinya atau batas resmi lain yang Anda miliki secara sah. Karena konten hanya boleh memakai angka yang dikutip apa adanya dari publikasi resmi, proyek tidak menetapkan skor sendiri dan tidak mengarang kategori; peta menggambarkan kategori edisi BPS apa adanya dengan simbologi yang menonjolkan perbedaan antarwilayah.",
+      "question": "Bagaimana persebaran kategori perkembangan desa menurut edisi IDD BPS yang dipilih pada wilayah X, bagaimana polanya antarkecamatan, dan faktor keruangan apa yang tampak berkaitan secara kualitatif dengan pola tersebut?",
+      "objectives": [
+        "Mengunduh data Indeks Desa Membangun (IDD) dari publikasi resmi BPS dengan mencatat judul publikasi, edisi, dan tanggal unduhan",
+        "Menyusun tabel per desa dengan kode wilayah yang konsisten dan kategori IDD yang dikutip apa adanya",
+        "Menggabungkan tabel dengan acuan batas administrasi untuk menghasilkan peta choropleth kategori perkembangan desa",
+        "Membaca pola persebaran kategori antarwilayah secara kualitatif dan mengaitkannya dengan kondisi keruangan yang terlihat pada basemap",
+        "Menyatakan keterbatasan edisi, definisi, dan cakupan data serta memisahkan temuan kualitatif dari angka kutipan",
+        "Menyusun produk kartografis yang rapi dengan legenda, sumber data, dan atribusi lengkap"
+      ],
+      "skills": [
+        "data-mgmt",
+        "data-quality",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "bps",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS",
+        "Spreadsheet"
+      ],
+      "workflow": [
+        "Telusuri publikasi Indeks Desa Membangun (IDD) wilayah pilihan di bps.go.id; catat judul publikasi, edisi, dan tanggal unduhan sebelum menyalin data apa pun",
+        "Salin kategori IDD per desa apa adanya ke spreadsheet dengan kode wilayah konsisten; sel yang tidak tersedia dibiarkan kosong dengan catatan, bukan ditulis nol",
+        "Muat acuan batas administrasi dari GADM (gadm-id) atau batas resmi lain, cocokkan tingkat wilayah, dan periksa jumlah desa pada data versus batas",
+        "Gabungkan tabel dengan layer batas pada QGIS melalui penggabungan atribut berbasis kode wilayah dan tangani desa yang tidak cocok dengan catatan eksplisit",
+        "Susun peta choropleth kategori dengan simbologi graduated atau categorical, lengkapi legenda, judul, sumber data, dan atribusi",
+        "Tulis ringkasan pola antarwilayah secara kualitatif tanpa mengarang skor dan jelaskan keterbatasan edisi serta definisi indeks pada catatan akhir"
+      ],
+      "methodology": "Deskriptif-kualitatif: kategori IDD BPS dikumpulkan langsung dari publikasi resminya (atau melalui API mengikuti dokumentasi resmi), disusun ke tabel dengan kode wilayah konsisten, digabungkan ke acuan batas administrasi, dan dipetakan menjadi kartogram choropleth kategori. Analisis antarwilayah dibaca dari peta dan tabel secara deskriptif tanpa skoring tambahan; kaitan dengan kondisi keruangan pada basemap bersifat pembanding kualitatif, bukan pernyataan sebab akibat.",
+      "limitations": "Definisi, edisi, dan metode IDD BPS dapat berubah antartahun sehingga perbandingan hanya sah untuk edisi yang sama dan disebutkan eksplisit; kategori perkembangan desa bukan ukuran kemiskinan maupun kesejahteraan mutlak sehingga interpretasi tidak boleh dilebihkan; cakupan desa pada publikasi dan pada acuan batas dapat berbeda sehingga ketidakcocokan dicatat, bukan diabaikan; batas GADM hanya acuan referensi menurut lisensinya dan bukan batas resmi operasional.",
+      "deliverables": [
+        "Tabel kategori IDD per desa dengan atribusi publikasi, edisi, dan tanggal unduhan",
+        "Peta choropleth kategori perkembangan desa dengan legenda dan sumber data",
+        "Ringkasan pola antarwilayah secara kualitatif beserta catatan keterbatasan edisi dan definisi",
+        "Catatan prosedur unduhan dan penggabungan data yang memungkinkan orang lain mengulang proses"
+      ],
+      "rubric": [
+        {
+          "criterion": "Data IDD BPS dikutip apa adanya dengan atribusi publikasi, edisi, dan tanggal unduhan lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Penggabungan tabel dan batas administrasi benar dengan ketidakcocokan dicatat eksplisit",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta choropleth rapi dengan legenda, sumber data, dan simbologi kategori yang tepat",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi antarwilayah deskriptif, berbasis peta, dan tidak melebih-lebihkan makna kategori",
+          "weight": 20
+        },
+        {
+          "criterion": "Keterbatasan edisi, definisi, dan cakupan dinyatakan jujur",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "Badan Pusat Statistik (bps.go.id)",
+        "Dokumentasi API BPS (webapi.bps.go.id/documentation/)",
+        "Batas administrasi GADM (gadm.org)",
+        "QGIS User Guide: simbologi graduated dan categorical (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-solar-roof",
+      "title": "Potensi Energi Surya Atap Kualitatif dari Tutupan Bangunan OSM",
+      "category": "Urban Geography",
+      "difficulty": "menengah",
+      "hours": 14,
+      "problem": "Pembahasan energi surya atap sering berhenti pada klaim umum tanpa gambaran ruang yang dapat diperiksa ulang dan tanpa kejujuran tentang apa yang sebenarnya dapat dihitung dari data terbuka. Proyek ini melatih batas yang jujur: tutupan bangunan diekstrak dari OpenStreetMap, areal poligon bangunan dihitung pada CRS meter, diperingkat kualitatif per unit administrasi, dan dibandingkan antarwilayah; proyek secara eksplisit tidak menghitung daya listrik, tidak memakai faktor konversi, dan tidak memperkirakan energi karena kebutuhan itu menuntut data orientasi atap, penutupan bayangan, dan aturan pemasangan yang tidak tersedia pada data terbuka.",
+      "context": "Pilih satu kelurahan, kecamatan, atau kota kecil dengan pemetaan bangunan yang relatif lengkap pada OpenStreetMap. Tutupan bangunan diambil melalui Overpass Turbo (overpass-turbo.eu) dengan tag bangunan, wajib menyertakan atribusi dan mematuhi ketentuan ODbL; acuan batas administrasi diambil dari GADM (gadm.org) sesuai lisensinya atau batas resmi lain yang sah. Kelengkapan pemetaan bangunan OSM bervariasi antarwilayah sehingga hasil hanya menggambarkan bangunan yang terpetakan, bukan seluruh bangunan nyata; kesimpulan ditulis kualitatif dengan kelas peringkat yang diturunkan dari data sendiri, misalnya melalui pembagian kuantil, tanpa angka potensi energi apa pun.",
+      "question": "Bagaimana sebaran areal bangunan terpetakan per unit administrasi pada wilayah X, unit wilayah mana yang memiliki tutupan bangunan relatif luas menurut peringkat data sendiri, dan keterbatasan data terbuka apa yang membatasi pembicaraan potensi energi surya atap?",
+      "objectives": [
+        "Mengambil tutupan bangunan dari OpenStreetMap melalui Overpass Turbo dengan atribusi dan kepatuhan ODbL yang lengkap",
+        "Memastikan CRS proyeksi meter dan menghitung areal poligon bangunan pada unit administrasi pilihan",
+        "Meringkas areal bangunan per unit administrasi dan menurunkan kelas peringkat kualitatif dari data sendiri misalnya melalui kuantil",
+        "Menyusun peta choropleth tutupan bangunan dengan legenda yang menyatakan basis data terpetakan",
+        "Menyatakan keterbatasan eksplisit bahwa proyek bukan perhitungan daya maupun energi dan menjelaskan data apa yang dibutuhkan untuk itu",
+        "Menyusun produk kartografis dan laporan yang memungkinkan pemeriksaan ulang oleh orang lain"
+      ],
+      "skills": [
+        "gis-analysis",
+        "gis-query",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-overpass-data"
+      ],
+      "datasets": [
+        "osm",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Rancang kueri Overpass Turbo untuk tutupan bangunan pada wilayah pilihan, unduh, dan catat tanggal unduhan beserta atribusi OpenStreetMap dan ketentuan ODbL",
+        "Muat hasil dan acuan batas administrasi pada QGIS, atur CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs, dan periksa geometri bangunan",
+        "Hitung areal poligon bangunan dan ringkas total areal per unit administrasi menggunakan statistik berbasis wilayah",
+        "Turunkan kelas peringkat kualitatif dari data sendiri, misalnya pembagian kuantil, dan sebutkan aturan pembagiannya agar dapat diperiksa ulang",
+        "Susun peta choropleth kelas tutupan bangunan dengan legenda, sumber data, dan atribusi lengkap",
+        "Tulis interpretasi antarwilayah secara kualitatif dan daftar keterbatasan yang menyatakan bahwa proyek bukan perhitungan daya energi"
+      ],
+      "methodology": "Deskriptif-kualitatif berbasis data terbuka: tutupan bangunan OSM dihitung arealnya pada CRS meter, diringkas per unit administrasi, dan diperangkat menjadi kelas kualitatif dari data sendiri tanpa faktor konversi energi. Perbandingan antarwilayah hanya menggambarkan bangunan yang terpetakan pada OpenStreetMap; proyek tidak memperhitungkan orientasi atap, kemiringan, penutupan bayangan, kepadatan permukiman sesungguhnya, maupun ketentuan pemasangan panel.",
+      "limitations": "Kelengkapan pemetaan bangunan OpenStreetMap bervariasi antarwilayah sehingga wilayah yang kurang terpetakan tampak kecil arealnya padahal bangunan nyatanya banyak, bias yang harus dinyatakan pada setiap peta; areal poligon bukan areal atap yang dapat dipasang panel karena bentuk atap, orientasi, dan bayangan tidak tersedia; proyek tidak menghitung daya maupun energi listrik dan tidak memakai faktor konversi sehingga tidak boleh dikutip sebagai estimasi potensi energi; batas GADM hanya acuan referensi menurut lisensinya.",
+      "deliverables": [
+        "Layer dan tabel areal bangunan per unit administrasi dengan atribusi OpenStreetMap dan tanggal unduhan",
+        "Peta choropleth kelas tutupan bangunan dengan legenda yang menyatakan basis data terpetakan",
+        "Catatan aturan pembagian kelas kualitatif yang memungkinkan pemeriksaan ulang",
+        "Laporan interpretasi kualitatif antarwilayah beserta daftar keterbatasan data terbuka secara eksplisit"
+      ],
+      "rubric": [
+        {
+          "criterion": "Ekstraksi bangunan Overpass benar dengan atribusi OpenStreetMap dan kepatuhan ODbL lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Perhitungan areal pada CRS meter dan ringkasan per unit administrasi benar",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta choropleth rapi dengan kelas yang diturunkan dari data sendiri dan aturannya tertulis",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi antarwilayah deskriptif dan tidak mengklaim potensi energi",
+          "weight": 20
+        },
+        {
+          "criterion": "Keterbatasan kelengkapan pemetaan dan batas perhitungan dinyatakan jujur",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OpenStreetMap: ketentuan atribusi dan lisensi ODbL pada openstreetmap.org/copyright",
+        "Overpass Turbo (overpass-turbo.eu)",
+        "Batas administrasi GADM (gadm.org)",
+        "QGIS User Guide: statistik berbasis wilayah dan simbologi graduated (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-edu-services-osm",
+      "title": "Peta Layanan Pendidikan dari OpenStreetMap",
+      "category": "Accessibility",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Pembicaraan tentang layanan pendidikan sering berhenti pada daftar nama sekolah tanpa gambaran ruang yang dapat diperiksa ulang. Proyek ini melatih gambaran ruang yang jujur dari data terbuka: titik fasilitas pendidikan diekstrak dari OpenStreetMap melalui Overpass Turbo dengan tag amenity=school dan pembandingnya, zona akses berkelas dibangun dengan buffer jarak lurus pada CRS meter, lalu sebaran fasilitas dibandingkan dengan areal permukiman per unit administrasi referensi. Seluruh keluaran bersifat kualitatif dan menuntut kejujuran mutu data: jumlah titik yang terpetakan mengikuti kelengkapan pemetaan OpenStreetMap, bukan jumlah sekolah sesungguhnya, dan buffer bukan rute darat yang dilalui pejalan kaki.",
+      "context": "Pilih satu kecamatan atau kota kecil dengan pemetaan sekolah dan permukiman yang relatif lengkap pada OpenStreetMap. Titik fasilitas diambil melalui Overpass Turbo (overpass-turbo.eu) dengan tag amenity=school beserta pembanding seperti amenity=kindergarten, wajib menyertakan atribusi dan mematuhi ketentuan ODbL; areal permukiman dibaca dari poligon landuse=residential pada data yang sama; acuan batas administrasi diambil dari GADM Indonesia (gadm-id) sesuai ketentuan lisensinya. Konteks statistik pendidikan dari publikasi resmi hanya boleh dikutip apa adanya tanpa mengarang angka.",
+      "question": "Bagaimana sebaran fasilitas pendidikan yang terpetakan relatif terhadap areal permukiman pada wilayah X, unit administrasi mana yang tampak paling jauh dari zona akses fasilitas menurut data terpetakan, dan keterbatasan data terbuka apa yang membatasi pembicaraan layanan pendidikan?",
+      "objectives": [
+        "Mengekstrak titik fasilitas pendidikan dari OpenStreetMap melalui Overpass Turbo dengan tag yang tepat beserta atribusi dan kepatuhan ODbL",
+        "Membangun zona akses berkelas dengan buffer jarak lurus pada CRS meter dan menjelaskan bahwa buffer bukan rute darat",
+        "Membaca areal permukiman dari poligon landuse=residential dan membandingkannya dengan zona akses fasilitas",
+        "Mengagregasi temuan per unit administrasi referensi GADM sesuai ketentuan lisensinya dan menyusun tabel perbandingan",
+        "Menyusun peta kualitatif dengan catatan keterbatasan yang memisahkan kelengkapan pemetaan dari mutu layanan pendidikan"
+      ],
+      "skills": [
+        "gis-query",
+        "gis-analysis",
+        "cartography",
+        "data-quality"
+      ],
+      "prerequisites": [
+        "Lab qgis-overpass-data",
+        "Lab qgis-05-buffer"
+      ],
+      "datasets": [
+        "osm",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Rancang kueri Overpass Turbo untuk amenity=school dan pembandingnya pada wilayah pilihan, unduh, pisahkan per jenis, dan catat tanggal unduhan beserta atribusi",
+        "Muat hasil, poligon permukiman, dan acuan batas administrasi pada QGIS, lalu atur CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs",
+        "Verifikasi sampel titik sekolah terhadap basemap dan catat titik yang bergeser, terduplikasi, atau meragukan sebelum analisis lanjutan",
+        "Bangun buffer berkelas terhadap titik fasilitas dan hitung berapa areal permukiman yang berada di dalam dan di luar zona akses per unit administrasi",
+        "Susun peta kualitatif berlapis berisi titik fasilitas, zona akses, areal permukiman, dan batas administrasi dengan legenda serta atribusi lengkap",
+        "Tulis interpretasi kualitatif per unit administrasi beserta daftar keterbatasan yang menyatakan bahwa proyek bukan penilaian mutu layanan pendidikan"
+      ],
+      "methodology": "Deskriptif-kualitatif berbasis data terbuka: sebaran fasilitas pendidikan yang terpetakan dijadikan basis zona akses berkelas dengan buffer jarak lurus pada CRS meter, kemudian dibandingkan dengan areal permukiman per unit administrasi referensi. Perbandingan hanya menggambarkan fasilitas yang terpetakan pada OpenStreetMap; proyek tidak memperhitungkan jaringan jalan, kapasitas sekolah, kepadatan murid, maupun jadwal layanan sehingga tidak boleh dikutip sebagai penilaian pemerataan layanan.",
+      "limitations": "Kelengkapan pemetaan sekolah pada OpenStreetMap bervariasi antarwilayah sehingga wilayah yang kurang terpetakan tampak tanpa fasilitas padahal nyatanya ada, bias yang wajib dinyatakan pada setiap keluaran; buffer merupakan jarak lurus euclidiana, bukan rute darat maupun waktu tempuh pejalan kaki; areal permukiman landuse=residential mengikuti pemetaan komunitas dan bisa tidak lengkap; jumlah fasilitas terpetakan bukan indikator mutu, kapasitas, maupun akreditasi sekolah; batas GADM hanya acuan referensi menurut ketentuan lisensinya dan bukan batas resmi penataan ruang.",
+      "deliverables": [
+        "Layer dan tabel titik fasilitas pendidikan per jenis dengan atribusi OpenStreetMap dan tanggal unduhan",
+        "Peta kualitatif zona akses berkelas lawan areal permukiman dengan legenda, sumber data, dan atribusi lengkap",
+        "Tabel agregasi per unit administrasi referensi dengan catatan cara perhitungan agar dapat diperiksa ulang",
+        "Laporan interpretasi kualitatif beserta daftar keterbatasan data terbuka yang eksplisit"
+      ],
+      "rubric": [
+        {
+          "criterion": "Ekstraksi titik Overpass benar dengan atribusi OpenStreetMap dan kepatuhan ODbL lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Buffer berkelas pada CRS meter dan pemisahan jelas antara jarak lurus dengan rute darat",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta kualitatif rapi dengan legenda, sumber data, dan atribusi lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi antarunit administrasi deskriptif dan tidak mengklaim mutu layanan",
+          "weight": 20
+        },
+        {
+          "criterion": "Daftar keterbatasan data terbuka eksplisit dan jujur",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "OpenStreetMap: ketentuan atribusi dan lisensi ODbL pada openstreetmap.org/copyright",
+        "Overpass Turbo (overpass-turbo.eu)",
+        "Batas administrasi GADM (gadm.org)",
+        "QGIS User Guide: algoritma Buffer dan statistik berbasis wilayah (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-coastal-landcover",
+      "title": "Profil Pesisir Tutupan Lahan dari Copernicus Land",
+      "category": "Environmental Geography",
+      "difficulty": "menengah",
+      "hours": 14,
+      "problem": "Pembahasan pesisir sering menggabungkan topik berbeda tanpa dasar data yang dapat diperiksa ulang. Proyek ini melatih pembacaan produk tutupan lahan global secara kualitatif pada strip pesisir: kelas tutupan dari produk ESA WorldCover pada Copernicus Land Monitoring (copernicus-land) dipotong pada wilayah pesisir pilihan, proporsi kelas seperti hutan, sawah, kawasan terbangun, bakau, air tetap, dan lahan basah dibaca sebagai gambaran profil pesisir, lalu dibandingkan antarunit administrasi referensi. Fokusnya adalah kemampuan membaca kelas data global dengan jujur: piksel 10 m tidak menangkap detail lokal, batas kelas berasal dari klasifikasi otomatis yang bisa keliru, dan profil ini bukan penetapan garis pantai resmi.",
+      "context": "Pilih satu strip pesisir seperti pesisir utara satu kabupaten atau tepian satu pulau kecil dengan wilayah darat yang jelas terbaca. Data tutupan lahan diambil dari produk ESA WorldCover pada Copernicus Land Monitoring (copernicus-land) dengan atribusi ESA/Copernicus; acuan batas administrasi diambil dari GADM Indonesia (gadm-id) sesuai ketentuan lisensinya; basemap OpenStreetMap (openstreetmap.org) dipakai sebagai pembanding visual dengan atribusi dan kepatuhan ODbL. Daftar kelas lengkap dan tahun produk dirujuk pada portal resmi esa-worldcover.org.",
+      "question": "Bagaimana komposisi kelas tutupan lahan pada strip pesisir X menurut produk WorldCover, unit administrasi mana yang didominasi kelas bakau atau sawah atau kawasan terbangun menurut data tersebut, dan keterbatasan apa yang membatasi pembacaan profil pesisir dari produk global 10 m?",
+      "objectives": [
+        "Mengunduh tile ESA WorldCover pada wilayah pesisir pilihan dari Copernicus Land Monitoring dengan atribusi ESA/Copernicus yang benar",
+        "Memotong raster tutupan lahan pada strip pesisir dan membaca legenda kelas produk secara resmi dari portalnya",
+        "Menghitung komposisi kelas per unit administrasi referensi GADM pada CRS meter dan menyusun tabel profil kualitatif",
+        "Membandingkan profil antarunit administrasi dan menandai dominasi kelas seperti bakau, sawah, atau kawasan terbangun sesuai data",
+        "Menyusun peta profil pesisir dengan catatan keterbatasan produk global 10 m yang jelas dan jujur"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-10-raster-intro",
+        "Lab qgis-04-crs"
+      ],
+      "datasets": [
+        "copernicus-land",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Tetapkan strip pesisir pilihan dan muat acuan batas administrasi GADM pada QGIS dengan CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs",
+        "Unduh tile ESA WorldCover wilayah pilihan dari portal Copernicus Land Monitoring, catat tahun produk dan atribusi ESA/Copernicus, lalu muat raster pada QGIS",
+        "Baca legenda resmi kelas WorldCover dari portal esa-worldcover.org dan buat tabel padanan warna agar peta mudah dibaca",
+        "Potong raster pada strip pesisir dan hitung komposisi kelas per unit administrasi menggunakan statistik berbasis wilayah pada CRS meter",
+        "Susun peta profil kelas tutupan dengan legenda resmi dan tabel perbandingan antarunit administrasi",
+        "Tulis interpretasi kualitatif komposisi pesisir beserta daftar keterbatasan yang menyatakan bahwa proyek bukan penetapan garis pantai resmi"
+      ],
+      "methodology": "Deskriptif-kualitatif berbasis produk terbuka: kelas tutupan lahan ESA WorldCover dihitung komposisinya per unit administrasi referensi pada CRS meter dan dibaca sebagai profil pesisir tanpa mengubah kelas maupun mengarang angka resmi. Perbandingan antarwilayah hanya menggambarkan hasil klasifikasi otomatis produk global; proyek tidak memvalidasi kelas dengan survei lapangan, tidak menetapkan garis pantai, dan tidak memperhitungkan dinamika musiman sehingga tidak boleh dikutip sebagai data pantauan resmi.",
+      "limitations": "Resolusi 10 m tidak menangkap fitur pesisir kecil seperti tambak sempit atau petak sawah tepian sehingga komposisi kelas pada wilayah bercampur bisa menyimpang dari kondisi nyata; klasifikasi otomatis dapat keliru pada kawasan bercampur dan awan sehingga verifikasi sampel terhadap basemap diperlukan dan tetap tidak menggantikan verifikasi lapangan; batas unit administrasi GADM hanya acuan referensi menurut lisensinya dan bukan batas resmi penataan ruang; produk mewakili tahun terbitnya dan bukan kondisi mutakhir; proyek tidak menetapkan garis pantai resmi dan tidak menghitung perubahan antartahun.",
+      "deliverables": [
+        "Raster WorldCover terpotong strip pesisir beserta atribusi ESA/Copernicus dan tahun produk",
+        "Tabel komposisi kelas per unit administrasi referensi dengan catatan cara perhitungan agar dapat diperiksa ulang",
+        "Peta profil kelas tutupan dengan legenda resmi WorldCover, sumber data, dan atribusi lengkap",
+        "Laporan interpretasi kualitatif antarunit administrasi beserta daftar keterbatasan produk global yang eksplisit"
+      ],
+      "rubric": [
+        {
+          "criterion": "Unduhan dan pemotongan raster WorldCover benar dengan atribusi ESA/Copernicus lengkap",
+          "weight": 25
+        },
+        {
+          "criterion": "Komposisi kelas per unit administrasi pada CRS meter dihitung transparan dan dapat diperiksa ulang",
+          "weight": 25
+        },
+        {
+          "criterion": "Peta profil rapi dengan legenda resmi WorldCover dan atribusi lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Interpretasi antarunit administrasi deskriptif dan tidak mengklaim data pantauan resmi",
+          "weight": 20
+        },
+        {
+          "criterion": "Daftar keterbatasan produk global 10 m eksplisit dan jujur",
+          "weight": 10
+        }
+      ],
+      "references": [
+        "ESA WorldCover dan legenda kelas resmi (esa-worldcover.org)",
+        "Copernicus Land Monitoring (copernicus-land pada katalog dataset Terra OS)",
+        "Batas administrasi GADM (gadm.org)",
+        "QGIS User Guide: statistik berbasis wilayah dan simbologi kategoris (docs.qgis.org)"
+      ]
+    },
+    {
+      "id": "proj-pasar-keterjangkauan",
+      "title": "Keterjangkauan Pasar Tradisional dari Data OSM",
+      "category": "Accessibility",
+      "difficulty": "menengah",
+      "hours": 12,
+      "problem": "Perencanaan layanan pasar sering dibicarakan tanpa peta yang dapat diperiksa ulang: siapa yang berdekatan dengan pasar dan wilayah mana yang tampak jauh dari pasar mana pun. Proyek ini melatih pembacaan keterjangkauan secara kualitatif: titik pasar tradisional diidentifikasi dari tag amenity=marketplace pada data OpenStreetMap (osm) untuk satu kota kecil pilihan, jarak peruntukan dibaca melalui zona penyangga dengan ambang yang dinyatakan jujur sebagai asumsi metode bukan standar resmi, lalu unit administrasi referensi dikategorikan berdasarkan keberadaan pasar di dalam zona tersebut. Fokusnya adalah kejujuran pembacaan: proyek tidak memiliki data perjalanan sungguhan, tidak mengukur waktu tempuh, dan tidak menetapkan status layanan resmi apa pun.",
+      "context": "Pilih satu kota kecil atau satu kota besar yang dibatasi hanya pada beberapa kecamatan agar pemeriksaan manual masih mungkin. Titik pasar diambil dari ekspor Overpass Turbo (overpass-turbo.eu) atas data OpenStreetMap dengan tag amenity=marketplace dan wajib menyertakan atribusi serta mematuhi ODbL; acuan batas administrasi diambil dari GADM Indonesia (gadm-id) sesuai ketentuan lisensinya; basemap OpenStreetMap (openstreetmap.org) dipakai sebagai pembanding visual. Pasar pada OpenStreetMap bergantung kelengkapan pemetaan komunitas sehingga pasar yang belum dipetakan tidak akan muncul; kondisi ini harus dicatat sebagai keterbatasan, bukan dianggap pasar tidak ada.",
+      "question": "Unit administrasi mana pada kota pilihan yang terletak dekat atau jauh dari titik pasar menurut zona penyangga dengan ambang asumsi metode, seberapa besar kesenjangan cakupan antarkecamatan yang terbaca dari peta, dan keterbatasan apa yang membatasi pembacaan keterjangkauan dari data titik OSM tanpa data perjalanan sungguhan?",
+      "objectives": [
+        "Mengekstrak titik amenity=marketplace untuk wilayah pilihan dari Overpass Turbo atas data OpenStreetMap dengan atribusi dan kepatuhan ODbL",
+        "Memuat acuan batas administrasi GADM pada CRS meter dan menyelaraskan cakupan dengan titik pasar",
+        "Membangun zona penyangga dengan ambang jarak yang dinyatakan eksplisit sebagai asumsi metode bukan standar resmi",
+        "Mengategorikan unit administrasi berdasarkan keberadaan pasar di dalam zona dan menyusun tabel pembacaan kualitatif",
+        "Menyusun peta keterjangkauan dengan atribusi lengkap dan daftar keterbatasan yang menyatakan proyek bukan penetapan wilayah layanan resmi"
+      ],
+      "skills": [
+        "gis-query",
+        "gis-analysis",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-05-buffer",
+        "Lab qgis-08-attributes"
+      ],
+      "datasets": [
+        "osm",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Tetapkan wilayah studi pilihan dan muat batas administrasi GADM pada QGIS dengan CRS proyeksi meter sebagaimana dipraktikkan pada lab qgis-04-crs",
+        "Buat kueri Overpass Turbo untuk tag amenity=marketplace pada wilayah studi, ekspor GeoJSON, catat tanggal ekspor dan sumber atribusi OpenStreetMap, lalu muat titik pasar pada QGIS",
+        "Periksa titik pasar satu per satu terhadap basemap dan daftar penamaan lokal untuk membuang duplikat atau tag yang keliru, serta catat pasar yang Anda ketahui ada namun belum dipetakan sebagai keterbatasan kelengkapan data",
+        "Bangun zona penyangga pada titik pasar dengan ambang jarak meter yang Anda nyatakan sebagai asumsi metode, buat dua tingkat zona misalnya dekat dan menengah, dan tuliskan alasannya pada catatan metode",
+        "Potong zona pada batas administrasi, kategorikan tiap unit administrasi berdasarkan keberadaan pasar di dalam zona dekat atau menengah, lalu susun tabel pembacaan per kecamatan",
+        "Susun peta keterjangkauan dengan simbologi kategoris, legenda yang menyebut ambang asumsi, atribusi OpenStreetMap dan GADM, serta satu paragraf interpretasi kualitatif beserta daftar keterbatasan eksplisit"
+      ],
+      "methodology": "Deskriptif-kualitatif berbasis data komunitas terbuka: titik pasar dari tag amenity=marketplace pada OpenStreetMap dibaca terhadap zona penyangga dengan ambang jarak yang dinyatakan terbuka sebagai asumsi metode dan unit administrasi dikategorikan dari keberadaan pasar di dalam zona. Proyek tidak memiliki data perjalanan sungguhan sehingga tidak menghitung waktu tempuh, tidak melakukan analisis jaringan, tidak menetapkan wilayah layanan resmi, dan tidak mengklaim kelengkapan data pasar; pembacaan hanya menggambarkan kedekatan geometris dari titik yang telah dipetakan komunitas.",
+      "limitations": "Kelengkapan data OpenStreetMap tidak seragam sehingga pasar yang belum dipetakan tidak muncul dan kategori jauh bisa keliru bagi wilayah yang pasar riilnya belum terdata; ambang zona penyangga adalah asumsi metode bukan standar keterjangkauan resmi dan tidak mempertimbangkan kondisi jalan, kemacetan, medan, maupun moda; analisis menggunakan jarak euclidean bukan jarak sepanjang jaringan jalan sehingga zona tidak menggambarkan rute perjalanan nyata; batas unit administrasi GADM hanya acuan referensi menurut lisensinya dan bukan batas resmi penataan ruang; proyek tidak menetapkan status pasar, tidak menilai kelayakan pasar baru, dan hasilnya tidak boleh dikutip sebagai penunjukan wilayah layanan resmi.",
+      "deliverables": [
+        "Berkas titik pasar hasil ekspor Overpass Turbo beserta catatan tanggal ekspor, atribusi OpenStreetMap, dan hasil pemeriksaan duplikat",
+        "Tabel kategorisasi unit administrasi berdasarkan zona penyangga dengan penjelasan ambang asumsi metode agar dapat diperiksa ulang",
+        "Peta keterjangkauan kualitatif dengan simbologi kategoris, legenda, atribusi OpenStreetMap dan GADM yang lengkap",
+        "Laporan interpretasi antarkecamatan beserta daftar keterbatasan kelengkapan data dan asumsi metode yang eksplisit"
+      ],
+      "rubric": [
+        {
+          "criterion": "Ekstraksi titik amenity=marketplace benar dengan atribusi OpenStreetMap dan pemeriksaan duplikat terdokumentasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Zona penyangga dibangun pada CRS meter dengan ambang yang dinyatakan eksplisit sebagai asumsi metode",
+          "weight": 20
+        },
+        {
+          "criterion": "Kategorisasi unit administrasi transparan dan dapat diperiksa ulang dari tabel",
+          "weight": 20
+        },
+        {
+          "criterion": "Peta rapi dengan legenda yang menyebut ambang asumsi dan atribusi lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Daftar keterbatasan kelengkapan data OSM dan jarak euclidean eksplisit dan jujur",
+          "weight": 20
+        }
+      ],
+      "references": [
+        "OpenStreetMap: tag amenity=marketplace pada wiki resmi OSM (wiki.openstreetmap.org)",
+        "Overpass Turbo untuk ekspor data OpenStreetMap (overpass-turbo.eu)",
+        "OpenStreetMap: ketentuan atribusi dan lisensi ODbL pada openstreetmap.org/copyright",
+        "Batas administrasi GADM (gadm.org)"
+      ]
+    },
+    {
+      "id": "proj-lereng-demnas",
+      "title": "Profil Kemiringan Lereng dari DEMNAS",
+      "category": "Environmental Geography",
+      "difficulty": "menengah",
+      "hours": 14,
+      "problem": "Pembacaan lahan miring sering melompat langsung ke klaim rawan tanpa dasar yang dapat diperiksa ulang. Proyek ini melatih pembuatan profil kemiringan secara kualitatif: DEM nasional DEMNAS dari portal tanahair (big-demnas) dipotong pada satu wilayah pilihan, kemiringan dihitung dari DEM pada CRS meter, kelas kemiringan dibentuk dengan ambang yang dinyatakan jujur sebagai asumsi pembacaan bukan klasifikasi resmi, lalu proporsi kelas dibaca per unit administrasi referensi. Fokusnya adalah disiplin kualitatif: DEMNAS punya resolusi dan keterbatasan presisi tersendiri, klasifikasi ambang bukan penetapan resmi, dan profil ini tidak boleh dikutip sebagai zonasi rawan gerakan tanah maupun dasar rekayasa.",
+      "context": "Pilih satu wilayah berkontur bervariasi seperti satu kecamatan yang memuat dataran sekaligus lereng agar kelas kemiringan terbaca bermakna. DEM diambil dari DEMNAS melalui portal tanahair.indonesia.go.id/demnas dengan atribusi BADAN INFORMASI GEOSPASIAL; acuan batas administrasi diambil dari GADM Indonesia (gadm-id) sesuai ketentuan lisensinya; basemap OpenStreetMap (openstreetmap.org) dipakai sebagai pembanding visual. Algoritma Slope tersedia pada kelompok Raster terrain analysis di QGIS dan parameter perhitungannya dirujuk pada dokumentasi resmi QGIS.",
+      "question": "Bagaimana komposisi kelas kemiringan pada wilayah pilihan menurut DEMNAS dengan ambang pembacaan yang dinyatakan, unit administrasi referensi mana yang dominan lereng curam atau dataran menurut perhitungan tersebut, dan keterbatasan apa yang membatasi profil kemiringan dari DEM nasional agar tidak dikutip sebagai zonasi resmi?",
+      "objectives": [
+        "Mengunduh DEMNAS wilayah pilihan dari portal tanahair dengan atribusi BADAN INFORMASI GEOSPASIAL yang benar",
+        "Memuat DEM dan batas administrasi referensi pada CRS proyeksi meter dan memastikan keduanya selaras cakupan",
+        "Menghitung kemiringan dengan algoritma Slope pada Raster terrain analysis QGIS sesuai dokumentasi resmi",
+        "Membentuk kelas kemiringan dengan ambang yang dinyatakan eksplisit sebagai asumsi pembacaan dan menghitung proporsi kelas per unit administrasi",
+        "Menyusun peta profil kemiringan dengan atribusi lengkap dan daftar keterbatasan yang menyatakan proyek bukan zonasi rawan resmi"
+      ],
+      "skills": [
+        "remote-sensing",
+        "gis-analysis",
+        "cartography"
+      ],
+      "prerequisites": [
+        "Lab qgis-07-dem",
+        "Lab qgis-04-crs"
+      ],
+      "datasets": [
+        "big-demnas",
+        "gadm-id"
+      ],
+      "software": [
+        "QGIS"
+      ],
+      "workflow": [
+        "Unduh tile DEMNAS wilayah pilihan dari portal tanahair.indonesia.go.id/demnas dan catat resolusi produk serta atribusi BADAN INFORMASI GEOSPASIAL",
+        "Muat DEMNAS dan batas administrasi GADM pada QGIS, potong DEM pada batas wilayah studi, lalu reproyeksikan ke CRS meter sebagaimana dipraktikkan pada lab qgis-04-crs karena kemiringan membutuhkan satuan horizontal dan vertikal yang selaras",
+        "Hitung kemiringan dengan algoritma Slope pada kelompok Raster terrain analysis Processing Toolbox sesuai parameter dokumentasi resmi QGIS dan periksa rentang nilai hasil pada panel Information",
+        "Bentuk kelas kemiringan dengan ambang yang Anda nyatakan sebagai asumsi pembacaan misalnya datar, landai, dan curam, tuliskan alasan tiap ambang pada catatan metode, dan jangan menautkannya dengan regulasi resmi apa pun",
+        "Hitung proporsi luas tiap kelas kemiringan per unit administrasi pada CRS meter dengan statistik berbasis wilayah dan susun tabel profil per desa atau kecamatan",
+        "Susun peta profil kemiringan dengan legenda kelas dan atribusi lengkap lalu tutup laporan dengan interpretasi kualitatif antarunit administrasi serta daftar keterbatasan DEM dan metode secara eksplisit"
+      ],
+      "methodology": "Deskriptif-kualitatif berbasis DEM nasional terbuka: kemiringan dihitung dari DEMNAS pada CRS meter dengan algoritma Slope QGIS, diklasifikasi dengan ambang yang dinyatakan terbuka sebagai asumsi pembacaan, dan proporsi kelas dibaca per unit administrasi referensi tanpa mengarang angka resmi. Proyek tidak memvalidasi kemiringan dengan pengukuran lapangan, tidak mengaitkan kelas dengan bahaya apa pun, tidak menetapkan zonasi rawan gerakan tanah, dan hasilnya tidak boleh dikutip sebagai dasar rekayasa maupun dokumen penataan ruang.",
+      "limitations": "Resolusi DEMNAS membatasi detail bentuk lahan kecil sehingga lereng pada fitur sempit seperti tanggul atau galian bisa tidak terwakili; reproyeksi dan resampling DEM dapat mengubah nilai kemiringan sel dan harus dicatat sebagai bagian metode; ambang kelas kemiringan adalah asumsi pembacaan yang ditetapkan peneliti bukan klasifikasi resmi dan pilihan ambang berbeda akan menghasilkan profil berbeda; batas unit administrasi GADM hanya acuan referensi menurut lisensinya dan bukan batas resmi penataan ruang; produk mewakili periode perekaman DEMNAS dan bukan kondisi mutakhir; proyek tidak menghitung stabilitas lereng, tidak menilai bahaya, dan hasilnya tidak boleh dikutip sebagai zonasi rawan gerakan tanah resmi.",
+      "deliverables": [
+        "DEMNAS terpotong wilayah studi beserta atribusi BADAN INFORMASI GEOSPASIAL dan catatan resolusi serta proses reproyeksi",
+        "Raster kemiringan hasil algoritma Slope dengan rentang nilai yang terverifikasi pada panel Information",
+        "Tabel proporsi kelas kemiringan per unit administrasi referensi dengan penjelasan ambang asumsi agar dapat diperiksa ulang",
+        "Peta profil kemiringan dengan legenda kelas dan atribusi lengkap beserta laporan interpretasi kualitatif dan daftar keterbatasan eksplisit"
+      ],
+      "rubric": [
+        {
+          "criterion": "Unduhan dan pemotongan DEMNAS benar dengan atribusi BADAN INFORMASI GEOSPASIAL lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Perhitungan kemiringan pada CRS meter sesuai dokumentasi algoritma Slope dan rentang nilai terverifikasi",
+          "weight": 20
+        },
+        {
+          "criterion": "Klasifikasi ambang dinyatakan eksplisit sebagai asumsi pembacaan dan proporsi per unit administrasi dapat diperiksa ulang",
+          "weight": 20
+        },
+        {
+          "criterion": "Peta profil rapi dengan legenda kelas dan atribusi lengkap",
+          "weight": 20
+        },
+        {
+          "criterion": "Daftar keterbatasan DEM dan metode eksplisit dengan penegasan bukan zonasi resmi",
+          "weight": 20
+        }
+      ],
+      "references": [
+        "DEMNAS BADAN INFORMASI GEOSPASIAL melalui portal tanahair.indonesia.go.id/demnas dengan atribusi wajib",
+        "QGIS User Manual: algoritma Slope pada kelompok Raster terrain analysis (docs.qgis.org)",
+        "Batas administrasi GADM (gadm.org)",
+        "OpenStreetMap: ketentuan atribusi dan lisensi ODbL pada openstreetmap.org/copyright"
+      ]
+    }
+  ]
+}

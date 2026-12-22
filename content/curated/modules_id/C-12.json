@@ -1,0 +1,478 @@
+{
+  "code": "C-12",
+  "title": "Transportation Geography",
+  "nameId": "Geografi Transportasi",
+  "division": "Human Geography",
+  "divisionId": "Geografi Manusia",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 5-6",
+  "credits": "2-3 SKS",
+  "descriptionId": "Geografi Transportasi mengkaji jaringan, arus, dan peran transportasi dalam membentuk ruang. Mata kuliah ini membahas moda dan sistem transportasi, analisis jaringan berbasis graf dengan ukuran konektivitas dan aksesibilitas, biaya transportasi dan distance decay, model gravitasi dan interaksi spasial, serta interaksi transportasi dengan penggunaan lahan. Transportasi perkotaan dikaji melalui kemacetan, pengembangan angkutan publik, dan paratransit di kota Indonesia, sementara topik antarpulau mencakup pelayaran Pelni, sistem feri, dan program Tol Laut untuk konektivitas kepulauan. Studi koridor (Sumatra, Jawa, Trans-Sulawesi), logistik dan freight, metode perencanaan, serta transportasi berkelanjutan menutup perkuliahan. Praktikum menggunakan data jaringan Indonesia yang nyata untuk melatih analisis jaringan dan penilaian infrastruktur.",
+  "deepIntroduction": "Transportasi adalah tulang punggung interaksi spasial: ia menentukan seberapa mudah orang, barang, dan informasi menjangkau lokasi, dan karenanya menentukan nilai lahan, pola permukiman, dan daya saing wilayah. Geografi transportasi memandang sistem transportasi sebagai jaringan yang terdiri atas simpul (nodes), ruas (links), dan arus (flows), lalu mengukurnya dengan indeks konektivitas dan aksesibilitas. Konsep dasar seperti distance decay dan friction of distance menjelaskan mengapa interaksi melemah seiring jarak, sementara model gravitasi memperkirakan besarnya aliran antarwilayah. Pada skala perkotaan, transportasi dan penggunaan lahan berinteraksi dua arah: aksesibilitas membentuk harga lahan dan kepadatan, sementara tata lahan memunculkan permintaan perjalanan baru termasuk induced demand.\n\nKonteks Indonesia membuat kajian ini khas dan mendesak. Sebagai negara kepulauan dengan lebih dari 17.000 pulau, konektivitas antarpulau menjadi persoalan sentral yang dijawab oleh jaringan Pelni, sistem feri, kebijakan Tol Laut, dan konektivitas udara. Di kota, dominasi sepeda motor, sistem angkot paratransit, serta pengembangan TransJakarta, MRT, dan LRT menuntut analisis jaringan dan perencanaan transportasi publik yang membumi. Studi koridor Sumatra, Jawa, dan Trans-Sulawesi, ditambah isu logistik, pelabuhan hub, dan dry port seperti Cikarang, menghubungkan analisis jaringan dengan geografi freight. Mata kuliah ini menuntut keterampilan kuantitatif (indeks graf, model gravitasi, jalur terpendek) sekaligus kepekaan perencanaan (appraisal proyek, kesetaraan akses, emisi).",
+  "objectivesId": [
+    "Mengkarakterisasi moda, jaringan, dan terminal transportasi",
+    "Menghitung indeks konektivitas dan aksesibilitas jaringan",
+    "Menerapkan model gravitasi dan interaksi spasial",
+    "Menganalisis transportasi perkotaan dan konektivitas antarpulau",
+    "Mengevaluasi perencanaan koridor dan transportasi berkelanjutan"
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi",
+    "Statistika Dasar"
+  ],
+  "conceptsId": [
+    {
+      "term": "Aksesibilitas",
+      "en": "Accessibility",
+      "def": "Kemudahan suatu lokasi dijangkau dari lokasi lain melalui jaringan transportasi, biasanya diukur sebagai peluang atau biaya perjalanan rata-rata."
+    },
+    {
+      "term": "Indeks konektivitas",
+      "en": "Connectivity index",
+      "def": "Ukuran tingkat keterhubungan jaringan seperti indeks alpha, beta, dan gamma yang membandingkan jumlah ruas aktual dengan kemungkinan maksimum."
+    },
+    {
+      "term": "Model gravitasi",
+      "en": "Gravity model",
+      "def": "Model interaksi spasial yang memperkirakan aliran antarwilayah berbanding lurus dengan bobot kedua wilayah dan berbanding terbalik dengan jaraknya."
+    },
+    {
+      "term": "Distance decay",
+      "en": "Distance decay",
+      "def": "Penurunan intensitas interaksi atau permintaan secara eksponensial seiring bertambahnya jarak antarlokasi."
+    },
+    {
+      "term": "Friction of distance",
+      "en": "Friction of distance",
+      "def": "Hambatan yang ditimbulkan jarak dalam bentuk waktu, biaya, dan tenaga yang harus dikeluarkan untuk menjangkau suatu lokasi."
+    },
+    {
+      "term": "Hub-and-spoke",
+      "en": "Hub-and-spoke",
+      "def": "Struktur jaringan yang memusatkan arus pada simpul hub untuk meningkatkan pemuatan, dengan cabang spoke mendistribusikan ke destinasi kecil."
+    },
+    {
+      "term": "Transshipment",
+      "en": "Transshipment",
+      "def": "Pemindahan muatan dari satu moda atau kapal ke moda atau kapal lain di terminal antara untuk melanjutkan perjalanan."
+    },
+    {
+      "term": "Tol Laut",
+      "en": "Tol Laut programme",
+      "def": "Program pelayaran terjadwal pemerintah Indonesia yang menghubungkan pelabuhan utama dengan pelabuhan pinggiran agar harga barang di daerah timur turun."
+    },
+    {
+      "term": "Pengembangan berorientasi transit",
+      "en": "Transit-oriented development (TOD)",
+      "def": "Pola pengembangan kawasan berkepadatan tinggi dengan fungsi campuran di sekitar stasiun transit agar perjalanan berbasis mobil pribadi berkurang."
+    },
+    {
+      "term": "Paratransit",
+      "en": "Paratransit",
+      "def": "Angkutan publik fleksibel milik swasta seperti angkot dan ojek yang mengisi celah jaringan resmi dengan rute dan tarif yang bersifat informal."
+    }
+  ],
+  "theoriesId": [
+    "Model Taaffe-Morrill-Gould: jaringan transportasi berkembang melalui tahapan dari garis pantai terpencar, jalur penghubung pedalaman, hingga lengkung prioritas dan dominasi koridor utama.",
+    "Model gravitasi dan potensial: aliran antarwilayah dipatok oleh massa ekonomi kedua pihak dan diredam hambatan jarak, berguna untuk estimasi permintaan perjalanan.",
+    "Gradien biaya transportasi von Thunen: penggunaan lahan pertanian berpilin mengikuti biaya angkut menuju pasar pusat, fondasi pemahaman hubungan jarak dan nilai lahan.",
+    "Teori interaksi spasial (Ullman): aliran muncul dari komplementaritas, kesempatan intervensi (intervening opportunity), dan transferabilitas antardua wilayah.",
+    "Model break-of-bulk dan lokasi terminal: kota tumbuh di titik pergantian moda karena aktivitas penyimpanan, distribusi, dan pengolahan terkonsentrasi di sana."
+  ],
+  "applicationsId": [
+    "Peta aksesibilitas untuk penetapan prioritas pembangunan infrastruktur",
+    "Perancangan ulang jaringan transportasi publik perkotaan",
+    "Analisis hinterland pelabuhan dan hierarki hub",
+    "Penilaian biaya logistik dan efisiensi rantai pasok regional"
+  ],
+  "indonesiaExamples": [
+    {
+      "title": "Jaringan Tol Laut untuk konektivitas kepulauan",
+      "location": "Pelabuhan utama dari Sumatra hingga Papua, terutama kawasan timur Indonesia",
+      "detail": "Program Tol Laut menyelenggarakan pelayaran terjadwal dari pelabuhan hub seperti Tanjung Priok ke pelabuhan pinggiran di kawasan timur Indonesia agar harga sembako dan BBM turun mendekati harga Jawa. Skema ini memakai prinsip hub-and-spoke dengan trunk-and-feeder, meniru konsep tol darat dalam bentuk pelayaran. Kasus ini contoh nyata kebijakan konektivitas antarpulau berbasis jaringan."
+    },
+    {
+      "title": "Integrasi TransJakarta, MRT, dan LRT di Jakarta",
+      "location": "Jakarta dan aglomerasi Jabodetabek",
+      "detail": "Jakarta mengembangkan bus rapid transit TransJakarta dengan jalur eksklusif, lalu menambah MRT Fase satu antara Lebak Bulus dan Bundaran HI yang beroperasi sejak 2019 serta LRT Jabodebek yang mulai beroperasi 2023. Integrasi tarif dan halte bertujuan menyatukan moda agar penumpang berpindah mudah. Kasus ini menampilkan interaksi moda, TOD di kawasan stasiun, dan persaingan dengan paratransit."
+    },
+    {
+      "title": "Feri Merak-Bakauheni sebagai gerbang antarpulau",
+      "location": "Selat Sunda, antara Banten dan Lampung",
+      "detail": "Selat Sunda dilintasi feri massal antara Pelabuhan Merak dan Bakauheni yang menjadi simpul utama penghubung Jawa dan Sumatra untuk penumpang maupun kendaraan. Antrean musim liburan menunjukkan kapasitas terminal sebagai hambatan koridor lintas pulau. Kasus ini menggambarkan peran break-of-bulk dan manajemen terminal dalam jaringan nasional."
+    },
+    {
+      "title": "Cikarang Dry Port dan logistik industri",
+      "location": "Kabupaten Bekasi, Jawa Barat",
+      "detail": "Cikarang Dry Port berfungsi sebagai pelabuhan kering yang memperpanjang Pelabuhan Tanjung Priok ke kawasan industri Cikarang, memungkinkan clearance dan pengapalan kontainer dilakukan di kawasan industri. Fungsi ini mengurangi transshipment fisik di pelabuhan laut dan memangkas biaya logistik eksportir manufaktur. Kasus ini contoh freight village dan terminal antara dalam geografi freight Indonesia."
+    }
+  ],
+  "internationalExample": "Memphis di Amerika Serikat menjadi superhub kargo udara FedEx sejak akhir 1970-an karena posisinya sentral terhadap populasi Amerika dan beroperasi 24 jam dengan pengurutan paket masif tiap malam. Contoh ini menunjukkan bagaimana teknologi hub-and-spoke mengubah kota biasa menjadi simpul logistik global yang menarik industri pendukung.",
+  "topics": [
+    {
+      "topic_id": "C12-T1",
+      "titleId": "Sistem dan Moda Transportasi",
+      "introId": "Topik pembuka mendefinisikan lingkup geografi transportasi, memetakan moda dan karakteristiknya, serta memberi gambaran umum sistem transportasi Indonesia.",
+      "subtopics": [
+        {
+          "id": "C12-T1-S1",
+          "titleId": "Lingkup dan konsep geografi transportasi",
+          "explanationId": "Geografi transportasi mengkaji struktur jaringan, pola arus, dan dampak transportasi pada organisasi ruang. Unit analisis dasarnya adalah node, link, dan flow, dianalisis pada skala lokal hingga global. Bidang ini menjadi jembatan antara geografi ekonomi dan perencanaan infrastruktur.",
+          "misconception": "Menganggap geografi transportasi hanya memetakan jalan, padahal inti bidangnya adalah analisis jaringan, arus, dan interaksinya dengan ruang."
+        },
+        {
+          "id": "C12-T1-S2",
+          "titleId": "Moda jalan, rel, laut, udara, dan pipa",
+          "explanationId": "Setiap moda punya karakter biaya tetap dan variabel yang berbeda: jalan fleksibel namun mahal untuk jarak jauh, rel efisien untuk volume besar di darat, laut paling murah untuk volume massal lintas samudra, udara tercepat namun paling mahal, dan pipa khusus cairan serta gas. Kombinasi moda menentukan struktur logistik suatu wilayah. Pemilihan moda mengikuti jenis komoditas dan jarak.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T1-S3",
+          "titleId": "Kompetisi dan komplementaritas antarmoda",
+          "explanationId": "Moda saling bersaing pada segmen tertentu namun juga saling melengkapi melalui intermodalitas, misalnya rel mengantar kontainer ke pelabuhan. Kontainer menurunkan biaya pergantian moda sehingga memperkuat komplementaritas. Analisis kompetisi mempertimbangkan biaya total, waktu, dan keandalan, bukan tarif saja.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T1-S4",
+          "titleId": "Jaringan, arus, dan terminal",
+          "explanationId": "Jaringan terdiri atas simpul dan ruas, arus adalah muatan yang bergerak di jaringan, dan terminal adalah titik peralihan moda sekaligus tempat penyimpanan. Terminal seperti pelabuhan, stasiun, dan bandara sering menjadi generator ekonomi kota. Efisiensi jaringan sangat ditentukan oleh kinerja terminalnya, bukan hanya kecepatan di ruas.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T1-S5",
+          "titleId": "Gambaran sistem transportasi Indonesia",
+          "explanationId": "Sistem transportasi Indonesia dibentuk geografi kepulauan: jalan nasional menjadi tulang darat, pelayaran Pelni dan feri menyambung pulau, dan penerbangan mengisi konektivitas cepat. Ketimpangan biaya logistik antarwilayah menjadi persoalan klasik yang coba dijawab Tol Laut. Memahami struktur ini penting sebelum masuk analisis jaringan lanjutan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T2",
+      "titleId": "Analisis Jaringan",
+      "introId": "Topik ini melatih analisis jaringan kuantitatif: teori graf, indeks konektivitas, aksesibilitas nodal, algoritma jalur terpendek, dan tahap perkembangan jaringan Taaffe.",
+      "subtopics": [
+        {
+          "id": "C12-T2-S1",
+          "titleId": "Teori graf: simpul, ruas, dan degree",
+          "explanationId": "Jaringan direpresentasikan sebagai graf dengan simpul (kota, terminal) dan ruas (jalan, rute). Degree suatu simpul adalah jumlah koneksi langsungnya, dan derivatifnya seperti indeks Shimbel mengukur posisi simpul dalam jaringan. Representasi graf membuat konektivitas kota dapat dibandingkan secara objektif.",
+          "misconception": "Menganggap semua jaringan bisa langsung dibandingkan tanpa menstandardisasi definisi simpul dan ruas, padahal pilihan operasionalisasi mengubah hasil."
+        },
+        {
+          "id": "C12-T2-S2",
+          "titleId": "Indeks konektivitas alpha, beta, gamma",
+          "explanationId": "Indeks beta membandingkan jumlah ruas dengan jumlah simpul, gamma membandingkan ruas aktual dengan kemungkinan maksimum, dan alpha mengukur sirkuit atau loop dalam jaringan. Nilai rendah menandakan jaringan pohon (tree) yang rentan terputus, nilai tinggi menandakan banyak alternatif rute. Ketiga indeks dipakai untuk membandingkan jaringan jalan antarwilayah atau antarwaktu.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T2-S3",
+          "titleId": "Ukuran aksesibilitas nodal",
+          "explanationId": "Aksesibilitas nodal mengukur kemudahan suatu simpul menjangkau simpul lain, umumnya lewat rata-rata jalur terpendek, indeks Shimbel, atau peluang potensial berbobot. Hasilnya dipetakan untuk menunjukkan inti dan pinggiran jaringan. Ukuran berbobot destinasi lebih realistis daripada hitungan jarak murni.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T2-S4",
+          "titleId": "Algoritma jalur terpendek",
+          "explanationId": "Algoritma seperti Dijkstra mencari jalur berbiaya terkecil di jaringan berbobot waktu, jarak, atau biaya. Perangkat seperti QGIS dan ArcGIS Network Analyst menyediakan routing dengan jaringan jalan riil. Latihan routing memperlihatkan perbedaan jarak euclidean dan jarak jaringan yang mendasari analisis aksesibilitas.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T2-S5",
+          "titleId": "Tahap perkembangan jaringan (model Taaffe)",
+          "explanationId": "Model Taaffe-Morrill-Gould menjelaskan evolusi jaringan transportasi mulai garis pantai terpencar, penetrasi pedalaman, penghubung antarpusat, lengkung prioritas, hingga dominasi koridor utama. Model ini lahir dari pengamatan Afrika namun cocok pula untuk pola pelayaran dan jalan Indonesia. Tahapan membantu menjelaskan mengapa simpul tertentu menang kompetisi dan lainnya terpinggirkan.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T3",
+      "titleId": "Interaksi dan Biaya",
+      "introId": "Topik ini membahas hukum interaksi spasial: distance decay, model gravitasi, intervening opportunity, struktur biaya transportasi, serta transshipment dan break-bulk.",
+      "subtopics": [
+        {
+          "id": "C12-T3-S1",
+          "titleId": "Distance decay dan friction of distance",
+          "explanationId": "Interaksi melemah dengan bertambahnya jarak mengikuti kurva yang bisa didekati fungsi eksponensial atau pangkat. Friction of distance diwujudkan dalam waktu, biaya, dan tenaga, dan berubah ketika teknologi mempercepat perjalanan. Pemahaman kurva decay menjadi dasar kalibrasi model gravitasi.",
+          "misconception": "Menganggap jarak geografis satu-satunya penentu interaksi, padahal waktu tempuh dan biaya psikologis sering lebih menentukan."
+        },
+        {
+          "id": "C12-T3-S2",
+          "titleId": "Model gravitasi dan potensial",
+          "explanationId": "Model gravitasi memperkirakan aliran Tij sebagai produk bobot kedua wilayah dibagi hambatan jarak berpangkat, dengan konstanta kalibrasi. Potensial populasi atau ekonomi mengukur tekanan akses suatu titik terhadap seluruh destinasi. Model ini dipakai luas untuk estimasi permintaan perjalanan dan penetrasi pasar.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T3-S3",
+          "titleId": "Intervening opportunity",
+          "explanationId": "Konsep Stouffer menegaskan bahwa aliran ke destinasi jauh berkurang bila ada peluang serupa yang lebih dekat, terlepas dari jarak itu sendiri. Prinsip ini menjelaskan mengapa kota kecil tetap hidup di samping kota besar: ia melayani kebutuhan di radiusnya. Dalam model interaksi, istilah ini melengkapi gravitasi agar tidak overpredict aliran jarak jauh.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T3-S4",
+          "titleId": "Struktur biaya transportasi",
+          "explanationId": "Biaya transportasi terdiri atas komponen tetap (terminal, perawatan) dan variabel (jarak, muatan), menghasilkan tarif yang menurun per kilometer pada jarak jauh. Cost function per moda menjadi dasar persaingan modal dan penetapan tarif logistik. Analisis biaya juga memperhitungkan biaya eksternal seperti kemacetan dan emisi.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T3-S5",
+          "titleId": "Transshipment dan break-bulk",
+          "explanationId": "Transshipment adalah pergantian moda atau kapal di terminal antara, sementara break-bulk adalah pemecahan muatan massal menjadi kirim kecil untuk distribusi. Titik-titik ini menarik kegiatan industri pengolahan karena menghemat biaya muat ulang, sesuai model break-of-bulk. Pelabuhan transshipment seperti Singapura hidup dari posisi jalur pelayaran utama.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T4",
+      "titleId": "Transportasi dan Penggunaan Lahan",
+      "introId": "Topik ini mengkaji interaksi dua arah transportasi dan tata lahan: bid-rent, koridor, induced demand, TOD, dan land value capture.",
+      "subtopics": [
+        {
+          "id": "C12-T4-S1",
+          "titleId": "Bid-rent dan gradien aksesibilitas",
+          "explanationId": "Nilai lahan perkotaan turun seiring menurunnya aksesibilitas ke pusat, sehingga fungsi dengan kesediaan bayar tertinggi menempati inti (bid-rent). Infrastruktur transportasi baru menggeser gradien aksesibilitas dan dengan cepat mengubah harga lahan. Pemahaman ini dasar membaca spekulasi lahan di sekitar proyek jalan tol dan stasiun.",
+          "misconception": "Mengira infrastruktur selalu menurunkan harga lahan sekitarnya, padahal aksesibilitas baru biasanya justru menaikkannya."
+        },
+        {
+          "id": "C12-T4-S2",
+          "titleId": "Koridor dan pengembangan koridor",
+          "explanationId": "Investasi transportasi mengkonsentrasikan perkembangan pada koridor, membentuk band pemanfaatan lahan di sepanjang ruas utama. Koridor mengalami fase dari akses lalu lintas lewat menjadi destinasi sendiri hingga jenuh dan macet. Pengelolaan koridor menuntut kontrol akses dan diversifikasi arah pergerakan.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T4-S3",
+          "titleId": "Induced demand dan umpan balik",
+          "explanationId": "Menambah kapasitas jalan sering menarik permintaan baru sehingga kemacetan kembali dalam jangka menengah, fenomena induced demand. Sebaliknya penurunan kapasitas dapat mengurangi perjalanan (traffic evaporation). Loop umpan balik transportasi-lahan membuat proyeksi jangka panjang harus iteratif, bukan sekali hitung.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T4-S4",
+          "titleId": "Pengembangan berorientasi transit (TOD)",
+          "explanationId": "TOD menyusun kepadatan, fungsi campuran, dan desain pejalan kaki di radius berjalan dari stasiun agar permintaan perjalanan terserap transit. Implementasi di kawasan stasiun MRT dan LRT Jakarta menghadapi tantangan pemilikan lahan dan regulasi zonasi. TOD adalah jawaban perencanaan atas pola sprawl berbasis mobil.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T4-S5",
+          "titleId": "Land value capture",
+          "explanationId": "Land value capture adalah mekanisme menangkap kenaikan nilai lahan akibat infrastruktur publik untuk membiayai pembangunan itu sendiri, misalnya lewat pajak khusus, joint development, atau kontribusi pengembang. Instrumen ini mengubah kenaikan nilai yang tadinya menjadi windfall pemilik lahan menjadi sumber pendanaan transit. Praktiknya berkembang di sekitar stasiun transit kota besar Indonesia.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T5",
+      "titleId": "Transportasi Perkotaan",
+      "introId": "Topik ini menelaah transportasi perkotaan Indonesia: angkutan publik, perkembangan TransJakarta, MRT dan LRT, kemacetan, dominasi motor, dan sistem angkot paratransit.",
+      "subtopics": [
+        {
+          "id": "C12-T5-S1",
+          "titleId": "Angkutan publik di kota Indonesia",
+          "explanationId": "Angkutan publik kota Indonesia beraneka ragam dari bus kota, angkot, hingga bus rapid transit, dengan porsi perjalanan publik yang umumnya rendah dibanding kendaraan pribadi. Tantangan utamanya adalah subsidi, keterhubungan antarmoda, dan legalitas armada. Kebijakan perkotaan kini mendorong pendanaan dan integrasi sistem agar mode publik bersaing dengan motor dan mobil.",
+          "misconception": "Menganggap membangun jalur baru otomatis menaikkan penumpang, padahal keberhasilan ditentukan frekuensi, keterhubungan, dan kenyamanan end-to-end."
+        },
+        {
+          "id": "C12-T5-S2",
+          "titleId": "Perkembangan TransJakarta, MRT, dan LRT",
+          "explanationId": "TransJakarta menjadi pionir bus rapid transit di Asia Tenggara dengan koridor eksklusif yang kini menjaring seluruh Jakarta, dilanjutkan MRT Jakarta Fase satu Lebak Bulus-Bundaran HI sejak 2019 dan LRT Jabodebek sejak 2023. Perkembangan ini menandai pergeseran kebijakan Jakarta ke arah pembatasan mobil dan penguatan transit. Integrasi tarif dan akses pejalan kaki menjadi agenda lanjutan.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T5-S3",
+          "titleId": "Analisis dan mitigasi kemacetan",
+          "explanationId": "Kemacetan dianalisis lewat level of service, rasio volume-kapasitas, dan survey kecepatan arus, lalu dimitigasi lewat manajemen permintaan, ganjil-genap, parkir, dan penguatan transit. Solusi murni pelebaran jalan sering gagal karena induced demand. Pendekatan menyeluruh menekankan kombinasi manajemen ruang jalan dan tarif.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T5-S4",
+          "titleId": "Dominasi sepeda motor dan keselamatan",
+          "explanationId": "Sepeda motor mendominasi kendaraan di banyak kota Indonesia karena harga terjangkau dan fleksibilitas, namun menyumbang porsi besar kecelakaan lalu lintas. Kebijakan meresponsnya lewat keselamatan jalan, helmet program, dan diskusi angkutan massal sebagai alternatif. Analisis kuantitatif membaca modal split dan statistik kecelakaan per moda.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T5-S5",
+          "titleId": "Sistem paratransit angkot",
+          "explanationId": "Angkot adalah paratransit fleksibel dengan rute kasual, tarif tunai, dan pengemudi tunggal yang mengisi celah jaringan resmi di hampir semua kota Indonesia. Saat BRT dan MRT tumbuh, relasi angkot berubah dari pesaing menjadi feeder yang perlu diatur rute dan terminusnya. Reformasi paratransit menuntut pendekatan sosial-ekonomi terhadap pengemudi, bukan sekadar pembubaran rute.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T6",
+      "titleId": "Konektivitas Antarpulau",
+      "introId": "Topik ini mengkaji konektivitas kepulauan Indonesia: jaringan Pelni dan feri, hierarki pelabuhan, program Tol Laut, biaya logistik kepulauan, dan konektivitas udara.",
+      "subtopics": [
+        {
+          "id": "C12-T6-S1",
+          "titleId": "Jaringan Pelni dan sistem feri",
+          "explanationId": "Pelni mengoperasikan rute penumpang nasional yang menjadikan kapal sebagai angkutan publik utama lintas pulau, sementara feri penyeberangan menghubungkan pulau-pulau utama seperti Merak-Bakauheni dan Ketapang-Gilimanuk. Jaringan ini membentuk struktur spasial kepulauan dengan simpul pelabuhan dan jadwal yang menentukan ritme logistik. Analisisnya menekankan frekuensi, kapasitas, dan keterhubungan antarlayanan.",
+          "misconception": "Menganggap konektivitas antarpulau hanya soal ada atau tidaknya rute, padahal frekuensi, jadwal, dan biaya lebih menentukan akses riil."
+        },
+        {
+          "id": "C12-T6-S2",
+          "titleId": "Hierarki pelabuhan dan hub",
+          "explanationId": "Pelabuhan tersusun hierarkis dari hub transshipment internasional, pelabuhan utama nasional, hingga pelabuhan pengumpan lokal. Hub menumpuk arus untuk skala ekonomi kapal induk, sedangkan feeder menghubungkan pelabuhan kecil. Struktur Tanjung Priok dan Tanjung Perak sebagai pelabuhan utama memengaruhi pola distribusi barang nasional.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T6-S3",
+          "titleId": "Program Tol Laut",
+          "explanationId": "Tol Laut menata pelayaran terjadwal trunk-and-feeder dari hub besar ke pelabuhan pinggiran kawasan timur agar harga barang turun dan pasokan stabil. Evaluasi program menilai utilisasi kapal, sinkronisasi jadwal, dan penurunan disparitas harga antarpulau. Kasus ini aplikasi langsung teori jaringan dan hub-and-spoke pada kebijakan publik.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T6-S4",
+          "titleId": "Biaya logistik kepulauan",
+          "explanationId": "Rangkaian penanganan dari gudang pengirim, pelabuhan, kapal, hingga pelabuhan tujuan menghasilkan biaya logistik yang tinggi di daerah kepulauan dan timur Indonesia. Biaya ini tercermin pada disparitas harga sembako antarwilayah. Kebijakan menekan biaya lewat penyederhanaan prosedur, standardisasi pelabuhan, dan pelayaran terjadwal.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T6-S5",
+          "titleId": "Konektivitas transportasi udara",
+          "explanationId": "Penerbangan menyediakan konektivitas cepat untuk arus tinggi nilai seperti penumpang bisnis dan barang kargo udara, dengan bandara hub dan armada low cost carrier memperluas akses. Jaringan rute udara memperlihatkan pola hub-and-spoke yang kuat pada bandara besar. Untuk daerah terpencil, layanan publik service obligation menjadi jaring pengaman konektivitas.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T7",
+      "titleId": "Koridor dan Freight",
+      "introId": "Topik ini membahas koridor strategis Sumatra, Jawa, dan Trans-Sulawesi, rantai pasok logistik, freight village dan dry port, serta persoalan daerah perbatasan dan daratan terkurung.",
+      "subtopics": [
+        {
+          "id": "C12-T7-S1",
+          "titleId": "Koridor Sumatra dan Jawa",
+          "explanationId": "Jalan Lintas Sumatra dan jaringan tol Trans-Jawa membentuk koridor tulang punggung dua pulau terpadat, menghubungkan pelabuhan, kota industri, dan kawasan pertanian. Koridor Jawa yang terhubung penuh oleh tol sejak akhir 2010-an memangkas waktu tempuh antara ujung barat dan timur. Studi koridor menilai pola arus, titik kemacetan, dan penyeimbangan arah timur-barat.",
+          "misconception": "Menganggap pembangunan koridor otomatis menyebarkan kemakmuran merata, padahal perkembangan sering terkonsentrasi di simpul tertentu."
+        },
+        {
+          "id": "C12-T7-S2",
+          "titleId": "Rel Trans-Sulawesi",
+          "explanationId": "Rel Trans-Sulawesi dikembangkan bertahap, dengan ruas awal Makassar hingga Parepare yang mulai beroperasi 2022 sebagai kaitan pelabuhan Sulawesi. Tujuannya membuka koridor angkutan barang dan penumpang di pulau yang selama ini bertumpu pada jalan. Kasus ini contoh investasi koridor pada wilayah yang jaringan relnya baru terbentuk.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T7-S3",
+          "titleId": "Logistik dan rantai pasok",
+          "explanationId": "Geografi freight mengkaji aliran barang dalam rantai pasok dari penghasil, pengumpul, pelabuhan, hingga konsumen dengan biaya waktu dan inventori. Konsep lead time, freight cost, dan reliability menjelaskan keputusan lokasi industri. Untuk Indonesia, efisiensi rantai pasok menentukan daya saing ekspor dan harga barang daerah.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T7-S4",
+          "titleId": "Freight village dan dry port",
+          "explanationId": "Freight village adalah kawasan terintegrasi layanan logistik dekat simpul transportasi, sedangkan dry port memperpanjang fungsi pelabuhan laut ke pedalaman seperti Cikarang Dry Port yang terhubung dengan Tanjung Priok. Keduanya memindahkan aktivitas pergantian moda dan clearance lebih dekat ke industri. Implementasinya menurunkan biaya logistik dan kemacetan di pelabuhan utama.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T7-S5",
+          "titleId": "Daerah perbatasan dan daratan terkurung",
+          "explanationId": "Wilayah perbatasan negara dan daratan yang jauh dari pelabuhan menghadapi biaya akses tinggi dan arus yang timpang satu arah. Kebijakan seperti pelayaran Tol Laut, pelabuhan perbatasan, dan pos lintas negara bertujuan meredakan isolasi ini. Analisisnya menekankan aksesibilitas terhadap simpul ekonomi nasional dan internasional.",
+          "misconception": null
+        }
+      ]
+    },
+    {
+      "topic_id": "C12-T8",
+      "titleId": "Perencanaan dan Keberlanjutan",
+      "introId": "Topik penutup mengulas proses perencanaan transportasi, appraisal biaya-manfaat, mobilitas berkelanjutan dan emisi, ITS, serta kesetaraan akses transportasi.",
+      "subtopics": [
+        {
+          "id": "C12-T8-S1",
+          "titleId": "Proses perencanaan transportasi",
+          "explanationId": "Proses perencanaan berjalan dari definisi masalah, survei kebutuhan, pemodelan permintaan empat tahap (generasi, distribusi, pemilihan moda, pemilahan rute), hingga evaluasi dan implementasi. Model kebutuhan perjalanan menghubungkan data tanah guna dengan jaringan untuk menguji skenario. Pemahaman proses ini penting agar analisis GIS tidak lepas dari praktik perencanaan.",
+          "misconception": "Menganggap perencanaan transportasi hanya soal memilih teknologi, padahal tahap terbesarnya adalah analisis permintaan dan evaluasi sosial-ekonomi."
+        },
+        {
+          "id": "C12-T8-S2",
+          "titleId": "Appraisal proyek biaya-manfaat",
+          "explanationId": "Cost-benefit appraisal mengonversi manfaat penghematan waktu, biaya operasi, dan keselamatan dibandingkan biaya investasi dengan diskonto waktu. Hasilnya berupa nilai kelayakan seperti BCR dan NPV yang menjadi dasar anggaran proyek. Analisis sensitivitas dan distribusi penerima menambah kejujuran appraisal.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T8-S3",
+          "titleId": "Mobilitas berkelanjutan dan emisi",
+          "explanationId": "Transportasi menyumbang emisi gas rumah kaca besar dari pembakaran BBM, sehingga kebijakan menekan emisi lewat transit, elektrifikasi, orientasi pejalan kaki, dan manajemen permintaan. Mobilitas berkelanjutan menilai sistem dari energi, ruang jalan, dan keselamatan. Indikator seperti emisi per penumpang-kilometer membandingkan moda secara adil.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T8-S4",
+          "titleId": "ITS dan transportasi pintar",
+          "explanationId": "Intelligent Transport Systems memanfaatkan sensor, data GPS, dan komunikasi untuk manajemen lalu lintas adaptif, tarif dinamis, dan informasi penumpang real-time. Data GPS armada dan telepon seluler membuka analisis arus yang dahulu mahal. Penerapannya di kota Indonesia berkembang pada manajemen persinyalan dan aplikasi transportasi daring.",
+          "misconception": null
+        },
+        {
+          "id": "C12-T8-S5",
+          "titleId": "Kesetaraan akses transportasi",
+          "explanationId": "Kesetaraan akses menilai siapa yang terlayani dan siapa yang terpinggirkan oleh jaringan, termasuk kelompok berpendapatan rendah, difabel, dan kawasan pinggiran. Analisis memetakan akses ke layanan penting seperti rumah sakit dan pasar dengan indeks aksesibilitas berbobot kelompok. Kebijakan berikutnya berupa subsidi tarif, feeder wajib, dan desain universal.",
+          "misconception": null
+        }
+      ]
+    }
+  ],
+  "practicalExercises": [
+    {
+      "title": "Menghitung indeks konektivitas jaringan jalan",
+      "task": "Digitalkan jaringan jalan antarkota satu provinsi pilihan menjadi graf simpul-ruas di QGIS, hitung indeks beta, gamma, dan alpha beserta indeks Shimbel tiap kota, lalu tuliskan interpretasi inti-pinggiran jaringannya."
+    },
+    {
+      "title": "Estimasi arus dengan model gravitasi",
+      "task": "Kumpulkan data populasi atau PDRB sepuluh kota dan jarak tempuh di antara mereka, kalibrasi model gravitasi dengan parameter hambatan jarak, bandingkan hasil estimasi dengan data arus yang tersedia, dan diskusikan penyimpangannya."
+    },
+    {
+      "title": "Latihan routing jalur terpendek",
+      "task": "Bangun jaringan berbobot waktu tempuh untuk satu kawasan kota, jalankan analisis shortest path dari terminal ke tiga destinasi di ArcGIS Network Analyst atau QGIS, dan bandingkan hasilnya dengan jalur jarak terdekat serta jelaskan perbedaannya."
+    },
+    {
+      "title": "Analisis aksesibilitas TransJakarta",
+      "task": "Ambil data rute dan halte TransJakarta yang tersedia publik, hitung radius akses berjalan kaki 400 meter di sekitar halte, tumpangkan dengan data permukiman padat, dan identifikasi kawasan yang belum terlayani sebagai usulan koridor feeder."
+    }
+  ],
+  "evaluationQuestions": [
+    {
+      "q": "Jelaskan perbedaan indeks beta, gamma, dan alpha dalam analisis konektivitas jaringan, dan tunjukkan bagaimana ketiganya membaca tingkat kerentanan suatu jaringan jalan.",
+      "type": "konsep"
+    },
+    {
+      "q": "Kota X berpenduduk 1,2 juta dan kota Y 800 ribu terpisah 150 km. Dengan parameter hambatan jarak 1,5, hitunglah indeks interaksi gravitasi kedua kota (satuan bebas).",
+      "type": "numerik"
+    },
+    {
+      "q": "Analisis bagaimana program Tol Laut menerapkan prinsip jaringan hub-and-spoke, dan evaluasi tantangan sinkronisasi yang dihadapinya di kawasan timur Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Jelaskan fenomena induced demand dan implikasinya terhadap kebijakan pelebaran jalan di kota Indonesia.",
+      "type": "esai"
+    },
+    {
+      "q": "Apakah yang dimaksud transit-oriented development dan land value capture, serta bagaimana keduanya bisa dipadukan untuk membiayai transit perkotaan?",
+      "type": "konsep"
+    }
+  ],
+  "commonMistakes": [
+    "Mengukur jarak antarlokasi dengan jarak lurus euclidean padahal analisis jaringan menuntut jarak dan waktu di sepanjang jaringan riil.",
+    "Menghitung indeks konektivitas tanpa menstandardisasi definisi simpul dan ruas sehingga hasil antarwilayah tidak dapat dibandingkan.",
+    "Menerapkan model gravitasi tanpa kalibrasi parameter hambatan jarak dan tanpa validasi terhadap data arus nyata.",
+    "Menganggap menambah kapasitas jalan selalu mengatasi kemacetan dan mengabaikan induced demand serta manajemen permintaan.",
+    "Membaca konektivitas antarpulau hanya dari keberadaan rute tanpa menilai frekuensi, jadwal, dan biaya yang menentukan akses riil."
+  ],
+  "conceptualSummary": "Geografi transportasi memandang ruang sebagai jaringan simpul, ruas, dan arus yang dapat diukur dengan indeks konektivitas, aksesibilitas, dan model interaksi seperti gravitasi. Biaya dan friction of distance menjelaskan pola aliran, sementara hub-and-spoke, transshipment, dan break-of-bulk menjelaskan struktur simpul logistik. Interaksi transportasi dengan lahan bekerja dua arah melalui bid-rent, koridor, dan induced demand, sehingga perencanaan harus iteratif dan sadar permintaan. Konteks Indonesia menuntut perhatian khusus pada konektivitas antarpulau lewat Pelni, feri, dan Tol Laut, ditambah dinamika transit perkotaan seperti TransJakarta, MRT, dan paratransit angkot. Kompetensi akhirnya adalah mampu menganalisis jaringan secara kuantitatif sekaligus menilai kebijakan transportasi dari sisi efisiensi, keberlanjutan, dan kesetaraan.",
+  "textbooks": [
+    "Rodrigue, J-P., Comtois, C. and Slack, B. (2017). The Geography of Transport Systems. Routledge.",
+    "Taaffe, E., Gauthier, H. and O'Kelly, M. (1996). Geography of Transportation. Prentice Hall.",
+    "Knowles, R., Shaw, J. and Docherty, I. (2008). Transport Geographies: Mobilities, Flows and Places. Blackwell.",
+    "Hanson, S. and Giuliano, G. (eds.) (2004). The Geography of Urban Transportation. Guilford Press."
+  ],
+  "software": [
+    "QGIS (network analysis)",
+    "ArcGIS Network Analyst",
+    "TransCAD",
+    "R",
+    "Excel"
+  ],
+  "competenciesId": [
+    "Menganalisis jaringan transportasi secara kuantitatif",
+    "Memodelkan aliran interaksi spasial dengan model gravitasi",
+    "Memetakan aksesibilitas dan konektivitas wilayah",
+    "Menilai sistem transportasi perkotaan dan antarpulau",
+    "Mengusulkan solusi transportasi yang berkelanjutan"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis jaringan dan arus transportasi Indonesia secara kuantitatif serta mengevaluasi kebijakan konektivitas, perkotaan, dan berkelanjutan berbasis bukti."
+}

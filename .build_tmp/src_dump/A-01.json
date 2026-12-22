@@ -1,0 +1,153 @@
+{
+ "code": "A-01",
+ "division": "Foundations of Geography",
+ "title": "Introduction to Geography (Pengantar Geografi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 1",
+ "credits": "2-3 SKS",
+ "description": "Introduction to Geography establishes geography as the systematic science of spatial distribution and human-environment interaction on the Earth's surface. The course examines the nature and scope of geography, its four foundational traditions - spatial, area studies, earth science, and human-environment - and the internal organization of the discipline into physical, human, and geographic-technique branches. Students review how geography is placed within Indonesian curricula from secondary school through S1 geography programs, survey fields of specialization from geomorphology to regional development planning, and consider geography's relationships with neighboring sciences such as geology, economics, sociology, and earth system science. The module closes with an orientation to professional career paths in geospatial technology, spatial planning, environmental management, disaster management, research, and education, including the Indonesian institutions that employ geographers.",
+ "objectives": [
+  "Explain the nature and scope of geography as an integrating spatial science",
+  "Describe the four traditions and connect them to modern subfields",
+  "Map the branches of geography and their characteristic methods",
+  "Position geography within Indonesian curricula and higher education structures",
+  "Assess relationships between geography and neighboring sciences",
+  "Identify career paths and institutions that employ geographers"
+ ],
+ "prerequisites": [
+  "None (introductory course)",
+  "Junior secondary school geography"
+ ],
+ "topics": [
+  {
+   "title": "Nature and Scope of Geography",
+   "subtopics": [
+    "Etymology and classical definitions (geo-graphein)",
+    "Geography as an integrating spatial science",
+    "Fundamental questions: what, where, why, so what",
+    "Scale hierarchy from local to global",
+    "Geography between natural and social sciences"
+   ]
+  },
+  {
+   "title": "The Four Traditions of Geography",
+   "subtopics": [
+    "Spatial tradition: geometry, location, movement",
+    "Area studies tradition: regional description and synthesis",
+    "Earth science tradition: physical geography roots",
+    "Human-environment tradition: man-land relations",
+    "Critiques and extensions of Pattison's 1964 model"
+   ]
+  },
+  {
+   "title": "Branches of Geography",
+   "subtopics": [
+    "Physical geography subfields: geomorphology to biogeography",
+    "Human geography subfields: urban, economic, social",
+    "Geographic techniques: cartography, GIS, remote sensing",
+    "Regional geography as the integrative branch",
+    "Hybrid fields: hazards, medical, tourism geography"
+   ]
+  },
+  {
+   "title": "Geography in Indonesian Curricula",
+   "subtopics": [
+    "Geography in the secondary Kurikulum Merdeka",
+    "Geography as an SMA elective specialization",
+    "S1 geography curriculum structure and SKS load",
+    "Graduate profiles and KKNI competency standards",
+    "Geography education (LPTK) teacher programs"
+   ]
+  },
+  {
+   "title": "Geography and Other Sciences",
+   "subtopics": [
+    "Earth system science and geology linkages",
+    "Economics and regional science intersections",
+    "Sociology, demography, and spatial behavior",
+    "Ecology and environmental science bridges",
+    "Geomatics engineering and information technology"
+   ]
+  },
+  {
+   "title": "Geographic Methods Overview",
+   "subtopics": [
+    "Field observation and landscape interpretation",
+    "Cartography and map reading fundamentals",
+    "Remote sensing and aerial imagery",
+    "Statistical and spatial data analysis",
+    "Qualitative and survey-based methods"
+   ]
+  },
+  {
+   "title": "Careers for Geographers",
+   "subtopics": [
+    "GIS and the geospatial industry",
+    "Government agencies: Bappeda, BIG, BPS, BNPB",
+    "Environmental consulting and AMDAL practice",
+    "Research institutions and universities",
+    "Geography teaching and curriculum development"
+   ]
+  }
+ ],
+ "concepts": [
+  "Spatial science",
+  "Region and regional synthesis",
+  "Human-environment interaction",
+  "Scale and generalization",
+  "Four traditions (Pattison, 1964)",
+  "Branches of geography",
+  "Space and place",
+  "Landscape",
+  "Location and distribution",
+  "Geographic synthesis"
+ ],
+ "theories": [
+  "Pattison's four traditions model (1964)",
+  "Environmental determinism versus possibilism",
+  "Geography as bridging (chorological) science",
+  "Spatial science paradigm"
+ ],
+ "applications": [
+  "Geospatial services in BIG and BPS operations",
+  "Disaster risk analysis for BNPB and BPBD",
+  "Spatial planning support in Bappeda offices",
+  "AMDAL environmental impact consulting",
+  "Secondary school geography teaching"
+ ],
+ "labs": [
+  "Atlas and map reading exercises",
+  "Thematic map of Indonesian population distribution",
+  "Comparative analysis of geography curricula",
+  "Campus-area spatial observation exercise"
+ ],
+ "fieldwork": [
+  "Local field walk observing physical and human patterns",
+  "Interview with a practicing Indonesian geographer"
+ ],
+ "software": [
+  "Google Earth Pro",
+  "QGIS (introductory)",
+  "Microsoft Excel",
+  "ArcGIS Online"
+ ],
+ "textbooks": [
+  "Getis, A., Getis, J., & Fellmann, J. D. (2018). Introduction to Geography (15th ed.). McGraw-Hill Education.",
+  "Haggett, P. (2001). Geography: A Global Synthesis. Prentice Hall.",
+  "Dahlman, C. T., & Renwick, W. H. (2018). Introduction to Geography: People, Places, and Environment. Pearson.",
+  "de Blij, H. J. (2012). Why Geography Matters: More Than Ever. Oxford University Press.",
+  "Sumaatmadja, S. (1981). Studi Geografi: Suatu Pendekatan dan Analisis Keruangan. Penerbit ITB."
+ ],
+ "competencies": [
+  "Explain geography's scope and its four traditions",
+  "Map the branches and fields of geography",
+  "Relate geography to Indonesian curriculum policy",
+  "Analyze interdisciplinary linkages of geography",
+  "Evaluate career pathways and professional roles"
+ ],
+ "advanced": [
+  "History and philosophy of geographic thought (A-02)",
+  "Advanced spatial analysis and GIScience",
+  "Interdisciplinary sustainability research"
+ ]
+}

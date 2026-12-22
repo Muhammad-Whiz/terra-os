@@ -1,0 +1,412 @@
+{
+ "code": "A-06",
+ "title": "Geography and Interdisciplinary Studies (Geografi dan Studi Interdisipliner)",
+ "nameId": "Geografi dan Studi Interdisipliner",
+ "division": "Foundations of Geography",
+ "divisionId": "Dasar-dasar Geografi",
+ "level": "S1-S2 bridging",
+ "semester": "Typically Semester 4-6",
+ "credits": "2 SKS",
+ "descriptionId": "Mata kuliah ini memosisikan geografi sebagai ilmu jembatan yang mengintegrasikan pengetahuan fisik, sosial, dan teknis di sekitar pertanyaan ruang, tempat, dan lingkungan. Mahasiswa memetakan antarmuka disiplin dengan geologi dan ilmu kebumian, biologi dan ekologi, ekonomi dan ilmu regional, sosiologi, perencanaan kota dan wilayah, teknik geomatika, serta kesehatan masyarakat. Tradisi manusia-lingkungan ditelusuri dari determinisme dan possibilisme melalui ekologi budaya dan ekologi politik hingga ilmu keberlanjutan serta kerangka sistem manusia-bumi yang terkopel. Mahasiswa belajar strategi desain riset interdisipliner: perumusan masalah lintas disiplin, integrasi konsep, boundary object, metode campuran, dan alur kerja tim. Aplikasi Indonesia mencakup pengelolaan DAS terpadu, kabut asap lintas batas, tata kelola risiko bencana, dan geografi kesehatan penyakit berbawa vektor.",
+ "deepIntroduction": "Persoalan lingkungan dan pembangunan yang paling sulit, banjir kota, asap lintas batas, konflik lahan, dan penyebaran penyakit, tidak pernah bisa dijawab satu disiplin saja. Geografi memiliki keunggulan struktural untuk peran integrator: objek kerjanya (ruang dan tempat) adalah arena tempat semua proses bertemu, dan metodologinya telah lama memindahkan fisik dan sosial dalam satu analisis. Mata kuliah ini membuat keunggulan tersebut eksplisit: mahasiswa mempelajari bahasa disiplin tetangga, mengenali di mana konsep bergeser makna antarbidang, dan berlatih menyusun pertanyaan riset yang memerlukan kerja sama. Keterampilan ini makin bernilai ketika ilmu bergerak menuju mode riset tim (team science) dan kebijakan menuntut penilaian terpadu.\n\nKonteks Indonesia menyediakan kasus interdisipliner yang sangat kaya. Pengelolaan DAS Ciliwung menyatukan hidrologi, tata ruang, dan sosiologi kota; kabut asap lintas batas menyatukan klimatologi, studi lahan gambut, ekonomi, dan diplomasi; tata kelola risiko bencana pasca tsunami Aceh 2004 menyatukan seismologi, tata ruang, dan tata kelola pemerintahan; dan geografi kesehatan malaria-dengue menyatukan ekologi vektor dengan perilaku dan layanan kesehatan. Kursus ini juga memberikan metodologi praktis: perumusan masalah bersama, boundary object sebagai alat komunikasi antar disiplin, desain metode campuran, dan penyusunan ringkasan kebijakan (policy brief). Mahasiswa S1-senior dan calon pascasarjana akan menemukan kursus ini sebagai persiapan terbaik untuk riset multidisiplin dan karier konsultansi lingkungan.",
+ "objectivesId": [
+  "Menjelaskan antarmuka geografi dengan ilmu alam, ilmu sosial, dan ilmu teknik.",
+  "Menelusuri tradisi manusia-lingkungan dari determinisme sampai ilmu keberlanjutan.",
+  "Merancang pertanyaan riset interdisipliner dan alur kerja metode campuran.",
+  "Menganalisis kasus lingkungan Indonesia yang menuntut sintesis lintas disiplin.",
+  "Berkomunikasi secara efektif kepada audiens lintas disiplin."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geografi (A-01)",
+  "Fondasi geografi fisik",
+  "Fondasi geografi sosial"
+ ],
+ "conceptsId": [
+  {
+   "term": "Interdisiplinaritas",
+   "en": "Interdisciplinarity",
+   "def": "Mode pengetahuan yang menyintesis kerangka dan metode dari beberapa disiplin menjadi satu analisis utuh, berbeda dari sekadar kerja paralel multidisiplin."
+  },
+  {
+   "term": "Objek batas",
+   "en": "Boundary object",
+   "def": "Artefak seperti peta, model, atau indikator yang bermakna berbeda bagi tiap disiplin namun cukup stabil untuk menjadi titik temu kerja bersama."
+  },
+  {
+   "term": "Interaksi manusia-lingkungan",
+   "en": "Human-environment interaction",
+   "def": "Relasi timbal balik masyarakat dan lingkungan fisik yang menjadi inti tradisi geografi lingkungan."
+  },
+  {
+   "term": "Kerentanan dan ketahanan",
+   "en": "Vulnerability and resilience",
+   "def": "Kerentanan menilai sensitivitas dan kapasitas adaptif suatu sistem terhadap tekanan, ketahanan menilai kemampuan sistem pulih dan berubah."
+  },
+  {
+   "term": "Ilmu keberlanjutan",
+   "en": "Sustainability science",
+   "def": "Bidang riset terapan yang menyatukan pengetahuan alam dan sosial untuk menjawab persoalan keberlanjutan pembangunan."
+  },
+  {
+   "term": "Ilmu perubahan lahan",
+   "en": "Land change science",
+   "def": "Bidang yang menelusuri penyebab, pola, dan akibat perubahan tutupan dan penggunaan lahan dengan kerangka manusia-lingkungan."
+  },
+  {
+   "term": "Geografi medis",
+   "en": "Medical geography",
+   "def": "Bidang yang menelaah sebaran penyakit, layanan kesehatan, dan faktor lingkungan-perilaku yang membentuknya."
+  },
+  {
+   "term": "Geomatika",
+   "en": "Geomatics",
+   "def": "Kelompok teknologi pengukuran dan pengelolaan data lokasi (geodesi, pemetaan, sensor) yang menyediakan infrastruktur data lingkungan."
+  },
+  {
+   "term": "Ekologi politik",
+   "en": "Political ecology",
+   "def": "Kerangka yang membaca masalah lingkungan melalui relasi kekuasaan, ekonomi, dan sejarah, bukan hanya proses ekologis."
+  },
+  {
+   "term": "Antroposen",
+   "en": "Anthropocene",
+   "def": "Usulan epok geologi di mana aktivitas manusia menjadi gaya geologi dominan; konsep debat lintas disiplin tentang peran manusia terhadap sistem bumi."
+  }
+ ],
+ "theoriesId": [
+  "Kerangka sistem manusia-lingkungan terkopel (coupled human-environment systems): manusia dan alam dianalisis sebagai satu sistem dengan umpan balik dua arah.",
+  "Kerangka sistem sosial-ekologis Ostrom: tata kelola sumberdaya bersama ditentukan aturan, aktor, dan struktur biofisik yang saling memengaruhi.",
+  "Ekologi politik: masalah lingkungan dibaca sebagai produk relasi kekuasaan dan ekonomi politik.",
+  "Ilmu keberlanjutan (Kates dkk.): riset terpadu yang menyambungkan pengetahuan alam-sosial dengan kebutuhan kebijakan pembangunan berkelanjutan.",
+  "Ilmu perubahan lahan (land change science): penjelasan perubahan lahan sebagai hasil interaksi faktor manusia dan biofisik pada skala berjenjang."
+ ],
+ "applicationsId": [
+  "Studi pengelolaan DAS terpadu untuk kebijakan sumberdaya air dan banjir.",
+  "Analisis kabut asap lintas batas untuk kebijakan kebakaran lahan.",
+  "Riset tata kelola risiko bencana lintas sektor.",
+  "Pemetaan kesehatan malaria dan dengue untuk perencanaan layanan kesehatan.",
+  "Tim penilai multidisiplin AMDAL yang memadukan komponen fisik dan sosial."
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Pengelolaan terpadu DAS Ciliwung",
+   "location": "Jawa Barat dan DKI Jakarta (DAS Ciliwung)",
+   "detail": "DAS Ciliwung mengalir dari Pegunungan Megamendung ke Jakarta, dan banjir besar di hilirnya merupakan produk gabungan: perubahan tutupan lahan hulu, daya dukung saluran, urbanisasi, dan tata kelola antarwilayah. Kasus ini menuntut sintesis hidrologi, tata ruang, ekonomi, dan kelembagaan dalam satu kerangka interdisipliner."
+  },
+  {
+   "title": "Kabut asap lintas batas di Kalimantan dan Sumatra",
+   "location": "Kalimantan Tengah dan Riau",
+   "detail": "Kebakaran lahan gambut yang memicu kabut asap lintas batas (transboundary haze) melibatkan klimatologi (musim kemarau dan El Nino), sains gambut, ekonomi perladangan, regulasi lahan, dan diplomasi kawasan. Analisisnya memperlihatkan cara satu fenomena lingkungan menuntut kerja sama banyak disiplin sekaligus."
+  },
+  {
+   "title": "Tata kelola risiko bencana pasca tsunami Aceh 2004",
+   "location": "Aceh (Aceh Besar, Banda Aceh)",
+   "detail": "Tsunami Aceh 2004 mengubah arsitektur kelembagaan kebencanaan Indonesia melahirkan BNPB dan BPBD, sistem peringatan dini, dan pemetaan risiko terpadu. Perkembangan ini adalah contoh tata kelola risiko bencana yang memadukan seismologi, tata ruang, sosiologi, dan kelembagaan."
+  },
+  {
+   "title": "Geografi kesehatan malaria di Papua",
+   "location": "Papua (wilayah endemik malaria)",
+   "detail": "Sebaran malaria di Papua dibentuk oleh ekologi vektor (perairan, hutan, suhu), pola permukiman, mobilitas penduduk, dan kekuatan layanan kesehatan. Geografi medis menyatukan epidemiologi dengan analisis keruangan untuk merancang intervensi yang lebih tepat sasaran."
+  }
+ ],
+ "internationalExample": "Millennium Ecosystem Assessment (awal 2000-an) melibatkan ribuan peneliti dari ilmu alam dan sosial di seluruh dunia untuk menilai dampak perubahan ekosistem terhadap kesejahteraan manusia. Proyek ini menjadi contoh global utama bagaimana penilaian lingkungan besar menuntut integrasi disiplin, jaringan tim, dan komunikasi kebijakan yang dikelola dengan sadar.",
+ "topics": [
+  {
+   "topic_id": "A-06-T01",
+   "titleId": "Geografi sebagai Ilmu Jembatan",
+   "introId": "Topik pembuka menetapkan identitas integratif geografi dan terminologi mode pengetahuan lintas disiplin.",
+   "subtopics": [
+    {
+     "id": "A-06-T01-S01",
+     "titleId": "Integrasi lintas domain alam, sosial, dan teknik",
+     "explanationId": "Geografi bekerja di pertemuan tiga domain: proses alam (fisik), tindakan masyarakat (sosial), dan alat pengukuran (teknik). Integrasi ini bukan tambahan kosmetik melainkan kebutuhan analitis, karena fenomena seperti banjir kota hanya masuk akal bila proses air, keputusan manusia, dan data pemantauan dibaca bersama. Mahasiswa dilatih mengenali kontribusi tiap domain pada satu kasus.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T01-S02",
+     "titleId": "Tradisi korologi dan sintesis",
+     "explanationId": "Tradisi korologi (pemahaman perbedaan kawasan) dan tradisi sintesis kawasan menjadikan geografi terbiasa menggabungkan pengetahuan heterogen sejak awal sejarahnya. Warisan ini menjelaskan mengapa geografi sering dipilih sebagai koordinator kajian terpadu. Mahasiswa menautkannya dengan istilah modern interdisiplinaritas.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T01-S03",
+     "titleId": "Penyeberangan batas disiplin sebagai metode",
+     "explanationId": "Metode penyeberangan batas (boundary crossing) mencakup membaca literatur bidang lain, mengenalinya sebagai sumber pertanyaan, dan menegosiasikan istilah. Latihannya konkret: menelusuri bagaimana konsep resiliensi berbeda makna di ekologi, psikologi, dan perencanaan. Keterampilan ini mencegah salah paham yang lazim dalam tim campuran.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T01-S04",
+     "titleId": "Disiplinaritas, interdisiplinaritas, transdisiplinaritas",
+     "explanationId": "Disiplinaritas bekerja dalam satu bidang, interdisiplinaritas menyintesis beberapa bidang, dan transdisiplinaritas menyerap aktor non-akademik (masyarakat, birokrat) sebagai mitra pengetahuan. Pemilihan mode bergantung pada tujuan riset dan siapa yang membutuhkan hasilnya. Kasus tata kelola DAS di Indonesia kerap menuntut mode transdisiplin karena melibatkan masyarakat hilir-hulu.",
+     "misconception": "Kesalahan umum menyebut kerja paralel (masing-masing ahli menulis bab sendiri) sebagai interdisiplinaritas; integrasi berarti kerangka dan kesimpulan menyatu."
+    },
+    {
+     "id": "A-06-T01-S05",
+     "titleId": "Risiko dan hadiah integrasi",
+     "explanationId": "Integrasi memberi hadiah: penjelasan yang lebih utuh, relevansi kebijakan lebih tinggi, dan pembiayaan riset yang lebih besar. Risinya: kedalaman disiplin menipis, waktu koordinasi panjang, dan penilaian akademik sulit. Strategi menanggulanginya adalah menyeimbangkan kedalaman spesialis dengan kemampuan bersisian (T-shaped competence).",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-06-T02",
+   "titleId": "Kaitan dengan Ilmu Alam",
+   "introId": "Topik ini memetakan titik sambung geografi dengan bidang-bidang ilmu alam yang paling produktif.",
+   "subtopics": [
+    {
+     "id": "A-06-T02-S01",
+     "titleId": "Geologi: bahaya, sumberdaya, bentuk lahan",
+     "explanationId": "Geologi menyediakan penjelasan proses tektonik, material, dan sejarah bumi yang menjadi dasar kajian bahaya bencana, sumberdaya mineral, dan bentuk lahan. Geografi menambahkan dimensi permukaan, penghunian, dan kebijakan: gempa adalah fenomena geologi, risiko bencananya adalah fenomena geografis. Kolaborasi ini tampak jelas pada pemetaan rawan gunung api dan gempa di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T02-S02",
+     "titleId": "Biologi: biogeografi dan ekosistem",
+     "explanationId": "Biogeografi memadukan sebaran organisme dengan sejarah geografis, dan ekosistem dipahami melalui interaksi organisme dengan lingkungan abiotik. Garis Wallace yang memisahkan fauna Asia dan Australasia di Nusantara adalah contoh legendaris kolaborasi geologi-biologi-geografi. Ilmu ini dasar perencanaan konservasi dan taman nasional.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T02-S03",
+     "titleId": "Klimatologi dan sains atmosfer",
+     "explanationId": "Klimatologi menjelaskan pemanasan atmosfer, monsun, dan variabilitas iklim (misalnya ENSO) yang menjadi konteks fisik bagi pertanian, kesehatan, dan kebencanaan di Indonesia. Geografi menghubungkan klimatologi dengan respons masyarakat dan kebijakan adaptasi. Kolaborasi jelas pada studi kekeringan yang diikat El Nino dan kebakaran lahan.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T02-S04",
+     "titleId": "Sains tanah dan evaluasi lahan",
+     "explanationId": "Sains tanah memberi pemahaman kesuburan, tekstur, dan klasifikasi tanah yang menjadi dasar evaluasi lahan untuk pertanian dan konstruksi. Geografi menerjemahkan evaluasi lahan ke keputusan tata ruang dan program pangan. Praktik khasnya adalah peta kesesuaian lahan yang menggabungkan data tanah, iklim, dan ekonomi.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T02-S05",
+     "titleId": "Hidrologi dan sumberdaya air",
+     "explanationId": "Hidrologi menjelaskan siklus air, rezim sungai, dan neraca air yang menjadi dasar pengelolaan DAS, irigasi, dan mitigasi banjir. Geografi menambahkan dimensi kelembagaan DAS dan konflik penggunaan air antar sektor. Pengelolaan DAS terpadu di Indonesia adalah arena kerja gabungan kedua bidang ini.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-06-T03",
+   "titleId": "Kaitan dengan Ilmu Sosial",
+   "introId": "Topik ini memetakan antarmuka geografi dengan ilmu sosial yang paling sering dipakai dalam riset geografis.",
+   "subtopics": [
+    {
+     "id": "A-06-T03-S01",
+     "titleId": "Ekonomi: teori lokasi dan ilmu regional",
+     "explanationId": "Teori lokasi klasik (von Thunen, Weber, Christaller) adalah titik temu geografi-ekonomi, yang berkembang menjadi ilmu regional dengan pemodelan formal. Ekonomi menyumbang logika harga dan keputusan, geografi menyumbang realitas spasial dan data wilayah. Gabungan ini dipakai dalam analisis ketimpangan antarwilayah dan perencanaan koridor ekonomi.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T03-S02",
+     "titleId": "Sosiologi: perilaku spasial dan segregasi",
+     "explanationId": "Sosiologi menyediakan konsep kelas, jaringan, dan norma yang dalam bahasa geografis menjadi perilaku spasial dan segregasi ruang kota. Pola permukiman berdasarkan pendapatan di kota Indonesia menunjukkan segregasi yang bentuknya spesifik lokal. Kolaborasi keduanya menghasilkan studi lingkungan tempat tinggal dan ketimpangan akses.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T03-S03",
+     "titleId": "Demografi dan geografi penduduk",
+     "explanationId": "Demografi menyediakan metode analisis fertilitas, mortalitas, dan migrasi; geografi penduduk menyusunnya dalam kerangka ruang (distribusi, mobilitas, komposisi wilayah). Migrasi desa-kota menuju Jabodetabek adalah contoh fenomena yang hanya terlihat utuh dengan kedua lensa. Data sensus menjadi jembatan teknisnya.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T03-S04",
+     "titleId": "Ilmu politik: wilayah dan tata kelola",
+     "explanationId": "Ilmu politik memahami wilayah sebagai konstruksi kekuasaan: batas, yurisdiksi, dan tata kelola. Geografi politik menelaah cara ruang diperebutkan, dari konflik lahan sampai pembagian wewenang desa-kota. Studi otonomi khusus Papua atau konflik perizinan tambang adalah contoh kolaborasi ini di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T03-S05",
+     "titleId": "Antropologi: budaya dan tempat",
+     "explanationId": "Antropologi memberi alat memahami makna, ritual, dan pengetahuan lokal (local knowledge) yang membentuk cara masyarakat memakai ruang. Kolaborasi dengan geografi menghasilkan studi lanskap budaya, seperti sawah terasering Bali dengan sistem Subak yang diakui UNESCO sebagai warisan budaya. Lensa ini penting agar perencanaan tidak memaksakan logika ekonomi semata.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-06-T04",
+   "titleId": "Kaitan dengan Teknik dan Kesehatan",
+   "introId": "Topik ini menelusuri antarmuka geografi dengan bidang teknik dan kesehatan yang makin banyak bekerja bersama.",
+   "subtopics": [
+    {
+     "id": "A-06-T04-S01",
+     "titleId": "Geomatika dan teknik pengukuran",
+     "explanationId": "Teknik geomatika menyediakan pengukuran presisi (geodesi, GNSS, fotogrametri, sensor jauh) yang menjadi infrastruktur data bagi geografi. Pembagian kerjanya: insinyur mengembangkan sistem pengukuran, geograf mengolah dan menafsirkan data dalam konteks fenomena. Proyek peta dasar nasional dan pemantauan amblesan tanah di Jakarta menunjukkan kerja bersama ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T04-S02",
+     "titleId": "Perencanaan kota dan wilayah",
+     "explanationId": "Perencanaan adalah bidang terapan yang mengubah analisis keruangan menjadi kebijakan tata ruang: RTRW, RDTR, dan rencana indikatif. Geografi menyumbang analisis wilayah, data, dan penilaian dampak; perencanaan menyumbang alat regulasi dan partisipasi. Geograf sangat dicari di Bappeda dan konsultan perencanaan di Indonesia.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T04-S03",
+     "titleId": "Geografi medis dan kesehatan publik",
+     "explanationId": "Geografi medis menelaah sebaran penyakit, akses layanan kesehatan, dan determinan lingkungan-perilaku. Alat utamanya: pemetaan kejadian (disease mapping), analisis klaster, dan studi akses. Kerja bersama dengan epidemiologi menghasilkan intervensi yang lebih tepat lokasi.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T04-S04",
+     "titleId": "Epidemiologi penyakit berbawa vektor",
+     "explanationId": "Penyakit berbawa vektor (malaria, dengue) berpola ruang karena kehidupan nyamuk bergantung lingkungan: genangan air, suhu, kepadatan permukiman. Analisis spasial menghubungkan kasus dengan ekologi vektor dan mobilitas manusia untuk memprediksi risiko. Program pengendalian yang memperhitungkan sebaran kerap lebih efektif daripada pendekatan seragam.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T04-S05",
+     "titleId": "Teknik kebencanaan dan pengurangan risiko",
+     "explanationId": "Teknik kebencanaan menyumbang analisis struktur bangunan, rekayasa mitigasi fisik (tanggul, sabo dam), dan sistem peringatan dini. Geografi menyumbang pemetaan risiko, analisis kerentanan sosial, dan tata kelola. Pengurangan risiko yang efektif, seperti program mitigasi Merapi, selalu memadukan keduanya.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-06-T05",
+   "titleId": "Tradisi Manusia-Lingkungan",
+   "introId": "Topik ini menelusuri evolusi cara geografi membaca relasi manusia-lingkungan sampai kerangka kontemporer.",
+   "subtopics": [
+    {
+     "id": "A-06-T05-S01",
+     "titleId": "Dari determinisme menuju possibilisme",
+     "explanationId": "Determinisme lingkungan awal abad ke-20 menempatkan lingkungan sebagai penentu nasib masyarakat, lalu digantikan possibilisme yang menempatkan manusia sebagai pemilih di antara kemungkinan. Pergeseran ini melatih geografi menyeimbangkan kendala fisik dan otonomi manusia. Mahasiswa menilai contoh modern di mana kedua kekuatan bekerja bersamaan.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T05-S02",
+     "titleId": "Ekologi budaya",
+     "explanationId": "Ekologi budaya menelaah cara masyarakat beradaptasi dengan lingkungan melalui teknologi, praktik, dan kelembagaan, contohnya sistem Subak di Bali yang mengatur air dan kalender budaya dalam satu kesatuan. Pendekatan ini menghormati adaptasi lokal sebagai pengetahuan yang layak dihargai. Kritiknya: cenderung menegaskan kestabilan dan mengabaikan konflik kekuasaan.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T05-S03",
+     "titleId": "Ekologi politik",
+     "explanationId": "Ekologi politik membaca masalah lingkungan melalui relasi kekuasaan dan ekonomi: siapa yang mendapat manfaat, siapa yang menanggung biaya, dan siapa yang menetapkan aturan. Kasus konflik lahan gambut atau perkebunan di Indonesia sangat kaya dianalisis dengan lensa ini. Pendekatan ini melengkapi analisis fisik yang sering mengabaikan perebutan kepentingan.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T05-S04",
+     "titleId": "Kerangka kerentanan dan ketahanan",
+     "explanationId": "Kerangka kerentanan memisahkan paparan (exposure), sensitivitas, dan kapasitas adaptif, sehingga risiko menjadi produk ketiganya; ketahanan menambahkan dimensi pemulihan dan transformasi. Kerangka ini menjadi standar penilaian risiko kebencanaan modern, termasuk dokumen risiko bencana Indonesia. Manfaatnya: risiko tidak disalahkan pada bahaya fisik semata.",
+     "misconception": "Kesalahan umum menyamakan bahaya (hazard) dengan risiko; risiko adalah fungsi bahaya, paparan, dan kerentanan masyarakat."
+    },
+    {
+     "id": "A-06-T05-S05",
+     "titleId": "Sistem bumi dan debat Antroposen",
+     "explanationId": "Sains sistem bumi memandang bumi sebagai subsistem yang terkopel, dan konsep Antroposen menandai periode di mana manusia menjadi gaya geologi dominan. Debatnya mencakup kapan periodenya dimulai, cara mengukurnya, dan implikasi kebijakannya. Bagi geografi, Antroposen menegaskan kebutuhan analisis yang menyatukan proses fisik dan keputusan manusia.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "A-06-T06",
+   "titleId": "Desain Riset Interdisipliner",
+   "introId": "Topik penutup memberi metodologi praktis untuk merancang dan menjalankan riset lintas disiplin.",
+   "subtopics": [
+    {
+     "id": "A-06-T06-S01",
+     "titleId": "Perumusan masalah lintas disiplin",
+     "explanationId": "Perumusan masalah interdisipliner dimulai dengan mendengarkan cara tiap disiplin membingkai masalah, lalu menyusun pertanyaan bersama yang menjaga kepentingan tiap lensa. Teknik yang berguna: penulisan masalah bersama, workshop keringanan, dan pengujian pertanyaan pada pemangku kepentingan. Masalah yang dirumuskan baik menjadi peta jalur kerja tim.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T06-S02",
+     "titleId": "Integrasi konsep dan objek batas",
+     "explanationId": "Boundary object seperti peta risiko, model DAS, atau indikator keberlanjutan memungkinkan disiplin berbeda bekerja pada artefak yang sama dengan tafsir berbeda namun tetap produktif. Integrasi konsep menuntut kamus bersama dan negosiasi definisi. Latihan membuat peta risiko bencana sebagai objek batas menjadi praktikum kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T06-S03",
+     "titleId": "Strategi metode campuran",
+     "explanationId": "Metode campuran (mixed methods) memadukan data kuantitatif (statistik, pemodelan) dan kualitatif (wawancara, observasi) dengan desain konvergen, berurutan, atau eksplanatoris. Desain yang benar menetapkan kapan tiap data memandu keputusan. Contoh: studi adaptasi banjir yang menggabungkan pemodelan genangan dengan wawancara rumah tangga terdampak.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T06-S04",
+     "titleId": "Alur kerja ilmu tim",
+     "explanationId": "Riset tim modern menuntut tata kelola: pembagian peran, protokol data bersama, penulisan kolektif, dan pengelolaan konflik. Alat pendukungnya mencakup repositori data, manajer referensi, dan rapat sinkronisasi rutin. Mahasiswa berlatih dalam tim kecil pada tugas kasus kursus ini.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T06-S05",
+     "titleId": "Kasus Indonesia: DAS, kabut asap, risiko pesisir",
+     "explanationId": "Tiga kasus Indonesia menjadi bahan latihan desain: pengelolaan DAS terpadu (hidrologi-tata ruang-kelembagaan), kabut asap lintas batas (klimatologi-ekonomi-diplomasi), dan risiko pesisir (proses fisik-kerentanan sosial). Mahasiswa merumuskan pertanyaan, memilih metode campuran, dan menunjuk boundary object untuk masing-masing. Latihan ini menjadi ujian praktik utama kursus.",
+     "misconception": null
+    },
+    {
+     "id": "A-06-T06-S06",
+     "titleId": "Orientasi ilmu keberlanjutan",
+     "explanationId": "Ilmu keberlanjutan menuntut riset yang relevan dengan transisi pembangunan: energi, pangan, kota, dan ekosistem, dengan hasil yang dapat dipakai kebijakan. Orientasi ini mengubah ukuran keberhasilan riset: bukan hanya publikasi, tetapi dampak pada keputusan. Mahasiswa menutup kursus dengan menulis ringkasan kebijakan (policy brief) dari kasus yang mereka desain.",
+     "misconception": null
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Peta konsep interdisipliner",
+   "task": "Untuk satu kasus (DAS Ciliwung, kabut asap, atau malaria Papua), buat peta konsep yang menunjukkan kontribusi minimal lima disiplin, arah kausal antar elemen, dan tandai titik integrasi yang paling penting."
+  },
+  {
+   "title": "Workshop desain metode campuran",
+   "task": "Dalam tim 4-5 orang, rancang desain riset campuran untuk kasus adaptasi banjir: tentukan data kuantitatif, data kualitatif, urutan pengumpulan, dan cara integrasi keduanya dalam matriks desain."
+  },
+  {
+   "title": "Analisis bersama data kasus DAS",
+   "task": "Dengan data tutupan lahan dan data penduduk yang disediakan, kelompokkan temuan fisik dan sosial, lalu tuliskan satu penjelasan terpadu banjir hulu-hilir dalam 500 kata."
+  },
+  {
+   "title": "Penyusunan ringkasan kebijakan (policy brief)",
+   "task": "Ubah hasil analisis tim Anda menjadi policy brief 2 halaman untuk kepala daerah: masalah, bukti, tiga opsi kebijakan, dan rekomendasi disertai keterbatasan."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan perbedaan multidisiplinaritas, interdisiplinaritas, dan transdisiplinaritas, serta berikan contoh kegiatan yang sesuai untuk masing-masing.",
+   "type": "konsep"
+  },
+  {
+   "q": "Analisislah kasus kabut asap lintas batas di Sumatra atau Kalimantan sebagai masalah interdisipliner: sebutkan disiplin yang terlibat, kontribusi masing-masing, dan tantangan integrasinya.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa itu boundary object dan mengapa artefak seperti peta risiko bencana efektif menjadi objek batas antar disiplin?",
+   "type": "konsep"
+  },
+  {
+   "q": "Bedakan bahaya (hazard), paparan (exposure), kerentanan (vulnerability), dan risiko (risk); uraikan bagaimana risiko berubah bila paparan meningkat sementara bahaya tetap.",
+   "type": "numerik"
+  },
+  {
+   "q": "Bandingkan lensa ekologi budaya dan ekologi politik dalam menganalisis perluasan kebun di lahan gambut; lensa mana yang mengungkap aspek yang terlewat oleh lensa lainnya?",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Menyebut kerja paralel antar ahli sebagai interdisiplinaritas tanpa integrasi kerangka dan kesimpulan.",
+  "Memaksakan konsep satu disiplin ke disiplin lain tanpa memeriksa pergeseran maknanya.",
+  "Menganggap masalah lingkungan murni teknis dan mengabaikan relasi kekuasaan serta kelembagaan.",
+  "Menyamakan bahaya fisik dengan risiko bencana tanpa menilai paparan dan kerentanan masyarakat.",
+  "Merancang metode campuran tanpa rencana integrasi sehingga temuan kuantitatif dan kualitatif berdiri sendiri."
+ ],
+ "conceptualSummary": "Geografi menjadi ilmu jembatan karena objek kerjanya (ruang dan tempat) adalah arena pertemuan proses alam, tindakan sosial, dan alat teknik. Tradisi manusia-lingkungan telah berkembang dari determinisme-possibilisme ke ekologi budaya, ekologi politik, kerangka kerentanan-ketahanan, dan sains sistem bumi yang terkopel. Riset interdisipliner yang berhasil menuntut perumusan masalah bersama, boundary object, metode campuran yang terintegrasi, dan tata kelola tim yang matang. Kasus Indonesia, dari DAS Ciliwung, kabut asap lintas batas, tata kelola risiko bencana pasca Aceh 2004, hingga malaria Papua, membuktikan bahwa persoalan kebijakan terberat menuntut sintesis lintas disiplin. Mahasiswa keluar dari kursus ini dengan kerangka metodologis untuk riset tim dan komunikasi kebijakan.",
+ "textbooks": [
+  "Turner, B. L., Clark, W. C., Kates, R. W., Richards, J. F., Mathews, J. T., & Meyer, W. B. (Eds.). (1990). The Earth as Transformed by Human Action. Cambridge University Press.",
+  "Goudie, A. S. (2018). Human Impact on the Natural Environment (8th ed.). Wiley-Blackwell.",
+  "Moran, E. F. (2016). People and Nature: An Introduction to Human Ecological Relations (2nd ed.). Wiley-Blackwell.",
+  "Castree, N. (2014). Making Sense of Nature. Routledge.",
+  "Braun, B., & Castree, N. (Eds.). (1998). Remaking Reality: Nature at the Millennium. Routledge."
+ ],
+ "software": [
+  "QGIS",
+  "R (statistical analysis)",
+  "NVivo (qualitative coding)",
+  "Mendeley/Zotero reference managers"
+ ],
+ "competenciesId": [
+  "Menjelaskan antarmuka geografi dengan disiplin pendampingnya.",
+  "Merancang pertanyaan riset interdisipliner yang teruji.",
+  "Menerapkan kerangka manusia-lingkungan pada kasus nyata.",
+  "Mengintegrasikan metode campuran dalam studi kasus.",
+  "Berkomunikasi secara efektif kepada audiens lintas bidang."
+ ],
+ "finalCompetency": "Mahasiswa mampu merancang dan menjalankan riset interdisipliner pada masalah lingkungan Indonesia, mengintegrasikan pengetahuan fisik-sosial-teknis, dan mengomunikasikan hasilnya kepada pembuat kebijakan."
+}

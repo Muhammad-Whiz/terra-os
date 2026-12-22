@@ -1,0 +1,453 @@
+{
+ "code": "K-09",
+ "title": "Advanced Remote Sensing (Penginderaan Jauh Lanjut)",
+ "nameId": "Penginderaan Jauh Lanjut",
+ "division": "Advanced Geography",
+ "divisionId": "Geografi Lanjut",
+ "level": "S2/S3 postgraduate and advanced S1 elective",
+ "semester": "Typically Semester 1-2 (S2 elective)",
+ "credits": "3 SKS",
+ "descriptionId": "Mata kuliah ini memberikan fondasi fisika dan komputasional untuk retrieval kuantitatif penginderaan jauh. Mahasiswa menurunkan konsep transfer radiatif permukaan dan kanopi, mengolah data hyperspectral dengan reduksi dimensi dan unmixing spektral untuk pemetaan mineral dan vegetasi, serta menarik suhu permukaan darat dengan algoritma split-window dan single-channel bersama konsep neraca energi SEBAL dan SSEBI untuk evapotranspirasi. Modul gelombang mikro naik ke polimetri SAR, PolInSAR, dan konsep tomografi; modul biomassa membahas lidar GEDI dan karbon di atas permukaan pada hutan tropis Indonesia. Koreksi atmosfer lanjutan, warna laut, jalur pemrosesan deep learning, dan sains validasi dengan spektroskopi lapangan melengkapi pelatihan yang berjangkar pada aplikasi mangrove, gambut, dan pesisir tropis. Praktikum memakai aliran data Sentinel, Landsat, dan GEDI.",
+ "deepIntroduction": "Penginderaan jauh lanjut menggeser paradigma dari interpretasi visual citra menuju retrieval kuantitatif: dari nilai reflektansi dan suhu terukur, variabel biofisik seperti biomassa, evapotranspirasi, dan kandungan klorofil diestimasi dengan model fisik yang eksplisit. Pusatnya adalah teori transfer radiatif yang menjelaskan perjalanan foton dari matahari, melalui atmosfer dan interaksi kanopi, hingga sensor; tanpa kerangka ini, kalibrasi, koreksi atmosfer, dan inversi variabel tidak dapat dinilai kebenarannya. Mahasiswa pascasarjana perlu memahami bahwa setiap algoritma retrieval berdiri di atas asumsi fisika yang bisa diuji, bukan sekadar formula yang diterapkan pada data.\n\nRelevansi Indonesia sangat tinggi karena tutupan hutan tropis, mangrove, perairan pesisir, dan aktivitas pertambangan menuntut pemantauan berkelanjutan pada skala nasional. Lidar antariksa GEDI menyediakan struktur kanopi hutan hujan Indonesia yang memungkinkan estimasi biomassa dan stok karbon untuk kepentingan REDD+ dan FOLU Net Sink; SAR L-band ALOS dan C-band Sentinel-1 menembus awan tropis yang selama ini menjadi penghambat optik konvensional; sementara hyperspectral membuka kemampuan memetakan mineral alterasi untuk eksplorasi tambang secara lebih presisi. Mata kuliah ini melatih seluruh rantai, mulai dari fisika radiasi, pengolahan data multitemporal, inversi model, hingga perancangan kampanye validasi dengan spektroskopi lapangan, agar mahasiswa mampu mengembangkan produk Earth observation yang teruji dan dapat dipertanggungjawabkan.",
+ "objectivesId": [
+  "Menjelaskan prinsip transfer radiatif yang mendasari retrieval kuantitatif",
+  "Mengolah data hyperspectral dengan unmixing spektral dan metode pemetaan mineral",
+  "Menarik suhu permukaan darat dan mengestimasi evapotranspirasi dengan konsep SEBAL/SSEBI",
+  "Menerapkan pengolahan SAR lanjut termasuk polimetri dan konsep PolInSAR",
+  "Memetakan biomassa dan karbon hutan menggunakan lidar dan data optik",
+  "Merancang kampanye validasi menggunakan spektroskopi lapangan"
+ ],
+ "prerequisitesId": [
+  "Dasar penginderaan jauh",
+  "Dasar fisika",
+  "SIG"
+ ],
+ "conceptsId": [
+  {
+   "term": "Transfer radiatif",
+   "en": "radiative transfer",
+   "def": "Persamaan yang menjelaskan propagasi radiasi melalui medium berabsorpsi dan tersebar seperti atmosfer dan kanopi. Ia menjadi dasar koreksi atmosfer dan inversi variabel biofisik."
+  },
+  {
+   "term": "Unmixing spektral",
+   "en": "spectral unmixing",
+   "def": "Teknik memisahkan spektrum piksel campuran menjadi proporsi komponen murni (endmember) menggunakan model campuran linear atau nonlinear. Hasilnya peta kelimpahan fraksi per piksel."
+  },
+  {
+   "term": "Endmember",
+   "en": "endmember",
+   "def": "Spektrum murni dari komponen dasar permukaan seperti vegetasi, tanah terekspos, dan air, yang menjadi basis campuran piksel. Ekstraksinya dapat dilakukan dari citra atau pustaka spektral."
+  },
+  {
+   "term": "Suhu permukaan darat",
+   "en": "land surface temperature (LST)",
+   "def": "Suhu radiatif permukaan tanah yang diperoleh dari radiansi termal sensor dengan koreksi emisi atmosfer dan emisivitas. LST menjadi input kunci neraca energi permukaan."
+  },
+  {
+   "term": "Algoritma split-window",
+   "en": "split-window algorithm",
+   "def": "Metode LST yang memanfaatkan perbedaan absorpsi antara dua kanal termal berdekatan, seperti band 10 dan 11 Landsat 8, untuk mengoreksi efek atmosfer. Ia memerlukan estimasi emisivitas permukaan."
+  },
+  {
+   "term": "SEBAL",
+   "en": "SEBAL (Surface Energy Balance Algorithm for Land)",
+   "def": "Algoritma neraca energi permukaan berbasis citra yang menghitung fluks panas sensible dan laten untuk menurunkan evapotranspirasi aktual. Kalibrasinya memakai jangkar dingin dan panas dalam citra."
+  },
+  {
+   "term": "Dekomposisi polimetrik",
+   "en": "polarimetric decomposition",
+   "def": "Pemisahan respons SAR kuadrupol menjadi mekanisme sebaran permukaan, double-bounce, dan volume menggunakan model seperti Freeman-Durden atau H/A/alpha. Hasilnya mendukung klasifikasi tutupan dan estimasi struktur vegetasi."
+  },
+  {
+   "term": "Biomassa di atas permukaan",
+   "en": "above-ground biomass (AGB)",
+   "def": "Massa vegetasi hidup di atas tanah per satuan luas yang diestimasi dari lidar, SAR, atau optik melalui alometri. AGB adalah dasar perhitungan stok karbon hutan."
+  },
+  {
+   "term": "Warna laut",
+   "en": "ocean color",
+   "def": "Spektrum radiansi yang keluar dari laut dan dibawa pigmen serta materi tersuspensi, diukur sensor seperti MODIS dan Sentinel-3. Dari situ diturunkan klorofil-a dan kekeruhan perairan."
+  },
+  {
+   "term": "Koreksi atmosfer",
+   "en": "atmospheric correction",
+   "def": "Proses mengubah radiansi puncak atmosfer menjadi reflektansi permukaan dengan model transfer radiatif atau metode empiris. Ia prasyarat analisis multitemporal dan multisensor yang sah."
+  },
+  {
+   "term": "Spektroskopi lapangan",
+   "en": "field spectroscopy",
+   "def": "Pengukuran reflektansi target di lapangan dengan spektrometer portabel sebagai data referensi validasi. Ia menyediakan data kalibrasi dan penilaian ketidakpastian produk citra."
+  },
+  {
+   "term": "Inversi retrieval",
+   "en": "retrieval inversion",
+   "def": "Proses menaksir parameter permukaan dari pengamatan radiometrik dengan membalikkan model forward, misalnya lewat look-up table atau optimasi. Keunikan solusinya bergantung kualitas data dan informasi prior."
+  }
+ ],
+ "theoriesId": [
+  "Teori transfer radiatif kanopi vegetasi keluarga SAIL: memodelkan interaksi foton dengan arsitektur daun dan sudut pengamatan sehingga variabel seperti LAI dapat diinversi secara fisik.",
+  "Fisika reflektif matahari dan emisi termal: menjelaskan bagaimana permukaan memantulkan dan memancarkan radiasi menurut hukum Planck, Stefan-Boltzmann, dan sifat spektral material.",
+  "Teori sebaran elektromagnetik untuk SAR: menjelaskan mekanisme permukaan, double-bounce, dan volume yang menentukan tanda tangan polarimetrik objek.",
+  "Teori bio-optik warna laut: mengaitkan konsentrasi klorofil, sedimen, dan materi terlarut dengan sifat penyerapan dan hamburan optik perairan.",
+  "Kerangka validasi dan ketidakpastian produk Earth observation: menetapkan protokol pembandingan langsung dengan pengukuran lapangan dan pelaporan ketidakpastian produk yang bertanggung jawab."
+ ],
+ "applicationsId": [
+  "Pemantauan karbon hutan tropis untuk mendukung REDD+ dan target FOLU Net Sink Indonesia",
+  "Pemetaan evapotranspirasi untuk pengelolaan irigasi dan ketersediaan air pertanian",
+  "Pemetaan ekosistem mangrove dan akuntansi blue carbon pesisir",
+  "Survei pemetaan mineral dan geologi dengan citra multispektral dan hyperspectral"
+ ],
+ "indonesiaExamples": [
+  {
+   "title": "Estimasi biomassa hutan tropis dengan lidar GEDI di Sumatra dan Kalimantan",
+   "location": "Hutan hujan dataran rendah Sumatra dan Kalimantan",
+   "detail": "GEDI mengukur struktur kanopi hutan tropis Indonesia dengan profil lidar 25 meter dan digunakan bersama data optik dan SAR untuk memetakan biomassa di atas permukaan. Estimasi AGB dari GEDI menjadi masukan penting untuk pelaporan karbon REDD+ dan perencanaan FOLU Net Sink, terutama pada hutan sekunder dan area logging terpilih yang sulit diinventarisasi langsung."
+  },
+  {
+   "title": "Pemetaan mineral dengan citra hyperspectral di wilayah alterasi hidrotermal",
+   "location": "Sabuk gunung api Jawa dan Sumbawa",
+   "detail": "Citra hyperspectral seperti Hyperion (EO-1) dan PRISMA dipakai peneliti Indonesia untuk memetakan mineral alterasi seperti kaolinit, alunit, dan illit melalui fitur absorpsi diagnostik pada SWIR. Pemetaan ini membantu eksplorasi tambang dengan mempersempit zona alterasi argilik dan silisik sebelum survei lapangan, mengurangi biaya dan risiko eksplorasi di daerah vulkanik."
+  },
+  {
+   "title": "Evapotranspirasi SEBAL untuk pengelolaan irigasi di Jawa",
+   "location": "Daerah irigasi Jawa Barat dan Jawa Tengah",
+   "detail": "Peneliti BRIN dan universitas menerapkan algoritma SEBAL pada citra Landsat untuk menghitung evapotranspirasi aktual petak sawah di daerah irigasi Jawa. Hasilnya membandingkan kebutuhan air antar petak dan mengungkap area dengan kinerja irigasi rendah, menjadi dasar alokasi air dan perbaikan jaringan pada musim kemarau."
+  },
+  {
+   "title": "Pemetaan mangrove dan blue carbon dengan ALOS PALSAR dan Sentinel",
+   "location": "Pesisir Sumatra, Kalimantan, dan Papua",
+   "detail": "Data SAR L-band ALOS PALSAR dan Sentinel-1/2 digunakan untuk memetakan luas dan struktur mangrove Indonesia yang tahan awan tropis, termasuk pemetaan nasional mangrove. Dikombinasikan dengan alometri lapangan, peta tersebut menghitung stok karbon biru yang menjadi dasar program restorasi mangrove dan klaim karbon."
+  }
+ ],
+ "internationalExample": "Misi BIOMASS European Space Agency yang diluncurkan pada 2025 membawa SAR P-band pertama di antariksa untuk mengukur biomassa hutan tropis dunia secara langsung, karena gelombang P mampu menembus kanopi dan berinteraksi dengan batang tempat sebagian besar biomassa tersimpan. Misi ini menjadi tolok ukur internasional bagi estimasi karbon hutan tropis dan pelengkap lidar GEDI pada wilayah seperti Amazon dan Asia Tenggara.",
+ "topics": [
+  {
+   "topic_id": "T1",
+   "titleId": "Transfer radiatif dan retrieval kuantitatif",
+   "introId": "Topik ini meletakkan fondasi fisika radiasi yang membuat retrieval kuantitatif menjadi mungkin dan dapat dinilai kebenarannya. Mahasiswa memahami model kanopi, strategi empiris versus fisik, serta peran informasi prior dalam inversi.",
+   "subtopics": [
+    {
+     "id": "T1-S1",
+     "titleId": "Dasar transfer radiatif atmosfer-permukaan",
+     "explanationId": "Persamaan transfer radiatif menyatakan bahwa radiansi yang tiba di sensor adalah jumlah kontribusi reflektansi permukaan yang teratenuasi, hamburan atmosfer (path radiance), dan radiasi termal. Komponen transmisi, absorpsi gas, dan hamburan Rayleigh-Mie harus dikuantifikasi agar reflektansi permukaan dapat dipulihkan. Pemahaman ini menjelaskan mengapa koreksi atmosfer bukan langkah kosmetik melainkan syarat fisik analisis kuantitatif.",
+     "misconception": "Mahasiswa sering menganggap nilai reflektansi top-of-atmosphere dapat dibandingkan langsung antar tanggal tanpa koreksi atmosfer, padahal perbedaan path radiance dan tebal aerosol merusak analisis perubahan."
+    },
+    {
+     "id": "T1-S2",
+     "titleId": "Konsep model transfer radiatif kanopi keluarga SAIL",
+     "explanationId": "Model SAIL memodelkan kanopi sebagai koleksi daun dengan distribusi sudut kemiringan tertentu dan menghitung interaksi empat aliran radiasi turun, naik, dan terhambur. Turunan keluarganya seperti PROSAIL menggabungkan model daun PROSPECT dengan SAIL sehingga parameter LAI, kandungan klorofil, dan kandungan air daun dapat diinversi dari spektrum. Simulasi keluarga model ini menjadi dasar desain algoritma retrieval dan analisis sensitivitas.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S3",
+     "titleId": "Strategi retrieval empiris versus fisik",
+     "explanationId": "Strategi empiris menghubungkan data citra dengan pengukuran lapangan lewat regresi, cepat dan akurat dalam rentang data pelatihan tetapi sulit digeneralisasi antar lokasi dan sensor. Strategi fisik membalik model transfer radiatif sehingga transferabel dan dapat diinterpretasi, dengan biaya komputasi dan kebutuhan parameter atmosfer yang lebih tinggi. Pilihan keduanya harus disesuaikan dengan tujuan, ketersediaan data lapangan, dan kebutuhan ekstrapolasi.",
+     "misconception": "Kesalahan umum adalah menerapkan persamaan regresi hasil kalibrasi di lokasi lain tanpa validasi ulang, padahal koefisien empiris sangat bergantung kondisi lokal."
+    },
+    {
+     "id": "T1-S4",
+     "titleId": "Metode inversi dan look-up table",
+     "explanationId": "Inversi dapat dilakukan dengan optimasi iteratif yang meminimalkan residu antara pengamatan dan prediksi model, atau dengan look-up table yang menyimpan simulasi forward pada grid parameter untuk dicocokkan cepat dengan pengamatan. LUT menyelesaikan masalah kecepatan dan keunikan solusi dengan memilih kandidat terdekat berdasarkan jarak spectral. Desain grid dan jarak pencocokan menentukan ketelitian dan bias retrieval.",
+     "misconception": null
+    },
+    {
+     "id": "T1-S5",
+     "titleId": "Ketidakpastian retrieval dan informasi prior",
+     "explanationId": "Masalah inversi sering ill-posed karena banyak kombinasi parameter menghasilkan spektrum serupa, sehingga informasi prior seperti rentang fisiologis LAI dan klimatologi digunakan untuk menstabilkan solusi. Kerangka Bayesian menyatukan prior dengan likelihood pengamatan menghasilkan estimasi posterior beserta ketidakpastiannya. Pelaporan retrieval tanpa rentang ketidakpastian dianggap tidak memadai dalam standar produk Earth observation modern.",
+     "misconception": "Mahasiswa kerap melaporkan nilai tunggal retrieval tanpa interval ketidakpastian, menyembunyikan ambigu solusi yang melekat pada inversi."
+    }
+   ]
+  },
+  {
+   "topic_id": "T2",
+   "titleId": "Analisis hyperspectral",
+   "introId": "Topik ini membahas karakteristik data imaging spectrometer dan tekniknya mulai dari reduksi dimensi hingga pemetaan mineral dan diskriminasi spesies. Unmixing spektral menjadi instrumen sentral analisis piksel campuran.",
+   "subtopics": [
+    {
+     "id": "T2-S1",
+     "titleId": "Karakteristik data imaging spectrometer",
+     "explanationId": "Imaging spectrometer mengukur puluhan hingga ratusan kanal kontinu berlebar kanal sempit (misalnya 10 nm) sehingga menghasilkan kurva reflektansi nyata, bukan sampel diskrit kasar. Karakteristiknya menuntut koreksi atmosfer cermat karena artefak absorpsi dan noise band berdampingan, serta data berukuran besar. Data Hyperion, PRISMA, dan EnMAP adalah contoh sensor ruang angkasa yang dipakai untuk pemetaan mineral dan vegetasi.",
+     "misconception": "Mahasiswa menganggap banyak kanal otomatis berarti informasi lebih banyak, padahal kanal bertetangga sangat berkorelasi dan menuntut reduksi dimensi serta pemilihan fitur."
+    },
+    {
+     "id": "T2-S2",
+     "titleId": "Reduksi dimensi (PCA, MNF)",
+     "explanationId": "PCA memutar sumbu data ke arah varians terbesar, sedangkan MNF (minimum noise fraction) menataurkan dengan estimasi noise sehingga komponen urut berdasarkan rasio sinyal-noise dan lebih cocok untuk hyperspectral. Beberapa komponen pertama menampung sebagian besar informasi dan sisanya dominan noise, memungkinkan analisis pada ruang dimensi rendah. MNF juga menjadi langkah awal pencarian endmember pada metode seperti pixel purity index.",
+     "misconception": null
+    },
+    {
+     "id": "T2-S3",
+     "titleId": "Unmixing spektral dan ekstraksi endmember",
+     "explanationId": "Model campuran linear menyatakan spektrum piksel sebagai penjumlahan berbobot spektrum endmember, dan solusi kekeliruan kuadrat terkecil dengan kendala jumlah satu dan nonnegatif menghasilkan peta fraksi. Ekstraksi endmember dari citra dilakukan dengan algoritma seperti PPI, N-FINDR, atau VCA, atau dari pustaka spektral terukur. Keberhasilan unmixing sangat bergantung pada asumsi bahwa piksel memang campuran linear, yang tidak selalu berlaku untuk kanopi bertumpuk.",
+     "misconception": "Kesalahan umum adalah memaksa unmixing linear pada fenomena yang sifat campurannya nonlinear seperti kanopi multislopi, lalu menafsirkan fraksi keluaran sebagai kebenaran fisik."
+    },
+    {
+     "id": "T2-S4",
+     "titleId": "Pemetaan mineral dengan fitur absorpsi diagnostik",
+     "explanationId": "Mineral alterasi memiliki fitur absorpsi elektronik dan vibrasi khas, misalnya kaolinit pada sekitar 2,16 dan 2,20 mikrometer, alunit pada 2,17, dan karbonat pada 2,33 mikrometer di daerah SWIR. Teknik pemetaannya mencakup spectral angle mapper, spectral feature fitting, dan rasio band terkalibrasi setelah koreksi atmosfer presisi. Hasilnya mempersempit zona alterasi argilik, filik, dan silisik untuk eksplorasi tambang dan studi geotermal.",
+     "misconception": "Mahasiswa sering memakai SAM pada reflektansi tanpa koreksi atmosfer memadai sehingga sudut spektral tergeser dan mineral salah identifikasi."
+    },
+    {
+     "id": "T2-S5",
+     "titleId": "Diskriminasi spesies tanaman dan mangrove",
+     "explanationId": "Perbedaan spektral antar spesies berada pada geseran merah (red edge), fitur xanthophyll daerah 531 nm, dan struktur kimia daun, sehingga citra hyperspectral dapat memisahkan spesies yang tampak serupa pada multispektral. Pada mangrove, diskriminasi genus dan spesies mendukung pemantauan restorasi dan inventarisasi blue carbon. Diskriminasi menuntut pengukuran lapangan sinkron, koreksi geometri, dan pengujian terhadap variabilitas fenologi.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T3",
+   "titleId": "Penginderaan jauh termal",
+   "introId": "Topik ini mengajarkan jalur radiansi termal menjadi suhu permukaan dan pemanfaatannya dalam neraca energi permukaan. Algoritma LST dan model SEBAL/SSEBI dipraktikkan pada data Landsat untuk kebutuhan irigasi.",
+   "subtopics": [
+    {
+     "id": "T3-S1",
+     "titleId": "Algoritma dari radiansi termal ke LST",
+     "explanationId": "Jalur pengambilan LST dimulai dari konversi DN ke radiansi, lalu ke suhu brightness dengan inversi hukum Planck pada band termal, dan akhirnya koreksi emisi atmosfer serta emisivitas menghasilkan LST. Setiap langkah menambah asumsi, sehingga pilihan algoritma harus disesuaikan dengan data sensor dan kondisi atmosfer tersedia. LST yang dihasilkan adalah suhu radiatif permukaan, berbeda dengan suhu udara di ketinggian pengukuran stasiun.",
+     "misconception": "Mahasiswa sering menyamakan suhu brightness band termal dengan suhu permukaan, padahal selisihnya bisa beberapa derajat tergantung atmosfer dan emisivitas."
+    },
+    {
+     "id": "T3-S2",
+     "titleId": "Metode split-window dan single-channel",
+     "explanationId": "Split-window memanfaatkan dua band termal berdekatan yang respons atmosfernya berbeda untuk mengoreksi efek atmosfer, lazim pada MODIS dan Sentinel-3, dengan koefisien yang bergantung kandungan uap air. Single-channel memakai satu band seperti band 10 Landsat 8 dan membutuhkan profil atmosfer dari radiosonde atau data reanalysis untuk simulasi transmisi. Akurasi keduanya bergantung kualitas estimasi uap air dan emisivitas.",
+     "misconception": null
+    },
+    {
+     "id": "T3-S3",
+     "titleId": "Estimasi emisivitas",
+     "explanationId": "Emisivitas permukaan bergantung bahan dan tekstur, berkisar sekitar 0,85 untuk tanah terekspos hingga mendekati 0,99 untuk kanopi lebat dan air. Estimasinya dapat memakai metode NDVI threshold, klasifikasi tutupan dengan nilai literatur, atau normalisasi emissivity seperti TES pada ASTER. Kesalahan emisivitas 0,05 dapat menggeser LST hingga beberapa derajat, jadi dokumentasi metode emisivitas wajib dalam laporan.",
+     "misconception": "Kesalahan umum adalah memakai satu nilai emisivitas global untuk semua piksel padahal lahan campuran perkotaan dan pertanian sangat bervariasi."
+    },
+    {
+     "id": "T3-S4",
+     "titleId": "Konsep neraca energi SEBAL dan SSEBI",
+     "explanationId": "SEBAL menyelesaikan neraca energi permukaan per piksel dengan memilih jangkar dingin (pertanian basah) dan panas (lahan kering) untuk menakar fluks sensible, sehingga fluks laten alias evapotranspirasi diperoleh. SSEBI menyederhanakan pendekatan dengan hubungan antara suhu permukaan dan reflektansi untuk menaksir evaporative fraction tanpa jangkar eksplisit. Keduanya menuntut data termal, meteorologi, dan albedo yang konsisten secara temporal.",
+     "misconception": "Mahasiswa sering memilih jangkar panas pada lahan yang tidak benar-benar kering sesungguhnya seperti atap industri, sehingga skala fluks sensible salah dan ET seluruh citra bias."
+    },
+    {
+     "id": "T3-S5",
+     "titleId": "Pemetaan evapotranspirasi untuk daerah irigasi",
+     "explanationId": "Peta ET aktual per petak membandingkan kinerja penggunaan air antar blok irigasi dan mendeteksi petak dengan kekurangan pasokan atau saluran buntu. Dikombinasikan dengan data curah hujan, ET menghasilkan neraca air bulanan untuk pengelolaan jaringan dan perencanaan tanam musim kemarau. Validasi dilakukan dengan lysimeter, Bowen ratio, atau data penakar evaporasi di lapangan.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T4",
+   "titleId": "Penginderaan jauh gelombang mikro lanjut",
+   "introId": "Topik ini membahas fisika sebaran SAR dan teknik lanjut dari dekomposisi polimetrik hingga konsep PolInSAR dan tomografi. Aplikasi kelembapan tanah dan deformasi menutup modul dengan penggunaan operasional.",
+   "subtopics": [
+    {
+     "id": "T4-S1",
+     "titleId": "Mekanisme sebaran SAR",
+     "explanationId": "Respons SAR permukaan berasal dari sebaran permukaan (surface scattering) pada bidang kasar, double-bounce antara batang dan tanah, dan sebaran volume pada kanopi daun dan cabang. Panjang gelombang menentukan penetrasi: X-band bereaksi pada bagian atas kanopi, C-band pada kanopi dan vegetasi pendek, L-band dan P-band menembus lebih dalam hingga batang. Memahami mekanisme ini mencegah salah tafsir polarisasi dan pilih sensor untuk aplikasi tertentu.",
+     "misconception": "Mahasiswa sering menganggap SAR mengukur reflektansi seperti optik, padahal yang diukur adalah koefisien hamburan balik yang bergantung panjang gelombang, polarisasi, dan geometri sebaran."
+    },
+    {
+     "id": "T4-S2",
+     "titleId": "Dekomposisi polimetrik (Freeman-Durden, H/A/alpha)",
+     "explanationId": "Data kuadrupol diuraikan matriks kohorensi atau kovariansnya menjadi kontribusi permukaan, double-bounce, dan volume pada model Freeman-Durden, atau ke dalam entropi, anisotropi, dan sudut rata-rata pada Cloude-Pottier H/A/alpha. Dekomposisi memungkinkan klasifikasi tanpa pelatihan: hutan lebat dominan volume, permukiman dominan double-bounce, dan air tenang dominan permukaan. Sentinel-1 dengan dua polarisasi terbatas, sehingga dekomposisi penuh memerlukan data ALOS-2, RADARSAT, atau NISAR.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S3",
+     "titleId": "Konsep tinggi hutan PolInSAR",
+     "explanationId": "PolInSAR menggabungkan interferometri dan polimetri: perbedaan koherensi antar polarisasi pada dua akuisisi memungkinkan estimasi tinggi pusat hamburan kanopi melalui model invert kanopi seperti RVoG. Dengan baseline yang sesuai, tinggi hutan dapat ditaksir tanpa asumsi kepadatan penuh seperti pada allometri optik. Teknik ini memerlukan SAR kuadrupol dengan baseline wajar dan menangani decorrelasi temporal pada hutan hujan tropis.",
+     "misconception": "Kesalahan umum adalah memakai baseline terlalu panjang sehingga koherensi hilang, lalu menginterpretasikan hasil tinggi PolInSAR yang sebenarnya sudah tidak valid."
+    },
+    {
+     "id": "T4-S4",
+     "titleId": "Pengantar tomografi SAR",
+     "explanationId": "TomoSAR membentuk resolusi vertikal dengan menggabungkan banyak akuisisi pada baseline berbeda, sehingga profil hamburan per ketinggian dapat direkonstruksi dan lapisan bawah kanopi terpisah dari atasnya. Misi eksperimen seperti Tandem-X dengan baseline lintas jalur mendemonstrasikan konsep ini untuk hutan dan kota. Tomografi menuntut banyak citra dan estimasi awan faset kohorensi, menjadikannya topik riset bukan operasional rutin.",
+     "misconception": null
+    },
+    {
+     "id": "T4-S5",
+     "titleId": "Aplikasi kelembapan tanah dan deformasi",
+     "explanationId": "Kelembapan tanah permukaan menaikkan konstanta dielektrik sehingga mengubah koherensi hamburan balik, dan diestimasi dari time series Sentinel-1 dengan model empiris atau fisik seperti cyGNSS dan SMAP untuk kalibrasi. Interferometri SAR mengukur deformasi milimeter hingga sentimeter pada sesar, sulingan air tanah, dan bangunan. Kedua aplikasi menuntut pemahaman koreksi atmosfer troposfer-ionosfer dan dekorrelasi geometris-temporal.",
+     "misconception": "Mahasiswa menganggap koherensi tinggi otomatis berarti permukaan stabil, padahal vegetasi, geometri, dan noise ionosfer dapat merendahkan koherensi tanpa ada gerakan tanah."
+    }
+   ]
+  },
+  {
+   "topic_id": "T5",
+   "titleId": "Retrieval vegetasi dan biomassa",
+   "introId": "Topik ini menghubungkan pengukuran struktural vegetasi dengan estimasi biomassa dan karbon, dari batas indeks vegetasi optik hingga lidar antariksa GEDI. Kasus hutan tropis dan mangrove Indonesia menjadi penerapan utama.",
+   "subtopics": [
+    {
+     "id": "T5-S1",
+     "titleId": "Indeks vegetasi optik dan keterbatasannya",
+     "explanationId": "Indeks seperti NDVI, EVI, dan NDWI memanfaatkan kontras reflektansi merah, merah tepi, dan NIR untuk mengindikasi kelicinan kanopi, tetapi jenuh pada kanopi lebat dan campur pengaruh latar tanah serta atmosfer. NDVI jenuh sekitar LAI 3 sehingga tidak bisa membedakan hutan sekunder tua dari perkebunan lebat. Oleh karena itu estimasi biomassa modern tidak lagi mengandalkan NDVI semata dan menggabungkan struktur dari lidar atau SAR.",
+     "misconception": "Kesalahan umum adalah menafsirkan nilai NDVI langsung sebagai biomassa, padahal saturasi dan perbedaan arsitektur spesies membuat hubungan keduanya sangat tidak linear."
+    },
+    {
+     "id": "T5-S2",
+     "titleId": "Pengukuran struktur kanopi lidar (GEDI)",
+     "explanationId": "GEDI memancarkan pulsa laser 1064 nm dan mencatat profil gema vertikal kanopi 25 meter pada lintasan sampel di garis lintang 51,6 derajat utara hingga selatan, mencakup seluruh Indonesia. Parameter keluarannya meliputi tinggi kanopi (RH95, RH98), elevasi tanah, dan vertical cover. Sampel diskret GEDI diinterpolasi atau diextrapolasi dengan data optik dan SAR untuk menghasilkan peta kontinu tinggi kanopi dan struktur.",
+     "misconception": "Mahasiswa sering menganggap GEDI menyediakan peta kontinu, padahal ia berpola garis sampel dan butir butirannya menuntut strategi upscaling sebelum dipetakan area luas."
+    },
+    {
+     "id": "T5-S3",
+     "titleId": "Pemetaan biomassa dan alometri",
+     "explanationId": "AGB dihitung dari diameter setangkai, kerapatan kayu, dan tinggi melalui persamaan alometri, lalu dihubungkan dengan pengukuran sensor melalui regresi atau pembelajaran mesin. Model terbaik memadukan lidar tinggi kanopi, SAR efek volume, dan optik fenologi, serta divalidasi dengan plot inventarisasi independen. Ketidakpastian alometri sering mendominasi kesalahan total estimasi biomassa regional.",
+     "misconception": null
+    },
+    {
+     "id": "T5-S4",
+     "titleId": "Estimasi karbon hutan tropis Indonesia",
+     "explanationId": "Estimasi stok karbon nasional memanfaatkan peta biomassa dari kombinasi GEDI, ALOS-2, dan Sentinel untuk mendukung pelaporan REDD+ dan target FOLU Net Sink 2030. Tantangan khasnya adalah heterogenitas hutan sekunder, area logging terpilih, dan kebun yang secara spektral mirip hutan. Praktik baik menyertakan validasi plot lapangan di seluruh tipe hutan dan pelaporan ketidakpastian peta karbon.",
+     "misconception": "Kesalahan umum adalah mengklaim akurasi peta karbon nasional dari satu plot validasi lokal, padahal sampel validasi harus merepresentasikan gradasi biomassa seluruh wilayah."
+    },
+    {
+     "id": "T5-S5",
+     "titleId": "Biomassa mangrove dan akuntansi blue carbon",
+     "explanationId": "Mangrove menyimpan karbon sangat tinggi per hektar pada biomassa di atas tanah dan sedimennya, sehingga pemetaan luas dan strukturnya menentukan perhitungan blue carbon. SAR L-band sensitif terhadap struktur batang mangrove dan dikombinasikan dengan tinggi kanopi lidar untuk estimasi AGB per jenis zona. Akuntansi karbon biru mendukung restorasi mangrove nasional dan potensi kredit karbon dengan syarat baseline dan permanensi yang jelas.",
+     "misconception": null
+    }
+   ]
+  },
+  {
+   "topic_id": "T6",
+   "titleId": "Warna laut dan perairan pesisir",
+   "introId": "Topik ini membahas pengukuran warna laut dan algoritma bio-optik untuk klorofil serta sedimen tersuspensi, diterapkan pada terumbu karang, lamun, dan perikanan. Koreksi atmosfer di atas air menjadi isu teknis sentral.",
+   "subtopics": [
+    {
+     "id": "T6-S1",
+     "titleId": "Radiansi keluar air dan model bio-optik",
+     "explanationId": "Sinyal warna laut adalah radiansi yang keluar dari kolom air (water-leaving radiance) setelah mencerminkan interaksi pigmen fitoplankton, materi tersuspensi, dan warna terlarut (CDOM). Model bio-optik menjelaskan absorpsi dan hamburan komponen tersebut sebagai fungsi konsentrasinya, dan inversinya menurunkan klorofil-a serta kekeruhan. Sinyal ini biasanya hanya 5-10 persen dari radiansi puncak atmosfer sehingga koreksi atmosfer menentukan keberhasilan retrieval.",
+     "misconception": "Mahasiswa sering memperlakukan reflektansi perairan seperti reflektansi daratan, padahal sinyalnya sangat lemah dan dominan dihamburkan atmosfer sehingga tanpa koreksi cermat hasilnya tak bermakna."
+    },
+    {
+     "id": "T6-S2",
+     "titleId": "Algoritma klorofil dan sedimen tersuspensi",
+     "explanationId": "Algoritma standar seperti OC3 dan OC4 memakai rasio band biru-hijau untuk klorofil pada perairan jernih, sedangkan perairan pesisir keruh memerlukan algoritma regional dan band merah seperti pada pendekatan NDCI. Sedimen tersuspensi ditaksir dari reflektansi merah dan NIR dengan regresi terkalibrasi data pengukuran lapangan. Kalibrasi regional dengan sampling sinkron adalah kunci akurasi di perairan tropis yang sifat optiknya kompleks.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S3",
+     "titleId": "Pemetaan terumbu karang dan lamun",
+     "explanationId": "Perairan dangkal diremote dengan atmosferik dan pengoreksi kolom air seperti Lyzenga dan pendekatan semianalitik Simeili-Orange, memisahkan kedalaman, jenis dasar, dan tutupan lamun dari reflektansi gabungan. Citra multispektral resolusi tinggi dan hyperspectral meningkatkan kemampuan diskriminasi benthic habitat. Batas akurasi ditentukan oleh turbiditas, kedalaman optik, dan sameness spektral antar tipe dasar.",
+     "misconception": "Kesalahan umum adalah memetakan benthic habitat tanpa koreksi efek kedalaman sehingga karang dangkal dan padang lamun terklasifikasi serupa meskipun tipe dasarnya berbeda."
+    },
+    {
+     "id": "T6-S4",
+     "titleId": "Koreksi atmosfer di atas air",
+     "explanationId": "Koreksi di atas perairan menuntut penghapusan hamburan atmosfer yang mendominasi sinyal, penanganan glint matahari, dan perkiraan hamburan jarak dekat yang berasal dari buih serta aerosol laut. Metode NIR band dark pixel menjadi langkah standar karena perairan jernih hampir hitam pada NIR. Kesalahan koreksi kecil dapat mengubah estimasi klorofil besar, sehingga validasi dengan pengukuran in situ mutlak.",
+     "misconception": null
+    },
+    {
+     "id": "T6-S5",
+     "titleId": "Aplikasi perikanan dan akuakultur",
+     "explanationId": "Peta klorofil dan suhu permukaan laut digunakan untuk mengidentifikasi zona upwelling yang kaya nutrien dan memandu lokasi potensi penangkapan ikan pelagis kecil. Pada akuakultur, pemantauan kekeruhan dan eutrofikasi kolam tambak serta pencemaran tambak menjadi indikator kesehatan produksi. Integrasi time series sentinel-3 dan MODIS dengan data tangkapan nelayan memperkuat analisis hubungan lingkungan-hasil tangkapan.",
+     "misconception": "Mahasiswa kerap mengklaim hubungan langsung klorofil dengan volume tangkapan tanpa mempertimbangkan dinamika samudera serta upaya penangkapan yang memengaruhi data tangkapan."
+    }
+   ]
+  },
+  {
+   "topic_id": "T7",
+   "titleId": "Koreksi atmosfer, deep learning, dan validasi",
+   "introId": "Topik penutup merangkai kode koreksi atmosfer, metode empiris, jalur deep learning, dan sains validasi yang menuntun produksi data Earth observation yang dapat dipercaya. Spektroskopi lapangan menjadi instrumen final penilaian ketidakpastian.",
+   "subtopics": [
+    {
+     "id": "T7-S1",
+     "titleId": "Kode koreksi transfer radiatif (6S)",
+     "explanationId": "Kode 6S menghitung transmisi atmosfer dan path radiance untuk geometri matahari-sensor tertentu dengan model aerosol yang dipilih, dan menjadi mesin di balik LAADS serta paket seperti Py6S dan atmospheric correction di Google Earth Engine. Input kunci adalah aerosol optical depth, kandungan uap air, dan geometri akuisisi. Praktik baiknya memakai estimasi AOD dari band band biru citra itu sendiri bila data yang tersedia tidak lengkap.",
+     "misconception": "Mahasiswa sering memilih model aerosol default tanpa mengecek kondisi lokal seperti aerosol asap karhutla atau laut, sehingga reflektansi permukaan hasil koreksi bias."
+    },
+    {
+     "id": "T7-S2",
+     "titleId": "Empirical line dan dark object subtraction",
+     "explanationId": "Empirical line menkalibrasi citra dengan target reflectance terukur di lapangan berkas cahaya gelap dan terang, lalu menerapkan penyesuaian linear per band, akurat bila target mewakili rentang reflektansi. Dark object subtraction mengurangi path radiance diestimasi dari piksel tergelap, praktis untuk data historis tanpa profil atmosfer. Keduanya murah namun terbatas: DOS tidak mengoreksi transmisi penuh dan empirical line bergantung representativitas target.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S3",
+     "titleId": "Jalur retrieval deep learning",
+     "explanationId": "Jaringan konvolusi dan transformer memungkinkan retrieval variabel biofisik secara end-to-end dengan pelatihan pada pasangan citra dan label lapangan atau data simulasi model transfer radiatif. Keunggulannya mengatasi nonlinearitas dan data multisensor, tetapi keberhasilannya ditentukan kualitas label, domain representatif, dan interpretability. Praktik baiknya menguji ekstrapolasi spasiotemporal dan menyandingkan dengan baseline fisik agar tidak kalah transparan.",
+     "misconception": "Kesalahan umum adalah menilai model deep learning hanya dari metrik holdout acak, padahal hambatan riilnya adalah ekstrapolasi ke wilayah atau musim yang tak pernah dilihat saat pelatihan."
+    },
+    {
+     "id": "T7-S4",
+     "titleId": "Desain validasi dan protokol data referensi",
+     "explanationId": "Validasi produk Earth observation memerlukan desain sampling yang memilih lokasi acak terstruktur pada strata, protokol pengukuran yang kompatibel dengan skala piksel, serta dokumentasi metadata lapangan. Direct validation membandingkan pengukuran lapangan dengan piksel sensor, sementara cross-validation antar produk memakai standar referensi yang lebih tinggi. Protokol CEOS-LPV dan standar QA/QC memandu komparabilitas antar tim dan waktu.",
+     "misconception": null
+    },
+    {
+     "id": "T7-S5",
+     "titleId": "Spektroskopi lapangan dan neraca ketidakpastian",
+     "explanationId": "Spektrometer portabel mengukur reflektansi target, radiance matahari, dan target referensi panel untuk menghasilkan data spektral lapangan yang mengalibrasi citra dan menverifikasi unmixing serta pemetaan mineral. Neraca ketidakpastian mengumpulkan komponen kesalahan pengukuran, georeferensi, temporal mismatch, dan model retrieval menjadi total uncertainty yang dilaporkan. Laporan produk tanpa uncertainty budget dianggap tidak lengkap dalam standar sains Earth observation modern.",
+     "misconception": "Mahasiswa sering mencampuradukkan error lapangan dengan error citra tanpa membahas ketidakcocokan skala antara footprint spektrometer dan piksel sensor, yang sebenarnya menghasilkan validasi semu."
+    }
+   ]
+  }
+ ],
+ "practicalExercises": [
+  {
+   "title": "Unmixing spektral citra hyperspectral",
+   "task": "Unduh data hyperspectral PRISMA atau simulasi EnMAP untuk satu area Indonesia, lakukan koreksi atmosfer dan MNF, ekstraksi endmember dengan PPI atau VCA, lalu hitung peta fraksi vegetasi-tanah-abu dengan unmixing kendala nonnegatif. Bandingkan hasilnya dengan klasifikasi terbimbing multispektral dan tulis analisis keunggulan serta keterbatasan masing-masing."
+  },
+  {
+   "title": "Retrieval LST Landsat dan ET dengan konsep SEBAL",
+   "task": "Proses satu scene Landsat 8/9 musim kemarau di daerah irigasi Jawa: konversi radiansi, LST single-channel dengan estimasi emisivitas NDVI threshold, albedo dan NDVI, lalu hitung evaporative fraction dengan pendekatan SSEBI. Bandingkan peta ET dengan pola jaringan irigasi dan tuliskan petak dengan kinerja rendah."
+  },
+  {
+   "title": "Pengolahan polimetri Sentinel-1 untuk mangrove",
+   "task": "Ambil dua scene Sentinel-1 SLC (VV+VH) musim hujan dan kemarau di kawasan mangrove pesisir, dekomposisi terbatas dengan SNAP, hitung rasio polimetrik dan indeks RVI, lalu klasifikasi mangrove daratan-air dan bandingkan antar musim. Dokumentasikan dekorelasi musiman dan implikasinya untuk pemetaan struktur."
+  },
+  {
+   "title": "Pengolahan GEDI tinggi kanopi untuk satu situs hutan Indonesia",
+   "task": "Unduh footprints GEDI L2A untuk satu kabupaten di Sumatra atau Kalimantan, bersihkan kualitas flag, ekstraksi RH95 dan cover, lalu upscaling tinggi kanopi dengan regresi terhadap Sentinel-2 dan tekstur. Estimasi AGB dengan alometri regional yang dirujuk dan laporkan rentang ketidakpastian hasilnya."
+  }
+ ],
+ "evaluationQuestions": [
+  {
+   "q": "Jelaskan mengapa koreksi atmosfer adalah syarat fisik retrieval kuantitatif, bukan sekadar langkah kosmetik pada citra.",
+   "type": "esai"
+  },
+  {
+   "q": "Apa perbedaan mendasar antara retrieval empiris dan retrieval fisik berbasis model transfer radiatif, serta kapan masing-masing lebih tepat digunakan?",
+   "type": "konsep"
+  },
+  {
+   "q": "Suatu piksel campuran memuat 60 persen vegetasi, 30 persen tanah, dan 10 persen air. Tuliskan persamaan model campuran linear untuk reflektansi piksel jika spektrum endmember diketahui, dan jelaskan syarat kevalidan model ini.",
+   "type": "numerik"
+  },
+  {
+   "q": "Mengapa NDVI tidak dapat digunakan langsung untuk memetakan biomassa hutan lebat tropis, dan kombinasi data apa yang lebih tepat untuk estimasi AGB Indonesia?",
+   "type": "esai"
+  },
+  {
+   "q": "Rancang protokol validasi untuk peta evapotranspirasi SEBAL satu daerah irigasi, mencakup desain sampling lapangan, pengukuran referensi, dan pelaporan ketidakpastian.",
+   "type": "esai"
+  }
+ ],
+ "commonMistakes": [
+  "Membandingkan reflektansi top-of-atmosphere antar tanggal tanpa koreksi atmosfer dan menyebutnya analisis perubahan kuantitatif.",
+  "Menggunakan nilai NDVI langsung sebagai proksi biomassa pada kanopi lebat meskipun indeks ini sudah jenuh.",
+  "Menerapkan koefisien regresi empiris yang dikalibrasi di satu lokasi atau musim ke lokasi lain tanpa validasi ulang.",
+  "Memilih jangkar panas SEBAL pada permukaan bukan kering sesungguhnya sehingga seluruh skala fluks energi bias.",
+  "Melaporkan hasil retrieval tanpa ketidakpastian dan tanpa protokol validasi lapangan yang kompatibel dengan skala piksel."
+ ],
+ "conceptualSummary": "Penginderaan jauh lanjut berdiri di atas teori transfer radiatif yang menjadikan retrieval kuantitatif dapat diuji, bukan sekadar dikorelasikan. Data hyperspectral dan termal membuka kemampuan pemetaan mineral alterasi, suhu permukaan, dan evapotranspirasi yang berguna bagi eksplorasi tambang serta pengelolaan irigasi. SAR polimetrik, PolInSAR, dan lidar GEDI menyediakan informasi struktur yang menembus keterbatasan optik tropis dan menjadi dasar estimasi biomassa serta karbon hutan dan mangrove Indonesia. Warna laut dan perairan pesisir menuntut koreksi atmosfer presisi karena sinyal air sangat lemah. Seluruh rantai pengetahuan ini bermuara pada disiplin validasi dan pelaporan ketidakpastian yang menjadikan produk Earth observation dapat dipertanggungjawabkan secara ilmiah.",
+ "textbooks": [
+  "Lillesand, T. M., Kiefer, R. W., & Chipman, J. W. (2015). Remote Sensing and Image Interpretation (7th ed.). Wiley.",
+  "Chuvieco, E. (2016). Fundamentals of Satellite Remote Sensing (2nd ed.). CRC Press.",
+  "Elachi, C., & van Zyl, J. J. (2006). Introduction to the Physics and Techniques of Remote Sensing. Wiley.",
+  "Hanssen, R. F. (2001). Radar Interferometry: Data Interpretation and Error Analysis. Kluwer."
+ ],
+ "software": [
+  "ENVI",
+  "SNAP",
+  "Google Earth Engine",
+  "Python (rasterio, GDAL)",
+  "R"
+ ],
+ "competenciesId": [
+  "Menarik variabel biofisik secara fisik maupun empiris beserta ketidakpastiannya",
+  "Mengolah dataset hyperspectral dan termal dari awal hingga produk",
+  "Menangani data SAR polimetrik tingkat lanjut termasuk dekomposisi dan PolInSAR",
+  "Merancang protokol validasi dan spektroskopi lapangan untuk produk citra",
+  "Mengestimasi biomassa dan karbon hutan tropis dengan lidar dan optik"
+ ],
+ "finalCompetency": "Mahasiswa mampu merancang dan mengeksekusi jalur retrieval penginderaan jauh kuantitatif tingkat lanjut, dari fisika radiasi hingga validasi lapangan, untuk memetakan biomassa, evapotranspirasi, dan mineral di konteks Indonesia."
+}

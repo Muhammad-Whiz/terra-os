@@ -1,0 +1,152 @@
+{
+  "code": "B-05",
+  "title": "Oceanography (Oseanografi)",
+  "nameId": "Oseanografi",
+  "division": "Physical Geography",
+  "divisionId": "Geografi Fisik",
+  "level": "S1 undergraduate core",
+  "semester": "Typically Semester 4-5",
+  "credits": "2-3 SKS",
+  "descriptionId": "Oseanografi memperkenalkan kajian ilmiah samudra dunia pada cabang fisik, kimia, biologis, dan geologisnya. Mata kuliah memetakan morfologi cekungan laut dari lembar dan lereng benua hingga dataran abisal dan palung, termasuk palung Sunda dan palung selatan Jawa yang mengapit Indonesia. Sifat air laut (salinitas, suhu, kerapatan) mengantar pada sirkulasi laut, dari arus permukaan dan conveyor termohalin global hingga Arus Lintas Indonesia melalui Selat Makassar, Lombok, dan Ombai sebagai jalur pertukaran antarsamudra utama. Teori pasang surut dan analisis harmonik, pembangkitan serta transformasi gelombang (shoaling, refraksi, difraksi), dan proses sedimen pesisir mengaitkan mata kuliah dengan geografi pesisir Indonesia. Unit akhir membahas ekosistem laut (terumbu Coral Triangle, mangrove, lamun), sumber daya laut, perubahan muka laut, serta peran laut Karimata, Jawa, Banda, Makassar, dan Lombok.",
+  "deepIntroduction": "Samudra menutupi sebagian besar permukaan bumi dan menjadi pengatur utama iklim, sumber pangan, serta koridor ekonomi global, sehingga oseanografi merupakan ilmu yang sangat strategis. Bidang ini mengintegrasikan fisika fluida, kimia larutan, ekologi, dan geologi dasar laut, menuntut kemampuan sintesis lintas cabang. Bagi geografi, oseanografi menjelaskan proses yang membentuk pesisir, mengatur iklim regional, dan menopang sumber daya yang menjadi ruang hidup jutaan penduduk pesisir. Pemahaman sifat air laut, sirkulasi, pasang surut, dan gelombang menjadi bekal wajib untuk manajemen pesisir terpadu yang sehat.\n\nIndonesia adalah negara maritim terbesar berdasarkan perairan yang dikuasainya dan berada di pusat keanekaragaman laut dunia. Laut-lautnya menjadi koridor Arus Lintas Indonesia, satu-satunya jalur penghubung antara Pasifik dan Samudra Hindia yang berdampak pada iklim global, sementara pesisirnya dihuni sebagian besar penduduk dan rentan banjir rob serta erosi. Terumbu karang Indonesia berada di jantung Coral Triangle dan menyokong perikanan serta pariwisata nasional. Mata kuliah ini menyiapkan mahasiswa membaca data laut, menganalisis pasang surut dan gelombang, serta menerapkan ilmu kelautan pada pengelolaan pesisir dan ruang laut Indonesia.",
+  "objectivesId": [
+    "Menguraikan ruang lingkup ilmu kelautan dan morfologi cekungan laut.",
+    "Menjelaskan sifat air laut dan stratifikasinya.",
+    "Mendeskripsikan sirkulasi permukaan dan termohalin termasuk Arus Lintas Indonesia.",
+    "Menganalisis pasang surut dan proses transformasi gelombang.",
+    "Menghubungkan proses pesisir dan ekosistem laut dengan kebutuhan pengelolaan laut Indonesia."
+  ],
+  "prerequisitesId": [
+    "Pengantar Geografi Fisik",
+    "Fisika Dasar",
+    "Hidrologi (B-04, disarankan)"
+  ],
+  "conceptsId": [
+    {"term": "Salinitas", "en": "Salinity", "def": "Jumlah garam terlarut dalam air laut, rata-rata sekitar 35 per mil, bervariasi menurut evaporasi, hujan, dan limpasan sungai."},
+    {"term": "Termoklin", "en": "Thermocline", "def": "Lapisan tempat suhu laut turun cepat dengan kedalaman, memisahkan air permukaan hangat dari air dalam dingin dan menjadi penghalang percampuran vertikal."},
+    {"term": "Diagram T-S", "en": "T-S diagram", "def": "Diagram hubungan suhu dan salinitas yang dipakai mengidentifikasi massa air dan proses percampuran di kolom laut."},
+    {"term": "Sirkulasi Termohalin", "en": "Thermohaline circulation", "def": "Sirkulasi laut dalam global yang digerakkan perbedaan kerapatan akibat suhu dan salinitas, berfungsi sebagai pita pengangkut panas planet dengan skala waktu abad."},
+    {"term": "Arus Lintas Indonesia", "en": "Indonesian Throughflow", "def": "Arus yang mengalirkan air hangat Pasifik menuju Samudra Hindia melalui perairan Indonesia, terutama Selat Makassar, Lombok, dan Ombai, sebagai satu-satunya koridor antarsamudra tropis dunia."},
+    {"term": "Transport Ekman", "en": "Ekman transport", "def": "Pergeseran arus permukaan yang diakibatkan gaya Coriolis sehingga transport bersih berarah tegak lurus angin, menjadi pemicu upwelling di pantai dan tengah laut."},
+    {"term": "Rentang Pasut", "en": "Tidal range", "def": "Selisih antara muka air pasang tinggi dan surut rendah yang menentukan luas zona pasang surut dan desain infrastruktur pesisir."},
+    {"term": "Refraksi Gelombang", "en": "Wave refraction", "def": "Pembelokan arah rambat gelombang saat mendekati pantai karena perubahan kedalaman, mengonsentrasikan energi pada tanjung dan meredamnya di teluk."},
+    {"term": "Arus Sejajar Pantai", "en": "Longshore drift", "def": "Perpindahan sedimen sepanjang pantai akibat ombak datang miring dan arus sejajar pantai, yang mengatur distribusi erosi, akresi, dan bentuk endapan pesisir."},
+    {"term": "Segitiga Terumbu Karang", "en": "Coral Triangle", "def": "Wilayah laut Indonesia, Filipina, Malaysia, Papua Nugini, Solomon, dan Timor Leste yang menjadi pusat keanekaragaman terumbu karang dunia."},
+    {"term": "Kenaikan Muka Laut", "en": "Sea level rise", "def": "Peningkatan rata-rata muka laut global akibat peluasan termal air dan pencairan es, yang memperparah erosi dan banjir rob di pesisir Indonesia."}
+  ],
+  "theoriesId": [
+    "Teori pasut ekuilibrium Newton: menjelaskan gelombang pasang surut dari tarikan gravitasi bulan dan matahari sebagai dasar memahami pasut.",
+    "Analisis harmonik pasut dinamis: menguraikan catatan muka air menjadi komponen periodik untuk memprediksi pasut secara akurat.",
+    "Teori spiral dan transport Ekman: menjelaskan pembelokan arus dengan kedalaman serta divergensi yang memicu upwelling.",
+    "Model sirkulasi termohalin: memandang laut dalam sebagai pita sirkulasi global yang digerakkan kerapatan air.",
+    "Konsep neraca sedimen sel littoral: memandang pantai sebagai sel dengan sumber dan hilang sedimen yang menentukan perubahan garis pantai."
+  ],
+  "applicationsId": [
+    "Pengelolaan pesisir terpadu",
+    "Desain pelabuhan, dermaga, dan reklamasi",
+    "Peringatan tsunami dan gelombang badai (InaTEWS)",
+    "Perencanaan ruang laut (RZWP3K)",
+    "Pengelolaan perikanan dan marikultur"
+  ],
+  "indonesiaExamples": [
+    {"title": "Arus Lintas Indonesia melalui Selat Makassar", "location": "Selat Makassar, antara Kalimantan dan Sulawesi", "detail": "Selat Makassar menjadi jalur utama Arus Lintas Indonesia yang mengalirkan air hangat Pasifik menuju Samudra Hindia. Arus ini memengaruhi neraca panas kedua samudra dan iklim global, serta menjadi objek riset internasional yang menjadikan perairan Indonesia sangat penting secara planet."},
+    {"title": "Upwelling pantai selatan Jawa saat musim timur", "location": "Pantai selatan Jawa dan Selat Sunda", "detail": "Pada musim monsun timur, angin dari tenggara mendorong divergensi transport Ekman yang menarik air dingin kaya nutrien ke permukaan di pantai selatan Jawa. Upwelling ini menyuburkan perikanan pelagis seperti ikan lemuru di sekitar Selat Sunda dan menunjukkan kopling angin, laut, dan ekonomi nelayan."},
+    {"title": "Terumbu karang Taman Nasional Wakatobi dan Raja Ampat", "location": "Sulawesi Tenggara (Wakatobi) dan Papua Barat (Raja Ampat)", "detail": "Wakatobi dan Raja Ampat termasuk pusat keanekaragaman terumbu karang dunia di dalam Coral Triangle dengan ratusan spesies karang dan ikan. Pengelolaan keduanya menjadi contoh keseimbangan konservasi, perikanan, dan pariwisata di tengah ancaman pemutihan akibat pemanasan laut."},
+    {"title": "Banjir rob di pantai utara Jawa", "location": "Semarang, Pekalongan, dan pesisir utara Jawa", "detail": "Rob yang menerobos pemukiman pesisir utara Jawa diperparah oleh ambles tanah, kenaikan muka laut, dan hilangnya mangrove. Kasus ini menunjukkan interaksi sirkulasi pasut, perubahan muka laut, dan tekanan manusia yang harus dikelola secara terpadu."}
+  ],
+  "internationalExample": "Arus Gulf Stream di Atlantik Utara merupakan contoh klasik arus tepi barat yang mengangkut panas tropis ke Eropa Barat dan membuat iklimnya jauh lebih hangat daripada lintang setara di sisi lain samudra, menjadi rujukan utama peran arus laut dalam pengaturan iklim regional dan global.",
+  "topics": [
+    {"topic_id": "B05-T1", "titleId": "Ruang Lingkup Ilmu Kelautan", "introId": "Topik ini memetakan cabang-cabang oseanografi dan sejarah eksplorasinya, termasuk tradisi riset laut Indonesia.",
+      "subtopics": [
+        {"id": "B05-T1-S1", "titleId": "Cabang fisik, kimia, biologi, dan geologi laut", "explanationId": "Oseanografi fisik mempelajari gerak air dan sifat fisiknya, kimia laut mempelajari komposisi larutan, biologi laut mengkaji kehidupan, dan geologi laut menelaah dasar samudra. Integrasi keempatnya diperlukan untuk menjelaskan ruang laut dan pesisir secara utuh.", "misconception": null},
+        {"id": "B05-T1-S2", "titleId": "Sejarah eksplorasi laut", "explanationId": "Ekspedisi HMS Challenger pada abad ke-19 menjadi awal oseanografi modern dengan pengukuran kedalaman dan sampel sedimen global, disusul ekspedisi Meteor yang mengukur sifat fisik laut dalam. Sonar, satelit, dan pelampung Argo kini memungkinkan pemantauan laut global secara hampir langsung.", "misconception": null},
+        {"id": "B05-T1-S3", "titleId": "Tradisi riset kelautan Indonesia", "explanationId": "Ekspedisi Siboga di perairan Indonesia pada akhir abad ke-19 menjadi tonggak penelitian laut tropis dunia, disusul Snellius-II yang meneliti Arus Lintas Indonesia pada 1980-an. Kini lembaga riset nasional dan perguruan tinggi melanjutkan tradisi kelautan Indonesia secara mandiri.", "misconception": null},
+        {"id": "B05-T1-S4", "titleId": "Kaitan oseanografi dengan geografi dan geologi", "explanationId": "Oseanografi menyediakan penjelasan proses yang membentuk pesisir, mengatur iklim, dan mendistribusikan nutrien sehingga terkait erat dengan geografi fisik. Geologi laut menjelaskan kerangka dasar laut yang menjadi landasan seluruh proses fisik di atasnya.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T2", "titleId": "Cekungan Laut dan Morfologi", "introId": "Topik ini mengenal bentuk dasar laut dari tepi benua hingga laut dalam serta konteks tektonik perairan Indonesia.",
+      "subtopics": [
+        {"id": "B05-T2-S1", "titleId": "Lembar benua, lereng, dan rise", "explanationId": "Lembar benua adalah perpanjangan datar daratan hingga kedalaman sekitar 200 meter, disusul lereng yang curam dan rise yang terbangun akumulasi sedimen ke arah laut dalam. Lembar benua Indonesia lebar di laut Jawa dan sempit di dekat palung, mencerminkan margin aktif.", "misconception": null},
+        {"id": "B05-T2-S2", "titleId": "Dataran abisal dan gunung bawah laut", "explanationId": "Dataran abisal merupakan permukaan hampir rata di kedalaman ribuan meter yang terbangun endapan halus, diselingi gunung bawah laut bekas gunung api. Fitur ini menutupi hampir separuh permukaan bumi namun masih kurang terpetakan rinci.", "misconception": null},
+        {"id": "B05-T2-S3", "titleId": "Palung Sunda dan palung selatan Jawa", "explanationId": "Palung Sunda membentang di sebelah selatan Sumatra dan berlanjut sebagai palung di selatan Jawa, menandai jalur subduksi lempeng Indo-Australia di bawah Eurasia. Kedalaman yang sangat besar menjadikannya asal gempa megathrust yang mengancam pesisir Indonesia dengan gempa dan tsunami.", "misconception": null},
+        {"id": "B05-T2-S4", "titleId": "Punggungan tengah laut dan setting lempeng", "explanationId": "Punggungan tengah laut adalah batas divergen tempat kerak baru terbentuk, sedangkan palung adalah batas konvergen tempat kerak menukik. Indonesia dikelilingi sistem subduksi aktif sehingga morfologi perairannya sangat dipengaruhi tektonik.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T3", "titleId": "Sifat Air Laut", "introId": "Topik ini menjelaskan properti dasar air laut dan cara mengidentifikasi massa air dari kombinasi sifatnya.",
+      "subtopics": [
+        {"id": "B05-T3-S1", "titleId": "Distribusi dan pengukuran salinitas", "explanationId": "Salinitas rata-rata laut sekitar 35 per mil dan bervariasi menurut evaporasi, hujan, dan limpasan sungai. Perairan Indonesia relatif lebih rendah salinitasnya pada musim hujan akibat masukan hujan dan sungai yang besar.", "misconception": null},
+        {"id": "B05-T3-S2", "titleId": "Stratifikasi suhu dan termoklin", "explanationId": "Suhu laut turun cepat dengan kedalaman pada lapisan termoklin yang memisahkan air permukaan hangat dari air dalam dingin. Termoklin yang dangkal di perairan tropis membuat percampuran vertikal lemah dan nutrien sulit naik tanpa upwelling.", "misconception": null},
+        {"id": "B05-T3-S3", "titleId": "Kerapatan dan diagram T-S", "explanationId": "Kerapatan air laut ditentukan suhu, salinitas, dan tekanan, dan kombinasi suhu-salinitas dipetakan pada diagram T-S untuk mengidentifikasi massa air. Perbedaan massa air dari Pasifik dan Samudra Hindia di perairan Indonesia terbaca jelas dari diagram ini.", "misconception": null},
+        {"id": "B05-T3-S4", "titleId": "Cahaya dan suara dalam air laut", "explanationId": "Cahaya meredup cepat dengan kedalaman sehingga zona fotonik hanya mencapai puluhan hingga ratusan meter dan membatasi fotosintesis. Suara justru menjalar sangat jauh di laut karena lapisan saluran suara, prinsip yang dipakai sonar dan pengukuran suhu laut.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T4", "titleId": "Sirkulasi Laut", "introId": "Topik ini membahas arus permukaan, upwelling, sirkulasi laut dalam, dan Arus Lintas Indonesia sebagai sistem yang mengatur iklim dan produktivitas laut.",
+      "subtopics": [
+        {"id": "B05-T4-S1", "titleId": "Sistem arus permukaan dan gyre", "explanationId": "Arus permukaan digerakkan angin pasat dan angin barat membentuk gyre besar di tiap samudra dengan arus tepi barat yang cepat seperti Kuroshio dan Gulf Stream. Pola ini mengangkut panas dan menyeimbangkan distribusi energi planet.", "misconception": null},
+        {"id": "B05-T4-S2", "titleId": "Transport Ekman dan upwelling", "explanationId": "Gaya Coriolis membelokkan arus permukaan dari arah angin sehingga transport bersih berarah tegak lurus, dan divergensinya menarik air dingin kaya nutrien naik sebagai upwelling. Proses ini terjadi pada pantai selatan Jawa saat musim timur dan menyuburkan perikanan.", "misconception": null},
+        {"id": "B05-T4-S3", "titleId": "Sirkulasi conveyor termohalin", "explanationId": "Perbedaan kerapatan menggerakkan sirkulasi laut dalam global yang mengalirkan air dingin dari kutub Atlantik menuju Samudra Hindia dan Pasifik lalu kembali ke permukaan. Conveyor ini menjadi pita pengangkut panas planet dengan skala waktu abad.", "misconception": null},
+        {"id": "B05-T4-S4", "titleId": "Arus Lintas Indonesia: Selat Makassar, Lombok, Ombai", "explanationId": "Arus Lintas Indonesia mengalirkan air hangat Pasifik menuju Samudra Hindia melalui Selat Makassar dan kelanjutannya di Lombok serta Ombai. Arus ini menjadi satu-satunya koridor pertukaran antarsamudra tropis dunia dan berpengaruh pada pola iklim global.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T5", "titleId": "Pasang Surut", "introId": "Topik ini menjelaskan penyebab pasang surut, tipe-tipenya, dan metode prediksinya yang penting bagi pelayaran dan rekayasa pesisir.",
+      "subtopics": [
+        {"id": "B05-T5-S1", "titleId": "Teori pasut ekuilibrium dan dinamis", "explanationId": "Teori ekuilibrium Newton menjelaskan gelombang pasut dari tarikan gravitasi bulan dan matahari, sedangkan teori dinamis memperhitungkan bentuk cekungan laut, rotasi bumi, dan resonansi. Perbedaan keduanya menjelaskan mengapa amplitudo pasut nyata berbeda dari perhitungan sederhana.", "misconception": null},
+        {"id": "B05-T5-S2", "titleId": "Pasut semidiurnal, diurnal, dan campuran", "explanationId": "Pasut dapat berlangsung dua kali sehari dengan tinggi hampir sama (semidiurnal), satu kali sehari (diurnal), atau campuran dengan tinggi berbeda. Ragam pola ini dijumpai di perairan Indonesia dan penting bagi navigasi serta rekayasa pantai.", "misconception": null},
+        {"id": "B05-T5-S3", "titleId": "Analisis harmonik pasut", "explanationId": "Analisis harmonik menguraikan catatan muka air menjadi komponen periodik konstituen utama untuk memprediksi pasut masa depan. Tabel pasut yang diterbitkan BMKG dihasilkan metode ini dan digunakan pelayaran serta proyek pesisir.", "misconception": null},
+        {"id": "B05-T5-S4", "titleId": "Pola pasut Indonesia dan aplikasinya", "explanationId": "Pola pasut Indonesia sangat beragam karena bentuk laut dangkal dan banyaknya selat, dengan amplitudo yang lebih terasa pada laut dangkal daripada laut dalam. Pemahaman pola ini dipakai dalam desain pelabuhan, akuakultur, dan penilaian risiko banjir pasang.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T6", "titleId": "Gelombang", "introId": "Topik ini membahas pembangkitan gelombang angin dan transformasinya saat mendekati pantai, termasuk storm surge dan prakiraannya.",
+      "subtopics": [
+        {"id": "B05-T6-S1", "titleId": "Pembangkitan dan karakteristik gelombang", "explanationId": "Gelombang angin tumbuh sebanding kecepatan angin, durasi tiupan, dan fetch atau panjang laut terbuka, dengan parameter tinggi, periode, dan panjang gelombang. Setelah meninggalkan area pembangkitan, gelombang berlanjut sebagai swell yang merambat jauh.", "misconception": null},
+        {"id": "B05-T6-S2", "titleId": "Shoaling, refraksi, dan difraksi gelombang", "explanationId": "Saat mendekati pantai, gelombang mengalami shoaling yang menaikkan tingginya, refraksi yang membelokkan arah mengikuti garis kedalaman, dan difraksi yang menyebarkan gelombang melewati rintangan. Proses ini mengatur konsentrasi energi ombak yang membentuk pantai.", "misconception": null},
+        {"id": "B05-T6-S3", "titleId": "Storm surge dan propagasi swell", "explanationId": "Angin badai menaikkan muka air melampaui pasut sebagai storm surge yang memperparah banjir pesisir. Swell dari badai jauh, termasuk dari samudra selatan, merambat ribuan kilometer dan menyapu pantai selatan Jawa secara musiman.", "misconception": null},
+        {"id": "B05-T6-S4", "titleId": "Pengukuran dan prakiraan gelombang", "explanationId": "Boya gelombang, radar altimetri satelit, dan model spektral digunakan mengukur serta memprediksi gelombang. BMKG menerbitkan peringatan gelombang tinggi bagi pelayaran dan nelayan berbasis kombinasi model dan observasi.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T7", "titleId": "Proses Pesisir dan Neraca Sedimen", "introId": "Topik ini menghubungkan gelombang, pasut, dan sedimen dalam membentuk perubahan garis pantai, termasuk dampak intervensi manusia.",
+      "subtopics": [
+        {"id": "B05-T7-S1", "titleId": "Arus sejajar pantai dan sel littoral", "explanationId": "Ombak datang yang miring menggerakkan sedimen sejajar pantai dalam transport longshore yang terorganisasi dalam sel littoral dari sumber hingga tempat hilang. Perubahan sumber atau pembangunan struktur akan menggeser distribusi erosi dan akresi dalam sel tersebut.", "misconception": null},
+        {"id": "B05-T7-S2", "titleId": "Neraca sedimen dan perubahan garis pantai", "explanationId": "Neraca sedimen menyandingkan sumber seperti sungai, tebing, dan material biogenik dengan hilangnya sedimen melalui transport keluar dan pengurangan pasokan. Garis pantai maju bila sedimen surplus dan mundur bila defisit, dan analisis citra memantau trennya dari waktu ke waktu.", "misconception": null},
+        {"id": "B05-T7-S3", "titleId": "Erosi dan akresi pantai Indonesia", "explanationId": "Pantai utara Jawa, seperti wilayah sekitar Semarang dan Pekalongan, mengalami erosi yang dipicu ambles tanah, berkurangnya pasokan sedimen, dan konstruksi pesisir. Sebaliknya, beberapa delta dan teluk yang terproteksi mengalami akresi yang mengubah garis pantai secara bertahap.", "misconception": null},
+        {"id": "B05-T7-S4", "titleId": "Intervensi manusia: groynes, breakwater, polder", "explanationId": "Struktur pesisir seperti groyne, breakwater, dan polder memanipulasi transport sedimen dan muka air untuk melindungi aset daratan. Namun intervensi yang mengabaikan sel littoral justru memindahkan erosi ke pantai sebelah, sebagaimana sering terjadi di pantai utara Jawa.", "misconception": null}
+      ]},
+    {"topic_id": "B05-T8", "titleId": "Ekosistem Laut dan Sumber Daya", "introId": "Topik ini membahas ekosistem laut utama Indonesia, sumber daya perikanan, dan perubahan muka laut pada perairan kepulauan.",
+      "subtopics": [
+        {"id": "B05-T8-S1", "titleId": "Terkumbu karang dan Coral Triangle", "explanationId": "Segitiga Terumbu Karang mencakup Indonesia, Filipina, Malaysia, Papua Nugini, Solomon, dan Timor Leste sebagai pusat keanekaragaman terumbu dunia. Terumbu Indonesia menyokong perikanan dan wisata namun terancam pemutihan akibat pemanasan laut dan tekanan lokal.", "misconception": null},
+        {"id": "B05-T8-S2", "titleId": "Mangrove dan padang lamun", "explanationId": "Mangrove dan lamun menyimpan karbon biru dalam jumlah besar, melindungi pesisir dari ombak, serta menjadi habitat biota bernilai ekonomi. Konversi keduanya menjadi tambak dan permukiman menurunkan fungsi ekologis sehingga rehabilitasi menjadi agenda nasional.", "misconception": null},
+        {"id": "B05-T8-S3", "titleId": "Perikanan dan sumber daya laut", "explanationId": "Upwelling dan front termal membuat perairan Indonesia produktif bagi perikanan pelagis, misalnya ikan lemuru di perairan Selat Sunda. Pengelolaan kuota, zona musiman, dan marikultur menjadi kunci keberlanjutan sumber daya tersebut.", "misconception": null},
+        {"id": "B05-T8-S4", "titleId": "Perubahan muka laut dan laut Indonesia: Karimata, Jawa, Banda, Makassar, Lombok", "explanationId": "Laut-laut Indonesia, dari Karimata dan Jawa yang dangkal hingga Banda dan Makassar yang dalam, menjadi koridor arus dan simpanan panas yang penting. Kenaikan muka laut global menambah beban erosi dan banjir rob, terutama pada pesisir utara Jawa.", "misconception": null}
+      ]}
+  ],
+  "practicalExercises": [
+    {"title": "Perhitungan dan plotting diagram T-S", "task": "Mahasiswa menghitung kerapatan dari data suhu dan salinitas profil laut, memetakan titik-titik pada diagram T-S, lalu mengidentifikasi massa air dan percampuran yang terjadi."},
+    {"title": "Analisis harmonik catatan pasut", "task": "Dari catatan muka air stasiun pasut, mahasiswa melakukan analisis harmonik sederhana, menentukan konstituen utama, membandingkan pola pasut dengan klasifikasi semidiurnal-diurnal, dan membuat prediksi pasut."},
+    {"title": "Diagram refraksi dan shoaling gelombang", "task": "Mahasiswa menggambar garis gelombang pada peta batimetri sederhana, menerapkan aturan refraksi dan shoaling, serta menafsirkan distribusi energi ombak di pantai berkontur bervariasi."},
+    {"title": "Analisis data profil CTD", "task": "Menggunakan data profil CTD yang disediakan, mahasiswa menafsirkan struktur termoklin dan lapisan massa air, mengaitkannya dengan musim dan sirkulasi regional."}
+  ],
+  "evaluationQuestions": [
+    {"q": "Jelaskan perbedaan cabang fisik, kimia, biologi, dan geologi oseanografi beserta contoh kajian masing-masing.", "type": "konsep"},
+    {"q": "Dari data muka air tertinggi 2,1 meter dan terendah -0,3 meter pada satu hari, hitung rentang pasut dan jelaskan langkah penentuannya.", "type": "numerik"},
+    {"q": "Analisislah jalur dan makna global Arus Lintas Indonesia, termasuk pengaruhnya terhadap neraca panas antarsamudra dan iklim.", "type": "esai"},
+    {"q": "Uraikan perbedaan proses shoaling, refraksi, dan difraksi gelombang beserta dampaknya pada pembentukan pantai.", "type": "konsep"},
+    {"q": "Evaluasi efektivitas pendekatan neraca sedimen dan sel littoral dalam merancang intervensi pesisir seperti groyne dan breakwater di pantai utara Jawa.", "type": "esai"}
+  ],
+  "commonMistakes": [
+    "Menganggap salinitas seragam di seluruh laut tanpa memperhitungkan hujan, evaporasi, dan limpasan sungai.",
+    "Mengira pasang surut disebabkan angin, padahal sumber utamanya tarikan gravitasi bulan dan matahari.",
+    "Mencampuradukkan swell yang merambat jauh dengan gelombang angin lokal yang baru dibangkitkan.",
+    "Menganggap groyne selalu menghentikan erosi tanpa memperhitungkan efek pengalihan erosi ke pantai sebelah.",
+    "Keliru menganggap Arus Lintas Indonesia mengalir dari Samudra Hindia ke Pasifik, padahal arah utamanya dari Pasifik ke Hindia."
+  ],
+  "conceptualSummary": "Oseanografi menjelaskan samudra sebagai sistem fisik, kimia, biologis, dan geologis yang saling terkait pada skala lokal hingga planet. Morfologi cekungan laut memberi kerangka ruang, sifat air laut menentukan stratifikasi dan massa air, dan sirkulasi termohalin serta Arus Lintas Indonesia mengatur transport panas global. Pasang surut dan gelombang merupakan penggerak utama proses pesisir yang membentuk neraca sedimen serta perubahan garis pantai. Ekosistem seperti terumbu Coral Triangle, mangrove, dan lamun menopang kehidupan dan ekonomi pesisir Indonesia sekaligus rentan terhadap pemanasan dan aktivitas manusia. Pada akhirnya, oseanografi menjadi dasar pengelolaan pesisir terpadu, perencanaan ruang laut, dan mitigasi risiko pesisir Indonesia.",
+  "textbooks": [
+    "Trujillo, A. P. and Thurman, H. V. (2017). Essentials of Oceanography. Pearson.",
+    "Pickard, G. L. and Emery, W. J. (1990). Descriptive Physical Oceanography. Pergamon Press.",
+    "Garrison, T. S. (2016). Oceanography: An Invitation to Marine Science. Cengage Learning.",
+    "Sverdrup, K. A., Duxbury, A. C. and Duxbury, A. B. (2006). An Introduction to the World's Oceans. McGraw-Hill."
+  ],
+  "software": ["ODV (Ocean Data View)", "Python", "MATLAB", "ArcGIS", "Surfer"],
+  "competenciesId": [
+    "Menafsirkan distribusi sifat air laut dan diagram T-S",
+    "Menganalisis catatan pasut dan memprediksi pasut",
+    "Menjelaskan transformasi gelombang dan proses sedimen pesisir",
+    "Menilai status ekosistem laut dari data survei",
+    "Berkontribusi pada perencanaan ruang laut dan pengelolaan pesisir"
+  ],
+  "finalCompetency": "Mahasiswa mampu menganalisis sifat, gerak, dan proses laut dari cekungan hingga pesisir, serta menerapkannya pada pengelolaan pesisir dan ruang laut Indonesia."
+}

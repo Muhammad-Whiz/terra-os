@@ -1,0 +1,1849 @@
+{
+ "unp_verified_plan": {
+  "university": "Universitas Negeri Padang (S1 Geografi, FIS)",
+  "verification": "VERIFIED_FETCHED",
+  "source": "http://geografi.fis.unp.ac.id/index.php/kurikulum-geografi",
+  "curriculum_years": [
+   "2017",
+   "2019",
+   "2020"
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "GEO1.62.1001",
+     "name": "Geomorfologi Umum ( Geomorphology )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.1002",
+     "name": "Geologi Umum ( Geology )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.1003",
+     "name": "Meteorologi/Klimatologi ( Meteorology/ climatology )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.1004",
+     "name": "Matematika Dasar ( Basic Mathematics )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.1005",
+     "name": "Fisika Dasar",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.1006",
+     "name": "Pengantar Geografi ( Introduction to Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.1007",
+     "name": "Kartografi ( Cartography )",
+     "sks": 3
+    },
+    {
+     "code": "UNP1.60.1401",
+     "name": "Pendidikan Agama",
+     "sks": 3
+    },
+    {
+     "code": "UNP1.60.1402",
+     "name": "Pendidikan Pancasila",
+     "sks": 2
+    },
+    {
+     "code": "UNP1.60.1403",
+     "name": "Pendidikan Kewarganegaraan",
+     "sks": 2
+    },
+    {
+     "code": "UNP1.60.1404",
+     "name": "Bahasa Indonesia",
+     "sks": 2
+    },
+    {
+     "code": "UNP1.60.1405",
+     "name": "Bahasa Inggris",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.1401",
+     "name": "Ilmu Kealaman Dasar",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.1402",
+     "name": "Ilmu Sosial Budaya Dasar",
+     "sks": 2
+    }
+   ],
+   "2": [
+    {
+     "code": "FIS2.60.2301",
+     "name": "Pengantar Sejarah Indonesia ( Introduction to Indonesia History )",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.2401",
+     "name": "Sejarah Perjuangan Bangsa Indonesia ( History of Indonesia Struggle )",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.2103",
+     "name": "Pendidikan Multikultural ( Multicultural of Education )",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.2102",
+     "name": "Bahasa Jepang ( Japanese Language )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2013",
+     "name": "Penginderaan Jauh ( Remote Sensing )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.2012",
+     "name": "Demografi ( Demography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2011",
+     "name": "Hidrologi ( Hydrology )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.2009",
+     "name": "Kimia Dasar ( cemistry )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2007",
+     "name": "Klimatologi Regional Indonesia ( Indonesia Climatology Regional )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2004",
+     "name": "Geomorfologi Indonesia ( Indonesia Geomorphology )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2003",
+     "name": "Geologi Indonesia ( Indonesia Geology )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.2001",
+     "name": "Handasah ( Handasah )",
+     "sks": 3
+    },
+    {
+     "code": "UNP2.60.2101",
+     "name": "Pendidikan Kebugaran Jasmani ( Health and Fitness Education )",
+     "sks": 2
+    }
+   ],
+   "3": [
+    {
+     "code": "FIS2.60.3302",
+     "name": "Politik Kenegaraan ( Political State )",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.3402",
+     "name": "Teknologi Informasi dan Komunikasi ( Information and communication technology )",
+     "sks": 2
+    },
+    {
+     "code": "UNP2.60.3401",
+     "name": "Budaya Alam MinangKabau ( Minangkabau Culture )",
+     "sks": 2
+    },
+    {
+     "code": "UNP1.60.3101",
+     "name": "Kewirausahaan ( Entrepreneurship )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.3016",
+     "name": "Biogeografi ( Biogeography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.3015",
+     "name": "Geografi Tanah ( Soil Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.3014",
+     "name": "Geografi Sosial ( Geography Social )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.3013",
+     "name": "Geografi Penduduk ( Population geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.3012",
+     "name": "Statistik Deskriptif ( Descriptive Statistics )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.3011",
+     "name": "Hidrogeologi ( Hydrogeology )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.4012",
+     "name": "Geografi Regional Indonesia ( Indonesia Regional Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.3002",
+     "name": "Oceanografi ( Oceanography )",
+     "sks": 2
+    }
+   ],
+   "4": [
+    {
+     "code": "FIS2.60.4401",
+     "name": "Komunikasi Publik ( Public Communication )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.4015",
+     "name": "Geografi Desa Kota ( Rural Urban Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.4014",
+     "name": "Pemetaan kadastral ( Cadastral Mapping )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.5007",
+     "name": "Geografi Regional Dunia ( World Regional Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.4011",
+     "name": "Statistik Inferensial ( Inferential Statistics )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.4008",
+     "name": "Kuliah Kerja Lapangan Fisik dan Pemetaan ( Physical fieldwork studies and mapping )",
+     "sks": 1
+    },
+    {
+     "code": "GEO1.62.4007",
+     "name": "Pengolahan Citra Digital ( Digital Image Processing )",
+     "sks": 3
+    }
+   ],
+   "5": [
+    {
+     "code": "GEO1.62.5013",
+     "name": "Geografi Politik ( Political Geography )",
+     "sks": 2
+    },
+    {
+     "code": "FIS2.60.5101",
+     "name": "Sejarah Kebudayaan Islam ( History of Islamic Culture )",
+     "sks": 2
+    },
+    {
+     "code": "FIS1.60.5101",
+     "name": "Studi Masyarakat Indonesia ( Indonesian Society Study )",
+     "sks": 2
+    },
+    {
+     "code": "UNP1.60.5401",
+     "name": "Kuliah Kerja Nyata (KKN) ( Community Service Program )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.5012",
+     "name": "Geografi Pariwisata ( Tourism Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.5011",
+     "name": "Ilmu Wilayah ( Regional Science )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.5010",
+     "name": "Geografi Ekonomi ( Economic Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO2.62.5006",
+     "name": "Geografi Regional Kontemporer ( Regional Geography of Contemporery )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.5009",
+     "name": "Evaluasi Sumberdaya Lahan ( Land Resources Evaluation )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.5008",
+     "name": "Metodologi Penelitian Geografi ( Geography Research Methodology )",
+     "sks": 3
+    },
+    {
+     "code": "GEO2.62.5005",
+     "name": "Geografi Industri ( Industry of Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.5004",
+     "name": "Astronomi ( Astronomy )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.5003",
+     "name": "Pendidikan Kependudukan dan Lingkungan Hidup ( Population education for living environment )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.5001",
+     "name": "Pengelolaan Daerah Aliran Sungai ( Watershed management )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.3009",
+     "name": "Sistem Informasi Geografi ( Geographic information system )",
+     "sks": 3
+    }
+   ],
+   "6": [
+    {
+     "code": "GEO1.62.6010",
+     "name": "Geografi Pembangunan ( Development Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.6009",
+     "name": "Geografi Pesisir dan Kelautan ( Coastal and Marine Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.6006",
+     "name": "Geografi Kesehatan ( Health Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.6005",
+     "name": "Pengelolaan Daerah Aliran Sungai ( Watershed Management )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.6004",
+     "name": "Teknik Mitigasi Bencana ( Disaster Management )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.6003",
+     "name": "Pengelolaan Wilayah Hutan ( Management of Forest Area )",
+     "sks": 2
+    },
+    {
+     "code": "GEO2.62.6001",
+     "name": "Geografi Pertanian ( Agricultural Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.6006",
+     "name": "Magang ( Intenship )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.6005",
+     "name": "Data Base Management System ( Management System Data Base )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.6004",
+     "name": "Kuliah Kerja Lapangan Sosial ( Social fieldwork studies and mapping )",
+     "sks": 1
+    },
+    {
+     "code": "GEO1.62.6001",
+     "name": "Teknik Perencanaan Pengembangan Wilayah ( Regional Development planning Techniques )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.4005",
+     "name": "Aplikasi Sistem Informasi Geografis ( Applied of Geography Information System )",
+     "sks": 3
+    }
+   ],
+   "7": [
+    {
+     "code": "GEO1.62.7007",
+     "name": "Kuliah Kerja Lapangan Tematik ( Tematic Fieldwork Studies )",
+     "sks": 1
+    },
+    {
+     "code": "GEO1.62.7006",
+     "name": "Geografi Bencana dan Mitigasi ( Disaster and Mitigation Geography )",
+     "sks": 3
+    },
+    {
+     "code": "GEO1.62.7005",
+     "name": "Geografi Lingkungan ( Environmental Geography )",
+     "sks": 2
+    },
+    {
+     "code": "GEO1.62.7001",
+     "name": "Perencanaan Penggunaan Lahan Wilayah Rawan Bencana ( Land Use Planning for Disaster Prone Areas )",
+     "sks": 3
+    }
+   ],
+   "8": [
+    {
+     "code": "GEO1.62.8001",
+     "name": "Skripsi ( Thesis/paper/essay )",
+     "sks": 6
+    }
+   ]
+  }
+ },
+ "unnes_geografi_courses": [
+  {
+   "name": "Basic Geomorphology",
+   "sks": 3
+  },
+  {
+   "name": "Basic Geology",
+   "sks": 3
+  },
+  {
+   "name": "Hydrology",
+   "sks": 2
+  },
+  {
+   "name": "Basic Cartography",
+   "sks": 3
+  },
+  {
+   "name": "Introduction to Social Sicences",
+   "sks": 2
+  },
+  {
+   "name": "Hidrologi",
+   "sks": 2
+  },
+  {
+   "name": "Pengantar Geografi",
+   "sks": 3
+  },
+  {
+   "name": "Pengantar Ilmu Sosial",
+   "sks": 2
+  },
+  {
+   "name": "Kartografi Dasar",
+   "sks": 3
+  },
+  {
+   "name": "Geologi Dasar",
+   "sks": 3
+  },
+  {
+   "name": "Geomorfologi Dasar",
+   "sks": 3
+  },
+  {
+   "name": "Bahasa Inggris",
+   "sks": 2
+  },
+  {
+   "name": "English Education",
+   "sks": 2
+  },
+  {
+   "name": "Studi Fenomena Geosfer 1",
+   "sks": 2
+  },
+  {
+   "name": "Statistika",
+   "sks": 3
+  },
+  {
+   "name": "Kartografi Tematik",
+   "sks": 3
+  },
+  {
+   "name": "Penginderaan Jauh",
+   "sks": 3
+  },
+  {
+   "name": "Meteorologi dan Klimatologi",
+   "sks": 3
+  },
+  {
+   "name": "Konservasi Sosial",
+   "sks": 2
+  },
+  {
+   "name": "Geography of Population",
+   "sks": 2
+  },
+  {
+   "name": "Meteorology and Climatology",
+   "sks": 3
+  },
+  {
+   "name": "Remote Sensing",
+   "sks": 3
+  },
+  {
+   "name": "Thematic Cartography",
+   "sks": 3
+  },
+  {
+   "name": "Study of Geosphere Phenomena 1",
+   "sks": 2
+  },
+  {
+   "name": "Statistics",
+   "sks": 3
+  },
+  {
+   "name": "Social Conservation",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Pendduduk",
+   "sks": 2
+  },
+  {
+   "name": "Demografi Teknik",
+   "sks": 2
+  },
+  {
+   "name": "Ilmu Ukur Tanah",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Ekonomi",
+   "sks": 3
+  },
+  {
+   "name": "Perencanaan Wilayah",
+   "sks": 2
+  },
+  {
+   "name": "Sistem Informasi Geografi",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Tanah",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Sosial",
+   "sks": 2
+  },
+  {
+   "name": "Kewirausahaan",
+   "sks": 2
+  },
+  {
+   "name": "Social Geography",
+   "sks": 2
+  },
+  {
+   "name": "Land Surveying",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Regional Planning",
+   "sks": 2
+  },
+  {
+   "name": "Geographic Information System (GIS)",
+   "sks": 3
+  },
+  {
+   "name": "Technical Demography",
+   "sks": 2
+  },
+  {
+   "name": "Economic Geography",
+   "sks": 3
+  },
+  {
+   "name": "Entrepreneurship",
+   "sks": 2
+  },
+  {
+   "name": "Soil Geography",
+   "sks": 3
+  },
+  {
+   "name": "Metode Penelitian Geografi 1",
+   "sks": 2
+  },
+  {
+   "name": "Penginderaan Jauh Digital",
+   "sks": 3
+  },
+  {
+   "name": "Sistem Informasi Geografi Terapan",
+   "sks": 3
+  },
+  {
+   "name": "Manajemen Bencana",
+   "sks": 2
+  },
+  {
+   "name": "Geohidrologi",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Regional Indonesia",
+   "sks": 2
+  },
+  {
+   "name": "Pengelolaan dan Penilaian Sumberdaya Lahan",
+   "sks": 2
+  },
+  {
+   "name": "Studi Fenomena Geosfer 2",
+   "sks": 2
+  },
+  {
+   "name": "Geomorfologi Terapan",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Regional Geography of Indonesia",
+   "sks": 2
+  },
+  {
+   "name": "Applied Geomorphology",
+   "sks": 2
+  },
+  {
+   "name": "Study of Geosphere Phenomena 2",
+   "sks": 2
+  },
+  {
+   "name": "Land Resource Management and Assessment",
+   "sks": 2
+  },
+  {
+   "name": "Geohydrology",
+   "sks": 2
+  },
+  {
+   "name": "Disaster Management",
+   "sks": 2
+  },
+  {
+   "name": "Applied Geographic Information System",
+   "sks": 3
+  },
+  {
+   "name": "Digital Remote Sensing",
+   "sks": 3
+  },
+  {
+   "name": "Geographical Research Methods 1",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Desa Kota",
+   "sks": 2
+  },
+  {
+   "name": "Metode Penelitian Geografi 2",
+   "sks": 3
+  },
+  {
+   "name": "Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil",
+   "sks": 3
+  },
+  {
+   "name": "Teknik Analisis Regional",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Pembangunan",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Pertanian dan Ketahanan Pangan",
+   "sks": 3
+  },
+  {
+   "name": "Penginderaan Jauh Terapan",
+   "sks": 3
+  },
+  {
+   "name": "Oceanografi",
+   "sks": 2
+  },
+  {
+   "name": "Pengelolaan Lingkungan",
+   "sks": 2
+  },
+  {
+   "name": "Management of Coastal And Small Island",
+   "sks": 3
+  },
+  {
+   "name": "Geography Research Method 2",
+   "sks": 3
+  },
+  {
+   "name": "Geography of Development",
+   "sks": 2
+  },
+  {
+   "name": "Applied Remote Sensing",
+   "sks": 3
+  },
+  {
+   "name": "Geography of Agriculture and Food Security",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Regional Analysis Techniques",
+   "sks": 2
+  },
+  {
+   "name": "Geography of Rural and Urban",
+   "sks": 2
+  },
+  {
+   "name": "Management of The Environment",
+   "sks": 2
+  },
+  {
+   "name": "Oceanography",
+   "sks": 2
+  },
+  {
+   "name": "Biogeography",
+   "sks": 2
+  },
+  {
+   "name": "Geography of Settlement",
+   "sks": 2
+  },
+  {
+   "name": "Topographic Mapping and Toponymy Survey",
+   "sks": 3
+  },
+  {
+   "name": "Urban and Rural Planning",
+   "sks": 3
+  },
+  {
+   "name": "Environmental Geology",
+   "sks": 3
+  },
+  {
+   "name": "Geografi Permukiman",
+   "sks": 2
+  },
+  {
+   "name": "Perencanaan Perdesaan dan Perkotaan",
+   "sks": 3
+  },
+  {
+   "name": "Pemetaan Topografi dan Survei Toponimi",
+   "sks": 3
+  },
+  {
+   "name": "Geologi Tata Lingkungan",
+   "sks": 3
+  },
+  {
+   "name": "Biogeografi",
+   "sks": 2
+  },
+  {
+   "name": "Kajian Lingkungan Hidup Strategis",
+   "sks": 2
+  },
+  {
+   "name": "Survei GPS dan Hidrografi",
+   "sks": 3
+  },
+  {
+   "name": "WebGIS Partisipatif",
+   "sks": 3
+  },
+  {
+   "name": "Fotogrametri dan Pemetaan Drone",
+   "sks": 3
+  },
+  {
+   "name": "Bencana dan Budaya",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Pariwisata",
+   "sks": 2
+  },
+  {
+   "name": "Geografi Politik",
+   "sks": 2
+  },
+  {
+   "name": "Manajemen Proyek",
+   "sks": 2
+  },
+  {
+   "name": "Pemrograman dan Pemodelan Spasial",
+   "sks": 3
+  },
+  {
+   "name": "Eksekursi Destinasi Wisata Kebumian",
+   "sks": 2
+  },
+  {
+   "name": "Bahasa Inggris untuk Geografi",
+   "sks": 2
+  },
+  {
+   "name": "Pengelolaan DAS",
+   "sks": 2
+  },
+  {
+   "name": "Geologi Struktur dan Proses",
+   "sks": 2
+  },
+  {
+   "name": "Strategic Environmental Studies",
+   "sks": 2
+  },
+  {
+   "name": "GPS Survey and Hydrography",
+   "sks": 3
+  },
+  {
+   "name": "Participatory WebGIS",
+   "sks": 3
+  },
+  {
+   "name": "Photogrametry and Drone Mapping",
+   "sks": 3
+  },
+  {
+   "name": "Disaster and Culture",
+   "sks": 2
+  },
+  {
+   "name": "Geography of Tourism",
+   "sks": 2
+  },
+  {
+   "name": "Geography of Politics",
+   "sks": 2
+  },
+  {
+   "name": "Project Management",
+   "sks": 2
+  },
+  {
+   "name": "Spatial Programming and Modelling",
+   "sks": 3
+  },
+  {
+   "name": "Excursion of Earth Tourism Destinations",
+   "sks": 2
+  },
+  {
+   "name": "English for Geography",
+   "sks": 2
+  },
+  {
+   "name": "Watershed Management",
+   "sks": 2
+  },
+  {
+   "name": "Structural Geology and Process",
+   "sks": 2
+  },
+  {
+   "name": "Community Service Program",
+   "sks": 4
+  },
+  {
+   "name": "Internship",
+   "sks": 4
+  },
+  {
+   "name": "Field Work Practice",
+   "sks": 4
+  },
+  {
+   "name": "Bachelor Thesis",
+   "sks": 6
+  }
+ ],
+ "unnes_pendidikan_geografi_courses": [],
+ "unnes_pendidikan_geografi_meta": {
+  "verification": "VERIFIED_FETCHED (page fetched; course table truncated)",
+  "source": "https://unnes.ac.id/pendidikan-geografi-s1",
+  "accreditation": "Akreditasi UNGGUL, Nomor 755/SK/LAMDIK/Ak/S/VI/2025, berlaku hingga 04/06/2030",
+  "degree": "Sarjana Pendidikan (S.Pd.)",
+  "graduate_profiles": [
+   "GP1 Pendidik Geografi",
+   "GP2 Peneliti Pendidikan Geografi",
+   "GP3 Edupreneur",
+   "GP4 Geografer"
+  ],
+  "semester_1_courses_from_search": [
+   {
+    "code": "25P01282",
+    "name": "Introduction to Geography"
+   },
+   {
+    "code": "25P01283",
+    "name": "Geomorphology"
+   },
+   {
+    "code": "25P01284",
+    "name": "Geology"
+   }
+  ]
+ },
+ "ugm_pw_verified": {
+  "university": "Universitas Gadjah Mada (S1 Pembangunan Wilayah, Fakultas Geografi)",
+  "verification": "VERIFIED_FETCHED",
+  "source": "https://pw.geo.ugm.ac.id/kurikulum-s1",
+  "curriculum_year": "2022",
+  "sks_note": "Minimum 144 SKS",
+  "semester_1_verified": [
+   {
+    "name": "Kartografi",
+    "sks": 2,
+    "status": "Wajib IGI"
+   },
+   {
+    "name": "Praktikum Kartografi",
+    "sks": 1,
+    "status": "Wajib IGI"
+   },
+   {
+    "name": "Pengantar Geografi",
+    "sks": 2,
+    "status": "Wajib IGI"
+   },
+   {
+    "name": "Geomorfologi",
+    "sks": 2,
+    "status": "Wajib IGI"
+   },
+   {
+    "name": "Geografi Regional Indonesia",
+    "sks": 2,
+    "status": "Wajib IGI"
+   },
+   {
+    "name": "Praktikum Geografi Regional Indonesia",
+    "sks": 1,
+    "status": "Wajib IGI"
+   }
+  ],
+  "note": "Official page designates these as nationally compulsory (Wajib IGI) courses agreed by Ikatan Geograf Indonesia; full 8-semester structure continues on the same page."
+ },
+ "ulm_verified_s1": {
+  "university": "Universitas Lambung Mangkurat (Geografi FISIP)",
+  "verification": "VERIFIED_FETCHED",
+  "source": "https://geografi.ulm.ac.id/kurikulum-2020-2",
+  "semester_1_verified": [
+   "Pengantar Lingkungan Lahan Basah",
+   "Agama",
+   "Pancasila",
+   "Kartografi",
+   "Geologi Umum",
+   "Geografi Manusia",
+   "Pengantar Sosiologi"
+  ],
+  "note": "Official kurikulum 2020 page with course descriptions; distinctive wetland-introduction course reflects the regional environment of South Kalimantan."
+ },
+ "archetype_pendidikan_geografi": {
+  "plan": "Archetype: S1 Pendidikan Geografi (teacher-education track)",
+  "verification": "PATTERN - synthesized from verified national patterns across UNY, UPI, UM, UNP, UNNES, UNESA, UNM, UNG, UNTAN, UNIMED; NOT an official curriculum of any single university",
+  "semesters": {
+   "1": [
+    {
+     "name": "Pengantar Geografi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geologi Umum",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Kartografi Dasar",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Pengantar Ilmu Sosial / Sosiologi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Pancasila",
+     "sks": "2",
+     "type": "MKWU"
+    },
+    {
+     "name": "Bahasa Indonesia",
+     "sks": "2",
+     "type": "MKWU"
+    },
+    {
+     "name": "Pendidikan Agama",
+     "sks": "2-3",
+     "type": "MKWU"
+    },
+    {
+     "name": "Bahasa Inggris",
+     "sks": "2",
+     "type": "MKWU"
+    },
+    {
+     "name": "Dasar-dasar Pendidikan / Pengantar Pendidikan",
+     "sks": "2-3",
+     "type": "kependidikan"
+    }
+   ],
+   "2": [
+    {
+     "name": "Geomorfologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Meteorologi dan Klimatologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Hidrologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Biogeografi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Pendidikan Kewarganegaraan",
+     "sks": "2",
+     "type": "MKWU"
+    },
+    {
+     "name": "Filosofi Ilmu / Dasar Filsafat",
+     "sks": "2",
+     "type": "institutional"
+    },
+    {
+     "name": "Psikologi Pendidikan",
+     "sks": "2-3",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Statistika Dasar",
+     "sks": "2-3",
+     "type": "prodi"
+    }
+   ],
+   "3": [
+    {
+     "name": "Geografi Tanah",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Oseanografi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Penduduk",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Kartografi Lanjut / Peta Tematik",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Ekonomi",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Teknologi Informasi (TIK)",
+     "sks": "2",
+     "type": "MKWU"
+    },
+    {
+     "name": "Kurikulum dan Pembelajaran (IPS)",
+     "sks": "2-3",
+     "type": "kependidikan"
+    }
+   ],
+   "4": [
+    {
+     "name": "Penginderaan Jauh",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Fotogrametri",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Pedesaan",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Perkotaan",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Statistik Geografi / Statistik Inferensial",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Kuliah Kerja Lapangan / Eksekursi",
+     "sks": "1-2",
+     "type": "praktik"
+    },
+    {
+     "name": "Strategi Belajar Mengajar / Media Pembelajaran Geografi",
+     "sks": "2-3",
+     "type": "kependidikan"
+    }
+   ],
+   "5": [
+    {
+     "name": "Sistem Informasi Geografis",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Politik",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Budaya / Sosial",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Regional Indonesia",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Metodologi Penelitian Geografi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Pariwisata",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Kuliah Kerja Nyata (KKN)",
+     "sks": "2-3",
+     "type": "praktik"
+    }
+   ],
+   "6": [
+    {
+     "name": "Analisis Wilayah / Ilmu Wilayah",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Manajemen Bencana / Kebencanaan",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Kepemimpinan / Manajemen Pengembangan Diri",
+     "sks": "2",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Pengajaran Mikro / Micro Teaching",
+     "sks": "2-3",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Penelitian Tindakan Kelas",
+     "sks": "2",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Elektif prodi (mis. Geografi Transportasi, Lingkungan)",
+     "sks": "2-4",
+     "type": "pilihan"
+    }
+   ],
+   "7": [
+    {
+     "name": "Praktik Pengalaman Lapangan (PPL / PLP)",
+     "sks": "3-4",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Pengembangan Profesi Guru",
+     "sks": "2",
+     "type": "kependidikan"
+    },
+    {
+     "name": "Proposal / Penelitian Skripsi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Elektif / MBKM (pertukaran, magang, riset)",
+     "sks": "0-10",
+     "type": "MBKM"
+    }
+   ],
+   "8": [
+    {
+     "name": "Skripsi",
+     "sks": "4-6",
+     "type": "prodi"
+    },
+    {
+     "name": "KKN (jika ditempatkan semester akhir)",
+     "sks": "2-3",
+     "type": "praktik"
+    }
+   ]
+  },
+  "total_sks": "144-156 SKS (varies by institution)"
+ },
+ "archetype_ilmu_geografi": {
+  "plan": "Archetype: S1 Ilmu Geografi / Geografi (science track)",
+  "verification": "PATTERN - synthesized from verified national patterns across UGM, UI, UNP, UNNES, UM, UHO, ULM, USK; NOT an official curriculum of any single university",
+  "semesters": {
+   "1": [
+    {
+     "name": "Pengantar Geografi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geologi Umum / Dasar",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Meteorologi dan Klimatologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Kartografi (dasar) + Praktikum",
+     "sks": "2-3(+1)",
+     "type": "prodi"
+    },
+    {
+     "name": "Matematika Dasar",
+     "sks": "2-3",
+     "type": "dasar"
+    },
+    {
+     "name": "Fisika Dasar",
+     "sks": "2",
+     "type": "dasar"
+    },
+    {
+     "name": "Pancasila / Agama / Bahasa Indonesia (MKWU)",
+     "sks": "2-3 each",
+     "type": "MKWU"
+    }
+   ],
+   "2": [
+    {
+     "name": "Geomorfologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Hidrologi",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Biogeografi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Kimia Dasar / Handasah (instrumentasi)",
+     "sks": "2-3",
+     "type": "dasar"
+    },
+    {
+     "name": "Klimatologi Regional Indonesia",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geologi dan Geomorfologi Indonesia",
+     "sks": "2-4",
+     "type": "prodi"
+    },
+    {
+     "name": "Bahasa Inggris / Kewarganegaraan (MKWU)",
+     "sks": "2",
+     "type": "MKWU"
+    }
+   ],
+   "3": [
+    {
+     "name": "Geografi Tanah",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Oseanografi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Hidrogeologi",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Penduduk",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Sosial",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Statistik Deskriptif",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Biogeografi lanjut / Ekologi",
+     "sks": "2",
+     "type": "prodi"
+    }
+   ],
+   "4": [
+    {
+     "name": "Penginderaan Jauh",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Pengolahan Citra Digital",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Statistik Inferensial",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Desa Kota",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Regional Dunia",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Pemetaan Kadastral / Survei",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Kuliah Kerja Lapangan (KKL)",
+     "sks": "1-2",
+     "type": "praktik"
+    }
+   ],
+   "5": [
+    {
+     "name": "Sistem Informasi Geografis",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Ekonomi",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Ilmu Wilayah / Analisis Wilayah",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Politik",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Pariwisata",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Evaluasi Sumberdaya Lahan",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "Metodologi Penelitian Geografi",
+     "sks": "3",
+     "type": "prodi"
+    },
+    {
+     "name": "KKN",
+     "sks": "2-3",
+     "type": "praktik"
+    }
+   ],
+   "6": [
+    {
+     "name": "Geografi Pembangunan",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Pesisir dan Kelautan",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Teknik Mitigasi Bencana",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Pengelolaan Wilayah Hutan / DAS",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Pertanian",
+     "sks": "2",
+     "type": "prodi"
+    },
+    {
+     "name": "Geografi Kesehatan (pilihan)",
+     "sks": "2",
+     "type": "pilihan"
+    },
+    {
+     "name": "Magang / Studi Independen",
+     "sks": "3",
+     "type": "MBKM"
+    }
+   ],
+   "7": [
+    {
+     "name": "Elektif konsentrasi (Fisik: Geomorfologi Terapan, Geohidrologi; Humania: Geografi Industri, Transportasi; Teknik: SIG Lanjut, Pemodelan Spasial)",
+     "sks": "6-10",
+     "type": "pilihan"
+    },
+    {
+     "name": "Seminar Proposal / Penelitian Tugas Akhir",
+     "sks": "2-3",
+     "type": "prodi"
+    },
+    {
+     "name": "MBKM lanjutan (riset, magang, proyek)",
+     "sks": "0-10",
+     "type": "MBKM"
+    }
+   ],
+   "8": [
+    {
+     "name": "Skripsi / Tugas Akhir",
+     "sks": "4-6",
+     "type": "prodi"
+    }
+   ]
+  },
+  "total_sks": "144-160 SKS (varies by institution)"
+ },
+ "presence_matrix": [
+  [
+   "Pengantar Geografi",
+   1,
+   1,
+   1,
+   "yes",
+   "IGI wajib core"
+  ],
+  [
+   "Kartografi (Dasar)",
+   1,
+   1,
+   1,
+   "yes",
+   "IGI wajib core"
+  ],
+  [
+   "Geologi Umum",
+   1,
+   1,
+   1,
+   "yes",
+   "IGI-adjacent core"
+  ],
+  [
+   "Geomorfologi",
+   2,
+   1,
+   1,
+   "yes",
+   "IGI wajib core"
+  ],
+  [
+   "Meteorologi dan Klimatologi",
+   2,
+   1,
+   1,
+   "yes",
+   ""
+  ],
+  [
+   "Pengantar Ilmu Sosial / Sosiologi",
+   1,
+   "-",
+   "-",
+   "yes",
+   "teacher-track emphasis"
+  ],
+  [
+   "Matematika / Fisika / Kimia Dasar",
+   1,
+   1,
+   1,
+   "no(explicit)",
+   "UNNES lists no explicit basic science; UNP does"
+  ],
+  [
+   "Hidrologi",
+   2,
+   2,
+   2,
+   "yes",
+   ""
+  ],
+  [
+   "Biogeografi",
+   2,
+   3,
+   3,
+   "yes",
+   ""
+  ],
+  [
+   "Oseanografi",
+   3,
+   3,
+   3,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Tanah",
+   3,
+   3,
+   3,
+   "yes",
+   ""
+  ],
+  [
+   "Demografi / Teknik Demografi",
+   2,
+   3,
+   2,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Penduduk",
+   3,
+   3,
+   3,
+   "yes",
+   ""
+  ],
+  [
+   "Statistik (Deskriptif-Inferensial)",
+   2,
+   3,
+   3,
+   "yes",
+   "split across semesters in some plans"
+  ],
+  [
+   "Geografi Sosial",
+   3,
+   3,
+   3,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Ekonomi",
+   3,
+   5,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Regional Indonesia",
+   5,
+   1,
+   3,
+   "yes",
+   "IGI wajib core; UGM places in S1"
+  ],
+  [
+   "Penginderaan Jauh",
+   4,
+   4,
+   2,
+   "yes",
+   ""
+  ],
+  [
+   "Pengolahan Citra Digital",
+   4,
+   4,
+   4,
+   "yes",
+   "UNNES: Penginderaan Jauh Digital"
+  ],
+  [
+   "Sistem Informasi Geografis",
+   5,
+   5,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Ilmu Ukur Tanah / Survei dan Pemetaan",
+   "-",
+   4,
+   "-",
+   "yes",
+   ""
+  ],
+  [
+   "Pemetaan Kadastral",
+   "-",
+   4,
+   4,
+   "no(explicit)",
+   "UNP only (verified)"
+  ],
+  [
+   "Geografi Desa Kota",
+   4,
+   4,
+   4,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Perkotaan",
+   4,
+   "-",
+   "-",
+   "yes(Perencanaan)",
+   "title variation"
+  ],
+  [
+   "Geografi Pedesaan",
+   4,
+   "-",
+   "-",
+   "yes(Desa Kota)",
+   "title variation"
+  ],
+  [
+   "Geografi Politik",
+   5,
+   5,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Budaya / Sosial lanjut",
+   5,
+   "-",
+   "-",
+   "no(explicit)",
+   ""
+  ],
+  [
+   "Geografi Pariwisata",
+   5,
+   5,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Ilmu Wilayah / Analisis Wilayah",
+   6,
+   5,
+   5,
+   "yes",
+   "UNNES: Teknik Analisis Regional"
+  ],
+  [
+   "Evaluasi/Pengelolaan Sumberdaya Lahan",
+   "-",
+   5,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Metodologi Penelitian Geografi",
+   5,
+   5,
+   5,
+   "yes",
+   "often split into 2 courses"
+  ],
+  [
+   "Kuliah Kerja Lapangan / Eksekursi",
+   4,
+   4,
+   4,
+   "-",
+   "verified at UNP; common nationally"
+  ],
+  [
+   "KKN",
+   5,
+   5,
+   5,
+   "-",
+   "verified at UNP; common nationally"
+  ],
+  [
+   "Geografi Pembangunan",
+   6,
+   6,
+   6,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Pesisir dan Kelautan",
+   "-",
+   6,
+   6,
+   "yes",
+   ""
+  ],
+  [
+   "Manajemen/Kajian Kebencanaan",
+   6,
+   6,
+   6,
+   "yes",
+   "UNY elective PGF8213; UNNES Manajemen Bencana"
+  ],
+  [
+   "Pengelolaan DAS",
+   "-",
+   6,
+   5,
+   "yes",
+   ""
+  ],
+  [
+   "Geografi Pertanian",
+   "-",
+   6,
+   6,
+   "yes",
+   "UNNES adds Ketahanan Pangan"
+  ],
+  [
+   "Geografi Kesehatan",
+   "-",
+   6,
+   6,
+   "-",
+   "UI & UNP verified"
+  ],
+  [
+   "Magang / Kerja Praktik",
+   7,
+   6,
+   6,
+   "-",
+   "UNP verified"
+  ],
+  [
+   "Skripsi / Tugas Akhir",
+   8,
+   8,
+   "-",
+   "-",
+   "universal requirement"
+  ],
+  [
+   "Pendidikan courses (PPL, Micro Teaching, Media)",
+   7,
+   "-",
+   "-",
+   "-",
+   "teacher-track only"
+  ]
+ ]
+}

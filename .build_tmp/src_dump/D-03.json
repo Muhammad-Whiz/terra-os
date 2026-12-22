@@ -1,0 +1,155 @@
+{
+ "code": "D-03",
+ "division": "Geology and Earth Sciences",
+ "title": "Petrology (Petrologi)",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 3-4",
+ "credits": "3 SKS",
+ "description": "Petrology studies the origin, classification, and evolution of igneous, sedimentary, and metamorphic rocks. The igneous segment treats magma generation and differentiation, Bowen's reaction series, classification by mineralogy and chemistry (QAPF and TAS schemes), and diagnostic textures. The sedimentary segment covers weathering, transport, deposition, and diagenesis, from siliciclastic detrital rocks to carbonates and chemical sediments. The metamorphic segment analyzes heat-pressure-fluid controls on metamorphism, metamorphic grades, and facies from zeolite to eclogite. Training centers on the petrographic microscope, using optical properties - relief, pleochroism, birefringence, extinction - to identify minerals and textures in thin section. Indonesian examples include the arc andesites and basalts of the Sunda arc, caldera pyroclastics of Toba and Krakatau, and the high-grade metamorphic terrains of eastern Indonesia.",
+ "objectives": [
+  "Classify igneous, sedimentary, and metamorphic rocks",
+  "Explain magma evolution and Bowen's reaction series",
+  "Describe diagenesis and metamorphic facies",
+  "Identify minerals and textures in thin section",
+  "Interpret the petrogenesis of Indonesian volcanic rocks"
+ ],
+ "prerequisites": [
+  "Introduction to Geology",
+  "Mineralogy",
+  "General chemistry"
+ ],
+ "topics": [
+  {
+   "title": "Igneous Rocks and Magma",
+   "subtopics": [
+    "Melting mechanisms in mantle and crust",
+    "Magma composition and volatile content",
+    "Crystallization and fractional processes",
+    "Bowen's reaction series",
+    "Intrusive versus extrusive settings"
+   ]
+  },
+  {
+   "title": "Igneous Classification and Textures",
+   "subtopics": [
+    "Mineralogical classification (QAPF)",
+    "Chemical classification (TAS)",
+    "Textures: aphanitic, phaneritic, porphyritic",
+    "Vesicular, glassy, pyroclastic textures",
+    "Naming rocks from basalt to rhyolite"
+   ]
+  },
+  {
+   "title": "Sedimentary Rocks and Diagenesis",
+   "subtopics": [
+    "Weathering, transport, deposition",
+    "Siliciclastic classes and textures",
+    "Carbonates and evaporites",
+    "Diagenesis: compaction, cementation, recrystallization",
+    "Sedimentary structures"
+   ]
+  },
+  {
+   "title": "Metamorphism",
+   "subtopics": [
+    "Agents: heat, pressure, fluids",
+    "Metamorphic grades and index minerals",
+    "Facies from zeolite to eclogite",
+    "Foliation and porphyroblasts",
+    "Metamorphic reactions"
+   ]
+  },
+  {
+   "title": "Petrographic Microscope",
+   "subtopics": [
+    "Thin section preparation",
+    "Relief and pleochroism",
+    "Birefringence and interference colors",
+    "Extinction angles and twinning",
+    "Michel-Levy chart and plagioclase zoning"
+   ]
+  },
+  {
+   "title": "Volcanic Rocks of Indonesia",
+   "subtopics": [
+    "Sunda arc calc-alkaline andesites",
+    "Basalts of back-arc and oceanic settings",
+    "Pumice and pyroclastic deposits of Toba and Krakatau",
+    "Silicic lavas and obsidian",
+    "Lahar and reworked volcanic deposits"
+   ]
+  },
+  {
+   "title": "Petrogenetic Interpretation",
+   "subtopics": [
+    "Magma series: tholeiitic, calc-alkaline, alkaline",
+    "Tectonic discrimination diagrams",
+    "Assimilation and magma mixing",
+    "Evidence from phenocryst assemblages",
+    "Linking petrography to plate setting"
+   ]
+  }
+ ],
+ "concepts": [
+  "Magma",
+  "Fractional crystallization",
+  "QAPF diagram",
+  "Diagenesis",
+  "Metamorphic facies",
+  "Thin section",
+  "Birefringence",
+  "Andesite",
+  "Pumice",
+  "Porphyritic texture",
+  "Index mineral"
+ ],
+ "theories": [
+  "Bowen's reaction series",
+  "Magmatic differentiation theory",
+  "Metamorphic facies concept",
+  "TAS and QAPF classification systems",
+  "Walther's Law of facies"
+ ],
+ "applications": [
+  "Geothermal resource evaluation",
+  "Aggregates and dimension stone sourcing",
+  "Volcanic hazard product characterization",
+  "Hydrocarbon reservoir petrography"
+ ],
+ "labs": [
+  "Thin section identification suite",
+  "QAPF classification exercise",
+  "Sedimentary rock identification",
+  "Metamorphic facies assignment from assemblages"
+ ],
+ "fieldwork": [
+  "Outcrop petrography and sampling in volcanic terrain",
+  "Geological museum collections study"
+ ],
+ "software": [
+  "Digital petrographic microscopy systems",
+  "TAS/QAPF plotting tools",
+  "ImageJ (texture analysis)",
+  "Mindat.org database",
+  "Microsoft Excel"
+ ],
+ "textbooks": [
+  "Winter, J. D. (2014). An Introduction to Igneous and Metamorphic Petrology (2nd ed.). Prentice Hall.",
+  "Blatt, H., Tracy, R. J., & Owens, B. E. (2006). Petrology: Igneous, Sedimentary, and Metamorphic (3rd ed.). W. H. Freeman.",
+  "Boggs, S. (2009). Petrology of Sedimentary Rocks (2nd ed.). Cambridge University Press.",
+  "Best, M. G. (2003). Igneous and Metamorphic Petrology (2nd ed.). Blackwell.",
+  "MacKenzie, W. S., & Guilford, C. (1980). Atlas of Rock-Forming Minerals in Thin Section. Longman."
+ ],
+ "competencies": [
+  "Classify igneous rocks by mineralogy and chemistry",
+  "Identify sedimentary and metamorphic rocks",
+  "Use the petrographic microscope confidently",
+  "Interpret petrogenetic histories",
+  "Characterize Indonesian volcanic rocks"
+ ],
+ "advanced": [
+  "Experimental petrology and thermobarometry",
+  "Geochemistry and isotope tracing",
+  "Volcanic petrology and melt inclusions"
+ ]
+}

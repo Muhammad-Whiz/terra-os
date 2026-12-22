@@ -1,0 +1,150 @@
+{
+ "code": "D-04",
+ "title": "Structural Geology (Geologi Struktur)",
+ "nameId": "Geologi Struktur",
+ "division": "Geology and Earth Sciences",
+ "divisionId": "Geologi",
+ "level": "S1 undergraduate core",
+ "semester": "Typically Semester 4-5",
+ "credits": "3 SKS",
+ "descriptionId": "Geologi Struktur menganalisis deformasi batuan dan arsitektur kerak bumi sebagai respons terhadap gaya-gaya tektonik. Mata kuliah ini membangun pemahaman dari konsep tegangan (stress) dan regangan (strain), melalui struktur rapuh berupa retakan, sesar, dan batuan sesar, hingga struktur duktul berupa lipatan, foliasi, lineasi, dan zona geser. Mahasiswa belajar notasi strike-and-dip, pengukuran data lapangan, serta pengolahannya pada stereonet dan diagram rose. Perkuliahan juga membahas ketidakselarasan (unconformity) dan makna stratigrafinya, disertai konstruksi penampang struktural. Aplikasi diarahkan pada setting struktural Indonesia, mulai dari Patahan Sumatra, suture ofiolit Meratus, sistem strike-slip Sulawesi, sampai trosting orogen Banda di Seram dan Timor.",
+ "deepIntroduction": "Setiap batuan di kerak bumi menyimpan arsip mekanis tentang gaya yang pernah bekerja padanya. Geologi Struktur mengajarkan cara membaca arsip tersebut: dari sudut dan arah perlapisan yang terhaluskan, geometri sesar yang memotong formasi, sampai mineral yang tumbuh sejajar ketika batuan mengalir dalam keadaan padat. Karena hampir semua fenomena menarik bagi geolog, dari endapan bijih, cekungan minyak dan gas, kestabilan lereng, sampai gempa bumi, berada di bawah kendali struktur, mata kuliah ini menjadi jantung teknis kurikulum geologi. Pendekatannya bertingkat: pertama fisika deformasi berupa tegangan, regangan, dan reologi; kedua klasifikasi struktur rapuh dan duktul; ketiga teknik lapangan dan analisis data yang menuntut ketelitian tinggi.\n\nKonteks Indonesia memberi bahan ajar yang luar biasa kaya. Patahan Sumatra yang membentang hampir sepanjang pulau memperlihatkan sistem strike-slip lengkap dengan cekungan pull-apart di Sesar Barisan; zona suture Meratus di Kalimantan menyimpan kerak samudra terdorong ke atas; sistem Palu-Koro dan Matano di Sulawesi menunjukkan interaksi sesar geser besar; sedangkan orogen Banda di Seram dan Timor menghadirkan thrust nappe dari tumbukan lempeng kontinental. Mahasiswa akan belajar memetakan sesar aktif untuk penilaian bencana, karena di Indonesia kemampuan mengenali jejak sesar di lapangan secara langsung berkaitan dengan keselamatan ribuan jiwa yang tinggal di dekatnya.",
+ "objectivesId": [
+  "Menjelaskan konsep tegangan, regangan, dan rezim deformasi batuan.",
+  "Mengukur dan mengklasifikasi sesar, lipatan, serta retakan berdasarkan geometri dan kinematikanya.",
+  "Mencatat orientasi struktur di lapangan dan menganalisis data pada stereonet serta diagram rose.",
+  "Menyusun penampang struktural (cross-section) dari data pemetaan.",
+  "Mengaitkan struktur yang teramati dengan setting struktural Indonesia dan dinamika lempengnya."
+ ],
+ "prerequisitesId": [
+  "Pengantar Geologi (D-01)",
+  "Petrologi dasar (D-03)",
+  "Matematika: trigonometri"
+ ],
+ "conceptsId": [
+  {"term": "Tegangan", "en": "stress", "def": "Gaya per satuan luas yang bekerja pada batuan; komponennya meliputi tegangan normal (tegak lurus bidang) dan tegangan geser (sejajar bidang)."},
+  {"term": "Regangan", "en": "strain", "def": "Perubahan bentuk dan volume batuan akibat tegangan, mencakup dilatasi (perubahan volume) dan distorsi (perubahan bentuk)."},
+  {"term": "Arah dan kemiringan", "en": "strike and dip", "def": "Konvensi penulisan orientasi bidang struktural, yaitu arah garis horizontal pada bidang (strike) dan kemiringannya terhadap bidang horizontal (dip)."},
+  {"term": "Sesar", "en": "fault", "def": "Retakan pada batuan yang disertai pergeseran relatif kedua sisinya, dibedakan menjadi sesar normal, reverse, dan geser (strike-slip)."},
+  {"term": "Lipatan", "en": "fold", "def": "Lengkungan perlapisan akibat deformasi duktul, diklasifikasi berdasarkan orientasi sumbu, bidang aksial, dan bentuk sayapnya."},
+  {"term": "Foliasi", "en": "foliation", "def": "Struktur planar berulang dalam batuan metamorfik atau terdeformasi, seperti cleavage, schistosity, dan gneissosity, yang tumbuh tegak lurus arah pemendekan."},
+  {"term": "Zona geser", "en": "shear zone", "def": "Pita lebar tempat batuan terdeformasi secara duktul dengan pergeseran besar, ditandai mylonit dan indikator arah gerak (shear-sense indicators)."},
+  {"term": "Ketidakselarasan", "en": "unconformity", "def": "Permukaan pemisah yang menandai jeda pengendapan dan hilangnya rekaman geologi, meliputi angular unconformity, disconformity, dan nonconformity."},
+  {"term": "Stereonet", "en": "stereonet", "def": "Proyeksi bola sama luas (equal-area) untuk memetakan bidang dan garis struktural dalam dua dimensi, alat analisis orientasi yang paling fundamental."},
+  {"term": "Paleostress", "en": "paleostress", "def": "Rekonstruksi arah tegangan masa lalu dari populasi data slip sesar melalui inversi paleostress."},
+  {"term": "Kataklasit", "en": "cataclasite", "def": "Batuan sesar yang terbentuk dari penghancuran mekanis (crushing) di zona sesar, bersanding dengan gouge dan breksi sesar."}
+ ],
+ "theoriesId": [
+  "Kriteria kegagalan Mohr-Coulomb: menyatakan bahwa batuan runtuh ketika tegangan geser pada bidang melampaui koherensi ditambah tegangan normal dikali sudut gesekan internal.",
+  "Teori sesar Anderson: mengaitkan orientasi sesar normal, reverse, dan strike-slip dengan orientasi tegangan utama sigma 1, sigma 2, dan sigma 3 terhadap permukaan bumi.",
+  "Klasifikasi lipatan Ramsay: menyusun tipe lipatan berdasarkan hubungan bentuk sayap dan distribusi ketebalan, acuan baku morfologi lipatan.",
+  "Model elipsoid regangan (strain ellipsoid): menggambarkan deformasi tiga dimensi melalui elipsoid dengan sumbu regangan utama, dari efisiensi sferis hingga tekanan plane-strain.",
+  "Teori deformasi progresif: menjelaskan bahwa struktur akhir batuan adalah akumulasi inkremental regangan sepanjang sejarah deformasi, bukan hasil satu peristiwa tunggal."
+ ],
+ "applicationsId": [
+  "Penilaian sesar aktif untuk zonasi bahaya dan mitigasi gempa bumi.",
+  "Analisis kendali struktural terhadap endapan bijih dalam eksplorasi mineral.",
+  "Studi kestabilan lereng dan perencanaan terowongan dalam proyek geoteknik.",
+  "Karakterisasi rekahan reservoir untuk eksplorasi migas dan panas bumi."
+ ],
+ "indonesiaExamples": [
+  {"title": "Patahan Sumatra (Sesar Semangko) dan cekungan pull-apart Barisan", "location": "Sumatra, dari Selat Sunda hingga Aceh", "detail": "Patahan Sumatra adalah sistem strike-slip dekstral besar yang mengikuti punggungan Barisan, mengakomodasi konvergensi miring (oblique convergence) lempeng Indo-Australia. Pada belokan melepas (releasing bends) di sepanjang jalurnya terbentuk cekungan pull-apart, contoh nyatanya Danau Ranau yang dikelilingi dinding sesar. Kasus ini menjadi laboratorium lapangan ideal untuk mengaitkan geometri sesar, cekungan, dan bahaya gempa."},
+  {"title": "Gempa Palu 2018 dan Patahan Palu-Koro", "location": "Sulawesi Tengah, Palu dan Donggala", "detail": "Patahan Palu-Koro adalah sesar strike-slip cepat yang membentuk lembah Palu; gempa magnitudo 7,4 pada 28 September 2018 mengaktifkan kembali segmennya dan memicu longsoran luluh (liquefaction) masif di Petobo dan Balaroa. Kasus ini menunjukkan bagaimana struktur aktif langsung mengendalikan bahaya dan tata ruang kota."},
+  {"title": "Zona suture ofiolit Meratus", "location": "Kalimantan Selatan, pegunungan Meratus", "detail": "Meratus menyajikan kompleks ofiolit berupa peridotit, gabbro, dan basa laut dalam yang terdorong ke atas selama tumbukan pada zaman Kapur. Struktur thrust, melange, dan foliasi di sana memperlihatkan jejak konsumsi dasar samudra. Mahasiswa dapat mempelajari kontak tektonik dan urutan deformasi pada satu wilayah."},
+  {"title": "Thrusting orogen Banda di Timor dan Seram", "location": "Timor Leste-Nusa Tenggara dan Pulau Seram", "detail": "Tumbukan margin benua Australia dengan busur Banda menghasilkan thrust nappe besar, di antaranya kompleks Lolotoi di Timor dan struktur dorong di Seram. Unconformity progresif dan lipatan-trosting (fold-and-thrust belt) di sana menunjukkan tahap awal orogeni yang masih berlangsung. Daerah ini cocok untuk melatih konstruksi penampang seimbang (balanced cross-section)."}
+ ],
+ "internationalExample": "Patahan San Andreas di California adalah sistem strike-slip transform paling terpelajari di dunia, memisahkan lempeng Pasifik dan Amerika Utara sepanjang lebih dari 1.200 km. Jejak patahan yang tampak jelas di permukaan, cekungan pull-apart seperti di Carrizo Plain, dan rekaman gempa historisnya menjadi pembanding langsung bagi Patahan Sumatra dan Palu-Koro dalam kuliah ini.",
+ "topics": [
+  {"topic_id": "D-04-T01", "titleId": "Tegangan dan Regangan (Stress and Strain)", "introId": "Topik pembuka membangun bahasa fisika deformasi yang menjadi fondasi seluruh analisis struktural. Mahasiswa belajar membedakan sebab (tegangan) dan akibat (regangan) serta perilaku material batuan.",
+   "subtopics": [
+    {"id": "D-04-T01-S01", "titleId": "Komponen normal dan geser pada tegangan", "explanationId": "Tegangan diuraikan menjadi komponen normal yang menekan atau menarik bidang dan komponen geser yang menggelincirkan bidang. Pemahaman ini diperlukan sebelum menghitung kestabilan sesar atau lereng, karena kegagalan selalu dikendalikan keduanya sekaligus.", "misconception": "Mahasiswa sering menganggap tegangan normal dan geser sebagai gaya yang berbeda, padahal keduanya komponen vektor dari satu medan tegangan yang sama pada bidang yang berbeda orientasi."},
+    {"id": "D-04-T01-S02", "titleId": "Tegangan utama dan tegangan deviatorik", "explanationId": "Tiga tegangan utama (sigma 1, sigma 2, sigma 3) mewakili orientasi tegangan tanpa komponen geser, dan deviatoriknya menentukan perubahan bentuk. Orientasi tegangan utama menjadi dasar teori sesar Anderson dan inversi paleostress.", "misconception": null},
+    {"id": "D-04-T01-S03", "titleId": "Dilatasi dan distorsi sebagai komponen regangan", "explanationId": "Regangan terurai menjadi dilatasi yaitu perubahan volume dan distorsi yaitu perubahan bentuk. Struktur geologi seperti foliasi terutama mencerminkan distorsi, sedangkan diagenesis dan rekaman terkait volume lebih menyangkut dilatasi.", "misconception": null},
+    {"id": "D-04-T01-S04", "titleId": "Perilaku elastis versus plastis", "explanationId": "Batuan yang bereaksi elastis mengembalikan bentuknya setelah beban hilang dan menyimpan energi sebagai gempa, sedangkan batuan plastis mengalir secara permanen tanpa retak. Pemilihan model ini menentukan apakah struktur yang diharapkan rapuh atau duktul.", "misconception": "Kesalahan umum adalah menganggap batuan selalu retak bila diberi beban besar, padahal pada tegangan dan laju regangan tertentu batuan dapat mengalir secara duktul tanpa patahan."},
+    {"id": "D-04-T01-S05", "titleId": "Transisi rapuh-duktul dan reologi", "explanationId": "Kedalaman, suhu, laju regangan, dan komposisi menentukan apakah batuan pecah atau mengalir; transisi rapuh-duktul lebih dangkal pada kerak kaya kuarsa dan lebih dalam pada kerak basaltik. Konsep ini menjelaskan mengapa gempa dangkal berhenti pada kedalaman tertentu dan mengapa mylonit terbentuk di bawahnya.", "misconception": null}
+   ]},
+  {"topic_id": "D-04-T02", "titleId": "Struktur Rapuh (Brittle Structures)", "introId": "Struktur rapuh terbentuk di kerak atas tempat batuan masih dingin dan kaku. Topik ini membahas retakan, sesar, dan batuan sesar beserta klasifikasinya.",
+   "subtopics": [
+    {"id": "D-04-T02-S01", "titleId": "Retakan (joints) dan sistem retakan", "explanationId": "Joints adalah retakan tanpa pergeseran yang terbentuk akibat pemendekan, ekspansi, atau pelepasan beban, dan biasanya tersusun dalam set berorientasi konsisten. Kepadatan dan orientasinya penting untuk kestabilan lereng, hidrogeologi, dan reservoar rekahan.", "misconception": null},
+    {"id": "D-04-T02-S02", "titleId": "Geometri dan terminologi sesar", "explanationId": "Anatomi sesar mencakup dinding atas (hanging wall), dinding bawah (footwall), dip slip, strike slip, dan pitch/glide yang menghubungkan arah gerak pada bidang sesar. Penguasaan terminologi ini wajib sebelum menafsirkan sejarah gerak sesar.", "misconception": "Mahasiswa kerap tertukar antara hanging wall dan footwall ketika bidang sesar curam, karena penentuan bergantung pada posisi blok relatif terhadap bidang, bukan atas-bawah geografis."},
+    {"id": "D-04-T02-S03", "titleId": "Sesar normal, reverse, dan strike-slip", "explanationId": "Sesar normal menandai regangan (extension), reverse dan thrust menandai pemendekan, sedangkan strike-slip menandai geseran horizontal; Anderson menjelaskan ketiganya dari orientasi tegangan utama. Kombinasinya menghasilkan sesar oblique yang sangat umum di Indonesia.", "misconception": null},
+    {"id": "D-04-T02-S04", "titleId": "Batuan sesar: gouge, breksi, kataklasit", "explanationId": "Gesekan dalam zona sesar menghancurkan batuan menjadi gouge halus, breksi sesar dengan fragmen kasar, dan kataklasit tersementasi; produk ini menjadi penanda jalur sesar di lapangan. Sifat transpor batuan sesar juga mengendalikan permeabilitas zona sesar terhadap air dan fluida panas.", "misconception": null},
+    {"id": "D-04-T02-S05", "titleId": "Dasar inversi paleostress", "explanationId": "Dari populasi permukaan slip (striations) pada sesar, arah tegangan utama masa lalu dapat dihitung melalui inversi numerik. Teknik ini mengubah data lapangan sederhana menjadi riwayat tektonik kuantitatif suatu wilayah.", "misconception": null}
+   ]},
+  {"topic_id": "D-04-T03", "titleId": "Struktur Duktul (Ductile Structures)", "introId": "Struktur duktul terbentuk ketika batuan mengalir dalam keadaan padat, umumnya di kerak dalam atau selama deformasi berkecepatan lambat. Topik ini membahas lipatan, foliasi, lineasi, dan zona geser.",
+   "subtopics": [
+    {"id": "D-04-T03-S01", "titleId": "Geometri dan klasifikasi lipatan", "explanationId": "Lipatan diuraikan melalui sumbu, bidang aksial, hinge, sayap, dan sudut antar sayap (interlimb angle), lalu diklasifikasi menurut Ramsay berdasarkan konvergensi isogon dan ketebalan. Klasifikasi ini menjadi bahasa baku dalam melaporkan lipatan.", "misconception": null},
+    {"id": "D-04-T03-S02", "titleId": "Mekanisme lipatan: buckling dan flow", "explanationId": "Lipatan timbul lewat buckling ketika lapisan kompeten tertekan, flow pada lapisan inkompeten, atau kombinasi keduanya ditambah flexural slip. Memahami mekanisme membantu menebak distribusi regangan di sekitar lipatan dan potensi perekahan yang mengendalikan bijih.", "misconception": null},
+    {"id": "D-04-T03-S03", "titleId": "Foliasi dan cleavage", "explanationId": "Foliasi seperti slaty cleavage, schistosity, dan gneissic banding tumbuh tegak lurus pemendekan maksimum atau sejajar bidang geser (shear plane). Hubungan foliasi dengan perlapisan menunjukkan posisi relatif lapisan dalam lipatan (antiform atau synform) dan tingkat deformasinya.", "misconception": null},
+    {"id": "D-04-T03-S04", "titleId": "Lineasi dan indikator arah geser", "explanationId": "Lineasi mineral dan stretching lineation menunjukkan arah gerak relatif pada zona geser, sementara indikator seperti porphyroclast sigma dan delta, S-C fabric, dan mica fish menentukan polaritas geraknya. Kombinasi keduanya mengubah zona geser menjadi perekam kinematik.", "misconception": "Mahasiswa sering mengira lineasi selalu sejajar arah gerak tektonik regional, padahal lineasi hanya bermakna dalam konteks struktur tertentu seperti zona geser dan harus dibaca bersama indikator arah geser."},
+    {"id": "D-04-T03-S05", "titleId": "Mylonit dan zona geser", "explanationId": "Mylonit adalah batuan terhaluskan dalam zona geser duktul dengan fabrik protomylonit hingga ultramylonit; lebarnya dapat mencapai kilometer. Zona geser besar seperti di Meratus dan Timor menjadi kunci memahami akumulasi pergeseran tektonik yang tidak terlihat sebagai sesar tunggal.", "misconception": null}
+   ]},
+  {"topic_id": "D-04-T04", "titleId": "Ketidakselarasan dan Kontak (Unconformities and Contacts)", "introId": "Kontak antar unit batuan menyimpan sejarah waktu yang hilang atau masuk. Topik ini menghubungkan geometri struktural dengan makna stratigrafisnya.",
+   "subtopics": [
+    {"id": "D-04-T04-S01", "titleId": "Tipe ketidakselarasan: angular, disconformity, nonconformity", "explanationId": "Angular unconformity menandai deformasi lalu erosi sebelum pengendapan kembali, disconformity menandai jeda antar lapisan sejajar, dan nonconformity menempatkan sedimen di atas batuan beku atau metamorf. Ketiganya mewakili tingkat penghentian geologi yang berbeda.", "misconception": "Kesalahan umum adalah menganggap setiap batas lapisan miring di atas batuan tua adalah angular unconformity, padahal harus diverifikasi bahwa lapisan bawah benar-benar terdeformasi dan tererosi sebelum lapisan atas terendap."},
+    {"id": "D-04-T04-S02", "titleId": "Pengenalan di lapangan dan pada peta", "explanationId": "Di lapangan unconformity dikenali dari permukaan erosi, breksi dasar, paleosol, atau perbedaan fosil; pada peta terlihat sebagai kontak yang memotong strike unit di bawahnya. Latihan menafsirkan kontak ini melatih nalar stratigrafi-struktural sekaligus.", "misconception": null},
+    {"id": "D-04-T04-S03", "titleId": "Hiatus dan rekaman yang hilang", "explanationId": "Unconformity mewakili hiatus yaitu waktu tanpa pengendapan atau erosi yang menghapus strata; besarnya dapat jutaan hingga ratusan juta tahun. Diskusi ini mengingatkan bahwa rekaman geologi selalu tidak lengkap dan harus dibaca kritis.", "misconception": null},
+    {"id": "D-04-T04-S04", "titleId": "Kontak intrusif", "explanationId": "Kontak intrusif ditandai batukol memotong batuan induk, zona penyuakan (contact aureole), dan xenolit; urutan relatifnya mengikuti prinsip cross-cutting. Pada peta, hubungan intrusi-deformasi menentukan apakah batukol pra, sin, atau pasca-tektonik.", "misconception": null},
+    {"id": "D-04-T04-S05", "titleId": "Makna struktural unconformity", "explanationId": "Unconformity menyimpan informasi tektonik berupa pengangkatan, erosi, dan perubahan relatif permukaan laut, sehingga menjadi penanda fase orogeni. Unconformity progresif di orogen aktif seperti Timor bahkan merekam pertumbuhan struktur yang sedang berlangsung.", "misconception": null}
+   ]},
+  {"topic_id": "D-04-T05", "titleId": "Pengukuran Lapangan dan Analisis", "introId": "Topik praktis ini melatih pengukuran, pencatatan, dan analisis data struktural. Keterampilan ini membedakan geolog struktur yang kompeten dari pembaca teori semata.",
+   "subtopics": [
+    {"id": "D-04-T05-S01", "titleId": "Konvensi strike dan dip", "explanationId": "Strike ditulis sebagai azimut garis horizontal pada bidang dan dip sebagai sudut kemiringan beserta arahnya, dengan konvensi quadrant atau azimut penuh. Konsistensi konvensi sangat penting agar data lintas tim dan lintas tahun dapat digabungkan.", "misconception": "Mahasiswa sering salah menulis arah dip ketika strike dinyatakan dua arah (misalnya 040/220), sehingga dip yang seharusnya tenggara tercatat barat laut; data yang terbalik 180 derajat merusak seluruh analisis stereonet."},
+    {"id": "D-04-T05-S02", "titleId": "Teknik kompas-klinometer", "explanationId": "Pengukuran memakai kompas geologi pada bidang yang dipilih representatif, dengan perhatian pada bidang aksial foliasi vs perlapisan dan koreksi deklinasi magnetik. Latihan berulang pada outcrop nyata membangun presisi dan kecepatan.", "misconception": null},
+    {"id": "D-04-T05-S03", "titleId": "Plot stereonet bidang dan garis", "explanationId": "Bidang diplot sebagai great circle dan pole, garis sebagai point, lalu pola interseksi dipakai untuk menghitung plung lipatan, sudut antar bidang, dan axis. Stereonet mengubah ratusan angka lapangan menjadi pola yang bisa ditafsirkan.", "misconception": null},
+    {"id": "D-04-T05-S04", "titleId": "Diagram rose data struktural", "explanationId": "Diagram rose merangkum distribusi azimuth strike retakan atau sesar dalam kelas interval, berguna untuk tren orientasi skala wilayah. Diagram ini sering menjadi lampiran standar laporan pemetaan.", "misconception": null},
+    {"id": "D-04-T05-S05", "titleId": "Konstruksi penampang struktural", "explanationId": "Penampang dibangun dari garis section sejajar arah deformasi, memproyeksikan kontak dan orientasi data, lalu menyusun geometri bawah permukaan secara konsisten. Pengenalan keseimbangan (balancing) mengajarkan bahwa penampang yang baik harus dapat direstorasi tanpa celah.", "misconception": null}
+   ]},
+  {"topic_id": "D-04-T06", "titleId": "Setting Struktural Indonesia", "introId": "Topik penutup menempatkan seluruh konsep dalam kerangka tektonik Indonesia. Mahasiswa belajar membaca struktur besar sebagai rekaman interaksi lempeng.",
+   "subtopics": [
+    {"id": "D-04-T06-S01", "titleId": "Patahan Sumatra dan cekungan pull-apart Barisan", "explanationId": "Oblique convergence di Sumatra dipecah menjadi subduksi di sisi lepas pantai dan strike-slip di daratan, menghasilkan Patahan Sumatra bersegmen dengan step-over yang membentuk pull-apart basin seperti Ranau. Struktur ini menetapkan lokasi gempa besar historis dan lokasi panas bumi.", "misconception": null},
+    {"id": "D-04-T06-S02", "titleId": "Suture Meratus dan sabuk ofiolit", "explanationId": "Ofiolit Meratus merekam penutupan lembengan samudra pada Kapur dengan kompleks thrust dan melange yang khas zona tumbukan. Belajar dari Meratus berarti membaca sisa arsitektur lembengan yang sudah hilang.", "misconception": null},
+    {"id": "D-04-T06-S03", "titleId": "Sistem strike-slip Sulawesi: Palu-Koro dan Matano", "explanationId": "Rotasi mikroplate Sulawesi diakomodasi sesar geser besar Palu-Koro dan Matano yang saling terhubung; kinematikanya menjelaskan gempa Palu 2018. Struktur ini memperlihatkan bagaimana jaringan sesar memecah wilayah transisi antar busur.", "misconception": null},
+    {"id": "D-04-T06-S04", "titleId": "Thrusting orogen Banda di Seram dan Timor", "explanationId": "Tumbukan margin Australia dengan busur Banda menghasilkan fold-and-thrust belt, nappe, dan unconformity progresif yang masih aktif. Studi Timor dan Seram memberi contoh orogeni muda yang bisa diamati prosesnya secara langsung.", "misconception": null},
+    {"id": "D-04-T06-S05", "titleId": "Pemetaan sesar aktif dan neotektonik", "explanationId": "Neotektonik menilai sesar yang bergerak dalam kuaterner melalui morfologi permukaan seperti scarp, offset sungai, dan teras; hasilnya menjadi input peta sumber gempa. Di Indonesia praktik ini melahirkan peta sesar aktif nasional dan aturan jarak aman (setback) sesar.", "misconception": null}
+   ]}
+ ],
+ "practicalExercises": [
+  {"title": "Plot stereonet 30 data strike-and-dip", "task": "Gunakan data orientasi perlapisan dari satu antiklinorium tiruan (disediakan dosen); plot great circle dan pole pada Stereonet (Allmendinger), tentukan plunge dan trend axis lipatan, lalu tulis interpretasi geometri dalam satu halaman."},
+  {"title": "Klasifikasi sesar dari data slip", "task": "Dari tabel hanging wall, footwall, dip, dan pitch yang diberikan, klasifikasikan setiap sesar (normal, reverse, strike-slip, oblique), gambarkan sketsa blok diagrame tiga orientasi utama, dan tentukan rezim tegangan Anderson yang sesuai."},
+  {"title": "Konstruksi penampang struktural", "task": "Buat penampang struktural skala 1:25.000 sepanjang 8 km dari peta geologi latihan, dengan proyeksi kontak, orientasi perlapisan rata-rata, dan penafsiran struktur bawah permukaan; tuliskan dua asumsi utama yang Anda buat."},
+  {"title": "Simulasi deformasi tanah liat dan pasir", "task": "Pada sandbox dan tanah liat berlapis warna, simulasi pemendekan untuk menghasilkan thrust dan lipatan serta pemuluran untuk normal fault; ukur orientasi struktur hasil simulasi dengan kompas dan bandingkan dengan geometri teori Anderson."}
+ ],
+ "evaluationQuestions": [
+  {"q": "Jelaskan perbedaan tegangan dan regangan, lalu uraikan mengapa struktur yang sama dapat berbeda pada laju regangan yang berbeda.", "type": "esai"},
+  {"q": "Sebutkan tiga tipe sesar utama menurut teori Anderson dan orientasi tegangan utama yang menyertainya.", "type": "konsep"},
+  {"q": "Sebuah bidang perlapisan memiliki strike N60E dan dip 35SE. Tentukan azimut dipnya dan gambarkan posisi pole bidang tersebut pada stereonet.", "type": "numerik"},
+  {"q": "Bandingkan geometri cekungan pull-apart Danau Ranau pada Patahan Sumatra dengan sistem Palu-Koro, dari sisi kinematika dan bahaya gempanya.", "type": "esai"},
+  {"q": "Apa yang dimaksud angular unconformity dan bagaimana cara memverifikasinya di lapangan agar tidak tertukar dengan kontak intrusif?", "type": "konsep"}
+ ],
+ "commonMistakes": [
+  "Mencampur aduk strike dan dip saat mencatat di lapangan, misalnya menulis dip tanpa arah sehingga data menjadi ambigu 180 derajat.",
+  "Menganggap setiap retakan (joints) adalah sesar, padahal sesar memerlukan bukti pergeseran relatif kedua sisinya.",
+  "Menafsirkan lipatan hanya dari bentuk di permukaan tanpa memperhatikan plunge, sehingga pola melengkung di peta disalahpahami sebagai domal atau basinal.",
+  "Mengabaikan koreksi deklinasi magnetik pada kompas, membuat seluruh data orientasi bergeser beberapa derajat dan tidak konsisten dengan peta.",
+  "Menulis penampang struktural tanpa skala vertikal dan horizontal yang sama, sehingga kemiringan terlihat distorsi dan tidak dapat dibalancing."
+ ],
+ "conceptualSummary": "Geologi Struktur menyediakan bahasa untuk membaca deformasi: tegangan sebagai sebab, regangan sebagai akibat, dan struktur sebagai rekamannya. Struktur rapuh berupa joints, sesar, dan batuan sesar mendominasi kerak atas, sedangkan struktur duktul berupa lipatan, foliasi, dan mylonit mendominasi kerak dalam; transisi keduanya dikendalikan reologi. Keterampilan teknis berupa strike-and-dip, stereonet, dan penampang mengubah pengamatan lapangan menjadi analisis kuantitatif. Ketidakselarasan menghubungkan struktur dengan sejarah stratigrafi melalui rekaman waktu yang hilang. Diterapkan pada Patahan Sumatra, Meratus, Palu-Koro, dan orogen Banda, seluruh konsep ini menjadikan peta Indonesia sebagai laboratorium tektonik yang hidup.",
+ "textbooks": [
+  "Fossen, H. (2016). Structural Geology (2nd ed.). Cambridge University Press.",
+  "Davis, G. H., Reynolds, S. J., & Kluth, C. F. (2011). Structural Geology of Rocks and Regions (3rd ed.). Wiley.",
+  "Twiss, R. J., & Moores, E. M. (2007). Structural Geology (2nd ed.). W. H. Freeman.",
+  "Ramsay, J. G., & Huber, M. I. (1987). The Techniques of Modern Structural Geology, Volume 2: Folds and Fractures. Academic Press.",
+  "Marshak, S., & Mitra, G. (1988). Basic Methods of Structural Geology. Prentice Hall."
+ ],
+ "software": [
+  "Stereonet (Allmendinger)",
+  "FaultKin",
+  "Stereo32",
+  "QGIS",
+  "Move (introductory)"
+ ],
+ "competenciesId": [
+  "Mengukur dan mencatat orientasi struktural dengan kompas geologi secara presisi.",
+  "Mengklasifikasi sesar dan lipatan dari data lapangan menggunakan teori baku.",
+  "Menyusun penampang struktural yang konsisten dengan data orientasi.",
+  "Menganalisis rezim deformasi suatu wilayah dari data stereonet dan paleostress.",
+  "Mengaitkan struktur teramati dengan tektonik Indonesia untuk keperluan mitigasi dan eksplorasi."
+ ],
+ "finalCompetency": "Mahasiswa mampu mengukur, mengklasifikasi, dan menafsirkan struktur geologi secara mandiri, lalu mengaitkannya dengan rezim deformasi dan setting tektonik Indonesia untuk mendukung analisis bahaya, eksplorasi, dan perencanaan ruang."
+}
