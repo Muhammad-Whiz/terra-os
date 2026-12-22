@@ -1,35 +1,81 @@
-# TERRA OS
-**Platform Belajar Geospasial Indonesia**
-*Dari silabus universitas menuju kompetensi geospasial nyata.*
+<div align="center">
 
-Terra OS adalah lingkungan belajar geografi, GIS, penginderaan jauh, dan sains kebumian
-untuk mahasiswa di seluruh Indonesia: 123 mata kuliah terstruktur (11 divisi akademik),
-4.002 subtopik dengan penjelasan pengajaran dalam Bahasa Indonesia akademik, 8 jalur
-kompetensi, 10 praktikum QGIS terpandu, 12 dataset resmi terkurasi dengan MapLibre,
-8 proyek terapan ber-rubrik, diagnostik celah pengetahuan, portofolio, peluang, tantangan
-komunitas, dan Terra AI (RAG dari materi terkurasi, 6 mode, fallback elegan).
+<img src="assets/banner.svg" alt="Terra OS — Platform Belajar Geospasial Indonesia" width="100%" />
 
-## Mulai cepat (dev)
+# Terra OS — Platform Belajar Geospasial Indonesia
+
+> Indonesian geospatial learning platform
+
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js) ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178c6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel)
+
+</div>
+
+## About
+
+Terra OS adalah platform belajar geospasial berbahasa Indonesia: jalur belajar terstruktur, materi pembelajaran dan antarmuka yang dirancang untuk pembelajar GIS di Indonesia. (An Indonesian-language geospatial learning platform with structured learning paths.)
+
+## Features
+
+- Structured learning paths (jalur belajar)
+- Indonesian-language interface
+- Geospatial curriculum content
+- Auth-ready environment scaffolding
+- Modern responsive UI
+- Next.js 16 App Router
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 · TypeScript · Tailwind CSS |
+| Language | TypeScript (strict) |
+| Styling | Tailwind CSS |
+| Hosting | Vercel |
+
+## Getting started
+
 ```bash
-bun install
-bun run db:push
-bun run dev      # http://localhost:3000
-bun run lint
+# clone
+git clone https://github.com/Muhammad-Whiz/terra-os.git
+cd terra-os
+
+# install
+npm install
+
+# run the dev server
+npm run dev
+
+# production build
+npm run build
 ```
 
-## Stack
-Next.js 16 (App Router) + TypeScript + Tailwind 4 + shadcn/ui + Prisma
-(SQLite dev / PostgreSQL-Supabase prod) + MapLibre + bcrypt/JWT auth + z-ai/LLM provider abstraction.
+## Environment
 
-## Konten
-- `content/machine-readable/`: ingesti riset (verifikasi dipertahankan: VERIFIED_FETCHED / VERIFIED_SEARCH / PATTERN).
-- `content/curated/`: jalur, pelajaran (Levels 1-5), lab, dataset, proyek, assessment, kompetensi, atlas, modul Bahasa Indonesia.
-- `EARTH_COMMONS_ACADEMY/`: arsip fasa 11: dokumentasi, cakupan QA, register progres (CHECKPOINT.md).
-- `docs/`: arsitektur, skema DB + RLS, riset, deployment, roadmap.
+No real credentials are stored in this repository. If the app needs environment
+variables, copy `.env.example` (placeholders only) and fill in your own values:
 
-## Integritas ilmiah
-Tidak ada referensi, URL, atau data yang difabrikasi. Peta riil beratribusi (OSM, BIG, Copernicus, USGS),
-diagram ilustratif ditandai jelas. Konten mahasiswa bebas em dash. Status verifikasi sumber selalu ditampilkan.
+```bash
+cp .env.example .env   # if provided
+```
 
-## Deployment
-Dokumen: docs/deployment/DEPLOYMENT.md dan ENVIRONMENT_VARIABLES.md.
+## Project structure
+
+```
+terra-os/
+├── src/            # application source (Next.js App Router)
+├── public/         # static assets
+├── package.json
+└── README.md
+```
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+---
+
+<div align="center">
+
+Built by **[Muhammad Hammad](https://github.com/Muhammad-Whiz)** · Islamabad / Abbottabad, Pakistan
+
+</div>
